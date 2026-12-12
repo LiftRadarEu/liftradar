@@ -430,7 +430,8 @@ is in the source's language). What can be translated:
 - In the HTML, an element marked `data-i18n` (its inner HTML is the key, or the name it's given), and
   `aria-label`, `placeholder`, `title` and `alt`.
 - In the scripts, `t("…")`, with a literal string, `{names}` for values, and an object of plural forms in the
-  dictionary. Text after a `|` isn't shown in English: it tells apart words that need two translations.
+  dictionary. English has no dictionary, so a count that can be 1 has its singular in `ENGLISH_ONE` in
+  `assets/i18n.js` ("1 lift"), used when `{n}` is 1; a count given as text ("9/22") takes the plural form `other`. Text after a `|` isn't shown in English: it tells apart words that need two translations.
 - `<div lang="en">` marks what stays English for now (the source lists in `sources.html`).
 
 Always edit the English; never the generated pages. Each marked block's English text is its key in the
@@ -497,7 +498,7 @@ The page itself is drawn by its own module (`assets/resort.js` and what it impor
 ([linkedom](https://github.com/WebReflection/linkedom), only in the build: the pages load no npm package), with
 `window.PRERENDER` set and `fetch` reading the data's files. Everything but the map and the charts is in the HTML
 (the lifts and slopes by type, their full lists from the details file, the forecast, the stations, the avalanche
-bulletin, the change history, the groups, or the resorts nearby for a resort in no group, which only these pages have), so the page shows at
+bulletin, the change history, the change since yesterday (from the history: the run nearest to 24 hours before), the groups, or the resorts nearby for a resort in no group, which only these pages have), so the page shows at
 once, before its scripts run and without fetching the data, and link previews have it too. The page carries the files it was drawn from (the resort, its
 details and forecast, `<script type="application/json" id="resort-data">`): in the browser `resort.js` draws it again
 from them, the same, rather than reading them again, with what only works there (the map, the charts, the
