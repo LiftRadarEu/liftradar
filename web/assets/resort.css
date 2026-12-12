@@ -1440,11 +1440,9 @@ a.external::after {
   font-weight: 600;
   text-decoration: none;
 }
-/* Phones: the favourite as its star alone, so the three pills keep to a line. */
+/* Phones: the favourite as its star alone, so the three pills keep to a line (a longer website pill, as in German,
+   still wraps to the next). */
 @media (max-width: 560px) {
-  .title .actions {
-    flex-wrap: nowrap;
-  }
   .title .actions .pill {
     white-space: nowrap;
   }
