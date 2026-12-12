@@ -1440,11 +1440,9 @@ a.external::after {
   font-weight: 600;
   text-decoration: none;
 }
-/* Phones: the favourite as its star alone, so the three pills keep to a line. */
+/* Phones: the favourite as its star alone, so the three pills keep to a line (a longer website pill, as in German,
+   still wraps to the next). */
 @media (max-width: 560px) {
-  .title .actions {
-    flex-wrap: nowrap;
-  }
   .title .actions .pill {
     white-space: nowrap;
   }
@@ -1557,5 +1555,35 @@ a.external::after {
   .stations th:nth-child(6),
   .stations td:nth-child(6) {
     display: none;
+  }
+}
+.head-short {
+  display: none;
+}
+/* Phones: in the list of every lift, the type as its icon alone (its name kept for screen readers, and on hover);
+   the lists' cells closer together and their heads smaller, so the numbers fit. */
+@media (max-width: 560px) {
+  #all-lifts th,
+  #all-lifts td,
+  #all-slopes th,
+  #all-slopes td {
+    padding-inline: 4px;
+  }
+  #all-lifts th,
+  #all-slopes th {
+    font-size: 0.62rem;
+    letter-spacing: 0;
+  }
+  .head-short {
+    display: inline;
+  }
+  .type-name,
+  .head-long {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }

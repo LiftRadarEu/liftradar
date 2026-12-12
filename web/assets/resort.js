@@ -73,9 +73,34 @@ function snowElevations(snow) {
   const heights = measured.map((s) => /** @type {number} */ (s.elevation_m));
   return { top: Math.max(...heights), bottom: measured.length > 1 ? Math.min(...heights) : null };
 }
-/** @param {string} label @param {number | null} m */
-const withElevation = (label, m) =>
-  present(m) ? el("span", {}, label, el("span", { class: "elev" }, ` · ${m} m`)) : label;
+// Without a station's elevation, the lifts': the highest top station and the lowest bottom one, or else the resort's
+// top and bottom from the map (the details file); marked as such in the tooltip, as the depth wasn't measured there.
+/** @param {ResortDetails | null} details */
+function liftElevations(details) {
+  if (!details) return { top: null, bottom: null };
+  const tops = (details.lifts ?? []).map((l) => l.top_m).filter(present);
+  const bottoms = (details.lifts ?? []).map((l) => l.bottom_m).filter(present);
+  return {
+    top: tops.length ? Math.max(...tops) : (details.top?.elevation_m ?? null),
+    bottom: bottoms.length ? Math.min(...bottoms) : (details.bottom?.elevation_m ?? null),
+  };
+}
+/** @param {number} m @param {string} [title] */
+const elevationNote = (m, title) => el("span", { class: "elev", title }, ` · ${m} m`);
+// The label, and the station's elevation; without one, a slot that elevationFallback() fills from the lifts.
+/** @param {string} label @param {number | null} m @param {"top" | "bottom"} end */
+const withElevation = (label, m, end) =>
+  el("span", {}, label, present(m) ? elevationNote(m) : el("span", { "data-elev": end }));
+/** @param {HTMLElement} root @param {ResortDetails | null} details */
+function elevationFallback(root, details) {
+  const ends = liftElevations(details);
+  const titles = { top: t("Highest lift station"), bottom: t("Lowest lift station") };
+  for (const slot of root.querySelectorAll("[data-elev]")) {
+    const end = /** @type {"top" | "bottom"} */ (slot.getAttribute("data-elev"));
+    const m = ends[end];
+    if (present(m)) slot.replaceWith(elevationNote(m, titles[end]));
+  }
+}
 
 // The lifts' and slopes' tiles lead to their counts by type and difficulty (the breakdown card, id="breakdown"): the
 // whole tile is the link, this its text. By the page's own address: the page's <base> is its language's folder.
@@ -153,8 +178,8 @@ function tiles(r) {
     el(
       "div",
       { class: "tiles" },
-      tile(withElevation(t("Mountain"), elevations.top), cm(snow.mountain_cm), conditionNote(snow)),
-      tile(withElevation(t("Valley"), elevations.bottom), cm(snow.valley_cm)),
+      tile(withElevation(t("Mountain"), elevations.top, "top"), cm(snow.mountain_cm), conditionNote(snow)),
+      tile(withElevation(t("Valley"), elevations.bottom, "bottom"), cm(snow.valley_cm)),
       tile(
         t("Fresh snow"),
         snow.fresh_cm ? el("span", { class: "fresh" }, `+${snow.fresh_cm}`, el("small", {}, " cm")) : cm(snow.fresh_cm),
@@ -819,6 +844,13 @@ async function render(r, { details = null, weather = null, built = false } = {})
     timelineBox,
     liftsBox,
   );
+  // The tiles' elevations missing a station's: from the details file, embedded in a built page or else fetched.
+  if (details) elevationFallback(main, details);
+  else if (r.details && main.querySelector("[data-elev]"))
+    fetch(`/${r.details}`)
+      .then((response) => (response.ok ? response.json() : null))
+      .then((d) => elevationFallback(main, d))
+      .catch(() => {});
   page.replaceChildren(
     header(r),
     el(

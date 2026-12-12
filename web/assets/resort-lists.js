@@ -105,7 +105,7 @@ export function stations(list) {
 }
 
 // Every lift or slope with its status, open ones first, from the experimental `details` file.
-/** @param {string[]} heads @param {HTMLElement[]} rows @param {number} numbers how many of the last columns hold numbers */
+/** @param {(string | HTMLElement)[]} heads @param {HTMLElement[]} rows @param {number} numbers how many of the last columns hold numbers */
 function itemTable(heads, rows, numbers = 1) {
   return el(
     "div",
@@ -146,6 +146,10 @@ function withMapNote(items, table, heightsFromMap = false) {
   if (!note) return table;
   return el("div", {}, table, el("p", { class: "meta", style: "margin:8px 0 0" }, note));
 }
+
+// Where key comes in order (the keys of a list of labels), unknown keys last.
+/** @param {string} key @param {string[]} order */
+const rank = (key, order) => (order.includes(key) ? order.indexOf(key) : order.length);
 
 /** @template {{ status: string }} T @param {T[]} list */
 function byStatus(list) {
@@ -230,13 +234,22 @@ function liftTable(d, lifts, onMap) {
   };
   const rises = new Map(lifts.map((l) => [l, rise(l)]));
   const shown = [...rises.values()].some(Boolean);
-  const rows = byStatus(lifts).map((l) => {
+  const rows = sortedLifts(lifts).map((l) => {
     const r = rises.get(l);
     return el(
       "tr",
       {},
       itemState(l.status),
-      el("td", {}, el("span", { class: "lift" }, liftIcon(l.type), LIFT_TYPE[l.type] ?? label(l.type))),
+      el(
+        "td",
+        {},
+        el(
+          "span",
+          { class: "lift", title: LIFT_TYPE[l.type] ?? label(l.type) },
+          liftIcon(l.type),
+          el("span", { class: "type-name" }, LIFT_TYPE[l.type] ?? label(l.type)),
+        ),
+      ),
       itemName(d, l),
       ...(shown
         ? [
@@ -248,9 +261,40 @@ function liftTable(d, lifts, onMap) {
       itemLength(l),
     );
   });
-  const heads = [t("Status"), t("Type"), t("Name"), ...(shown ? [t("Vertical")] : []), t("Length")];
+  // On phones the type is its icon alone (its name for screen readers and on hover), so the numbers fit.
+  const heads = [
+    t("Status"),
+    el("span", { class: "type-name" }, t("Type")),
+    t("Name"),
+    // On phones shortened, so the numbers fit (the whole word for screen readers).
+    ...(shown
+      ? [
+          el(
+            "span",
+            {},
+            el("span", { class: "head-long" }, t("Vertical")),
+            el("span", { class: "head-short", "aria-hidden": "true" }, t("Vert.|short")),
+          ),
+        ]
+      : []),
+    t("Length"),
+  ];
   const fromMap = [...rises.values()].some((r) => r?.map);
   return withMapNote(lifts, itemTable(heads, rows, shown ? 2 : 1), fromMap);
+}
+
+// Lifts open first (then in preparation, closed, unknown), and within each by type, as the counts by type list them
+// (gondolas, cable cars, chairlifts, drag lifts…), then by name.
+/** @param {import("../../types/resort-details").DetailsLift[]} lifts */
+function sortedLifts(lifts) {
+  const status = Object.keys(ITEM_STATUS);
+  const types = Object.keys(LIFT_TYPES);
+  return lifts.toSorted(
+    (a, b) =>
+      rank(a.status, status) - rank(b.status, status) ||
+      rank(a.type, types) - rank(b.type, types) ||
+      a.name.localeCompare(b.name, undefined, { numeric: true }),
+  );
 }
 
 // Slopes open first (then in preparation, closed, unknown), and within each the easiest first: by difficulty,
@@ -265,8 +309,6 @@ const colourRank = (s) => {
 /** @param {DetailsSlope[]} slopes */
 function sortedSlopes(slopes) {
   const status = Object.keys(ITEM_STATUS);
-  /** @param {string} key @param {string[]} order */
-  const rank = (key, order) => (order.includes(key) ? order.indexOf(key) : order.length);
   return slopes.toSorted(
     (a, b) =>
       rank(a.status, status) - rank(b.status, status) ||
@@ -378,11 +420,15 @@ export function breakdown(r, given = null) {
     return [];
   };
   if (r.lifts_by_type) {
-    const rows = Object.entries(r.lifts_by_type).flatMap(([type, c]) => [
-      el("span", { class: "lift" }, liftIcon(type), LIFT_TYPES[type] ?? label(type)),
-      el("span", { class: "n" }, pair(c.open, c.total)),
-      meter(c.open, c.total),
-    ]);
+    // In the order of LIFT_TYPES, as the list of every lift: the file's is by the type's key, carpets first.
+    const types = Object.keys(LIFT_TYPES);
+    const rows = Object.entries(r.lifts_by_type)
+      .toSorted(([a], [b]) => rank(a, types) - rank(b, types))
+      .flatMap(([type, c]) => [
+        el("span", { class: "lift" }, liftIcon(type), LIFT_TYPES[type] ?? label(type)),
+        el("span", { class: "n" }, pair(c.open, c.total)),
+        meter(c.open, c.total),
+      ]);
     parts.push(
       el(
         "div",
@@ -406,11 +452,14 @@ export function breakdown(r, given = null) {
     };
     /** @type {Record<string, HTMLElement[]>} */
     const byDifficulty = {};
-    const rows = Object.entries(r.slopes_by_difficulty).flatMap(([difficulty, c]) => {
-      const [name, colour] = DIFFICULTIES[difficulty] ?? [label(difficulty), "var(--muted)"];
-      byDifficulty[difficulty] = slopeRow(name, colour, c);
-      return byDifficulty[difficulty];
-    });
+    // Easiest first and ski routes last, as the list of every slope: the file's order varies by source.
+    const rows = Object.entries(r.slopes_by_difficulty)
+      .toSorted(([a], [b]) => rank(a, DIFFICULTY_ORDER) - rank(b, DIFFICULTY_ORDER))
+      .flatMap(([difficulty, c]) => {
+        const [name, colour] = DIFFICULTIES[difficulty] ?? [label(difficulty), "var(--muted)"];
+        byDifficulty[difficulty] = slopeRow(name, colour, c);
+        return byDifficulty[difficulty];
+      });
     // Where the source marks the very easy slopes green (France, Spain, Andorra, the Nordic countries), the easy
     // ones split into green and blue, counted from the details file: only when its counts match the resort's.
     const easy = r.slopes_by_difficulty.easy;
