@@ -156,7 +156,7 @@ valley_cm: ValleyCm
 fresh_cm: FreshCm
 last_snowfall: LastSnowfall
 condition: Condition
-condition_type: ConditionType
+condition_type?: ConditionType
 stations: Stations
 }
 /**
@@ -169,7 +169,7 @@ depth_cm: DepthCm
 fresh_cm: FreshCm1
 temperature_c: TemperatureC
 condition: Condition1
-condition_type: ConditionType1
+condition_type?: ConditionType1
 }
 export interface Counts {
 open: Open
