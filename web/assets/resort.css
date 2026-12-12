@@ -1559,3 +1559,33 @@ a.external::after {
     display: none;
   }
 }
+.head-short {
+  display: none;
+}
+/* Phones: in the list of every lift, the type as its icon alone (its name kept for screen readers, and on hover);
+   the lists' cells closer together and their heads smaller, so the numbers fit. */
+@media (max-width: 560px) {
+  #all-lifts th,
+  #all-lifts td,
+  #all-slopes th,
+  #all-slopes td {
+    padding-inline: 4px;
+  }
+  #all-lifts th,
+  #all-slopes th {
+    font-size: 0.62rem;
+    letter-spacing: 0;
+  }
+  .head-short {
+    display: inline;
+  }
+  .type-name,
+  .head-long {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}

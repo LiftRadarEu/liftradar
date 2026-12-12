@@ -105,7 +105,7 @@ export function stations(list) {
 }
 
 // Every lift or slope with its status, open ones first, from the experimental `details` file.
-/** @param {string[]} heads @param {HTMLElement[]} rows @param {number} numbers how many of the last columns hold numbers */
+/** @param {(string | HTMLElement)[]} heads @param {HTMLElement[]} rows @param {number} numbers how many of the last columns hold numbers */
 function itemTable(heads, rows, numbers = 1) {
   return el(
     "div",
@@ -236,7 +236,16 @@ function liftTable(d, lifts, onMap) {
       "tr",
       {},
       itemState(l.status),
-      el("td", {}, el("span", { class: "lift" }, liftIcon(l.type), LIFT_TYPE[l.type] ?? label(l.type))),
+      el(
+        "td",
+        {},
+        el(
+          "span",
+          { class: "lift", title: LIFT_TYPE[l.type] ?? label(l.type) },
+          liftIcon(l.type),
+          el("span", { class: "type-name" }, LIFT_TYPE[l.type] ?? label(l.type)),
+        ),
+      ),
       itemName(d, l),
       ...(shown
         ? [
@@ -248,7 +257,24 @@ function liftTable(d, lifts, onMap) {
       itemLength(l),
     );
   });
-  const heads = [t("Status"), t("Type"), t("Name"), ...(shown ? [t("Vertical")] : []), t("Length")];
+  // On phones the type is its icon alone (its name for screen readers and on hover), so the numbers fit.
+  const heads = [
+    t("Status"),
+    el("span", { class: "type-name" }, t("Type")),
+    t("Name"),
+    // On phones shortened, so the numbers fit (the whole word for screen readers).
+    ...(shown
+      ? [
+          el(
+            "span",
+            {},
+            el("span", { class: "head-long" }, t("Vertical")),
+            el("span", { class: "head-short", "aria-hidden": "true" }, t("Vert.|short")),
+          ),
+        ]
+      : []),
+    t("Length"),
+  ];
   const fromMap = [...rises.values()].some((r) => r?.map);
   return withMapNote(lifts, itemTable(heads, rows, shown ? 2 : 1), fromMap);
 }
