@@ -238,7 +238,8 @@ function dayList(days, most) {
 /** @param {ReturnType<typeof dayFacts>[]} week */
 function weekSummary(week) {
   const when = (/** @type {ReturnType<typeof dayFacts>} */ f) =>
-    f.today ? t("today") : `${f.weekday.toLowerCase()} ${f.date}`;
+    // Mid-sentence, as the language writes it: "Mon" in English and German, "pon." in Polish.
+    f.today ? t("today") : `${forecastDate(f.d.date, { weekday: "short" })} ${f.date}`;
   const snowiest = week.reduce((a, b) => (b.snow > a.snow ? b : a), week[0]);
   const windy = week.filter((f) => f.windy);
   return el(
