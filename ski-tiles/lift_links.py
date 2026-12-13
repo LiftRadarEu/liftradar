@@ -59,6 +59,7 @@ COLOURS = {
     "rossa", "blu", "nera", "verde", "rouge", "bleue", "noire", "verte",
 }  # fmt: skip
 ROMAN = re.compile(r"\b(i{1,3}|iv|v|vi{0,3}|[1-9])\b$")
+SECTION = re.compile(r"^t[1-9]$")  # a French tronçon (section) at a lift's name's end: "Jandri T1", "T2"
 CODE = re.compile(r"^\s*([A-Za-z]{0,2}\d{1,3}[a-z]?|[IVX]{1,4}|[A-Z])[.)]?(\s+(?=\S)|$)")
 NUMBER = re.compile(r"\b(?:nr\.?|no\.?|piste|pista|skiroute)\s*(\d{1,3}[a-z]?)\b", re.IGNORECASE)
 TYPE_CODE = re.compile(r"^\d+[A-Z]{2,}\b")  # 10EUB, 6SK: a lift type, not a number
@@ -115,6 +116,8 @@ def core(name: str | None) -> tuple[str, str | None]:
     s = GENERIC.sub(" ", re.sub(r"[^a-z0-9 ]", " ", s))
     s = re.sub(r"(bahn|lift|sesselbahn|express|abfahrt)\b", " ", s)  # compounds: "kuhalmlift"
     words = s.split()
+    if len(words) > 1 and SECTION.match(words[-1]):  # "TBD JANDRI T2": the French tronçon 2
+        words[-1] = words[-1][1:]
     numeral = words[-1] if words and ROMAN.match(words[-1]) else None
     return " ".join(w for w in words if w != numeral and len(w) > 1), numeral
 
@@ -175,6 +178,10 @@ def one_name_similarity(a: str | None, b: str | None) -> float:
         return 0.0
     sa, sb = ca.replace(" ", ""), cb.replace(" ", "")
     r = SequenceMatcher(None, sa, sb).ratio()
+    if na and nb and not (ca.endswith(cb) or cb.endswith(ca)):
+        # Both a lift's sections: the numeral goes with the words before it, so one name only part of the other doesn't
+        # make them the same lift (Zermatt's "Matterhorn Glacier Ride II" isn't OSM's "Matterhorn Express 2", 13.12.2026).
+        return r
     short, long_ = sorted((sa, sb), key=len)
     ta, tb = set(ca.split()), set(cb.split())
     small, big = sorted((ta, tb), key=len)
