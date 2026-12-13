@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "morgins",
   "country": "ch",
-  "fetched_at": "2026-12-12T13:41:31.337253+01:00",
-  "updated_at": "2026-12-12T09:21:00+01:00",
+  "fetched_at": "2026-12-13T09:40:54.778798+01:00",
+  "updated_at": "2026-12-13T08:51:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -509,7 +509,7 @@
       "name": "45 • Foilleuse",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": 3500,
       "map_length_m": null,
       "map_bottom_m": null,

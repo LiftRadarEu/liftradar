@@ -15,53 +15,34 @@
   "website": "https://www.saintfrancoislongchamp.com",
   "linked_area": "grand-domaine",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.965408+01:00",
+  "fetched_at": "2026-12-13T09:40:54.784264+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
-    "valley_cm": 30,
-    "fresh_cm": 15,
-    "last_snowfall": "2026-12-12",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
-    "stations": [
-      {
-        "name": "Station",
-        "elevation_m": 1650,
-        "depth_cm": 30,
-        "fresh_cm": 10,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "Altitude",
-        "elevation_m": 2550,
-        "depth_cm": 60,
-        "fresh_cm": 15,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      }
-    ]
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 5,
     "total": 15
   },
   "slopes": {
-    "open": 16,
+    "open": 18,
     "total": 37,
     "open_km": null,
     "total_km": 70
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
-      "open": 3,
+      "open": 4,
       "total": 7
     },
     "drag_lift": {
@@ -71,7 +52,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 15,
+      "open": 17,
       "total": 25,
       "open_km": null,
       "total_km": null

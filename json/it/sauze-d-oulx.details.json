@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "sauze-d-oulx",
   "country": "it",
-  "fetched_at": "2026-12-12T13:41:31.338717+01:00",
+  "fetched_at": "2026-12-13T09:40:54.780197+01:00",
   "updated_at": null,
   "source": "https://montgenevre.com/",
   "lifts": [
@@ -307,9 +307,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": 740,
-      "map_bottom_m": 2555,
-      "map_top_m": 2688
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-boulevard",
@@ -499,9 +499,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 770,
+      "map_bottom_m": 1848,
+      "map_top_m": 2011
     },
     {
       "id": "slope-42-stadio",
@@ -631,9 +631,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 510,
+      "map_bottom_m": 2438,
+      "map_top_m": 2618
     },
     {
       "id": "slope-29-alta",
@@ -1039,9 +1039,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 770,
-      "map_bottom_m": 1848,
-      "map_top_m": 2011
+      "map_length_m": 1100,
+      "map_bottom_m": 1956,
+      "map_top_m": 2176
     },
     {
       "id": "slope-11-media",
@@ -1159,9 +1159,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 510,
-      "map_bottom_m": 2438,
-      "map_top_m": 2618
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-25-nera-alta",

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pila",
   "country": "it",
-  "fetched_at": "2026-12-13T08:21:27.960864+01:00",
-  "updated_at": "2026-12-12T09:00:00+01:00",
+  "fetched_at": "2026-12-13T09:40:54.779675+01:00",
+  "updated_at": "2026-12-13T08:00:00+01:00",
   "source": "https://pila.it/",
   "lifts": [
     {
@@ -419,7 +419,7 @@
       "name": "Du Lac (Luciano Poli)",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1160,
       "map_bottom_m": 2097,

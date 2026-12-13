@@ -14,19 +14,19 @@
   },
   "website": "https://hemavan.nu/",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.974380+01:00",
+  "fetched_at": "2026-12-13T09:40:54.793017+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
     "valley_cm": null,
-    "fresh_cm": null,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 1,
     "total": 10
   },
   "slopes": {
@@ -41,7 +41,7 @@
       "total": 1
     },
     "other": {
-      "open": 2,
+      "open": 1,
       "total": 9
     }
   },

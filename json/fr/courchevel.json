@@ -16,38 +16,19 @@
   "website": "https://www.courchevel.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.965151+01:00",
+  "fetched_at": "2026-12-13T09:40:54.784026+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 121,
-    "valley_cm": 54,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-11",
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": [
-      {
-        "name": "COURCHEVEL CROISETTE",
-        "elevation_m": 1850,
-        "depth_cm": 54,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "SAULIRE",
-        "elevation_m": 2700,
-        "depth_cm": 121,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      }
-    ]
+    "stations": []
   },
   "lifts": {
-    "open": 41,
+    "open": 40,
     "total": 57
   },
   "slopes": {
@@ -70,7 +51,7 @@
       "total": 16
     },
     "drag_lift": {
-      "open": 14,
+      "open": 13,
       "total": 20
     },
     "gondola": {

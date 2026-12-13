@@ -15,21 +15,21 @@
   },
   "website": "https://www.flimslaax.com",
   "status": "open",
-  "fetched_at": "2026-12-12T12:33:19.715166+01:00",
+  "fetched_at": "2026-12-13T09:40:54.778600+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 140,
-    "valley_cm": 15,
-    "fresh_cm": 40,
+    "valley_cm": 17,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-12",
     "condition": "mainly: powder / partially: hard",
-    "condition_type": null,
+    "condition_type": "powder",
     "stations": [
       {
         "name": "Laax Murschetg",
         "elevation_m": 1050,
-        "depth_cm": 15,
-        "fresh_cm": 5,
+        "depth_cm": 17,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,8 +37,8 @@
       {
         "name": "La Fuorcla",
         "elevation_m": 2325,
-        "depth_cm": 100,
-        "fresh_cm": 39,
+        "depth_cm": 86,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -47,7 +47,7 @@
         "name": "Vorab Gletscher",
         "elevation_m": 2730,
         "depth_cm": 140,
-        "fresh_cm": 40,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -55,11 +55,11 @@
     ]
   },
   "lifts": {
-    "open": 15,
+    "open": 14,
     "total": 32
   },
   "slopes": {
-    "open": 21,
+    "open": 24,
     "total": 144,
     "open_km": null,
     "total_km": 216
@@ -78,7 +78,7 @@
       "total": 9
     },
     "funicular": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "gondola": {
@@ -88,7 +88,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 19,
       "total": 81,
       "open_km": null,
       "total_km": null
@@ -106,13 +106,13 @@
       "total_km": 17
     },
     "ski_route": {
-      "open": 0,
+      "open": 1,
       "total": 12,
-      "open_km": 0.0,
+      "open_km": 2.2,
       "total_km": 34
     }
   },
-  "lifts_updated_at": "2026-12-12T11:32:00+01:00",
+  "lifts_updated_at": "2026-12-13T09:03:00+01:00",
   "details": "json/ch/laax.details.json",
   "season": {
     "opens": {
@@ -129,11 +129,11 @@
   "avalanche": {
     "region_id": "CH-5124",
     "region": "Flims",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -143,9 +143,9 @@
       "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

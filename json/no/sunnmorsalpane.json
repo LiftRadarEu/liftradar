@@ -14,52 +14,53 @@
     "lon": 6.766
   },
   "website": "https://www.sunnmorsalpane.no",
-  "status": "closed",
-  "fetched_at": "2026-12-12T12:33:19.730689+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-13T09:40:54.791586+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 20,
+    "valley_cm": 60,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 5
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 14,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 6
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 2,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null
     },
     "intermediate": {
       "open": 0,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-11-24T15:19:39+01:00",
+  "lifts_updated_at": "2026-12-13T09:03:21+01:00",
+  "details": "json/no/sunnmorsalpane.details.json",
   "season": {
     "opens": {
-      "date": "2026-12-19",
+      "date": "2026-12-12",
       "source": null,
       "checked": null
     },
@@ -83,11 +84,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-11T15:26:04+01:00",
-    "valid_from": "2026-12-12T00:00:00+01:00",
-    "valid_until": "2026-12-12T23:59:59+01:00"
+    "published_at": "2026-12-12T15:28:17+01:00",
+    "valid_from": "2026-12-13T00:00:00+01:00",
+    "valid_until": "2026-12-13T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

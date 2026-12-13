@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hintertux",
   "country": "at",
-  "fetched_at": "2026-12-13T08:21:27.954554+01:00",
-  "updated_at": "2026-12-12T17:08:28+01:00",
+  "fetched_at": "2026-12-13T09:40:54.772648+01:00",
+  "updated_at": "2026-12-13T09:38:41+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "Olperer 1",
       "type": "drag_lift",
-      "status": "open",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 1130,
       "capacity_per_hour": 1440,
@@ -281,7 +281,7 @@
       "ref": null,
       "name": "Olperer 2",
       "type": "drag_lift",
-      "status": "open",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 1120,
       "capacity_per_hour": null,

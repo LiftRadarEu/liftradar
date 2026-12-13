@@ -14,35 +14,16 @@
   "website": "https://www.flaine.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.965720+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-13T09:40:54.784596+01:00",
+  "status_from": "2026-12-13T08:21:27.965720+01:00",
   "snow": {
-    "mountain_cm": 200,
-    "valley_cm": 50,
-    "fresh_cm": 5,
-    "last_snowfall": "2026-12-12",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
-    "stations": [
-      {
-        "name": "FORUM",
-        "elevation_m": 1600,
-        "depth_cm": 50,
-        "fresh_cm": 3,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "GRANDES PLATIERES",
-        "elevation_m": 2500,
-        "depth_cm": 200,
-        "fresh_cm": 5,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      }
-    ]
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 13,
@@ -93,7 +74,6 @@
     }
   },
   "lifts_updated_at": null,
-  "details": "json/fr/flaine.details.json",
   "season": {
     "opens": {
       "date": "2026-12-05",
@@ -129,10 +109,6 @@
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

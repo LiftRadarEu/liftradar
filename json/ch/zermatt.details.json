@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zermatt",
   "country": "ch",
-  "fetched_at": "2026-12-12T13:41:31.337656+01:00",
-  "updated_at": "2026-12-12T13:40:00+01:00",
+  "fetched_at": "2026-12-13T09:40:54.779181+01:00",
+  "updated_at": "2026-12-13T09:40:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -97,21 +97,6 @@
       "stations": null
     },
     {
-      "id": "lift-u1-furgg-sandiger-boden",
-      "ref": null,
-      "name": "U1 • Furgg - Sandiger Boden",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1310,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2427,
-      "map_top_m": 2785,
-      "stations": null
-    },
-    {
       "id": "lift-3s-matterhorn-glacier-ride-ii",
       "ref": null,
       "name": "3S • Matterhorn Glacier Ride II",
@@ -184,6 +169,21 @@
       "top_m": null,
       "map_bottom_m": 2927,
       "map_top_m": 3815,
+      "stations": null
+    },
+    {
+      "id": "lift-u1-furgg-sandiger-boden",
+      "ref": null,
+      "name": "U1 • Furgg - Sandiger Boden",
+      "type": "chairlift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1310,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2427,
+      "map_top_m": 2785,
       "stations": null
     },
     {
@@ -710,7 +710,7 @@
       "name": "80.1 • Testa Grigia",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -1036,9 +1036,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 900,
-      "map_length_m": 2410,
-      "map_bottom_m": 2034,
-      "map_top_m": 2263
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-6-easy-run-2",
@@ -1048,9 +1048,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 2600,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2410,
+      "map_bottom_m": 2034,
+      "map_top_m": 2263
     },
     {
       "id": "slope-6a-adlerpiste",
@@ -1600,9 +1600,9 @@
       "colour": "yellow",
       "status": "closed",
       "length_m": 3700,
-      "map_length_m": 2230,
+      "map_length_m": 4130,
       "map_bottom_m": 1631,
-      "map_top_m": 1838
+      "map_top_m": 1852
     }
   ],
   "bottom": {

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "muttereralm",
   "country": "at",
-  "fetched_at": "2026-12-13T08:22:54.289372+01:00",
+  "fetched_at": "2026-12-13T09:42:12.467760+01:00",
   "updated_at": null,
   "source": "https://www.muttereralm.at/",
   "lifts": [
@@ -101,7 +101,7 @@
       "name": "Familienabfahrt (Tal)",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1410,
       "map_length_m": null,
       "map_bottom_m": null,

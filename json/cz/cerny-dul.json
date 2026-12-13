@@ -14,7 +14,7 @@
   "website": "https://www.skiresort.cz",
   "ski_region": "skiresort-cerna-hora-pec",
   "status": "closed",
-  "fetched_at": "2026-12-12T12:33:19.720030+01:00",
+  "fetched_at": "2026-12-13T09:40:54.782593+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -72,36 +72,12 @@
   "lifts_updated_at": null,
   "details": "json/cz/cerny-dul.details.json",
   "season": null,
-  "avalanche": {
-    "region_id": "CZ-04",
-    "region": "Krkonoše",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "new_snow",
-      "wind_slab"
-    ],
-    "published_at": "2026-12-12T07:28:00+01:00",
-    "valid_from": "2026-12-12T07:28:00+01:00",
-    "valid_until": "2026-12-13T07:28:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],

@@ -13,8 +13,8 @@
   },
   "website": "https://www.gerardmer-ski.com",
   "status": "closed",
-  "fetched_at": "2026-12-13T08:21:27.966462+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-13T09:40:54.785306+01:00",
+  "status_from": "2026-12-13T08:21:27.966462+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -48,12 +48,7 @@
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      }
-    ],
+    "conditions": [],
     "resort_info": [
       {
         "url": "https://www.gerardmer-ski.com/",

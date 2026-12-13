@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bormio",
   "country": "it",
-  "fetched_at": "2026-12-13T08:21:27.961361+01:00",
-  "updated_at": "2026-12-13T08:14:00+01:00",
+  "fetched_at": "2026-12-13T09:40:54.780129+01:00",
+  "updated_at": "2026-12-13T09:39:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -608,7 +608,7 @@
       "name": "Q Ermellini 1",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 710,
       "map_bottom_m": 2035,

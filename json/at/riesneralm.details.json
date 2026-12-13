@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "riesneralm",
   "country": "at",
-  "fetched_at": "2026-12-13T08:21:27.958613+01:00",
-  "updated_at": "2026-12-12T17:02:42+01:00",
+  "fetched_at": "2026-12-13T09:40:54.777517+01:00",
+  "updated_at": "2026-12-13T08:44:32+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "Panorama-6er",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 2000,
       "capacity_per_hour": null,

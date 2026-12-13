@@ -15,11 +15,11 @@
   "website": "https://www.matterhornparadise.ch",
   "linked_area": "matterhorn-ski-paradise",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337656+01:00",
+  "fetched_at": "2026-12-13T09:40:54.779181+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 70,
-    "valley_cm": 14,
+    "mountain_cm": 65,
+    "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -28,16 +28,7 @@
       {
         "name": "Triftchumme (SLF)",
         "elevation_m": 2752,
-        "depth_cm": 70,
-        "fresh_cm": 0,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Zermatt (SLF)",
-        "elevation_m": 1600,
-        "depth_cm": 14,
+        "depth_cm": 65,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -46,11 +37,11 @@
     ]
   },
   "lifts": {
-    "open": 23,
+    "open": 22,
     "total": 36
   },
   "slopes": {
-    "open": 31,
+    "open": 32,
     "total": 88,
     "open_km": null,
     "total_km": 200
@@ -61,7 +52,7 @@
       "total": 6
     },
     "chairlift": {
-      "open": 8,
+      "open": 7,
       "total": 10
     },
     "drag_lift": {
@@ -89,7 +80,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 25,
+      "open": 26,
       "total": 51,
       "open_km": null,
       "total_km": null
@@ -107,7 +98,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-13T09:40:00+01:00",
   "details": "json/ch/zermatt.details.json",
   "season": null,
   "avalanche": {
@@ -127,9 +118,9 @@
       "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

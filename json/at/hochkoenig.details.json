@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochkoenig",
   "country": "at",
-  "fetched_at": "2026-12-13T08:21:31.153410+01:00",
+  "fetched_at": "2026-12-13T09:40:58.202684+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -1137,18 +1137,6 @@
       "map_top_m": null
     },
     {
-      "id": "slope-3-fellersbachabfahrt-muhlbach-schneeberg",
-      "ref": null,
-      "name": "3 Fellersbachabfahrt (Mühlbach, Schneeberg)",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1410,
-      "map_bottom_m": 1423,
-      "map_top_m": 1816
-    },
-    {
       "id": "slope-4-kings-corner-muhlbach",
       "ref": null,
       "name": "4 Kings Corner (Mühlbach)",
@@ -1255,6 +1243,18 @@
       "map_length_m": 1090,
       "map_bottom_m": 1334,
       "map_top_m": 1689
+    },
+    {
+      "id": "slope-3-fellersbachabfahrt-muhlbach-schneeberg",
+      "ref": null,
+      "name": "3 Fellersbachabfahrt (Mühlbach, Schneeberg)",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1410,
+      "map_bottom_m": 1423,
+      "map_top_m": 1816
     },
     {
       "id": "slope-ubungswiese-arturhaus-mitterberg-hochkeil-muhlbach",

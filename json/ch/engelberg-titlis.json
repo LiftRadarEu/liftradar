@@ -15,12 +15,12 @@
   },
   "website": "https://www.titlis.ch",
   "status": "open",
-  "fetched_at": "2026-12-12T12:33:19.716057+01:00",
+  "fetched_at": "2026-12-13T09:40:54.779249+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 97,
+    "mountain_cm": 93,
     "valley_cm": 10,
-    "fresh_cm": 30,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,8 +28,8 @@
       {
         "name": "Titlisboden (SLF)",
         "elevation_m": 2149,
-        "depth_cm": 97,
-        "fresh_cm": 30,
+        "depth_cm": 93,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,7 +38,7 @@
         "name": "Engelberg (SLF)",
         "elevation_m": 1023,
         "depth_cm": 10,
-        "fresh_cm": 3,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,18 +46,18 @@
     ]
   },
   "lifts": {
-    "open": 9,
+    "open": 6,
     "total": 20
   },
   "slopes": {
-    "open": 12,
+    "open": 5,
     "total": 26,
     "open_km": null,
     "total_km": 82
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 2,
       "total": 5
     },
     "carpet": {
@@ -65,7 +65,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 5,
+      "open": 2,
       "total": 6
     },
     "drag_lift": {
@@ -77,7 +77,7 @@
       "total": 1
     },
     "gondola": {
-      "open": 2,
+      "open": 1,
       "total": 2
     }
   },
@@ -89,15 +89,15 @@
       "total_km": 14
     },
     "intermediate": {
-      "open": 11,
+      "open": 5,
       "total": 14,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 5,
-      "open_km": 2.0,
+      "open_km": 0.0,
       "total_km": 10
     },
     "other": {
@@ -113,11 +113,11 @@
   "avalanche": {
     "region_id": "CH-2122",
     "region": "Engelberg",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -127,9 +127,9 @@
       "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

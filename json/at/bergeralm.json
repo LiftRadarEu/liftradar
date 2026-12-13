@@ -14,7 +14,7 @@
   },
   "website": "https://www.bergeralm.net",
   "status": "closed",
-  "fetched_at": "2026-12-12T12:35:30.463656+01:00",
+  "fetched_at": "2026-12-13T09:41:39.802151+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -37,7 +37,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-11T17:03:00+01:00",
+  "lifts_updated_at": "2026-12-12T17:02:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-22",
@@ -59,12 +59,11 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

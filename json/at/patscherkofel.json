@@ -14,7 +14,7 @@
   },
   "website": "https://www.patscherkofelbahn.at",
   "status": "closed",
-  "fetched_at": "2026-12-12T12:36:34.663321+01:00",
+  "fetched_at": "2026-12-13T09:42:24.554208+01:00",
   "status_from": "2026-12-11T13:43:17.328534+01:00",
   "snow": {
     "mountain_cm": null,
@@ -66,12 +66,11 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

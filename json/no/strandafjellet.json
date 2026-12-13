@@ -14,15 +14,15 @@
   },
   "website": "https://www.strandafjellet.no",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.972737+01:00",
+  "fetched_at": "2026-12-13T09:40:54.791408+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 94,
     "valley_cm": 94,
-    "fresh_cm": 20,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Nysnø og nypreparert",
-    "condition_type": "fresh",
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -65,7 +65,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-11T14:51:03+01:00",
+  "lifts_updated_at": "2026-12-13T08:58:03+01:00",
   "details": "json/no/strandafjellet.details.json",
   "season": {
     "opens": {

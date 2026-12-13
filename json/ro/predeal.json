@@ -14,7 +14,7 @@
   },
   "website": "https://www.teleferic.ro",
   "status": "no_report",
-  "fetched_at": "2026-12-12T12:33:19.735511+01:00",
+  "fetched_at": "2026-12-13T09:40:54.795581+01:00",
   "status_from": "2026-12-09T08:21:17.840068+01:00",
   "snow": {
     "mountain_cm": null,
@@ -34,7 +34,12 @@
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.teleferic.ro/",
+        "attribution_required": null
+      }
+    ],
     "resort_info": []
   },
   "errors": []

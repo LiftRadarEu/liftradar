@@ -17,7 +17,7 @@
   "website": "https://www.hintertuxergletscher.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.954554+01:00",
+  "fetched_at": "2026-12-13T09:40:54.772648+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 75,
@@ -32,7 +32,7 @@
         "elevation_m": 3250,
         "depth_cm": 75,
         "fresh_cm": null,
-        "temperature_c": -11.0,
+        "temperature_c": -9.6,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
@@ -41,7 +41,7 @@
         "elevation_m": 2660,
         "depth_cm": 60,
         "fresh_cm": null,
-        "temperature_c": -7.4,
+        "temperature_c": -4.9,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
@@ -50,14 +50,14 @@
         "elevation_m": 2100,
         "depth_cm": 40,
         "fresh_cm": null,
-        "temperature_c": -2.3,
+        "temperature_c": 0.2,
         "condition": "grippy",
         "condition_type": "packed"
       }
     ]
   },
   "lifts": {
-    "open": 16,
+    "open": 14,
     "total": 22
   },
   "slopes": {
@@ -72,7 +72,7 @@
       "total": 6
     },
     "drag_lift": {
-      "open": 8,
+      "open": 6,
       "total": 9
     },
     "gondola": {
@@ -116,7 +116,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T17:08:28+01:00",
+  "lifts_updated_at": "2026-12-13T09:38:41+01:00",
   "details": "json/at/hintertux.details.json",
   "season": null,
   "avalanche": {

@@ -16,7 +16,7 @@
   },
   "website": "https://www.hoch-ybrig.ch",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.959625+01:00",
+  "fetched_at": "2026-12-13T09:40:54.778494+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -51,7 +51,7 @@
     "total": 13
   },
   "slopes": {
-    "open": 10,
+    "open": 11,
     "total": 22,
     "open_km": null,
     "total_km": 50
@@ -76,9 +76,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 7,
       "total": 10,
-      "open_km": 8.2,
+      "open_km": 9.7,
       "total_km": 19
     },
     "intermediate": {
@@ -106,7 +106,7 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-13T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-13T09:30:00+01:00",
   "details": "json/ch/hoch-ybrig.details.json",
   "season": {
     "opens": {

@@ -13,15 +13,15 @@
   },
   "website": "https://www.cauterets.com",
   "status": "closed",
-  "fetched_at": "2026-12-12T12:33:19.723556+01:00",
+  "fetched_at": "2026-12-13T09:40:54.785536+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 2,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-26",
-    "condition": "hard",
-    "condition_type": null,
+    "last_snowfall": "2026-12-11",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "Pont d'Espagne",
@@ -29,8 +29,8 @@
         "depth_cm": 2,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "hard",
-        "condition_type": null
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       }
     ]
   },
@@ -83,20 +83,20 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2300,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2300,
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

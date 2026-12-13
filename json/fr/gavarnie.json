@@ -15,8 +15,8 @@
   },
   "website": "https://www.ski-gavarnie.com",
   "status": "closed",
-  "fetched_at": "2026-12-12T12:33:19.723076+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-13T09:40:54.785134+01:00",
+  "status_from": "2026-12-12T12:33:19.723076+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -24,26 +24,7 @@
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": [
-      {
-        "name": "Col des Tentes",
-        "elevation_m": 2200,
-        "depth_cm": 0,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Pied de piste",
-        "elevation_m": 1850,
-        "depth_cm": 0,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      }
-    ]
+    "stations": []
   },
   "lifts": {
     "open": 0,
@@ -86,7 +67,6 @@
     }
   },
   "lifts_updated_at": null,
-  "details": "json/fr/gavarnie.details.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-66",
@@ -97,28 +77,24 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2300,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2300,
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

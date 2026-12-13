@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "les-paccots",
   "country": "ch",
-  "fetched_at": "2026-12-12T13:41:31.337164+01:00",
-  "updated_at": "2026-12-12T04:01:00+01:00",
+  "fetched_at": "2026-12-13T09:40:54.778707+01:00",
+  "updated_at": "2026-12-13T04:06:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1250,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1132,
+      "map_top_m": 1487,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 760,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1189,
+      "map_top_m": 1346,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 720,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1196,
+      "map_top_m": 1385,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 210,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1198,
+      "map_top_m": 1234,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1000,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1194,
+      "map_top_m": 1380,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 370,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1192,
+      "map_top_m": 1244,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 360,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1374,
+      "map_top_m": 1392,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1000,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1064,
+      "map_top_m": 1373,
       "stations": null
     },
     {
@@ -148,12 +148,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1040,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1066,
+      "map_top_m": 1393,
       "stations": null
     }
   ],
@@ -166,9 +166,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 1100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1250,
+      "map_bottom_m": 1063,
+      "map_top_m": 1250
     },
     {
       "id": "slope-pralet",
@@ -178,9 +178,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 2500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1980,
+      "map_bottom_m": 1132,
+      "map_top_m": 1487
     },
     {
       "id": "slope-borbuintze",
@@ -190,9 +190,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2220,
+      "map_bottom_m": 1189,
+      "map_top_m": 1385
     },
     {
       "id": "slope-cierne",
@@ -202,9 +202,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 2400,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1440,
+      "map_bottom_m": 1066,
+      "map_top_m": 1391
     },
     {
       "id": "slope-cagne",
@@ -226,9 +226,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 1400,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 260,
+      "map_bottom_m": 1198,
+      "map_top_m": 1234
     },
     {
       "id": "slope-les-verolly",
@@ -238,9 +238,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 2200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2070,
+      "map_bottom_m": 1192,
+      "map_top_m": 1392
     },
     {
       "id": "slope-verolly-junior",

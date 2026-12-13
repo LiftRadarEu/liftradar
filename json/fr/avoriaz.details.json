@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "avoriaz",
   "country": "fr",
-  "fetched_at": "2026-12-12T13:41:31.343549+01:00",
-  "updated_at": "2026-12-12T13:42:39+01:00",
+  "fetched_at": "2026-12-13T09:40:54.785549+01:00",
+  "updated_at": "2026-12-13T09:41:33+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -547,8 +547,8 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 120,
-      "map_bottom_m": 2136,
+      "map_length_m": 770,
+      "map_bottom_m": 1866,
       "map_top_m": 2185
     },
     {
@@ -559,9 +559,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 170,
-      "map_bottom_m": 1575,
-      "map_top_m": 1608
+      "map_length_m": 1240,
+      "map_bottom_m": 1569,
+      "map_top_m": 1936
     },
     {
       "id": "R_58680",
@@ -631,9 +631,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": 570,
+      "map_length_m": 870,
       "map_bottom_m": 2054,
-      "map_top_m": 2159
+      "map_top_m": 2201
     },
     {
       "id": "R_58720",
@@ -641,7 +641,7 @@
       "name": "PROCLOU 1 GLISSE",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 1990,
       "map_bottom_m": 1645,
@@ -679,7 +679,7 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": 3660,
+      "map_length_m": 4180,
       "map_bottom_m": 1690,
       "map_top_m": 2246
     },
@@ -809,7 +809,7 @@
       "name": "LE Q'MONT",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 430,
       "map_bottom_m": 1672,

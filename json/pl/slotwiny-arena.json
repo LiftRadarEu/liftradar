@@ -16,7 +16,7 @@
   "website": "https://slotwinyarena.pl",
   "ski_region": "grupa-pingwina",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.964554+01:00",
+  "fetched_at": "2026-12-13T09:40:54.783445+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,18 +28,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 3,
     "total": 4
   },
   "slopes": {
-    "open": 7,
+    "open": 8,
     "total": 11,
-    "open_km": 5.5,
+    "open_km": 5.6,
     "total_km": 7
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "chairlift": {
@@ -49,9 +49,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 6,
       "total": 9,
-      "open_km": 3.8,
+      "open_km": 3.9,
       "total_km": 5
     },
     "intermediate": {

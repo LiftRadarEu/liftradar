@@ -15,35 +15,16 @@
   },
   "website": "https://labresse.labellemontagne.com",
   "status": "closed",
-  "fetched_at": "2026-12-13T08:21:27.966449+01:00",
+  "fetched_at": "2026-12-13T09:40:54.785292+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-03-15",
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": [
-      {
-        "name": "Station",
-        "elevation_m": 900,
-        "depth_cm": 15,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Sommet",
-        "elevation_m": 1350,
-        "depth_cm": 15,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      }
-    ]
+    "stations": []
   },
   "lifts": {
     "open": 0,

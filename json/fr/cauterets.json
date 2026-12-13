@@ -13,7 +13,7 @@
   },
   "website": "https://www.cauterets.com",
   "status": "closed",
-  "fetched_at": "2026-12-12T12:33:19.723539+01:00",
+  "fetched_at": "2026-12-13T09:40:54.785522+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 25,
@@ -21,7 +21,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
     "condition": "hard",
-    "condition_type": null,
+    "condition_type": "hard",
     "stations": [
       {
         "name": "Cauterets Lys",
@@ -30,7 +30,7 @@
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "hard",
-        "condition_type": null
+        "condition_type": "hard"
       }
     ]
   },
@@ -93,20 +93,20 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2300,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2300,
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

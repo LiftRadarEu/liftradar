@@ -14,7 +14,7 @@
   },
   "website": "https://www.haute-garonne-montagne.com/luchon-superbagneres/",
   "status": "no_report",
-  "fetched_at": "2026-12-12T12:33:19.724112+01:00",
+  "fetched_at": "2026-12-13T09:40:54.785991+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -48,20 +48,20 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2300,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2300,
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

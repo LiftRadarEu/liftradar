@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obertauern",
   "country": "at",
-  "fetched_at": "2026-12-13T08:21:31.154013+01:00",
-  "updated_at": "2026-12-13T00:45:27+01:00",
+  "fetched_at": "2026-12-13T09:40:58.203268+01:00",
+  "updated_at": "2026-12-13T09:40:34+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -296,7 +296,7 @@
       "ref": null,
       "name": "24 Schrotteralmlift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 320,
       "capacity_per_hour": 650,
@@ -716,7 +716,7 @@
       "name": "6b Monte Flu",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 880,
       "map_bottom_m": 1687,

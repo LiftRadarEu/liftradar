@@ -16,13 +16,13 @@
   "website": "https://www.hochkoenig.at",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:31.153410+01:00",
+  "fetched_at": "2026-12-13T09:40:58.202684+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 100,
-    "valley_cm": 70,
+    "mountain_cm": 110,
+    "valley_cm": 80,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-11",
+    "last_snowfall": "2026-12-12",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -32,7 +32,7 @@
     "total": 36
   },
   "slopes": {
-    "open": 37,
+    "open": 36,
     "total": 61,
     "open_km": null,
     "total_km": 120
@@ -63,7 +63,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 16,
+      "open": 15,
       "total": 23,
       "open_km": null,
       "total_km": null

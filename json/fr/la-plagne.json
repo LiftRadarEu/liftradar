@@ -17,7 +17,7 @@
   "website": "https://www.la-plagne.com",
   "linked_area": "paradiski",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.342197+01:00",
+  "fetched_at": "2026-12-13T09:40:54.784099+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 140,
@@ -25,7 +25,7 @@
     "fresh_cm": 1,
     "last_snowfall": "2026-12-12",
     "condition": "Soufflée",
-    "condition_type": null,
+    "condition_type": "windblown",
     "stations": [
       {
         "name": "Station",
@@ -34,7 +34,7 @@
         "fresh_cm": 1,
         "temperature_c": null,
         "condition": "Fraîche",
-        "condition_type": null
+        "condition_type": "fresh"
       },
       {
         "name": "Village",
@@ -43,7 +43,7 @@
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Humide",
-        "condition_type": null
+        "condition_type": "wet"
       },
       {
         "name": "LIVE 3000",
@@ -52,16 +52,16 @@
         "fresh_cm": 1,
         "temperature_c": null,
         "condition": "Soufflée",
-        "condition_type": null
+        "condition_type": "windblown"
       }
     ]
   },
   "lifts": {
-    "open": 64,
+    "open": 68,
     "total": 77
   },
   "slopes": {
-    "open": 93,
+    "open": 92,
     "total": 139,
     "open_km": null,
     "total_km": 225
@@ -76,11 +76,11 @@
       "total": 5
     },
     "chairlift": {
-      "open": 26,
+      "open": 28,
       "total": 29
     },
     "drag_lift": {
-      "open": 18,
+      "open": 20,
       "total": 27
     },
     "gondola": {
@@ -96,7 +96,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 16,
+      "open": 15,
       "total": 33,
       "open_km": null,
       "total_km": null
@@ -131,9 +131,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -15,7 +15,7 @@
   "website": "https://www.lovevda.it/",
   "ski_region": "valle-d-aosta",
   "status": "closed",
-  "fetched_at": "2026-12-12T12:33:19.716769+01:00",
+  "fetched_at": "2026-12-13T09:40:54.779784+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -80,8 +80,14 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
+        "upper_bound": 2300,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2300,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -90,9 +96,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-12T00:00:00+01:00",
-    "valid_until": "2026-12-13T00:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-13T00:00:00+01:00",
+    "valid_until": "2026-12-14T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

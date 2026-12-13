@@ -14,35 +14,16 @@
   },
   "website": "https://www.lansenvercors.com",
   "status": "closed",
-  "fetched_at": "2026-12-12T12:33:19.722708+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-13T09:40:54.784830+01:00",
+  "status_from": "2026-12-12T12:33:19.722708+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-03-14",
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": [
-      {
-        "name": "Station",
-        "elevation_m": 1400,
-        "depth_cm": 25,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": null
-      },
-      {
-        "name": "Sommet",
-        "elevation_m": 1827,
-        "depth_cm": 90,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": null
-      }
-    ]
+    "stations": []
   },
   "lifts": {
     "open": 0,
@@ -87,7 +68,6 @@
     }
   },
   "lifts_updated_at": null,
-  "details": "json/fr/lans-en-vercors.details.json",
   "season": {
     "opens": {
       "date": "2026-12-19",
@@ -103,24 +83,26 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T15:00:00+01:00",
-    "valid_from": "2026-12-11T15:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T15:00:00+01:00",
+    "valid_from": "2026-12-12T15:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

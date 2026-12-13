@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "valloire",
   "country": "fr",
-  "fetched_at": "2026-12-12T13:41:31.342438+01:00",
+  "fetched_at": "2026-12-13T09:40:54.784343+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "TK CHATEAU RIPAILLE",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 730,
       "capacity_per_hour": null,
@@ -577,9 +577,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 3200,
-      "map_length_m": 1290,
-      "map_bottom_m": 2136,
-      "map_top_m": 2325
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "5976",

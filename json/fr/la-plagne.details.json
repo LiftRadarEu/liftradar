@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-plagne",
   "country": "fr",
-  "fetched_at": "2026-12-12T13:41:31.342197+01:00",
+  "fetched_at": "2026-12-13T09:40:54.784099+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "CHAMPAGNY",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1930,
       "capacity_per_hour": null,
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "GLACIERS 1 - Retour Roche de Mio",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2090,
       "capacity_per_hour": null,
@@ -266,7 +266,7 @@
       "ref": null,
       "name": "CROZATS.",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1100,
       "capacity_per_hour": null,
@@ -281,7 +281,7 @@
       "ref": null,
       "name": "MONTCHAVIN.",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1620,
       "capacity_per_hour": null,
@@ -596,7 +596,7 @@
       "ref": null,
       "name": "STADE",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 240,
       "capacity_per_hour": null,
@@ -941,7 +941,7 @@
       "ref": null,
       "name": "AOLLETS",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1230,
       "capacity_per_hour": null,
@@ -1421,11 +1421,11 @@
       "name": "COMBE",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": 3662,
-      "map_length_m": 1520,
-      "map_bottom_m": 1779,
-      "map_top_m": 2075
+      "map_length_m": 3420,
+      "map_bottom_m": 2514,
+      "map_top_m": 3058
     },
     {
       "id": "3632",
@@ -1591,9 +1591,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 420,
-      "map_length_m": 1180,
+      "map_length_m": 30,
       "map_bottom_m": 1932,
-      "map_top_m": 2018
+      "map_top_m": 1933
     },
     {
       "id": "3682",
@@ -2107,9 +2107,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 2621,
-      "map_length_m": 6200,
-      "map_bottom_m": 1807,
-      "map_top_m": 2414
+      "map_length_m": 2520,
+      "map_bottom_m": 1933,
+      "map_top_m": 2343
     },
     {
       "id": "3594",

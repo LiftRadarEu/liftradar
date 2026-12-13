@@ -14,26 +14,16 @@
   },
   "website": "https://www.sancy.com",
   "status": "closed",
-  "fetched_at": "2026-12-11T13:41:27.336022+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-13T09:40:54.785419+01:00",
+  "status_from": "2026-12-11T13:41:27.336022+01:00",
   "snow": {
-    "mountain_cm": 5,
+    "mountain_cm": null,
     "valley_cm": null,
-    "fresh_cm": 5,
-    "last_snowfall": "2026-12-11",
-    "condition": "Fraîche",
+    "fresh_cm": null,
+    "last_snowfall": null,
+    "condition": null,
     "condition_type": null,
-    "stations": [
-      {
-        "name": "Sommet",
-        "elevation_m": 1700,
-        "depth_cm": 5,
-        "fresh_cm": 5,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": null
-      }
-    ]
+    "stations": []
   },
   "lifts": {
     "open": 0,
@@ -80,12 +70,7 @@
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      }
-    ],
+    "conditions": [],
     "resort_info": [
       {
         "url": "https://openskimap.org/",
