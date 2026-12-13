@@ -18,18 +18,19 @@
   },
   "website": "https://www.skijuwel.com",
   "status": "open",
-  "fetched_at": "2026-12-12T13:43:08.609334+01:00",
+  "fetched_at": "2026-12-13T08:21:58.816312+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 65,
-    "valley_cm": 40,
+    "mountain_cm": 75,
+    "valley_cm": 45,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-11",
+    "last_snowfall": "2026-12-12",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 20,
+    "open": 21,
     "total": 43
   },
   "slopes": {
@@ -48,7 +49,7 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 22
     },
     "gondola": {
@@ -88,29 +89,28 @@
   "avalanche": {
     "region_id": "AT-07-17-01",
     "region": "Kitzbühel Alps Wildschönau",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

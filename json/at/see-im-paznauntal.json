@@ -16,7 +16,7 @@
   "website": "https://www.see.at",
   "ski_region": "silvretta-skipass",
   "status": "open",
-  "fetched_at": "2026-12-12T13:43:12.057296+01:00",
+  "fetched_at": "2026-12-13T08:23:01.587601+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -24,6 +24,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-03-30",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -31,41 +32,40 @@
     "total": 10
   },
   "slopes": {
-    "open": 19,
+    "open": 20,
     "total": 26,
-    "open_km": 33.9,
+    "open_km": 34.8,
     "total_km": 43
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-12T12:52:00+01:00",
+  "lifts_updated_at": "2026-12-12T22:27:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-13",
     "region": "Samnaun Mountains",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

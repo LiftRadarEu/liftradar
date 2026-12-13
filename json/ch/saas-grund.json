@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Gibidum (SLF)",
@@ -29,7 +30,8 @@
         "depth_cm": 35,
         "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Saas Fee (SLF)",
@@ -37,7 +39,8 @@
         "depth_cm": 27,
         "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

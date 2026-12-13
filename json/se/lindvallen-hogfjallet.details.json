@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "lindvallen-hogfjallet",
   "country": "se",
-  "fetched_at": "2026-12-12T13:41:31.350280+01:00",
+  "fetched_at": "2026-12-13T08:21:27.974281+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "other",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1220,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 588,
-      "map_top_m": 834,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "other",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1220,
+      "map_length_m": 770,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 587,
-      "map_top_m": 834,
+      "map_bottom_m": 607,
+      "map_top_m": 789,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1220,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 588,
+      "map_top_m": 834,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1220,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 587,
+      "map_top_m": 834,
       "stations": null
     },
     {

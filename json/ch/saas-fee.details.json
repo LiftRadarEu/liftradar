@@ -2,13 +2,13 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "saas-fee",
   "country": "ch",
-  "fetched_at": "2026-12-12T13:41:31.337333+01:00",
-  "updated_at": "2026-12-12T13:36:44+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960028+01:00",
+  "updated_at": "2026-12-13T07:49:25+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
       "id": "L_49644",
-      "ref": null,
+      "ref": "6",
       "name": "Alpin Express I",
       "type": "gondola",
       "status": "open",
@@ -23,7 +23,7 @@
     },
     {
       "id": "L_49645",
-      "ref": null,
+      "ref": "17",
       "name": "Plattjen",
       "type": "gondola",
       "status": "closed",
@@ -38,7 +38,7 @@
     },
     {
       "id": "L_49646",
-      "ref": null,
+      "ref": "18",
       "name": "Metro Alpin",
       "type": "funicular",
       "status": "open",
@@ -53,7 +53,7 @@
     },
     {
       "id": "L_49647",
-      "ref": null,
+      "ref": "3",
       "name": "E Leeboden",
       "type": "drag_lift",
       "status": "closed",
@@ -68,7 +68,7 @@
     },
     {
       "id": "L_49648",
-      "ref": null,
+      "ref": "7",
       "name": "Alpin Express II",
       "type": "gondola",
       "status": "open",
@@ -83,7 +83,7 @@
     },
     {
       "id": "L_49649",
-      "ref": null,
+      "ref": "14",
       "name": "Längfluh",
       "type": "gondola",
       "status": "open",
@@ -98,7 +98,7 @@
     },
     {
       "id": "L_49650",
-      "ref": null,
+      "ref": "10",
       "name": "Mittaghorn",
       "type": "drag_lift",
       "status": "closed",
@@ -113,10 +113,10 @@
     },
     {
       "id": "L_49651",
-      "ref": null,
+      "ref": "11",
       "name": "Egginerjoch",
       "type": "drag_lift",
-      "status": "preparation",
+      "status": "open",
       "length_m": null,
       "map_length_m": 830,
       "capacity_per_hour": null,
@@ -128,7 +128,7 @@
     },
     {
       "id": "L_49652",
-      "ref": null,
+      "ref": "8",
       "name": "Felskinn",
       "type": "gondola",
       "status": "open",
@@ -143,7 +143,7 @@
     },
     {
       "id": "L_49653",
-      "ref": null,
+      "ref": "16",
       "name": "Panoramalift",
       "type": "drag_lift",
       "status": "open",
@@ -158,7 +158,7 @@
     },
     {
       "id": "L_49654",
-      "ref": null,
+      "ref": "21",
       "name": "Allalin 4/5",
       "type": "drag_lift",
       "status": "open",
@@ -173,7 +173,7 @@
     },
     {
       "id": "L_49655",
-      "ref": null,
+      "ref": "23",
       "name": "Hannig",
       "type": "gondola",
       "status": "closed",
@@ -188,7 +188,7 @@
     },
     {
       "id": "L_49656",
-      "ref": null,
+      "ref": "15",
       "name": "Längfluh Sessel",
       "type": "chairlift",
       "status": "open",
@@ -203,7 +203,7 @@
     },
     {
       "id": "L_49657",
-      "ref": null,
+      "ref": "9",
       "name": "Morenia",
       "type": "chairlift",
       "status": "open",
@@ -218,7 +218,7 @@
     },
     {
       "id": "L_49658",
-      "ref": null,
+      "ref": "12",
       "name": "Spielboden",
       "type": "gondola",
       "status": "open",
@@ -233,7 +233,7 @@
     },
     {
       "id": "L_49659",
-      "ref": null,
+      "ref": "13",
       "name": "Spielboden 2. Sektion",
       "type": "gondola",
       "status": "open",
@@ -248,10 +248,10 @@
     },
     {
       "id": "L_49660",
-      "ref": "5",
+      "ref": "19",
       "name": "Allalin 2",
       "type": "drag_lift",
-      "status": "preparation",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -263,7 +263,7 @@
     },
     {
       "id": "L_49661",
-      "ref": null,
+      "ref": "4",
       "name": "Stafelwald 1",
       "type": "drag_lift",
       "status": "closed",
@@ -278,10 +278,10 @@
     },
     {
       "id": "L_49662",
-      "ref": null,
+      "ref": "20",
       "name": "Allalin 3",
       "type": "drag_lift",
-      "status": "preparation",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -308,7 +308,7 @@
     },
     {
       "id": "L_49664",
-      "ref": null,
+      "ref": "5",
       "name": "Stafelwald 2",
       "type": "drag_lift",
       "status": "closed",
@@ -323,7 +323,7 @@
     },
     {
       "id": "L_49665",
-      "ref": null,
+      "ref": "2",
       "name": "Bifig/Kalbermatten 2",
       "type": "drag_lift",
       "status": "open",
@@ -338,7 +338,7 @@
     },
     {
       "id": "L_49721",
-      "ref": null,
+      "ref": "22",
       "name": "Allalin 5",
       "type": "drag_lift",
       "status": "open",
@@ -479,7 +479,7 @@
       "name": "09 Egginerjoch",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "preparation",
+      "status": "open",
       "length_m": 2000,
       "map_length_m": 150,
       "map_bottom_m": 2990,
@@ -623,7 +623,7 @@
       "name": "19 Allalin",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "preparation",
+      "status": "open",
       "length_m": 6000,
       "map_length_m": 2860,
       "map_bottom_m": 3143,

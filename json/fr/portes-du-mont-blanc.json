@@ -17,7 +17,7 @@
   "website": "https://www.lesportesdumontblanc.fr",
   "linked_area": "evasion-mont-blanc",
   "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.342623+01:00",
+  "fetched_at": "2026-12-12T12:33:19.722372+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -25,6 +25,7 @@
     "fresh_cm": 24,
     "last_snowfall": "2026-12-11",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Sommet du Torraz",
@@ -32,7 +33,8 @@
         "depth_cm": 110,
         "fresh_cm": 24,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Front de neige le Plan",
@@ -40,7 +42,8 @@
         "depth_cm": 15,
         "fresh_cm": 15,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

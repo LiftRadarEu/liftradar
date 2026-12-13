@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grandvalira",
   "country": "ad",
-  "fetched_at": "2026-12-12T13:41:31.352196+01:00",
-  "updated_at": "2026-12-12T10:53:00+01:00",
+  "fetched_at": "2026-12-13T08:21:27.976399+01:00",
+  "updated_at": "2026-12-13T08:14:00+01:00",
   "source": "https://www.grandvalira.com/",
   "lifts": [
     {
@@ -551,7 +551,7 @@
       "ref": null,
       "name": "TLC Espiolets",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -821,7 +821,7 @@
       "ref": null,
       "name": "TK Pessons II",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 180,
       "capacity_per_hour": null,
@@ -1927,9 +1927,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 760,
+      "map_bottom_m": 2254,
+      "map_top_m": 2332
     },
     {
       "id": "slope-cucut",

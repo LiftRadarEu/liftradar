@@ -14,7 +14,7 @@
   },
   "website": "https://graechen.ch",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.336881+01:00",
+  "fetched_at": "2026-12-13T08:21:27.959563+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 4,
@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-12-10",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Grächen",
@@ -29,7 +30,8 @@
         "depth_cm": 4,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Hannigalp",
@@ -37,7 +39,8 @@
         "depth_cm": 30,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Seetalhorn",
@@ -45,12 +48,13 @@
         "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 3,
     "total": 12
   },
   "slopes": {
@@ -69,7 +73,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 5
     },
     "gondola": {
@@ -97,7 +101,7 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-12T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-13T08:15:00+01:00",
   "details": "json/ch/graechen.details.json",
   "season": null,
   "avalanche": {
@@ -117,9 +121,9 @@
       "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

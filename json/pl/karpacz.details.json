@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "karpacz",
   "country": "pl",
-  "fetched_at": "2026-12-12T13:41:31.341525+01:00",
-  "updated_at": "2026-12-12T00:00:00+01:00",
+  "fetched_at": "2026-12-13T08:21:27.964507+01:00",
+  "updated_at": "2026-12-13T00:00:00+01:00",
   "source": "https://karpaczskiarena.pl/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": 2281,
-      "map_length_m": null,
+      "map_length_m": 2280,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 820,
+      "map_top_m": 1350,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 418,
-      "map_length_m": null,
+      "map_length_m": 380,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1035,
+      "map_top_m": 1125,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": 924,
-      "map_length_m": null,
+      "map_length_m": 920,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 833,
+      "map_top_m": 952,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 705,
-      "map_length_m": null,
+      "map_length_m": 590,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 929,
+      "map_top_m": 1058,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 863,
-      "map_length_m": null,
+      "map_length_m": 730,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 968,
+      "map_top_m": 1195,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 747,
-      "map_length_m": null,
+      "map_length_m": 590,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1141,
+      "map_top_m": 1283,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "carpet",
       "status": "closed",
       "length_m": 40,
-      "map_length_m": null,
+      "map_length_m": 40,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 822,
+      "map_top_m": 829,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "carpet",
       "status": "closed",
       "length_m": 225,
-      "map_length_m": null,
+      "map_length_m": 230,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 804,
+      "map_top_m": 820,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "carpet",
       "status": "closed",
       "length_m": 50,
-      "map_length_m": null,
+      "map_length_m": 50,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 822,
+      "map_top_m": 828,
       "stations": null
     }
   ],
@@ -163,9 +163,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 750,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 390,
+      "map_bottom_m": 1035,
+      "map_top_m": 1126
     },
     {
       "id": "slope-n3-liczykrupa",
@@ -187,9 +187,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 700,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 540,
+      "map_bottom_m": 928,
+      "map_top_m": 1033
     },
     {
       "id": "slope-n5-grosik",

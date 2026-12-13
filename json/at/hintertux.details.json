@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hintertux",
   "country": "at",
-  "fetched_at": "2026-12-12T13:41:31.324189+01:00",
-  "updated_at": "2026-12-12T11:41:22+01:00",
+  "fetched_at": "2026-12-13T08:21:27.954554+01:00",
+  "updated_at": "2026-12-12T17:08:28+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -526,8 +526,8 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1160,
-      "map_bottom_m": 2706,
+      "map_length_m": 2480,
+      "map_bottom_m": 2366,
       "map_top_m": 2994
     },
     {
@@ -538,9 +538,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 860,
-      "map_bottom_m": 2121,
-      "map_top_m": 2368
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "R_74836",

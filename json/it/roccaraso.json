@@ -17,7 +17,7 @@
   },
   "website": "https://roccaraso.net/",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.339031+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961748+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,16 +25,17 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 12,
+    "open": 13,
     "total": 23
   },
   "slopes": {
-    "open": 11,
+    "open": 12,
     "total": 68,
-    "open_km": 11.8,
+    "open_km": 15.0,
     "total_km": 67
   },
   "lifts_by_type": {
@@ -43,7 +44,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 5,
+      "open": 6,
       "total": 10
     },
     "drag_lift": {
@@ -57,9 +58,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 8,
+      "open": 9,
       "total": 25,
-      "open_km": 7.4,
+      "open_km": 10.6,
       "total_km": 31
     },
     "intermediate": {

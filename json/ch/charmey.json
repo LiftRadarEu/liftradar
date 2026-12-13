@@ -15,7 +15,7 @@
   },
   "website": "https://www.charmey.ch",
   "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.336649+01:00",
+  "fetched_at": "2026-12-12T12:33:19.714670+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -23,6 +23,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Fochsen (SLF)",
@@ -30,7 +31,8 @@
         "depth_cm": 103,
         "fresh_cm": 17,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

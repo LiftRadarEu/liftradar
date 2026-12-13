@@ -14,7 +14,7 @@
   },
   "website": "https://www.benecko.info",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.340687+01:00",
+  "fetched_at": "2026-12-13T08:21:27.963608+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -22,6 +22,7 @@
     "fresh_cm": 10,
     "last_snowfall": null,
     "condition": "prachový",
+    "condition_type": "powder",
     "stations": []
   },
   "lifts": {
@@ -74,11 +75,11 @@
   "avalanche": {
     "region_id": "CZ-04",
     "region": "Krkonoše",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -88,9 +89,9 @@
       "new_snow",
       "wind_slab"
     ],
-    "published_at": "2026-12-12T07:28:00+01:00",
-    "valid_from": "2026-12-12T07:28:00+01:00",
-    "valid_until": "2026-12-13T07:28:00+01:00"
+    "published_at": "2026-12-13T07:22:00+01:00",
+    "valid_from": "2026-12-13T07:22:00+01:00",
+    "valid_until": "2026-12-14T07:22:00+01:00"
   },
   "sources": [],
   "source_details": {

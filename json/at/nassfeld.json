@@ -15,7 +15,7 @@
   },
   "website": "https://www.nassfeld.at",
   "status": "open",
-  "fetched_at": "2026-12-12T13:43:39.211459+01:00",
+  "fetched_at": "2026-12-13T08:22:04.653413+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -23,6 +23,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
     "condition": "griffig",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -73,7 +74,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T10:42:55+01:00",
+  "lifts_updated_at": "2026-12-12T17:03:54+01:00",
   "details": "json/at/nassfeld.details.json",
   "season": null,
   "avalanche": null,

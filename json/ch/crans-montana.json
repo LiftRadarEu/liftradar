@@ -23,6 +23,7 @@
     "fresh_cm": 20,
     "last_snowfall": "2026-12-12",
     "condition": "mainly: powder / partially: hard",
+    "condition_type": null,
     "stations": [
       {
         "name": "in place",
@@ -30,7 +31,8 @@
         "depth_cm": null,
         "fresh_cm": 5,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "In the ski area below",
@@ -38,7 +40,8 @@
         "depth_cm": 20,
         "fresh_cm": 10,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "In the ski area above",
@@ -46,7 +49,8 @@
         "depth_cm": 120,
         "fresh_cm": 20,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

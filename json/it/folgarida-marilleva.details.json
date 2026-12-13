@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "folgarida-marilleva",
   "country": "it",
-  "fetched_at": "2026-12-12T13:41:31.338319+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961030+01:00",
   "updated_at": null,
   "source": "https://www.ski.it/",
   "lifts": [
@@ -133,12 +133,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 270,
+      "map_length_m": 300,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
       "map_bottom_m": 1873,
-      "map_top_m": 1918,
+      "map_top_m": 1924,
       "stations": null
     },
     {
@@ -445,7 +445,7 @@
       "colour": "blue",
       "status": "open",
       "length_m": 850,
-      "map_length_m": 640,
+      "map_length_m": 300,
       "map_bottom_m": 1873,
       "map_top_m": 1918
     },
@@ -469,8 +469,8 @@
       "colour": "blue",
       "status": "open",
       "length_m": 1800,
-      "map_length_m": 1740,
-      "map_bottom_m": 1874,
+      "map_length_m": 1860,
+      "map_bottom_m": 1857,
       "map_top_m": 2041
     },
     {
@@ -508,6 +508,18 @@
       "map_length_m": 960,
       "map_bottom_m": 1947,
       "map_top_m": 2120
+    },
+    {
+      "id": "slope-ometto-2",
+      "ref": null,
+      "name": "Ometto 2",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": 992,
+      "map_length_m": 960,
+      "map_bottom_m": 1932,
+      "map_top_m": 2080
     },
     {
       "id": "slope-bamby",
@@ -592,18 +604,6 @@
       "map_length_m": 2000,
       "map_bottom_m": 1539,
       "map_top_m": 1783
-    },
-    {
-      "id": "slope-ometto-2",
-      "ref": null,
-      "name": "Ometto 2",
-      "difficulty": "easy",
-      "colour": "blue",
-      "status": "closed",
-      "length_m": 992,
-      "map_length_m": 960,
-      "map_bottom_m": 1932,
-      "map_top_m": 2080
     },
     {
       "id": "slope-nera-folgarida",

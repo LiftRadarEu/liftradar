@@ -16,22 +16,24 @@
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337809+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960508+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 112,
+    "mountain_cm": 106,
     "valley_cm": null,
-    "fresh_cm": 28,
+    "fresh_cm": 2,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Weissfluhjoch",
         "elevation_m": 2536,
-        "depth_cm": 112,
-        "fresh_cm": 28,
+        "depth_cm": 106,
+        "fresh_cm": 2,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -99,11 +101,11 @@
   "avalanche": {
     "region_id": "CH-5123",
     "region": "Davos",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -113,9 +115,9 @@
       "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

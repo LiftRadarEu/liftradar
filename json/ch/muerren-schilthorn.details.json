@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "muerren-schilthorn",
   "country": "ch",
-  "fetched_at": "2026-12-12T13:41:31.337783+01:00",
-  "updated_at": "2026-12-12T10:45:14+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960480+01:00",
+  "updated_at": "2026-12-13T07:25:04+01:00",
   "source": "https://www.jungfrau.ch/",
   "lifts": [
     {
@@ -317,7 +317,7 @@
       "name": "10 Schilthorn Abfahrt",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1930,
       "map_length_m": 1570,
       "map_bottom_m": 2588,

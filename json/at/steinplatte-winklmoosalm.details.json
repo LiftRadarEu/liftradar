@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "steinplatte-winklmoosalm",
   "country": "at",
-  "fetched_at": "2026-12-12T13:43:12.569118+01:00",
+  "fetched_at": "2026-12-13T08:23:05.678394+01:00",
   "updated_at": null,
   "source": "https://www.steinplatte.tirol/",
   "lifts": [
@@ -52,21 +52,6 @@
       "stations": null
     },
     {
-      "id": "5",
-      "ref": null,
-      "name": "6-SB Bäreck",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": 1880,
-      "map_length_m": 1910,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1305,
-      "map_top_m": 1849,
-      "stations": null
-    },
-    {
       "id": "3",
       "ref": null,
       "name": "8-SB Kapellen",
@@ -109,6 +94,21 @@
       "top_m": null,
       "map_bottom_m": 1469,
       "map_top_m": 1853,
+      "stations": null
+    },
+    {
+      "id": "5",
+      "ref": null,
+      "name": "6-SB Bäreck",
+      "type": "chairlift",
+      "status": "closed",
+      "length_m": 1880,
+      "map_length_m": 1910,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1305,
+      "map_top_m": 1849,
       "stations": null
     },
     {
@@ -291,54 +291,6 @@
       "map_top_m": 824
     },
     {
-      "id": "17",
-      "ref": null,
-      "name": "Südhang (Nr. 7)",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 1380,
-      "map_length_m": 790,
-      "map_bottom_m": 1650,
-      "map_top_m": 1848
-    },
-    {
-      "id": "18",
-      "ref": null,
-      "name": "Nordhang (Nr. 8)",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "open",
-      "length_m": 1200,
-      "map_length_m": 1670,
-      "map_bottom_m": 1470,
-      "map_top_m": 1853
-    },
-    {
-      "id": "19",
-      "ref": null,
-      "name": "Steinberg (Nr. 9)",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 3400,
-      "map_length_m": 3050,
-      "map_bottom_m": 1306,
-      "map_top_m": 1848
-    },
-    {
-      "id": "94",
-      "ref": null,
-      "name": "Steinberg Abfahrt (Nr. 9A)",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 3400,
-      "map_length_m": 1010,
-      "map_bottom_m": 1306,
-      "map_top_m": 1547
-    },
-    {
       "id": "22",
       "ref": null,
       "name": "Möseralm (Nr. 12)",
@@ -387,6 +339,30 @@
       "map_top_m": 1474
     },
     {
+      "id": "17",
+      "ref": null,
+      "name": "Südhang (Nr. 7)",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1380,
+      "map_length_m": 790,
+      "map_bottom_m": 1650,
+      "map_top_m": 1848
+    },
+    {
+      "id": "18",
+      "ref": null,
+      "name": "Nordhang (Nr. 8)",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1200,
+      "map_length_m": 1670,
+      "map_bottom_m": 1470,
+      "map_top_m": 1853
+    },
+    {
       "id": "99",
       "ref": null,
       "name": "Skiroute Nordhang (Nr. 8)",
@@ -397,6 +373,30 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
+    },
+    {
+      "id": "19",
+      "ref": null,
+      "name": "Steinberg (Nr. 9)",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 3400,
+      "map_length_m": 3050,
+      "map_bottom_m": 1306,
+      "map_top_m": 1848
+    },
+    {
+      "id": "94",
+      "ref": null,
+      "name": "Steinberg Abfahrt (Nr. 9A)",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 3400,
+      "map_length_m": 1010,
+      "map_bottom_m": 1306,
+      "map_top_m": 1547
     },
     {
       "id": "20",
@@ -490,9 +490,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 3000,
-      "map_length_m": 3110,
+      "map_length_m": 3170,
       "map_bottom_m": 773,
-      "map_top_m": 1068
+      "map_top_m": 1078
     }
   ],
   "bottom": {

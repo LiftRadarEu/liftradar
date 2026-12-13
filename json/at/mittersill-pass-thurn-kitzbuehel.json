@@ -17,7 +17,7 @@
   },
   "website": "https://www.kitzski.at",
   "status": "open",
-  "fetched_at": "2026-12-12T13:44:13.459005+01:00",
+  "fetched_at": "2026-12-13T08:23:13.710031+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,14 +25,15 @@
     "fresh_cm": null,
     "last_snowfall": "2026-04-03",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 41,
+    "open": 43,
     "total": 58
   },
   "slopes": {
-    "open": 47,
+    "open": 51,
     "total": 105,
     "open_km": null,
     "total_km": 233
@@ -43,11 +44,11 @@
       "total": 1
     },
     "carpet": {
-      "open": 5,
+      "open": 6,
       "total": 10
     },
     "chairlift": {
-      "open": 23,
+      "open": 24,
       "total": 28
     },
     "drag_lift": {
@@ -67,15 +68,15 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 16,
+      "open": 17,
       "total": 31,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 3,
+      "open": 6,
       "total": 15,
-      "open_km": 4.2,
+      "open_km": 7.4,
       "total_km": 20
     },
     "ski_route": {
@@ -91,29 +92,28 @@
   "avalanche": {
     "region_id": "AT-07-18",
     "region": "Kitzbühel Alps Wildseeloder",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

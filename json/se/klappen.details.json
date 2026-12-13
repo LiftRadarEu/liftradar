@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "klappen",
   "country": "se",
-  "fetched_at": "2026-12-12T13:41:31.350493+01:00",
+  "fetched_at": "2026-12-13T08:21:27.974509+01:00",
   "updated_at": null,
   "source": "https://www.klappen.se/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "other",
       "status": "closed",
       "length_m": 367,
-      "map_length_m": null,
+      "map_length_m": 420,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 414,
+      "map_top_m": 519,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "other",
       "status": "open",
       "length_m": 1238,
-      "map_length_m": null,
+      "map_length_m": 1300,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 355,
+      "map_top_m": 658,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "other",
       "status": "open",
       "length_m": 335,
-      "map_length_m": null,
+      "map_length_m": 300,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 358,
+      "map_top_m": 404,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "other",
       "status": "open",
       "length_m": 638,
-      "map_length_m": null,
+      "map_length_m": 680,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 400,
+      "map_top_m": 533,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "other",
       "status": "closed",
       "length_m": 638,
-      "map_length_m": null,
+      "map_length_m": 680,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 401,
+      "map_top_m": 535,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "other",
       "status": "closed",
       "length_m": 376,
-      "map_length_m": null,
+      "map_length_m": 360,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 403,
+      "map_top_m": 452,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "other",
       "status": "open",
       "length_m": 376,
-      "map_length_m": null,
+      "map_length_m": 360,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 403,
+      "map_top_m": 452,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "other",
       "status": "open",
       "length_m": 228,
-      "map_length_m": null,
+      "map_length_m": 220,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 403,
+      "map_top_m": 430,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "other",
       "status": "open",
       "length_m": 165,
-      "map_length_m": null,
+      "map_length_m": 190,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 403,
+      "map_top_m": 424,
       "stations": null
     },
     {
@@ -148,12 +148,12 @@
       "type": "other",
       "status": "closed",
       "length_m": 455,
-      "map_length_m": null,
+      "map_length_m": 480,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 432,
+      "map_top_m": 489,
       "stations": null
     },
     {
@@ -163,12 +163,12 @@
       "type": "other",
       "status": "open",
       "length_m": 462,
-      "map_length_m": null,
+      "map_length_m": 480,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 465,
+      "map_top_m": 510,
       "stations": null
     },
     {
@@ -178,12 +178,12 @@
       "type": "other",
       "status": "closed",
       "length_m": 433,
-      "map_length_m": null,
+      "map_length_m": 490,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 513,
+      "map_top_m": 625,
       "stations": null
     },
     {
@@ -193,12 +193,12 @@
       "type": "other",
       "status": "open",
       "length_m": 858,
-      "map_length_m": null,
+      "map_length_m": 930,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 518,
+      "map_top_m": 664,
       "stations": null
     },
     {
@@ -208,12 +208,12 @@
       "type": "other",
       "status": "open",
       "length_m": 858,
-      "map_length_m": null,
+      "map_length_m": 930,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 518,
+      "map_top_m": 664,
       "stations": null
     },
     {
@@ -223,12 +223,12 @@
       "type": "other",
       "status": "closed",
       "length_m": 650,
-      "map_length_m": null,
+      "map_length_m": 620,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 485,
+      "map_top_m": 518,
       "stations": null
     },
     {
@@ -238,12 +238,12 @@
       "type": "other",
       "status": "closed",
       "length_m": 115,
-      "map_length_m": null,
+      "map_length_m": 120,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 416,
+      "map_top_m": 418,
       "stations": null
     },
     {
@@ -253,12 +253,12 @@
       "type": "other",
       "status": "closed",
       "length_m": 115,
-      "map_length_m": null,
+      "map_length_m": 100,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 415,
+      "map_top_m": 416,
       "stations": null
     },
     {
@@ -268,12 +268,12 @@
       "type": "other",
       "status": "closed",
       "length_m": 140,
-      "map_length_m": null,
+      "map_length_m": 100,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 362,
+      "map_top_m": 377,
       "stations": null
     },
     {
@@ -283,12 +283,12 @@
       "type": "other",
       "status": "open",
       "length_m": 20,
-      "map_length_m": null,
+      "map_length_m": 20,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 402,
+      "map_top_m": 404,
       "stations": null
     },
     {
@@ -298,12 +298,12 @@
       "type": "other",
       "status": "open",
       "length_m": 430,
-      "map_length_m": null,
+      "map_length_m": 410,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 452,
+      "map_top_m": 464,
       "stations": null
     },
     {
@@ -313,12 +313,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": 1404,
-      "map_length_m": null,
+      "map_length_m": 1490,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 358,
+      "map_top_m": 658,
       "stations": null
     },
     {
@@ -328,12 +328,12 @@
       "type": "other",
       "status": "open",
       "length_m": 371,
-      "map_length_m": null,
+      "map_length_m": 340,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 355,
+      "map_top_m": 414,
       "stations": null
     }
   ],
@@ -346,9 +346,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 183,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 210,
+      "map_bottom_m": 402,
+      "map_top_m": 422
     },
     {
       "id": "slope-2-barnbacken",
@@ -370,9 +370,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": 362,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 380,
+      "map_bottom_m": 403,
+      "map_top_m": 449
     },
     {
       "id": "slope-4-bjornidet",
@@ -382,9 +382,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 344,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 370,
+      "map_bottom_m": 402,
+      "map_top_m": 448
     },
     {
       "id": "slope-5-trollriket-nord",
@@ -394,9 +394,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": 284,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 190,
+      "map_bottom_m": 416,
+      "map_top_m": 434
     },
     {
       "id": "slope-6-trollriket-syd",
@@ -406,9 +406,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": 183,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 160,
+      "map_bottom_m": 414,
+      "map_top_m": 429
     },
     {
       "id": "slope-8-trollslope",
@@ -418,9 +418,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": 345,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 410,
+      "map_bottom_m": 420,
+      "map_top_m": 467
     },
     {
       "id": "slope-9-skogsmusslingan",
@@ -430,9 +430,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 443,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 590,
+      "map_bottom_m": 464,
+      "map_top_m": 523
     },
     {
       "id": "slope-10-skogssnigeln",
@@ -454,9 +454,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 1496,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1530,
+      "map_bottom_m": 489,
+      "map_top_m": 664
     },
     {
       "id": "slope-12-lammeltaget",
@@ -466,9 +466,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 2840,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2710,
+      "map_bottom_m": 367,
+      "map_top_m": 656
     },
     {
       "id": "slope-13-hermelinsvangen",
@@ -478,9 +478,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 513,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 630,
+      "map_bottom_m": 587,
+      "map_top_m": 663
     },
     {
       "id": "slope-14-hjorthornet",
@@ -490,9 +490,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": 440,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 470,
+      "map_bottom_m": 603,
+      "map_top_m": 654
     },
     {
       "id": "slope-15-mullvadsgangen",
@@ -502,9 +502,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": 544,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 560,
+      "map_bottom_m": 585,
+      "map_top_m": 641
     },
     {
       "id": "slope-16-myrstigen",
@@ -514,9 +514,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 278,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 450,
+      "map_bottom_m": 612,
+      "map_top_m": 658
     },
     {
       "id": "slope-17-gravlingsgrytet",
@@ -526,9 +526,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": 416,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 520,
+      "map_bottom_m": 588,
+      "map_top_m": 638
     },
     {
       "id": "slope-18-jarvlunken",
@@ -538,9 +538,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 418,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 440,
+      "map_bottom_m": 444,
+      "map_top_m": 527
     },
     {
       "id": "slope-19-utterleken",
@@ -550,9 +550,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 351,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 340,
+      "map_bottom_m": 442,
+      "map_top_m": 520
     },
     {
       "id": "slope-20-humlan",
@@ -562,9 +562,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 384,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 570,
+      "map_bottom_m": 366,
+      "map_top_m": 404
     },
     {
       "id": "slope-21-baverdalen",
@@ -574,9 +574,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 1320,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1400,
+      "map_bottom_m": 430,
+      "map_top_m": 642
     },
     {
       "id": "slope-22-fjallraven",
@@ -586,9 +586,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 1460,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 900,
+      "map_bottom_m": 549,
+      "map_top_m": 664
     },
     {
       "id": "slope-23-illern",
@@ -598,9 +598,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 1036,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1040,
+      "map_bottom_m": 518,
+      "map_top_m": 664
     },
     {
       "id": "slope-24-skogsmarden",
@@ -610,9 +610,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 283,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 340,
+      "map_bottom_m": 568,
+      "map_top_m": 630
     },
     {
       "id": "slope-25-ekorrsvansen",
@@ -622,9 +622,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 417,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 410,
+      "map_bottom_m": 605,
+      "map_top_m": 660
     },
     {
       "id": "slope-26-renfallan",
@@ -634,9 +634,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 257,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 320,
+      "map_bottom_m": 358,
+      "map_top_m": 403
     },
     {
       "id": "slope-27-familjebacken",
@@ -646,9 +646,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 703,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 730,
+      "map_bottom_m": 401,
+      "map_top_m": 528
     },
     {
       "id": "slope-28-algstraket",
@@ -658,9 +658,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 1100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1540,
+      "map_bottom_m": 400,
+      "map_top_m": 658
     },
     {
       "id": "slope-29-klappen-race-arena",
@@ -670,9 +670,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 600,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 480,
+      "map_bottom_m": 428,
+      "map_top_m": 560
     },
     {
       "id": "slope-30-minksparet",
@@ -682,9 +682,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 716,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 680,
+      "map_bottom_m": 518,
+      "map_top_m": 649
     },
     {
       "id": "slope-31-lostupet",
@@ -694,9 +694,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 894,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 810,
+      "map_bottom_m": 387,
+      "map_top_m": 578
     },
     {
       "id": "slope-32-snovesslan",
@@ -706,9 +706,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 383,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 520,
+      "map_bottom_m": 513,
+      "map_top_m": 623
     },
     {
       "id": "slope-33-trollfallet",
@@ -718,9 +718,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 429,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 500,
+      "map_bottom_m": 447,
+      "map_top_m": 602
     },
     {
       "id": "slope-34-grottbranten",
@@ -730,9 +730,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 478,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 600,
+      "map_bottom_m": 447,
+      "map_top_m": 587
     },
     {
       "id": "slope-35-ormtungan",
@@ -742,9 +742,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 658,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 720,
+      "map_bottom_m": 428,
+      "map_top_m": 523
     },
     {
       "id": "slope-40-blavingen",
@@ -754,9 +754,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 310,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 400,
+      "map_bottom_m": 355,
+      "map_top_m": 413
     },
     {
       "id": "slope-41-klappen-blue-line",

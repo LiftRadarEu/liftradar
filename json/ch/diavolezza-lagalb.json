@@ -25,6 +25,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Diavolezza Tal",
@@ -32,7 +33,8 @@
         "depth_cm": 20,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Diavolezza Berg",
@@ -40,7 +42,8 @@
         "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

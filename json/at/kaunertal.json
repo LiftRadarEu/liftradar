@@ -14,50 +14,54 @@
     "lon": 10.71
   },
   "website": "https://www.kaunertaler-gletscher.at",
-  "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.324532+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-13T08:21:27.954925+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 165,
+    "valley_cm": 115,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Bergstation Karlesjoch",
         "elevation_m": null,
-        "depth_cm": 135,
-        "fresh_cm": 30,
+        "depth_cm": 165,
+        "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Gletscherparkplatz",
         "elevation_m": null,
-        "depth_cm": 135,
-        "fresh_cm": 30,
+        "depth_cm": 165,
+        "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Talstation Ochsenalmbahn",
         "elevation_m": null,
-        "depth_cm": 85,
-        "fresh_cm": 30,
+        "depth_cm": 115,
+        "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 6,
     "total": 10
   },
   "slopes": {
-    "open": 0,
+    "open": 15,
     "total": 21,
-    "open_km": 0.0,
+    "open_km": 21.5,
     "total_km": 55
   },
   "lifts_by_type": {
@@ -66,35 +70,35 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 4
     },
     "gondola": {
-      "open": 0,
+      "open": 3,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 5,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": 6.9,
       "total_km": 11
     },
     "intermediate": {
-      "open": 0,
+      "open": 7,
       "total": 7,
-      "open_km": 0.0,
+      "open_km": 10.8,
       "total_km": 11
     },
     "difficult": {
-      "open": 0,
+      "open": 3,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": 3.8,
       "total_km": 6
     }
   },
@@ -104,29 +108,28 @@
   "avalanche": {
     "region_id": "AT-07-19",
     "region": "Glockturm Group",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

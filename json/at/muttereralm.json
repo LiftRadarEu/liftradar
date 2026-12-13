@@ -15,7 +15,7 @@
   },
   "website": "https://www.muttereralm.at",
   "status": "open",
-  "fetched_at": "2026-12-12T13:43:11.260225+01:00",
+  "fetched_at": "2026-12-13T08:22:54.289372+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -23,6 +23,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -96,12 +97,11 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

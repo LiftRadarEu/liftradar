@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ski-juwel",
   "country": "at",
-  "fetched_at": "2026-12-12T13:43:08.609334+01:00",
+  "fetched_at": "2026-12-13T08:21:58.816312+01:00",
   "updated_at": null,
   "source": "https://www.skijuwel.com/",
   "lifts": [
@@ -491,7 +491,7 @@
       "ref": null,
       "name": "Muldenlift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 300,
       "map_length_m": 330,
       "capacity_per_hour": null,

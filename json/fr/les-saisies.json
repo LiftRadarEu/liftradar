@@ -12,30 +12,33 @@
   "website": "https://www.lessaisies.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.342273+01:00",
+  "fetched_at": "2026-12-13T08:21:27.965314+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
     "valley_cm": 65,
-    "fresh_cm": 45,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-11",
     "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "Sommet de Brichou",
         "elevation_m": 1900,
         "depth_cm": 90,
-        "fresh_cm": 45,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "Col des Saisies",
         "elevation_m": 1650,
         "depth_cm": 65,
-        "fresh_cm": 25,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       }
     ]
   },
@@ -44,7 +47,7 @@
     "total": 30
   },
   "slopes": {
-    "open": 66,
+    "open": 68,
     "total": 88,
     "open_km": null,
     "total_km": 84
@@ -69,7 +72,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 53,
+      "open": 55,
       "total": 64,
       "open_km": null,
       "total_km": null
@@ -99,20 +102,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

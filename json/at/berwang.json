@@ -16,7 +16,7 @@
   },
   "website": "https://www.berwang.tirol",
   "status": "open",
-  "fetched_at": "2026-12-12T13:43:08.871068+01:00",
+  "fetched_at": "2026-12-13T08:22:18.220416+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 54,
@@ -24,6 +24,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-12-11",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -80,7 +81,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-12T11:50:57+01:00",
+  "lifts_updated_at": "2026-12-13T00:03:14+01:00",
   "details": "json/at/berwang.details.json",
   "season": {
     "opens": {
@@ -97,29 +98,28 @@
   "avalanche": {
     "region_id": "AT-07-02-02",
     "region": "Lechtal Alps East",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

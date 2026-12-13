@@ -14,7 +14,7 @@
   },
   "website": "https://www.gourette.com",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.343102+01:00",
+  "fetched_at": "2026-12-13T08:21:27.966205+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "Pied de piste",
@@ -29,7 +30,8 @@
         "depth_cm": 0,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Absence de neige"
+        "condition": "Absence de neige",
+        "condition_type": "no_snow"
       },
       {
         "name": "Sommet",
@@ -37,7 +39,8 @@
         "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       }
     ]
   },
@@ -86,16 +89,22 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

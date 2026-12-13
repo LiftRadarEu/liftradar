@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obertauern",
   "country": "at",
-  "fetched_at": "2026-12-12T13:41:35.486018+01:00",
-  "updated_at": "2026-12-12T10:24:08+01:00",
+  "fetched_at": "2026-12-13T08:21:31.154013+01:00",
+  "updated_at": "2026-12-13T00:45:27+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -500,7 +500,7 @@
       "name": "2d Schaidberg",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 270,
       "map_bottom_m": 1853,
@@ -992,7 +992,7 @@
       "name": "13b Achenrain",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 340,
       "map_bottom_m": 1639,

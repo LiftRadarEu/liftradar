@@ -15,39 +15,42 @@
   "website": "https://www.valthorens.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.342165+01:00",
+  "fetched_at": "2026-12-13T08:21:27.965189+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 145,
-    "valley_cm": 75,
-    "fresh_cm": 22,
-    "last_snowfall": "2026-12-11",
+    "mountain_cm": 150,
+    "valley_cm": 80,
+    "fresh_cm": 3,
+    "last_snowfall": "2026-12-12",
     "condition": "Douce",
+    "condition_type": "packed",
     "stations": [
       {
         "name": "Station",
         "elevation_m": 2300,
-        "depth_cm": 75,
-        "fresh_cm": 22,
+        "depth_cm": 80,
+        "fresh_cm": 2,
         "temperature_c": null,
-        "condition": "Douce"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "Altitude",
         "elevation_m": 3200,
-        "depth_cm": 145,
-        "fresh_cm": 22,
+        "depth_cm": 150,
+        "fresh_cm": 3,
         "temperature_c": null,
-        "condition": "Douce"
+        "condition": "Douce",
+        "condition_type": "packed"
       }
     ]
   },
   "lifts": {
-    "open": 22,
+    "open": 23,
     "total": 23
   },
   "slopes": {
-    "open": 63,
+    "open": 65,
     "total": 75,
     "open_km": null,
     "total_km": 150
@@ -70,7 +73,7 @@
       "total": 1
     },
     "gondola": {
-      "open": 8,
+      "open": 9,
       "total": 9
     }
   },
@@ -82,13 +85,13 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 20,
+      "open": 21,
       "total": 26,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 4,
+      "open": 5,
       "total": 7,
       "open_km": null,
       "total_km": null
@@ -117,9 +120,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

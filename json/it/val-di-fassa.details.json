@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fassa",
   "country": "it",
-  "fetched_at": "2026-12-12T13:41:31.337959+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960659+01:00",
   "updated_at": "2026-12-12T09:00:06.968195+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -259,12 +259,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": 960,
-      "map_length_m": 1050,
+      "map_length_m": 1160,
       "capacity_per_hour": 1800,
       "bottom_m": 2044,
       "top_m": 2357,
-      "map_bottom_m": 2036,
-      "map_top_m": 2356,
+      "map_bottom_m": 2060,
+      "map_top_m": 2358,
       "stations": {
         "bottom": {
           "lat": 46.430066,
@@ -953,7 +953,7 @@
       "status": "open",
       "length_m": 180,
       "map_length_m": 150,
-      "map_bottom_m": 2044,
+      "map_bottom_m": 2043,
       "map_top_m": 2060
     },
     {
@@ -976,7 +976,7 @@
       "colour": null,
       "status": "open",
       "length_m": 730,
-      "map_length_m": 960,
+      "map_length_m": 980,
       "map_bottom_m": 1936,
       "map_top_m": 2118
     },
@@ -1324,7 +1324,7 @@
       "colour": null,
       "status": "open",
       "length_m": 1000,
-      "map_length_m": 1180,
+      "map_length_m": 1240,
       "map_bottom_m": 1935,
       "map_top_m": 2119
     },
@@ -1420,9 +1420,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1640,
-      "map_length_m": 1560,
+      "map_length_m": 1660,
       "map_bottom_m": 2051,
-      "map_top_m": 2356
+      "map_top_m": 2358
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:5_216072",
@@ -1433,8 +1433,8 @@
       "status": "closed",
       "length_m": 747,
       "map_length_m": 780,
-      "map_bottom_m": 2162,
-      "map_top_m": 2352
+      "map_bottom_m": 2161,
+      "map_top_m": 2350
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:5_216020",
@@ -1635,8 +1635,8 @@
     "elevation_m": 1318
   },
   "top": {
-    "lat": 46.43634,
-    "lon": 11.75954,
-    "elevation_m": 2435
+    "lat": 46.50028,
+    "lon": 11.80775,
+    "elevation_m": 2947
   }
 }

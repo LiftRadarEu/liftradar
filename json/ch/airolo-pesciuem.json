@@ -14,7 +14,7 @@
   },
   "website": "https://www.airolo.ch",
   "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.329294+01:00",
+  "fetched_at": "2026-12-12T12:33:19.707027+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Vallascia (SLF)",
@@ -29,7 +30,8 @@
         "depth_cm": 42,
         "fresh_cm": 7,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

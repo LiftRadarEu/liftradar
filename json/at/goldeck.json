@@ -14,7 +14,7 @@
   },
   "website": "https://www.sportberg-goldeck.com",
   "status": "open",
-  "fetched_at": "2026-12-12T13:43:39.365460+01:00",
+  "fetched_at": "2026-12-13T08:22:14.392146+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 35,
@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-27",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -78,7 +79,7 @@
       "total_km": 7
     }
   },
-  "lifts_updated_at": "2026-12-12T09:04:56+01:00",
+  "lifts_updated_at": "2026-12-12T17:07:19+01:00",
   "details": "json/at/goldeck.details.json",
   "season": null,
   "avalanche": null,

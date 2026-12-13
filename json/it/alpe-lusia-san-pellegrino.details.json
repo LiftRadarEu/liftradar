@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alpe-lusia-san-pellegrino",
   "country": "it",
-  "fetched_at": "2026-12-12T13:41:31.338094+01:00",
-  "updated_at": "2026-12-12T13:00:13.630426+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960798+01:00",
+  "updated_at": "2026-12-12T19:00:05.502203+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "Campigol",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 514,
       "map_length_m": 530,
       "capacity_per_hour": 1600,
@@ -584,7 +584,7 @@
       "name": "Campigol",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 590,
       "map_length_m": 570,
       "map_bottom_m": 1892,

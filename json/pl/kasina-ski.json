@@ -16,7 +16,7 @@
   "website": "https://kasinaski.pl",
   "ski_region": "grupa-pingwina",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.341704+01:00",
+  "fetched_at": "2026-12-13T08:21:27.964539+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -24,6 +24,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -31,7 +32,7 @@
     "total": 2
   },
   "slopes": {
-    "open": 3,
+    "open": 2,
     "total": 4,
     "open_km": 2.5,
     "total_km": 3
@@ -60,9 +61,9 @@
       "total_km": 1
     },
     "other": {
-      "open": 1,
+      "open": 0,
       "total": 2,
-      "open_km": 0.1,
+      "open_km": 0.0,
       "total_km": 1
     }
   },

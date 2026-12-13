@@ -14,7 +14,7 @@
   },
   "website": "https://www.les2alpes.com",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.342807+01:00",
+  "fetched_at": "2026-12-13T08:21:27.965878+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -22,14 +22,15 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 36,
+    "open": 37,
     "total": 44
   },
   "slopes": {
-    "open": 54,
+    "open": 60,
     "total": 112,
     "open_km": null,
     "total_km": 220
@@ -48,7 +49,7 @@
       "total": 16
     },
     "drag_lift": {
-      "open": 10,
+      "open": 11,
       "total": 17
     },
     "funicular": {
@@ -66,25 +67,25 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 39,
+      "open": 42,
       "total": 72,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 13,
+      "open": 14,
       "total": 23,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 14,
       "open_km": null,
       "total_km": null
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 3,
       "open_km": null,
       "total_km": null
@@ -96,26 +97,20 @@
   "avalanche": {
     "region_id": "FR-15",
     "region": "Oisans",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2100,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2100,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T15:00:00+01:00",
-    "valid_from": "2026-12-11T15:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T15:00:00+01:00",
+    "valid_from": "2026-12-12T15:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

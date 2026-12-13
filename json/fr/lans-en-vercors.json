@@ -14,7 +14,7 @@
   },
   "website": "https://www.lansenvercors.com",
   "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.342882+01:00",
+  "fetched_at": "2026-12-12T12:33:19.722708+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-03-14",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Station",
@@ -29,7 +30,8 @@
         "depth_cm": 25,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       },
       {
         "name": "Sommet",
@@ -37,7 +39,8 @@
         "depth_cm": 90,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       }
     ]
   },

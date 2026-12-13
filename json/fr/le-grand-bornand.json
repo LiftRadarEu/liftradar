@@ -14,14 +14,15 @@
   "website": "https://www.legrandbornand.com",
   "ski_region": "aravis",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.342561+01:00",
+  "fetched_at": "2026-12-13T08:21:27.965628+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 105,
     "valley_cm": 0,
-    "fresh_cm": 12,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-11",
     "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "VILLAGE",
@@ -29,15 +30,17 @@
         "depth_cm": 0,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "CHINAILLON",
         "elevation_m": 1300,
         "depth_cm": 28,
-        "fresh_cm": 12,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "LES PLANS",
@@ -45,7 +48,8 @@
         "depth_cm": 10,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Douce"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "MONT-LACHAT",
@@ -53,7 +57,8 @@
         "depth_cm": 105,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       }
     ]
   },
@@ -62,7 +67,7 @@
     "total": 25
   },
   "slopes": {
-    "open": 18,
+    "open": 19,
     "total": 50,
     "open_km": null,
     "total_km": 90
@@ -99,9 +104,9 @@
       "total_km": 26
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 5,
-      "open_km": 2.2,
+      "open_km": 3.8,
       "total_km": 7
     }
   },
@@ -124,20 +129,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2000,
+        "upper_bound": 2100,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2000,
+        "lower_bound": 2100,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -15,7 +15,7 @@
   },
   "website": "https://www.soriska-planina.si",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.352033+01:00",
+  "fetched_at": "2026-12-13T08:21:27.976221+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -23,6 +23,7 @@
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -59,7 +60,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T10:00:16+01:00",
+  "lifts_updated_at": "2026-12-13T05:00:25+01:00",
   "details": "json/si/soriska-planina.details.json",
   "season": null,
   "avalanche": {
@@ -78,9 +79,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

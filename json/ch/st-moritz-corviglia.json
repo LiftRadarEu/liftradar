@@ -15,30 +15,24 @@
   "website": "https://www.mountains.ch",
   "ski_region": "engadin-st-moritz",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337457+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960155+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 37,
-    "valley_cm": 14,
-    "fresh_cm": 6,
+    "mountain_cm": 24,
+    "valley_cm": null,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Valetta (SLF)",
         "elevation_m": 2512,
-        "depth_cm": 37,
-        "fresh_cm": 6,
-        "temperature_c": null,
-        "condition": null
-      },
-      {
-        "name": "St.Moritz (SLF)",
-        "elevation_m": 1850,
-        "depth_cm": 14,
+        "depth_cm": 24,
         "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -104,7 +98,7 @@
       "total_km": 5
     }
   },
-  "lifts_updated_at": "2026-12-12T00:01:00+01:00",
+  "lifts_updated_at": "2026-12-13T00:01:00+01:00",
   "details": "json/ch/st-moritz-corviglia.details.json",
   "season": null,
   "avalanche": {
@@ -124,9 +118,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

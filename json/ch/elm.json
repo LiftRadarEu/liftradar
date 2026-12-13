@@ -14,38 +14,42 @@
   },
   "website": "https://www.elm.ch",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.336759+01:00",
+  "fetched_at": "2026-12-13T08:21:27.959457+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
     "valley_cm": 25,
-    "fresh_cm": 80,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-11",
     "condition": "powder",
+    "condition_type": "powder",
     "stations": [
       {
         "name": "Elm",
         "elevation_m": 1020,
         "depth_cm": 25,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Elm-Ämpächli gondola top station",
         "elevation_m": 1485,
         "depth_cm": 45,
-        "fresh_cm": 25,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Schabell mountain station",
         "elevation_m": 2036,
         "depth_cm": 120,
-        "fresh_cm": 80,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -97,7 +101,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-12T09:50:00+01:00",
+  "lifts_updated_at": "2026-12-13T05:32:00+01:00",
   "details": "json/ch/elm.details.json",
   "season": {
     "opens": {
@@ -114,11 +118,11 @@
   "avalanche": {
     "region_id": "CH-3113",
     "region": "Southern Glarus-Sernftal",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -128,9 +132,9 @@
       "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

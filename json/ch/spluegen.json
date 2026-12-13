@@ -14,30 +14,33 @@
   },
   "website": "https://www.spluegen.ch",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337427+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960123+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 26,
-    "valley_cm": 27,
-    "fresh_cm": 4,
+    "mountain_cm": 29,
+    "valley_cm": 28,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-11",
     "condition": "mainly: hard / partially: powder",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "In the ski area below",
         "elevation_m": null,
-        "depth_cm": 26,
-        "fresh_cm": 4,
+        "depth_cm": 29,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "In the ski area above",
         "elevation_m": null,
-        "depth_cm": 27,
-        "fresh_cm": 4,
+        "depth_cm": 28,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -95,7 +98,7 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-12T08:30:00+01:00",
+  "lifts_updated_at": "2026-12-13T08:15:00+01:00",
   "details": "json/ch/spluegen.details.json",
   "season": {
     "opens": {
@@ -126,9 +129,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

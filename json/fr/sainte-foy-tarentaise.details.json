@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "sainte-foy-tarentaise",
   "country": "fr",
-  "fetched_at": "2026-12-12T13:41:31.342256+01:00",
+  "fetched_at": "2026-12-13T08:21:27.965296+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1420,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2033,
+      "map_top_m": 2620,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 990,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1770,
+      "map_top_m": 2102,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 810,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1515,
+      "map_top_m": 1775,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1740,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1843,
+      "map_top_m": 2418,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 50,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1525,
+      "map_top_m": 1534,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 80,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1509,
+      "map_top_m": 1517,
       "stations": null
     }
   ],
@@ -106,9 +106,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 2200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1900,
+      "map_bottom_m": 2080,
+      "map_top_m": 2620
     },
     {
       "id": "1813",
@@ -118,9 +118,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 1100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 470,
+      "map_bottom_m": 2212,
+      "map_top_m": 2324
     },
     {
       "id": "1814",
@@ -130,9 +130,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1150,
+      "map_bottom_m": 2086,
+      "map_top_m": 2505
     },
     {
       "id": "1815",
@@ -142,9 +142,9 @@
       "colour": "black",
       "status": "open",
       "length_m": 900,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 920,
+      "map_bottom_m": 2323,
+      "map_top_m": 2620
     },
     {
       "id": "1816",
@@ -154,9 +154,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 490,
+      "map_bottom_m": 2101,
+      "map_top_m": 2290
     },
     {
       "id": "1797",
@@ -166,9 +166,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1430,
+      "map_bottom_m": 1768,
+      "map_top_m": 2102
     },
     {
       "id": "1798",
@@ -178,9 +178,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 1300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 770,
+      "map_bottom_m": 1806,
+      "map_top_m": 2006
     },
     {
       "id": "1799",
@@ -190,9 +190,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1340,
+      "map_bottom_m": 1766,
+      "map_top_m": 2102
     },
     {
       "id": "1800",
@@ -202,9 +202,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 330,
+      "map_bottom_m": 1768,
+      "map_top_m": 1869
     },
     {
       "id": "1801",
@@ -214,9 +214,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1620,
+      "map_bottom_m": 1769,
+      "map_top_m": 2166
     },
     {
       "id": "1791",
@@ -226,9 +226,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 1300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1520,
+      "map_bottom_m": 1516,
+      "map_top_m": 1766
     },
     {
       "id": "1792",
@@ -238,9 +238,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 320,
+      "map_bottom_m": 1620,
+      "map_top_m": 1658
     },
     {
       "id": "1793",
@@ -250,9 +250,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 2300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2260,
+      "map_bottom_m": 1525,
+      "map_top_m": 1751
     },
     {
       "id": "1794",
@@ -262,9 +262,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 250,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 200,
+      "map_bottom_m": 1507,
+      "map_top_m": 1555
     },
     {
       "id": "1795",
@@ -274,9 +274,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 470,
+      "map_bottom_m": 1578,
+      "map_top_m": 1712
     },
     {
       "id": "1803",
@@ -286,9 +286,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 3500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2880,
+      "map_bottom_m": 1766,
+      "map_top_m": 2101
     },
     {
       "id": "1804",
@@ -298,9 +298,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 3800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3290,
+      "map_bottom_m": 1844,
+      "map_top_m": 2418
     },
     {
       "id": "1805",
@@ -310,9 +310,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 1550,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1470,
+      "map_bottom_m": 2108,
+      "map_top_m": 2417
     },
     {
       "id": "1806",
@@ -320,11 +320,11 @@
       "name": "Combes des Veaux",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": 800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 480,
+      "map_bottom_m": 2032,
+      "map_top_m": 2133
     },
     {
       "id": "1807",
@@ -334,9 +334,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 1200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 750,
+      "map_bottom_m": 2051,
+      "map_top_m": 2239
     },
     {
       "id": "1808",
@@ -344,11 +344,11 @@
       "name": "Liaison Plan des Veaux",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": 400,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 820,
+      "map_bottom_m": 2006,
+      "map_top_m": 2262
     },
     {
       "id": "1809",
@@ -358,9 +358,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 2000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1210,
+      "map_bottom_m": 1988,
+      "map_top_m": 2220
     },
     {
       "id": "1810",
@@ -370,9 +370,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 520,
+      "map_bottom_m": 2075,
+      "map_top_m": 2239
     },
     {
       "id": "1786",
@@ -382,9 +382,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 150,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 90,
+      "map_bottom_m": 1525,
+      "map_top_m": 1534
     },
     {
       "id": "1787",
@@ -394,9 +394,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 90,
+      "map_bottom_m": 1509,
+      "map_top_m": 1517
     }
   ],
   "bottom": {

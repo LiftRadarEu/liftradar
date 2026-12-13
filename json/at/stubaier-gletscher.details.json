@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "stubaier-gletscher",
   "country": "at",
-  "fetched_at": "2026-12-12T13:43:12.623057+01:00",
-  "updated_at": "2026-12-12T13:16:23+01:00",
+  "fetched_at": "2026-12-13T08:23:05.691821+01:00",
+  "updated_at": "2026-12-13T07:37:09+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "Gamsgarten I",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 1906,
       "map_length_m": 1970,
       "capacity_per_hour": 2400,
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "Schaufeljoch",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 1155,
       "map_length_m": 1180,
       "capacity_per_hour": 2400,
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "Wildspitz",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 384,
       "map_length_m": 400,
       "capacity_per_hour": 1400,
@@ -146,7 +146,7 @@
       "ref": null,
       "name": "Schlepplift Gaiskarferner",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 984,
       "map_length_m": 1110,
       "capacity_per_hour": 1250,
@@ -487,9 +487,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1130,
-      "map_length_m": 840,
+      "map_length_m": 640,
       "map_bottom_m": 2945,
-      "map_top_m": 3058
+      "map_top_m": 3056
     },
     {
       "id": "R_40063",

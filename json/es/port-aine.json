@@ -15,7 +15,7 @@
   },
   "website": "https://pirineu365.cat/portaine/inici/",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.351551+01:00",
+  "fetched_at": "2026-12-13T08:21:27.975663+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -23,6 +23,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": "Polvo",
+    "condition_type": "powder",
     "stations": []
   },
   "lifts": {
@@ -30,27 +31,23 @@
     "total": 7
   },
   "slopes": {
-    "open": 6,
+    "open": 5,
     "total": 25,
     "open_km": null,
     "total_km": 27
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
-      "total": 2
-    },
-    "chairlift": {
-      "open": 2,
-      "total": 2
-    },
-    "drag_lift": {
-      "open": 1,
-      "total": 2
-    },
-    "other": {
       "open": 1,
       "total": 1
+    },
+    "chairlift": {
+      "open": 1,
+      "total": 1
+    },
+    "other": {
+      "open": 4,
+      "total": 5
     }
   },
   "slopes_by_difficulty": {
@@ -61,7 +58,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 2,
+      "open": 1,
       "total": 11,
       "open_km": null,
       "total_km": null
@@ -90,9 +87,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T00:00:00+01:00",
-    "valid_from": "2026-12-12T00:00:00+01:00",
-    "valid_until": "2026-12-12T23:59:59.999999+01:00"
+    "published_at": "2026-12-12T00:00:00+01:00",
+    "valid_from": "2026-12-13T00:00:00+01:00",
+    "valid_until": "2026-12-14T23:59:59.999999+01:00"
   },
   "sources": [],
   "source_details": {

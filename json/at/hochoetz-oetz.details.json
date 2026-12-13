@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochoetz-oetz",
   "country": "at",
-  "fetched_at": "2026-12-12T13:43:10.213703+01:00",
-  "updated_at": "2026-12-12T13:41:13+01:00",
+  "fetched_at": "2026-12-13T08:22:43.529714+01:00",
+  "updated_at": "2026-12-13T08:22:38+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -433,7 +433,7 @@
       "colour": null,
       "status": "closed",
       "length_m": 3000,
-      "map_length_m": 2900,
+      "map_length_m": 3700,
       "map_bottom_m": 1408,
       "map_top_m": 2017
     },
@@ -445,9 +445,9 @@
       "colour": null,
       "status": "open",
       "length_m": 900,
-      "map_length_m": 590,
-      "map_bottom_m": 1928,
-      "map_top_m": 2017
+      "map_length_m": 860,
+      "map_bottom_m": 1521,
+      "map_top_m": 1598
     },
     {
       "id": "R_71719",

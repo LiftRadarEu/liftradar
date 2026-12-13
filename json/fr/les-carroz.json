@@ -15,7 +15,7 @@
   "website": "https://www.lescarroz.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.342682+01:00",
+  "fetched_at": "2026-12-13T08:21:27.965755+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 117,
@@ -23,6 +23,7 @@
     "fresh_cm": 12,
     "last_snowfall": "2026-12-12",
     "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "VILLAGE",
@@ -30,7 +31,8 @@
         "depth_cm": 0,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Absence de neige"
+        "condition": "Absence de neige",
+        "condition_type": "no_snow"
       },
       {
         "name": "LA KÉDEUZE",
@@ -38,7 +40,8 @@
         "depth_cm": 75,
         "fresh_cm": 2,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "TÊTE DES SAIX",
@@ -46,16 +49,17 @@
         "depth_cm": 117,
         "fresh_cm": 12,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       }
     ]
   },
   "lifts": {
-    "open": 10,
+    "open": 9,
     "total": 16
   },
   "slopes": {
-    "open": 17,
+    "open": 16,
     "total": 29,
     "open_km": null,
     "total_km": 34
@@ -70,7 +74,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 6
     },
     "gondola": {
@@ -80,7 +84,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 13,
+      "open": 12,
       "total": 18,
       "open_km": null,
       "total_km": null
@@ -117,20 +121,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2000,
+        "upper_bound": 2100,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2000,
+        "lower_bound": 2100,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

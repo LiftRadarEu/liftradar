@@ -15,22 +15,24 @@
   },
   "website": "https://www.tahko.com",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.346831+01:00",
+  "fetched_at": "2026-12-13T08:21:27.970499+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": 8,
+    "valley_cm": 7,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Rautavaara Ylä-Luosta (FMI)",
         "elevation_m": null,
-        "depth_cm": 8,
+        "depth_cm": 7,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bormio",
   "country": "it",
-  "fetched_at": "2026-12-12T13:41:31.338644+01:00",
-  "updated_at": "2026-12-12T13:39:00+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961361+01:00",
+  "updated_at": "2026-12-13T08:14:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -742,9 +742,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 930,
-      "map_bottom_m": 1988,
-      "map_top_m": 2202
+      "map_length_m": 920,
+      "map_bottom_m": 2202,
+      "map_top_m": 2407
     },
     {
       "id": "slope-i-variante-praimont-3",
@@ -814,9 +814,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": 390,
-      "map_bottom_m": 2407,
-      "map_top_m": 2528
+      "map_length_m": 930,
+      "map_bottom_m": 1988,
+      "map_top_m": 2202
     },
     {
       "id": "slope-f2-praimont",
@@ -826,9 +826,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": 400,
-      "map_bottom_m": 2528,
-      "map_top_m": 2628
+      "map_length_m": 560,
+      "map_bottom_m": 2538,
+      "map_top_m": 2626
     },
     {
       "id": "slope-f1-praimont",
@@ -922,9 +922,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 530,
+      "map_bottom_m": 1842,
+      "map_top_m": 1999
     },
     {
       "id": "slope-d-cevedale",

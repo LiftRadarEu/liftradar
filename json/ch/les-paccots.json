@@ -14,7 +14,7 @@
   },
   "website": "https://www.les-paccots.ch",
   "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.337164+01:00",
+  "fetched_at": "2026-12-12T12:33:19.715302+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-02-20",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Chenau (SLF)",
@@ -29,7 +30,8 @@
         "depth_cm": 64,
         "fresh_cm": 17,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

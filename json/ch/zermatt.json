@@ -23,6 +23,7 @@
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Triftchumme (SLF)",
@@ -30,7 +31,8 @@
         "depth_cm": 70,
         "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Zermatt (SLF)",
@@ -38,7 +40,8 @@
         "depth_cm": 14,
         "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

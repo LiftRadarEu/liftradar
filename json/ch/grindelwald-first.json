@@ -15,7 +15,7 @@
   "website": "https://www.jungfrau.ch/de-ch/jungfrau-ski-region/",
   "ski_region": "jungfrau-ski-region",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337761+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960466+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 88,
@@ -23,6 +23,7 @@
     "fresh_cm": 51,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "First",
@@ -30,7 +31,8 @@
         "depth_cm": 88,
         "fresh_cm": 51,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Grindelwald",
@@ -38,7 +40,8 @@
         "depth_cm": 0,
         "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -111,9 +114,9 @@
     "problems": [
       "new_snow"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

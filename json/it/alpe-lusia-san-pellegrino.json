@@ -18,7 +18,7 @@
   "website": "https://www.alpelusia.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.338094+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960798+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -26,16 +26,17 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 19,
+    "open": 20,
     "total": 21
   },
   "slopes": {
-    "open": 31,
+    "open": 32,
     "total": 64,
-    "open_km": 40.4,
+    "open_km": 41.0,
     "total_km": 88
   },
   "lifts_by_type": {
@@ -44,7 +45,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 10,
+      "open": 11,
       "total": 12
     },
     "drag_lift": {
@@ -58,9 +59,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 16,
+      "open": 17,
       "total": 27,
-      "open_km": 13.6,
+      "open_km": 14.2,
       "total_km": 30
     },
     "intermediate": {
@@ -76,7 +77,7 @@
       "total_km": 10
     }
   },
-  "lifts_updated_at": "2026-12-12T13:00:13.630426+01:00",
+  "lifts_updated_at": "2026-12-12T19:00:05.502203+01:00",
   "details": "json/it/alpe-lusia-san-pellegrino.details.json",
   "season": {
     "opens": {
@@ -99,12 +100,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2400,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2400,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -113,9 +114,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

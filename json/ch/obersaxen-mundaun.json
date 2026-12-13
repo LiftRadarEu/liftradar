@@ -15,38 +15,42 @@
   },
   "website": "https://www.obersaxen-mundaun.ch",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337288+01:00",
+  "fetched_at": "2026-12-13T08:21:27.959982+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
     "valley_cm": 31,
-    "fresh_cm": 8,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-11",
     "condition": "mainly: hard / partially: powder",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "Snow depth valley",
         "elevation_m": 1281,
         "depth_cm": 31,
-        "fresh_cm": 8,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Snow depth measuring station Miraniga",
         "elevation_m": 1420,
         "depth_cm": 35,
-        "fresh_cm": 8,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Snow depth peak",
         "elevation_m": 2310,
         "depth_cm": 60,
-        "fresh_cm": 8,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -94,7 +98,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-13T08:15:00+01:00",
   "details": "json/ch/obersaxen-mundaun.details.json",
   "season": {
     "opens": {
@@ -125,9 +129,9 @@
       "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

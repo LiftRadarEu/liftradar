@@ -2,9 +2,9 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ski-arlberg",
   "country": "at",
-  "fetched_at": "2026-12-12T13:41:31.329007+01:00",
+  "fetched_at": "2026-12-13T08:21:27.958830+01:00",
   "updated_at": null,
-  "source": "https://www.intermaps.com/",
+  "source": "https://www.skiarlberg.at/",
   "lifts": [
     {
       "id": "lift-albonabahn-i",
@@ -937,6 +937,21 @@
       "stations": null
     },
     {
+      "id": "lift-zugerbergbahn",
+      "ref": null,
+      "name": "Zugerbergbahn",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1480,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1485,
+      "map_top_m": 2096,
+      "stations": null
+    },
+    {
       "id": "lift-zurserseebahn",
       "ref": null,
       "name": "Zürserseebahn",
@@ -1039,21 +1054,6 @@
       "top_m": null,
       "map_bottom_m": 1817,
       "map_top_m": 2304,
-      "stations": null
-    },
-    {
-      "id": "lift-zugerbergbahn",
-      "ref": null,
-      "name": "Zugerbergbahn",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1480,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1485,
-      "map_top_m": 2096,
       "stations": null
     },
     {
@@ -1488,18 +1488,6 @@
       "map_top_m": 1710
     },
     {
-      "id": "slope-103-mittelstationrauz-stuben",
-      "ref": null,
-      "name": "103 Mittelstation–Rauz-Stuben",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 2460,
-      "map_length_m": 2620,
-      "map_bottom_m": 1630,
-      "map_top_m": 1898
-    },
-    {
       "id": "slope-piste-rauzlift",
       "ref": null,
       "name": "Piste Rauzlift",
@@ -1879,9 +1867,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1002,
-      "map_length_m": 1150,
+      "map_length_m": 1400,
       "map_bottom_m": 1813,
-      "map_top_m": 2231
+      "map_top_m": 2313
     },
     {
       "id": "slope-51-osthang",
@@ -2124,13 +2112,25 @@
       "map_top_m": 2275
     },
     {
-      "id": "slope-103-mittelstationrauz-stuben-2",
+      "id": "slope-103-mittelstationrauz-stuben",
       "ref": null,
       "name": "103 Mittelstation–Rauz-Stuben",
       "difficulty": "easy",
       "colour": null,
       "status": "closed",
       "length_m": null,
+      "map_length_m": 2620,
+      "map_bottom_m": 1630,
+      "map_top_m": 1898
+    },
+    {
+      "id": "slope-103-mittelstationrauz-stuben-2",
+      "ref": null,
+      "name": "103 Mittelstation–Rauz-Stuben",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 2460,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
@@ -2254,90 +2254,6 @@
       "map_length_m": 730,
       "map_bottom_m": 1872,
       "map_top_m": 2166
-    },
-    {
-      "id": "slope-120-hexenboden-standard",
-      "ref": null,
-      "name": "120 Hexenboden Standard",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 675,
-      "map_length_m": 460,
-      "map_bottom_m": 1950,
-      "map_top_m": 2115
-    },
-    {
-      "id": "slope-123-familienabfahrt",
-      "ref": null,
-      "name": "123 Familienabfahrt",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 3897,
-      "map_length_m": 5190,
-      "map_bottom_m": 1689,
-      "map_top_m": 2162
-    },
-    {
-      "id": "slope-125-hexenboden-direkte",
-      "ref": null,
-      "name": "125 Hexenboden Direkte",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 1761,
-      "map_length_m": 1900,
-      "map_bottom_m": 1806,
-      "map_top_m": 2242
-    },
-    {
-      "id": "slope-127-trittalp",
-      "ref": null,
-      "name": "127 Trittalp",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 402,
-      "map_length_m": 410,
-      "map_bottom_m": 1874,
-      "map_top_m": 1950
-    },
-    {
-      "id": "slope-128-ubungshang",
-      "ref": null,
-      "name": "128 Übungshang",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 2484,
-      "map_length_m": 1110,
-      "map_bottom_m": 1714,
-      "map_top_m": 1824
-    },
-    {
-      "id": "slope-153-mahder",
-      "ref": null,
-      "name": "153 Mähder",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 2364,
-      "map_length_m": 1010,
-      "map_bottom_m": 1789,
-      "map_top_m": 2108
-    },
-    {
-      "id": "slope-157-seekopf-standard",
-      "ref": null,
-      "name": "157 Seekopf Standard",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 2655,
-      "map_length_m": 2340,
-      "map_bottom_m": 1717,
-      "map_top_m": 2185
     },
     {
       "id": "slope-180-monzabonsee",
@@ -2472,6 +2388,18 @@
       "map_top_m": 2045
     },
     {
+      "id": "slope-239-zur-hasensprungbahn",
+      "ref": null,
+      "name": "239 zur Hasensprungbahn",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 250,
+      "map_length_m": 480,
+      "map_bottom_m": 1861,
+      "map_top_m": 2015
+    },
+    {
       "id": "slope-240-mohnenmahder",
       "ref": null,
       "name": "240 Mohnenmähder",
@@ -2494,6 +2422,18 @@
       "map_length_m": 1320,
       "map_bottom_m": 1778,
       "map_top_m": 1924
+    },
+    {
+      "id": "slope-120-hexenboden-standard",
+      "ref": null,
+      "name": "120 Hexenboden Standard",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 675,
+      "map_length_m": 460,
+      "map_bottom_m": 1950,
+      "map_top_m": 2115
     },
     {
       "id": "slope-121-tonisboden",
@@ -2520,6 +2460,18 @@
       "map_top_m": 2162
     },
     {
+      "id": "slope-123-familienabfahrt",
+      "ref": null,
+      "name": "123 Familienabfahrt",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 3897,
+      "map_length_m": 5190,
+      "map_bottom_m": 1689,
+      "map_top_m": 2162
+    },
+    {
       "id": "slope-124-sudhang",
       "ref": null,
       "name": "124 Südhang",
@@ -2532,6 +2484,18 @@
       "map_top_m": 2123
     },
     {
+      "id": "slope-125-hexenboden-direkte",
+      "ref": null,
+      "name": "125 Hexenboden Direkte",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1761,
+      "map_length_m": 1900,
+      "map_bottom_m": 1806,
+      "map_top_m": 2242
+    },
+    {
       "id": "slope-126-obere-familienabfahrt",
       "ref": null,
       "name": "126 Obere Familienabfahrt",
@@ -2542,6 +2506,30 @@
       "map_length_m": 1550,
       "map_bottom_m": 2080,
       "map_top_m": 2242
+    },
+    {
+      "id": "slope-127-trittalp",
+      "ref": null,
+      "name": "127 Trittalp",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 402,
+      "map_length_m": 410,
+      "map_bottom_m": 1874,
+      "map_top_m": 1950
+    },
+    {
+      "id": "slope-128-ubungshang",
+      "ref": null,
+      "name": "128 Übungshang",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 2484,
+      "map_length_m": 1110,
+      "map_bottom_m": 1714,
+      "map_top_m": 1824
     },
     {
       "id": "slope-129-tobelmahder",
@@ -2688,6 +2676,18 @@
       "map_top_m": 2059
     },
     {
+      "id": "slope-153-mahder",
+      "ref": null,
+      "name": "153 Mähder",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 2364,
+      "map_length_m": 1010,
+      "map_bottom_m": 1789,
+      "map_top_m": 2108
+    },
+    {
       "id": "slope-154-sonnenberg",
       "ref": null,
       "name": "154 Sonnenberg",
@@ -2722,6 +2722,18 @@
       "map_length_m": 1290,
       "map_bottom_m": 1909,
       "map_top_m": 2206
+    },
+    {
+      "id": "slope-157-seekopf-standard",
+      "ref": null,
+      "name": "157 Seekopf Standard",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 2655,
+      "map_length_m": 2340,
+      "map_bottom_m": 1717,
+      "map_top_m": 2185
     },
     {
       "id": "slope-158-hohe-standard",
@@ -3132,18 +3144,6 @@
       "map_top_m": 2186
     },
     {
-      "id": "slope-239-zur-hasensprungbahn",
-      "ref": null,
-      "name": "239 zur Hasensprungbahn",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": 250,
-      "map_length_m": 480,
-      "map_bottom_m": 1861,
-      "map_top_m": 2015
-    },
-    {
       "id": "slope-241-bergeralpe",
       "ref": null,
       "name": "241 Bergeralpe",
@@ -3420,6 +3420,18 @@
       "map_top_m": 1870
     },
     {
+      "id": "slope-303-wolfegg",
+      "ref": null,
+      "name": "303 Wolfegg",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": 1300,
+      "map_length_m": 720,
+      "map_bottom_m": 1507,
+      "map_top_m": 1690
+    },
+    {
       "id": "slope-251-salober",
       "ref": null,
       "name": "251 Salober",
@@ -3634,18 +3646,6 @@
       "map_length_m": 250,
       "map_bottom_m": 1736,
       "map_top_m": 1834
-    },
-    {
-      "id": "slope-303-wolfegg",
-      "ref": null,
-      "name": "303 Wolfegg",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1300,
-      "map_length_m": 720,
-      "map_bottom_m": 1507,
-      "map_top_m": 1690
     },
     {
       "id": "slope-304-bildegg",

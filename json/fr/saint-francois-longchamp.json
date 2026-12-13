@@ -15,7 +15,7 @@
   "website": "https://www.saintfrancoislongchamp.com",
   "linked_area": "grand-domaine",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.342362+01:00",
+  "fetched_at": "2026-12-13T08:21:27.965408+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -23,6 +23,7 @@
     "fresh_cm": 15,
     "last_snowfall": "2026-12-12",
     "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "Station",
@@ -30,7 +31,8 @@
         "depth_cm": 30,
         "fresh_cm": 10,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "Altitude",
@@ -38,16 +40,17 @@
         "depth_cm": 60,
         "fresh_cm": 15,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       }
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 5,
     "total": 15
   },
   "slopes": {
-    "open": 12,
+    "open": 16,
     "total": 37,
     "open_km": null,
     "total_km": 70
@@ -58,7 +61,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 4,
+      "open": 3,
       "total": 7
     },
     "drag_lift": {
@@ -68,13 +71,13 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 12,
+      "open": 15,
       "total": 25,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 9,
       "open_km": null,
       "total_km": null
@@ -109,9 +112,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

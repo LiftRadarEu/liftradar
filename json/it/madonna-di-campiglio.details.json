@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "madonna-di-campiglio",
   "country": "it",
-  "fetched_at": "2026-12-12T13:41:31.338293+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961000+01:00",
   "updated_at": null,
   "source": "https://www.ski.it/",
   "lifts": [
@@ -296,7 +296,7 @@
       "ref": null,
       "name": "Pancugolo",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 430,
       "capacity_per_hour": null,
@@ -684,6 +684,18 @@
       "map_top_m": 2079
     },
     {
+      "id": "slope-variante-boch",
+      "ref": null,
+      "name": "Variante Boch",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 460,
+      "map_length_m": 560,
+      "map_bottom_m": 1963,
+      "map_top_m": 2064
+    },
+    {
       "id": "slope-miramonti",
       "ref": null,
       "name": "Miramonti",
@@ -754,18 +766,6 @@
       "map_length_m": 2090,
       "map_bottom_m": 1517,
       "map_top_m": 2100
-    },
-    {
-      "id": "slope-variante-boch",
-      "ref": null,
-      "name": "Variante Boch",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 460,
-      "map_length_m": 560,
-      "map_bottom_m": 1963,
-      "map_top_m": 2064
     },
     {
       "id": "slope-montagnoli",

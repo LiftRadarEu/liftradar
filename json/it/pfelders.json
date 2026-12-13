@@ -18,7 +18,7 @@
   "website": "https://www.pfelders.info",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.338540+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961258+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 45,
@@ -26,6 +26,7 @@
     "fresh_cm": 22,
     "last_snowfall": "2026-12-11",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Grünboden",
@@ -33,7 +34,8 @@
         "depth_cm": 45,
         "fresh_cm": 20,
         "temperature_c": -2.4,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Pfelders Karjoch",
@@ -41,7 +43,8 @@
         "depth_cm": 65,
         "fresh_cm": 22,
         "temperature_c": -6.0,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Pfelders town",
@@ -49,12 +52,13 @@
         "depth_cm": 30,
         "fresh_cm": 15,
         "temperature_c": -0.9,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 2,
     "total": 4
   },
   "slopes": {
@@ -65,7 +69,7 @@
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 2
     },
     "other": {
@@ -100,9 +104,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

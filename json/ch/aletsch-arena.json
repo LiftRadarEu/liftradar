@@ -24,6 +24,7 @@
     "fresh_cm": 5,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Flesch (SLF)",
@@ -31,7 +32,8 @@
         "depth_cm": 86,
         "fresh_cm": 5,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

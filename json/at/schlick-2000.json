@@ -14,7 +14,7 @@
   },
   "website": "https://www.stubai.at/skigebiete/schlick2000/",
   "status": "open",
-  "fetched_at": "2026-12-12T13:44:15.087953+01:00",
+  "fetched_at": "2026-12-13T08:23:14.573741+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -22,10 +22,11 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 9,
     "total": 11
   },
   "slopes": {
@@ -36,7 +37,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-12T12:11:00+01:00",
+  "lifts_updated_at": "2026-12-12T17:02:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-14-04",
@@ -58,12 +59,11 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

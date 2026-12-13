@@ -14,7 +14,7 @@
   },
   "website": "https://www.trysil.com/",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.348614+01:00",
+  "fetched_at": "2026-12-13T08:21:27.972491+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 8,
@@ -22,6 +22,7 @@
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": "Variable forhold",
+    "condition_type": "variable",
     "stations": []
   },
   "lifts": {
@@ -78,7 +79,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T07:37:10+01:00",
+  "lifts_updated_at": "2026-12-13T07:31:46+01:00",
   "details": "json/no/trysil.details.json",
   "season": {
     "opens": {

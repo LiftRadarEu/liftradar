@@ -15,7 +15,7 @@
   },
   "website": "https://pianidibobbio.com/it/",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.339365+01:00",
+  "fetched_at": "2026-12-13T08:21:27.962089+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -23,6 +23,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -80,9 +81,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-12T00:00:00+01:00",
-    "valid_until": "2026-12-13T00:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-13T00:00:00+01:00",
+    "valid_until": "2026-12-14T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

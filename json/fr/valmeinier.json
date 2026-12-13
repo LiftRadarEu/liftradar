@@ -15,7 +15,7 @@
   "website": "https://www.valmeinier.com",
   "linked_area": "galibier-thabor",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.342452+01:00",
+  "fetched_at": "2026-12-12T12:33:19.722149+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -23,6 +23,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": "Fraîche",
+    "condition_type": null,
     "stations": [
       {
         "name": "VALMEINIER",
@@ -30,7 +31,8 @@
         "depth_cm": 50,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       },
       {
         "name": "SANDONIERE",
@@ -38,7 +40,8 @@
         "depth_cm": 90,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       }
     ]
   },

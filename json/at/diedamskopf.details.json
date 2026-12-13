@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "diedamskopf",
   "country": "at",
-  "fetched_at": "2026-12-12T13:41:31.328730+01:00",
-  "updated_at": "2026-12-12T08:39:47+01:00",
+  "fetched_at": "2026-12-13T08:21:27.958551+01:00",
+  "updated_at": "2026-12-13T08:10:03+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -151,9 +151,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1570,
-      "map_length_m": 1920,
-      "map_bottom_m": 1658,
-      "map_top_m": 2025
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "R_99513",
@@ -197,7 +197,7 @@
       "name": "5 Die Beste 5",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1700,
       "map_length_m": 680,
       "map_bottom_m": 1639,
@@ -269,11 +269,11 @@
       "name": "11 Trainingspiste",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 530,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 400,
+      "map_bottom_m": 1668,
+      "map_top_m": 1764
     },
     {
       "id": "R_99523",
@@ -281,7 +281,7 @@
       "name": "12 Schwarzwasserpiste",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 820,
       "map_length_m": 540,
       "map_bottom_m": 1640,
@@ -463,8 +463,8 @@
       "colour": null,
       "status": "open",
       "length_m": 500,
-      "map_length_m": 1130,
-      "map_bottom_m": 1675,
+      "map_length_m": 1090,
+      "map_bottom_m": 1749,
       "map_top_m": 1904
     },
     {
@@ -473,7 +473,7 @@
       "name": "9a Skiweg Krüzle",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 820,
       "map_length_m": 690,
       "map_bottom_m": 1766,
@@ -499,9 +499,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 460,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 350,
+      "map_bottom_m": 1472,
+      "map_top_m": 1626
     }
   ],
   "bottom": {

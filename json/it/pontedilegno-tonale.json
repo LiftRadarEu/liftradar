@@ -18,7 +18,7 @@
   "website": "https://www.pontedilegnotonale.com",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.338330+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961044+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -26,16 +26,17 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 24,
+    "open": 25,
     "total": 29
   },
   "slopes": {
-    "open": 24,
+    "open": 25,
     "total": 46,
-    "open_km": 32.7,
+    "open_km": 33.6,
     "total_km": 68
   },
   "lifts_by_type": {
@@ -44,7 +45,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 14,
+      "open": 15,
       "total": 17
     },
     "drag_lift": {
@@ -64,9 +65,9 @@
       "total_km": 18
     },
     "intermediate": {
-      "open": 12,
+      "open": 13,
       "total": 25,
-      "open_km": 16.4,
+      "open_km": 17.3,
       "total_km": 41
     },
     "difficult": {
@@ -88,12 +89,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2000,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2000,
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -102,9 +103,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-12T00:00:00+01:00",
-    "valid_until": "2026-12-13T00:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-13T00:00:00+01:00",
+    "valid_until": "2026-12-14T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

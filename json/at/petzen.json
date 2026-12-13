@@ -14,7 +14,7 @@
   },
   "website": "https://www.petzen.net",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.328961+01:00",
+  "fetched_at": "2026-12-13T08:21:27.958781+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -74,7 +75,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T08:19:19+01:00",
+  "lifts_updated_at": "2026-12-12T17:07:52+01:00",
   "details": "json/at/petzen.details.json",
   "season": null,
   "avalanche": null,

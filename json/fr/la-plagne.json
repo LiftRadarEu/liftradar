@@ -25,6 +25,7 @@
     "fresh_cm": 1,
     "last_snowfall": "2026-12-12",
     "condition": "Soufflée",
+    "condition_type": null,
     "stations": [
       {
         "name": "Station",
@@ -32,7 +33,8 @@
         "depth_cm": 80,
         "fresh_cm": 1,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       },
       {
         "name": "Village",
@@ -40,7 +42,8 @@
         "depth_cm": 25,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Humide"
+        "condition": "Humide",
+        "condition_type": null
       },
       {
         "name": "LIVE 3000",
@@ -48,7 +51,8 @@
         "depth_cm": 140,
         "fresh_cm": 1,
         "temperature_c": null,
-        "condition": "Soufflée"
+        "condition": "Soufflée",
+        "condition_type": null
       }
     ]
   },

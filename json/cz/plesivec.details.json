@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "plesivec",
   "country": "cz",
-  "fetched_at": "2026-12-12T13:41:31.341134+01:00",
+  "fetched_at": "2026-12-13T08:21:27.964090+01:00",
   "updated_at": null,
   "source": "https://www.kudyznudy.cz/",
   "lifts": [
@@ -229,9 +229,9 @@
       "colour": null,
       "status": "open",
       "length_m": 100,
-      "map_length_m": 130,
-      "map_bottom_m": 701,
-      "map_top_m": 723
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-detsky-park-4",

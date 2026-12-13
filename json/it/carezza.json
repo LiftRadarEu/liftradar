@@ -17,7 +17,7 @@
   "website": "https://carezza.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337978+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960673+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -25,6 +25,7 @@
     "fresh_cm": 15,
     "last_snowfall": "2026-11-23",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Mountain station",
@@ -32,7 +33,8 @@
         "depth_cm": 50,
         "fresh_cm": 15,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Valley station",
@@ -40,7 +42,8 @@
         "depth_cm": 45,
         "fresh_cm": 5,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -126,9 +129,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

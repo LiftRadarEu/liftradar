@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "mayrhofen",
   "country": "at",
-  "fetched_at": "2026-12-12T13:43:09.402762+01:00",
-  "updated_at": "2026-12-12T12:22:59+01:00",
+  "fetched_at": "2026-12-13T08:22:30.345319+01:00",
+  "updated_at": "2026-12-13T08:22:58+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "6 SB Schneekar",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 1540,
       "map_length_m": 1730,
       "capacity_per_hour": 2800,

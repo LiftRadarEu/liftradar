@@ -16,7 +16,7 @@
   "website": "https://www.nauders.com",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-12T13:43:11.277700+01:00",
+  "fetched_at": "2026-12-13T08:22:54.974696+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 65,
@@ -24,6 +24,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-12-10",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -80,29 +81,28 @@
   "avalanche": {
     "region_id": "AT-07-19",
     "region": "Glockturm Group",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

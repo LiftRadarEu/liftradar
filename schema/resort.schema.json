@@ -427,6 +427,32 @@
           "default": null,
           "title": "Condition"
         },
+        "condition_type": {
+          "anyOf": [
+            {
+              "enum": [
+                "fresh",
+                "powder",
+                "packed",
+                "hard",
+                "wet",
+                "spring",
+                "artificial",
+                "variable",
+                "crust",
+                "windblown",
+                "no_snow"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "The type of snow `condition` names, the same in every language: fresh, powder, packed (groomed, grippy), hard (icy too), wet, spring, artificial, variable, crust, windblown or no_snow. Null without a condition, or when the text names no type of snow or isn't known yet.",
+          "title": "Condition Type"
+        },
         "stations": {
           "items": {
             "$ref": "#/$defs/Station"
@@ -576,6 +602,32 @@
           ],
           "default": null,
           "title": "Condition"
+        },
+        "condition_type": {
+          "anyOf": [
+            {
+              "enum": [
+                "fresh",
+                "powder",
+                "packed",
+                "hard",
+                "wet",
+                "spring",
+                "artificial",
+                "variable",
+                "crust",
+                "windblown",
+                "no_snow"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "The type of snow `condition` names, the same in every language: fresh, powder, packed (groomed, grippy), hard (icy too), wet, spring, artificial, variable, crust, windblown or no_snow. Null without a condition, or when the text names no type of snow or isn't known yet.",
+          "title": "Condition Type"
         }
       },
       "required": [

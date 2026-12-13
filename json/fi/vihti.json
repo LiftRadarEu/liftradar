@@ -14,22 +14,24 @@
   },
   "website": "https://vihtiski.fi",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.346937+01:00",
+  "fetched_at": "2026-12-13T08:21:27.970607+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": 36,
+    "valley_cm": 34,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Espoo Nuuksio (FMI)",
         "elevation_m": null,
-        "depth_cm": 36,
+        "depth_cm": 34,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "silvretta-montafon",
   "country": "at",
-  "fetched_at": "2026-12-12T13:41:31.328630+01:00",
-  "updated_at": "2026-12-12T13:13:20+01:00",
+  "fetched_at": "2026-12-13T08:21:27.958444+01:00",
+  "updated_at": "2026-12-13T06:54:47+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -236,7 +236,7 @@
       "ref": null,
       "name": "Kapell Lift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 197,
       "map_length_m": 250,
       "capacity_per_hour": 1352,
@@ -674,7 +674,7 @@
       "name": "21",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "preparation",
+      "status": "open",
       "length_m": 2912,
       "map_length_m": 2090,
       "map_bottom_m": 1639,
@@ -686,7 +686,7 @@
       "name": "27",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "preparation",
+      "status": "open",
       "length_m": 1693,
       "map_length_m": 1120,
       "map_bottom_m": 1769,
@@ -916,8 +916,8 @@
       "colour": null,
       "status": "closed",
       "length_m": 650,
-      "map_length_m": 140,
-      "map_bottom_m": 1899,
+      "map_length_m": 600,
+      "map_bottom_m": 1702,
       "map_top_m": 1928
     },
     {
@@ -964,7 +964,7 @@
       "colour": null,
       "status": "open",
       "length_m": 3085,
-      "map_length_m": 3560,
+      "map_length_m": 4000,
       "map_bottom_m": 1847,
       "map_top_m": 2319
     },

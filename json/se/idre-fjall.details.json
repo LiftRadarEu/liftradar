@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "idre-fjall",
   "country": "se",
-  "fetched_at": "2026-12-12T13:41:31.350452+01:00",
+  "fetched_at": "2026-12-13T08:21:27.974459+01:00",
   "updated_at": null,
   "source": "https://www.idrefjall.se/",
   "lifts": [
@@ -133,7 +133,7 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 2060,
+      "map_length_m": 2070,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
@@ -298,12 +298,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 620,
+      "map_length_m": 1130,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 696,
-      "map_top_m": 892,
+      "map_bottom_m": 682,
+      "map_top_m": 888,
       "stations": null
     },
     {
@@ -313,12 +313,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1130,
+      "map_length_m": 620,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 682,
-      "map_top_m": 888,
+      "map_bottom_m": 696,
+      "map_top_m": 892,
       "stations": null
     },
     {
@@ -592,9 +592,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 810,
-      "map_bottom_m": 696,
-      "map_top_m": 847
+      "map_length_m": 750,
+      "map_bottom_m": 695,
+      "map_top_m": 837
     },
     {
       "id": "slope-22-djarven",
@@ -604,9 +604,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 490,
+      "map_length_m": 790,
       "map_bottom_m": 695,
-      "map_top_m": 833
+      "map_top_m": 889
     },
     {
       "id": "slope-23-tavlingsbacken",
@@ -616,9 +616,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 800,
+      "map_length_m": 620,
       "map_bottom_m": 696,
-      "map_top_m": 888
+      "map_top_m": 851
     },
     {
       "id": "slope-24-chocken-extrem-nedfart",
@@ -640,8 +640,8 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 620,
-      "map_bottom_m": 682,
+      "map_length_m": 730,
+      "map_bottom_m": 679,
       "map_top_m": 828
     },
     {
@@ -652,9 +652,9 @@
       "colour": "black",
       "status": "open",
       "length_m": null,
-      "map_length_m": 860,
+      "map_length_m": 850,
       "map_bottom_m": 678,
-      "map_top_m": 832
+      "map_top_m": 836
     },
     {
       "id": "slope-27-specialen",
@@ -664,9 +664,9 @@
       "colour": "black",
       "status": "open",
       "length_m": null,
-      "map_length_m": 780,
-      "map_bottom_m": 678,
-      "map_top_m": 829
+      "map_length_m": 740,
+      "map_bottom_m": 681,
+      "map_top_m": 830
     },
     {
       "id": "slope-28-carvingsvangen",
@@ -676,9 +676,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 710,
+      "map_length_m": 730,
       "map_bottom_m": 678,
-      "map_top_m": 822
+      "map_top_m": 823
     },
     {
       "id": "slope-29-mellanbacken",
@@ -688,7 +688,7 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 730,
+      "map_length_m": 720,
       "map_bottom_m": 678,
       "map_top_m": 816
     },
@@ -700,9 +700,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 710,
+      "map_length_m": 740,
       "map_bottom_m": 678,
-      "map_top_m": 806
+      "map_top_m": 812
     },
     {
       "id": "slope-31-turisten-1",
@@ -712,9 +712,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": 680,
-      "map_bottom_m": 684,
-      "map_top_m": 806
+      "map_length_m": 500,
+      "map_bottom_m": 686,
+      "map_top_m": 783
     },
     {
       "id": "slope-32-turisten-2",
@@ -724,9 +724,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 540,
-      "map_bottom_m": 684,
-      "map_top_m": 776
+      "map_length_m": 500,
+      "map_bottom_m": 688,
+      "map_top_m": 777
     },
     {
       "id": "slope-33-grongolingen-1-natursnobacke",
@@ -736,9 +736,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 570,
-      "map_bottom_m": 692,
-      "map_top_m": 791
+      "map_length_m": 640,
+      "map_bottom_m": 693,
+      "map_top_m": 803
     },
     {
       "id": "slope-34-grongolingen-2-natursnobacke",
@@ -748,9 +748,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1070,
+      "map_length_m": 1000,
       "map_bottom_m": 678,
-      "map_top_m": 806
+      "map_top_m": 791
     },
     {
       "id": "slope-35-blabarsslingan",
@@ -760,9 +760,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1180,
+      "map_length_m": 770,
       "map_bottom_m": 743,
-      "map_top_m": 868
+      "map_top_m": 832
     },
     {
       "id": "slope-36-fabodsvangen",
@@ -772,9 +772,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 560,
-      "map_bottom_m": 702,
-      "map_top_m": 756
+      "map_length_m": 1400,
+      "map_bottom_m": 705,
+      "map_top_m": 868
     },
     {
       "id": "slope-38-tallbacken",
@@ -784,7 +784,7 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 680,
+      "map_length_m": 670,
       "map_bottom_m": 748,
       "map_top_m": 862
     },

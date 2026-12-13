@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "kitzbuehel",
   "country": "at",
-  "fetched_at": "2026-12-12T13:44:13.459005+01:00",
+  "fetched_at": "2026-12-13T08:23:13.710031+01:00",
   "updated_at": null,
   "source": "https://sgm.kitzski.at/",
   "lifts": [
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "A6 Starthaus",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": 70,
       "map_length_m": 70,
       "capacity_per_hour": null,
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "A7 Märchenwald",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": 150,
       "map_length_m": 130,
       "capacity_per_hour": null,
@@ -281,7 +281,7 @@
       "ref": null,
       "name": "D3 Brunn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1462,
       "map_length_m": 1490,
       "capacity_per_hour": null,
@@ -851,7 +851,7 @@
       "ref": null,
       "name": "H10 SunKid Trattalmmulde",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": 141,
       "map_length_m": 110,
       "capacity_per_hour": null,
@@ -1076,7 +1076,7 @@
       "name": "16b Jufen-Steilhang",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 450,
       "map_length_m": 490,
       "map_bottom_m": 1754,
@@ -1138,9 +1138,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1450,
-      "map_length_m": 2200,
+      "map_length_m": 2290,
       "map_bottom_m": 778,
-      "map_top_m": 1656
+      "map_top_m": 1663
     },
     {
       "id": "62",
@@ -1220,7 +1220,7 @@
       "name": "24 Jufen",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 900,
       "map_length_m": 830,
       "map_bottom_m": 1664,
@@ -1462,9 +1462,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 11400,
-      "map_length_m": 2220,
+      "map_length_m": 5790,
       "map_bottom_m": 878,
-      "map_top_m": 1026
+      "map_top_m": 1886
     },
     {
       "id": "80",
@@ -1496,7 +1496,7 @@
       "name": "38 Direttissima",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2500,
       "map_length_m": 2360,
       "map_bottom_m": 1446,
@@ -1508,7 +1508,7 @@
       "name": "38a Direttissima-Griesalm",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 300,
       "map_length_m": 700,
       "map_bottom_m": 1579,
@@ -1894,7 +1894,7 @@
       "colour": null,
       "status": "open",
       "length_m": 2300,
-      "map_length_m": 2040,
+      "map_length_m": 2810,
       "map_bottom_m": 1514,
       "map_top_m": 1990
     },
@@ -1918,9 +1918,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 770,
-      "map_bottom_m": 1551,
-      "map_top_m": 1842
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "105",
@@ -2002,9 +2002,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1160,
+      "map_bottom_m": 1434,
+      "map_top_m": 1821
     },
     {
       "id": "178",
@@ -2134,8 +2134,8 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 3580,
-      "map_bottom_m": 873,
+      "map_length_m": 4230,
+      "map_bottom_m": 832,
       "map_top_m": 1471
     }
   ],

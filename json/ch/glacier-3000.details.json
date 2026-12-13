@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "glacier-3000",
   "country": "ch",
-  "fetched_at": "2026-12-12T13:41:31.336847+01:00",
-  "updated_at": "2026-12-12T12:06:00+01:00",
+  "fetched_at": "2026-12-13T08:21:27.959531+01:00",
+  "updated_at": "2026-12-13T08:17:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -148,12 +148,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 160,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2704,
+      "map_top_m": 2732,
       "stations": null
     },
     {
@@ -205,9 +205,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 2600,
-      "map_length_m": 2390,
-      "map_bottom_m": 2576,
-      "map_top_m": 2922
+      "map_length_m": 2520,
+      "map_bottom_m": 2581,
+      "map_top_m": 2913
     },
     {
       "id": "slope-106-quille",
@@ -265,9 +265,9 @@
       "colour": "red",
       "status": "open",
       "length_m": 3000,
-      "map_length_m": 1790,
+      "map_length_m": 1780,
       "map_bottom_m": 2484,
-      "map_top_m": 2809
+      "map_top_m": 2807
     },
     {
       "id": "slope-101-martisberg",
@@ -289,8 +289,8 @@
       "colour": "yellow",
       "status": "closed",
       "length_m": 3300,
-      "map_length_m": 200,
-      "map_bottom_m": 1911,
+      "map_length_m": 3700,
+      "map_bottom_m": 1319,
       "map_top_m": 1922
     },
     {
@@ -361,8 +361,8 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 1200,
-      "map_length_m": 1230,
-      "map_bottom_m": 2675,
+      "map_length_m": 1150,
+      "map_bottom_m": 2689,
       "map_top_m": 2794
     },
     {
@@ -373,7 +373,7 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 1600,
-      "map_length_m": 760,
+      "map_length_m": 770,
       "map_bottom_m": 2803,
       "map_top_m": 2823
     }

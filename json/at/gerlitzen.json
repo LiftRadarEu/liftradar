@@ -15,7 +15,7 @@
   },
   "website": "https://www.gerlitzen.com",
   "status": "open",
-  "fetched_at": "2026-12-12T13:43:38.816097+01:00",
+  "fetched_at": "2026-12-13T08:22:04.506866+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -23,6 +23,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -79,7 +80,7 @@
       "total_km": 7
     }
   },
-  "lifts_updated_at": "2026-12-12T00:03:02+01:00",
+  "lifts_updated_at": "2026-12-13T00:02:11+01:00",
   "details": "json/at/gerlitzen.details.json",
   "season": null,
   "avalanche": null,

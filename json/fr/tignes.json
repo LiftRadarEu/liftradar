@@ -24,6 +24,7 @@
     "fresh_cm": 20,
     "last_snowfall": "2026-12-11",
     "condition": "Fraîche",
+    "condition_type": null,
     "stations": [
       {
         "name": "Grande Motte",
@@ -31,7 +32,8 @@
         "depth_cm": 180,
         "fresh_cm": 20,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       },
       {
         "name": "Tignes Lac",
@@ -39,7 +41,8 @@
         "depth_cm": 89,
         "fresh_cm": 16,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       }
     ]
   },

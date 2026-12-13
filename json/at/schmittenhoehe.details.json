@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "schmittenhoehe",
   "country": "at",
-  "fetched_at": "2026-12-12T13:41:35.486225+01:00",
-  "updated_at": "2026-12-12T12:23:55+01:00",
+  "fetched_at": "2026-12-13T08:21:31.154237+01:00",
+  "updated_at": "2026-12-13T08:11:44+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -251,7 +251,7 @@
       "ref": null,
       "name": "Hochmaisbahn",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1220,
       "capacity_per_hour": 3000,
@@ -805,7 +805,7 @@
       "colour": null,
       "status": "closed",
       "length_m": 960,
-      "map_length_m": 900,
+      "map_length_m": 1960,
       "map_bottom_m": 1656,
       "map_top_m": 1936
     },
@@ -853,8 +853,8 @@
       "colour": null,
       "status": "closed",
       "length_m": 1273,
-      "map_length_m": 1110,
-      "map_bottom_m": 1428,
+      "map_length_m": 1140,
+      "map_bottom_m": 1422,
       "map_top_m": 1591
     },
     {

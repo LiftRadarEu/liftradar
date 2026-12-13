@@ -14,7 +14,7 @@
   },
   "website": "https://www.sancy.com",
   "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.343427+01:00",
+  "fetched_at": "2026-12-11T13:41:27.336022+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 5,
@@ -22,6 +22,7 @@
     "fresh_cm": 5,
     "last_snowfall": "2026-12-11",
     "condition": "Fraîche",
+    "condition_type": null,
     "stations": [
       {
         "name": "Sommet",
@@ -29,7 +30,8 @@
         "depth_cm": 5,
         "fresh_cm": 5,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       }
     ]
   },

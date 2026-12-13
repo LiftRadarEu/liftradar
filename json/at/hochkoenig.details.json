@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochkoenig",
   "country": "at",
-  "fetched_at": "2026-12-12T13:41:35.485437+01:00",
+  "fetched_at": "2026-12-13T08:21:31.153410+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -1048,9 +1048,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": 280,
-      "map_bottom_m": 1132,
-      "map_top_m": 1180
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-abfahrt-zachhof-babylift-dienten",
@@ -1084,9 +1084,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 280,
+      "map_bottom_m": 1132,
+      "map_top_m": 1180
     },
     {
       "id": "slope-14-abfahrt-wastlhohe-dienten",
@@ -1137,6 +1137,18 @@
       "map_top_m": null
     },
     {
+      "id": "slope-3-fellersbachabfahrt-muhlbach-schneeberg",
+      "ref": null,
+      "name": "3 Fellersbachabfahrt (Mühlbach, Schneeberg)",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1410,
+      "map_bottom_m": 1423,
+      "map_top_m": 1816
+    },
+    {
       "id": "slope-4-kings-corner-muhlbach",
       "ref": null,
       "name": "4 Kings Corner (Mühlbach)",
@@ -1183,6 +1195,18 @@
       "map_length_m": 850,
       "map_bottom_m": 1666,
       "map_top_m": 1748
+    },
+    {
+      "id": "slope-saukarabfahrt-mitterberg-hochkeil-muhlbach",
+      "ref": null,
+      "name": "Saukarabfahrt (Mitterberg-Hochkeil,Mühlbach)",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1570,
+      "map_bottom_m": 1322,
+      "map_top_m": 1716
     },
     {
       "id": "slope-skiweg-zum-ortszemtrum",
@@ -1233,18 +1257,6 @@
       "map_top_m": 1689
     },
     {
-      "id": "slope-3-fellersbachabfahrt-muhlbach-schneeberg",
-      "ref": null,
-      "name": "3 Fellersbachabfahrt (Mühlbach, Schneeberg)",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1410,
-      "map_bottom_m": 1423,
-      "map_top_m": 1816
-    },
-    {
       "id": "slope-ubungswiese-arturhaus-mitterberg-hochkeil-muhlbach",
       "ref": null,
       "name": "Übungswiese Arturhaus (Mitterberg-Hochkeil,Mühlbach)",
@@ -1255,18 +1267,6 @@
       "map_length_m": 200,
       "map_bottom_m": 1515,
       "map_top_m": 1538
-    },
-    {
-      "id": "slope-saukarabfahrt-mitterberg-hochkeil-muhlbach",
-      "ref": null,
-      "name": "Saukarabfahrt (Mitterberg-Hochkeil,Mühlbach)",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1570,
-      "map_bottom_m": 1322,
-      "map_top_m": 1716
     },
     {
       "id": "slope-griefeld-mitterberg-hochkeil-muhlbach",

@@ -16,30 +16,33 @@
   "website": "https://www.schilthorn.ch",
   "ski_region": "jungfrau-ski-region",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337783+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960480+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 111,
-    "valley_cm": 45,
+    "mountain_cm": 105,
+    "valley_cm": 40,
     "fresh_cm": 17,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Schilthorn",
         "elevation_m": 2970,
-        "depth_cm": 111,
+        "depth_cm": 105,
         "fresh_cm": 15,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Mürren",
         "elevation_m": 1638,
-        "depth_cm": 45,
+        "depth_cm": 40,
         "fresh_cm": 17,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -48,7 +51,7 @@
     "total": 13
   },
   "slopes": {
-    "open": 10,
+    "open": 11,
     "total": 27,
     "open_km": null,
     "total_km": 56
@@ -85,9 +88,9 @@
       "total_km": 21
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 9,
-      "open_km": 1.7,
+      "open_km": 3.6,
       "total_km": 11
     },
     "other": {
@@ -97,7 +100,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T10:45:14+01:00",
+  "lifts_updated_at": "2026-12-13T07:25:04+01:00",
   "details": "json/ch/muerren-schilthorn.details.json",
   "season": null,
   "avalanche": {
@@ -116,9 +119,9 @@
     "problems": [
       "new_snow"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

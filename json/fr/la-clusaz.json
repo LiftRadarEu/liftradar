@@ -15,22 +15,24 @@
   "linked_area": "la-clusaz-manigod",
   "ski_region": "aravis",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.342536+01:00",
+  "fetched_at": "2026-12-13T08:21:27.965596+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 180,
     "valley_cm": 2,
-    "fresh_cm": 30,
+    "fresh_cm": 5,
     "last_snowfall": "2026-12-12",
     "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "Col Balme",
         "elevation_m": 2500,
         "depth_cm": 180,
-        "fresh_cm": 30,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "Bergerie",
@@ -38,20 +40,22 @@
         "depth_cm": 100,
         "fresh_cm": 5,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "La Clusaz",
         "elevation_m": 1040,
         "depth_cm": 2,
-        "fresh_cm": 2,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Humide"
+        "condition": "Humide",
+        "condition_type": "wet"
       }
     ]
   },
   "lifts": {
-    "open": 18,
+    "open": 21,
     "total": 33
   },
   "slopes": {
@@ -70,15 +74,15 @@
       "total": 1
     },
     "chairlift": {
-      "open": 6,
+      "open": 7,
       "total": 11
     },
     "drag_lift": {
-      "open": 7,
+      "open": 10,
       "total": 16
     },
     "gondola": {
-      "open": 4,
+      "open": 3,
       "total": 4
     }
   },
@@ -114,20 +118,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2000,
+        "upper_bound": 2100,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2000,
+        "lower_bound": 2100,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

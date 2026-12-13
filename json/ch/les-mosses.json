@@ -14,7 +14,7 @@
   },
   "website": "https://www.lesmosses.ch",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337151+01:00",
+  "fetched_at": "2026-12-13T08:21:27.959828+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-21",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "in place",
@@ -29,7 +30,8 @@
         "depth_cm": 20,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "In the ski area below",
@@ -37,7 +39,8 @@
         "depth_cm": 20,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "In the ski area above",
@@ -45,7 +48,8 @@
         "depth_cm": 50,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -89,7 +93,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T10:04:00+01:00",
+  "lifts_updated_at": "2026-12-13T07:27:00+01:00",
   "details": "json/ch/les-mosses.details.json",
   "season": null,
   "avalanche": {
@@ -108,9 +112,9 @@
     "problems": [
       "new_snow"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

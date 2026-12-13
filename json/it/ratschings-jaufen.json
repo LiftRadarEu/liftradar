@@ -16,7 +16,7 @@
   "website": "https://www.ratschings-jaufen.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.338513+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961228+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 15,
@@ -24,6 +24,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Racines-Giovo/Ratschings-Jaufen Valley",
@@ -31,7 +32,8 @@
         "depth_cm": 15,
         "fresh_cm": null,
         "temperature_c": -8.0,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Racines-Giovo/Ratschings-Jaufen Mountain",
@@ -39,7 +41,8 @@
         "depth_cm": 50,
         "fresh_cm": null,
         "temperature_c": -9.1,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -48,9 +51,9 @@
     "total": 7
   },
   "slopes": {
-    "open": 0,
+    "open": 14,
     "total": 24,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 28
   },
   "lifts_by_type": {
@@ -90,9 +93,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

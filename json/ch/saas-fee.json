@@ -14,41 +14,35 @@
   "website": "https://www.saas-fee.ch",
   "ski_region": "saastal",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337333+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960028+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 35,
-    "valley_cm": 27,
+    "mountain_cm": 34,
+    "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Gibidum (SLF)",
         "elevation_m": 2680,
-        "depth_cm": 35,
+        "depth_cm": 34,
         "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
-      },
-      {
-        "name": "Saas Fee (SLF)",
-        "elevation_m": 1790,
-        "depth_cm": 27,
-        "fresh_cm": 0,
-        "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 13,
+    "open": 16,
     "total": 23
   },
   "slopes": {
-    "open": 16,
+    "open": 18,
     "total": 34,
-    "open_km": 59.3,
+    "open_km": 67.3,
     "total_km": 100
   },
   "lifts_by_type": {
@@ -57,7 +51,7 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 4,
+      "open": 7,
       "total": 12
     },
     "funicular": {
@@ -83,9 +77,9 @@
       "total_km": 32
     },
     "intermediate": {
-      "open": 11,
+      "open": 13,
       "total": 16,
-      "open_km": 36.8,
+      "open_km": 44.8,
       "total_km": 55
     },
     "difficult": {
@@ -95,7 +89,7 @@
       "total_km": 5
     }
   },
-  "lifts_updated_at": "2026-12-12T13:36:44+01:00",
+  "lifts_updated_at": "2026-12-13T07:49:25+01:00",
   "details": "json/ch/saas-fee.details.json",
   "season": null,
   "avalanche": {
@@ -115,9 +109,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

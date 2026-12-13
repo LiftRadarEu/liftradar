@@ -16,7 +16,7 @@
   "website": "https://www.seilbahnensulden.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.338482+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961198+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -24,6 +24,7 @@
     "fresh_cm": 40,
     "last_snowfall": "2026-11-26",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Solda Madriccio",
@@ -31,7 +32,8 @@
         "depth_cm": 60,
         "fresh_cm": 40,
         "temperature_c": -6.5,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -90,9 +92,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

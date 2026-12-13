@@ -15,7 +15,7 @@
   },
   "website": "https://www.sarn-heinzenberg.ch",
   "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.337361+01:00",
+  "fetched_at": "2026-12-12T12:33:19.715581+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -23,6 +23,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-12-11",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Schneehöhe im Ort",
@@ -30,7 +31,8 @@
         "depth_cm": 15,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Schneehöhe im Pistengebiet oben",
@@ -38,7 +40,8 @@
         "depth_cm": 45,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

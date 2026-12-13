@@ -15,7 +15,7 @@
   },
   "website": "https://www.kiczeraski.pl",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.341658+01:00",
+  "fetched_at": "2026-12-13T08:21:27.964705+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -23,21 +23,22 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": null,
   "slopes": {
-    "open": 3,
+    "open": 4,
     "total": 5,
-    "open_km": 1.4,
+    "open_km": 2.6,
     "total_km": 4
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 3,
       "total": 3,
-      "open_km": 0.4,
+      "open_km": 1.6,
       "total_km": 2
     },
     "difficult": {

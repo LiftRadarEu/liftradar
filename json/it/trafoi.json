@@ -16,7 +16,7 @@
   "website": "https://www.ortlerskiarena.com/de/skigebiete/vinschgau/trafoi-am-ortler.html",
   "ski_region": "suedtirol-skiarena",
   "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.338618+01:00",
+  "fetched_at": "2026-12-12T12:33:19.717207+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -24,6 +24,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Trafoi",
@@ -31,7 +32,8 @@
         "depth_cm": 30,
         "fresh_cm": 25,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Solda Madriccio",
@@ -39,7 +41,8 @@
         "depth_cm": 60,
         "fresh_cm": 40,
         "temperature_c": -6.5,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

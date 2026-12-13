@@ -14,7 +14,7 @@
   "website": "https://www.filzmoos.ski",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:35.485628+01:00",
+  "fetched_at": "2026-12-13T08:21:31.153609+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -36,7 +37,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-12T09:00:00+01:00",
+  "lifts_updated_at": "2026-12-12T18:48:00+01:00",
   "season": {
     "opens": {
       "date": "2026-12-05",

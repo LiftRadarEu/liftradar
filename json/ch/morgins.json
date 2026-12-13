@@ -14,7 +14,7 @@
   "website": "https://www.regiondentsdumidi.ch",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337253+01:00",
+  "fetched_at": "2026-12-12T12:33:19.715424+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 84,
@@ -22,6 +22,7 @@
     "fresh_cm": 10,
     "last_snowfall": null,
     "condition": "mainly: hard / partially: powder",
+    "condition_type": null,
     "stations": [
       {
         "name": "Les Collines (SLF)",
@@ -29,7 +30,8 @@
         "depth_cm": 84,
         "fresh_cm": 10,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Morgins (SLF)",
@@ -37,7 +39,8 @@
         "depth_cm": 8,
         "fresh_cm": 4,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

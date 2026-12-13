@@ -14,7 +14,7 @@
   },
   "website": "https://www.anzere.ch",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.329315+01:00",
+  "fetched_at": "2026-12-13T08:21:27.959195+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 130,
@@ -22,14 +22,16 @@
     "fresh_cm": 10,
     "last_snowfall": "2026-12-12",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Anzère",
         "elevation_m": 1552,
         "depth_cm": 10,
-        "fresh_cm": 5,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Pas de Maimbré",
@@ -37,7 +39,8 @@
         "depth_cm": 130,
         "fresh_cm": 10,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -101,7 +104,7 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-12T10:03:00+01:00",
+  "lifts_updated_at": "2026-12-13T08:16:00+01:00",
   "details": "json/ch/anzere.details.json",
   "season": {
     "opens": {
@@ -131,9 +134,9 @@
     "problems": [
       "new_snow"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

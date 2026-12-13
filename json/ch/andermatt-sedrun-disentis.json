@@ -16,39 +16,42 @@
   },
   "website": "https://www.andermatt-sedrun-disentis.ch",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337707+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960414+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 76,
-    "valley_cm": 48,
-    "fresh_cm": 13,
+    "mountain_cm": 74,
+    "valley_cm": 42,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Gütsch (SLF)",
         "elevation_m": 2209,
-        "depth_cm": 76,
-        "fresh_cm": 10,
+        "depth_cm": 74,
+        "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Andermatt (SLF)",
         "elevation_m": 1440,
-        "depth_cm": 48,
-        "fresh_cm": 13,
+        "depth_cm": 42,
+        "fresh_cm": 0,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 21,
+    "open": 18,
     "total": 34
   },
   "slopes": {
-    "open": 38,
+    "open": 35,
     "total": 82,
     "open_km": null,
     "total_km": 180
@@ -59,7 +62,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 10,
+      "open": 7,
       "total": 12
     },
     "drag_lift": {
@@ -79,7 +82,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 17,
+      "open": 14,
       "total": 35,
       "open_km": null,
       "total_km": null
@@ -91,17 +94,17 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T10:28:10+01:00",
+  "lifts_updated_at": "2026-12-13T08:05:54+01:00",
   "details": "json/ch/andermatt-sedrun-disentis.details.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-2223",
     "region": "Northern Urseren",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -111,9 +114,9 @@
       "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

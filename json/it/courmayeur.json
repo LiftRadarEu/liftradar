@@ -16,7 +16,7 @@
   "website": "https://www.courmayeur-montblanc.com",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.338133+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960839+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -24,6 +24,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": "compatta",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -88,7 +89,7 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
         "upper_bound": 2200,
         "period": "all_day"
@@ -104,9 +105,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-12T00:00:00+01:00",
-    "valid_until": "2026-12-13T00:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-13T00:00:00+01:00",
+    "valid_until": "2026-12-14T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

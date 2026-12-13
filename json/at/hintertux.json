@@ -17,7 +17,7 @@
   "website": "https://www.hintertuxergletscher.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.324189+01:00",
+  "fetched_at": "2026-12-13T08:21:27.954554+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 75,
@@ -25,30 +25,34 @@
     "fresh_cm": null,
     "last_snowfall": "2026-12-11",
     "condition": "grippy/hard powder",
+    "condition_type": "packed",
     "stations": [
       {
         "name": "Gefrorene Wand",
         "elevation_m": 3250,
         "depth_cm": 75,
         "fresh_cm": null,
-        "temperature_c": -7.3,
-        "condition": "grippy/hard powder"
+        "temperature_c": -11.0,
+        "condition": "grippy/hard powder",
+        "condition_type": "packed"
       },
       {
         "name": "Tuxer Fernerhaus",
         "elevation_m": 2660,
         "depth_cm": 60,
         "fresh_cm": null,
-        "temperature_c": -12.9,
-        "condition": "grippy/hard powder"
+        "temperature_c": -7.4,
+        "condition": "grippy/hard powder",
+        "condition_type": "packed"
       },
       {
         "name": "Sommerbergalm",
         "elevation_m": 2100,
         "depth_cm": 40,
         "fresh_cm": null,
-        "temperature_c": -7.8,
-        "condition": "grippy"
+        "temperature_c": -2.3,
+        "condition": "grippy",
+        "condition_type": "packed"
       }
     ]
   },
@@ -112,7 +116,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T11:41:22+01:00",
+  "lifts_updated_at": "2026-12-12T17:08:28+01:00",
   "details": "json/at/hintertux.details.json",
   "season": null,
   "avalanche": {
@@ -135,12 +139,11 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -16,7 +16,7 @@
   },
   "website": "https://www.banskoski.com",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.352247+01:00",
+  "fetched_at": "2026-12-13T08:21:27.976450+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -24,6 +24,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Тодорка",
@@ -31,7 +32,8 @@
         "depth_cm": 60,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Бъндеришка поляна",
@@ -39,7 +41,8 @@
         "depth_cm": 45,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Банско",
@@ -47,7 +50,8 @@
         "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

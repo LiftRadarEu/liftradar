@@ -2,10 +2,40 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "are",
   "country": "se",
-  "fetched_at": "2026-12-12T13:41:31.350259+01:00",
+  "fetched_at": "2026-12-13T08:21:27.974260+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
+    {
+      "id": "l-370",
+      "ref": null,
+      "name": "Å19 Rödkulleliften 1",
+      "type": "other",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1300,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 625,
+      "map_top_m": 905,
+      "stations": null
+    },
+    {
+      "id": "l-372",
+      "ref": null,
+      "name": "Å21 Bräckeliften",
+      "type": "other",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 880,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 540,
+      "map_top_m": 721,
+      "stations": null
+    },
     {
       "id": "l-232",
       "ref": null,
@@ -112,18 +142,18 @@
       "stations": null
     },
     {
-      "id": "l-370",
+      "id": "l-370-2",
       "ref": null,
       "name": "Å19 Rödkulleliften 1",
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1300,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 625,
-      "map_top_m": 905,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -142,18 +172,18 @@
       "stations": null
     },
     {
-      "id": "l-372",
+      "id": "l-372-2",
       "ref": null,
       "name": "Å21 Bräckeliften",
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 880,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 540,
-      "map_top_m": 721,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {

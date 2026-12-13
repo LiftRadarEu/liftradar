@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "arabba-marmolada",
   "country": "it",
-  "fetched_at": "2026-12-12T13:41:31.337991+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960686+01:00",
   "updated_at": "2026-12-12T11:00:06.157057+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -559,9 +559,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1536,
-      "map_length_m": 580,
-      "map_bottom_m": 2314,
-      "map_top_m": 2401
+      "map_length_m": 280,
+      "map_bottom_m": 2081,
+      "map_top_m": 2131
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:6_1762759369",

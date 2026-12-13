@@ -14,14 +14,15 @@
   "website": "https://www.la-toussuire.com",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.342390+01:00",
+  "fetched_at": "2026-12-13T08:21:27.965438+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 45,
     "valley_cm": 0,
-    "fresh_cm": null,
-    "last_snowfall": "2026-11-23",
+    "fresh_cm": 80,
+    "last_snowfall": "2026-12-12",
     "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "LA TOUSSUIRE",
@@ -29,15 +30,17 @@
         "depth_cm": 20,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "SYBELLES 2400",
         "elevation_m": 2400,
         "depth_cm": 45,
-        "fresh_cm": null,
+        "fresh_cm": 80,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "LES BOTTIERES",
@@ -45,7 +48,8 @@
         "depth_cm": 0,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -127,9 +131,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T16:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T18:00:00+01:00"
+    "published_at": "2026-12-12T16:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

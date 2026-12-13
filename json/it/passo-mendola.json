@@ -15,7 +15,7 @@
   },
   "website": "https://www.visittrentino.info/it/meteo/bollettino-neve-sci-alpino/trentino",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.338422+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961131+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -23,6 +23,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-20",
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -64,12 +65,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2400,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2400,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -78,9 +79,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ratschings-jaufen",
   "country": "it",
-  "fetched_at": "2026-12-12T13:41:31.338513+01:00",
-  "updated_at": "2026-12-11T04:18:50+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961228+01:00",
+  "updated_at": "2026-12-12T17:22:06+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": 610,
-      "map_length_m": null,
+      "map_length_m": 630,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1294,
+      "map_top_m": 1458,
       "stations": null
     },
     {
@@ -26,14 +26,14 @@
       "ref": null,
       "name": "Wasserfalleralm",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1800,
-      "map_length_m": null,
+      "map_length_m": 1810,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1455,
+      "map_top_m": 1904,
       "stations": null
     },
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "Kalcheralm",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 920,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -56,14 +56,14 @@
       "ref": null,
       "name": "Rinneralm",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1120,
-      "map_length_m": null,
+      "map_length_m": 1140,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1826,
+      "map_top_m": 2104,
       "stations": null
     },
     {
@@ -71,14 +71,14 @@
       "ref": null,
       "name": "Saxner",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1200,
-      "map_length_m": null,
+      "map_length_m": 1280,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1802,
+      "map_top_m": 2143,
       "stations": null
     },
     {
@@ -86,14 +86,14 @@
       "ref": null,
       "name": "Enzian",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 900,
-      "map_length_m": null,
+      "map_length_m": 840,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1826,
+      "map_top_m": 2066,
       "stations": null
     },
     {
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "Abrahamwiese",
       "type": "other",
-      "status": "closed",
+      "status": "open",
       "length_m": 290,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -116,14 +116,14 @@
       "ref": null,
       "name": "Ratschings-Jaufen",
       "type": "other",
-      "status": "closed",
+      "status": "open",
       "length_m": 1920,
-      "map_length_m": null,
+      "map_length_m": 1930,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1290,
+      "map_top_m": 1836,
       "stations": null
     }
   ],
@@ -136,9 +136,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1050,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1180,
+      "map_bottom_m": 1839,
+      "map_top_m": 2018
     },
     {
       "id": "R_10028304",
@@ -146,11 +146,11 @@
       "name": "20 - Abrahamwiese",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 290,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 270,
+      "map_bottom_m": 1294,
+      "map_top_m": 1340
     },
     {
       "id": "R_10028345",
@@ -158,11 +158,11 @@
       "name": "13a - Verbindungsweg Wasserfalleralm-Enzian",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 350,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 910,
+      "map_bottom_m": 1826,
+      "map_top_m": 1904
     },
     {
       "id": "R_10028308",
@@ -172,9 +172,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1050,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 940,
+      "map_bottom_m": 1835,
+      "map_top_m": 2029
     },
     {
       "id": "R_10028168",
@@ -182,11 +182,11 @@
       "name": "7 - Kalcher Alm I",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1030,
+      "map_bottom_m": 1828,
+      "map_top_m": 2019
     },
     {
       "id": "R_10065086",
@@ -194,7 +194,7 @@
       "name": "Piste 21",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -206,7 +206,7 @@
       "name": "Piste 22",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -242,11 +242,11 @@
       "name": "5 - Verbindung Ratschungs - Jaufen",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1240,
+      "map_bottom_m": 1908,
+      "map_top_m": 2104
     },
     {
       "id": "R_10028299",
@@ -254,11 +254,11 @@
       "name": "6 - Verbindung Jaufen-Ratschings",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1740,
+      "map_bottom_m": 1827,
+      "map_top_m": 2019
     },
     {
       "id": "R_10028314",
@@ -268,9 +268,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1550,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 870,
+      "map_bottom_m": 1907,
+      "map_top_m": 2103
     },
     {
       "id": "R_10028318",
@@ -278,11 +278,11 @@
       "name": "2 - Rinner Alm I",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1600,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 950,
+      "map_bottom_m": 1836,
+      "map_top_m": 2052
     },
     {
       "id": "R_10028397",
@@ -290,11 +290,11 @@
       "name": "11 - Enzian I",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1030,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 850,
+      "map_bottom_m": 1862,
+      "map_top_m": 2067
     },
     {
       "id": "R_10028484",
@@ -302,11 +302,11 @@
       "name": "13 - Wasserfalleralm",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 930,
+      "map_bottom_m": 1892,
+      "map_top_m": 2067
     },
     {
       "id": "R_10028286",
@@ -316,9 +316,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1750,
+      "map_bottom_m": 1825,
+      "map_top_m": 2141
     },
     {
       "id": "R_10031209",
@@ -326,11 +326,11 @@
       "name": "16a - Variante Saxner II",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 820,
+      "map_bottom_m": 1937,
+      "map_top_m": 2112
     },
     {
       "id": "R_10028440",
@@ -340,9 +340,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1840,
+      "map_bottom_m": 1802,
+      "map_top_m": 2142
     },
     {
       "id": "R_10028368",
@@ -350,11 +350,11 @@
       "name": "1 - Blosegg",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2610,
+      "map_bottom_m": 1290,
+      "map_top_m": 1836
     },
     {
       "id": "R_10028392",
@@ -362,11 +362,11 @@
       "name": "14 - Waldabfahrt",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1530,
+      "map_bottom_m": 1455,
+      "map_top_m": 1808
     },
     {
       "id": "R_10065082",
@@ -398,7 +398,7 @@
       "name": "Piste 14a",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -412,9 +412,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 570,
+      "map_bottom_m": 1855,
+      "map_top_m": 1977
     }
   ],
   "bottom": {

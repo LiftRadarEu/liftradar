@@ -16,7 +16,7 @@
   },
   "website": "https://www.palarinsal.com/",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.352226+01:00",
+  "fetched_at": "2026-12-13T08:21:27.976434+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -24,10 +24,11 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 10,
     "total": 25
   },
   "slopes": {
@@ -38,7 +39,7 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 4,
       "total": 9
     },
     "chairlift": {
@@ -46,7 +47,7 @@
       "total": 11
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 3
     },
     "gondola": {
@@ -74,7 +75,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T08:33:00+01:00",
+  "lifts_updated_at": "2026-12-13T08:08:00+01:00",
   "details": "json/ad/pal-arinsal.details.json",
   "season": {
     "opens": {
@@ -98,9 +99,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-11T00:00:00+01:00",
-    "valid_from": "2026-12-11T16:00:00+01:00",
-    "valid_until": "2026-12-12T15:59:59+01:00"
+    "published_at": "2026-12-12T00:00:00+01:00",
+    "valid_from": "2026-12-12T16:00:00+01:00",
+    "valid_until": "2026-12-13T15:59:59+01:00"
   },
   "sources": [],
   "source_details": {

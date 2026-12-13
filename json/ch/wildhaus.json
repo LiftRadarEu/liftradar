@@ -14,14 +14,15 @@
   },
   "website": "https://www.wildhaus.ch",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337635+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960344+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
     "valley_cm": 15,
-    "fresh_cm": 20,
+    "fresh_cm": 15,
     "last_snowfall": "2026-12-12",
     "condition": "mainly: powder / partially: wet",
+    "condition_type": "powder",
     "stations": [
       {
         "name": "Wildhaus (in place)",
@@ -29,7 +30,8 @@
         "depth_cm": 15,
         "fresh_cm": 5,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Oberdorf (In the ski area below)",
@@ -37,7 +39,8 @@
         "depth_cm": 20,
         "fresh_cm": 10,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Gamsalp (im Pistengebiet oben)",
@@ -45,15 +48,17 @@
         "depth_cm": 50,
         "fresh_cm": 15,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Gamserrugg (In the ski area above)",
         "elevation_m": 2076,
         "depth_cm": 60,
-        "fresh_cm": 20,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -107,7 +112,7 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-12T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-13T08:15:00+01:00",
   "details": "json/ch/wildhaus.details.json",
   "season": {
     "opens": {
@@ -137,9 +142,9 @@
     "problems": [
       "new_snow"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

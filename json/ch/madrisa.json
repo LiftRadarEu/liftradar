@@ -14,7 +14,7 @@
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
   "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.337843+01:00",
+  "fetched_at": "2026-12-12T12:33:19.716190+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -22,6 +22,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Madrisa (SLF)",
@@ -29,7 +30,8 @@
         "depth_cm": 79,
         "fresh_cm": 22,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Klosters KW (SLF)",
@@ -37,7 +39,8 @@
         "depth_cm": 41,
         "fresh_cm": 8,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

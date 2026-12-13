@@ -15,7 +15,7 @@
   },
   "website": "https://www.flimslaax.com",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.337062+01:00",
+  "fetched_at": "2026-12-12T12:33:19.715166+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 140,
@@ -23,6 +23,7 @@
     "fresh_cm": 40,
     "last_snowfall": "2026-12-12",
     "condition": "mainly: powder / partially: hard",
+    "condition_type": null,
     "stations": [
       {
         "name": "Laax Murschetg",
@@ -30,7 +31,8 @@
         "depth_cm": 15,
         "fresh_cm": 5,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "La Fuorcla",
@@ -38,7 +40,8 @@
         "depth_cm": 100,
         "fresh_cm": 39,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Vorab Gletscher",
@@ -46,7 +49,8 @@
         "depth_cm": 140,
         "fresh_cm": 40,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

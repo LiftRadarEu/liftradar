@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grindelwald-wengen",
   "country": "ch",
-  "fetched_at": "2026-12-12T13:41:31.337743+01:00",
-  "updated_at": "2026-12-12T12:45:11+01:00",
+  "fetched_at": "2026-12-13T08:21:27.960450+01:00",
+  "updated_at": "2026-12-13T07:15:05+01:00",
   "source": "https://www.jungfrau.ch/",
   "lifts": [
     {
@@ -449,7 +449,7 @@
       "name": "4 Eggboden",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3290,
       "map_length_m": 640,
       "map_bottom_m": 1825,
@@ -485,7 +485,7 @@
       "name": "8 Gummi Süd",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2280,
       "map_length_m": 830,
       "map_bottom_m": 2010,

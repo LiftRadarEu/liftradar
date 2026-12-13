@@ -17,7 +17,7 @@
   "website": "https://www.rosskopf.com/",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.338630+01:00",
+  "fetched_at": "2026-12-13T08:21:27.961347+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -25,6 +25,7 @@
     "fresh_cm": 30,
     "last_snowfall": "2026-11-26",
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Mountain station - Rosskopf",
@@ -32,7 +33,8 @@
         "depth_cm": 30,
         "fresh_cm": 30,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -87,9 +89,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-11T17:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-12T17:00:00+01:00",
+    "valid_from": "2026-12-12T17:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

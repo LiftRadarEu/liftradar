@@ -15,7 +15,7 @@
   },
   "website": "https://www.sognskisenter.no",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.349117+01:00",
+  "fetched_at": "2026-12-13T08:21:27.973023+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -23,6 +23,7 @@
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": "Variable forhold",
+    "condition_type": "variable",
     "stations": []
   },
   "lifts": {
@@ -85,9 +86,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T11:35:29+01:00",
-    "valid_from": "2026-12-12T00:00:00+01:00",
-    "valid_until": "2026-12-12T23:59:59+01:00"
+    "published_at": "2026-12-12T15:28:17+01:00",
+    "valid_from": "2026-12-13T00:00:00+01:00",
+    "valid_until": "2026-12-13T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

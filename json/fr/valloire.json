@@ -23,6 +23,7 @@
     "fresh_cm": 5,
     "last_snowfall": "2026-12-11",
     "condition": "Fraîche",
+    "condition_type": null,
     "stations": [
       {
         "name": "Valloire Village (météo)",
@@ -30,7 +31,8 @@
         "depth_cm": 15,
         "fresh_cm": 5,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       },
       {
         "name": "Crey du Quart (météo)",
@@ -38,7 +40,8 @@
         "depth_cm": 45,
         "fresh_cm": 5,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       }
     ]
   },

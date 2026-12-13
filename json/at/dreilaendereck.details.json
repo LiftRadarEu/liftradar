@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "dreilaendereck",
   "country": "at",
-  "fetched_at": "2026-12-12T13:43:39.620578+01:00",
-  "updated_at": "2026-12-12T07:37:35+01:00",
+  "fetched_at": "2026-12-13T08:22:20.122582+01:00",
+  "updated_at": "2026-12-12T17:11:58+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": 2228,
-      "map_length_m": null,
+      "map_length_m": 2220,
       "capacity_per_hour": 1500,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 691,
+      "map_top_m": 1454,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 400,
-      "map_length_m": null,
+      "map_length_m": 480,
       "capacity_per_hour": 1200,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1386,
+      "map_top_m": 1542,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 250,
-      "map_length_m": null,
+      "map_length_m": 340,
       "capacity_per_hour": 800,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1411,
+      "map_top_m": 1463,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 280,
-      "map_length_m": null,
+      "map_length_m": 290,
       "capacity_per_hour": 800,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1419,
+      "map_top_m": 1460,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 544,
-      "map_length_m": null,
+      "map_length_m": 570,
       "capacity_per_hour": 1200,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1410,
+      "map_top_m": 1502,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": 410,
-      "map_length_m": null,
+      "map_length_m": 420,
       "capacity_per_hour": 800,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 691,
+      "map_top_m": 732,
       "stations": null
     }
   ],
@@ -130,9 +130,9 @@
       "colour": null,
       "status": "preparation",
       "length_m": 4500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3080,
+      "map_bottom_m": 728,
+      "map_top_m": 1453
     },
     {
       "id": "R_79054",
@@ -142,9 +142,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 900,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 470,
+      "map_bottom_m": 1383,
+      "map_top_m": 1538
     },
     {
       "id": "R_79055",
@@ -154,9 +154,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 900,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 480,
+      "map_bottom_m": 1386,
+      "map_top_m": 1538
     },
     {
       "id": "R_79056",
@@ -202,9 +202,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1450,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 580,
+      "map_bottom_m": 1408,
+      "map_top_m": 1500
     }
   ],
   "bottom": {

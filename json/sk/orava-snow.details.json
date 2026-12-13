@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "orava-snow",
   "country": "sk",
-  "fetched_at": "2026-12-12T13:41:31.346209+01:00",
+  "fetched_at": "2026-12-13T08:21:27.969791+01:00",
   "updated_at": null,
   "source": "https://www.oravasnow.sk/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": 1000,
-      "map_length_m": null,
+      "map_length_m": 980,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 790,
+      "map_top_m": 932,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": 800,
-      "map_length_m": null,
+      "map_length_m": 800,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 792,
+      "map_top_m": 945,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": 500,
-      "map_length_m": null,
+      "map_length_m": 470,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 794,
+      "map_top_m": 851,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 200,
-      "map_length_m": null,
+      "map_length_m": 170,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 791,
+      "map_top_m": 818,
       "stations": null
     }
   ],
@@ -91,9 +91,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1270,
+      "map_bottom_m": 792,
+      "map_top_m": 945
     },
     {
       "id": "slope-kohutik-1",
@@ -103,9 +103,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 880,
+      "map_bottom_m": 792,
+      "map_top_m": 945
     },
     {
       "id": "slope-kohutik-2",
@@ -115,9 +115,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 900,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 770,
+      "map_bottom_m": 792,
+      "map_top_m": 926
     },
     {
       "id": "slope-kohutik-3",
@@ -127,9 +127,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 410,
+      "map_bottom_m": 852,
+      "map_top_m": 937
     },
     {
       "id": "slope-lehotska-1",
@@ -139,9 +139,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1350,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 430,
+      "map_bottom_m": 791,
+      "map_top_m": 841
     },
     {
       "id": "slope-lehotska-2",
@@ -151,9 +151,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1250,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 540,
+      "map_bottom_m": 789,
+      "map_top_m": 851
     },
     {
       "id": "slope-lehotska-3a",
@@ -163,9 +163,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1170,
+      "map_bottom_m": 792,
+      "map_top_m": 932
     },
     {
       "id": "slope-lehotska-3b",
@@ -175,9 +175,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1400,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 970,
+      "map_bottom_m": 790,
+      "map_top_m": 919
     },
     {
       "id": "slope-lyziarska-skolka",

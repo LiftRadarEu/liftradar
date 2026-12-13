@@ -12,7 +12,7 @@
   "website": "https://www.notredamedebellecombe.com",
   "linked_area": "espace-diamant",
   "status": "closed",
-  "fetched_at": "2026-12-12T13:41:31.342310+01:00",
+  "fetched_at": "2026-12-12T12:33:19.721960+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -20,6 +20,7 @@
     "fresh_cm": null,
     "last_snowfall": "2026-11-25",
     "condition": "Fraîche",
+    "condition_type": null,
     "stations": [
       {
         "name": "ND de Bellecombe",
@@ -27,7 +28,8 @@
         "depth_cm": 5,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Humide"
+        "condition": "Humide",
+        "condition_type": null
       },
       {
         "name": "Val d Arly sommet",
@@ -35,7 +37,8 @@
         "depth_cm": 50,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche"
+        "condition": "Fraîche",
+        "condition_type": null
       },
       {
         "name": "Praz sur Arly",
@@ -43,7 +46,8 @@
         "depth_cm": 5,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Humide"
+        "condition": "Humide",
+        "condition_type": null
       }
     ]
   },

@@ -14,7 +14,7 @@
   },
   "website": "https://arosalenzerheide.swiss",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.336967+01:00",
+  "fetched_at": "2026-12-13T08:21:27.959642+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 150,
@@ -22,22 +22,25 @@
     "fresh_cm": 100,
     "last_snowfall": "2026-12-12",
     "condition": "powder",
+    "condition_type": "powder",
     "stations": [
       {
         "name": "Valley station Fatschél",
         "elevation_m": 1540,
         "depth_cm": 30,
-        "fresh_cm": 20,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Middle station Triemel",
         "elevation_m": 1850,
         "depth_cm": 120,
-        "fresh_cm": 100,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Top station Goldgruoba",
@@ -45,7 +48,8 @@
         "depth_cm": 150,
         "fresh_cm": 100,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -95,11 +99,11 @@
   "avalanche": {
     "region_id": "CH-5122",
     "region": "Schanfigg",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -109,9 +113,9 @@
       "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T08:00:00+01:00",
-    "valid_from": "2026-12-12T08:00:00+01:00",
-    "valid_until": "2026-12-12T17:00:00+01:00"
+    "published_at": "2026-12-13T08:00:00+01:00",
+    "valid_from": "2026-12-13T08:00:00+01:00",
+    "valid_until": "2026-12-13T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

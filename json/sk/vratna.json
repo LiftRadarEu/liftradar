@@ -18,7 +18,7 @@
   },
   "website": "https://www.vratna.sk",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.346222+01:00",
+  "fetched_at": "2026-12-13T08:21:27.969807+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,6 +26,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -66,9 +67,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-11T17:00:00+01:00",
-    "valid_from": "2026-12-12T00:00:00+01:00",
-    "valid_until": "2026-12-13T00:00:00+01:00"
+    "published_at": "2026-12-13T07:59:17+01:00",
+    "valid_from": "2026-12-13T00:00:00+01:00",
+    "valid_until": "2026-12-14T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -16,7 +16,7 @@
   },
   "website": "https://35pigadia.com",
   "status": "open",
-  "fetched_at": "2026-12-12T13:41:31.352514+01:00",
+  "fetched_at": "2026-12-13T08:21:27.976740+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -24,6 +24,7 @@
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Κορυφή",
@@ -31,7 +32,8 @@
         "depth_cm": 10,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Μέση",
@@ -39,7 +41,8 @@
         "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "Βάση",
@@ -47,7 +50,8 @@
         "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
