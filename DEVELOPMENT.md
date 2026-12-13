@@ -753,9 +753,11 @@ and, for lifts, length and altitudes, as there's no shared id; about 82% of lift
 whose details have `stations` (Dolomiti Superski and South Tyrol's LTS, from the Open Data Hub) also go by those: an
 OSM lift with both ends within 100 m of them is the lift (unless its section differs: "Cherz II" isn't "Cherz 1",
 side by side), and one whose nearer end is over 1 km from both never is, whatever its name. By name, a section
-numeral goes with the words before it: "Jandri T2" (a French tronçon) is "Jandri II", and with a numeral on both
-sides one name only part of the other doesn't count unless it ends the other ("Matterhorn Express 2" isn't "Matterhorn
-Glacier Ride II"; both since 13.12.2026). 387 of Dolomiti Superski's
+numeral goes with the words before it: "Jandri T2" (a French tronçon) is "Jandri II", "Bärgji 1 Sektion" is "Bärgji
+1", and with a numeral on both sides one name only part of the other doesn't count unless it ends the other
+("Matterhorn Express 2" isn't "Matterhorn Glacier Ride II"). A line without a numeral goes rather to the first section
+than to a later one, and the same numeral fits better than one on one side only (all since 13.12.2026: of the 500
+lifts linked around Zermatt and Les 2 Alpes, 11 changed, Zermatt's and Les 2 Alpes' put right). 387 of Dolomiti Superski's
 415 lifts and 43 of LTS's 48 match so (3.12.2026; by name alone 377 and 37), and the misses are mostly lifts whose
 points the fetcher left out as wrong. A resort's
 own lines go to its own list first, and a neighbour's list (SkiWelt's map also shows KitzSki's lifts, without a

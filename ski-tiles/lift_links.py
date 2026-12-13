@@ -113,6 +113,8 @@ def core(name: str | None) -> tuple[str, str | None]:
     if not TYPE_CODE.match(s):
         s = CODE.sub("", s)
     s = re.sub(r"\(.*?\)", " ", fold(s))
+    # A section's number before the word, which GENERIC would take with it: "Bärgji 1 Sektion" is "Bärgji 1".
+    s = re.sub(r"\b([1-9])\.?\s*(sektion|section|tronco|troncon)\b", r" \1 ", s)
     s = GENERIC.sub(" ", re.sub(r"[^a-z0-9 ]", " ", s))
     s = re.sub(r"(bahn|lift|sesselbahn|express|abfahrt)\b", " ", s)  # compounds: "kuhalmlift"
     words = s.split()
@@ -190,6 +192,12 @@ def one_name_similarity(a: str | None, b: str | None) -> float:
         r = max(r, 0.9)
     if small and small <= big and sum(map(len, small)) >= 4:
         r = max(r, 0.8 + 0.15 * len(small) / len(big))
+    if bool(na) != bool(nb):
+        # The same numeral fits better than one on one side only, and a name without one is more often the first
+        # section than a later one: Zermatt's "Matterhorn Glacier Ride I" and "II" tied for OSM's "Trockener Steg -
+        # Klein Matterhorn Glacier Ride", the first one, and Le Corbier's "Les Nieblais" with "Nieblais I" for OSM's
+        # "Nieblais 1" (13.12.2026).
+        r -= 0.02 if (na or nb) in ("i", "1") else 0.05
     return r
 
 
