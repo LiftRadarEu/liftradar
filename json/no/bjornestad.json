@@ -14,7 +14,7 @@
   },
   "website": "https://www.bski.no",
   "status": "closed",
-  "fetched_at": "2026-12-13T09:40:54.792399+01:00",
+  "fetched_at": "2026-12-13T13:41:38.570306+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -78,36 +78,13 @@
       "checked": null
     }
   },
-  "avalanche": {
-    "region_id": "NO-3037",
-    "region": "Heiane",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "new_snow"
-    ],
-    "published_at": "2026-12-12T15:28:17+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-13T23:59:59+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/bjornestad/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.varsom.no/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

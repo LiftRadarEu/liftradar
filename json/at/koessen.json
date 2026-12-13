@@ -15,7 +15,7 @@
   },
   "website": "https://skisport.com/hochkoessen/de/",
   "status": "open",
-  "fetched_at": "2026-12-13T09:42:11.372199+01:00",
+  "fetched_at": "2026-12-13T13:43:41.393830+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 3,
     "total": 11
   },
   "slopes": {
-    "open": 4,
+    "open": 3,
     "total": 15,
-    "open_km": 8.8,
+    "open_km": 5.4,
     "total_km": 22
   },
   "lifts_by_type": {
@@ -42,7 +42,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 3
     },
     "drag_lift": {
@@ -50,15 +50,15 @@
       "total": 5
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 2,
       "total": 8,
-      "open_km": 3.8,
+      "open_km": 0.4,
       "total_km": null
     },
     "intermediate": {
@@ -74,7 +74,7 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-13T09:30:10+01:00",
+  "lifts_updated_at": "2026-12-13T11:58:56+01:00",
   "details": "json/at/koessen.details.json",
   "season": null,
   "avalanche": {
@@ -99,7 +99,7 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
+    "published_at": "2026-12-13T10:04:14+01:00",
     "valid_from": "2026-12-12T17:00:00+01:00",
     "valid_until": "2026-12-13T17:00:00+01:00"
   },

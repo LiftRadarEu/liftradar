@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zermatt",
   "country": "ch",
-  "fetched_at": "2026-12-13T09:40:54.779181+01:00",
-  "updated_at": "2026-12-13T09:40:00+01:00",
+  "fetched_at": "2026-12-13T13:41:38.550156+01:00",
+  "updated_at": "2026-12-13T13:40:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "3S • Matterhorn Glacier Ride II",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2240,
       "capacity_per_hour": null,

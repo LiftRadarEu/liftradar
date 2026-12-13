@@ -15,7 +15,7 @@
   "website": "https://www.valthorens.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-13T09:40:54.784063+01:00",
+  "fetched_at": "2026-12-13T13:41:38.557143+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 150,
@@ -46,11 +46,11 @@
     ]
   },
   "lifts": {
-    "open": 22,
+    "open": 23,
     "total": 23
   },
   "slopes": {
-    "open": 63,
+    "open": 52,
     "total": 75,
     "open_km": null,
     "total_km": 150
@@ -73,19 +73,19 @@
       "total": 1
     },
     "gondola": {
-      "open": 8,
+      "open": 9,
       "total": 9
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 39,
+      "open": 32,
       "total": 42,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 20,
+      "open": 16,
       "total": 26,
       "open_km": null,
       "total_km": null

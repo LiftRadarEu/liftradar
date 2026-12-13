@@ -14,16 +14,35 @@
   "website": "https://www.la-norma.fr",
   "ski_region": "haute-maurienne-vanoise",
   "status": "closed",
-  "fetched_at": "2026-12-13T09:40:54.784414+01:00",
-  "status_from": "2026-12-12T12:33:19.722188+01:00",
+  "fetched_at": "2026-12-13T13:41:38.557581+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2025-04-02",
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Front de Neige La Norma",
+        "elevation_m": 1350,
+        "depth_cm": 10,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "De culture",
+        "condition_type": "artificial"
+      },
+      {
+        "name": "Norma 2",
+        "elevation_m": 2750,
+        "depth_cm": 80,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -74,6 +93,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/la-norma.details.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-11",
@@ -96,6 +116,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

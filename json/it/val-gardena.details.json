@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-gardena",
   "country": "it",
-  "fetched_at": "2026-12-13T08:21:27.960632+01:00",
-  "updated_at": "2026-12-11T21:00:06.175976+01:00",
+  "fetched_at": "2026-12-13T13:41:38.550484+01:00",
+  "updated_at": "2026-12-13T13:00:07.446968+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1151,7 +1151,7 @@
       "ref": null,
       "name": "Tramans",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 946,
       "map_length_m": 980,
       "capacity_per_hour": 1200,

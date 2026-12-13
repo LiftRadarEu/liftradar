@@ -18,16 +18,89 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-13T09:40:54.784579+01:00",
-  "status_from": "2026-12-13T08:21:27.965703+01:00",
+  "fetched_at": "2026-12-13T13:41:38.557837+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 300,
+    "valley_cm": 5,
+    "fresh_cm": 3,
+    "last_snowfall": "2026-12-12",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "Chamonix",
+        "elevation_m": 1035,
+        "depth_cm": 5,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Aiguille du Midi",
+        "elevation_m": 3842,
+        "depth_cm": 300,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Montenvers",
+        "elevation_m": 1913,
+        "depth_cm": 80,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Brévent",
+        "elevation_m": 2525,
+        "depth_cm": 154,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Flégère",
+        "elevation_m": 2385,
+        "depth_cm": 185,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Balme Tour-Vallorcine",
+        "elevation_m": 2270,
+        "depth_cm": 125,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Les Houches",
+        "elevation_m": 1900,
+        "depth_cm": 30,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Grands Montets",
+        "elevation_m": 2765,
+        "depth_cm": 280,
+        "fresh_cm": 3,
+        "temperature_c": null,
+        "condition": "Douce",
+        "condition_type": "packed"
+      }
+    ]
   },
   "lifts": {
     "open": 38,
@@ -90,6 +163,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/chamonix.details.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-03",
@@ -118,6 +192,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

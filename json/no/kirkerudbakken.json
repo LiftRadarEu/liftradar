@@ -14,15 +14,15 @@
   },
   "website": "https://kirkerudbakken.skiperformance.com/no/",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.973181+01:00",
+  "fetched_at": "2026-12-13T13:41:38.569599+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 70,
+    "mountain_cm": 80,
     "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Kjempebra forhold!",
-    "condition_type": null,
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -59,7 +59,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-11T09:19:58+01:00",
+  "lifts_updated_at": "2026-12-13T11:01:19+01:00",
   "details": "json/no/kirkerudbakken.details.json",
   "season": {
     "opens": {

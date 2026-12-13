@@ -18,7 +18,7 @@
   "website": "https://www.gitschberg-jochtal.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.960782+01:00",
+  "fetched_at": "2026-12-13T13:41:38.550663+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -47,20 +47,20 @@
         "condition_type": null
       },
       {
-        "name": "Main station up mountain Gitschberg",
-        "elevation_m": null,
-        "depth_cm": 40,
-        "fresh_cm": 10,
-        "temperature_c": 1.0,
-        "condition": null,
-        "condition_type": null
-      },
-      {
         "name": "Mountain station",
         "elevation_m": null,
         "depth_cm": 40,
         "fresh_cm": 10,
         "temperature_c": 4.0,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Main station up mountain Gitschberg",
+        "elevation_m": null,
+        "depth_cm": 40,
+        "fresh_cm": 10,
+        "temperature_c": 1.0,
         "condition": null,
         "condition_type": null
       }
@@ -147,7 +147,7 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
+    "published_at": "2026-12-13T10:04:14+01:00",
     "valid_from": "2026-12-12T17:00:00+01:00",
     "valid_until": "2026-12-13T17:00:00+01:00"
   },

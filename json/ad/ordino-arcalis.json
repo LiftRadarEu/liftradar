@@ -15,7 +15,7 @@
   },
   "website": "https://www.ordinoarcalis.com/",
   "status": "open",
-  "fetched_at": "2026-12-13T09:40:54.794997+01:00",
+  "fetched_at": "2026-12-13T13:41:38.575245+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -84,33 +84,12 @@
     },
     "closes": null
   },
-  "avalanche": {
-    "region_id": "AD-01",
-    "region": "North Zone",
-    "danger_level": null,
-    "danger": null,
-    "ratings": [
-      {
-        "level": "no_snow",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-12T00:00:00+01:00",
-    "valid_from": "2026-12-12T16:00:00+01:00",
-    "valid_until": "2026-12-13T15:59:59+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.ordinoarcalis.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.meteo.ad/",
         "attribution_required": null
       }
     ],

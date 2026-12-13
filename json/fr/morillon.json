@@ -15,16 +15,35 @@
   "website": "https://www.grand-massif.com",
   "linked_area": "grand-massif",
   "status": "closed",
-  "fetched_at": "2026-12-13T09:40:54.784647+01:00",
-  "status_from": "2026-12-12T12:33:19.722474+01:00",
+  "fetched_at": "2026-12-13T13:41:38.557921+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-11",
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "MORILLON LES ESSERTS",
+        "elevation_m": 1077,
+        "depth_cm": 5,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "SAIRON",
+        "elevation_m": 1714,
+        "depth_cm": 35,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -75,6 +94,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/morillon.details.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-01",
@@ -103,6 +123,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

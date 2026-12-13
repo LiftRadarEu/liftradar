@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "oetscher",
   "country": "at",
-  "fetched_at": "2026-12-13T09:40:54.777619+01:00",
-  "updated_at": "2026-12-13T08:24:12+01:00",
+  "fetched_at": "2026-12-13T13:41:38.547895+01:00",
+  "updated_at": "2026-12-13T11:49:13+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": "A",
       "name": "Ötscherbahn",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 1113,
       "map_length_m": 1120,
       "capacity_per_hour": 1797,
@@ -206,7 +206,7 @@
       "name": "Familienabfahrt",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 2730,
       "map_length_m": 2780,
       "map_bottom_m": 996,

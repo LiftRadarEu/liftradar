@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hemavan",
   "country": "se",
-  "fetched_at": "2026-12-13T09:40:54.793017+01:00",
+  "fetched_at": "2026-12-13T13:41:38.571195+01:00",
   "updated_at": null,
   "source": "https://hemavan.nu/",
   "lifts": [
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "I Centrumliften",
       "type": "other",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1070,
       "capacity_per_hour": null,

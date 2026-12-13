@@ -14,7 +14,7 @@
   },
   "website": "https://www.planneralm.at",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.958628+01:00",
+  "fetched_at": "2026-12-13T13:41:38.547768+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,9 +30,9 @@
     "total": 6
   },
   "slopes": {
-    "open": 11,
+    "open": 12,
     "total": 22,
-    "open_km": 8.4,
+    "open_km": 8.9,
     "total_km": 15
   },
   "lifts_by_type": {
@@ -51,9 +51,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 5,
       "total": 8,
-      "open_km": 2.9,
+      "open_km": 3.4,
       "total_km": null
     },
     "intermediate": {
@@ -69,7 +69,7 @@
       "total_km": 4
     }
   },
-  "lifts_updated_at": "2026-12-13T07:51:54+01:00",
+  "lifts_updated_at": "2026-12-13T11:51:15+01:00",
   "details": "json/at/planneralm.details.json",
   "season": null,
   "avalanche": null,

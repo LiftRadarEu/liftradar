@@ -14,8 +14,8 @@
   },
   "website": "https://www.valdezcaray.es",
   "status": "closed",
-  "fetched_at": "2026-12-13T08:21:27.975746+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-13T13:41:38.573363+01:00",
+  "status_from": "2026-12-13T08:21:27.975746+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -54,17 +54,11 @@
     }
   },
   "lifts_updated_at": null,
-  "details": "json/es/valdezcaray.details.json",
   "season": null,
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://www.valdezcaray.es/",
-        "attribution_required": null
-      }
-    ],
+    "conditions": [],
     "resort_info": [
       {
         "url": "https://openskimap.org/",

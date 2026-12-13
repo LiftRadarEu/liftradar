@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "dachstein-west",
   "country": "at",
-  "fetched_at": "2026-12-13T09:40:58.202475+01:00",
-  "updated_at": "2026-12-13T08:48:23+01:00",
+  "fetched_at": "2026-12-13T13:41:41.144409+01:00",
+  "updated_at": "2026-12-13T10:26:29+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -677,7 +677,7 @@
       "name": "10 Törleckabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 780,
       "map_bottom_m": 1466,

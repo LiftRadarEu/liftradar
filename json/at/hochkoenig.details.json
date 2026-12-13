@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochkoenig",
   "country": "at",
-  "fetched_at": "2026-12-13T09:40:58.202684+01:00",
+  "fetched_at": "2026-12-13T13:41:41.144653+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -621,6 +621,18 @@
       "map_top_m": 1890
     },
     {
+      "id": "slope-schreinerlochabfahrt",
+      "ref": null,
+      "name": "Schreinerlochabfahrt",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-schonanger",
       "ref": null,
       "name": "Schönanger",
@@ -751,18 +763,6 @@
       "map_length_m": 1400,
       "map_bottom_m": 1301,
       "map_top_m": 1673
-    },
-    {
-      "id": "slope-schreinerlochabfahrt",
-      "ref": null,
-      "name": "Schreinerlochabfahrt",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "slope-schreinerabfahrt",
@@ -1101,6 +1101,18 @@
       "map_top_m": 1732
     },
     {
+      "id": "slope-skiweg-zum-ortszemtrum",
+      "ref": null,
+      "name": "Skiweg zum Ortszemtrum",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-1-karbachalmabfahrt-muhlbach-schneeberg",
       "ref": null,
       "name": "1 Karbachalmabfahrt (Mühlbach, Schneeberg)",
@@ -1195,18 +1207,6 @@
       "map_length_m": 1570,
       "map_bottom_m": 1322,
       "map_top_m": 1716
-    },
-    {
-      "id": "slope-skiweg-zum-ortszemtrum",
-      "ref": null,
-      "name": "Skiweg zum Ortszemtrum",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "slope-knappensteig-mitterberg-hochkeil-muhlbach",

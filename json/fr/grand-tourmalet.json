@@ -15,16 +15,35 @@
   },
   "website": "https://www.tourmaletpicdumidi.com",
   "status": "closed",
-  "fetched_at": "2026-12-13T09:40:54.785027+01:00",
-  "status_from": "2026-12-12T12:33:19.722944+01:00",
+  "fetched_at": "2026-12-13T13:41:38.558411+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 20,
+    "valley_cm": 20,
     "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "last_snowfall": "2026-11-26",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "Pied de pistes 1800",
+        "elevation_m": 1800,
+        "depth_cm": 20,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Sommet 2500",
+        "elevation_m": 2500,
+        "depth_cm": 20,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -114,6 +133,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

@@ -12,16 +12,44 @@
   "website": "https://www.aussois.com",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-13T09:40:54.784434+01:00",
+  "fetched_at": "2026-12-13T13:41:38.557600+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 60,
+    "valley_cm": 10,
+    "fresh_cm": 60,
+    "last_snowfall": "2026-12-12",
+    "condition": "Dure",
+    "condition_type": "hard",
+    "stations": [
+      {
+        "name": "Fournache",
+        "elevation_m": 2700,
+        "depth_cm": 60,
+        "fresh_cm": 60,
+        "temperature_c": null,
+        "condition": "Dure",
+        "condition_type": "hard"
+      },
+      {
+        "name": "Aussois",
+        "elevation_m": 1530,
+        "depth_cm": 10,
+        "fresh_cm": 10,
+        "temperature_c": null,
+        "condition": "De culture",
+        "condition_type": "artificial"
+      },
+      {
+        "name": "Sommet Grand Jeu",
+        "elevation_m": 2190,
+        "depth_cm": 60,
+        "fresh_cm": 60,
+        "temperature_c": null,
+        "condition": "De printemps",
+        "condition_type": "spring"
+      }
+    ]
   },
   "lifts": {
     "open": 4,

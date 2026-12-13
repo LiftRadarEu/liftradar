@@ -17,51 +17,23 @@
   "website": "https://www.la-plagne.com",
   "linked_area": "paradiski",
   "status": "open",
-  "fetched_at": "2026-12-13T09:40:54.784099+01:00",
+  "fetched_at": "2026-12-13T13:41:38.557190+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 140,
-    "valley_cm": 25,
-    "fresh_cm": 1,
-    "last_snowfall": "2026-12-12",
-    "condition": "Soufflée",
-    "condition_type": "windblown",
-    "stations": [
-      {
-        "name": "Station",
-        "elevation_m": 2000,
-        "depth_cm": 80,
-        "fresh_cm": 1,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "Village",
-        "elevation_m": 1250,
-        "depth_cm": 25,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Humide",
-        "condition_type": "wet"
-      },
-      {
-        "name": "LIVE 3000",
-        "elevation_m": 3000,
-        "depth_cm": 140,
-        "fresh_cm": 1,
-        "temperature_c": null,
-        "condition": "Soufflée",
-        "condition_type": "windblown"
-      }
-    ]
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
-    "open": 68,
+    "open": 67,
     "total": 77
   },
   "slopes": {
-    "open": 92,
+    "open": 95,
     "total": 139,
     "open_km": null,
     "total_km": 225
@@ -76,11 +48,11 @@
       "total": 5
     },
     "chairlift": {
-      "open": 28,
+      "open": 29,
       "total": 29
     },
     "drag_lift": {
-      "open": 20,
+      "open": 18,
       "total": 27
     },
     "gondola": {
@@ -96,7 +68,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 15,
+      "open": 18,
       "total": 33,
       "open_km": null,
       "total_km": null

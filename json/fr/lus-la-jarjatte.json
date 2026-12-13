@@ -14,8 +14,8 @@
   },
   "website": "https://www.lesstationsdeladrome.fr/stations/lus-la-jarjatte/",
   "status": "no_report",
-  "fetched_at": "2026-12-13T09:40:54.785357+01:00",
-  "status_from": "2026-12-12T12:33:19.723341+01:00",
+  "fetched_at": "2026-12-13T13:41:38.558877+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -60,6 +60,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

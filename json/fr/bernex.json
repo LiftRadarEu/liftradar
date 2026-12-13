@@ -14,8 +14,8 @@
   },
   "website": "https://www.bernex.fr",
   "status": "closed",
-  "fetched_at": "2026-12-13T09:40:54.785403+01:00",
-  "status_from": "2026-12-12T12:33:19.723395+01:00",
+  "fetched_at": "2026-12-13T13:41:38.558935+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -66,6 +66,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

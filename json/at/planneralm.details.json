@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "planneralm",
   "country": "at",
-  "fetched_at": "2026-12-13T08:21:27.958628+01:00",
-  "updated_at": "2026-12-13T07:51:54+01:00",
+  "fetched_at": "2026-12-13T13:41:38.547768+01:00",
+  "updated_at": "2026-12-13T11:51:15+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -152,7 +152,7 @@
       "name": "3a",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 500,
       "map_length_m": 380,
       "map_bottom_m": 1692,

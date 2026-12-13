@@ -15,7 +15,7 @@
   "website": "https://www.kappl.com",
   "ski_region": "silvretta-skipass",
   "status": "open",
-  "fetched_at": "2026-12-13T08:22:49.060249+01:00",
+  "fetched_at": "2026-12-13T13:43:31.525019+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,18 +27,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 10
   },
   "slopes": {
-    "open": 15,
+    "open": 14,
     "total": 23,
-    "open_km": 32.0,
+    "open_km": 31.0,
     "total_km": 42
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-12T17:07:00+01:00",
+  "lifts_updated_at": "2026-12-13T10:19:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-11",
@@ -62,7 +62,7 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
+    "published_at": "2026-12-13T10:04:14+01:00",
     "valid_from": "2026-12-12T17:00:00+01:00",
     "valid_until": "2026-12-13T17:00:00+01:00"
   },

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "madonna-di-campiglio",
   "country": "it",
-  "fetched_at": "2026-12-13T08:21:27.961000+01:00",
+  "fetched_at": "2026-12-13T13:41:38.550947+01:00",
   "updated_at": null,
   "source": "https://www.ski.it/",
   "lifts": [
@@ -296,7 +296,7 @@
       "ref": null,
       "name": "Pancugolo",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 430,
       "capacity_per_hour": null,
@@ -696,6 +696,18 @@
       "map_top_m": 2064
     },
     {
+      "id": "slope-pradalago-provetti",
+      "ref": null,
+      "name": "Pradalago provetti",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 1150,
+      "map_length_m": 1280,
+      "map_bottom_m": 1765,
+      "map_top_m": 2006
+    },
+    {
       "id": "slope-miramonti",
       "ref": null,
       "name": "Miramonti",
@@ -718,18 +730,6 @@
       "map_length_m": 480,
       "map_bottom_m": 1961,
       "map_top_m": 2043
-    },
-    {
-      "id": "slope-pradalago-provetti",
-      "ref": null,
-      "name": "Pradalago provetti",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 1150,
-      "map_length_m": 1280,
-      "map_bottom_m": 1765,
-      "map_top_m": 2006
     },
     {
       "id": "slope-amazzonia",

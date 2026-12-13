@@ -14,19 +14,56 @@
   "website": "https://www.legrandbornand.com",
   "ski_region": "aravis",
   "status": "open",
-  "fetched_at": "2026-12-13T09:40:54.784507+01:00",
+  "fetched_at": "2026-12-13T13:41:38.557706+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 105,
+    "valley_cm": 0,
     "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "last_snowfall": "2026-12-11",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "VILLAGE",
+        "elevation_m": 1000,
+        "depth_cm": 0,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "CHINAILLON",
+        "elevation_m": 1300,
+        "depth_cm": 28,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Dure",
+        "condition_type": "hard"
+      },
+      {
+        "name": "LES PLANS",
+        "elevation_m": 1150,
+        "depth_cm": 10,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Douce",
+        "condition_type": "packed"
+      },
+      {
+        "name": "MONT-LACHAT",
+        "elevation_m": 2100,
+        "depth_cm": 105,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
-    "open": 8,
+    "open": 9,
     "total": 25
   },
   "slopes": {
@@ -41,7 +78,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 4,
+      "open": 5,
       "total": 10
     },
     "drag_lift": {

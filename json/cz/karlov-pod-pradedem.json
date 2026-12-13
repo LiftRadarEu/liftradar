@@ -15,15 +15,15 @@
   },
   "website": "https://www.skikarlov.cz",
   "status": "open",
-  "fetched_at": "2026-12-13T09:40:54.782761+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-13T13:41:38.555261+01:00",
+  "status_from": "2026-12-13T09:40:54.782761+01:00",
   "snow": {
-    "mountain_cm": 110,
-    "valley_cm": 50,
-    "fresh_cm": 10,
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "prachový",
-    "condition_type": "powder",
+    "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
@@ -77,17 +77,11 @@
     }
   },
   "lifts_updated_at": null,
-  "details": "json/cz/karlov-pod-pradedem.details.json",
   "season": null,
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://www.kudyznudy.cz/",
-        "attribution_required": null
-      }
-    ],
+    "conditions": [],
     "resort_info": []
   },
   "errors": []

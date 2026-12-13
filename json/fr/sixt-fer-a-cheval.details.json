@@ -1,0 +1,154 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "sixt-fer-a-cheval",
+  "country": "fr",
+  "fetched_at": "2026-12-13T13:41:38.557942+01:00",
+  "updated_at": null,
+  "source": "https://www.lumiplan.com/",
+  "lifts": [
+    {
+      "id": "lift-tk-balme",
+      "ref": null,
+      "name": "TK BALME",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 450,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 849,
+      "map_top_m": 934,
+      "stations": null
+    },
+    {
+      "id": "lift-tk-cascades",
+      "ref": null,
+      "name": "TK CASCADES",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 350,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 775,
+      "map_top_m": 836,
+      "stations": null
+    },
+    {
+      "id": "lift-tk-feulatiere",
+      "ref": null,
+      "name": "TK FEULATIERE",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 530,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 839,
+      "map_top_m": 937,
+      "stations": null
+    },
+    {
+      "id": "lift-tk-fontaines",
+      "ref": null,
+      "name": "TK FONTAINES",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 240,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 803,
+      "map_top_m": 836,
+      "stations": null
+    }
+  ],
+  "slopes": [
+    {
+      "id": "slope-combe",
+      "ref": null,
+      "name": "COMBE",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 740,
+      "map_bottom_m": 774,
+      "map_top_m": 837
+    },
+    {
+      "id": "slope-fontaines",
+      "ref": null,
+      "name": "FONTAINES",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 700,
+      "map_bottom_m": 773,
+      "map_top_m": 837
+    },
+    {
+      "id": "slope-balme",
+      "ref": null,
+      "name": "BALME",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 450,
+      "map_bottom_m": 848,
+      "map_top_m": 931
+    },
+    {
+      "id": "slope-feulatiere",
+      "ref": null,
+      "name": "FEULATIERE",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 670,
+      "map_bottom_m": 842,
+      "map_top_m": 938
+    },
+    {
+      "id": "slope-salvagny",
+      "ref": null,
+      "name": "SALVAGNY",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 710,
+      "map_bottom_m": 838,
+      "map_top_m": 934
+    },
+    {
+      "id": "slope-pepiniere",
+      "ref": null,
+      "name": "PEPINIERE",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 2100,
+      "map_bottom_m": 1501,
+      "map_top_m": 1697
+    }
+  ],
+  "bottom": {
+    "lat": 46.0446,
+    "lon": 6.76511,
+    "elevation_m": 775
+  },
+  "top": {
+    "lat": 46.0433,
+    "lon": 6.77611,
+    "elevation_m": 937
+  }
+}

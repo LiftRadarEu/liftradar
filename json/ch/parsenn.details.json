@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "parsenn",
   "country": "ch",
-  "fetched_at": "2026-12-13T09:40:54.779322+01:00",
+  "fetched_at": "2026-12-13T13:41:38.550337+01:00",
   "updated_at": null,
   "source": "https://www.davos.ch/",
   "lifts": [
@@ -112,6 +112,21 @@
       "stations": null
     },
     {
+      "id": "117",
+      "ref": null,
+      "name": "Meierhoftälli | 4er Sesselbahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1620,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2230,
+      "map_top_m": 2584,
+      "stations": null
+    },
+    {
       "id": "113",
       "ref": null,
       "name": "Kreuzweg | Skilift",
@@ -124,21 +139,6 @@
       "top_m": null,
       "map_bottom_m": 2334,
       "map_top_m": 2435,
-      "stations": null
-    },
-    {
-      "id": "117",
-      "ref": null,
-      "name": "Meierhoftälli | 4er Sesselbahn",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1620,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2230,
-      "map_top_m": 2584,
       "stations": null
     },
     {
@@ -315,6 +315,18 @@
       "map_top_m": 2215
     },
     {
+      "id": "125",
+      "ref": null,
+      "name": "Meierhofertäli",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": 2000,
+      "map_length_m": 1840,
+      "map_bottom_m": 2230,
+      "map_top_m": 2541
+    },
+    {
       "id": "129",
       "ref": null,
       "name": "Totalp Weissfluhjoch-Parsennhütte",
@@ -385,18 +397,6 @@
       "map_length_m": 7520,
       "map_bottom_m": 1338,
       "map_top_m": 2337
-    },
-    {
-      "id": "125",
-      "ref": null,
-      "name": "Meierhofertäli",
-      "difficulty": "easy",
-      "colour": "blue",
-      "status": "closed",
-      "length_m": 2000,
-      "map_length_m": 1840,
-      "map_bottom_m": 2230,
-      "map_top_m": 2541
     },
     {
       "id": "123",

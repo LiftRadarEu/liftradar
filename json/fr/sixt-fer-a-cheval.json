@@ -15,8 +15,8 @@
   "website": "https://www.haut-giffre.fr",
   "linked_area": "grand-massif",
   "status": "closed",
-  "fetched_at": "2026-12-13T09:40:54.784661+01:00",
-  "status_from": "2026-12-12T12:33:19.722489+01:00",
+  "fetched_at": "2026-12-13T13:41:38.557942+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -24,7 +24,17 @@
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "SALVAGNY",
+        "elevation_m": 760,
+        "depth_cm": 0,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -57,6 +67,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/sixt-fer-a-cheval.details.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-01",
@@ -85,6 +96,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

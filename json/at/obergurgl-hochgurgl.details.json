@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obergurgl-hochgurgl",
   "country": "at",
-  "fetched_at": "2026-12-13T09:42:13.959560+01:00",
-  "updated_at": "2026-12-13T09:40:27+01:00",
+  "fetched_at": "2026-12-13T13:43:48.624200+01:00",
+  "updated_at": "2026-12-13T13:43:15+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "8EUB Top Schermer 3000",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 1900,
       "map_length_m": 1940,
       "capacity_per_hour": 2393,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grandvalira",
   "country": "ad",
-  "fetched_at": "2026-12-13T09:40:54.794977+01:00",
-  "updated_at": "2026-12-13T09:41:00+01:00",
+  "fetched_at": "2026-12-13T13:41:38.575191+01:00",
+  "updated_at": "2026-12-13T11:09:00+01:00",
   "source": "https://www.grandvalira.com/",
   "lifts": [
     {
@@ -1613,7 +1613,7 @@
       "name": "Corb",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1080,
       "map_bottom_m": 2167,
@@ -2477,7 +2477,7 @@
       "name": "Pala Nova",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2110,
       "map_bottom_m": 2108,

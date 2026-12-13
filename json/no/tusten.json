@@ -13,15 +13,15 @@
   },
   "website": "https://www.tusten.no",
   "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.973053+01:00",
+  "fetched_at": "2026-12-13T13:41:38.569440+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
     "valley_cm": null,
-    "fresh_cm": 2,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Nysnø og nypreparert",
-    "condition_type": "fresh",
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -64,7 +64,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T09:45:37+01:00",
+  "lifts_updated_at": "2026-12-13T10:01:29+01:00",
   "details": "json/no/tusten.details.json",
   "season": {
     "opens": {
@@ -78,36 +78,13 @@
       "checked": null
     }
   },
-  "avalanche": {
-    "region_id": "NO-3023",
-    "region": "Romsdal",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wind_slab"
-    ],
-    "published_at": "2026-12-12T15:28:16+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-13T23:59:59+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/tusten/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.varsom.no/",
-        "attribution_required": null
       }
     ],
     "resort_info": []

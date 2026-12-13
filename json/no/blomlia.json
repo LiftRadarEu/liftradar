@@ -15,7 +15,7 @@
   },
   "website": "https://sunnfjordskisenter.fordeidrettslag.no/",
   "status": "no_report",
-  "fetched_at": "2026-12-13T09:40:54.792871+01:00",
+  "fetched_at": "2026-12-13T13:41:38.570983+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -35,35 +35,10 @@
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
-  "avalanche": {
-    "region_id": "NO-3027",
-    "region": "Indre Fjordane",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
-    ],
-    "published_at": "2026-12-12T15:28:17+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-13T23:59:59+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://www.varsom.no/",
-        "attribution_required": null
-      }
-    ],
+    "conditions": [],
     "resort_info": [
       {
         "url": "https://sunnfjordskisenter.fordeidrettslag.no/",

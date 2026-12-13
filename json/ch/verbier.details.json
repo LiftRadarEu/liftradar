@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "verbier",
   "country": "ch",
-  "fetched_at": "2026-12-13T09:40:54.779094+01:00",
-  "updated_at": "2026-12-13T09:42:00+01:00",
+  "fetched_at": "2026-12-13T13:41:38.550035+01:00",
+  "updated_at": "2026-12-13T13:43:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -521,7 +521,7 @@
       "name": "Lacs",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "open",
+      "status": "closed",
       "length_m": 800,
       "map_length_m": 700,
       "map_bottom_m": 2641,

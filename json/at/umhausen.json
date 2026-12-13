@@ -12,8 +12,8 @@
     "lon": 10.9565
   },
   "website": "https://www.oetztal.com",
-  "status": "closed",
-  "fetched_at": "2026-12-13T09:42:24.556571+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-13T13:44:07.592033+01:00",
   "status_from": "2026-12-11T09:45:41.954518+01:00",
   "snow": {
     "mountain_cm": null,
@@ -29,9 +29,9 @@
     "total": 3
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 4,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 4
   },
   "lifts_by_type": null,
@@ -60,7 +60,7 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
+    "published_at": "2026-12-13T10:04:14+01:00",
     "valid_from": "2026-12-12T17:00:00+01:00",
     "valid_until": "2026-12-13T17:00:00+01:00"
   },

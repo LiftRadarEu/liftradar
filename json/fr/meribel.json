@@ -15,23 +15,60 @@
   "website": "https://www.meribel.net",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-13T09:40:54.784048+01:00",
+  "fetched_at": "2026-12-13T13:41:38.557112+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 0,
+    "valley_cm": 0,
+    "fresh_cm": 1,
+    "last_snowfall": "2026-12-13",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "Meribel-Mottaret - MOTTARET CENTRE",
+        "elevation_m": 1800,
+        "depth_cm": 38,
+        "fresh_cm": 1,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Meribel-Mottaret - SAULIRE",
+        "elevation_m": 2700,
+        "depth_cm": 120,
+        "fresh_cm": 1,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Meribel-Alpina - STATION",
+        "elevation_m": 1450,
+        "depth_cm": 0,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Meribel-Alpina - ALTITUDE",
+        "elevation_m": 2952,
+        "depth_cm": 0,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
-    "open": 28,
+    "open": 27,
     "total": 41
   },
   "slopes": {
-    "open": 50,
+    "open": 48,
     "total": 78,
     "open_km": null,
     "total_km": 150
@@ -50,7 +87,7 @@
       "total": 8
     },
     "gondola": {
-      "open": 12,
+      "open": 11,
       "total": 12
     }
   },
@@ -62,7 +99,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 17,
+      "open": 15,
       "total": 30,
       "open_km": null,
       "total_km": null
