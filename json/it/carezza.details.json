@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "carezza",
   "country": "it",
-  "fetched_at": "2026-12-14T08:21:35.750875+01:00",
-  "updated_at": "2026-12-13T09:21:07.355245+01:00",
+  "fetched_at": "2026-12-14T09:40:55.793406+01:00",
+  "updated_at": "2026-12-14T09:20:14.967771+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -137,7 +137,7 @@
       "ref": null,
       "name": "Le Pope",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 527,
       "map_length_m": 510,
       "capacity_per_hour": 800,
@@ -200,7 +200,7 @@
       "ref": null,
       "name": "Pra di Tori",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 1059,
       "map_length_m": 1130,
       "capacity_per_hour": 2000,
@@ -318,18 +318,6 @@
       "map_top_m": 1730
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:5_182269",
-      "ref": null,
-      "name": "Frommer",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 700,
-      "map_length_m": 220,
-      "map_bottom_m": 1931,
-      "map_top_m": 1974
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:5_1772021256",
       "ref": null,
       "name": "Frommer",
@@ -340,6 +328,18 @@
       "map_length_m": 380,
       "map_bottom_m": 1904,
       "map_top_m": 1940
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:5_182269",
+      "ref": null,
+      "name": "Frommer",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 700,
+      "map_length_m": 220,
+      "map_bottom_m": 1931,
+      "map_top_m": 1974
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:5_182284",
@@ -419,7 +419,7 @@
       "name": "Latemarwiesen",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1350,
       "map_length_m": 1580,
       "map_bottom_m": 1801,
@@ -431,7 +431,7 @@
       "name": "Le Pope",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 600,
       "map_length_m": 520,
       "map_bottom_m": 1754,
@@ -503,7 +503,7 @@
       "name": "Pra di Tori",
       "difficulty": "difficult",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 850,
       "map_length_m": 1250,
       "map_bottom_m": 1755,
@@ -515,7 +515,7 @@
       "name": "Pra di Tori",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 700,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -527,7 +527,7 @@
       "name": "Skiweg Latmoralm",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 600,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -546,18 +546,6 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:5_182274",
-      "ref": null,
-      "name": "Tschein",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 1220,
-      "map_length_m": 240,
-      "map_bottom_m": 1928,
-      "map_top_m": 2007
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:5_2637838",
       "ref": null,
       "name": "Tschein",
@@ -568,6 +556,18 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:5_182274",
+      "ref": null,
+      "name": "Tschein",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 1220,
+      "map_length_m": 240,
+      "map_bottom_m": 1928,
+      "map_top_m": 2007
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:5_182280",

@@ -15,42 +15,23 @@
   "website": "https://www.valthorens.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.757829+01:00",
+  "fetched_at": "2026-12-14T09:40:55.797534+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 150,
-    "valley_cm": 80,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-12",
-    "condition": "Douce",
-    "condition_type": "packed",
-    "stations": [
-      {
-        "name": "Station",
-        "elevation_m": 2300,
-        "depth_cm": 80,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Altitude",
-        "elevation_m": 3200,
-        "depth_cm": 150,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
-    "open": 23,
+    "open": 22,
     "total": 23
   },
   "slopes": {
-    "open": 65,
+    "open": 64,
     "total": 75,
     "open_km": null,
     "total_km": 150
@@ -73,7 +54,7 @@
       "total": 1
     },
     "gondola": {
-      "open": 9,
+      "open": 8,
       "total": 9
     }
   },
@@ -91,7 +72,7 @@
       "total_km": null
     },
     "difficult": {
-      "open": 5,
+      "open": 4,
       "total": 7,
       "open_km": null,
       "total_km": null

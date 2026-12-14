@@ -14,8 +14,8 @@
     "lon": 8.1925
   },
   "website": "https://www.san-domenico.com/",
-  "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.962037+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-14T09:40:55.794614+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,18 +27,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 0,
     "total": 6
   },
   "slopes": {
-    "open": 2,
+    "open": 0,
     "total": 18,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 35
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "chairlift": {
@@ -46,15 +46,15 @@
       "total": 3
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 2,
+      "open": 0,
       "total": 18,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     }
   },
@@ -83,9 +83,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-14T00:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-15T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

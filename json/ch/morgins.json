@@ -13,22 +13,22 @@
   },
   "website": "https://www.regiondentsdumidi.ch",
   "linked_area": "portes-du-soleil",
-  "status": "open",
-  "fetched_at": "2026-12-13T09:40:54.778798+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-14T09:40:55.792740+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 82,
-    "valley_cm": 8,
-    "fresh_cm": 0,
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "mainly: hard / partially: powder",
-    "condition_type": "hard",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Les Collines (SLF)",
         "elevation_m": 2022,
-        "depth_cm": 82,
-        "fresh_cm": 0,
+        "depth_cm": 83,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,7 +36,7 @@
       {
         "name": "Morgins (SLF)",
         "elevation_m": 1320,
-        "depth_cm": 8,
+        "depth_cm": 5,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -45,18 +45,18 @@
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 0,
     "total": 17
   },
   "slopes": {
-    "open": 4,
+    "open": 0,
     "total": 31,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 46
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
@@ -64,35 +64,35 @@
       "total": 5
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 10
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 0,
       "total": 18,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 10,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     },
     "difficult": {
       "open": 0,
       "total": 3,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-13T08:51:00+01:00",
+  "lifts_updated_at": "2026-12-14T07:31:00+01:00",
   "details": "json/ch/morgins.details.json",
   "season": null,
   "avalanche": {
@@ -109,11 +109,11 @@
       }
     ],
     "problems": [
-      "new_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "schladming",
   "country": "at",
-  "fetched_at": "2026-12-14T08:21:35.748404+01:00",
+  "fetched_at": "2026-12-14T09:40:55.791803+01:00",
   "updated_at": null,
   "source": "https://www.schladming-dachstein.at/",
   "lifts": [
@@ -97,6 +97,21 @@
       "stations": null
     },
     {
+      "id": "lift-marchenwiesebahn",
+      "ref": null,
+      "name": "Märchenwiesebahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 710,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1700,
+      "map_top_m": 1901,
+      "stations": null
+    },
+    {
       "id": "lift-weitmooslift",
       "ref": null,
       "name": "Weitmooslift",
@@ -124,6 +139,21 @@
       "top_m": null,
       "map_bottom_m": 1655,
       "map_top_m": 1789,
+      "stations": null
+    },
+    {
+      "id": "lift-burgstallalmbahn",
+      "ref": null,
+      "name": "Burgstallalmbahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1040,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1568,
+      "map_top_m": 1900,
       "stations": null
     },
     {
@@ -184,36 +214,6 @@
       "top_m": null,
       "map_bottom_m": 1749,
       "map_top_m": 1750,
-      "stations": null
-    },
-    {
-      "id": "lift-marchenwiesebahn",
-      "ref": null,
-      "name": "Märchenwiesebahn",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 710,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1700,
-      "map_top_m": 1901,
-      "stations": null
-    },
-    {
-      "id": "lift-burgstallalmbahn",
-      "ref": null,
-      "name": "Burgstallalmbahn",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1040,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1568,
-      "map_top_m": 1900,
       "stations": null
     },
     {

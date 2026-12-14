@@ -18,13 +18,13 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.758556+01:00",
+  "fetched_at": "2026-12-14T09:40:55.797973+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 300,
     "valley_cm": 5,
-    "fresh_cm": 13,
-    "last_snowfall": "2026-12-13",
+    "fresh_cm": 15,
+    "last_snowfall": "2026-12-14",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
@@ -67,8 +67,8 @@
       {
         "name": "Flégère",
         "elevation_m": 2385,
-        "depth_cm": 182,
-        "fresh_cm": 7,
+        "depth_cm": 195,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -103,11 +103,11 @@
     ]
   },
   "lifts": {
-    "open": 38,
+    "open": 36,
     "total": 62
   },
   "slopes": {
-    "open": 70,
+    "open": 69,
     "total": 116,
     "open_km": null,
     "total_km": 139
@@ -134,11 +134,11 @@
       "total": 1
     },
     "gondola": {
-      "open": 8,
+      "open": 7,
       "total": 9
     },
     "other": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
@@ -156,7 +156,7 @@
       "total_km": null
     },
     "difficult": {
-      "open": 6,
+      "open": 5,
       "total": 17,
       "open_km": null,
       "total_km": null

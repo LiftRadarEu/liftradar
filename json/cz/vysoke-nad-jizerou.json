@@ -14,8 +14,8 @@
   },
   "website": "https://www.skisachty.cz",
   "status": "closed",
-  "fetched_at": "2026-12-13T13:41:38.554847+01:00",
-  "status_from": "2026-12-13T08:21:27.963592+01:00",
+  "fetched_at": "2026-12-14T09:40:55.796136+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -56,11 +56,17 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/cz/vysoke-nad-jizerou.details.json",
   "season": null,
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.kudyznudy.cz/",
+        "attribution_required": null
+      }
+    ],
     "resort_info": []
   },
   "errors": []

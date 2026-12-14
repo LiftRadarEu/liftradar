@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "tauplitz",
   "country": "at",
-  "fetched_at": "2026-12-14T08:21:35.748108+01:00",
-  "updated_at": "2026-12-14T07:44:28+01:00",
+  "fetched_at": "2026-12-14T09:40:55.791610+01:00",
+  "updated_at": "2026-12-14T09:05:19+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "Grafenwiesenlift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 340,
       "capacity_per_hour": null,
@@ -305,7 +305,7 @@
       "name": "Grafenwiese",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 900,
       "map_length_m": null,
       "map_bottom_m": null,

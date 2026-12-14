@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bad-gastein-bad-hofgastein",
   "country": "at",
-  "fetched_at": "2026-12-14T08:21:39.277719+01:00",
-  "updated_at": "2026-12-14T08:03:34+01:00",
+  "fetched_at": "2026-12-14T09:40:59.206123+01:00",
+  "updated_at": "2026-12-14T09:40:30+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "8 Hohe Scharte Bahn",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 776,
       "map_length_m": 820,
       "capacity_per_hour": 1434,
@@ -365,7 +365,7 @@
       "name": "H5 Hohe Scharte Süd",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1000,
       "map_length_m": null,
       "map_bottom_m": null,

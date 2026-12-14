@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "courmayeur",
   "country": "it",
-  "fetched_at": "2026-12-14T08:21:35.751099+01:00",
-  "updated_at": "2026-12-14T08:02:00+01:00",
+  "fetched_at": "2026-12-14T09:40:55.793553+01:00",
+  "updated_at": "2026-12-14T09:00:00+01:00",
   "source": "https://www.courmayeur-montblanc.com/",
   "lifts": [
     {
@@ -221,7 +221,7 @@
       "ref": null,
       "name": "Chiecco",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 290,
       "capacity_per_hour": null,

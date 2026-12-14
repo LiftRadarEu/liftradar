@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "saas-fee",
   "country": "ch",
-  "fetched_at": "2026-12-14T08:21:35.750028+01:00",
-  "updated_at": "2026-12-14T07:40:21+01:00",
+  "fetched_at": "2026-12-14T09:40:55.792804+01:00",
+  "updated_at": "2026-12-14T09:39:23+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -191,7 +191,7 @@
       "ref": "15",
       "name": "Längfluh Sessel",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1170,
       "capacity_per_hour": null,

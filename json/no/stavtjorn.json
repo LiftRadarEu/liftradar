@@ -14,7 +14,7 @@
   },
   "website": "https://www.stavtjornalpin.no",
   "status": "closed",
-  "fetched_at": "2026-12-13T13:41:38.569423+01:00",
+  "fetched_at": "2026-12-14T09:40:55.804667+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -63,13 +63,36 @@
   },
   "lifts_updated_at": "2026-02-14T08:19:34+01:00",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3037",
+    "region": "Heiane",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "new_snow"
+    ],
+    "published_at": "2026-12-13T15:24:50+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-14T23:59:59+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/stavtjorn/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

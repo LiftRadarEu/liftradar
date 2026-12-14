@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-norma",
   "country": "fr",
-  "fetched_at": "2026-12-13T13:41:38.557581+01:00",
+  "fetched_at": "2026-12-14T09:40:55.797813+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -415,9 +415,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 710,
+      "map_bottom_m": 1799,
+      "map_top_m": 1951
     },
     {
       "id": "slope-les-blanchons",
@@ -463,9 +463,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 710,
-      "map_bottom_m": 1799,
-      "map_top_m": 1951
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-les-myrtilles",

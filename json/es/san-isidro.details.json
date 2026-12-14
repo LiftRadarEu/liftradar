@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "san-isidro",
   "country": "es",
-  "fetched_at": "2026-12-13T13:41:38.573594+01:00",
-  "updated_at": "2026-12-11T12:00:00+01:00",
+  "fetched_at": "2026-12-14T09:40:55.807145+01:00",
+  "updated_at": "2026-12-14T12:00:00+01:00",
   "source": "https://www.nieveleonsanisidro.com/",
   "lifts": [
     {
@@ -43,12 +43,12 @@
       "type": "carpet",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 140,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1686,
-      "map_top_m": 1707,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "carpet",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 140,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1686,
-      "map_top_m": 1707,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {

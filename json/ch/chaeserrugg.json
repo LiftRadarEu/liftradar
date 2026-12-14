@@ -15,13 +15,13 @@
   },
   "website": "https://www.chaeserrugg.ch",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.748988+01:00",
+  "fetched_at": "2026-12-14T09:40:55.792195+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
     "valley_cm": 105,
     "fresh_cm": 10,
-    "last_snowfall": "2026-12-11",
+    "last_snowfall": "2026-12-13",
     "condition": null,
     "condition_type": null,
     "stations": [
@@ -46,7 +46,7 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 14
   },
   "slopes": {
@@ -77,7 +77,7 @@
       "total": 1
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 2
     }
   },
@@ -107,7 +107,7 @@
       "total_km": 7
     }
   },
-  "lifts_updated_at": "2026-12-14T08:04:00+01:00",
+  "lifts_updated_at": "2026-12-14T08:44:00+01:00",
   "details": "json/ch/chaeserrugg.details.json",
   "season": null,
   "avalanche": {

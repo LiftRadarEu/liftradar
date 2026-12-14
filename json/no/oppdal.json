@@ -13,7 +13,7 @@
   },
   "website": "https://www.alpinco.com/no/oppdal",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.769617+01:00",
+  "fetched_at": "2026-12-14T09:40:55.804285+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -25,34 +25,34 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 1,
     "total": 15
   },
   "slopes": {
-    "open": 5,
+    "open": 2,
     "total": 34,
     "open_km": null,
     "total_km": 41
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "other": {
-      "open": 3,
+      "open": 1,
       "total": 14
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 1,
       "total": 25,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 3,
+      "open": 1,
       "total": 5,
       "open_km": null,
       "total_km": null
@@ -78,13 +78,36 @@
       "checked": null
     }
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3022",
+    "region": "Trollheimen",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-13T15:24:50+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-14T23:59:59+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/oppdal/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "beitostolen",
   "country": "no",
-  "fetched_at": "2026-12-14T08:21:35.769813+01:00",
-  "updated_at": "2026-12-13T11:18:07+01:00",
+  "fetched_at": "2026-12-14T09:40:55.804412+01:00",
+  "updated_at": "2026-12-14T09:09:37+01:00",
   "source": "https://fnugg.no/beitostolen/",
   "lifts": [
     {
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "Bitihorn-Expressen",
       "type": "other",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 750,
       "capacity_per_hour": null,
@@ -263,7 +263,7 @@
       "name": "Stolheisbakken",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 790,
       "map_bottom_m": 905,

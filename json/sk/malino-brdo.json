@@ -14,8 +14,8 @@
     "lon": 19.2725
   },
   "website": "https://skipark.sk",
-  "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.969776+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-14T09:40:55.801673+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,40 +27,40 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 0,
     "total": 8
   },
   "slopes": {
-    "open": 2,
+    "open": 0,
     "total": 9,
-    "open_km": 1.4,
+    "open_km": 0.0,
     "total_km": 10
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 6
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 0,
       "total": 2,
-      "open_km": 0.2,
+      "open_km": 0.0,
       "total_km": 1
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 5,
-      "open_km": 1.2,
+      "open_km": 0.0,
       "total_km": 6
     },
     "other": {
@@ -91,9 +91,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-13T07:59:17+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-14T00:00:00+01:00"
+    "published_at": "2026-12-13T17:00:00+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-15T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

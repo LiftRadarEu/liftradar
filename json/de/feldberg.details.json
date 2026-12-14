@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "feldberg",
   "country": "de",
-  "fetched_at": "2026-12-13T13:41:38.566544+01:00",
-  "updated_at": "2026-12-13T12:06:08+01:00",
+  "fetched_at": "2026-12-14T09:40:55.803010+01:00",
+  "updated_at": "2026-12-14T08:30:45+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -331,9 +331,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 990,
-      "map_bottom_m": 1132,
-      "map_top_m": 1367
+      "map_length_m": 890,
+      "map_bottom_m": 1148,
+      "map_top_m": 1354
     },
     {
       "id": "R_406660",
@@ -343,9 +343,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 890,
-      "map_bottom_m": 1148,
-      "map_top_m": 1354
+      "map_length_m": 990,
+      "map_bottom_m": 1132,
+      "map_top_m": 1367
     },
     {
       "id": "R_406663",

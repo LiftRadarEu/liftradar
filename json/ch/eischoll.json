@@ -14,7 +14,7 @@
   },
   "website": "https://www.eischoll.ch",
   "status": "closed",
-  "fetched_at": "2026-12-13T09:40:54.778285+01:00",
+  "fetched_at": "2026-12-14T09:40:55.792303+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,8 +27,8 @@
       {
         "name": "Chiematte (SLF)",
         "elevation_m": 2205,
-        "depth_cm": 108,
-        "fresh_cm": 0,
+        "depth_cm": 109,
+        "fresh_cm": 9,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -107,12 +107,12 @@
       }
     ],
     "problems": [
-      "new_snow",
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

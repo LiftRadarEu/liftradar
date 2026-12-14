@@ -1,0 +1,20 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "charmey",
+  "country": "ch",
+  "fetched_at": "2026-12-14T09:40:55.792234+01:00",
+  "updated_at": null,
+  "source": null,
+  "lifts": null,
+  "slopes": null,
+  "bottom": {
+    "lat": 46.61862,
+    "lon": 7.1689,
+    "elevation_m": 871
+  },
+  "top": {
+    "lat": 46.62646,
+    "lon": 7.20805,
+    "elevation_m": 1618
+  }
+}

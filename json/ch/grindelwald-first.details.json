@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grindelwald-first",
   "country": "ch",
-  "fetched_at": "2026-12-13T13:41:38.550288+01:00",
-  "updated_at": "2026-12-13T10:20:10+01:00",
+  "fetched_at": "2026-12-14T09:40:55.793205+01:00",
+  "updated_at": "2026-12-14T06:00:13+01:00",
   "source": "https://www.jungfrau.ch/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "Grindel",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1070,
       "capacity_per_hour": null,
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "Schreckfeld - First",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 5290,
       "capacity_per_hour": null,
@@ -167,7 +167,7 @@
       "name": "7 Faxhubel Ost",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1530,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -270,42 +270,6 @@
       "map_top_m": null
     },
     {
-      "id": "grindelwald_first_track_170_5_bort_direkt",
-      "ref": null,
-      "name": "5 Bort direkt",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": 2580,
-      "map_length_m": 1250,
-      "map_bottom_m": 1563,
-      "map_top_m": 1903
-    },
-    {
-      "id": "grindelwald_first_track_171_16_faxhubel_west",
-      "ref": null,
-      "name": "16 Faxhubel West",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1050,
-      "map_length_m": 560,
-      "map_bottom_m": 1773,
-      "map_top_m": 1949
-    },
-    {
-      "id": "grindelwald_first_track_172_6_schreckfeld_-_egg",
-      "ref": null,
-      "name": "6 Schreckfeld - Egg",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1070,
-      "map_length_m": 200,
-      "map_bottom_m": 1903,
-      "map_top_m": 1920
-    },
-    {
       "id": "grindelwald_first_track_130_21_bort_-_muehlebach",
       "ref": null,
       "name": "21 Bort - Mühlebach",
@@ -347,7 +311,7 @@
       "name": "3 Berme",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 3280,
       "map_length_m": 1470,
       "map_bottom_m": 1980,
@@ -460,6 +424,42 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
+    },
+    {
+      "id": "grindelwald_first_track_170_5_bort_direkt",
+      "ref": null,
+      "name": "5 Bort direkt",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "closed",
+      "length_m": 2580,
+      "map_length_m": 1250,
+      "map_bottom_m": 1563,
+      "map_top_m": 1903
+    },
+    {
+      "id": "grindelwald_first_track_171_16_faxhubel_west",
+      "ref": null,
+      "name": "16 Faxhubel West",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1050,
+      "map_length_m": 560,
+      "map_bottom_m": 1773,
+      "map_top_m": 1949
+    },
+    {
+      "id": "grindelwald_first_track_172_6_schreckfeld_-_egg",
+      "ref": null,
+      "name": "6 Schreckfeld - Egg",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1070,
+      "map_length_m": 200,
+      "map_bottom_m": 1903,
+      "map_top_m": 1920
     }
   ],
   "bottom": {

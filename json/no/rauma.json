@@ -15,7 +15,7 @@
   },
   "website": "https://www.raumaskisenter.com",
   "status": "closed",
-  "fetched_at": "2026-12-13T13:41:38.570556+01:00",
+  "fetched_at": "2026-12-14T09:40:55.805453+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -52,13 +52,36 @@
   },
   "lifts_updated_at": "2026-04-10T13:23:47+02:00",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3023",
+    "region": "Romsdal",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-13T15:24:50+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-14T23:59:59+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/rauma/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

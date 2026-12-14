@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "stubaier-gletscher",
   "country": "at",
-  "fetched_at": "2026-12-14T08:23:37.170797+01:00",
-  "updated_at": "2026-12-14T08:06:25+01:00",
+  "fetched_at": "2026-12-14T09:42:49.420986+01:00",
+  "updated_at": "2026-12-14T09:34:46+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "Fernau",
       "type": "chairlift",
-      "status": "open",
+      "status": "preparation",
       "length_m": 2067,
       "map_length_m": 2110,
       "capacity_per_hour": 2400,
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "Pfaffengrat",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 323,
       "map_length_m": 320,
       "capacity_per_hour": 1200,

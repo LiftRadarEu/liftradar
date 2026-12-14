@@ -13,8 +13,8 @@
     "lon": 12.9632
   },
   "website": "https://www.branas.se/",
-  "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.974431+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-14T09:40:55.805898+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,50 +26,50 @@
     "stations": []
   },
   "lifts": {
-    "open": 20,
+    "open": 0,
     "total": 33
   },
   "slopes": {
-    "open": 23,
+    "open": 0,
     "total": 35,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": null
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 0,
       "total": 4
     },
     "chairlift": {
-      "open": 3,
+      "open": 0,
       "total": 3
     },
     "drag_lift": {
-      "open": 14,
+      "open": 0,
       "total": 25
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 21,
+      "open": 0,
       "total": 30,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     },
     "intermediate": {
-      "open": 2,
+      "open": 0,
       "total": 3,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     },
     "difficult": {
       "open": 0,
       "total": 2,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     }
   },

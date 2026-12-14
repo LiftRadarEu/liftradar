@@ -15,13 +15,13 @@
   },
   "website": "https://www.karwendel-bergbahn.at",
   "status": "closed",
-  "fetched_at": "2026-12-13T13:43:32.769386+01:00",
+  "fetched_at": "2026-12-14T09:42:30.557810+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-26",
+    "last_snowfall": "2026-12-14",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -60,22 +60,23 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": "treeline",
+        "upper_bound": 1800,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": "treeline",
+        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T10:04:14+01:00",
-    "valid_from": "2026-12-12T17:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-13T17:11:21+01:00",
+    "valid_from": "2026-12-13T17:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

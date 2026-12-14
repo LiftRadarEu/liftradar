@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ordino-arcalis",
   "country": "ad",
-  "fetched_at": "2026-12-14T08:21:35.775125+01:00",
-  "updated_at": "2026-12-13T09:37:00+01:00",
+  "fetched_at": "2026-12-14T09:40:55.807624+01:00",
+  "updated_at": "2026-12-14T08:45:00+01:00",
   "source": "https://www.ordinoarcalis.com/",
   "lifts": [
     {
@@ -161,7 +161,7 @@
       "ref": null,
       "name": "Orris",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 380,
       "capacity_per_hour": null,
@@ -314,7 +314,7 @@
       "name": "La Basera",
       "difficulty": "easy",
       "colour": "green",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1860,
       "map_bottom_m": 2107,

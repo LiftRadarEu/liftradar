@@ -15,7 +15,7 @@
   },
   "website": "https://gausta.com/gausta-skisenter",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.769646+01:00",
+  "fetched_at": "2026-12-14T09:40:55.804305+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -76,13 +76,36 @@
       "checked": null
     }
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3035",
+    "region": "Vest-Telemark",
+    "danger_level": 1,
+    "danger": "low",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-13T15:24:50+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-14T23:59:59+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/gausta/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

@@ -15,12 +15,12 @@
   },
   "website": "https://www.vossresort.no/",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.769716+01:00",
+  "fetched_at": "2026-12-14T09:40:55.804350+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 75,
+    "mountain_cm": 80,
     "valley_cm": 55,
-    "fresh_cm": 18,
+    "fresh_cm": 20,
     "last_snowfall": null,
     "condition": "Nypreparert med pudder",
     "condition_type": "powder",
@@ -76,7 +76,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T08:05:12+01:00",
+  "lifts_updated_at": "2026-12-14T09:11:38+01:00",
   "details": "json/no/voss.details.json",
   "season": {
     "opens": {
@@ -90,13 +90,36 @@
       "checked": null
     }
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3031",
+    "region": "Voss",
+    "danger_level": 3,
+    "danger": "considerable",
+    "ratings": [
+      {
+        "level": "considerable",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-13T15:24:50+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-14T23:59:59+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/voss/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

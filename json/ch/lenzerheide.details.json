@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "lenzerheide",
   "country": "ch",
-  "fetched_at": "2026-12-14T08:21:35.749678+01:00",
-  "updated_at": "2026-12-14T08:15:00+01:00",
+  "fetched_at": "2026-12-14T09:40:55.792603+01:00",
+  "updated_at": "2026-12-14T09:36:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -236,7 +236,7 @@
       "ref": null,
       "name": "N • Pradafenz",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 700,
       "capacity_per_hour": null,

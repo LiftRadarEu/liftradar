@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "kitzsteinhorn",
   "country": "at",
-  "fetched_at": "2026-12-14T08:21:35.743751+01:00",
-  "updated_at": "2026-12-14T08:05:47+01:00",
+  "fetched_at": "2026-12-14T09:40:55.789097+01:00",
+  "updated_at": "2026-12-14T09:25:16+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -527,7 +527,7 @@
       "name": "10 Rettenwandpiste 1",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1200,
       "map_bottom_m": 2418,
@@ -743,7 +743,7 @@
       "name": "10a Rettenwandpiste 2",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

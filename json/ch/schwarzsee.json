@@ -14,7 +14,7 @@
   },
   "website": "https://www.schwarzsee.ch",
   "status": "closed",
-  "fetched_at": "2026-12-13T13:41:38.549765+01:00",
+  "fetched_at": "2026-12-14T09:40:55.792843+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,8 +27,8 @@
       {
         "name": "Fochsen (SLF)",
         "elevation_m": 1707,
-        "depth_cm": 100,
-        "fresh_cm": 0,
+        "depth_cm": 102,
+        "fresh_cm": 9,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -79,7 +79,7 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-13T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-14T09:30:00+01:00",
   "details": "json/ch/schwarzsee.details.json",
   "season": {
     "opens": {
@@ -107,11 +107,11 @@
       }
     ],
     "problems": [
-      "new_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

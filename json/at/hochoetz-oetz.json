@@ -16,19 +16,19 @@
   "website": "https://www.oetztal.com",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-14T08:23:09.389891+01:00",
+  "fetched_at": "2026-12-14T09:42:26.524747+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
     "valley_cm": 5,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-11",
+    "last_snowfall": "2026-12-13",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 12,
+    "open": 13,
     "total": 15
   },
   "slopes": {
@@ -47,7 +47,7 @@
       "total": 6
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 5
     },
     "gondola": {
@@ -81,7 +81,7 @@
       "total_km": 4
     }
   },
-  "lifts_updated_at": "2026-12-14T08:17:47+01:00",
+  "lifts_updated_at": "2026-12-14T09:39:31+01:00",
   "details": "json/at/hochoetz-oetz.details.json",
   "season": null,
   "avalanche": {

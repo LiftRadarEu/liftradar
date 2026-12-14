@@ -16,7 +16,7 @@
   },
   "website": "https://mujkralicak.cz",
   "status": "closed",
-  "fetched_at": "2026-12-13T09:40:54.782712+01:00",
+  "fetched_at": "2026-12-14T09:40:55.796338+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -68,12 +68,36 @@
   "lifts_updated_at": null,
   "details": "json/cz/kralicak.details.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "CZ-06",
+    "region": "Jeseníky",
+    "danger_level": 1,
+    "danger": "low",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "new_snow",
+      "wind_slab"
+    ],
+    "published_at": "2026-12-14T07:57:00+01:00",
+    "valid_from": "2026-12-14T07:57:00+01:00",
+    "valid_until": "2026-12-15T07:57:00+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "geilo",
   "country": "no",
-  "fetched_at": "2026-12-14T08:21:35.769560+01:00",
-  "updated_at": "2026-12-13T08:43:34+01:00",
+  "fetched_at": "2026-12-14T09:40:55.804247+01:00",
+  "updated_at": "2026-12-14T09:22:18+01:00",
   "source": "https://fnugg.no/geilo/",
   "lifts": [
     {
@@ -446,7 +446,7 @@
       "name": "26-Geiloløypa",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -782,7 +782,7 @@
       "name": "59-Asle-løypa",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1310,
       "map_bottom_m": 779,

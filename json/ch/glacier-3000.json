@@ -16,7 +16,7 @@
   "website": "https://www.glacier3000.ch",
   "ski_region": "gstaad",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.749315+01:00",
+  "fetched_at": "2026-12-14T09:40:55.792388+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 358,
@@ -47,13 +47,13 @@
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 7,
     "total": 11
   },
   "slopes": {
-    "open": 7,
+    "open": 5,
     "total": 17,
-    "open_km": 15.2,
+    "open_km": 12.4,
     "total_km": 32
   },
   "lifts_by_type": {
@@ -66,15 +66,15 @@
       "total": 3
     },
     "drag_lift": {
-      "open": 3,
+      "open": 2,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 1,
       "total": 6,
-      "open_km": 4.4,
+      "open_km": 1.6,
       "total_km": 10
     },
     "intermediate": {
@@ -96,7 +96,7 @@
       "total_km": 6
     }
   },
-  "lifts_updated_at": "2026-12-14T04:00:00+01:00",
+  "lifts_updated_at": "2026-12-14T09:16:00+01:00",
   "details": "json/ch/glacier-3000.details.json",
   "season": {
     "opens": {

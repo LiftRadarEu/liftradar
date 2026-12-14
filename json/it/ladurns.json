@@ -16,21 +16,21 @@
   "website": "https://www.ladurns.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.751593+01:00",
+  "fetched_at": "2026-12-14T09:40:55.793918+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 50,
+    "mountain_cm": 55,
     "valley_cm": 20,
-    "fresh_cm": 20,
-    "last_snowfall": "2026-12-12",
+    "fresh_cm": 10,
+    "last_snowfall": "2026-12-14",
     "condition": null,
     "condition_type": null,
     "stations": [
       {
         "name": "Montain Station Ladurns",
         "elevation_m": null,
-        "depth_cm": 50,
-        "fresh_cm": 20,
+        "depth_cm": 55,
+        "fresh_cm": 10,
         "temperature_c": -3.0,
         "condition": null,
         "condition_type": null

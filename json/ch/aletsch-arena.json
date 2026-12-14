@@ -16,12 +16,12 @@
   },
   "website": "https://www.aletscharena.ch",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.550320+01:00",
+  "fetched_at": "2026-12-14T09:40:55.793226+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 82,
-    "valley_cm": 73,
-    "fresh_cm": 0,
+    "mountain_cm": 79,
+    "valley_cm": 74,
+    "fresh_cm": 1,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -29,7 +29,7 @@
       {
         "name": "Flesch (SLF)",
         "elevation_m": 2500,
-        "depth_cm": 82,
+        "depth_cm": 79,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -38,8 +38,8 @@
       {
         "name": "Kühboden (SLF)",
         "elevation_m": 2210,
-        "depth_cm": 73,
-        "fresh_cm": 0,
+        "depth_cm": 74,
+        "fresh_cm": 1,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -51,7 +51,7 @@
     "total": 35
   },
   "slopes": {
-    "open": 50,
+    "open": 52,
     "total": 118,
     "open_km": null,
     "total_km": 104
@@ -84,7 +84,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 31,
+      "open": 32,
       "total": 55,
       "open_km": null,
       "total_km": null
@@ -102,7 +102,7 @@
       "total_km": null
     },
     "ski_route": {
-      "open": 0,
+      "open": 1,
       "total": 10,
       "open_km": null,
       "total_km": null
@@ -114,7 +114,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-13T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-14T09:40:00+01:00",
   "details": "json/ch/aletsch-arena.details.json",
   "season": null,
   "avalanche": {
@@ -131,11 +131,12 @@
       }
     ],
     "problems": [
-      "new_snow"
+      "wind_slab",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

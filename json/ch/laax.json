@@ -15,7 +15,7 @@
   },
   "website": "https://www.flimslaax.com",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.749613+01:00",
+  "fetched_at": "2026-12-14T09:40:55.792562+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 140,
@@ -55,7 +55,7 @@
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 12,
     "total": 32
   },
   "slopes": {
@@ -70,11 +70,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 7
     },
     "drag_lift": {
-      "open": 0,
+      "open": 3,
       "total": 9
     },
     "funicular": {
@@ -82,7 +82,7 @@
       "total": 1
     },
     "gondola": {
-      "open": 0,
+      "open": 5,
       "total": 13
     }
   },
@@ -112,7 +112,7 @@
       "total_km": 34
     }
   },
-  "lifts_updated_at": "2026-12-14T08:22:00+01:00",
+  "lifts_updated_at": "2026-12-14T09:17:00+01:00",
   "details": "json/ch/laax.details.json",
   "season": {
     "opens": {

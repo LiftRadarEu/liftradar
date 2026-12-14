@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alpe-lusia-san-pellegrino",
   "country": "it",
-  "fetched_at": "2026-12-14T08:21:35.751045+01:00",
-  "updated_at": "2026-12-13T17:00:07.279700+01:00",
+  "fetched_at": "2026-12-14T09:40:55.793512+01:00",
+  "updated_at": "2026-12-14T09:00:08.440198+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -218,7 +218,7 @@
       "ref": null,
       "name": "Costabella",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 1559,
       "map_length_m": 1640,
       "capacity_per_hour": 2400,
@@ -290,7 +290,7 @@
       "ref": null,
       "name": "Lago Cavia - Col Margherita",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 1976,
       "map_length_m": 2050,
       "capacity_per_hour": 1800,
@@ -759,7 +759,7 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:11_1790664911",
+      "id": "urn:odhactivitypoi:dss:slope:11_1790601952",
       "ref": null,
       "name": "Falcade X-Cross",
       "difficulty": "intermediate",
@@ -771,7 +771,7 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:11_1790601952",
+      "id": "urn:odhactivitypoi:dss:slope:11_1790664911",
       "ref": null,
       "name": "Falcade X-Cross",
       "difficulty": "intermediate",

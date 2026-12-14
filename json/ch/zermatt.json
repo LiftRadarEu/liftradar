@@ -15,12 +15,12 @@
   "website": "https://www.matterhornparadise.ch",
   "linked_area": "matterhorn-ski-paradise",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.550156+01:00",
+  "fetched_at": "2026-12-14T09:40:55.793111+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 65,
-    "valley_cm": null,
-    "fresh_cm": 0,
+    "mountain_cm": 64,
+    "valley_cm": 12,
+    "fresh_cm": 2,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,7 +28,16 @@
       {
         "name": "Triftchumme (SLF)",
         "elevation_m": 2752,
-        "depth_cm": 65,
+        "depth_cm": 64,
+        "fresh_cm": 2,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Zermatt (SLF)",
+        "elevation_m": 1600,
+        "depth_cm": 12,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -37,11 +46,11 @@
     ]
   },
   "lifts": {
-    "open": 21,
+    "open": 19,
     "total": 36
   },
   "slopes": {
-    "open": 32,
+    "open": 22,
     "total": 88,
     "open_km": null,
     "total_km": 200
@@ -52,7 +61,7 @@
       "total": 6
     },
     "chairlift": {
-      "open": 7,
+      "open": 6,
       "total": 10
     },
     "drag_lift": {
@@ -64,7 +73,7 @@
       "total": 2
     },
     "gondola": {
-      "open": 6,
+      "open": 5,
       "total": 9
     },
     "other": {
@@ -74,13 +83,13 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 5,
       "total": 13,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 26,
+      "open": 17,
       "total": 51,
       "open_km": null,
       "total_km": null
@@ -98,7 +107,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-13T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-14T09:40:00+01:00",
   "details": "json/ch/zermatt.details.json",
   "season": null,
   "avalanche": {
@@ -115,12 +124,12 @@
       }
     ],
     "problems": [
-      "new_snow",
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

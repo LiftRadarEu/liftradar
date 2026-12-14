@@ -15,7 +15,7 @@
   },
   "website": "https://www.hoernlebahn.de",
   "status": "no_report",
-  "fetched_at": "2026-12-13T09:40:54.790527+01:00",
+  "fetched_at": "2026-12-14T09:40:55.803557+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -49,12 +49,12 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1500,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 1500,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -63,9 +63,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
-    "valid_from": "2026-12-12T17:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-13T17:00:00+01:00",
+    "valid_from": "2026-12-13T17:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

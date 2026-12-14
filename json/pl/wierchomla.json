@@ -13,8 +13,8 @@
     "lon": 20.8414
   },
   "website": "https://www.wierchomla.com.pl",
-  "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.964618+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-14T09:40:55.796996+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,30 +26,30 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 0,
     "total": 4
   },
   "slopes": {
-    "open": 2,
+    "open": 0,
     "total": 5,
-    "open_km": 1.9,
+    "open_km": 0.0,
     "total_km": 4
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 2,
+      "open": 0,
       "total": 5,
-      "open_km": 1.9,
+      "open_km": 0.0,
       "total_km": 4
     }
   },

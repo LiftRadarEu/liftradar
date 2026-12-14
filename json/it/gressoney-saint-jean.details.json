@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gressoney-saint-jean",
   "country": "it",
-  "fetched_at": "2026-12-13T13:41:38.550924+01:00",
+  "fetched_at": "2026-12-14T09:40:55.793674+01:00",
   "updated_at": "2026-12-13T08:40:00+01:00",
   "source": "https://www.lovevda.it/",
   "lifts": [
@@ -142,9 +142,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 630,
-      "map_bottom_m": 1418,
-      "map_top_m": 1620
+      "map_length_m": 200,
+      "map_bottom_m": 1902,
+      "map_top_m": 1934
     },
     {
       "id": "slope-w5-leonardo-david-ski-weg",
@@ -154,8 +154,8 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 990,
-      "map_bottom_m": 1608,
+      "map_length_m": 130,
+      "map_bottom_m": 1786,
       "map_top_m": 1838
     },
     {
@@ -166,8 +166,8 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 130,
-      "map_bottom_m": 1786,
+      "map_length_m": 990,
+      "map_bottom_m": 1608,
       "map_top_m": 1838
     },
     {
@@ -202,9 +202,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 200,
-      "map_bottom_m": 1902,
-      "map_top_m": 1934
+      "map_length_m": 630,
+      "map_bottom_m": 1418,
+      "map_top_m": 1620
     }
   ],
   "bottom": {

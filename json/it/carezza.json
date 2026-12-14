@@ -17,7 +17,7 @@
   "website": "https://carezza.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.750875+01:00",
+  "fetched_at": "2026-12-14T09:40:55.793406+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -48,13 +48,13 @@
     ]
   },
   "lifts": {
-    "open": 13,
+    "open": 11,
     "total": 13
   },
   "slopes": {
-    "open": 29,
+    "open": 24,
     "total": 30,
-    "open_km": 38.9,
+    "open_km": 34.8,
     "total_km": 40
   },
   "lifts_by_type": {
@@ -67,11 +67,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 3,
+      "open": 2,
       "total": 3
     },
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "gondola": {
@@ -81,25 +81,25 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 14,
       "total": 17,
-      "open_km": 27.2,
+      "open_km": 25.3,
       "total_km": 28
     },
     "intermediate": {
-      "open": 8,
+      "open": 7,
       "total": 8,
-      "open_km": 8.6,
+      "open_km": 7.2,
       "total_km": 9
     },
     "difficult": {
-      "open": 4,
+      "open": 3,
       "total": 5,
-      "open_km": 3.1,
+      "open_km": 2.3,
       "total_km": 4
     }
   },
-  "lifts_updated_at": "2026-12-13T09:21:07.355245+01:00",
+  "lifts_updated_at": "2026-12-14T09:20:14.967771+01:00",
   "details": "json/it/carezza.details.json",
   "season": {
     "opens": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "eben-monte-popolo",
   "country": "at",
-  "fetched_at": "2026-12-13T13:41:41.144776+01:00",
-  "updated_at": "2026-12-13T11:57:17+01:00",
+  "fetched_at": "2026-12-14T09:40:59.206215+01:00",
+  "updated_at": "2026-12-14T09:05:29+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -100,9 +100,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 360,
+      "map_bottom_m": 1218,
+      "map_top_m": 1278
     },
     {
       "id": "R_54161",
@@ -112,9 +112,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 360,
-      "map_bottom_m": 1218,
-      "map_top_m": 1278
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "R_54173",

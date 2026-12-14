@@ -13,11 +13,11 @@
     "lon": 19.9869
   },
   "website": "https://www.kabdalis.com/",
-  "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.974680+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-14T09:40:55.806094+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 80,
+    "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
@@ -26,46 +26,46 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 0,
     "total": 5
   },
   "slopes": {
-    "open": 7,
+    "open": 0,
     "total": 15,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": null
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
-      "open": 2,
+      "open": 0,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 0,
       "total": 8,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     },
     "intermediate": {
-      "open": 4,
+      "open": 0,
       "total": 5,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 2,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     }
   },

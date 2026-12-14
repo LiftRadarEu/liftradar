@@ -13,22 +13,22 @@
     "lon": 7.155
   },
   "website": "https://www.laberra.ch",
-  "status": "open",
-  "fetched_at": "2026-12-13T08:21:27.959687+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-14T09:40:55.792525+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 100,
+    "mountain_cm": null,
     "valley_cm": null,
-    "fresh_cm": 0,
+    "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "powder",
-    "condition_type": "powder",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Fochsen (SLF)",
         "elevation_m": 1707,
-        "depth_cm": 100,
-        "fresh_cm": 0,
+        "depth_cm": 102,
+        "fresh_cm": 9,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,13 +36,13 @@
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 0,
     "total": 6
   },
   "slopes": {
-    "open": 1,
+    "open": 0,
     "total": 10,
-    "open_km": 0.5,
+    "open_km": 0.0,
     "total_km": 20
   },
   "lifts_by_type": {
@@ -51,19 +51,19 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 0,
       "total": 5,
-      "open_km": 0.5,
+      "open_km": 0.0,
       "total_km": 9
     },
     "intermediate": {
@@ -73,7 +73,7 @@
       "total_km": 12
     }
   },
-  "lifts_updated_at": "2026-12-13T04:06:00+01:00",
+  "lifts_updated_at": "2026-12-14T04:00:00+01:00",
   "details": "json/ch/la-berra.details.json",
   "season": {
     "opens": {
@@ -103,9 +103,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

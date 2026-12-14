@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alta-badia",
   "country": "it",
-  "fetched_at": "2026-12-14T08:21:35.750805+01:00",
-  "updated_at": "2026-12-11T11:24:24.617910+01:00",
+  "fetched_at": "2026-12-14T09:40:55.793353+01:00",
+  "updated_at": "2026-12-14T09:20:14.447143+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1751,7 +1751,7 @@
       "name": "Gran Risa",
       "difficulty": "difficult",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 2193,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -2178,6 +2178,18 @@
       "map_top_m": 2028
     },
     {
+      "id": "urn:odhactivitypoi:dss:slope:3_64461767",
+      "ref": null,
+      "name": "Seggiovia Pralongiá",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1290,
+      "map_length_m": 1410,
+      "map_bottom_m": 1711,
+      "map_top_m": 1948
+    },
+    {
       "id": "urn:odhactivitypoi:dss:slope:3_215747",
       "ref": null,
       "name": "Seggiovia Pralongiá",
@@ -2200,18 +2212,6 @@
       "map_length_m": 730,
       "map_bottom_m": 1761,
       "map_top_m": 1897
-    },
-    {
-      "id": "urn:odhactivitypoi:dss:slope:3_64461767",
-      "ref": null,
-      "name": "Seggiovia Pralongiá",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1290,
-      "map_length_m": 1410,
-      "map_bottom_m": 1711,
-      "map_top_m": 1948
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:3_215748",

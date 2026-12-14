@@ -15,13 +15,13 @@
   "website": "https://www.meribel.net",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.757804+01:00",
+  "fetched_at": "2026-12-14T09:40:55.797519+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
     "valley_cm": 0,
-    "fresh_cm": 1,
-    "last_snowfall": "2026-12-13",
+    "fresh_cm": null,
+    "last_snowfall": null,
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
@@ -29,7 +29,7 @@
         "name": "Meribel-Mottaret - MOTTARET CENTRE",
         "elevation_m": 1800,
         "depth_cm": 38,
-        "fresh_cm": 1,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -37,8 +37,8 @@
       {
         "name": "Meribel-Mottaret - SAULIRE",
         "elevation_m": 2700,
-        "depth_cm": 120,
-        "fresh_cm": 1,
+        "depth_cm": 113,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -64,11 +64,11 @@
     ]
   },
   "lifts": {
-    "open": 15,
+    "open": 29,
     "total": 41
   },
   "slopes": {
-    "open": 25,
+    "open": 50,
     "total": 78,
     "open_km": null,
     "total_km": 150
@@ -79,35 +79,35 @@
       "total": 4
     },
     "chairlift": {
-      "open": 6,
+      "open": 11,
       "total": 17
     },
     "drag_lift": {
-      "open": 1,
+      "open": 4,
       "total": 8
     },
     "gondola": {
-      "open": 6,
+      "open": 12,
       "total": 12
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 12,
+      "open": 32,
       "total": 38,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 13,
+      "open": 17,
       "total": 30,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 10,
-      "open_km": 0.0,
+      "open_km": 1.2,
       "total_km": 13
     }
   },

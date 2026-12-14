@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "jablonec-nad-jizerou",
   "country": "cz",
-  "fetched_at": "2026-12-13T13:41:38.554818+01:00",
+  "fetched_at": "2026-12-14T09:40:55.796121+01:00",
   "updated_at": null,
   "source": "https://www.kudyznudy.cz/",
   "lifts": [
@@ -85,9 +85,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1230,
-      "map_length_m": 320,
-      "map_bottom_m": 620,
-      "map_top_m": 667
+      "map_length_m": 270,
+      "map_bottom_m": 631,
+      "map_top_m": 675
     },
     {
       "id": "slope-cervena-iii",
@@ -109,9 +109,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 600,
-      "map_length_m": 270,
-      "map_bottom_m": 631,
-      "map_top_m": 675
+      "map_length_m": 320,
+      "map_bottom_m": 620,
+      "map_top_m": 667
     },
     {
       "id": "slope-detska",
