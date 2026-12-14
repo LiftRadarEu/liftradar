@@ -15,35 +15,16 @@
   "website": "https://www.valloire.net",
   "linked_area": "galibier-thabor",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.797774+01:00",
+  "fetched_at": "2026-12-14T13:41:27.708149+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 45,
-    "valley_cm": 15,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-11",
-    "condition": "Dure",
-    "condition_type": "hard",
-    "stations": [
-      {
-        "name": "Valloire Village (météo)",
-        "elevation_m": 1400,
-        "depth_cm": 15,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
-      },
-      {
-        "name": "Crey du Quart (météo)",
-        "elevation_m": 2534,
-        "depth_cm": 45,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 13,

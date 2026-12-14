@@ -15,73 +15,54 @@
     "lon": 6.601
   },
   "website": "https://www.prazdelys-sommand.com",
-  "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.758764+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-14T13:41:27.708480+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 40,
-    "valley_cm": 30,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-11",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
-    "stations": [
-      {
-        "name": "Haut Fleury",
-        "elevation_m": 1970,
-        "depth_cm": 40,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "Centre station",
-        "elevation_m": 1450,
-        "depth_cm": 30,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
-    "open": 9,
+    "open": 0,
     "total": 23
   },
   "slopes": {
-    "open": 16,
-    "total": 56,
-    "open_km": null,
+    "open": 0,
+    "total": 59,
+    "open_km": 0.0,
     "total_km": 72
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "chairlift": {
-      "open": 3,
+      "open": 0,
       "total": 7
     },
     "drag_lift": {
-      "open": 4,
+      "open": 0,
       "total": 14
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 15,
-      "total": 39,
-      "open_km": null,
+      "open": 0,
+      "total": 41,
+      "open_km": 0.0,
       "total_km": null
     },
     "intermediate": {
-      "open": 1,
-      "total": 11,
-      "open_km": 0.7,
-      "total_km": 16
+      "open": 0,
+      "total": 12,
+      "open_km": 0.0,
+      "total_km": 17
     },
     "difficult": {
       "open": 0,

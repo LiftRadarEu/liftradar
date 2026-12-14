@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "cortina-d-ampezzo",
   "country": "it",
-  "fetched_at": "2026-12-14T09:40:55.793323+01:00",
-  "updated_at": "2026-12-14T07:20:56.714089+01:00",
+  "fetched_at": "2026-12-14T13:41:27.703899+01:00",
+  "updated_at": "2026-12-14T13:00:05.572125+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -191,7 +191,7 @@
       "ref": null,
       "name": "Donariè",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 625,
       "map_length_m": 640,
       "capacity_per_hour": 720,
@@ -466,11 +466,11 @@
       }
     },
     {
-      "id": "urn:odhactivitypoi:dss:lift:1_1796635792",
+      "id": "urn:odhactivitypoi:dss:lift:1_230",
       "ref": null,
       "name": "Pian Ra Valles",
-      "type": "cable_car",
-      "status": "open",
+      "type": "chairlift",
+      "status": "closed",
       "length_m": 1156,
       "map_length_m": null,
       "capacity_per_hour": 1530,
@@ -490,11 +490,11 @@
       }
     },
     {
-      "id": "urn:odhactivitypoi:dss:lift:1_230",
+      "id": "urn:odhactivitypoi:dss:lift:1_1796635792",
       "ref": null,
       "name": "Pian Ra Valles",
-      "type": "chairlift",
-      "status": "open",
+      "type": "cable_car",
+      "status": "closed",
       "length_m": 1156,
       "map_length_m": null,
       "capacity_per_hour": 1530,
@@ -998,7 +998,7 @@
       "name": "Caprioli",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 832,
       "map_length_m": 1160,
       "map_bottom_m": 2031,
@@ -1125,6 +1125,18 @@
       "map_top_m": 2167
     },
     {
+      "id": "urn:odhactivitypoi:dss:slope:1_1703176754",
+      "ref": null,
+      "name": "Donarié",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 601,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "urn:odhactivitypoi:dss:slope:1_215872",
       "ref": null,
       "name": "Donarié",
@@ -1135,18 +1147,6 @@
       "map_length_m": 660,
       "map_bottom_m": 1046,
       "map_top_m": 1146
-    },
-    {
-      "id": "urn:odhactivitypoi:dss:slope:1_1703176754",
-      "ref": null,
-      "name": "Donarié",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": 601,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:1_215873",
@@ -1797,18 +1797,6 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:1_215930",
-      "ref": null,
-      "name": "Vertigine Bianca",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": 871,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:1_1771490254",
       "ref": null,
       "name": "Vertigine Bianca",
@@ -1819,6 +1807,18 @@
       "map_length_m": 680,
       "map_bottom_m": 1772,
       "map_top_m": 2073
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:1_215930",
+      "ref": null,
+      "name": "Vertigine Bianca",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "closed",
+      "length_m": 871,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:1_215932",

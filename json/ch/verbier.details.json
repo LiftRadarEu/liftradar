@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "verbier",
   "country": "ch",
-  "fetched_at": "2026-12-14T09:40:55.793036+01:00",
-  "updated_at": "2026-12-14T09:42:00+01:00",
+  "fetched_at": "2026-12-14T13:41:27.703620+01:00",
+  "updated_at": "2026-12-14T13:43:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -473,7 +473,7 @@
       "name": "FIS - supérieure",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": 7600,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -557,7 +557,7 @@
       "name": "Mont Gelé-Chaux",
       "difficulty": "ski_route",
       "colour": "yellow",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1600,
       "map_bottom_m": 2439,

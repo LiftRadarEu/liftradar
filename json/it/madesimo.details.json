@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "madesimo",
   "country": "it",
-  "fetched_at": "2026-12-14T09:40:55.794230+01:00",
-  "updated_at": "2026-12-14T09:33:36+01:00",
+  "fetched_at": "2026-12-14T13:41:27.704840+01:00",
+  "updated_at": "2026-12-14T13:37:49+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "Cima Sole",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 736,
       "map_length_m": 770,
       "capacity_per_hour": null,

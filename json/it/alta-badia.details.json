@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alta-badia",
   "country": "it",
-  "fetched_at": "2026-12-14T09:40:55.793353+01:00",
-  "updated_at": "2026-12-14T09:20:14.447143+01:00",
+  "fetched_at": "2026-12-14T13:41:27.703933+01:00",
+  "updated_at": "2026-12-14T11:00:07.517040+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1088,7 +1088,7 @@
       "ref": null,
       "name": "Vallon",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 1029,
       "map_length_m": 1090,
       "capacity_per_hour": 1200,
@@ -2178,18 +2178,6 @@
       "map_top_m": 2028
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:3_64461767",
-      "ref": null,
-      "name": "Seggiovia Pralongiá",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1290,
-      "map_length_m": 1410,
-      "map_bottom_m": 1711,
-      "map_top_m": 1948
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:3_215747",
       "ref": null,
       "name": "Seggiovia Pralongiá",
@@ -2200,6 +2188,18 @@
       "map_length_m": 600,
       "map_bottom_m": 1948,
       "map_top_m": 2020
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:3_64461767",
+      "ref": null,
+      "name": "Seggiovia Pralongiá",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1290,
+      "map_length_m": 1410,
+      "map_bottom_m": 1711,
+      "map_top_m": 1948
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:3_64461768",

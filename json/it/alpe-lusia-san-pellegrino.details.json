@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alpe-lusia-san-pellegrino",
   "country": "it",
-  "fetched_at": "2026-12-14T09:40:55.793512+01:00",
-  "updated_at": "2026-12-14T09:00:08.440198+01:00",
+  "fetched_at": "2026-12-14T13:41:27.704091+01:00",
+  "updated_at": "2026-12-14T13:00:05.203271+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -218,7 +218,7 @@
       "ref": null,
       "name": "Costabella",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1559,
       "map_length_m": 1640,
       "capacity_per_hour": 2400,
@@ -290,7 +290,7 @@
       "ref": null,
       "name": "Lago Cavia - Col Margherita",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1976,
       "map_length_m": 2050,
       "capacity_per_hour": 1800,

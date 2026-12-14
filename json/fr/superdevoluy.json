@@ -15,51 +15,23 @@
   },
   "website": "https://www.ledevoluy.com",
   "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.759028+01:00",
+  "fetched_at": "2026-12-14T13:41:27.708638+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
-    "valley_cm": 20,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-11",
-    "condition": "Conditions variables",
-    "condition_type": "variable",
-    "stations": [
-      {
-        "name": "Station",
-        "elevation_m": 1500,
-        "depth_cm": 20,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Conditions variables",
-        "condition_type": "variable"
-      },
-      {
-        "name": "Sommarel",
-        "elevation_m": 2375,
-        "depth_cm": 60,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Conditions variables",
-        "condition_type": "variable"
-      },
-      {
-        "name": "Jas",
-        "elevation_m": 1900,
-        "depth_cm": 60,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Conditions variables",
-        "condition_type": "variable"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 9,
     "total": 22
   },
   "slopes": {
-    "open": 23,
+    "open": 22,
     "total": 55,
     "open_km": null,
     "total_km": 100
@@ -84,7 +56,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 15,
+      "open": 14,
       "total": 35,
       "open_km": null,
       "total_km": null

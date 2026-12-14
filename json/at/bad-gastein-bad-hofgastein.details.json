@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bad-gastein-bad-hofgastein",
   "country": "at",
-  "fetched_at": "2026-12-14T09:40:59.206123+01:00",
-  "updated_at": "2026-12-14T09:40:30+01:00",
+  "fetched_at": "2026-12-14T13:41:30.439814+01:00",
+  "updated_at": "2026-12-14T13:04:46+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "8 Hohe Scharte Bahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "unknown",
       "length_m": 776,
       "map_length_m": 820,
       "capacity_per_hour": 1434,
@@ -497,7 +497,7 @@
       "name": "B20 Bürgerwald",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2200,
       "map_length_m": 1200,
       "map_bottom_m": 1174,

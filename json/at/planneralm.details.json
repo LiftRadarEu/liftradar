@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "planneralm",
   "country": "at",
-  "fetched_at": "2026-12-14T08:21:35.748085+01:00",
-  "updated_at": "2026-12-14T08:09:31+01:00",
+  "fetched_at": "2026-12-14T13:41:27.702184+01:00",
+  "updated_at": "2026-12-14T12:04:59+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "Plannereckbahn",
       "type": "chairlift",
-      "status": "unknown",
+      "status": "open",
       "length_m": 1100,
       "map_length_m": 1100,
       "capacity_per_hour": 1600,
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "Plannerjet",
       "type": "chairlift",
-      "status": "unknown",
+      "status": "open",
       "length_m": 922,
       "map_length_m": null,
       "capacity_per_hour": 1802,

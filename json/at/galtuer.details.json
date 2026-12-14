@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "galtuer",
   "country": "at",
-  "fetched_at": "2026-12-14T09:42:17.885353+01:00",
-  "updated_at": "2026-12-14T09:10:23+01:00",
+  "fetched_at": "2026-12-14T13:42:41.367486+01:00",
+  "updated_at": "2026-12-14T10:02:11+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "Kopsseebahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 7891,
       "map_length_m": 1120,
       "capacity_per_hour": 2400,

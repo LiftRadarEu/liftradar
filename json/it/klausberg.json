@@ -17,39 +17,39 @@
   "website": "https://www.skiworldahrntal.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.793813+01:00",
+  "fetched_at": "2026-12-14T13:41:27.704445+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 99,
-    "valley_cm": 48,
-    "fresh_cm": 16,
-    "last_snowfall": "2026-12-11",
+    "mountain_cm": 111,
+    "valley_cm": 52,
+    "fresh_cm": 12,
+    "last_snowfall": "2026-12-14",
     "condition": null,
     "condition_type": null,
     "stations": [
       {
-        "name": "Valley station",
-        "elevation_m": 1050,
-        "depth_cm": 48,
-        "fresh_cm": 3,
-        "temperature_c": -2.0,
+        "name": "Kristallalm",
+        "elevation_m": 1600,
+        "depth_cm": 84,
+        "fresh_cm": 9,
+        "temperature_c": -4.0,
         "condition": null,
         "condition_type": null
       },
       {
-        "name": "Kristallalm",
-        "elevation_m": 1600,
-        "depth_cm": 75,
-        "fresh_cm": 10,
-        "temperature_c": -4.0,
+        "name": "Valley station",
+        "elevation_m": 1050,
+        "depth_cm": 52,
+        "fresh_cm": 4,
+        "temperature_c": -2.0,
         "condition": null,
         "condition_type": null
       },
       {
         "name": "Moutain station K2",
         "elevation_m": 2510,
-        "depth_cm": 99,
-        "fresh_cm": 16,
+        "depth_cm": 111,
+        "fresh_cm": 12,
         "temperature_c": -6.5,
         "condition": null,
         "condition_type": null
@@ -61,47 +61,14 @@
     "total": 11
   },
   "slopes": {
-    "open": 28,
-    "total": 30,
+    "open": 31,
+    "total": 36,
     "open_km": null,
     "total_km": 42
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 3,
-      "total": 3
-    },
-    "chairlift": {
-      "open": 4,
-      "total": 4
-    },
-    "gondola": {
-      "open": 4,
-      "total": 4
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 10,
-      "total": 10,
-      "open_km": null,
-      "total_km": null
-    },
-    "intermediate": {
-      "open": 10,
-      "total": 11,
-      "open_km": null,
-      "total_km": null
-    },
-    "difficult": {
-      "open": 8,
-      "total": 9,
-      "open_km": null,
-      "total_km": null
-    }
-  },
-  "lifts_updated_at": null,
-  "details": "json/it/klausberg.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": "2026-12-14T12:28:37.303000+01:00",
   "season": null,
   "avalanche": {
     "region_id": "IT-32-BZ-11",
@@ -138,15 +105,16 @@
         "attribution_required": null
       },
       {
-        "url": "https://www.skiworldahrntal.it/",
-        "attribution_required": null
-      },
-      {
         "url": "https://avalanche.report/",
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.skiworldahrntal.it/",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

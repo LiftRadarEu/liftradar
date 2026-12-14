@@ -15,35 +15,16 @@
   "website": "https://www.lesgets.com",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.798052+01:00",
+  "fetched_at": "2026-12-14T13:41:27.708429+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 40,
-    "valley_cm": 15,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Douce",
-    "condition_type": "packed",
-    "stations": [
-      {
-        "name": "VILLAGE",
-        "elevation_m": 1200,
-        "depth_cm": 15,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "SOMMET",
-        "elevation_m": 1800,
-        "depth_cm": 40,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      }
-    ]
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 2,
@@ -89,7 +70,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T09:42:21+01:00",
+  "lifts_updated_at": "2026-12-14T13:42:24+01:00",
   "details": "json/fr/les-gets.details.json",
   "season": {
     "opens": {
@@ -126,10 +107,6 @@
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true

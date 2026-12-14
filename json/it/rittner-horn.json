@@ -18,7 +18,7 @@
   "website": "https://www.rittnerhorn.com/",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.793982+01:00",
+  "fetched_at": "2026-12-14T13:41:27.704591+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -49,18 +49,18 @@
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 2,
     "total": 3
   },
   "slopes": {
-    "open": 5,
+    "open": 4,
     "total": 7,
     "open_km": null,
     "total_km": 13
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "gondola": {

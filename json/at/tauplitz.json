@@ -16,7 +16,7 @@
   },
   "website": "https://www.dietauplitz.com",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.791610+01:00",
+  "fetched_at": "2026-12-14T13:41:27.702195+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,11 +28,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
-    "total": 13
+    "open": 13,
+    "total": 17
   },
   "slopes": {
-    "open": 27,
+    "open": 28,
     "total": 37,
     "open_km": null,
     "total_km": 43
@@ -43,17 +43,21 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
-      "total": 1
+      "open": 3,
+      "total": 4
     },
     "drag_lift": {
-      "open": 7,
+      "open": 8,
       "total": 11
+    },
+    "gondola": {
+      "open": 1,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 12,
+      "open": 13,
       "total": 19,
       "open_km": null,
       "total_km": null
@@ -71,7 +75,7 @@
       "total_km": 4
     }
   },
-  "lifts_updated_at": "2026-12-14T09:05:19+01:00",
+  "lifts_updated_at": "2026-12-14T11:40:16+01:00",
   "details": "json/at/tauplitz.details.json",
   "season": null,
   "avalanche": null,

@@ -16,7 +16,7 @@
   },
   "website": "https://www.pitztaler-gletscher.at",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.789134+01:00",
+  "fetched_at": "2026-12-14T13:41:27.699209+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 170,
@@ -78,9 +78,9 @@
     "total": 13
   },
   "slopes": {
-    "open": 18,
+    "open": 19,
     "total": 28,
-    "open_km": 53.5,
+    "open_km": 57.4,
     "total_km": 67
   },
   "lifts_by_type": {
@@ -113,9 +113,9 @@
       "total_km": 18
     },
     "intermediate": {
-      "open": 7,
+      "open": 8,
       "total": 11,
-      "open_km": 34.6,
+      "open_km": 38.6,
       "total_km": 45
     },
     "difficult": {
@@ -125,7 +125,7 @@
       "total_km": 9
     }
   },
-  "lifts_updated_at": "2026-12-14T08:32:51+01:00",
+  "lifts_updated_at": "2026-12-14T11:38:52+01:00",
   "details": "json/at/pitztal.details.json",
   "season": null,
   "avalanche": {

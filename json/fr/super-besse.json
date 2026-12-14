@@ -13,8 +13,8 @@
     "lon": 2.8562
   },
   "website": "https://www.sancy.com",
-  "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.798489+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-14T13:41:27.708884+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,54 +26,55 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 18,
     "total": 19
   },
   "slopes": {
-    "open": 0,
+    "open": 32,
     "total": 34,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 43
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "carpet": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
-      "open": 0,
+      "open": 4,
       "total": 4
     },
     "drag_lift": {
-      "open": 0,
+      "open": 11,
       "total": 12
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 19,
       "total": 19,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 0,
+      "open": 9,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 0,
+      "open": 4,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/super-besse.details.json",
   "season": {
     "opens": {
       "date": "2026-12-19",

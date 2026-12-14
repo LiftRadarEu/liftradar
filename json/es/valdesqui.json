@@ -14,7 +14,7 @@
   },
   "website": "https://valdesqui.es",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.807119+01:00",
+  "fetched_at": "2026-12-14T13:41:27.716832+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,16 +25,52 @@
     "condition_type": null,
     "stations": []
   },
-  "lifts": null,
+  "lifts": {
+    "open": 0,
+    "total": 15
+  },
   "slopes": {
     "open": 0,
     "total": 29,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 22
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 2
+    },
+    "chairlift": {
+      "open": 0,
+      "total": 6
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 7
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 0,
+      "total": 23,
+      "open_km": 0.0,
+      "total_km": null
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 5,
+      "open_km": 0.0,
+      "total_km": null
+    },
+    "other": {
+      "open": 0,
+      "total": 1,
+      "open_km": 0.0,
+      "total_km": null
+    }
+  },
   "lifts_updated_at": null,
+  "details": "json/es/valdesqui.details.json",
   "season": null,
   "avalanche": null,
   "sources": [],

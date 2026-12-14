@@ -16,7 +16,7 @@
   "website": "https://www.kitzsteinhorn.at",
   "ski_region": "ski-alpin-card",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.789097+01:00",
+  "fetched_at": "2026-12-14T13:41:27.699174+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -56,13 +56,13 @@
     ]
   },
   "lifts": {
-    "open": 16,
+    "open": 12,
     "total": 23
   },
   "slopes": {
-    "open": 18,
+    "open": 14,
     "total": 33,
-    "open_km": 26.8,
+    "open_km": 23.7,
     "total_km": 81
   },
   "lifts_by_type": {
@@ -71,7 +71,7 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 4,
+      "open": 0,
       "total": 8
     },
     "funicular": {
@@ -91,13 +91,13 @@
       "total_km": null
     },
     "easy": {
-      "open": 10,
+      "open": 8,
       "total": 12,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 7,
+      "open": 5,
       "total": 10,
       "open_km": null,
       "total_km": null
@@ -109,7 +109,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T09:25:16+01:00",
+  "lifts_updated_at": "2026-12-14T12:59:53+01:00",
   "details": "json/at/kitzsteinhorn.details.json",
   "season": null,
   "avalanche": null,

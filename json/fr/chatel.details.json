@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "chatel",
   "country": "fr",
-  "fetched_at": "2026-12-14T09:40:55.798064+01:00",
-  "updated_at": "2026-12-14T09:42:21+01:00",
+  "fetched_at": "2026-12-14T13:41:27.708442+01:00",
+  "updated_at": "2026-12-14T13:42:24+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "TSD DE L'ECHO ALPIN",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -56,7 +56,7 @@
       "ref": null,
       "name": "TSD LES COMBES",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

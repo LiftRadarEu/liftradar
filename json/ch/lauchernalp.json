@@ -14,7 +14,7 @@
   },
   "website": "https://www.loetschental.ch",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.792578+01:00",
+  "fetched_at": "2026-12-14T13:41:27.703170+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 155,
@@ -58,9 +58,9 @@
     "total": 7
   },
   "slopes": {
-    "open": 7,
+    "open": 8,
     "total": 13,
-    "open_km": 20.5,
+    "open_km": 22.0,
     "total_km": 40
   },
   "lifts_by_type": {
@@ -99,13 +99,13 @@
       "total_km": 14
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 4,
-      "open_km": 3.0,
+      "open_km": 4.5,
       "total_km": 8
     }
   },
-  "lifts_updated_at": "2026-12-14T09:30:00+01:00",
+  "lifts_updated_at": "2026-12-14T13:30:00+01:00",
   "details": "json/ch/lauchernalp.details.json",
   "season": {
     "opens": {

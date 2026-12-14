@@ -14,35 +14,16 @@
   "website": "https://www.ski-saintgervais.com",
   "linked_area": "evasion-mont-blanc",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.797933+01:00",
+  "fetched_at": "2026-12-14T13:41:27.708297+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 75,
-    "valley_cm": 8,
-    "fresh_cm": 5,
-    "last_snowfall": "2026-12-14",
-    "condition": "Neige damée",
-    "condition_type": "packed",
-    "stations": [
-      {
-        "name": "Saint Gervais - Le Bettex",
-        "elevation_m": 1400,
-        "depth_cm": 8,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Neige damée",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Saint Gervais - Mont Arbois",
-        "elevation_m": 1840,
-        "depth_cm": 75,
-        "fresh_cm": 5,
-        "temperature_c": null,
-        "condition": "Neige damée",
-        "condition_type": "packed"
-      }
-    ]
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 12,

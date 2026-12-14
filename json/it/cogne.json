@@ -15,31 +15,31 @@
   },
   "website": "https://www.visitcogne.it",
   "ski_region": "valle-d-aosta",
-  "status": "open",
-  "fetched_at": "2026-12-14T08:21:35.751253+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-14T13:41:27.704252+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 43,
-    "valley_cm": 10,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "compatta",
-    "condition_type": "packed",
+    "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 0,
     "total": 4
   },
   "slopes": {
-    "open": 1,
+    "open": 0,
     "total": 8,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 9
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
@@ -53,25 +53,25 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 0,
       "total": 2,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     },
     "intermediate": {
       "open": 0,
       "total": 5,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-13T08:20:00+01:00",
+  "lifts_updated_at": "2026-12-14T08:20:00+01:00",
   "details": "json/it/cogne.details.json",
   "season": null,
   "avalanche": {

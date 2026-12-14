@@ -15,8 +15,8 @@
   "website": "https://www.morzine-avoriaz.com",
   "linked_area": "portes-du-soleil",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.798076+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-14T13:41:27.708454+01:00",
+  "status_from": "2026-12-14T09:40:55.798076+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -75,7 +75,6 @@
     }
   },
   "lifts_updated_at": "2026-12-14T09:42:21+01:00",
-  "details": "json/fr/morzine.details.json",
   "season": {
     "opens": {
       "date": "2026-12-19",
@@ -111,10 +110,6 @@
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true

@@ -1,0 +1,664 @@
+{
+  "time": "2026-12-14T13:44:50+01:00",
+  "resorts": [
+    {
+      "id": "glungezer",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "snowcard: HTTPStatusError: Client error '404 Not Found' for url 'https://www.snowcard.tirol.at/skigebiet/Glungezer_42'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "id": "nesselwaengle-im-tannheimer-tal",
+      "country": "at",
+      "status": "no_report",
+      "status_from": "2026-12-11T09:45:35.233199+01:00",
+      "errors": [
+        "snowcard: HTTPStatusError: Client error '404 Not Found' for url 'https://www.snowcard.tirol.at/skigebiet/Liftgesellschaft%20Nesselw%C3%A4ngle_2977'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "id": "niederthai",
+      "country": "at",
+      "status": "no_report",
+      "status_from": "2026-11-11T11:32:30.478387+01:00",
+      "errors": [
+        "snowcard: HTTPStatusError: Client error '404 Not Found' for url 'https://www.snowcard.tirol.at/skigebiet/Niederthai_89'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "id": "patscherkofel",
+      "country": "at",
+      "status": "no_report",
+      "status_from": "2026-12-11T13:43:17.328534+01:00",
+      "errors": [
+        "snowcard: HTTPStatusError: Client error '404 Not Found' for url 'https://www.snowcard.tirol.at/skigebiet/Patscherkofel_34'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "id": "serfaus-fiss-ladis",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "live: ValueError: unknown state 'In Vorbereitung'"
+      ]
+    },
+    {
+      "id": "umhausen",
+      "country": "at",
+      "status": "no_report",
+      "status_from": "2026-12-11T09:45:41.954518+01:00",
+      "errors": [
+        "snowcard: HTTPStatusError: Client error '404 Not Found' for url 'https://www.snowcard.tirol.at/skigebiet/Umhausen_1617'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      ]
+    },
+    {
+      "id": "klausberg",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "live: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ]
+    },
+    {
+      "id": "tarvisio",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "sella-nevea",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "zoncolan",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "forni-di-sopra",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "sappada",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "piancavallo",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "ovindoli",
+      "country": "it",
+      "status": "no_report",
+      "status_from": "2026-12-10T08:21:27.960765+01:00",
+      "errors": [
+        "status: ValueError: no 'Piste aperte' counter on Ovindoli's page"
+      ]
+    },
+    {
+      "id": "lagorai",
+      "country": "it",
+      "status": "no_report",
+      "status_from": "2026-12-11T08:21:35.929699+01:00",
+      "errors": [
+        "status: ValueError: no skilagorai-impianti counter on SkiLagorai's page"
+      ]
+    },
+    {
+      "id": "roccaraso",
+      "country": "it",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: HTTPStatusError: Client error '401 Unauthorized' for url 'https://roccaraso.net/impianti-e-piste/index.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+      ]
+    },
+    {
+      "id": "val-d-isere",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-14T09:40:55.797604+01:00",
+      "errors": [
+        "status: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "areches-beaufort",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.797684+01:00",
+      "errors": [
+        "status: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "valfrejus",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.797802+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "la-norma",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.797813+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "albiez-montrond",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-13T13:41:38.557620+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "bonneval-sur-arc",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.797853+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "chamonix",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-14T09:40:55.797973+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "flaine",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-14T09:40:55.797988+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "samoens",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-14T08:21:35.758598+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "les-carroz",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-14T08:21:35.758622+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "morillon",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798025+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "sixt-fer-a-cheval",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798038+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "les-gets",
+      "country": "fr",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "chatel",
+      "country": "fr",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "morzine",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798076+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "abondance",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798090+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "villard-de-lans",
+      "country": "fr",
+      "status": "no_report",
+      "status_from": "2026-12-14T09:40:55.798158+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "autrans-meaudre",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798170+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "lans-en-vercors",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798183+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "serre-chevalier",
+      "country": "fr",
+      "status": "no_report",
+      "status_from": "2026-12-14T09:40:55.798194+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "puy-saint-vincent",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-14T09:40:55.798240+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "isola-2000",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-14T08:21:35.759138+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "grand-tourmalet",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798344+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "peyragudes",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798356+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "piau-engaly",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798369+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "gourette",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798383+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "luz-ardiden",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798396+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "la-pierre-saint-martin",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798409+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "val-louron",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798421+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "gavarnie",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798436+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "porte-puymorens",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798463+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "formigueres",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798475+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "le-lioran",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-13T13:41:38.558682+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "gerardmer",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-13T13:41:38.558817+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "col-de-rousset",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798600+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "font-d-urle",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798612+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "lus-la-jarjatte",
+      "country": "fr",
+      "status": "no_report",
+      "status_from": "2026-12-14T09:40:55.798625+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "crevoux",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798639+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "thollon-les-memises",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798652+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "bernex",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798665+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "chastreix-sancy",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-14T09:40:55.798677+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "hautacam",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-14T09:40:55.798691+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "laguiole",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-13T13:41:38.559001+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "les-orres",
+      "country": "fr",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: ValueError: no 'td.couleur' on the page"
+      ]
+    },
+    {
+      "id": "salla",
+      "country": "fi",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://ski.salla.fi/aukioloajat-talvi/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      ]
+    },
+    {
+      "id": "cerler",
+      "country": "es",
+      "status": "no_report",
+      "status_from": "2026-12-02T09:00:52.691010+01:00",
+      "errors": [
+        "status: ValueError: no 'Estación cerrada': the open report isn't read yet (see docs/todo.md)"
+      ]
+    },
+    {
+      "id": "golte",
+      "country": "si",
+      "status": "no_report",
+      "status_from": "2026-12-06T19:50:08.497315+01:00",
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.golte.si/zima/smucanje/proge/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      ]
+    },
+    {
+      "id": "grandvalira",
+      "country": "ad",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "ordino-arcalis",
+      "country": "ad",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "pal-arinsal",
+      "country": "ad",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: "
+      ]
+    },
+    {
+      "id": "predeal",
+      "country": "ro",
+      "status": "no_report",
+      "status_from": "2026-12-09T08:21:17.840068+01:00",
+      "errors": [
+        "status: ValueError: no 'input#table_1_data' on the page"
+      ]
+    }
+  ],
+  "warnings": [
+    "vaset: open before its opening day (2026-12-19): closed",
+    "baqueira-beret: status: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.baqueira.es/bb-content/headless/spotlio/baqueira'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403; listed with its size only",
+    "lumiplan bulletin courchevel: ConnectTimeout: ; no snow",
+    "www.turismofvg.it: timed out 3 times in a row: asked again in 60 s",
+    "lumiplan bulletin les-arcs: ConnectTimeout: ; no snow",
+    "lumiplan bulletin les-saisies: ConnectTimeout: ; no snow",
+    "bulletinv3.lumiplan.pro: timed out 3 times in a row: asked again in 60 s",
+    "lumiplan bulletin crest-voland: ConnectTimeout: ; no snow",
+    "static.avalanche.report: timed out 3 times in a row: asked again in 60 s",
+    "lumiplan bulletin val-d-arly: ConnectTimeout: ; no snow",
+    "lumiplan bulletin val-d-arly: ConnectTimeout: ; no snow",
+    "turracher-hoehe: open km 27.0 below the map's 27.1: the map's kept",
+    "kuehtai: map: 0 of the 21 slopes in intermaps_splits.json left",
+    "ischgl-silvretta-arena: open km 185.0 below the map's 189.0: the map's kept",
+    "neukirchen-bramberg-wildkogel: open km 63.5 take in a slope of 63500 m: left out",
+    "axamer-lizum: snowcard: page Axamer Lizum_36 is gone, Axamer Lizum_2978 read instead: update snowcard_resorts.json",
+    "zillertal-arena: snowcard: page Zell am Ziller - Zillertal Arena_86 is gone, Zell am Ziller_2912 read instead: update snowcard_resorts.json",
+    "gschwandtkopflifte: snowcard: page Gschwandtkopflifte_78 is gone, Gschwandtkopflifte_2986 read instead: update snowcard_resorts.json",
+    "kitzbuehel: snowcard: HTTPStatusError: Client error '404 Not Found' for url 'https://www.snowcard.tirol.at/skigebiet/Mittersill%20-%20Pa%C3%9F%20Thurn%20-%20Kitzb%C3%BChel_2970'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+    "rosshuette-seefeld-in-tirol: snowcard: page Rosshütte - Seefeld in Tirol_2571 is gone, Rosshütte - Seefeld in Tirol_2990 read instead: update snowcard_resorts.json",
+    "schlick-2000: snowcard: page Schlick 2000_56 is gone, Schlick 2000_2989 read instead: update snowcard_resorts.json",
+    "zillertal-arena: snowcard: page Hochkrimml - Zillertal Arena_91 is gone, Hochkrimml_2910 read instead: update snowcard_resorts.json",
+    "lumiplan bulletin saint-francois-longchamp: ConnectTimeout: ; no snow",
+    "bulletinv3.lumiplan.pro: timed out 3 times again after a pause: not asked again in this run",
+    "lumiplan bulletin le-corbier: ConnectTimeout: ; no snow",
+    "lumiplan bulletin saint-sorlin: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin saint-colomban: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin valloire: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin valmeinier: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin aussois: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin la-clusaz: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin manigod: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin grandbornand: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin megeve: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin saint-gervais: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin portes-du-mont-blanc: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin praz-lys-sommand: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin vars: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin risoul: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin super-devoluy: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin queyras-alpin: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin praloup: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin val-d-allos: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin sauze: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin valberg: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin les-angles: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin super-besse: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin mont-dore: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin metabief: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin monts-jura: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin les-rousses: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin bresse: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin la-toussuire: ConnectTimeout: ; no snow",
+    "bg/uzana: 1 lifts and 1 km, under 2 lifts and 2 km; take it off with scripts/remove_resorts.py"
+  ]
+}

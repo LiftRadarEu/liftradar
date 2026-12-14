@@ -15,8 +15,8 @@
   "website": "https://www.skipass-abondance.com",
   "linked_area": "portes-du-soleil",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.798090+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-14T13:41:27.708467+01:00",
+  "status_from": "2026-12-14T09:40:55.798090+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -99,10 +99,6 @@
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

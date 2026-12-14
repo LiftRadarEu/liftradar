@@ -15,7 +15,7 @@
   },
   "website": "https://www.soerenberg.ch",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.792898+01:00",
+  "fetched_at": "2026-12-14T13:41:27.703481+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,6 +30,15 @@
         "elevation_m": 1875,
         "depth_cm": 98,
         "fresh_cm": 21,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Sörenberg (SLF)",
+        "elevation_m": 1150,
+        "depth_cm": 0,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -84,7 +93,7 @@
       "total_km": 7
     }
   },
-  "lifts_updated_at": "2026-12-14T09:30:00+01:00",
+  "lifts_updated_at": "2026-12-14T13:30:00+01:00",
   "details": "json/ch/soerenberg.details.json",
   "season": null,
   "avalanche": {

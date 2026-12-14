@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "3-zinnen-dolomiten",
   "country": "it",
-  "fetched_at": "2026-12-14T09:40:55.793431+01:00",
-  "updated_at": "2026-12-11T17:20:15.211900+01:00",
+  "fetched_at": "2026-12-14T13:41:27.704011+01:00",
+  "updated_at": "2026-12-14T13:00:05.887588+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -185,7 +185,7 @@
       "ref": null,
       "name": "Helmissimo",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": 2898,
       "map_length_m": 3090,
       "capacity_per_hour": 3250,
@@ -1524,18 +1524,6 @@
       "map_top_m": 1606
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:7_28554915",
-      "ref": null,
-      "name": "Variante Family Drei Zinnen",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 630,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:7_301103",
       "ref": null,
       "name": "Variante Family Drei Zinnen",
@@ -1543,6 +1531,18 @@
       "colour": null,
       "status": "open",
       "length_m": 600,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:7_28554915",
+      "ref": null,
+      "name": "Variante Family Drei Zinnen",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 630,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null

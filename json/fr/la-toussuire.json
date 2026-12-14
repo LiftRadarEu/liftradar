@@ -14,51 +14,23 @@
   "website": "https://www.la-toussuire.com",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.797735+01:00",
+  "fetched_at": "2026-12-14T13:41:27.708111+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 45,
-    "valley_cm": 0,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-12",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
-    "stations": [
-      {
-        "name": "LA TOUSSUIRE",
-        "elevation_m": 1750,
-        "depth_cm": 20,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "SYBELLES 2400",
-        "elevation_m": 2400,
-        "depth_cm": 45,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "LES BOTTIERES",
-        "elevation_m": 1160,
-        "depth_cm": 0,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
-    "open": 16,
+    "open": 17,
     "total": 21
   },
   "slopes": {
-    "open": 23,
+    "open": 26,
     "total": 45,
     "open_km": null,
     "total_km": 53
@@ -69,7 +41,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 7,
+      "open": 8,
       "total": 9
     },
     "drag_lift": {
@@ -89,13 +61,13 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 7,
+      "open": 9,
       "total": 19,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 3,
       "open_km": null,
       "total_km": null

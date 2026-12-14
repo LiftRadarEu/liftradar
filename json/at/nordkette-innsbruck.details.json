@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "nordkette-innsbruck",
   "country": "at",
-  "fetched_at": "2026-12-14T09:42:38.884208+01:00",
+  "fetched_at": "2026-12-14T13:43:03.855241+01:00",
   "updated_at": null,
   "source": "https://nordkette.com/",
   "lifts": [
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "Förderband Zauberteppich",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

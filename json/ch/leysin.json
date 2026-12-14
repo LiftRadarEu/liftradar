@@ -14,7 +14,7 @@
   },
   "website": "https://www.leysin.ch",
   "status": "open",
-  "fetched_at": "2026-12-14T09:40:55.792685+01:00",
+  "fetched_at": "2026-12-14T13:41:27.703279+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 2,
@@ -54,11 +54,11 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 7,
     "total": 13
   },
   "slopes": {
-    "open": 8,
+    "open": 9,
     "total": 22,
     "open_km": null,
     "total_km": null
@@ -69,7 +69,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 4,
       "total": 6
     },
     "drag_lift": {
@@ -87,9 +87,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 8,
       "total": 15,
-      "open_km": 22.7,
+      "open_km": 23.7,
       "total_km": 47
     },
     "intermediate": {
@@ -105,7 +105,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T09:35:00+01:00",
+  "lifts_updated_at": "2026-12-14T13:30:00+01:00",
   "details": "json/ch/leysin.details.json",
   "season": {
     "opens": {
