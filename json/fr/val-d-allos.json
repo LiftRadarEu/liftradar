@@ -16,15 +16,15 @@
   "website": "https://www.valdallos.com",
   "linked_area": "espace-lumiere",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.558331+01:00",
+  "fetched_at": "2026-12-14T08:21:35.759095+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
     "valley_cm": 23,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Douce",
-    "condition_type": "packed",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "La Foux d'Allos",
@@ -32,8 +32,8 @@
         "depth_cm": 23,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": null,
+        "condition_type": null
       },
       {
         "name": "La Foux d'Allos",
@@ -41,8 +41,8 @@
         "depth_cm": 70,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
@@ -114,9 +114,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-12T16:00:00+01:00",
-    "valid_from": "2026-12-12T16:00:00+01:00",
-    "valid_until": "2026-12-13T18:00:00+01:00"
+    "published_at": "2026-12-13T16:00:00+01:00",
+    "valid_from": "2026-12-13T16:00:00+01:00",
+    "valid_until": "2026-12-14T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

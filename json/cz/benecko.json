@@ -14,15 +14,15 @@
   },
   "website": "https://www.benecko.info",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.554869+01:00",
-  "status_from": "2026-12-13T09:40:54.782486+01:00",
+  "fetched_at": "2026-12-14T08:21:35.755450+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 100,
+    "valley_cm": 70,
+    "fresh_cm": 10,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "prachový",
+    "condition_type": "powder",
     "stations": []
   },
   "lifts": {
@@ -70,11 +70,41 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/cz/benecko.details.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "CZ-04",
+    "region": "Krkonoše",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "new_snow",
+      "wind_slab"
+    ],
+    "published_at": "2026-12-14T07:42:00+01:00",
+    "valid_from": "2026-12-14T07:42:00+01:00",
+    "valid_until": "2026-12-15T07:42:00+01:00"
+  },
   "sources": [],
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.kudyznudy.cz/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.horskasluzba.cz/",
+        "attribution_required": null
+      }
+    ],
     "resort_info": []
   },
   "errors": []

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zillertal-arena",
   "country": "at",
-  "fetched_at": "2026-12-13T13:44:10.000211+01:00",
-  "updated_at": "2026-12-13T13:17:43+01:00",
+  "fetched_at": "2026-12-14T08:23:50.497960+01:00",
+  "updated_at": "2026-12-14T08:18:41+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -28,12 +28,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1740,
+      "map_length_m": null,
       "capacity_per_hour": 2381,
       "bottom_m": 1920,
       "top_m": 2250,
-      "map_bottom_m": 1913,
-      "map_top_m": 2238,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": 970,
+      "map_length_m": null,
       "capacity_per_hour": 2381,
       "bottom_m": 1600,
       "top_m": 1920,
-      "map_bottom_m": 1589,
-      "map_top_m": 1913,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "Eberharterlift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 340,
       "capacity_per_hour": 800,

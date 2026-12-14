@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bormio",
   "country": "it",
-  "fetched_at": "2026-12-13T13:41:38.551403+01:00",
-  "updated_at": "2026-12-13T13:39:00+01:00",
+  "fetched_at": "2026-12-14T08:21:35.751823+01:00",
+  "updated_at": "2026-12-14T08:14:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -718,9 +718,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": 960,
-      "map_bottom_m": 2783,
-      "map_top_m": 3007
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-k-muro-stella-alpina",
@@ -730,9 +730,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 590,
-      "map_bottom_m": 2237,
-      "map_top_m": 2456
+      "map_length_m": 960,
+      "map_bottom_m": 2783,
+      "map_top_m": 3007
     },
     {
       "id": "slope-j-s-ambrogio",
@@ -754,9 +754,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 650,
+      "map_bottom_m": 2196,
+      "map_top_m": 2407
     },
     {
       "id": "slope-h-variante-praimont-2",
@@ -826,9 +826,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": 560,
-      "map_bottom_m": 2538,
-      "map_top_m": 2626
+      "map_length_m": 400,
+      "map_bottom_m": 2528,
+      "map_top_m": 2628
     },
     {
       "id": "slope-f1-praimont",
@@ -838,9 +838,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 650,
-      "map_bottom_m": 2196,
-      "map_top_m": 2407
+      "map_length_m": 560,
+      "map_bottom_m": 2538,
+      "map_top_m": 2626
     },
     {
       "id": "slope-c3-bimbi-al-sole",

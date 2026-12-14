@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "oppdal",
   "country": "no",
-  "fetched_at": "2026-12-13T13:41:38.568859+01:00",
+  "fetched_at": "2026-12-14T08:21:35.769617+01:00",
   "updated_at": "2026-12-08T20:12:39+01:00",
   "source": "https://fnugg.no/oppdal/",
   "lifts": [
@@ -73,12 +73,12 @@
       "type": "other",
       "status": "open",
       "length_m": null,
-      "map_length_m": 840,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 989,
-      "map_top_m": 1327,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "other",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1400,
+      "map_length_m": 2240,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
       "map_bottom_m": 682,
-      "map_top_m": 989,
+      "map_top_m": 1327,
       "stations": null
     },
     {

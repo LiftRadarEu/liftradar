@@ -14,12 +14,12 @@
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.550356+01:00",
+  "fetched_at": "2026-12-14T08:21:35.750691+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 55,
+    "mountain_cm": 53,
     "valley_cm": 58,
-    "fresh_cm": 0,
+    "fresh_cm": 6,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -27,8 +27,8 @@
       {
         "name": "Luksch Alp (SLF)",
         "elevation_m": 2290,
-        "depth_cm": 55,
-        "fresh_cm": 0,
+        "depth_cm": 53,
+        "fresh_cm": 6,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,7 +37,7 @@
         "name": "Davos Flüelastr. (SLF)",
         "elevation_m": 1560,
         "depth_cm": 58,
-        "fresh_cm": 0,
+        "fresh_cm": 4,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 10,
+    "open": 9,
     "total": 10
   },
   "slopes": {
-    "open": 10,
+    "open": 9,
     "total": 17,
-    "open_km": 32.3,
+    "open_km": 28.5,
     "total_km": 53
   },
   "lifts_by_type": {
@@ -60,7 +60,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 6,
+      "open": 5,
       "total": 6
     },
     "drag_lift": {
@@ -82,9 +82,9 @@
       "total_km": 9
     },
     "difficult": {
-      "open": 4,
+      "open": 3,
       "total": 4,
-      "open_km": 7.7,
+      "open_km": 3.9,
       "total_km": 8
     },
     "other": {
@@ -111,12 +111,12 @@
       }
     ],
     "problems": [
-      "new_snow",
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

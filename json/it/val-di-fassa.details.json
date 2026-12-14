@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fassa",
   "country": "it",
-  "fetched_at": "2026-12-13T13:41:38.550518+01:00",
+  "fetched_at": "2026-12-14T08:21:35.750858+01:00",
   "updated_at": "2026-12-13T09:21:07.411714+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -1564,9 +1564,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 500,
-      "map_length_m": 340,
-      "map_bottom_m": 2184,
-      "map_top_m": 2242
+      "map_length_m": 280,
+      "map_bottom_m": 2317,
+      "map_top_m": 2417
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:5_216009",

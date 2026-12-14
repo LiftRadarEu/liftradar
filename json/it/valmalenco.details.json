@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "valmalenco",
   "country": "it",
-  "fetched_at": "2026-12-13T13:41:38.552090+01:00",
-  "updated_at": "2026-12-12T17:20:00+01:00",
+  "fetched_at": "2026-12-14T08:21:35.752582+01:00",
+  "updated_at": "2026-12-13T15:50:00+01:00",
   "source": "https://valmalencoskiresort.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "C Pedrana-Barchi-Palu",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2190,
       "capacity_per_hour": null,
@@ -218,7 +218,7 @@
       "name": "3 Barchi",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -292,9 +292,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 500,
+      "map_bottom_m": 1945,
+      "map_top_m": 2009
     },
     {
       "id": "2E8C7DBB-45E5-4285-AE63-C980955F3A1A",
@@ -316,9 +316,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": 500,
-      "map_bottom_m": 1945,
-      "map_top_m": 2009
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "544E712F-A91D-4749-96BE-FBD49208754F",

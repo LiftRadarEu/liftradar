@@ -14,7 +14,7 @@
   },
   "website": "https://skisport.com/hochficht/de/",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.547836+01:00",
+  "fetched_at": "2026-12-14T08:21:35.748150+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,9 +30,9 @@
     "total": 9
   },
   "slopes": {
-    "open": 8,
+    "open": 9,
     "total": 20,
-    "open_km": 13.4,
+    "open_km": 14.0,
     "total_km": 28
   },
   "lifts_by_type": {
@@ -61,9 +61,9 @@
       "total_km": 1
     },
     "easy": {
-      "open": 4,
+      "open": 5,
       "total": 9,
-      "open_km": 5.6,
+      "open_km": 6.2,
       "total_km": 13
     },
     "intermediate": {
@@ -79,7 +79,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-13T07:29:30+01:00",
+  "lifts_updated_at": "2026-12-14T07:53:15+01:00",
   "details": "json/at/hochficht.details.json",
   "season": null,
   "avalanche": null,

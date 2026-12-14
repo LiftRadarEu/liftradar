@@ -14,7 +14,7 @@
   },
   "website": "https://www.diedamskopf.at",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.547639+01:00",
+  "fetched_at": "2026-12-14T08:21:35.747941+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 4,
     "total": 9
   },
   "slopes": {
-    "open": 4,
+    "open": 10,
     "total": 30,
-    "open_km": 4.8,
+    "open_km": 10.2,
     "total_km": 40
   },
   "lifts_by_type": {
@@ -41,7 +41,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "drag_lift": {
@@ -61,15 +61,15 @@
       "total_km": 14
     },
     "easy": {
-      "open": 4,
+      "open": 9,
       "total": 14,
-      "open_km": 4.8,
+      "open_km": 8.5,
       "total_km": 15
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": 1.7,
       "total_km": 6
     },
     "difficult": {
@@ -79,7 +79,7 @@
       "total_km": 7
     }
   },
-  "lifts_updated_at": "2026-12-13T13:22:35+01:00",
+  "lifts_updated_at": "2026-12-14T08:03:23+01:00",
   "details": "json/at/diedamskopf.details.json",
   "season": null,
   "avalanche": null,

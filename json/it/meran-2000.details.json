@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "meran-2000",
   "country": "it",
-  "fetched_at": "2026-12-13T13:41:38.551219+01:00",
-  "updated_at": "2026-12-13T13:40:50+01:00",
+  "fetched_at": "2026-12-14T08:21:35.751553+01:00",
+  "updated_at": "2026-12-14T08:22:40+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -136,9 +136,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1260,
-      "map_bottom_m": 1982,
-      "map_top_m": 2211
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "R_66475",
@@ -160,9 +160,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 830,
-      "map_bottom_m": 1912,
-      "map_top_m": 2094
+      "map_length_m": 620,
+      "map_bottom_m": 2094,
+      "map_top_m": 2288
     },
     {
       "id": "R_66478",
@@ -232,9 +232,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 2080,
-      "map_bottom_m": 1917,
-      "map_top_m": 2295
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "R_66557",
@@ -256,9 +256,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": 1320,
-      "map_bottom_m": 1893,
-      "map_top_m": 2194
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     }
   ],
   "bottom": {

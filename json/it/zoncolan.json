@@ -16,7 +16,7 @@
   },
   "website": "https://www.turismofvg.it/it/montagna365/ski-area-zoncolan",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.551592+01:00",
+  "fetched_at": "2026-12-14T08:21:35.752072+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
+    "open": 6,
     "total": 11
   },
   "slopes": {
-    "open": 15,
+    "open": 14,
     "total": 32,
-    "open_km": 10.8,
+    "open_km": 10.1,
     "total_km": 23
   },
   "lifts_by_type": {
@@ -43,7 +43,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 4,
+      "open": 2,
       "total": 5
     },
     "drag_lift": {
@@ -63,9 +63,9 @@
       "total_km": 9
     },
     "intermediate": {
-      "open": 4,
+      "open": 3,
       "total": 13,
-      "open_km": 2.8,
+      "open_km": 2.0,
       "total_km": 11
     },
     "difficult": {
@@ -75,7 +75,7 @@
       "total_km": 5
     }
   },
-  "lifts_updated_at": "2026-12-11T16:33:46+01:00",
+  "lifts_updated_at": "2026-12-13T16:41:08+01:00",
   "details": "json/it/zoncolan.details.json",
   "season": null,
   "avalanche": {
@@ -94,9 +94,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-14T00:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-15T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

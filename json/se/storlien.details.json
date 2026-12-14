@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "storlien",
   "country": "se",
-  "fetched_at": "2026-12-13T13:41:38.571443+01:00",
+  "fetched_at": "2026-12-14T08:21:35.772366+01:00",
   "updated_at": null,
   "source": "https://www.storlienhogfjallshotell.se/",
   "lifts": [
@@ -28,12 +28,12 @@
       "type": "other",
       "status": "open",
       "length_m": null,
-      "map_length_m": 670,
+      "map_length_m": 1050,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 590,
-      "map_top_m": 753,
+      "map_bottom_m": 591,
+      "map_top_m": 782,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "other",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1050,
+      "map_length_m": 670,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 591,
-      "map_top_m": 782,
+      "map_bottom_m": 590,
+      "map_top_m": 753,
       "stations": null
     },
     {

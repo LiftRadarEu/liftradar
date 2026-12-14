@@ -15,7 +15,7 @@
   },
   "website": "https://www.sondrioevalmalenco.it/",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.552090+01:00",
+  "fetched_at": "2026-12-14T08:21:35.752582+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,11 +27,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
+    "open": 7,
     "total": 8
   },
   "slopes": {
-    "open": 13,
+    "open": 12,
     "total": 18,
     "open_km": null,
     "total_km": 50
@@ -42,7 +42,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 6,
+      "open": 5,
       "total": 6
     },
     "funicular": {
@@ -58,7 +58,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 6,
+      "open": 5,
       "total": 7,
       "open_km": null,
       "total_km": null
@@ -70,7 +70,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-12T17:20:00+01:00",
+  "lifts_updated_at": "2026-12-13T15:50:00+01:00",
   "details": "json/it/valmalenco.details.json",
   "season": null,
   "avalanche": {
@@ -96,9 +96,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-14T00:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-15T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

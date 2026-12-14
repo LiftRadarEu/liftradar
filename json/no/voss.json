@@ -15,19 +15,19 @@
   },
   "website": "https://www.vossresort.no/",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.568953+01:00",
+  "fetched_at": "2026-12-14T08:21:35.769716+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
-    "valley_cm": 45,
-    "fresh_cm": 0,
+    "mountain_cm": 75,
+    "valley_cm": 55,
+    "fresh_cm": 18,
     "last_snowfall": null,
-    "condition": "Faste og fine forhold",
-    "condition_type": "packed",
+    "condition": "Nypreparert med pudder",
+    "condition_type": "powder",
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 4,
     "total": 10
   },
   "slopes": {
@@ -46,7 +46,7 @@
       "total": 1
     },
     "other": {
-      "open": 5,
+      "open": 3,
       "total": 8
     }
   },
@@ -76,7 +76,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-13T06:56:03+01:00",
+  "lifts_updated_at": "2026-12-14T08:05:12+01:00",
   "details": "json/no/voss.details.json",
   "season": {
     "opens": {

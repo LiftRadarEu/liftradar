@@ -16,7 +16,7 @@
   "website": "https://www.livigno.eu",
   "ski_region": "alta-valtellina",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.551452+01:00",
+  "fetched_at": "2026-12-14T08:21:35.751881+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,7 +28,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 28,
+    "open": 23,
     "total": 31
   },
   "slopes": {
@@ -39,15 +39,15 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 14,
+      "open": 9,
       "total": 14
     },
     "drag_lift": {
-      "open": 8,
+      "open": 9,
       "total": 11
     },
     "gondola": {
-      "open": 6,
+      "open": 5,
       "total": 6
     }
   },
@@ -78,9 +78,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-14T00:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-15T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

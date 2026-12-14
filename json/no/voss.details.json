@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "voss",
   "country": "no",
-  "fetched_at": "2026-12-13T13:41:38.568953+01:00",
-  "updated_at": "2026-12-13T06:56:03+01:00",
+  "fetched_at": "2026-12-14T08:21:35.769716+01:00",
+  "updated_at": "2026-12-14T08:05:12+01:00",
   "source": "https://fnugg.no/voss/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "T. Tråstølsekspressen",
       "type": "other",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "B. Badnakrokjen",
       "type": "other",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 140,
       "capacity_per_hour": null,

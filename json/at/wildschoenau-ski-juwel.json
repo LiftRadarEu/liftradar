@@ -18,13 +18,13 @@
   },
   "website": "https://www.skijuwel.com",
   "status": "open",
-  "fetched_at": "2026-12-13T13:42:15.237378+01:00",
+  "fetched_at": "2026-12-14T08:22:14.260516+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 80,
-    "valley_cm": 30,
+    "mountain_cm": 85,
+    "valley_cm": 45,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-12",
+    "last_snowfall": "2026-12-14",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -36,7 +36,7 @@
   "slopes": {
     "open": 33,
     "total": 74,
-    "open_km": 50.8,
+    "open_km": 55.1,
     "total_km": 114
   },
   "lifts_by_type": {
@@ -95,22 +95,23 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": "treeline",
+        "upper_bound": 1800,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": "treeline",
+        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T10:04:14+01:00",
-    "valid_from": "2026-12-12T17:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-13T17:11:21+01:00",
+    "valid_from": "2026-12-13T17:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

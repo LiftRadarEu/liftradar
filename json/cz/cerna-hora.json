@@ -15,7 +15,7 @@
   "website": "https://www.skiresort.cz",
   "ski_region": "skiresort-cerna-hora-pec",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.554967+01:00",
+  "fetched_at": "2026-12-14T08:21:35.755555+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 3,
     "total": 13
   },
   "slopes": {
-    "open": 5,
+    "open": 3,
     "total": 18,
-    "open_km": 5.6,
+    "open_km": 3.6,
     "total_km": 18
   },
   "lifts_by_type": {
@@ -42,11 +42,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 2
     },
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 8
     },
     "gondola": {
@@ -56,15 +56,15 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 0,
       "total": 10,
-      "open_km": 0.2,
+      "open_km": 0.0,
       "total_km": 6
     },
     "intermediate": {
-      "open": 4,
+      "open": 3,
       "total": 7,
-      "open_km": 5.4,
+      "open_km": 3.6,
       "total_km": 10
     },
     "other": {
@@ -77,12 +77,36 @@
   "lifts_updated_at": null,
   "details": "json/cz/cerna-hora.details.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "CZ-04",
+    "region": "Krkonoše",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "new_snow",
+      "wind_slab"
+    ],
+    "published_at": "2026-12-14T07:42:00+01:00",
+    "valid_from": "2026-12-14T07:42:00+01:00",
+    "valid_until": "2026-12-15T07:42:00+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],

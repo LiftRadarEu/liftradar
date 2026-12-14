@@ -15,7 +15,7 @@
   },
   "website": "https://www.rofanseilbahn.at",
   "status": "open",
-  "fetched_at": "2026-12-13T13:43:49.639792+01:00",
+  "fetched_at": "2026-12-14T08:23:26.162414+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -76,7 +76,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-13T10:15:00+01:00",
+  "lifts_updated_at": "2026-12-14T08:23:44+01:00",
   "details": "json/at/rofanseilbahn-maurach.details.json",
   "season": {
     "opens": {
@@ -95,22 +95,23 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": "treeline",
+        "upper_bound": 1800,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": "treeline",
+        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T10:04:14+01:00",
-    "valid_from": "2026-12-12T17:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-13T17:11:21+01:00",
+    "valid_from": "2026-12-13T17:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

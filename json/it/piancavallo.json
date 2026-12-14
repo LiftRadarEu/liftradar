@@ -14,7 +14,7 @@
   },
   "website": "https://www.turismofvg.it/en/mountain365/ski-area-piancavallo",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.551646+01:00",
+  "fetched_at": "2026-12-14T08:21:35.752130+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,7 +26,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 3,
     "total": 13
   },
   "slopes": {
@@ -41,7 +41,7 @@
       "total": 7
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 6
     }
   },
@@ -65,7 +65,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-11T14:32:41+01:00",
+  "lifts_updated_at": "2026-12-13T16:16:21+01:00",
   "details": "json/it/piancavallo.details.json",
   "season": null,
   "avalanche": {
@@ -84,9 +84,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-14T00:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-15T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

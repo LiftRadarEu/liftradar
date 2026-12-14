@@ -13,7 +13,7 @@
   },
   "website": "https://www.skiliftkarussell.de",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.566360+01:00",
+  "fetched_at": "2026-12-14T08:21:35.767143+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,26 +25,26 @@
     "stations": []
   },
   "lifts": {
-    "open": 17,
+    "open": 11,
     "total": 25
   },
   "slopes": {
-    "open": 29,
+    "open": 20,
     "total": 41,
-    "open_km": 16.1,
+    "open_km": 10.7,
     "total_km": 22
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 3,
+      "open": 2,
       "total": 5
     },
     "chairlift": {
-      "open": 13,
+      "open": 9,
       "total": 14
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 6
     }
   },
@@ -56,25 +56,25 @@
       "total_km": 2
     },
     "easy": {
-      "open": 17,
+      "open": 12,
       "total": 22,
-      "open_km": 9.4,
+      "open_km": 5.9,
       "total_km": 12
     },
     "intermediate": {
-      "open": 9,
+      "open": 7,
       "total": 12,
-      "open_km": 5.5,
+      "open_km": 4.3,
       "total_km": 7
     },
     "difficult": {
-      "open": 3,
+      "open": 1,
       "total": 4,
-      "open_km": 1.2,
+      "open_km": 0.4,
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-13T10:39:31+01:00",
+  "lifts_updated_at": "2026-12-14T07:33:43+01:00",
   "details": "json/de/winterberg.details.json",
   "season": null,
   "avalanche": null,

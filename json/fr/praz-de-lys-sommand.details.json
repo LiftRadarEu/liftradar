@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "praz-de-lys-sommand",
   "country": "fr",
-  "fetched_at": "2026-12-13T13:41:38.558036+01:00",
+  "fetched_at": "2026-12-14T08:21:35.758764+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -148,7 +148,7 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 380,
+      "map_length_m": 390,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
@@ -163,7 +163,7 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 390,
+      "map_length_m": 380,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
@@ -366,18 +366,6 @@
       "map_top_m": 1360
     },
     {
-      "id": "951",
-      "ref": null,
-      "name": "Accès Praz l'Evêque - La Zone",
-      "difficulty": "easy",
-      "colour": "blue",
-      "status": "closed",
-      "length_m": 1430,
-      "map_length_m": 750,
-      "map_bottom_m": 1405,
-      "map_top_m": 1444
-    },
-    {
       "id": "953",
       "ref": null,
       "name": "Brésy",
@@ -400,6 +388,30 @@
       "map_length_m": 460,
       "map_bottom_m": 1428,
       "map_top_m": 1495
+    },
+    {
+      "id": "951",
+      "ref": null,
+      "name": "Chalune",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "closed",
+      "length_m": 1430,
+      "map_length_m": 750,
+      "map_bottom_m": 1405,
+      "map_top_m": 1444
+    },
+    {
+      "id": "956",
+      "ref": null,
+      "name": "Gentiane",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "closed",
+      "length_m": 1100,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "955",
@@ -987,7 +999,7 @@
       "length_m": 300,
       "map_length_m": 340,
       "map_bottom_m": 1425,
-      "map_top_m": 1470
+      "map_top_m": 1473
     },
     {
       "id": "73522",

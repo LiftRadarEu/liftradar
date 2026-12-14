@@ -15,7 +15,7 @@
   },
   "website": "https://www.turismofvg.it/en/mountain365/ski-area-tarvisio",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.551554+01:00",
+  "fetched_at": "2026-12-14T08:21:35.752029+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,11 +27,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 12,
+    "open": 10,
     "total": 13
   },
   "slopes": {
-    "open": 20,
+    "open": 18,
     "total": 26,
     "open_km": null,
     "total_km": 24
@@ -42,7 +42,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 7,
+      "open": 5,
       "total": 8
     },
     "drag_lift": {
@@ -56,15 +56,15 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 11,
+      "open": 10,
       "total": 11,
-      "open_km": 7.1,
+      "open_km": 5.7,
       "total_km": 8
     },
     "intermediate": {
-      "open": 2,
+      "open": 1,
       "total": 5,
-      "open_km": 3.1,
+      "open_km": 1.7,
       "total_km": 8
     },
     "difficult": {
@@ -74,7 +74,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-11T16:30:31+01:00",
+  "lifts_updated_at": "2026-12-13T17:04:11+01:00",
   "details": "json/it/tarvisio.details.json",
   "season": null,
   "avalanche": {
@@ -93,9 +93,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-14T00:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-15T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

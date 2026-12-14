@@ -16,12 +16,12 @@
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.550337+01:00",
+  "fetched_at": "2026-12-14T08:21:35.750670+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 104,
+    "mountain_cm": 108,
     "valley_cm": null,
-    "fresh_cm": 0,
+    "fresh_cm": 9,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -29,8 +29,8 @@
       {
         "name": "Weissfluhjoch",
         "elevation_m": 2536,
-        "depth_cm": 104,
-        "fresh_cm": 0,
+        "depth_cm": 108,
+        "fresh_cm": 9,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,26 +38,26 @@
     ]
   },
   "lifts": {
-    "open": 12,
+    "open": 9,
     "total": 18
   },
   "slopes": {
-    "open": 15,
+    "open": 14,
     "total": 37,
-    "open_km": 45.1,
+    "open_km": 43.5,
     "total_km": 97
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 4,
+      "open": 3,
       "total": 4
     },
     "chairlift": {
-      "open": 5,
+      "open": 4,
       "total": 6
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 4
     },
     "funicular": {
@@ -71,9 +71,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 4,
       "total": 7,
-      "open_km": 11.9,
+      "open_km": 9.9,
       "total_km": 17
     },
     "intermediate": {
@@ -83,15 +83,15 @@
       "total_km": 48
     },
     "difficult": {
-      "open": 3,
+      "open": 2,
       "total": 5,
-      "open_km": 9.7,
+      "open_km": 8.7,
       "total_km": 16
     },
     "other": {
-      "open": 1,
+      "open": 2,
       "total": 8,
-      "open_km": 3.1,
+      "open_km": 4.6,
       "total_km": 24
     }
   },
@@ -112,12 +112,12 @@
       }
     ],
     "problems": [
-      "new_snow",
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

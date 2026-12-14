@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "trysil",
   "country": "no",
-  "fetched_at": "2026-12-13T13:41:38.568714+01:00",
-  "updated_at": "2026-12-13T07:31:46+01:00",
+  "fetched_at": "2026-12-14T08:21:35.769505+01:00",
+  "updated_at": "2026-12-14T08:18:09+01:00",
   "source": "https://fnugg.no/trysil/",
   "lifts": [
     {
@@ -48,7 +48,7 @@
       "bottom_m": null,
       "top_m": null,
       "map_bottom_m": 415,
-      "map_top_m": 464,
+      "map_top_m": 463,
       "stations": null
     },
     {
@@ -63,7 +63,7 @@
       "bottom_m": null,
       "top_m": null,
       "map_bottom_m": 415,
-      "map_top_m": 463,
+      "map_top_m": 464,
       "stations": null
     },
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "T5 Tussi",
       "type": "other",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 110,
       "capacity_per_hour": null,
@@ -103,11 +103,11 @@
       "type": "other",
       "status": "open",
       "length_m": null,
-      "map_length_m": 610,
+      "map_length_m": 600,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 416,
+      "map_bottom_m": 415,
       "map_top_m": 480,
       "stations": null
     },
@@ -118,11 +118,11 @@
       "type": "other",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 600,
+      "map_length_m": 610,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 415,
+      "map_bottom_m": 416,
       "map_top_m": 480,
       "stations": null
     },

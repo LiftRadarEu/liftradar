@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "are",
   "country": "se",
-  "fetched_at": "2026-12-13T13:41:38.571029+01:00",
+  "fetched_at": "2026-12-14T08:21:35.771899+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
-    {
-      "id": "l-370",
-      "ref": null,
-      "name": "Å19 Rödkulleliften 1",
-      "type": "other",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1300,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 625,
-      "map_top_m": 905,
-      "stations": null
-    },
     {
       "id": "l-372",
       "ref": null,
@@ -28,12 +13,12 @@
       "type": "other",
       "status": "open",
       "length_m": null,
-      "map_length_m": 880,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 540,
-      "map_top_m": 721,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -86,7 +71,7 @@
       "ref": null,
       "name": "Å32 Hummelliften",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 670,
       "capacity_per_hour": null,
@@ -142,11 +127,11 @@
       "stations": null
     },
     {
-      "id": "l-370-2",
+      "id": "l-370",
       "ref": null,
       "name": "Å19 Rödkulleliften 1",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -178,12 +163,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 880,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 540,
+      "map_top_m": 721,
       "stations": null
     },
     {
@@ -577,6 +562,21 @@
       "stations": null
     },
     {
+      "id": "l-238",
+      "ref": null,
+      "name": "D2 Hamreliften",
+      "type": "other",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1040,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 413,
+      "map_top_m": 652,
+      "stations": null
+    },
+    {
       "id": "l-239",
       "ref": null,
       "name": "D3 Duveds Linbana",
@@ -607,18 +607,18 @@
       "stations": null
     },
     {
-      "id": "l-238",
+      "id": "l-238-2",
       "ref": null,
       "name": "D2 Hamreliften",
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1040,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 413,
-      "map_top_m": 652,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {

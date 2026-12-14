@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "3-zinnen-dolomiten",
   "country": "it",
-  "fetched_at": "2026-12-13T13:41:38.550567+01:00",
+  "fetched_at": "2026-12-14T08:21:35.750909+01:00",
   "updated_at": "2026-12-11T17:20:15.211900+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -703,9 +703,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1508,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1040,
+      "map_bottom_m": 1276,
+      "map_top_m": 1495
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:7_71823329",
@@ -715,9 +715,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1346,
-      "map_length_m": 1040,
-      "map_bottom_m": 1276,
-      "map_top_m": 1495
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:7_212527",
@@ -871,9 +871,9 @@
       "colour": null,
       "status": "open",
       "length_m": 2221,
-      "map_length_m": 1070,
-      "map_bottom_m": 2044,
-      "map_top_m": 2223
+      "map_length_m": 1500,
+      "map_bottom_m": 1926,
+      "map_top_m": 2192
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:7_301096",
@@ -883,8 +883,8 @@
       "colour": null,
       "status": "open",
       "length_m": 956,
-      "map_length_m": 1500,
-      "map_bottom_m": 1926,
+      "map_length_m": 660,
+      "map_bottom_m": 2059,
       "map_top_m": 2192
     },
     {
@@ -895,9 +895,9 @@
       "colour": null,
       "status": "open",
       "length_m": 3842,
-      "map_length_m": 660,
-      "map_bottom_m": 2059,
-      "map_top_m": 2192
+      "map_length_m": 2100,
+      "map_bottom_m": 1673,
+      "map_top_m": 1981
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:7_182963",

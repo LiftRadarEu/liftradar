@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "st-moritz-corviglia",
   "country": "ch",
-  "fetched_at": "2026-12-13T13:41:38.549890+01:00",
-  "updated_at": "2026-12-13T00:01:00+01:00",
+  "fetched_at": "2026-12-14T08:21:35.750203+01:00",
+  "updated_at": "2026-12-14T08:01:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "I • Randolins – Munt da San Murezzan",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1720,
       "capacity_per_hour": null,
@@ -221,7 +221,7 @@
       "ref": null,
       "name": "R • Plateau Nair",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1570,
       "capacity_per_hour": null,

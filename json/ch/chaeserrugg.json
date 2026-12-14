@@ -15,12 +15,12 @@
   },
   "website": "https://www.chaeserrugg.ch",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.548629+01:00",
+  "fetched_at": "2026-12-14T08:21:35.748988+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
-    "valley_cm": 100,
-    "fresh_cm": null,
+    "valley_cm": 105,
+    "fresh_cm": 10,
     "last_snowfall": "2026-12-11",
     "condition": null,
     "condition_type": null,
@@ -37,8 +37,8 @@
       {
         "name": "Chäserrugg",
         "elevation_m": 2262,
-        "depth_cm": 100,
-        "fresh_cm": null,
+        "depth_cm": 105,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 5,
     "total": 14
   },
   "slopes": {
     "open": 4,
     "total": 23,
-    "open_km": 5.7,
+    "open_km": 4.0,
     "total_km": 41
   },
   "lifts_by_type": {
@@ -65,11 +65,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "drag_lift": {
-      "open": 3,
+      "open": 2,
       "total": 6
     },
     "funicular": {
@@ -85,13 +85,13 @@
     "easy": {
       "open": 3,
       "total": 7,
-      "open_km": 2.8,
+      "open_km": 2.0,
       "total_km": 8
     },
     "intermediate": {
       "open": 1,
       "total": 11,
-      "open_km": 2.9,
+      "open_km": 2.0,
       "total_km": 26
     },
     "difficult": {
@@ -107,7 +107,7 @@
       "total_km": 7
     }
   },
-  "lifts_updated_at": "2026-12-13T13:39:00+01:00",
+  "lifts_updated_at": "2026-12-14T08:04:00+01:00",
   "details": "json/ch/chaeserrugg.details.json",
   "season": null,
   "avalanche": {
@@ -124,11 +124,12 @@
       }
     ],
     "problems": [
-      "new_snow"
+      "wind_slab",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

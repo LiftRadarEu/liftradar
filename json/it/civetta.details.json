@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "civetta",
   "country": "it",
-  "fetched_at": "2026-12-13T13:41:38.550694+01:00",
-  "updated_at": "2026-12-12T09:20:12.572918+01:00",
+  "fetched_at": "2026-12-14T08:21:35.751062+01:00",
+  "updated_at": "2026-12-13T17:20:12.334065+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -506,7 +506,7 @@
       "ref": null,
       "name": "Santa Fosca",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 297,
       "map_length_m": 280,
       "capacity_per_hour": 720,
@@ -668,7 +668,7 @@
       "name": "Campo Scuola S. Fosca",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 400,
       "map_length_m": 230,
       "map_bottom_m": 1316,
@@ -778,9 +778,9 @@
       "colour": null,
       "status": "open",
       "length_m": 814,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1860,
+      "map_bottom_m": 1383,
+      "map_top_m": 1744
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:12_187058",
@@ -790,9 +790,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1321,
-      "map_length_m": 1860,
-      "map_bottom_m": 1383,
-      "map_top_m": 1744
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:12_6550889",
@@ -898,9 +898,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 519,
-      "map_length_m": 470,
-      "map_bottom_m": 1773,
-      "map_top_m": 1852
+      "map_length_m": 700,
+      "map_bottom_m": 1652,
+      "map_top_m": 1796
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:12_6550906",
@@ -910,9 +910,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 985,
-      "map_length_m": 700,
-      "map_bottom_m": 1652,
-      "map_top_m": 1796
+      "map_length_m": 470,
+      "map_bottom_m": 1773,
+      "map_top_m": 1852
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:12_187055",

@@ -15,11 +15,11 @@
   },
   "website": "https://czarnagora.pl",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.556092+01:00",
+  "fetched_at": "2026-12-14T08:21:35.756728+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
-    "valley_cm": 55,
+    "valley_cm": 85,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -31,9 +31,9 @@
     "total": 9
   },
   "slopes": {
-    "open": 8,
+    "open": 3,
     "total": 17,
-    "open_km": 4.0,
+    "open_km": 2.1,
     "total_km": 12
   },
   "lifts_by_type": {
@@ -48,9 +48,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 2,
       "total": 11,
-      "open_km": 2.3,
+      "open_km": 0.4,
       "total_km": 4
     },
     "intermediate": {
@@ -66,7 +66,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-13T08:11:00+01:00",
+  "lifts_updated_at": "2026-12-14T08:12:00+01:00",
   "details": "json/pl/czarna-gora.details.json",
   "season": null,
   "avalanche": null,

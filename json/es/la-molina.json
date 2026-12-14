@@ -14,7 +14,7 @@
   },
   "website": "https://pirineu365.cat/lamolina/inici/",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.573018+01:00",
+  "fetched_at": "2026-12-14T08:21:35.773889+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -30,7 +30,7 @@
     "total": 16
   },
   "slopes": {
-    "open": 3,
+    "open": 6,
     "total": 67,
     "open_km": null,
     "total_km": 71
@@ -38,11 +38,11 @@
   "lifts_by_type": {
     "carpet": {
       "open": 0,
-      "total": 3
+      "total": 4
     },
     "chairlift": {
-      "open": 1,
-      "total": 5
+      "open": 2,
+      "total": 8
     },
     "drag_lift": {
       "open": 0,
@@ -51,21 +51,17 @@
     "gondola": {
       "open": 1,
       "total": 1
-    },
-    "other": {
-      "open": 1,
-      "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 4,
       "total": 38,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 1,
+      "open": 2,
       "total": 23,
       "open_km": null,
       "total_km": null

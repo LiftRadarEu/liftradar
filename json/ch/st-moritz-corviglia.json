@@ -15,12 +15,12 @@
   "website": "https://www.mountains.ch",
   "ski_region": "engadin-st-moritz",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.549890+01:00",
+  "fetched_at": "2026-12-14T08:21:35.750203+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 24,
+    "mountain_cm": 25,
     "valley_cm": 14,
-    "fresh_cm": 0,
+    "fresh_cm": 4,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,8 +28,8 @@
       {
         "name": "Valetta (SLF)",
         "elevation_m": 2512,
-        "depth_cm": 24,
-        "fresh_cm": 0,
+        "depth_cm": 25,
+        "fresh_cm": 4,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,7 +46,7 @@
     ]
   },
   "lifts": {
-    "open": 19,
+    "open": 17,
     "total": 23
   },
   "slopes": {
@@ -65,7 +65,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 9,
+      "open": 7,
       "total": 12
     },
     "drag_lift": {
@@ -107,17 +107,17 @@
       "total_km": 5
     }
   },
-  "lifts_updated_at": "2026-12-13T00:01:00+01:00",
+  "lifts_updated_at": "2026-12-14T08:01:00+01:00",
   "details": "json/ch/st-moritz-corviglia.details.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-7114",
     "region": "St. Moritz",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -127,9 +127,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

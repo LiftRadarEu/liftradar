@@ -15,12 +15,12 @@
   "website": "https://elsigen-metsch.ch",
   "ski_region": "skiregion-adelboden-lenk",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.548876+01:00",
+  "fetched_at": "2026-12-14T08:21:35.749219+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 2,
     "valley_cm": 65,
-    "fresh_cm": 20,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-12",
     "condition": "mainly: powder / partially: hard",
     "condition_type": "powder",
@@ -47,7 +47,7 @@
         "name": "In the ski area above",
         "elevation_m": null,
         "depth_cm": 65,
-        "fresh_cm": 20,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -55,7 +55,7 @@
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 7,
     "total": 10
   },
   "slopes": {
@@ -70,7 +70,7 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 5,
+      "open": 6,
       "total": 9
     }
   },
@@ -94,7 +94,7 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-13T11:27:00+01:00",
+  "lifts_updated_at": "2026-12-14T08:18:00+01:00",
   "details": "json/ch/elsigen-metsch.details.json",
   "season": null,
   "avalanche": {
@@ -111,11 +111,11 @@
       }
     ],
     "problems": [
-      "new_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "cortina-d-ampezzo",
   "country": "it",
-  "fetched_at": "2026-12-13T13:41:38.550424+01:00",
-  "updated_at": "2026-12-13T13:20:54.937854+01:00",
+  "fetched_at": "2026-12-14T08:21:35.750762+01:00",
+  "updated_at": "2026-12-14T07:20:56.714089+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1142,7 +1142,7 @@
       "name": "Donarié",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 601,
       "map_length_m": 660,
       "map_bottom_m": 1046,

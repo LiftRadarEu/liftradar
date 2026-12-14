@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "skolnity",
   "country": "pl",
-  "fetched_at": "2026-12-13T13:41:38.556190+01:00",
-  "updated_at": "2026-12-11T20:56:00+01:00",
+  "fetched_at": "2026-12-14T08:21:35.756832+01:00",
+  "updated_at": "2026-12-13T19:32:00+01:00",
   "source": "https://skolnity.pl/",
   "lifts": [
     {
@@ -26,14 +26,14 @@
       "ref": "a",
       "name": "Wyciąg taśmowy",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 140,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 516,
+      "map_top_m": 540,
       "stations": null
     }
   ],
@@ -46,9 +46,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1130,
+      "map_bottom_m": 465,
+      "map_top_m": 664
     },
     {
       "id": "slope-trasa-czerwona",
@@ -58,9 +58,9 @@
       "colour": null,
       "status": "open",
       "length_m": 980,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 960,
+      "map_bottom_m": 465,
+      "map_top_m": 664
     },
     {
       "id": "slope-polana-pingwina",
@@ -68,11 +68,11 @@
       "name": "Polana Pingwina",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 70,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 150,
+      "map_bottom_m": 518,
+      "map_top_m": 541
     }
   ],
   "bottom": {

@@ -19,7 +19,7 @@
   "website": "https://www.saalbach.com/de/winter",
   "ski_region": "ski-alpin-card",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:41.146120+01:00",
+  "fetched_at": "2026-12-14T08:21:39.279437+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -31,11 +31,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 63,
+    "open": 64,
     "total": 73
   },
   "slopes": {
-    "open": 85,
+    "open": 86,
     "total": 156,
     "open_km": null,
     "total_km": 270
@@ -54,7 +54,7 @@
       "total": 17
     },
     "gondola": {
-      "open": 29,
+      "open": 30,
       "total": 32
     }
   },
@@ -66,7 +66,7 @@
       "total_km": null
     },
     "easy": {
-      "open": 57,
+      "open": 58,
       "total": 79,
       "open_km": null,
       "total_km": null
@@ -84,7 +84,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-13T13:40:44+01:00",
+  "lifts_updated_at": "2026-12-14T08:16:54+01:00",
   "details": "json/at/skicircus-saalbach.details.json",
   "season": {
     "opens": {

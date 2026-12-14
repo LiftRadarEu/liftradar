@@ -14,7 +14,7 @@
   },
   "website": "https://www.almbahn.at",
   "status": "open",
-  "fetched_at": "2026-12-13T13:43:04.266835+01:00",
+  "fetched_at": "2026-12-14T08:22:55.489094+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 54,
@@ -30,14 +30,14 @@
     "total": 8
   },
   "slopes": {
-    "open": 5,
+    "open": 6,
     "total": 20,
     "open_km": 0.0,
     "total_km": 6
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-11T07:32:00+01:00",
+  "lifts_updated_at": "2026-12-14T07:49:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-03",
@@ -48,22 +48,23 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": "treeline",
+        "upper_bound": 1800,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": "treeline",
+        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-13T10:04:14+01:00",
-    "valid_from": "2026-12-12T17:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-13T17:11:21+01:00",
+    "valid_from": "2026-12-13T17:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "damuels-mellau-faschina",
   "country": "at",
-  "fetched_at": "2026-12-13T13:41:38.547659+01:00",
-  "updated_at": "2026-12-13T12:46:00+01:00",
+  "fetched_at": "2026-12-14T08:21:35.747983+01:00",
+  "updated_at": "2026-12-14T08:21:05+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -221,7 +221,7 @@
       "ref": null,
       "name": "6er Sesselbahn Hohes Licht",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1200,
       "map_length_m": 1380,
       "capacity_per_hour": 1440,

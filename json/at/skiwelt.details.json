@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "skiwelt",
   "country": "at",
-  "fetched_at": "2026-12-13T13:42:59.052843+01:00",
-  "updated_at": "2026-12-11T11:45:42+01:00",
+  "fetched_at": "2026-12-14T08:22:50.604555+01:00",
+  "updated_at": "2026-12-14T04:20:41+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -2485,9 +2485,9 @@
       "colour": null,
       "status": "unknown",
       "length_m": null,
-      "map_length_m": 670,
-      "map_bottom_m": 793,
-      "map_top_m": 867
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "R_979145",

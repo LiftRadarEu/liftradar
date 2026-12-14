@@ -13,11 +13,11 @@
   },
   "website": "https://isola2000.com",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.558369+01:00",
+  "fetched_at": "2026-12-14T08:21:35.759138+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
-    "valley_cm": 40,
+    "mountain_cm": 58,
+    "valley_cm": 38,
     "fresh_cm": null,
     "last_snowfall": "2026-12-04",
     "condition": "Fraîche",
@@ -26,7 +26,7 @@
       {
         "name": "STATION",
         "elevation_m": 2000,
-        "depth_cm": 40,
+        "depth_cm": 38,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -35,7 +35,7 @@
       {
         "name": "ALTITUDE",
         "elevation_m": 2603,
-        "depth_cm": 60,
+        "depth_cm": 58,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -121,9 +121,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-12T16:00:00+01:00",
-    "valid_from": "2026-12-12T16:00:00+01:00",
-    "valid_until": "2026-12-13T18:00:00+01:00"
+    "published_at": "2026-12-13T16:00:00+01:00",
+    "valid_from": "2026-12-13T16:00:00+01:00",
+    "valid_until": "2026-12-14T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

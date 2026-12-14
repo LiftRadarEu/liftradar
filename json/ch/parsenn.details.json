@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "parsenn",
   "country": "ch",
-  "fetched_at": "2026-12-13T13:41:38.550337+01:00",
+  "fetched_at": "2026-12-14T08:21:35.750670+01:00",
   "updated_at": null,
   "source": "https://www.davos.ch/",
   "lifts": [
@@ -26,21 +26,6 @@
       "ref": null,
       "name": "Höhenweg – Weissfluhjoch |  2. Sektion Standseilbahn",
       "type": "funicular",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": null
-    },
-    {
-      "id": "101",
-      "ref": null,
-      "name": "Weissfluhjoch – Weissfluhgipfel | Pendelbahn",
-      "type": "cable_car",
       "status": "open",
       "length_m": null,
       "map_length_m": null,
@@ -112,33 +97,18 @@
       "stations": null
     },
     {
-      "id": "117",
+      "id": "101",
       "ref": null,
-      "name": "Meierhoftälli | 4er Sesselbahn",
-      "type": "chairlift",
-      "status": "open",
+      "name": "Weissfluhjoch – Weissfluhgipfel | Pendelbahn",
+      "type": "cable_car",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": 1620,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2230,
-      "map_top_m": 2584,
-      "stations": null
-    },
-    {
-      "id": "113",
-      "ref": null,
-      "name": "Kreuzweg | Skilift",
-      "type": "drag_lift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 380,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2334,
-      "map_top_m": 2435,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -169,6 +139,36 @@
       "top_m": null,
       "map_bottom_m": 1564,
       "map_top_m": 2010,
+      "stations": null
+    },
+    {
+      "id": "117",
+      "ref": null,
+      "name": "Meierhoftälli | 4er Sesselbahn",
+      "type": "chairlift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1620,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2230,
+      "map_top_m": 2584,
+      "stations": null
+    },
+    {
+      "id": "113",
+      "ref": null,
+      "name": "Kreuzweg | Skilift",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 380,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2334,
+      "map_top_m": 2435,
       "stations": null
     },
     {
@@ -279,18 +279,6 @@
   ],
   "slopes": [
     {
-      "id": "139",
-      "ref": null,
-      "name": "Gipfel Ost - Wasserscheide",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "open",
-      "length_m": 1080,
-      "map_length_m": 920,
-      "map_bottom_m": 2602,
-      "map_top_m": 2821
-    },
-    {
       "id": "157",
       "ref": null,
       "name": "Standard - Höhenweg",
@@ -315,16 +303,16 @@
       "map_top_m": 2215
     },
     {
-      "id": "125",
+      "id": "199",
       "ref": null,
-      "name": "Meierhofertäli",
-      "difficulty": "easy",
-      "colour": "blue",
+      "name": "Dorftäli (Abfahrt - Freeride) | 1.5km",
+      "difficulty": "other",
+      "colour": "yellow",
       "status": "open",
-      "length_m": 2000,
-      "map_length_m": 1840,
-      "map_bottom_m": 2230,
-      "map_top_m": 2541
+      "length_m": 1500,
+      "map_length_m": 1150,
+      "map_bottom_m": 2272,
+      "map_top_m": 2481
     },
     {
       "id": "129",
@@ -411,6 +399,18 @@
       "map_top_m": 2827
     },
     {
+      "id": "139",
+      "ref": null,
+      "name": "Gipfel Ost - Wasserscheide",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "closed",
+      "length_m": 1080,
+      "map_length_m": 920,
+      "map_bottom_m": 2602,
+      "map_top_m": 2821
+    },
+    {
       "id": "153",
       "ref": null,
       "name": "Hauptertäli",
@@ -459,16 +459,16 @@
       "map_top_m": null
     },
     {
-      "id": "199",
+      "id": "125",
       "ref": null,
-      "name": "Dorftäli (Abfahrt - Freeride) | 1.5km",
-      "difficulty": "other",
-      "colour": "yellow",
+      "name": "Meierhofertäli",
+      "difficulty": "easy",
+      "colour": "blue",
       "status": "closed",
-      "length_m": 1500,
-      "map_length_m": 1150,
-      "map_bottom_m": 2272,
-      "map_top_m": 2481
+      "length_m": 2000,
+      "map_length_m": 1840,
+      "map_bottom_m": 2230,
+      "map_top_m": 2541
     },
     {
       "id": "201",

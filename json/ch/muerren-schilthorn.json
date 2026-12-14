@@ -16,11 +16,11 @@
   "website": "https://www.schilthorn.ch",
   "ski_region": "jungfrau-ski-region",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.550304+01:00",
+  "fetched_at": "2026-12-14T08:21:35.750634+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 105,
-    "valley_cm": 40,
+    "mountain_cm": 112,
+    "valley_cm": 38,
     "fresh_cm": 17,
     "last_snowfall": null,
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "Schilthorn",
         "elevation_m": 2970,
-        "depth_cm": 105,
+        "depth_cm": 112,
         "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
@@ -38,7 +38,7 @@
       {
         "name": "Mürren",
         "elevation_m": 1638,
-        "depth_cm": 40,
+        "depth_cm": 38,
         "fresh_cm": 17,
         "temperature_c": null,
         "condition": null,
@@ -47,11 +47,11 @@
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 11,
     "total": 13
   },
   "slopes": {
-    "open": 5,
+    "open": 11,
     "total": 27,
     "open_km": null,
     "total_km": 56
@@ -62,7 +62,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 3,
+      "open": 6,
       "total": 7
     },
     "drag_lift": {
@@ -76,21 +76,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 6,
       "total": 9,
-      "open_km": 9.2,
+      "open_km": 14.7,
       "total_km": 22
     },
     "intermediate": {
-      "open": 1,
+      "open": 3,
       "total": 8,
-      "open_km": 2.3,
+      "open_km": 4.1,
       "total_km": 21
     },
     "difficult": {
-      "open": 0,
+      "open": 2,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": 3.6,
       "total_km": 11
     },
     "other": {
@@ -100,7 +100,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-13T12:45:05+01:00",
+  "lifts_updated_at": "2026-12-14T07:20:07+01:00",
   "details": "json/ch/muerren-schilthorn.details.json",
   "season": null,
   "avalanche": {
@@ -117,11 +117,12 @@
       }
     ],
     "problems": [
-      "new_snow"
+      "wind_slab",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-13T08:00:00+01:00",
-    "valid_from": "2026-12-13T08:00:00+01:00",
-    "valid_until": "2026-12-13T17:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T08:00:00+01:00",
+    "valid_until": "2026-12-14T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

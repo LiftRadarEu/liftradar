@@ -16,7 +16,7 @@
   "linked_area": "espace-san-bernardo",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-13T13:41:38.550768+01:00",
+  "fetched_at": "2026-12-14T08:21:35.751117+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -32,7 +32,7 @@
     "total": 17
   },
   "slopes": {
-    "open": 17,
+    "open": 18,
     "total": 51,
     "open_km": null,
     "total_km": 93
@@ -69,7 +69,7 @@
       "total_km": 50
     },
     "difficult": {
-      "open": 3,
+      "open": 4,
       "total": 14,
       "open_km": null,
       "total_km": 18
@@ -81,8 +81,8 @@
   "avalanche": {
     "region_id": "IT-23-AO-15",
     "region": "D - VALLE DI LA THUILE",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
@@ -91,7 +91,7 @@
         "period": "all_day"
       },
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
@@ -99,11 +99,11 @@
     ],
     "problems": [
       "wind_slab",
-      "persistent_weak_layers"
+      "wet_snow"
     ],
-    "published_at": "2026-12-12T17:00:00+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-14T00:00:00+01:00"
+    "published_at": "2026-12-14T08:00:00+01:00",
+    "valid_from": "2026-12-14T00:00:00+01:00",
+    "valid_until": "2026-12-15T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

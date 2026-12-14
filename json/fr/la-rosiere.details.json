@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-rosiere",
   "country": "fr",
-  "fetched_at": "2026-12-13T13:41:38.559144+01:00",
+  "fetched_at": "2026-12-14T08:21:35.759916+01:00",
   "updated_at": null,
   "source": "https://www.larosiere.ski/",
   "lifts": [
@@ -362,7 +362,7 @@
       "name": "LAC",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1210,
       "map_bottom_m": 2006,

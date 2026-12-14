@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gitschberg-jochtal",
   "country": "it",
-  "fetched_at": "2026-12-13T13:41:38.550663+01:00",
+  "fetched_at": "2026-12-14T08:21:35.751028+01:00",
   "updated_at": "2026-12-12T09:20:12.448297+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -595,9 +595,9 @@
       "colour": null,
       "status": "open",
       "length_m": 3200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 460,
+      "map_bottom_m": 1952,
+      "map_top_m": 2086
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:10_1758888042",
@@ -607,9 +607,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 500,
-      "map_length_m": 460,
-      "map_bottom_m": 1952,
-      "map_top_m": 2086
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:10_215983",
@@ -655,9 +655,9 @@
       "colour": null,
       "status": "open",
       "length_m": 2100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 940,
+      "map_bottom_m": 1700,
+      "map_top_m": 2000
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:10_1758888181",
@@ -667,9 +667,9 @@
       "colour": null,
       "status": "open",
       "length_m": 500,
-      "map_length_m": 940,
-      "map_bottom_m": 1700,
-      "map_top_m": 2000
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     }
   ],
   "bottom": {

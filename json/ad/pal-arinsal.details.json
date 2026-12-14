@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pal-arinsal",
   "country": "ad",
-  "fetched_at": "2026-12-13T13:41:38.575296+01:00",
-  "updated_at": "2026-12-13T08:08:00+01:00",
+  "fetched_at": "2026-12-14T08:21:35.775150+01:00",
+  "updated_at": "2026-12-14T08:06:00+01:00",
   "source": "https://www.palarinsal.com/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": 50,
+      "map_length_m": 140,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
       "map_bottom_m": 1899,
-      "map_top_m": 1906,
+      "map_top_m": 1920,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "carpet",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 140,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1899,
-      "map_top_m": 1920,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -487,9 +487,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1310,
+      "map_bottom_m": 1789,
+      "map_top_m": 2075
     },
     {
       "id": "slope-el-gall",
@@ -607,9 +607,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1310,
-      "map_bottom_m": 1789,
-      "map_top_m": 2075
+      "map_length_m": 520,
+      "map_bottom_m": 1836,
+      "map_top_m": 1993
     },
     {
       "id": "slope-eslalom",
