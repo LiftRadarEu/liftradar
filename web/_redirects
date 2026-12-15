@@ -14,3 +14,7 @@
 /fr/home.html /fr/ 301
 /it/home.html /it/ 301
 /pl/home.html /pl/ 301
+# The resort images moved to their own Worker too (DEVELOPMENT.md "Social preview"), and social networks keep the
+# addresses they read before the move. Last: rules with placeholders are slower, so they go after the plain ones.
+/og/* https://img.liftradar.eu/og/:splat 301
+/:language/og/* https://img.liftradar.eu/:language/og/:splat 301

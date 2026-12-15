@@ -6,7 +6,9 @@
 // read taken from the data's files. In the browser resort.js then draws it again from the files the page carries,
 // the same, with the map, the charts and what needs a click. resort?r=at/soelden sends the visitor here (moveTo()).
 //
-//   node scripts/resorts.mjs <site directory>            from <dir>/json/, in the build (build.mjs)
+//   node scripts/resorts.mjs <site directory> [--images <dir>]
+//                                                        from <dir>/json/, in the build (build.mjs); a page names its
+//                                                        image when og.mjs drew it in --images
 //   node scripts/resorts.mjs <directory> --sample        from made-up resorts, for npm run check (English in en/)
 //
 // The dev server (serve.mjs) builds a page as it's asked for, with resortPageFor.
@@ -17,7 +19,17 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { countryPaths, escaped, prefix, translator } from "./countries.mjs";
-import { checkFailed, drawer, embedded, imagePath, reader, SITE, sampleReader, tolerant } from "./prerender.mjs";
+import {
+  checkFailed,
+  drawer,
+  embedded,
+  IMAGES,
+  imagePath,
+  reader,
+  SITE,
+  sampleReader,
+  tolerant,
+} from "./prerender.mjs";
 import { languages, translatePage } from "./translate.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -174,10 +186,10 @@ export async function resortPage(
     .replace(/<meta (?:name="description"|property="og:(?:title|description)") content="[^"]*">\n/g, "")
     .replace(/<link rel="alternate" hreflang="[^"]+" href="[^"]*">\n/g, "")
     .replace('<script src="/assets/lang.js">', `${head}\n<script src="/assets/lang.js">`);
-  // Its own preview image in the language: the resort's name, place and size (og.mjs).
+  // Its own preview image in the language, on the images' Worker: the resort's name, place and size (og.mjs).
   if (image) {
     html = html
-      .replace(/(<meta property="og:image" content=")[^"]*"/, `$1${SITE}${imagePath(r, language)}"`)
+      .replace(/(<meta property="og:image" content=")[^"]*"/, `$1${IMAGES}${imagePath(r, language)}"`)
       .replace(/(<meta property="og:image:alt" content=")[^"]*"/, `$1${escaped(`${r.name} – LiftRadar`)}"`);
   }
   // The language menu goes to this resort's page in each language.
@@ -229,7 +241,7 @@ export async function resortPageFor(path, dir) {
 }
 
 // Every page, for the build or the check; seen collects the strings used, by language, as translate.mjs does.
-export async function writeResortPages(out, dir, { sample: made = false, seen = {} } = {}) {
+export async function writeResortPages(out, dir, { sample: made = false, seen = {}, images = null } = {}) {
   const read = made ? sampleReader() : reader(dir);
   const index = read("json/index.json")?.resorts ?? [];
   const all = [{ language: "en", strings: {} }, ...languages()].map(({ language, strings }) => ({
@@ -247,7 +259,7 @@ export async function writeResortPages(out, dir, { sample: made = false, seen = 
       continue;
     }
     for (const { language, strings, draw } of all) {
-      const image = Boolean(out) && existsSync(join(out, imagePath({ country, id }, language)));
+      const image = Boolean(images) && existsSync(join(images, imagePath({ country, id }, language)));
       const options = { draw, details: files.details, weather: files.weather, seen: seen[language], image };
       const html = await tolerant(
         `${language}/${country}/${id}`,
@@ -270,8 +282,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const out = process.argv[2];
   const made = process.argv[3] === "--sample";
   if (!out) {
-    console.error("Usage: resorts.mjs <site directory> [--sample]");
+    console.error("Usage: resorts.mjs <site directory> [--sample | --images <dir>]");
     process.exit(2);
   }
-  console.log(`Resort pages: ${await writeResortPages(out, out, { sample: made })}`);
+  const images = process.argv[3] === "--images" ? process.argv[4] : null;
+  console.log(`Resort pages: ${await writeResortPages(out, out, { sample: made, images })}`);
 }
