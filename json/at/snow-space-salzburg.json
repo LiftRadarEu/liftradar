@@ -18,10 +18,10 @@
   "linked_area": "snow-space-salzburg-flachauwinkl-zauchensee",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:32.160089+01:00",
+  "fetched_at": "2026-12-15T09:40:50.347840+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 100,
+    "mountain_cm": 110,
     "valley_cm": 60,
     "fresh_cm": null,
     "last_snowfall": "2026-12-13",
@@ -30,11 +30,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 36,
+    "open": 34,
     "total": 49
   },
   "slopes": {
-    "open": 33,
+    "open": 32,
     "total": 66,
     "open_km": null,
     "total_km": 120
@@ -45,11 +45,11 @@
       "total": 4
     },
     "chairlift": {
-      "open": 13,
+      "open": 12,
       "total": 15
     },
     "drag_lift": {
-      "open": 10,
+      "open": 9,
       "total": 19
     },
     "gondola": {
@@ -59,7 +59,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 19,
+      "open": 18,
       "total": 27,
       "open_km": null,
       "total_km": null

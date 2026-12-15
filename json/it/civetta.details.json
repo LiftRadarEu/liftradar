@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "civetta",
   "country": "it",
-  "fetched_at": "2026-12-15T08:21:29.548294+01:00",
-  "updated_at": "2026-12-13T17:20:12.334065+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481760+01:00",
+  "updated_at": "2026-12-15T09:20:22.493121+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -560,8 +560,8 @@
       "name": "Azzurra",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
-      "length_m": 786,
+      "status": "open",
+      "length_m": 800,
       "map_length_m": 720,
       "map_bottom_m": 1745,
       "map_top_m": 1916
@@ -597,7 +597,7 @@
       "difficulty": "easy",
       "colour": null,
       "status": "open",
-      "length_m": 950,
+      "length_m": 1000,
       "map_length_m": 720,
       "map_bottom_m": 1786,
       "map_top_m": 1916
@@ -633,7 +633,7 @@
       "difficulty": "easy",
       "colour": null,
       "status": "open",
-      "length_m": 240,
+      "length_m": 300,
       "map_length_m": 380,
       "map_bottom_m": 1449,
       "map_top_m": 1488
@@ -825,7 +825,7 @@
       "difficulty": "easy",
       "colour": null,
       "status": "open",
-      "length_m": 1680,
+      "length_m": 1700,
       "map_length_m": 1510,
       "map_bottom_m": 1786,
       "map_top_m": 2077
@@ -848,7 +848,7 @@
       "name": "Fertazza - Col fioret",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 150,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -1016,8 +1016,8 @@
       "name": "Pelmo",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
-      "length_m": 765,
+      "status": "open",
+      "length_m": 800,
       "map_length_m": 550,
       "map_bottom_m": 1788,
       "map_top_m": 1904

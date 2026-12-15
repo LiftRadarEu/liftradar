@@ -16,7 +16,7 @@
   },
   "website": "https://www.alpedhuez.com",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.709140+01:00",
+  "fetched_at": "2026-12-15T09:40:47.485726+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 190,
@@ -29,8 +29,8 @@
       {
         "name": "Alpe d'Huez",
         "elevation_m": 1800,
-        "depth_cm": 70,
-        "fresh_cm": 3,
+        "depth_cm": 68,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": "Douce",
         "condition_type": "packed"
@@ -66,7 +66,7 @@
         "name": "Oz",
         "elevation_m": 1350,
         "depth_cm": 10,
-        "fresh_cm": 3,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": "Douce",
         "condition_type": "packed"
@@ -83,7 +83,7 @@
       {
         "name": "Dôme des Rousses",
         "elevation_m": 2810,
-        "depth_cm": 100,
+        "depth_cm": 15,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": "Douce",
@@ -92,7 +92,7 @@
     ]
   },
   "lifts": {
-    "open": 48,
+    "open": 49,
     "total": 52
   },
   "slopes": {
@@ -111,7 +111,7 @@
       "total": 10
     },
     "chairlift": {
-      "open": 13,
+      "open": 14,
       "total": 17
     },
     "drag_lift": {
@@ -160,26 +160,20 @@
   "avalanche": {
     "region_id": "FR-12",
     "region": "Grandes-Rousses",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T16:00:00+01:00",
-    "valid_from": "2026-12-13T16:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T16:00:00+01:00",
+    "valid_from": "2026-12-14T16:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

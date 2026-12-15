@@ -14,7 +14,7 @@
   },
   "website": "https://www.cari.swiss",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.792181+01:00",
+  "fetched_at": "2026-12-15T09:40:47.480762+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,8 +27,8 @@
       {
         "name": "Bassa di Nara (SLF)",
         "elevation_m": 2077,
-        "depth_cm": 18,
-        "fresh_cm": 2,
+        "depth_cm": 17,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -83,9 +83,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

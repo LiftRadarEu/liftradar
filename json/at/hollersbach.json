@@ -17,23 +17,23 @@
   },
   "website": "https://www.kitzski.at",
   "status": "open",
-  "fetched_at": "2026-12-15T08:23:13.442300+01:00",
+  "fetched_at": "2026-12-15T09:42:15.252533+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-04-03",
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 36,
+    "open": 40,
     "total": 58
   },
   "slopes": {
-    "open": 41,
+    "open": 49,
     "total": 105,
     "open_km": null,
     "total_km": 233
@@ -48,7 +48,7 @@
       "total": 10
     },
     "chairlift": {
-      "open": 18,
+      "open": 21,
       "total": 28
     },
     "drag_lift": {
@@ -56,13 +56,13 @@
       "total": 8
     },
     "gondola": {
-      "open": 9,
+      "open": 10,
       "total": 11
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 19,
+      "open": 27,
       "total": 45,
       "open_km": null,
       "total_km": null

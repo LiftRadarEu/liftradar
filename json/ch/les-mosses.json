@@ -14,7 +14,7 @@
   },
   "website": "https://www.lesmosses.ch",
   "status": "closed",
-  "fetched_at": "2026-12-14T13:41:27.703242+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481119+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -93,28 +93,29 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T10:51:00+01:00",
+  "lifts_updated_at": "2026-12-15T08:12:00+01:00",
   "details": "json/ch/les-mosses.details.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-1113",
     "region": "Aigle - Leysin",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

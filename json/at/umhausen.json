@@ -12,9 +12,9 @@
     "lon": 10.9565
   },
   "website": "https://www.oetztal.com",
-  "status": "no_report",
-  "fetched_at": "2026-12-14T09:42:59.407113+01:00",
-  "status_from": "2026-12-11T09:45:41.954518+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-15T09:42:32.633821+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -29,9 +29,9 @@
     "total": 3
   },
   "slopes": {
-    "open": null,
+    "open": 0,
     "total": 4,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 4
   },
   "lifts_by_type": null,
@@ -61,13 +61,17 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-13T17:11:21+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.snowcard.tirol.at/",
+        "attribution_required": null
+      },
       {
         "url": "https://avalanche.report/",
         "attribution_required": null

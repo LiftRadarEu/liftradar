@@ -14,7 +14,7 @@
   },
   "website": "https://jaun-gastlosen.ch",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.792496+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481009+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,8 +27,8 @@
       {
         "name": "Fochsen (SLF)",
         "elevation_m": 1707,
-        "depth_cm": 102,
-        "fresh_cm": 9,
+        "depth_cm": 101,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,8 +36,8 @@
       {
         "name": "Jaunpass (SLF)",
         "elevation_m": 1520,
-        "depth_cm": 57,
-        "fresh_cm": 4,
+        "depth_cm": 56,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -96,22 +96,23 @@
   "avalanche": {
     "region_id": "CH-1121",
     "region": "Jaun",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

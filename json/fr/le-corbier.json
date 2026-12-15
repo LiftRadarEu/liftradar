@@ -14,7 +14,7 @@
   "website": "https://www.le-corbier.com",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.553725+01:00",
+  "fetched_at": "2026-12-15T09:40:47.484908+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -45,11 +45,11 @@
     ]
   },
   "lifts": {
-    "open": 7,
+    "open": 9,
     "total": 20
   },
   "slopes": {
-    "open": 19,
+    "open": 21,
     "total": 41,
     "open_km": null,
     "total_km": 40
@@ -64,13 +64,13 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 1,
+      "open": 3,
       "total": 10
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 12,
+      "open": 14,
       "total": 25,
       "open_km": null,
       "total_km": null

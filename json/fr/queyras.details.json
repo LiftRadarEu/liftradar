@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "queyras",
   "country": "fr",
-  "fetched_at": "2026-12-14T13:41:27.708650+01:00",
+  "fetched_at": "2026-12-15T09:40:47.485345+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -1173,6 +1173,18 @@
       "map_top_m": 2206
     },
     {
+      "id": "11525",
+      "ref": null,
+      "name": "Gérabio",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1260,
+      "map_bottom_m": 2579,
+      "map_top_m": 2805
+    },
+    {
       "id": "11509",
       "ref": null,
       "name": "Gourq",
@@ -1195,18 +1207,6 @@
       "map_length_m": 580,
       "map_bottom_m": 2386,
       "map_top_m": 2466
-    },
-    {
-      "id": "11525",
-      "ref": null,
-      "name": "Gérabio",
-      "difficulty": "easy",
-      "colour": "blue",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1260,
-      "map_bottom_m": 2579,
-      "map_top_m": 2805
     },
     {
       "id": "11518",

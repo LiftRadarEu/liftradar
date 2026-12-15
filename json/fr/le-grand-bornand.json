@@ -14,15 +14,15 @@
   "website": "https://www.legrandbornand.com",
   "ski_region": "aravis",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.553951+01:00",
+  "fetched_at": "2026-12-15T09:40:47.485048+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 105,
     "valley_cm": 0,
     "fresh_cm": null,
     "last_snowfall": "2026-12-11",
-    "condition": "Douce",
-    "condition_type": "packed",
+    "condition": "Dure",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "VILLAGE",
@@ -39,8 +39,8 @@
         "depth_cm": 28,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Dure",
+        "condition_type": "hard"
       },
       {
         "name": "LES PLANS",
@@ -48,8 +48,8 @@
         "depth_cm": 10,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Dure",
+        "condition_type": "hard"
       },
       {
         "name": "MONT-LACHAT",
@@ -57,8 +57,8 @@
         "depth_cm": 105,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Dure",
+        "condition_type": "hard"
       }
     ]
   },

@@ -17,7 +17,7 @@
   },
   "website": "https://www.damuels-mellau.at",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.545807+01:00",
+  "fetched_at": "2026-12-15T09:40:47.480238+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,23 +29,23 @@
     "stations": []
   },
   "lifts": {
-    "open": 16,
-    "total": 28
+    "open": 5,
+    "total": 14
   },
   "slopes": {
-    "open": 22,
-    "total": 65,
+    "open": 4,
+    "total": 33,
     "open_km": null,
     "total_km": 109
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 10,
-      "total": 15
+      "open": 1,
+      "total": 5
     },
     "drag_lift": {
-      "open": 4,
-      "total": 11
+      "open": 2,
+      "total": 7
     },
     "gondola": {
       "open": 2,
@@ -55,19 +55,19 @@
   "slopes_by_difficulty": {
     "ski_route": {
       "open": 0,
-      "total": 14,
+      "total": 7,
       "open_km": 0.0,
       "total_km": null
     },
     "easy": {
-      "open": 13,
-      "total": 27,
+      "open": 2,
+      "total": 14,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 8,
-      "total": 19,
+      "open": 1,
+      "total": 7,
       "open_km": null,
       "total_km": null
     },
@@ -84,7 +84,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T06:07:59+01:00",
+  "lifts_updated_at": "2026-12-15T09:14:30+01:00",
   "details": "json/at/damuels-mellau-faschina.details.json",
   "season": null,
   "avalanche": null,

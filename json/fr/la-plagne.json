@@ -17,10 +17,10 @@
   "website": "https://www.la-plagne.com",
   "linked_area": "paradiski",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.707923+01:00",
+  "fetched_at": "2026-12-15T09:40:47.484775+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 140,
+    "mountain_cm": 139,
     "valley_cm": 25,
     "fresh_cm": 2,
     "last_snowfall": "2026-12-14",
@@ -30,8 +30,8 @@
       {
         "name": "Station",
         "elevation_m": 2000,
-        "depth_cm": 80,
-        "fresh_cm": 2,
+        "depth_cm": 72,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -48,7 +48,7 @@
       {
         "name": "LIVE 3000",
         "elevation_m": 3000,
-        "depth_cm": 140,
+        "depth_cm": 139,
         "fresh_cm": 2,
         "temperature_c": null,
         "condition": "Soufflée",
@@ -57,11 +57,11 @@
     ]
   },
   "lifts": {
-    "open": 68,
+    "open": 66,
     "total": 77
   },
   "slopes": {
-    "open": 95,
+    "open": 92,
     "total": 139,
     "open_km": null,
     "total_km": 225
@@ -76,7 +76,7 @@
       "total": 5
     },
     "chairlift": {
-      "open": 29,
+      "open": 28,
       "total": 29
     },
     "drag_lift": {
@@ -84,19 +84,19 @@
       "total": 27
     },
     "gondola": {
-      "open": 13,
+      "open": 12,
       "total": 13
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 76,
+      "open": 75,
       "total": 87,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 17,
+      "open": 15,
       "total": 33,
       "open_km": null,
       "total_km": null
@@ -114,26 +114,20 @@
   "avalanche": {
     "region_id": "FR-10",
     "region": "Vanoise",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T16:00:00+01:00",
-    "valid_from": "2026-12-13T16:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -14,19 +14,19 @@
   },
   "website": "https://www.bergbahnen-werfenweng.com",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:32.161116+01:00",
+  "fetched_at": "2026-12-15T09:40:50.348378+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 75,
-    "valley_cm": 40,
+    "mountain_cm": 90,
+    "valley_cm": 50,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-13",
+    "last_snowfall": "2026-12-14",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 8,
     "total": 9
   },
   "slopes": {
@@ -37,7 +37,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-14T17:03:00+01:00",
+  "lifts_updated_at": "2026-12-15T08:10:00+01:00",
   "season": {
     "opens": null,
     "closes": {

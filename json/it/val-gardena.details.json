@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-gardena",
   "country": "it",
-  "fetched_at": "2026-12-15T08:21:29.548100+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481643+01:00",
   "updated_at": "2026-12-14T19:00:09.580968+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -1599,18 +1599,6 @@
       "map_top_m": 1675
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:4_71489779",
-      "ref": null,
-      "name": "Dantercepies-Verbindung",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 20,
-      "map_length_m": 3660,
-      "map_bottom_m": 1561,
-      "map_top_m": 2294
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:4_71460569",
       "ref": null,
       "name": "Dantercepies-Verbindung",
@@ -1621,6 +1609,18 @@
       "map_length_m": 640,
       "map_bottom_m": 1812,
       "map_top_m": 1962
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:4_71489779",
+      "ref": null,
+      "name": "Dantercepies-Verbindung",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 20,
+      "map_length_m": 3660,
+      "map_bottom_m": 1561,
+      "map_top_m": 2294
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_216115",
@@ -2535,18 +2535,6 @@
       "map_top_m": 1658
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:4_216219",
-      "ref": null,
-      "name": "Val Setus",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 600,
-      "map_length_m": 660,
-      "map_bottom_m": 2119,
-      "map_top_m": 2252
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:4_216098",
       "ref": null,
       "name": "Val Setus",
@@ -2557,6 +2545,18 @@
       "map_length_m": 370,
       "map_bottom_m": 2235,
       "map_top_m": 2284
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:4_216219",
+      "ref": null,
+      "name": "Val Setus",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 600,
+      "map_length_m": 660,
+      "map_bottom_m": 2119,
+      "map_top_m": 2252
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_216220",

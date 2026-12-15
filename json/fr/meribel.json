@@ -15,7 +15,7 @@
   "website": "https://www.meribel.net",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.553453+01:00",
+  "fetched_at": "2026-12-15T09:40:47.484739+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
@@ -64,11 +64,11 @@
     ]
   },
   "lifts": {
-    "open": 14,
+    "open": 27,
     "total": 41
   },
   "slopes": {
-    "open": 26,
+    "open": 52,
     "total": 78,
     "open_km": null,
     "total_km": 150
@@ -79,35 +79,35 @@
       "total": 4
     },
     "chairlift": {
-      "open": 6,
+      "open": 10,
       "total": 17
     },
     "drag_lift": {
-      "open": 0,
+      "open": 3,
       "total": 8
     },
     "gondola": {
-      "open": 6,
+      "open": 12,
       "total": 12
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 12,
+      "open": 32,
       "total": 38,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 13,
+      "open": 18,
       "total": 30,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 10,
-      "open_km": 0.6,
+      "open_km": 1.8,
       "total_km": 13
     }
   },

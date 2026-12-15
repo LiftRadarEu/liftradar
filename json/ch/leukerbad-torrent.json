@@ -15,7 +15,7 @@
   },
   "website": "https://www.leukerbad.ch",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.703265+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481140+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -59,9 +59,9 @@
     "total": 7
   },
   "slopes": {
-    "open": 4,
+    "open": 8,
     "total": 19,
-    "open_km": 9.1,
+    "open_km": 16.5,
     "total_km": 50
   },
   "lifts_by_type": {
@@ -84,21 +84,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 2,
       "total": 2,
-      "open_km": 2.5,
+      "open_km": 4.3,
       "total_km": 5
     },
     "intermediate": {
-      "open": 3,
+      "open": 5,
       "total": 9,
-      "open_km": 6.6,
+      "open_km": 11.8,
       "total_km": 25
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": 0.4,
       "total_km": 13
     },
     "ski_route": {
@@ -108,7 +108,7 @@
       "total_km": 9
     }
   },
-  "lifts_updated_at": "2026-12-14T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-15T09:30:00+01:00",
   "details": "json/ch/leukerbad-torrent.details.json",
   "season": {
     "opens": {
@@ -136,12 +136,12 @@
       }
     ],
     "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "new_snow",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

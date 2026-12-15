@@ -16,12 +16,12 @@
   },
   "website": "https://www.aletscharena.ch",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.703813+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481550+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 79,
-    "valley_cm": 74,
-    "fresh_cm": 1,
+    "mountain_cm": 76,
+    "valley_cm": 68,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -29,7 +29,7 @@
       {
         "name": "Flesch (SLF)",
         "elevation_m": 2500,
-        "depth_cm": 79,
+        "depth_cm": 76,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -38,8 +38,8 @@
       {
         "name": "Kühboden (SLF)",
         "elevation_m": 2210,
-        "depth_cm": 74,
-        "fresh_cm": 1,
+        "depth_cm": 68,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -47,18 +47,18 @@
     ]
   },
   "lifts": {
-    "open": 21,
+    "open": 19,
     "total": 35
   },
   "slopes": {
-    "open": 52,
+    "open": 54,
     "total": 118,
     "open_km": null,
     "total_km": 104
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 4,
+      "open": 3,
       "total": 5
     },
     "carpet": {
@@ -70,7 +70,7 @@
       "total": 8
     },
     "drag_lift": {
-      "open": 5,
+      "open": 4,
       "total": 15
     },
     "funicular": {
@@ -84,7 +84,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 32,
+      "open": 34,
       "total": 55,
       "open_km": null,
       "total_km": null
@@ -114,7 +114,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-15T09:40:00+01:00",
   "details": "json/ch/aletsch-arena.details.json",
   "season": null,
   "avalanche": {
@@ -131,12 +131,12 @@
       }
     ],
     "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "new_snow",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

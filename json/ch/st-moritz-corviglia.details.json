@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "st-moritz-corviglia",
   "country": "ch",
-  "fetched_at": "2026-12-15T08:21:29.547586+01:00",
-  "updated_at": "2026-12-15T07:55:00+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481322+01:00",
+  "updated_at": "2026-12-15T09:40:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "A • St.Moritz Bad – Signal",
       "type": "cable_car",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1460,
       "capacity_per_hour": null,

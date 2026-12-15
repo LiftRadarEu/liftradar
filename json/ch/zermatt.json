@@ -15,12 +15,12 @@
   "website": "https://www.matterhornparadise.ch",
   "linked_area": "matterhorn-ski-paradise",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.703697+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481461+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 64,
-    "valley_cm": 12,
-    "fresh_cm": 2,
+    "mountain_cm": 60,
+    "valley_cm": 10,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,8 +28,8 @@
       {
         "name": "Triftchumme (SLF)",
         "elevation_m": 2752,
-        "depth_cm": 64,
-        "fresh_cm": 2,
+        "depth_cm": 60,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,7 +37,7 @@
       {
         "name": "Zermatt (SLF)",
         "elevation_m": 1600,
-        "depth_cm": 12,
+        "depth_cm": 10,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -46,11 +46,11 @@
     ]
   },
   "lifts": {
-    "open": 20,
+    "open": 22,
     "total": 36
   },
   "slopes": {
-    "open": 22,
+    "open": 33,
     "total": 88,
     "open_km": null,
     "total_km": 200
@@ -61,7 +61,7 @@
       "total": 6
     },
     "chairlift": {
-      "open": 6,
+      "open": 7,
       "total": 10
     },
     "drag_lift": {
@@ -73,7 +73,7 @@
       "total": 2
     },
     "gondola": {
-      "open": 6,
+      "open": 7,
       "total": 9
     },
     "other": {
@@ -83,13 +83,13 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 6,
       "total": 13,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 17,
+      "open": 27,
       "total": 51,
       "open_km": null,
       "total_km": null
@@ -107,7 +107,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-15T09:40:00+01:00",
   "details": "json/ch/zermatt.details.json",
   "season": null,
   "avalanche": {
@@ -127,9 +127,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

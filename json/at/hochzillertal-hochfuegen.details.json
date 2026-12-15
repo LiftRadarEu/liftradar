@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochzillertal-hochfuegen",
   "country": "at",
-  "fetched_at": "2026-12-15T08:22:42.598256+01:00",
-  "updated_at": "2026-12-15T06:15:26+01:00",
+  "fetched_at": "2026-12-15T09:42:10.110702+01:00",
+  "updated_at": "2026-12-15T09:24:16+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -491,7 +491,7 @@
       "ref": null,
       "name": "SL Lamarklift IV",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 250,
       "map_length_m": 230,
       "capacity_per_hour": 720,

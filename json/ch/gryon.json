@@ -15,7 +15,7 @@
   "website": "https://www.tvgd.ch",
   "linked_area": "villars-gryon-les-diablerets",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.792443+01:00",
+  "fetched_at": "2026-12-15T09:40:47.480967+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,7 +29,7 @@
         "name": "Col de Bretaye (SLF)",
         "elevation_m": 1780,
         "depth_cm": 78,
-        "fresh_cm": 9,
+        "fresh_cm": 2,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -90,7 +90,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-14T08:24:00+01:00",
+  "lifts_updated_at": "2026-12-15T08:27:00+01:00",
   "details": "json/ch/gryon.details.json",
   "season": null,
   "avalanche": {
@@ -107,11 +107,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "new_snow",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

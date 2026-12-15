@@ -15,7 +15,7 @@
   "website": "https://www.jungfrau.ch/de-ch/jungfrau-ski-region/",
   "ski_region": "jungfrau-ski-region",
   "status": "closed",
-  "fetched_at": "2026-12-14T13:41:27.703792+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481532+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -95,7 +95,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T12:20:06+01:00",
+  "lifts_updated_at": "2026-12-15T08:10:07+01:00",
   "details": "json/ch/grindelwald-first.details.json",
   "season": null,
   "avalanche": {
@@ -112,12 +112,12 @@
       }
     ],
     "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "new_snow",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

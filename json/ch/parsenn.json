@@ -16,7 +16,7 @@
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.547954+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481560+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -38,18 +38,18 @@
     ]
   },
   "lifts": {
-    "open": 11,
+    "open": 12,
     "total": 18
   },
   "slopes": {
-    "open": 15,
+    "open": 16,
     "total": 37,
-    "open_km": 45.5,
+    "open_km": 46.6,
     "total_km": 97
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 4,
       "total": 4
     },
     "chairlift": {
@@ -83,9 +83,9 @@
       "total_km": 48
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 5,
-      "open_km": 8.7,
+      "open_km": 9.7,
       "total_km": 16
     },
     "other": {

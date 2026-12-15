@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "praz-de-lys-sommand",
   "country": "fr",
-  "fetched_at": "2026-12-14T13:41:27.708480+01:00",
+  "fetched_at": "2026-12-15T09:40:47.485205+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -654,6 +654,18 @@
       "map_top_m": 1704
     },
     {
+      "id": "971",
+      "ref": null,
+      "name": "la Face",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "closed",
+      "length_m": 1040,
+      "map_length_m": 470,
+      "map_bottom_m": 1499,
+      "map_top_m": 1645
+    },
+    {
       "id": "972",
       "ref": null,
       "name": "Piste du Haut-Fleury",
@@ -676,18 +688,6 @@
       "map_length_m": 850,
       "map_bottom_m": 1349,
       "map_top_m": 1587
-    },
-    {
-      "id": "971",
-      "ref": null,
-      "name": "la Face",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "closed",
-      "length_m": 1040,
-      "map_length_m": 470,
-      "map_bottom_m": 1499,
-      "map_top_m": 1645
     },
     {
       "id": "985",

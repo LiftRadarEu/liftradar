@@ -14,7 +14,7 @@
   },
   "website": "https://www.les-paccots.ch",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.792657+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481131+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,8 +27,8 @@
       {
         "name": "Chenau (SLF)",
         "elevation_m": 1708,
-        "depth_cm": 65,
-        "fresh_cm": 6,
+        "depth_cm": 63,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -71,7 +71,7 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-14T04:00:00+01:00",
+  "lifts_updated_at": "2026-12-15T04:01:00+01:00",
   "details": "json/ch/les-paccots.details.json",
   "season": {
     "opens": {
@@ -99,11 +99,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "wet_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

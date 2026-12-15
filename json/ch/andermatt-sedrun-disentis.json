@@ -16,7 +16,7 @@
   },
   "website": "https://www.andermatt-sedrun-disentis.ch",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.547852+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481497+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 71,
@@ -47,11 +47,11 @@
     ]
   },
   "lifts": {
-    "open": 17,
+    "open": 16,
     "total": 34
   },
   "slopes": {
-    "open": 36,
+    "open": 33,
     "total": 82,
     "open_km": null,
     "total_km": 180
@@ -62,7 +62,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 9,
+      "open": 8,
       "total": 12
     },
     "drag_lift": {
@@ -76,7 +76,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 14,
+      "open": 13,
       "total": 30,
       "open_km": null,
       "total_km": null
@@ -88,13 +88,13 @@
       "total_km": null
     },
     "difficult": {
-      "open": 5,
+      "open": 3,
       "total": 17,
       "open_km": null,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T07:12:26+01:00",
+  "lifts_updated_at": "2026-12-15T07:12:41+01:00",
   "details": "json/ch/andermatt-sedrun-disentis.details.json",
   "season": null,
   "avalanche": {

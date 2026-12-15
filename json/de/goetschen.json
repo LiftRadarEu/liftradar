@@ -14,7 +14,7 @@
   },
   "website": "https://www.goetschen.com",
   "status": "no_report",
-  "fetched_at": "2026-12-14T09:40:55.803657+01:00",
+  "fetched_at": "2026-12-15T09:40:47.489300+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -60,11 +60,12 @@
     ],
     "problems": [
       "wind_slab",
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wet_snow"
     ],
-    "published_at": "2026-12-13T17:00:00+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

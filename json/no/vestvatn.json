@@ -14,8 +14,8 @@
     "lon": 14.9803
   },
   "website": "https://www.vestvatn.no/",
-  "status": "no_report",
-  "fetched_at": "2026-12-14T09:40:55.805245+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-15T09:40:47.490520+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,9 +31,9 @@
     "total": 2
   },
   "slopes": {
-    "open": null,
+    "open": 0,
     "total": 5,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 6
   },
   "lifts_by_type": {
@@ -44,15 +44,15 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": null,
+      "open": 0,
       "total": 3,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     },
     "intermediate": {
-      "open": null,
+      "open": 0,
       "total": 2,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     }
   },
@@ -69,36 +69,13 @@
       "checked": null
     }
   },
-  "avalanche": {
-    "region_id": "NO-3016",
-    "region": "Salten",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wind_slab"
-    ],
-    "published_at": "2026-12-13T15:24:50+01:00",
-    "valid_from": "2026-12-14T00:00:00+01:00",
-    "valid_until": "2026-12-14T23:59:59+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/vestvatn/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.varsom.no/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

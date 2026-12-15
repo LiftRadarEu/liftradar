@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grandvalira",
   "country": "ad",
-  "fetched_at": "2026-12-15T08:21:29.567607+01:00",
-  "updated_at": "2026-12-15T08:21:00+01:00",
+  "fetched_at": "2026-12-15T09:40:47.492392+01:00",
+  "updated_at": "2026-12-15T08:45:00+01:00",
   "source": "https://www.grandvalira.com/",
   "lifts": [
     {
@@ -566,7 +566,7 @@
       "ref": null,
       "name": "TLC Gall de Bosc",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 160,
       "capacity_per_hour": null,
@@ -2477,7 +2477,7 @@
       "name": "Pala Nova",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2110,
       "map_bottom_m": 2108,

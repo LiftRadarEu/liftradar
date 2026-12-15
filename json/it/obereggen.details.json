@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obereggen",
   "country": "it",
-  "fetched_at": "2026-12-15T08:21:29.548210+01:00",
-  "updated_at": "2026-12-10T11:00:10.280895+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481708+01:00",
+  "updated_at": "2026-12-15T09:20:22.679071+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -383,7 +383,7 @@
       "name": "Verbindungspiste",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 400,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -395,7 +395,7 @@
       "name": "Verbindungspiste",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 400,
       "map_length_m": null,
       "map_bottom_m": null,

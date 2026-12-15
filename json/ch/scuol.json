@@ -15,7 +15,7 @@
   },
   "website": "https://www.bergbahnen-scuol.ch",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.547520+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481280+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 62,
@@ -50,9 +50,9 @@
     "total": 12
   },
   "slopes": {
-    "open": 6,
+    "open": 8,
     "total": 26,
-    "open_km": 14.5,
+    "open_km": 17.0,
     "total_km": 70
   },
   "lifts_by_type": {
@@ -81,19 +81,19 @@
       "total_km": 26
     },
     "intermediate": {
-      "open": 2,
+      "open": 3,
       "total": 10,
-      "open_km": 4.5,
+      "open_km": 6.5,
       "total_km": 34
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": 0.5,
       "total_km": 10
     }
   },
-  "lifts_updated_at": "2026-12-15T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-15T09:30:00+01:00",
   "details": "json/ch/scuol.details.json",
   "season": {
     "opens": {

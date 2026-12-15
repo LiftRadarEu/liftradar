@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "silvretta-montafon",
   "country": "at",
-  "fetched_at": "2026-12-15T08:21:29.545655+01:00",
-  "updated_at": "2026-12-15T06:35:26+01:00",
+  "fetched_at": "2026-12-15T09:40:47.480150+01:00",
+  "updated_at": "2026-12-15T09:22:38+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -1070,7 +1070,7 @@
       "name": "10",
       "difficulty": "easy",
       "colour": null,
-      "status": "preparation",
+      "status": "open",
       "length_m": 3386,
       "map_length_m": 3440,
       "map_bottom_m": 1973,
@@ -1454,7 +1454,7 @@
       "name": "5 Black Scorpion",
       "difficulty": "difficult",
       "colour": null,
-      "status": "preparation",
+      "status": "open",
       "length_m": 359,
       "map_length_m": 520,
       "map_bottom_m": 2131,

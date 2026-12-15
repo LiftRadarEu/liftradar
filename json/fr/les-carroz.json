@@ -15,7 +15,7 @@
   "website": "https://www.lescarroz.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.554108+01:00",
+  "fetched_at": "2026-12-15T09:40:47.485134+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -55,11 +55,11 @@
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 9,
     "total": 16
   },
   "slopes": {
-    "open": 16,
+    "open": 9,
     "total": 29,
     "open_km": null,
     "total_km": 34
@@ -70,7 +70,7 @@
       "total": 5
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
@@ -84,13 +84,13 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 12,
+      "open": 8,
       "total": 18,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 4,
+      "open": 1,
       "total": 7,
       "open_km": null,
       "total_km": null

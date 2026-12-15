@@ -14,7 +14,7 @@
   },
   "website": "https://www.skivrchlabi-knezice.cz",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.796193+01:00",
+  "fetched_at": "2026-12-15T09:40:47.483708+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -81,11 +81,12 @@
     ],
     "problems": [
       "new_snow",
-      "wind_slab"
+      "wind_slab",
+      "wet_snow"
     ],
-    "published_at": "2026-12-14T07:42:00+01:00",
-    "valid_from": "2026-12-14T07:42:00+01:00",
-    "valid_until": "2026-12-15T07:42:00+01:00"
+    "published_at": "2026-12-15T07:42:00+01:00",
+    "valid_from": "2026-12-15T07:42:00+01:00",
+    "valid_until": "2026-12-16T07:42:00+01:00"
   },
   "sources": [],
   "source_details": {

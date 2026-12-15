@@ -13,16 +13,35 @@
   },
   "website": "https://www.lapierrestmartin.com",
   "status": "closed",
-  "fetched_at": "2026-12-14T13:41:27.708800+01:00",
-  "status_from": "2026-12-14T09:40:55.798409+01:00",
+  "fetched_at": "2026-12-15T09:40:47.485470+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-11-27",
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Pied de piste",
+        "elevation_m": 1527,
+        "depth_cm": 10,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Humide",
+        "condition_type": "wet"
+      },
+      {
+        "name": "Sommet",
+        "elevation_m": 2153,
+        "depth_cm": 25,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Humide",
+        "condition_type": "wet"
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -69,6 +88,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/la-pierre-saint-martin.details.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-64",
@@ -84,13 +104,17 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T17:00:00+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T16:00:00+01:00",
+    "valid_from": "2026-12-14T16:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

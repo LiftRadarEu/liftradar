@@ -13,8 +13,8 @@
     "lon": 11.1798
   },
   "website": "https://skigebiet-seefeld.at",
-  "status": "no_report",
-  "fetched_at": "2026-12-14T09:43:00.234062+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-15T09:42:05.484195+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,11 +25,19 @@
     "condition_type": null,
     "stations": []
   },
-  "lifts": null,
-  "slopes": null,
+  "lifts": {
+    "open": 0,
+    "total": 11
+  },
+  "slopes": {
+    "open": 0,
+    "total": 9,
+    "open_km": 0.0,
+    "total_km": 6
+  },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_updated_at": "2026-11-05T00:13:00+01:00",
   "season": {
     "opens": {
       "date": "2026-12-11",
@@ -61,9 +69,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-13T17:11:21+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

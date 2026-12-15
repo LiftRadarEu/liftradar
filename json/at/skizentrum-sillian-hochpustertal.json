@@ -15,12 +15,12 @@
     "lon": 12.3837
   },
   "website": "https://www.hochpustertal-ski.at",
-  "status": "open",
-  "fetched_at": "2026-12-15T08:23:02.739793+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-15T09:42:28.150746+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 45,
-    "valley_cm": 30,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
     "condition": null,
@@ -28,18 +28,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 0,
     "total": 7
   },
   "slopes": {
-    "open": 8,
+    "open": 0,
     "total": 13,
     "open_km": 0.0,
     "total_km": 22
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-14T17:03:00+01:00",
+  "lifts_updated_at": "2026-12-03T17:57:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-27",

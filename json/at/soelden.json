@@ -17,7 +17,7 @@
   "website": "https://www.soelden.com",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.541944+01:00",
+  "fetched_at": "2026-12-15T09:40:47.477605+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 128,
@@ -41,7 +41,7 @@
         "elevation_m": 2525,
         "depth_cm": 63,
         "fresh_cm": 3,
-        "temperature_c": -0.9,
+        "temperature_c": -0.8,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       },
@@ -50,7 +50,7 @@
         "elevation_m": 2110,
         "depth_cm": 57,
         "fresh_cm": 3,
-        "temperature_c": -1.7,
+        "temperature_c": -0.5,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       },
@@ -59,20 +59,20 @@
         "elevation_m": 1363,
         "depth_cm": 20,
         "fresh_cm": 0,
-        "temperature_c": 2.5,
+        "temperature_c": 3.4,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       }
     ]
   },
   "lifts": {
-    "open": 15,
+    "open": 20,
     "total": 31
   },
   "slopes": {
-    "open": 24,
+    "open": 28,
     "total": 58,
-    "open_km": 78.3,
+    "open_km": 87.1,
     "total_km": 147
   },
   "lifts_by_type": {
@@ -81,7 +81,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 9,
+      "open": 12,
       "total": 13
     },
     "drag_lift": {
@@ -93,7 +93,7 @@
       "total": 1
     },
     "gondola": {
-      "open": 3,
+      "open": 5,
       "total": 8
     }
   },
@@ -105,25 +105,25 @@
       "total_km": 7
     },
     "easy": {
-      "open": 10,
+      "open": 12,
       "total": 21,
-      "open_km": 35.3,
+      "open_km": 39.5,
       "total_km": 78
     },
     "intermediate": {
-      "open": 9,
+      "open": 10,
       "total": 15,
-      "open_km": 25.2,
+      "open_km": 28.2,
       "total_km": 37
     },
     "difficult": {
-      "open": 5,
+      "open": 6,
       "total": 9,
-      "open_km": 17.8,
+      "open_km": 19.4,
       "total_km": 23
     }
   },
-  "lifts_updated_at": "2026-12-15T08:02:13+01:00",
+  "lifts_updated_at": "2026-12-15T09:30:50+01:00",
   "details": "json/at/soelden.details.json",
   "season": null,
   "avalanche": {

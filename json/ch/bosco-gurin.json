@@ -14,7 +14,7 @@
   },
   "website": "https://www.bosco-gurin.ch",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:40:55.792166+01:00",
+  "fetched_at": "2026-12-15T09:40:47.480751+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -36,7 +36,7 @@
       {
         "name": "Bosco Gurin (SLF)",
         "elevation_m": 1525,
-        "depth_cm": 4,
+        "depth_cm": 2,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -94,11 +94,11 @@
   "avalanche": {
     "region_id": "CH-6114",
     "region": "Upper Valle Maggia",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -108,9 +108,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -15,12 +15,12 @@
     "lon": 13.718
   },
   "website": "https://www.3laendereck.at",
-  "status": "open",
-  "fetched_at": "2026-12-14T08:22:43.032730+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-15T09:41:41.720334+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
-    "valley_cm": 20,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 0,
     "total": 6
   },
   "slopes": {
-    "open": 2,
+    "open": 0,
     "total": 9,
-    "open_km": 1.2,
+    "open_km": 0.0,
     "total_km": 15
   },
   "lifts_by_type": {
@@ -43,15 +43,15 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 0,
       "total": 6,
-      "open_km": 1.2,
+      "open_km": 0.0,
       "total_km": 5
     },
     "intermediate": {
@@ -67,7 +67,7 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-13T17:19:21+01:00",
+  "lifts_updated_at": "2026-12-15T09:16:42+01:00",
   "details": "json/at/dreilaendereck.details.json",
   "season": null,
   "avalanche": null,

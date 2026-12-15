@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pila",
   "country": "it",
-  "fetched_at": "2026-12-15T08:21:29.548355+01:00",
-  "updated_at": "2026-12-14T09:30:00+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481796+01:00",
+  "updated_at": "2026-12-15T09:30:00+01:00",
   "source": "https://pila.it/",
   "lifts": [
     {
@@ -515,7 +515,7 @@
       "name": "Lo Goil",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 310,
       "map_bottom_m": 2249,

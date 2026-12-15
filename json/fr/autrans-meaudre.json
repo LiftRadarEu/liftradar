@@ -15,8 +15,8 @@
   },
   "website": "https://station.autrans-meaudre.fr",
   "status": "closed",
-  "fetched_at": "2026-12-14T13:41:27.708553+01:00",
-  "status_from": "2026-12-14T09:40:55.798170+01:00",
+  "fetched_at": "2026-12-15T09:40:47.485260+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -67,13 +67,17 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T16:00:00+01:00",
-    "valid_from": "2026-12-13T16:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T16:00:00+01:00",
+    "valid_from": "2026-12-14T16:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

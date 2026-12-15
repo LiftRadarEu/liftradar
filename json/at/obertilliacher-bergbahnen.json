@@ -16,13 +16,13 @@
   },
   "website": "https://www.obertilliacher-bergbahnen.com",
   "status": "closed",
-  "fetched_at": "2026-12-14T09:42:40.993241+01:00",
+  "fetched_at": "2026-12-15T09:42:22.179719+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-11",
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -39,7 +39,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-10T12:29:00+01:00",
+  "lifts_updated_at": "2026-08-26T20:56:00+02:00",
   "season": {
     "opens": {
       "date": "2026-12-16",
@@ -68,9 +68,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-13T17:11:21+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

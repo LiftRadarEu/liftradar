@@ -15,8 +15,8 @@
   },
   "website": "https://www.ski-gavarnie.com",
   "status": "closed",
-  "fetched_at": "2026-12-14T13:41:27.708828+01:00",
-  "status_from": "2026-12-14T09:40:55.798436+01:00",
+  "fetched_at": "2026-12-15T09:40:47.485492+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -24,7 +24,26 @@
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Col des Tentes",
+        "elevation_m": 2200,
+        "depth_cm": 0,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Pied de piste",
+        "elevation_m": 1850,
+        "depth_cm": 0,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -67,6 +86,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/gavarnie.details.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-66",
@@ -88,13 +108,17 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T17:00:00+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T16:00:00+01:00",
+    "valid_from": "2026-12-14T16:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
