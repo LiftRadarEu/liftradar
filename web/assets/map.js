@@ -223,6 +223,7 @@ function show(map, [index, ski]) {
   const showLegend = () => (legend.hidden = !(withStates && map.getZoom() >= SKI_MIN_ZOOM));
   addPistes(map, ski, {
     names: new Map(index.resorts.map((r) => [resortKey(r), r.name])),
+    index,
     tips: false,
     onStates: () => {
       withStates = true;

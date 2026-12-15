@@ -14,3 +14,5 @@
 /fr/home.html /fr/ 301
 /it/home.html /it/ 301
 /pl/home.html /pl/ 301
+# Browsers and readers that don't read the pages' <link rel="icon"> ask for /favicon.ico.
+/favicon.ico /assets/logo.svg 301

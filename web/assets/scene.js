@@ -1635,7 +1635,7 @@ async function show() {
       firstLabel(map),
     );
   }
-  addPistes(map, ski, { highlight: KEY, names: new Map([[KEY, r.name]]) });
+  addPistes(map, ski, { highlight: KEY, names: new Map([[KEY, r.name]]), index });
   // The lifts the models draw aren't also lines on the ground; nothing outside the box.
   /** @type {Expression} */
   const ground = ["!", ["in", ["get", "type"], ["literal", AERIAL]]];

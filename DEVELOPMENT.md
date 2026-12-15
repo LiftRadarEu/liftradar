@@ -16,7 +16,8 @@ and the short way to run it, is in the [README](README.md).
   - `history/<country>/<resort>.json`: the resort page's graphs and its "Change history" timeline
     (`assets/resort-timeline.js`, worked out day by day), and the Today page's news (see [Today page](#today-page));
     the experimental `history/<country>/<resort>.lifts.json` beside it (when each lift opened and closed, where the
-    source lists its lifts) adds the lift rows to that timeline, the resort page's "Lifts this season" card (a cell
+    source lists its lifts; the resort file's `lift_history` names it, and a resort without it has none) adds the
+    lift rows to that timeline, the resort page's "Lifts this season" card (a cell
     per lift and day, drawn in the browser only: too big for every page's HTML) and the Today page's "Lift by lift";
     `json/stats.json`: `stats.html`; `json/groups.json`: the
     resort page's group cards and the area pages. The sources described on `sources.html` aren't in the data
@@ -852,7 +853,7 @@ its value, the theme's colours first, then adds the layers under the base map's 
 `metadata["above-labels"]` on top). `sources` lists the GeoJSON sources the client fills, and with which
 properties: the resorts' outlines and their links, and the tiles' runs, lifts and lift stations with their fields as
 the tiles have them, plus `state`, the status from the details file (`unknown` for the others of a resort with
-statuses). Two values come from the client as MapLibre's global state: `picked`, the resort hovered or tapped,
+statuses; the site asks only for the details files the index names, its resorts' `details`). Two values come from the client as MapLibre's global state: `picked`, the resort hovered or tapped,
 and `highlight`, the resort of a resort page or 3D view (its lines strong, the others faded), or the resorts of a ski
 area's page as `|at/a|at/b|` (each found in it, so a single key works as before). `minZoom` is
 where the pistes and lifts start; the site's resort page draws them from further out. Names go along the lines once zoomed

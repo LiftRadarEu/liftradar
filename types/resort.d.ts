@@ -66,9 +66,13 @@ export type SlopesByDifficulty = ({
 } | null)
 export type LiftsUpdatedAt = (string | null)
 /**
- * Experimental, may change or go away without notice: the path (from the site's root) of a file listing every lift and slope with its status (resort-details.schema.json). Left out when the resort's sources don't list them, or this run couldn't read them.
+ * Experimental, may change or go away without notice: the path (from the site's root) of a file listing every lift and slope with its status (resort-details.schema.json). Left out when the resort's sources don't list them, or this run couldn't read them (a file with only the resort's bottom and top may still be there).
  */
 export type Details = string
+/**
+ * Experimental, may change or go away without notice: the path (from the site's root) of the file with when each of the resort's lifts opened and closed (lift-history.schema.json). Left out when its sources have never listed its lifts: then there's no such file to read.
+ */
+export type LiftHistory = string
 export type Date = string
 /**
  * Where it was announced, for one read by hand from the resort's site; null for one from the report's own source (`source_details`)
@@ -134,6 +138,7 @@ lifts_by_type: LiftsByType
 slopes_by_difficulty: SlopesByDifficulty
 lifts_updated_at: LiftsUpdatedAt
 details?: Details
+lift_history?: LiftHistory
 /**
  * Experimental, may change without notice: the season's first and last day as the resort announced them (its source's, or read by hand from its site); null when neither is known
  */
