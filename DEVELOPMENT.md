@@ -322,7 +322,7 @@ address to `build.txt` beside them, once they're all drawn, and `pages.yml` comp
 domain is attached in Cloudflare by hand (Workers & Pages → liftradar-images → Settings → Domains & Routes → Custom
 domain: `img.liftradar.eu`). The images were on the site at `/og/` and `/<language>/og/` until December 2026:
 `web/_redirects` sends those addresses there, for the cards social networks keep. Each language still adds about 1,050
-files to the site (its page per resort, its area and day pages) and about 1,000 images; the site is about 11,500 files
+files to the site (its page per resort, its area and day pages) and about 1,000 images; the site is about 12,500 files
 in December 2026. Nothing of today goes in the images: social networks and chats keep an image for days, so today's numbers are in
 `og:description`; an image that doesn't change isn't uploaded again on deploy. Without it (the build goes on if it
 fails, and `npm run dev` doesn't draw them) a page has the site's image. The site's image,
@@ -371,7 +371,7 @@ Then, to work on the pages:
 npm run dev -- --data ../liftradar-data   # http://localhost:8000
 ```
 
-It serves `web/` as it is (`scripts/serve.mjs`): an edit shows on reload, `/cs/`, `/de/`, `/fr/`, `/it/` and `/pl/`
+It serves `web/` as it is (`scripts/serve.mjs`): an edit shows on reload, `/cs/`, `/de/`, `/es/`, `/fr/`, `/it/` and `/pl/`
 translated as they're asked for, `/about` as `about.html` and missing addresses as `404.html`, as on Cloudflare.
 It unpacks the 3D engine first if it isn't here yet (see [3D engine](#3d-engine)). Without `--data` it reads
 `json/`, `history/`, `schema/` and `ski/` from `web/`, where you can link them instead (git-ignored):
@@ -435,7 +435,7 @@ the map's libraries and terrain), is written in `sources.html`.
 
 ## Translations
 
-The site is written in English; `/cs/`, `/de/`, `/fr/`, `/it/` and `/pl/` are generated from it on deploy by
+The site is written in English; `/cs/`, `/de/`, `/es/`, `/fr/`, `/it/` and `/pl/` are generated from it on deploy by
 `scripts/translate.mjs`, from `i18n/<language>.json`, which map English to each language. The data stays at the root, and isn't translated (`condition`
 is in the source's language). What can be translated:
 
@@ -469,7 +469,7 @@ Another language needs its own `i18n/<language>.json`, an entry in `LANGUAGES` i
 the language menu of each page's header (and of `scripts/country.html`), its `hreflang` alternates, its flag in
 `assets/style.css` (`.lang-menu a[hreflang]`), its country slugs in `assets/countries.js`, and its paths in
 `.well-known/apple-app-site-association` once the app knows the language (`languages` in its `DeepLink.swift`: until
-then, its links would open an app that can't read them; the apps read `/cs/` from 1.7.0 on); `<html lang>` then sets the dates, numbers and country names. Each language
+then, its links would open an app that can't read them; the apps read `/cs/` from 1.7.0 on, and don't know `/es/` yet); `<html lang>` then sets the dates, numbers and country names. Each language
 adds about 1,050 files to the site, which Cloudflare limits to 20,000, and about 1,000 to the resort images' Worker
 (see the resort images above).
 
