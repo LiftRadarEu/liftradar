@@ -462,10 +462,9 @@
   "Privacy": "Privacy",
   "Privacy Policy – LiftRadar": "Informativa sulla privacy – LiftRadar",
   "Privacy policy": "Informativa sulla privacy",
-  "LiftRadar: the website liftradar.eu and the Android and iOS apps. Effective 17 November 2026.": "LiftRadar: il sito liftradar.eu e le app per Android e iOS. In vigore dal 17 novembre 2026.",
   "privacy-intro": {
-    "text": "In breve: LiftRadar non ha account, pubblicità, statistiche di analisi né cookie, e non raccoglie i tuoi dati personali. Le tue località preferite e le impostazioni restano sul tuo dispositivo. Per mostrare i dati e le mappe, il browser o l'app scarica file da liftradar.eu e dai servizi elencati qui sotto.",
-    "en": "97df1984"
+    "text": "In breve: LiftRadar non ha account, pubblicità né cookie, e non raccoglie i tuoi dati personali. Il sito conta le visite in forma anonima, senza cookie. Le tue località preferite e le impostazioni restano sul tuo dispositivo. Per mostrare i dati e le mappe, il browser o l'app scarica file da liftradar.eu e dai servizi elencati qui sotto.",
+    "en": "7b44f0a6"
   },
   "Who is responsible": "Titolare",
   "Miron Pawlik, who makes LiftRadar. Contact: miron [at] liftradar.eu.": "Miron Pawlik, che realizza LiftRadar. Contatto: miron [at] liftradar.eu.",
@@ -490,8 +489,8 @@
   "On the website, the map's scripts from cdnjs (Cloudflare) and <a href=\"https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net\">jsDelivr</a>.": "Sul sito, gli script della mappa da cdnjs (Cloudflare) e <a href=\"https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net\">jsDelivr</a>.",
   "Website hosting": "Hosting del sito",
   "privacy-hosting": {
-    "text": "Come ogni server web, Cloudflare vede l'indirizzo IP e i dettagli tecnici delle richieste, comprese quelle all'API e al server MCP, e ne ricava statistiche di traffico aggregate. Non usiamo cookie né script di tracciamento e non teniamo log nostri.",
-    "en": "1c207a48"
+    "text": "Come ogni server web, Cloudflare vede l'indirizzo IP e i dettagli tecnici delle richieste, comprese quelle all'API e al server MCP, e ne ricava statistiche di traffico aggregate. Non usiamo cookie e non teniamo log nostri.",
+    "en": "4ac9757b"
   },
   "Phone apps": "App",
   "privacy-apps": {
@@ -1184,5 +1183,11 @@
   "The next {n} days": "I {n} giorni successivi",
   "Now · forecast for {time}": "Ora · previsione per le {time}",
   "New snow in 7 days": "Neve fresca in 7 giorni",
-  "Vert.|short": "Disl."
+  "Vert.|short": "Disl.",
+  "LiftRadar: the website liftradar.eu and the Android and iOS apps. Effective 15 December 2026.": "LiftRadar: il sito liftradar.eu e le app per Android e iOS. In vigore dal 15 dicembre 2026.",
+  "Visit statistics": "Statistiche delle visite",
+  "privacy-statistics": {
+    "text": "Per sapere quali pagine vengono usate e quanto velocemente si caricano, il sito usa <a href=\"https://www.cloudflare.com/web-analytics/\">Cloudflare Web Analytics</a>. Su ogni pagina che apri, uno script di Cloudflare invia l'indirizzo della pagina, la pagina da cui arrivi, il tuo browser e il tipo di dispositivo, il tuo paese e quanto ha impiegato la pagina a caricarsi. Non usa cookie né nulla di salvato sul tuo dispositivo, non ti assegna alcun identificativo e non ti segue su altri siti. Vediamo solo totali, come le visite per pagina o per paese. La base giuridica è il nostro legittimo interesse a sapere come viene usato il sito (art. 6, par. 1, lett. f GDPR). Un blocco dei contenuti ferma lo script; il sito funziona allo stesso modo senza. Le app non hanno statistiche di questo tipo.",
+    "en": "9a085f92"
+  }
 }
