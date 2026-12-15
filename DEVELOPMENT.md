@@ -315,7 +315,10 @@ packages, only in the build). Drawing them all takes about 95 s, so the build ke
 (the drawing code, the fonts and the texts): it draws only those that changed, usually a few. They're six files per
 resort (about 6,000), so they're not in the site, which Cloudflare limits to 20,000 files: the build draws them into a
 folder of their own (`--images`, `_images/` when left out, git-ignored), and `pages.yml` deploys it, before the site,
-to a Worker of their own, `liftradar-images` (`images/wrangler.jsonc`, no script), with 20,000 files of its own. Its
+to a Worker of their own, `liftradar-images` (`images/wrangler.jsonc`, no script), with 20,000 files of its own. It
+deploys them only when they changed (about a third of the deploys): the build writes a hash of every image and its
+address to `build.txt` beside them, once they're all drawn, and `pages.yml` compares it with
+`https://img.liftradar.eu/build.txt`; without it, the deployed images stay as they are. Its
 domain is attached in Cloudflare by hand (Workers & Pages → liftradar-images → Settings → Domains & Routes → Custom
 domain: `img.liftradar.eu`). The images were on the site at `/og/` and `/<language>/og/` until December 2026:
 `web/_redirects` sends those addresses there, for the cards social networks keep. Each language still adds about 1,050
