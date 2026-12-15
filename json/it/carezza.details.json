@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "carezza",
   "country": "it",
-  "fetched_at": "2026-12-14T13:41:27.703986+01:00",
+  "fetched_at": "2026-12-15T08:21:29.548152+01:00",
   "updated_at": "2026-12-14T09:20:14.967771+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -474,6 +474,18 @@
       "map_top_m": null
     },
     {
+      "id": "urn:odhactivitypoi:dss:slope:5_182286",
+      "ref": null,
+      "name": "Paolina",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": 490,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "urn:odhactivitypoi:dss:slope:5_182287",
       "ref": null,
       "name": "Paolina",
@@ -486,13 +498,13 @@
       "map_top_m": 2129
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:5_182286",
+      "id": "urn:odhactivitypoi:dss:slope:5_2639451",
       "ref": null,
-      "name": "Paolina",
-      "difficulty": "difficult",
+      "name": "Pra di Tori",
+      "difficulty": "easy",
       "colour": null,
-      "status": "open",
-      "length_m": 490,
+      "status": "closed",
+      "length_m": 700,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
@@ -508,18 +520,6 @@
       "map_length_m": 1250,
       "map_bottom_m": 1755,
       "map_top_m": 2044
-    },
-    {
-      "id": "urn:odhactivitypoi:dss:slope:5_2639451",
-      "ref": null,
-      "name": "Pra di Tori",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": 700,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:5_1772023239",

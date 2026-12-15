@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "winterberg",
   "country": "de",
-  "fetched_at": "2026-12-14T13:41:27.712824+01:00",
-  "updated_at": "2026-12-14T13:36:02+01:00",
+  "fetched_at": "2026-12-15T08:21:29.560510+01:00",
+  "updated_at": "2026-12-15T06:07:53+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -356,7 +356,7 @@
       "ref": "17",
       "name": "17 Übungslifte Herrloh I",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 210,
       "capacity_per_hour": null,

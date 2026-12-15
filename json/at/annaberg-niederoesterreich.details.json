@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "annaberg-niederoesterreich",
   "country": "at",
-  "fetched_at": "2026-12-14T13:41:27.702287+01:00",
-  "updated_at": "2026-12-14T12:45:43+01:00",
+  "fetched_at": "2026-12-15T08:21:29.546049+01:00",
+  "updated_at": "2026-12-15T08:21:01+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "A Hennesteck",
       "type": "chairlift",
-      "status": "open",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 1330,
       "capacity_per_hour": null,

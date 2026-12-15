@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "superdevoluy",
   "country": "fr",
-  "fetched_at": "2026-12-14T13:41:27.708638+01:00",
+  "fetched_at": "2026-12-15T08:21:29.554420+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -34,6 +34,21 @@
       "top_m": null,
       "map_bottom_m": 1459,
       "map_top_m": 1503,
+      "stations": null
+    },
+    {
+      "id": "2331",
+      "ref": null,
+      "name": "TK du Roc",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -79,21 +94,6 @@
       "top_m": null,
       "map_bottom_m": 1892,
       "map_top_m": 2077,
-      "stations": null
-    },
-    {
-      "id": "2331",
-      "ref": null,
-      "name": "TK du Roc",
-      "type": "drag_lift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
       "stations": null
     },
     {
@@ -512,7 +512,7 @@
       "name": "Arnica",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 420,
       "map_bottom_m": 1914,

@@ -15,15 +15,15 @@
   },
   "website": "https://www.varingskollen.no/praktisk-informasjon/",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.714437+01:00",
+  "fetched_at": "2026-12-15T08:21:29.563209+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
+    "mountain_cm": 80,
     "valley_cm": 83,
-    "fresh_cm": 0,
+    "fresh_cm": 5,
     "last_snowfall": null,
-    "condition": "Deilig vårsnø",
-    "condition_type": "spring",
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -62,7 +62,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-11-27T08:38:16+01:00",
+  "lifts_updated_at": "2026-12-14T16:32:04+01:00",
   "details": "json/no/varingskollen.details.json",
   "season": {
     "opens": {

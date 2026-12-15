@@ -14,16 +14,35 @@
   "website": "https://www.ski-saintgervais.com",
   "linked_area": "evasion-mont-blanc",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.708297+01:00",
+  "fetched_at": "2026-12-15T08:21:29.553998+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 75,
+    "valley_cm": 8,
+    "fresh_cm": 5,
+    "last_snowfall": "2026-12-14",
+    "condition": "Neige damée",
+    "condition_type": "packed",
+    "stations": [
+      {
+        "name": "Saint Gervais - Le Bettex",
+        "elevation_m": 1400,
+        "depth_cm": 8,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      },
+      {
+        "name": "Saint Gervais - Mont Arbois",
+        "elevation_m": 1840,
+        "depth_cm": 75,
+        "fresh_cm": 5,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      }
+    ]
   },
   "lifts": {
     "open": 12,
@@ -92,20 +111,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2100,
+        "upper_bound": 2600,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2100,
+        "lower_bound": 2600,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T16:00:00+01:00",
-    "valid_from": "2026-12-13T16:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T16:00:00+01:00",
+    "valid_from": "2026-12-14T16:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

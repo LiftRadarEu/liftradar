@@ -17,13 +17,13 @@
   "website": "https://www.skiworldahrntal.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.704462+01:00",
+  "fetched_at": "2026-12-15T08:21:29.548652+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
-    "valley_cm": 65,
+    "valley_cm": 70,
     "fresh_cm": 5,
-    "last_snowfall": "2026-12-13",
+    "last_snowfall": "2026-12-14",
     "condition": null,
     "condition_type": null,
     "stations": [
@@ -39,7 +39,7 @@
       {
         "name": "Speikboden Alm | 2.000 m",
         "elevation_m": 2000,
-        "depth_cm": 60,
+        "depth_cm": 65,
         "fresh_cm": 5,
         "temperature_c": -5.0,
         "condition": null,
@@ -48,7 +48,7 @@
       {
         "name": "Sonnklar | 2.400 m",
         "elevation_m": 2400,
-        "depth_cm": 65,
+        "depth_cm": 70,
         "fresh_cm": 5,
         "temperature_c": -5.0,
         "condition": null,
@@ -107,9 +107,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-13T17:11:21+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

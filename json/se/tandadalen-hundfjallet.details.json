@@ -2,40 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "tandadalen-hundfjallet",
   "country": "se",
-  "fetched_at": "2026-12-14T13:41:27.715536+01:00",
+  "fetched_at": "2026-12-15T08:21:29.565087+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
-    {
-      "id": "l-106",
-      "ref": null,
-      "name": "T11 Tandådalen Express",
-      "type": "other",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 940,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 625,
-      "map_top_m": 844,
-      "stations": null
-    },
-    {
-      "id": "l-108",
-      "ref": null,
-      "name": "T12 Teknikliften 1",
-      "type": "other",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 430,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 632,
-      "map_top_m": 742,
-      "stations": null
-    },
     {
       "id": "l-125",
       "ref": null,
@@ -52,18 +22,18 @@
       "stations": null
     },
     {
-      "id": "l-106-2",
+      "id": "l-106",
       "ref": null,
       "name": "T11 Tandådalen Express",
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 940,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 625,
+      "map_top_m": 844,
       "stations": null
     },
     {
@@ -262,18 +232,18 @@
       "stations": null
     },
     {
-      "id": "l-108-2",
+      "id": "l-108",
       "ref": null,
       "name": "T12 Teknikliften 1",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 430,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 632,
+      "map_top_m": 742,
       "stations": null
     },
     {

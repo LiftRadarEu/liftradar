@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "parsenn",
   "country": "ch",
-  "fetched_at": "2026-12-14T13:41:27.703827+01:00",
+  "fetched_at": "2026-12-15T08:21:29.547954+01:00",
   "updated_at": null,
   "source": "https://www.davos.ch/",
   "lifts": [
@@ -97,6 +97,36 @@
       "stations": null
     },
     {
+      "id": "117",
+      "ref": null,
+      "name": "Meierhoftälli | 4er Sesselbahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1620,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2230,
+      "map_top_m": 2584,
+      "stations": null
+    },
+    {
+      "id": "113",
+      "ref": null,
+      "name": "Kreuzweg | Skilift",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 380,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2334,
+      "map_top_m": 2435,
+      "stations": null
+    },
+    {
       "id": "101",
       "ref": null,
       "name": "Weissfluhjoch – Weissfluhgipfel | Pendelbahn",
@@ -139,36 +169,6 @@
       "top_m": null,
       "map_bottom_m": 1564,
       "map_top_m": 2010,
-      "stations": null
-    },
-    {
-      "id": "117",
-      "ref": null,
-      "name": "Meierhoftälli | 4er Sesselbahn",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1620,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2230,
-      "map_top_m": 2584,
-      "stations": null
-    },
-    {
-      "id": "113",
-      "ref": null,
-      "name": "Kreuzweg | Skilift",
-      "type": "drag_lift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 380,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2334,
-      "map_top_m": 2435,
       "stations": null
     },
     {
@@ -315,6 +315,18 @@
       "map_top_m": 2481
     },
     {
+      "id": "125",
+      "ref": null,
+      "name": "Meierhofertäli",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": 2000,
+      "map_length_m": 1840,
+      "map_bottom_m": 2230,
+      "map_top_m": 2541
+    },
+    {
       "id": "129",
       "ref": null,
       "name": "Totalp Weissfluhjoch-Parsennhütte",
@@ -387,18 +399,6 @@
       "map_top_m": 2337
     },
     {
-      "id": "123",
-      "ref": null,
-      "name": "Gipfel Nord - Kreuzweg",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "closed",
-      "length_m": 2920,
-      "map_length_m": 2250,
-      "map_bottom_m": 2365,
-      "map_top_m": 2827
-    },
-    {
       "id": "139",
       "ref": null,
       "name": "Gipfel Ost - Wasserscheide",
@@ -409,6 +409,18 @@
       "map_length_m": 920,
       "map_bottom_m": 2602,
       "map_top_m": 2821
+    },
+    {
+      "id": "123",
+      "ref": null,
+      "name": "Gipfel Nord - Kreuzweg",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "closed",
+      "length_m": 2920,
+      "map_length_m": 2250,
+      "map_bottom_m": 2365,
+      "map_top_m": 2827
     },
     {
       "id": "153",
@@ -457,18 +469,6 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
-    },
-    {
-      "id": "125",
-      "ref": null,
-      "name": "Meierhofertäli",
-      "difficulty": "easy",
-      "colour": "blue",
-      "status": "closed",
-      "length_m": 2000,
-      "map_length_m": 1840,
-      "map_bottom_m": 2230,
-      "map_top_m": 2541
     },
     {
       "id": "201",

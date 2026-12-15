@@ -16,25 +16,25 @@
   },
   "website": "https://www.skiareal-rokytnice.cz",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.706493+01:00",
+  "fetched_at": "2026-12-15T08:21:29.551516+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 120,
+    "mountain_cm": 170,
     "valley_cm": 60,
-    "fresh_cm": 10,
+    "fresh_cm": 140,
     "last_snowfall": null,
     "condition": "prachový",
     "condition_type": "powder",
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 5,
     "total": 9
   },
   "slopes": {
-    "open": 5,
+    "open": 9,
     "total": 11,
-    "open_km": 5.7,
+    "open_km": 9.9,
     "total_km": 12
   },
   "lifts_by_type": {
@@ -43,7 +43,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
@@ -59,15 +59,15 @@
       "total_km": 7
     },
     "intermediate": {
-      "open": 1,
+      "open": 4,
       "total": 4,
-      "open_km": 0.8,
+      "open_km": 4.2,
       "total_km": 5
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": 0.9,
       "total_km": 1
     }
   },
@@ -89,11 +89,12 @@
     ],
     "problems": [
       "new_snow",
-      "wind_slab"
+      "wind_slab",
+      "wet_snow"
     ],
-    "published_at": "2026-12-14T07:42:00+01:00",
-    "valid_from": "2026-12-14T07:42:00+01:00",
-    "valid_until": "2026-12-15T07:42:00+01:00"
+    "published_at": "2026-12-15T07:42:00+01:00",
+    "valid_from": "2026-12-15T07:42:00+01:00",
+    "valid_until": "2026-12-16T07:42:00+01:00"
   },
   "sources": [],
   "source_details": {

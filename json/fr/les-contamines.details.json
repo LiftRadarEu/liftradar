@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "les-contamines",
   "country": "fr",
-  "fetched_at": "2026-12-14T13:41:27.708315+01:00",
+  "fetched_at": "2026-12-15T08:21:29.554020+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
-    {
-      "id": "7814",
-      "ref": null,
-      "name": "TELEBABY",
-      "type": "drag_lift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 400,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1169,
-      "map_top_m": 1224,
-      "stations": null
-    },
     {
       "id": "7815",
       "ref": null,
@@ -37,18 +22,18 @@
       "stations": null
     },
     {
-      "id": "7827",
+      "id": "7814",
       "ref": null,
-      "name": "TC DE LA GORGE",
-      "type": "gondola",
-      "status": "open",
+      "name": "TELEBABY",
+      "type": "drag_lift",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": 570,
+      "map_length_m": 400,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1181,
-      "map_top_m": 1476,
+      "map_bottom_m": 1169,
+      "map_top_m": 1224,
       "stations": null
     },
     {
@@ -63,6 +48,21 @@
       "bottom_m": null,
       "top_m": null,
       "map_bottom_m": 1177,
+      "map_top_m": 1476,
+      "stations": null
+    },
+    {
+      "id": "7827",
+      "ref": null,
+      "name": "TC DE LA GORGE",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 570,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1181,
       "map_top_m": 1476,
       "stations": null
     },
@@ -142,21 +142,6 @@
       "stations": null
     },
     {
-      "id": "7846",
-      "ref": null,
-      "name": "TK DE ROSELETTE",
-      "type": "drag_lift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1250,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1785,
-      "map_top_m": 2104,
-      "stations": null
-    },
-    {
       "id": "7847",
       "ref": null,
       "name": "TK DU SIGNAL",
@@ -169,6 +154,21 @@
       "top_m": null,
       "map_bottom_m": 1879,
       "map_top_m": 1931,
+      "stations": null
+    },
+    {
+      "id": "7846",
+      "ref": null,
+      "name": "TK DE ROSELETTE",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1250,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1785,
+      "map_top_m": 2104,
       "stations": null
     },
     {
@@ -187,21 +187,6 @@
       "stations": null
     },
     {
-      "id": "7864",
-      "ref": null,
-      "name": "TSD DE NANT ROUGE",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1940,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1682,
-      "map_top_m": 2119,
-      "stations": null
-    },
-    {
       "id": "7865",
       "ref": null,
       "name": "TSD DES TIERCES",
@@ -217,18 +202,18 @@
       "stations": null
     },
     {
-      "id": "7866",
+      "id": "7864",
       "ref": null,
-      "name": "TS AIGUILLE CROCHE",
+      "name": "TSD DE NANT ROUGE",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": 550,
+      "map_length_m": 1940,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2255,
-      "map_top_m": 2436,
+      "map_bottom_m": 1682,
+      "map_top_m": 2119,
       "stations": null
     },
     {
@@ -247,18 +232,18 @@
       "stations": null
     },
     {
-      "id": "7868",
+      "id": "7866",
       "ref": null,
-      "name": "TK DE LA GREVETTAZ",
-      "type": "drag_lift",
+      "name": "TS AIGUILLE CROCHE",
+      "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1120,
+      "map_length_m": 550,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1560,
-      "map_top_m": 1828,
+      "map_bottom_m": 2255,
+      "map_top_m": 2436,
       "stations": null
     },
     {
@@ -274,6 +259,21 @@
       "top_m": null,
       "map_bottom_m": 2019,
       "map_top_m": 2221,
+      "stations": null
+    },
+    {
+      "id": "7868",
+      "ref": null,
+      "name": "TK DE LA GREVETTAZ",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1120,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1560,
+      "map_top_m": 1828,
       "stations": null
     },
     {
@@ -420,18 +420,6 @@
       "map_top_m": 1218
     },
     {
-      "id": "7816",
-      "ref": null,
-      "name": "ECUREUILS",
-      "difficulty": "easy",
-      "colour": "green",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "7817",
       "ref": null,
       "name": "LES FOYERES",
@@ -444,16 +432,16 @@
       "map_top_m": 1496
     },
     {
-      "id": "7818",
+      "id": "7816",
       "ref": null,
-      "name": "JONCTION",
+      "name": "ECUREUILS",
       "difficulty": "easy",
-      "colour": "blue",
+      "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1580,
-      "map_bottom_m": 1650,
-      "map_top_m": 1796
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "7819",
@@ -492,9 +480,21 @@
       "map_top_m": 1568
     },
     {
-      "id": "7822",
+      "id": "7818",
       "ref": null,
-      "name": "CHON GORGE",
+      "name": "JONCTION",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1580,
+      "map_bottom_m": 1650,
+      "map_top_m": 1796
+    },
+    {
+      "id": "7823",
+      "ref": null,
+      "name": "CHON LAY",
       "difficulty": "intermediate",
       "colour": "red",
       "status": "closed",
@@ -504,9 +504,9 @@
       "map_top_m": null
     },
     {
-      "id": "7823",
+      "id": "7822",
       "ref": null,
-      "name": "CHON LAY",
+      "name": "CHON GORGE",
       "difficulty": "intermediate",
       "colour": "red",
       "status": "closed",
@@ -564,16 +564,16 @@
       "map_top_m": 2082
     },
     {
-      "id": "7835",
+      "id": "7840",
       "ref": null,
-      "name": "COL",
+      "name": "LES CHAMOIS",
       "difficulty": "intermediate",
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": 2010,
-      "map_bottom_m": 1659,
-      "map_top_m": 2000
+      "map_length_m": 850,
+      "map_bottom_m": 1847,
+      "map_top_m": 2026
     },
     {
       "id": "7836",
@@ -612,6 +612,18 @@
       "map_top_m": 2032
     },
     {
+      "id": "7835",
+      "ref": null,
+      "name": "COL",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2010,
+      "map_bottom_m": 1659,
+      "map_top_m": 2000
+    },
+    {
       "id": "7839",
       "ref": null,
       "name": "LA BUCHE",
@@ -622,18 +634,6 @@
       "map_length_m": 1830,
       "map_bottom_m": 1674,
       "map_top_m": 2102
-    },
-    {
-      "id": "7840",
-      "ref": null,
-      "name": "LES CHAMOIS",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 850,
-      "map_bottom_m": 1847,
-      "map_top_m": 2026
     },
     {
       "id": "7841",
@@ -696,54 +696,6 @@
       "map_top_m": 2221
     },
     {
-      "id": "7852",
-      "ref": null,
-      "name": "AIGUILLE",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 690,
-      "map_bottom_m": 2254,
-      "map_top_m": 2436
-    },
-    {
-      "id": "7853",
-      "ref": null,
-      "name": "BARTAVELLE",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 930,
-      "map_bottom_m": 1853,
-      "map_top_m": 1997
-    },
-    {
-      "id": "7854",
-      "ref": null,
-      "name": "LES BESOENS",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 370,
-      "map_bottom_m": 1897,
-      "map_top_m": 2000
-    },
-    {
-      "id": "7855",
-      "ref": null,
-      "name": "LES RHODOS",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1440,
-      "map_bottom_m": 1560,
-      "map_top_m": 1828
-    },
-    {
       "id": "7856",
       "ref": null,
       "name": "LES TIERCES",
@@ -768,16 +720,52 @@
       "map_top_m": 2210
     },
     {
-      "id": "7858",
+      "id": "7854",
       "ref": null,
-      "name": "LA CROCHE",
-      "difficulty": "difficult",
-      "colour": "black",
+      "name": "LES BESOENS",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 370,
+      "map_bottom_m": 1897,
+      "map_top_m": 2000
+    },
+    {
+      "id": "7853",
+      "ref": null,
+      "name": "BARTAVELLE",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 930,
+      "map_bottom_m": 1853,
+      "map_top_m": 1997
+    },
+    {
+      "id": "7855",
+      "ref": null,
+      "name": "LES RHODOS",
+      "difficulty": "intermediate",
+      "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 630,
-      "map_bottom_m": 2255,
-      "map_top_m": 2440
+      "map_length_m": 1440,
+      "map_bottom_m": 1560,
+      "map_top_m": 1828
+    },
+    {
+      "id": "7852",
+      "ref": null,
+      "name": "AIGUILLE",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 690,
+      "map_bottom_m": 2254,
+      "map_top_m": 2436
     },
     {
       "id": "7859",
@@ -790,6 +778,18 @@
       "map_length_m": 2360,
       "map_bottom_m": 1651,
       "map_top_m": 2256
+    },
+    {
+      "id": "7858",
+      "ref": null,
+      "name": "LA CROCHE",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 630,
+      "map_bottom_m": 2255,
+      "map_top_m": 2440
     },
     {
       "id": "7860",
@@ -828,18 +828,6 @@
       "map_top_m": 2444
     },
     {
-      "id": "7872",
-      "ref": null,
-      "name": "LA RUELLE",
-      "difficulty": "easy",
-      "colour": "green",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "7873",
       "ref": null,
       "name": "ROUTE COL RUELLE",
@@ -850,6 +838,18 @@
       "map_length_m": 2980,
       "map_bottom_m": 1690,
       "map_top_m": 1988
+    },
+    {
+      "id": "7872",
+      "ref": null,
+      "name": "LA RUELLE",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "7874",
@@ -912,18 +912,6 @@
       "map_top_m": 2022
     },
     {
-      "id": "7879",
-      "ref": null,
-      "name": "CHOTON",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1030,
-      "map_bottom_m": 1605,
-      "map_top_m": 1884
-    },
-    {
       "id": "7880",
       "ref": null,
       "name": "LES MARMOTTES",
@@ -946,6 +934,18 @@
       "map_length_m": 1850,
       "map_bottom_m": 1596,
       "map_top_m": 2000
+    },
+    {
+      "id": "7879",
+      "ref": null,
+      "name": "CHOTON",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1030,
+      "map_bottom_m": 1605,
+      "map_top_m": 1884
     },
     {
       "id": "7882",

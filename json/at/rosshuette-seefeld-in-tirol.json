@@ -15,7 +15,7 @@
   },
   "website": "https://www.rosshuette.at",
   "status": "open",
-  "fetched_at": "2026-12-14T13:43:25.380746+01:00",
+  "fetched_at": "2026-12-15T08:23:14.860519+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,9 +31,9 @@
     "total": 12
   },
   "slopes": {
-    "open": 6,
+    "open": 8,
     "total": 13,
-    "open_km": 9.1,
+    "open_km": 9.4,
     "total_km": 15
   },
   "lifts_by_type": {
@@ -60,7 +60,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 6,
       "total": 7,
       "open_km": 8.2,
       "total_km": 10
@@ -72,9 +72,9 @@
       "total_km": 5
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": 0.3,
       "total_km": 1
     }
   },
@@ -111,9 +111,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-13T17:11:21+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -17,10 +17,10 @@
   },
   "website": "https://www.skiarlberg.at",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.702371+01:00",
+  "fetched_at": "2026-12-15T08:21:29.546154+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 165,
+    "mountain_cm": 160,
     "valley_cm": 60,
     "fresh_cm": null,
     "last_snowfall": null,
@@ -29,18 +29,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 61,
+    "open": 63,
     "total": 85
   },
   "slopes": {
-    "open": 84,
+    "open": 80,
     "total": 203,
-    "open_km": 135.7,
+    "open_km": 129.0,
     "total_km": 293
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 33,
+      "open": 35,
       "total": 43
     },
     "drag_lift": {
@@ -54,15 +54,15 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 54,
+      "open": 51,
       "total": 76,
-      "open_km": 95.3,
+      "open_km": 91.4,
       "total_km": 124
     },
     "intermediate": {
-      "open": 18,
+      "open": 16,
       "total": 55,
-      "open_km": 28.2,
+      "open_km": 25.5,
       "total_km": 78
     },
     "difficult": {
@@ -72,7 +72,7 @@
       "total_km": 25
     },
     "ski_route": {
-      "open": 7,
+      "open": 8,
       "total": 54,
       "open_km": 6.9,
       "total_km": 66

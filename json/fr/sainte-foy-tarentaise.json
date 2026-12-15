@@ -14,7 +14,7 @@
   },
   "website": "https://www.saintefoy-tarentaise.com",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.707979+01:00",
+  "fetched_at": "2026-12-15T08:21:29.553584+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,7 +30,7 @@
     "total": 6
   },
   "slopes": {
-    "open": 15,
+    "open": 16,
     "total": 25,
     "open_km": null,
     "total_km": 27
@@ -59,9 +59,9 @@
       "total_km": 14
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": 0.9,
       "total_km": 4
     }
   },
@@ -71,26 +71,20 @@
   "avalanche": {
     "region_id": "FR-06",
     "region": "Haute-Tarentaise",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T16:00:00+01:00",
-    "valid_from": "2026-12-13T16:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

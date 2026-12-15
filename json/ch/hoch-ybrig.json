@@ -16,13 +16,13 @@
   },
   "website": "https://www.hoch-ybrig.ch",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.703066+01:00",
+  "fetched_at": "2026-12-15T08:21:29.547048+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
     "valley_cm": 60,
-    "fresh_cm": 10,
-    "last_snowfall": "2026-12-14",
+    "fresh_cm": null,
+    "last_snowfall": "2026-12-13",
     "condition": "powder",
     "condition_type": "powder",
     "stations": [
@@ -30,7 +30,7 @@
         "name": "In the ski area below",
         "elevation_m": 1085,
         "depth_cm": 60,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -39,7 +39,7 @@
         "name": "In the ski area above",
         "elevation_m": 1856,
         "depth_cm": 80,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -106,7 +106,7 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-14T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-15T08:15:00+01:00",
   "details": "json/ch/hoch-ybrig.details.json",
   "season": {
     "opens": {
@@ -134,12 +134,12 @@
       }
     ],
     "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "new_snow",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

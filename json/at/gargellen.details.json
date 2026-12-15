@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gargellen",
   "country": "at",
-  "fetched_at": "2026-12-14T13:41:27.702083+01:00",
-  "updated_at": "2026-12-14T07:56:18+01:00",
+  "fetched_at": "2026-12-15T08:21:29.545731+01:00",
+  "updated_at": "2026-12-15T07:53:53+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -182,7 +182,7 @@
       "name": "9a Trainingsstrecke",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 600,
       "map_length_m": 590,
       "map_bottom_m": 2040,

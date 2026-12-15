@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bormio",
   "country": "it",
-  "fetched_at": "2026-12-14T13:41:27.704635+01:00",
-  "updated_at": "2026-12-14T13:39:00+01:00",
+  "fetched_at": "2026-12-15T08:21:29.548857+01:00",
+  "updated_at": "2026-12-15T08:19:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -296,7 +296,7 @@
       "ref": null,
       "name": "12 Valbella - 3000",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1840,
       "capacity_per_hour": null,

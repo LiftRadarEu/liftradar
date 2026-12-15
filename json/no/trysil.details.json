@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "trysil",
   "country": "no",
-  "fetched_at": "2026-12-14T13:41:27.714032+01:00",
-  "updated_at": "2026-12-14T08:18:09+01:00",
+  "fetched_at": "2026-12-15T08:21:29.562437+01:00",
+  "updated_at": "2026-12-15T07:53:34+01:00",
   "source": "https://fnugg.no/trysil/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "T7 Trysilgondolen",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2470,
       "capacity_per_hour": null,

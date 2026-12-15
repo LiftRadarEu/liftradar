@@ -16,23 +16,42 @@
   "website": "https://www.courchevel.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.707854+01:00",
+  "fetched_at": "2026-12-15T08:21:29.553422+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 121,
+    "valley_cm": 54,
+    "fresh_cm": 285,
+    "last_snowfall": "2026-12-14",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "COURCHEVEL CROISETTE",
+        "elevation_m": 1850,
+        "depth_cm": 54,
+        "fresh_cm": 5,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "SAULIRE",
+        "elevation_m": 2700,
+        "depth_cm": 121,
+        "fresh_cm": 285,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
     "open": 41,
     "total": 57
   },
   "slopes": {
-    "open": 74,
+    "open": 76,
     "total": 114,
     "open_km": null,
     "total_km": 150
@@ -61,7 +80,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 45,
+      "open": 46,
       "total": 62,
       "open_km": null,
       "total_km": null
@@ -73,7 +92,7 @@
       "total_km": null
     },
     "difficult": {
-      "open": 6,
+      "open": 7,
       "total": 12,
       "open_km": null,
       "total_km": null
@@ -92,26 +111,20 @@
   "avalanche": {
     "region_id": "FR-10",
     "region": "Vanoise",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T16:00:00+01:00",
-    "valid_from": "2026-12-13T16:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

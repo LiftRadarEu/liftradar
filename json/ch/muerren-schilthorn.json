@@ -16,11 +16,11 @@
   "website": "https://www.schilthorn.ch",
   "ski_region": "jungfrau-ski-region",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.703803+01:00",
+  "fetched_at": "2026-12-15T08:21:29.547922+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 112,
-    "valley_cm": 38,
+    "mountain_cm": 106,
+    "valley_cm": 33,
     "fresh_cm": 17,
     "last_snowfall": null,
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "Schilthorn",
         "elevation_m": 2970,
-        "depth_cm": 112,
+        "depth_cm": 106,
         "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
@@ -38,7 +38,7 @@
       {
         "name": "Mürren",
         "elevation_m": 1638,
-        "depth_cm": 38,
+        "depth_cm": 33,
         "fresh_cm": 17,
         "temperature_c": null,
         "condition": null,
@@ -47,11 +47,11 @@
     ]
   },
   "lifts": {
-    "open": 11,
+    "open": 12,
     "total": 13
   },
   "slopes": {
-    "open": 11,
+    "open": 12,
     "total": 27,
     "open_km": null,
     "total_km": 56
@@ -62,7 +62,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 6,
+      "open": 7,
       "total": 7
     },
     "drag_lift": {
@@ -76,9 +76,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 7,
       "total": 9,
-      "open_km": 14.7,
+      "open_km": 18.6,
       "total_km": 22
     },
     "intermediate": {
@@ -100,7 +100,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T08:55:07+01:00",
+  "lifts_updated_at": "2026-12-15T07:25:12+01:00",
   "details": "json/ch/muerren-schilthorn.details.json",
   "season": null,
   "avalanche": {
@@ -117,12 +117,12 @@
       }
     ],
     "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "new_snow",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

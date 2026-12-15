@@ -14,7 +14,7 @@
   },
   "website": "https://pirineu365.cat/boitaull/inici/",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.716727+01:00",
+  "fetched_at": "2026-12-15T08:21:29.566748+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 25,
@@ -41,12 +41,16 @@
       "total": 3
     },
     "chairlift": {
-      "open": 3,
-      "total": 5
+      "open": 2,
+      "total": 3
     },
     "drag_lift": {
       "open": 0,
-      "total": 2
+      "total": 1
+    },
+    "other": {
+      "open": 1,
+      "total": 3
     }
   },
   "slopes_by_difficulty": {
@@ -86,9 +90,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-12T00:00:00+01:00",
-    "valid_from": "2026-12-13T00:00:00+01:00",
-    "valid_until": "2026-12-14T23:59:59.999999+01:00"
+    "published_at": "2026-12-14T00:00:00+01:00",
+    "valid_from": "2026-12-15T00:00:00+01:00",
+    "valid_until": "2026-12-15T23:59:59.999999+01:00"
   },
   "sources": [],
   "source_details": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "muerren-schilthorn",
   "country": "ch",
-  "fetched_at": "2026-12-14T13:41:27.703803+01:00",
-  "updated_at": "2026-12-14T08:55:07+01:00",
+  "fetched_at": "2026-12-15T08:21:29.547922+01:00",
+  "updated_at": "2026-12-15T07:25:12+01:00",
   "source": "https://www.jungfrau.ch/",
   "lifts": [
     {
@@ -161,7 +161,7 @@
       "ref": null,
       "name": "Schiltgrat",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1520,
       "capacity_per_hour": null,
@@ -329,7 +329,7 @@
       "name": "20 Hindenburg",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3850,
       "map_length_m": 2160,
       "map_bottom_m": 1807,

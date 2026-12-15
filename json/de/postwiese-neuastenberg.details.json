@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "postwiese-neuastenberg",
   "country": "de",
-  "fetched_at": "2026-12-14T13:41:27.712726+01:00",
-  "updated_at": "2026-12-14T13:36:02+01:00",
+  "fetched_at": "2026-12-15T08:21:29.560379+01:00",
+  "updated_at": "2026-12-15T06:07:53+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": "39",
       "name": "39 Förderband Tenne",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

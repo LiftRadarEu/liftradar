@@ -14,7 +14,7 @@
   },
   "website": "https://zugspitze.de",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.712919+01:00",
+  "fetched_at": "2026-12-15T08:21:29.560634+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -67,7 +67,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-13T16:10:35+01:00",
+  "lifts_updated_at": "2026-12-15T06:08:25+01:00",
   "details": "json/de/zugspitze.details.json",
   "season": null,
   "avalanche": {
@@ -91,11 +91,12 @@
     ],
     "problems": [
       "wind_slab",
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wet_snow"
     ],
-    "published_at": "2026-12-13T17:00:00+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

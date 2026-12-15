@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "katschberg-aineck",
   "country": "at",
-  "fetched_at": "2026-12-14T13:41:30.440176+01:00",
-  "updated_at": "2026-12-14T12:41:07+01:00",
+  "fetched_at": "2026-12-15T08:21:32.160283+01:00",
+  "updated_at": "2026-12-15T06:06:24+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -206,7 +206,7 @@
       "ref": "1",
       "name": "1 Almbahn",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1660,
       "capacity_per_hour": null,

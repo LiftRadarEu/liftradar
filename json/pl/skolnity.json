@@ -16,7 +16,7 @@
   "website": "https://skolnity.pl",
   "ski_region": "grupa-pingwina",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.707369+01:00",
+  "fetched_at": "2026-12-15T08:21:29.552679+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,18 +28,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 1,
     "total": 2
   },
   "slopes": {
-    "open": 3,
+    "open": 2,
     "total": 3,
     "open_km": 2.1,
     "total_km": 3
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
@@ -49,9 +49,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 1,
       "total": 2,
-      "open_km": 1.2,
+      "open_km": 1.1,
       "total_km": 2
     },
     "intermediate": {

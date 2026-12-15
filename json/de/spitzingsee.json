@@ -17,7 +17,7 @@
   },
   "website": "https://www.alpenbahnen-spitzingsee.de",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.712880+01:00",
+  "fetched_at": "2026-12-15T08:21:29.560586+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -68,7 +68,7 @@
       "total_km": 5
     }
   },
-  "lifts_updated_at": "2026-12-14T10:56:17+01:00",
+  "lifts_updated_at": "2026-12-15T06:08:22+01:00",
   "details": "json/de/spitzingsee.details.json",
   "season": null,
   "avalanche": {
@@ -92,11 +92,12 @@
     ],
     "problems": [
       "wind_slab",
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wet_snow"
     ],
-    "published_at": "2026-12-13T17:00:00+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

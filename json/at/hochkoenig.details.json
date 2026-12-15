@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochkoenig",
   "country": "at",
-  "fetched_at": "2026-12-14T13:41:30.439848+01:00",
+  "fetched_at": "2026-12-15T08:21:32.159759+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -112,6 +112,21 @@
       "stations": null
     },
     {
+      "id": "lift-abergalmbahn",
+      "ref": null,
+      "name": "Abergalmbahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1750,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1267,
+      "map_top_m": 1891,
+      "stations": null
+    },
+    {
       "id": "lift-schwarzeckalmbahn",
       "ref": null,
       "name": "Schwarzeckalmbahn",
@@ -214,21 +229,6 @@
       "top_m": null,
       "map_bottom_m": 801,
       "map_top_m": 847,
-      "stations": null
-    },
-    {
-      "id": "lift-abergalmbahn",
-      "ref": null,
-      "name": "Abergalmbahn",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1750,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1267,
-      "map_top_m": 1891,
       "stations": null
     },
     {

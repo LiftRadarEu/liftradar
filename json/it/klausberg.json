@@ -17,7 +17,7 @@
   "website": "https://www.skiworldahrntal.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.704445+01:00",
+  "fetched_at": "2026-12-15T08:21:29.548633+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 111,
@@ -61,14 +61,47 @@
     "total": 11
   },
   "slopes": {
-    "open": 31,
-    "total": 36,
+    "open": 28,
+    "total": 30,
     "open_km": null,
     "total_km": 42
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-14T12:28:37.303000+01:00",
+  "lifts_by_type": {
+    "carpet": {
+      "open": 3,
+      "total": 3
+    },
+    "chairlift": {
+      "open": 4,
+      "total": 4
+    },
+    "gondola": {
+      "open": 4,
+      "total": 4
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 10,
+      "total": 10,
+      "open_km": null,
+      "total_km": null
+    },
+    "intermediate": {
+      "open": 10,
+      "total": 11,
+      "open_km": null,
+      "total_km": null
+    },
+    "difficult": {
+      "open": 8,
+      "total": 9,
+      "open_km": null,
+      "total_km": null
+    }
+  },
+  "lifts_updated_at": null,
+  "details": "json/it/klausberg.details.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-32-BZ-11",
@@ -93,9 +126,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-13T17:11:21+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -105,16 +138,15 @@
         "attribution_required": null
       },
       {
+        "url": "https://www.skiworldahrntal.it/",
+        "attribution_required": null
+      },
+      {
         "url": "https://avalanche.report/",
         "attribution_required": null
       }
     ],
-    "resort_info": [
-      {
-        "url": "https://www.skiworldahrntal.it/",
-        "attribution_required": null
-      }
-    ]
+    "resort_info": []
   },
   "errors": []
 }

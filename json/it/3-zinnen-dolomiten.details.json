@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "3-zinnen-dolomiten",
   "country": "it",
-  "fetched_at": "2026-12-14T13:41:27.704011+01:00",
-  "updated_at": "2026-12-14T13:00:05.887588+01:00",
+  "fetched_at": "2026-12-15T08:21:29.548180+01:00",
+  "updated_at": "2026-12-14T17:00:07.632081+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -27,6 +27,54 @@
         "top": {
           "lat": 46.691601,
           "lon": 12.370495
+        }
+      }
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:lift:7_570",
+      "ref": null,
+      "name": "Cenerentola",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": 355,
+      "map_length_m": null,
+      "capacity_per_hour": 870,
+      "bottom_m": 1213,
+      "top_m": 1282,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": {
+        "bottom": {
+          "lat": 46.604681,
+          "lon": 12.476855
+        },
+        "top": {
+          "lat": 46.603233,
+          "lon": 12.473811
+        }
+      }
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:lift:7_569",
+      "ref": null,
+      "name": "Col d'la Tenda",
+      "type": "chairlift",
+      "status": "closed",
+      "length_m": 1977,
+      "map_length_m": null,
+      "capacity_per_hour": 1400,
+      "bottom_m": 1211,
+      "top_m": 1943,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": {
+        "bottom": {
+          "lat": 46.604805,
+          "lon": 12.47669
+        },
+        "top": {
+          "lat": 46.605664,
+          "lon": 12.450586
         }
       }
     },
@@ -185,7 +233,7 @@
       "ref": null,
       "name": "Helmissimo",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 2898,
       "map_length_m": 3090,
       "capacity_per_hour": 3250,
@@ -1476,7 +1524,7 @@
       "map_top_m": 1271
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:7_301095",
+      "id": "urn:odhactivitypoi:dss:slope:7_183111",
       "ref": null,
       "name": "Uebungslift",
       "difficulty": "easy",
@@ -1488,7 +1536,7 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:7_183111",
+      "id": "urn:odhactivitypoi:dss:slope:7_301095",
       "ref": null,
       "name": "Uebungslift",
       "difficulty": "easy",
@@ -1524,18 +1572,6 @@
       "map_top_m": 1606
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:7_301103",
-      "ref": null,
-      "name": "Variante Family Drei Zinnen",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 600,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:7_28554915",
       "ref": null,
       "name": "Variante Family Drei Zinnen",
@@ -1543,6 +1579,18 @@
       "colour": null,
       "status": "open",
       "length_m": 630,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:7_301103",
+      "ref": null,
+      "name": "Variante Family Drei Zinnen",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 600,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null

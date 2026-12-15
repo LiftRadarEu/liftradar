@@ -17,7 +17,7 @@
   },
   "website": "https://www.kitzski.at",
   "status": "open",
-  "fetched_at": "2026-12-14T13:43:23.459007+01:00",
+  "fetched_at": "2026-12-15T08:23:13.442300+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,11 +29,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 31,
+    "open": 36,
     "total": 58
   },
   "slopes": {
-    "open": 38,
+    "open": 41,
     "total": 105,
     "open_km": null,
     "total_km": 233
@@ -48,7 +48,7 @@
       "total": 10
     },
     "chairlift": {
-      "open": 13,
+      "open": 18,
       "total": 28
     },
     "drag_lift": {
@@ -62,21 +62,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 21,
+      "open": 19,
       "total": 45,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 15,
+      "open": 16,
       "total": 31,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 2,
+      "open": 6,
       "total": 15,
-      "open_km": 0.7,
+      "open_km": 7.4,
       "total_km": 20
     },
     "ski_route": {
@@ -96,14 +96,8 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "all_day"
-      },
-      {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -112,9 +106,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-13T17:11:21+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

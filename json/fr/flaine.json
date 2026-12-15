@@ -14,19 +14,38 @@
   "website": "https://www.flaine.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.708363+01:00",
-  "status_from": "2026-12-14T09:40:55.797988+01:00",
+  "fetched_at": "2026-12-15T08:21:29.554071+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 205,
+    "valley_cm": 45,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "condition": "Neige damée",
+    "condition_type": "packed",
+    "stations": [
+      {
+        "name": "FORUM",
+        "elevation_m": 1600,
+        "depth_cm": 45,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Croutée",
+        "condition_type": "crust"
+      },
+      {
+        "name": "GRANDES PLATIERES",
+        "elevation_m": 2500,
+        "depth_cm": 205,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      }
+    ]
   },
   "lifts": {
-    "open": 11,
+    "open": 12,
     "total": 23
   },
   "slopes": {
@@ -41,7 +60,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 4,
+      "open": 5,
       "total": 9
     },
     "drag_lift": {
@@ -74,6 +93,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/flaine.details.json",
   "season": {
     "opens": {
       "date": "2026-12-05",
@@ -85,30 +105,28 @@
   "avalanche": {
     "region_id": "FR-01",
     "region": "Chablais",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T16:00:00+01:00",
-    "valid_from": "2026-12-13T16:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T16:00:00+01:00",
+    "valid_from": "2026-12-14T16:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

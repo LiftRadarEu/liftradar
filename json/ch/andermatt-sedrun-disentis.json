@@ -16,12 +16,12 @@
   },
   "website": "https://www.andermatt-sedrun-disentis.ch",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.703743+01:00",
+  "fetched_at": "2026-12-15T08:21:29.547852+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 72,
-    "valley_cm": 44,
-    "fresh_cm": 5,
+    "mountain_cm": 71,
+    "valley_cm": 40,
+    "fresh_cm": 2,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -29,8 +29,8 @@
       {
         "name": "Gütsch (SLF)",
         "elevation_m": 2209,
-        "depth_cm": 72,
-        "fresh_cm": 5,
+        "depth_cm": 71,
+        "fresh_cm": 2,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,8 +38,8 @@
       {
         "name": "Andermatt (SLF)",
         "elevation_m": 1440,
-        "depth_cm": 44,
-        "fresh_cm": 2,
+        "depth_cm": 40,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -51,7 +51,7 @@
     "total": 34
   },
   "slopes": {
-    "open": 32,
+    "open": 36,
     "total": 82,
     "open_km": null,
     "total_km": 180
@@ -76,25 +76,25 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 13,
+      "open": 14,
       "total": 30,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 15,
+      "open": 17,
       "total": 35,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 4,
+      "open": 5,
       "total": 17,
       "open_km": null,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T11:39:01+01:00",
+  "lifts_updated_at": "2026-12-15T07:12:26+01:00",
   "details": "json/ch/andermatt-sedrun-disentis.details.json",
   "season": null,
   "avalanche": {
@@ -111,11 +111,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "new_snow",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

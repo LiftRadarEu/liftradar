@@ -14,30 +14,21 @@
   },
   "website": "https://www.meiringen-hasliberg.ch",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.703296+01:00",
+  "fetched_at": "2026-12-15T08:21:29.547328+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 85,
-    "valley_cm": 136,
-    "fresh_cm": 18,
+    "mountain_cm": 134,
+    "valley_cm": null,
+    "fresh_cm": 2,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": [
       {
-        "name": "Hasliberg (SLF)",
-        "elevation_m": 1825,
-        "depth_cm": 85,
-        "fresh_cm": 5,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
         "name": "Schönbüel (SLF)",
         "elevation_m": 1777,
-        "depth_cm": 136,
-        "fresh_cm": 18,
+        "depth_cm": 134,
+        "fresh_cm": 2,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -92,7 +83,7 @@
       "total_km": 11
     }
   },
-  "lifts_updated_at": "2026-12-14T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-15T08:15:00+01:00",
   "details": "json/ch/meiringen-hasliberg.details.json",
   "season": null,
   "avalanche": {
@@ -109,12 +100,12 @@
       }
     ],
     "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "new_snow",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

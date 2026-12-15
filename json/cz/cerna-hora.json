@@ -15,7 +15,7 @@
   "website": "https://www.skiresort.cz",
   "ski_region": "skiresort-cerna-hora-pec",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.706600+01:00",
+  "fetched_at": "2026-12-15T08:21:29.551655+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
@@ -92,11 +92,12 @@
     ],
     "problems": [
       "new_snow",
-      "wind_slab"
+      "wind_slab",
+      "wet_snow"
     ],
-    "published_at": "2026-12-14T07:42:00+01:00",
-    "valid_from": "2026-12-14T07:42:00+01:00",
-    "valid_until": "2026-12-15T07:42:00+01:00"
+    "published_at": "2026-12-15T07:42:00+01:00",
+    "valid_from": "2026-12-15T07:42:00+01:00",
+    "valid_until": "2026-12-16T07:42:00+01:00"
   },
   "sources": [],
   "source_details": {

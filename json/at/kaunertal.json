@@ -15,12 +15,12 @@
   },
   "website": "https://www.kaunertaler-gletscher.at",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.699192+01:00",
+  "fetched_at": "2026-12-15T08:21:29.542046+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 165,
-    "valley_cm": 115,
-    "fresh_cm": 0,
+    "mountain_cm": 180,
+    "valley_cm": 130,
+    "fresh_cm": 15,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,8 +28,8 @@
       {
         "name": "Bergstation Karlesjoch",
         "elevation_m": null,
-        "depth_cm": 165,
-        "fresh_cm": 0,
+        "depth_cm": 180,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,8 +37,8 @@
       {
         "name": "Gletscherparkplatz",
         "elevation_m": null,
-        "depth_cm": 165,
-        "fresh_cm": 0,
+        "depth_cm": 180,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,8 +46,8 @@
       {
         "name": "Talstation Ochsenalmbahn",
         "elevation_m": null,
-        "depth_cm": 115,
-        "fresh_cm": 0,
+        "depth_cm": 130,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -59,9 +59,9 @@
     "total": 10
   },
   "slopes": {
-    "open": 15,
+    "open": 12,
     "total": 21,
-    "open_km": 21.5,
+    "open_km": 17.7,
     "total_km": 55
   },
   "lifts_by_type": {
@@ -96,9 +96,9 @@
       "total_km": 11
     },
     "difficult": {
-      "open": 3,
+      "open": 0,
       "total": 5,
-      "open_km": 3.8,
+      "open_km": 0.0,
       "total_km": 6
     }
   },
@@ -128,9 +128,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-13T17:11:21+01:00",
-    "valid_from": "2026-12-13T17:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

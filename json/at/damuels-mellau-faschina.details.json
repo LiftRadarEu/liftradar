@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "damuels-mellau-faschina",
   "country": "at",
-  "fetched_at": "2026-12-14T13:41:27.702135+01:00",
-  "updated_at": "2026-12-14T12:14:58+01:00",
+  "fetched_at": "2026-12-15T08:21:29.545807+01:00",
+  "updated_at": "2026-12-15T06:07:59+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -466,7 +466,7 @@
     },
     {
       "id": "R_68627",
-      "ref": "4",
+      "ref": null,
       "name": "4 Abfahrt Guggernülli 2",
       "difficulty": "ski_route",
       "colour": null,
@@ -478,7 +478,7 @@
     },
     {
       "id": "R_68628",
-      "ref": "5",
+      "ref": null,
       "name": "5 Abfahrt Guggernülli 1",
       "difficulty": "easy",
       "colour": null,
@@ -490,7 +490,7 @@
     },
     {
       "id": "R_68629",
-      "ref": "5a",
+      "ref": null,
       "name": "5a Abfahrt Ischgafelsa - Verbindungsabfahrt",
       "difficulty": "easy",
       "colour": null,
@@ -502,7 +502,7 @@
     },
     {
       "id": "R_68637",
-      "ref": "1",
+      "ref": null,
       "name": "1 Abfahrt Glatthorn",
       "difficulty": "easy",
       "colour": null,
@@ -514,7 +514,7 @@
     },
     {
       "id": "R_68638",
-      "ref": "1a",
+      "ref": null,
       "name": "1a Familienabfahrt",
       "difficulty": "easy",
       "colour": null,
@@ -526,7 +526,7 @@
     },
     {
       "id": "R_68639",
-      "ref": "2",
+      "ref": null,
       "name": "2 Abfahrt Glatthorn",
       "difficulty": "intermediate",
       "colour": null,
@@ -538,7 +538,7 @@
     },
     {
       "id": "R_68640",
-      "ref": "3",
+      "ref": null,
       "name": "3 Abfahrt Stafelalpe",
       "difficulty": "easy",
       "colour": null,
@@ -562,7 +562,7 @@
     },
     {
       "id": "R_68642",
-      "ref": "6",
+      "ref": null,
       "name": "6 Abfahrt Faschinajoch",
       "difficulty": "easy",
       "colour": null,
@@ -598,7 +598,7 @@
     },
     {
       "id": "R_68654",
-      "ref": "35",
+      "ref": null,
       "name": "35 Dorfabfahrt Mellau",
       "difficulty": "ski_route",
       "colour": null,
@@ -622,7 +622,7 @@
     },
     {
       "id": "R_68662",
-      "ref": "21",
+      "ref": null,
       "name": "21 Abfahrt Roßstelle links",
       "difficulty": "intermediate",
       "colour": null,
@@ -634,7 +634,7 @@
     },
     {
       "id": "R_68663",
-      "ref": "22",
+      "ref": null,
       "name": "22 Abfahrt Roßstelle rechts",
       "difficulty": "easy",
       "colour": null,
@@ -646,7 +646,7 @@
     },
     {
       "id": "R_68664",
-      "ref": "23",
+      "ref": null,
       "name": "23 Abfahrt Wannen",
       "difficulty": "intermediate",
       "colour": null,
@@ -658,8 +658,8 @@
     },
     {
       "id": "R_68665",
-      "ref": "24",
-      "name": "24 Abfahrt Moos",
+      "ref": null,
+      "name": "24 Abfahrt Ulfen",
       "difficulty": "easy",
       "colour": null,
       "status": "closed",
@@ -670,7 +670,7 @@
     },
     {
       "id": "R_68666",
-      "ref": "25",
+      "ref": null,
       "name": "25 Abfahrt Wildgunten",
       "difficulty": "intermediate",
       "colour": null,
@@ -682,7 +682,7 @@
     },
     {
       "id": "R_68667",
-      "ref": "26",
+      "ref": null,
       "name": "26 Abfahrt Achtergraben",
       "difficulty": "easy",
       "colour": null,
@@ -694,7 +694,7 @@
     },
     {
       "id": "R_68668",
-      "ref": "27",
+      "ref": null,
       "name": "27 Abfahrt Nüggl",
       "difficulty": "easy",
       "colour": null,
@@ -706,7 +706,7 @@
     },
     {
       "id": "R_68669",
-      "ref": "28",
+      "ref": null,
       "name": "28 Abfahrt Schnimösle",
       "difficulty": "easy",
       "colour": null,
@@ -718,7 +718,7 @@
     },
     {
       "id": "R_68670",
-      "ref": "29",
+      "ref": null,
       "name": "29 Abfahrt FIS-Rennstrecke Ulfern",
       "difficulty": "intermediate",
       "colour": null,
@@ -730,7 +730,7 @@
     },
     {
       "id": "R_68671",
-      "ref": "30",
+      "ref": null,
       "name": "30 Abfahrt Funpark Nühof",
       "difficulty": "easy",
       "colour": null,
@@ -742,7 +742,7 @@
     },
     {
       "id": "R_68672",
-      "ref": "31",
+      "ref": null,
       "name": "31 Abfahrt Roterberg",
       "difficulty": "easy",
       "colour": null,
@@ -754,7 +754,7 @@
     },
     {
       "id": "R_68673",
-      "ref": "32",
+      "ref": null,
       "name": "32 Abfahrt Steilhang Suttis",
       "difficulty": "difficult",
       "colour": null,
@@ -766,7 +766,7 @@
     },
     {
       "id": "R_68674",
-      "ref": "33",
+      "ref": null,
       "name": "33 Abfahrt Steilhang Seele",
       "difficulty": "difficult",
       "colour": null,
@@ -778,7 +778,7 @@
     },
     {
       "id": "R_68675",
-      "ref": "34",
+      "ref": null,
       "name": "34 Abfahrt Vordersuttis",
       "difficulty": "difficult",
       "colour": null,
@@ -790,7 +790,7 @@
     },
     {
       "id": "R_68678",
-      "ref": "23a",
+      "ref": null,
       "name": "23a Steilhang Wannen",
       "difficulty": "difficult",
       "colour": null,
@@ -802,7 +802,7 @@
     },
     {
       "id": "R_68679",
-      "ref": "23b",
+      "ref": null,
       "name": "23b Abfahrt Wannen",
       "difficulty": "intermediate",
       "colour": null,
@@ -814,7 +814,7 @@
     },
     {
       "id": "R_68680",
-      "ref": "23c",
+      "ref": null,
       "name": "23c Abfahrt Moos",
       "difficulty": "intermediate",
       "colour": null,
@@ -862,7 +862,7 @@
     },
     {
       "id": "R_69159",
-      "ref": "4",
+      "ref": null,
       "name": "4 Skiroute Hohes Licht",
       "difficulty": "ski_route",
       "colour": null,
@@ -970,7 +970,7 @@
     },
     {
       "id": "R_69169",
-      "ref": "14",
+      "ref": null,
       "name": "14 Abfahrt Hochalpe",
       "difficulty": "easy",
       "colour": null,
@@ -982,7 +982,7 @@
     },
     {
       "id": "R_69170",
-      "ref": "3",
+      "ref": null,
       "name": "3 Abfahrt Hohes Licht",
       "difficulty": "easy",
       "colour": null,
@@ -1006,7 +1006,7 @@
     },
     {
       "id": "R_69172",
-      "ref": "7",
+      "ref": null,
       "name": "7 Abfahrt Halde",
       "difficulty": "easy",
       "colour": null,
@@ -1018,7 +1018,7 @@
     },
     {
       "id": "R_69173",
-      "ref": "8",
+      "ref": null,
       "name": "8 Abfahrt Stofel",
       "difficulty": "easy",
       "colour": null,
@@ -1030,7 +1030,7 @@
     },
     {
       "id": "R_69174",
-      "ref": "13",
+      "ref": null,
       "name": "13 Abfahrt Hohe Wacht",
       "difficulty": "intermediate",
       "colour": null,
@@ -1042,7 +1042,7 @@
     },
     {
       "id": "R_69175",
-      "ref": "2",
+      "ref": null,
       "name": "2 Abfahrt Uga",
       "difficulty": "intermediate",
       "colour": null,
@@ -1054,7 +1054,7 @@
     },
     {
       "id": "R_69176",
-      "ref": "2a",
+      "ref": null,
       "name": "2a Abfahrt Walisgaden",
       "difficulty": "intermediate",
       "colour": null,
@@ -1066,7 +1066,7 @@
     },
     {
       "id": "R_69177",
-      "ref": "2b",
+      "ref": null,
       "name": "2b Rennstrecke",
       "difficulty": "intermediate",
       "colour": null,
@@ -1078,7 +1078,7 @@
     },
     {
       "id": "R_69178",
-      "ref": "4",
+      "ref": null,
       "name": "4 Abfahrt Zilla",
       "difficulty": "intermediate",
       "colour": null,
@@ -1090,7 +1090,7 @@
     },
     {
       "id": "R_69179",
-      "ref": "6",
+      "ref": null,
       "name": "6 Abfahrt Grüsch",
       "difficulty": "intermediate",
       "colour": null,
@@ -1102,7 +1102,7 @@
     },
     {
       "id": "R_69180",
-      "ref": "9",
+      "ref": null,
       "name": "9 Abfahrt Furka",
       "difficulty": "intermediate",
       "colour": null,
@@ -1114,7 +1114,7 @@
     },
     {
       "id": "R_69181",
-      "ref": "16",
+      "ref": null,
       "name": "16 Abfahrt Hochblanken",
       "difficulty": "intermediate",
       "colour": null,
@@ -1138,7 +1138,7 @@
     },
     {
       "id": "R_69196",
-      "ref": "10",
+      "ref": null,
       "name": "10 Abfahrt Sonnenheim",
       "difficulty": "easy",
       "colour": null,
@@ -1150,7 +1150,7 @@
     },
     {
       "id": "R_69197",
-      "ref": "1",
+      "ref": null,
       "name": "1 Abfahrt Herzegg",
       "difficulty": "easy",
       "colour": null,
@@ -1162,7 +1162,7 @@
     },
     {
       "id": "R_69198",
-      "ref": "12",
+      "ref": null,
       "name": "12 Abfahrt Glaubicht",
       "difficulty": "intermediate",
       "colour": null,
@@ -1174,7 +1174,7 @@
     },
     {
       "id": "R_69199",
-      "ref": "3a",
+      "ref": null,
       "name": "3a Abfahrt Mittagspitze",
       "difficulty": "easy",
       "colour": null,

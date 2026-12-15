@@ -14,10 +14,10 @@
   },
   "website": "https://www.loetschental.ch",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.703170+01:00",
+  "fetched_at": "2026-12-15T08:21:29.547180+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 155,
+    "mountain_cm": 147,
     "valley_cm": 14,
     "fresh_cm": null,
     "last_snowfall": "2026-12-13",
@@ -45,7 +45,7 @@
       {
         "name": "Gandegg",
         "elevation_m": 2720,
-        "depth_cm": 155,
+        "depth_cm": 147,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -105,7 +105,7 @@
       "total_km": 8
     }
   },
-  "lifts_updated_at": "2026-12-14T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-15T08:15:00+01:00",
   "details": "json/ch/lauchernalp.details.json",
   "season": {
     "opens": {
@@ -133,12 +133,12 @@
       }
     ],
     "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "new_snow",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

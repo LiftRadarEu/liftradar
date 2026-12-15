@@ -14,7 +14,7 @@
   },
   "website": "https://www.beitostolen.com/",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.714232+01:00",
+  "fetched_at": "2026-12-15T08:21:29.562810+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 12,
@@ -78,23 +78,23 @@
   "avalanche": {
     "region_id": "NO-3028",
     "region": "Jotunheimen",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "wind_slab"
+      "new_snow",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-13T15:24:50+01:00",
-    "valid_from": "2026-12-14T00:00:00+01:00",
-    "valid_until": "2026-12-14T23:59:59+01:00"
+    "published_at": "2026-12-14T15:31:09+01:00",
+    "valid_from": "2026-12-15T00:00:00+01:00",
+    "valid_until": "2026-12-15T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

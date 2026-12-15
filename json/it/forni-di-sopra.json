@@ -14,7 +14,7 @@
   },
   "website": "https://www.fornidisopra.it",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.704789+01:00",
+  "fetched_at": "2026-12-15T08:21:29.549054+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 4,
     "total": 8
   },
   "slopes": {
-    "open": 6,
+    "open": 3,
     "total": 14,
-    "open_km": 4.8,
+    "open_km": 0.7,
     "total_km": 13
   },
   "lifts_by_type": {
@@ -41,7 +41,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 3,
+      "open": 0,
       "total": 4
     },
     "drag_lift": {
@@ -57,9 +57,9 @@
       "total_km": 1
     },
     "intermediate": {
-      "open": 3,
+      "open": 0,
       "total": 9,
-      "open_km": 4.1,
+      "open_km": 0.0,
       "total_km": 11
     },
     "difficult": {
@@ -69,7 +69,7 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-11T15:53:02+01:00",
+  "lifts_updated_at": "2026-12-14T17:44:05+01:00",
   "details": "json/it/forni-di-sopra.details.json",
   "season": null,
   "avalanche": {
@@ -88,9 +88,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T00:00:00+01:00",
-    "valid_until": "2026-12-15T00:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-15T00:00:00+01:00",
+    "valid_until": "2026-12-16T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

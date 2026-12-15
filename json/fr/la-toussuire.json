@@ -14,16 +14,44 @@
   "website": "https://www.la-toussuire.com",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.708111+01:00",
+  "fetched_at": "2026-12-15T08:21:29.553744+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 45,
+    "valley_cm": 0,
     "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "last_snowfall": "2026-12-12",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "LA TOUSSUIRE",
+        "elevation_m": 1750,
+        "depth_cm": 20,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "SYBELLES 2400",
+        "elevation_m": 2400,
+        "depth_cm": 45,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "LES BOTTIERES",
+        "elevation_m": 1160,
+        "depth_cm": 0,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 17,
@@ -86,26 +114,20 @@
   "avalanche": {
     "region_id": "FR-09",
     "region": "Maurienne",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2300,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2300,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T16:00:00+01:00",
-    "valid_from": "2026-12-13T16:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T17:00:00+01:00",
+    "valid_from": "2026-12-14T17:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

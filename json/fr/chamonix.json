@@ -18,23 +18,96 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.708349+01:00",
-  "status_from": "2026-12-14T09:40:55.797973+01:00",
+  "fetched_at": "2026-12-15T08:21:29.554053+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 300,
+    "valley_cm": 5,
+    "fresh_cm": 15,
+    "last_snowfall": "2026-12-14",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "Chamonix",
+        "elevation_m": 1035,
+        "depth_cm": 5,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Aiguille du Midi",
+        "elevation_m": 3842,
+        "depth_cm": 300,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Montenvers",
+        "elevation_m": 1913,
+        "depth_cm": 80,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Brévent",
+        "elevation_m": 2525,
+        "depth_cm": 155,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Flégère",
+        "elevation_m": 2385,
+        "depth_cm": 182,
+        "fresh_cm": 15,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Balme Tour-Vallorcine",
+        "elevation_m": 2270,
+        "depth_cm": 125,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Les Houches",
+        "elevation_m": 1900,
+        "depth_cm": 32,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Grands Montets",
+        "elevation_m": 2765,
+        "depth_cm": 280,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Douce",
+        "condition_type": "packed"
+      }
+    ]
   },
   "lifts": {
-    "open": 36,
-    "total": 62
+    "open": 39,
+    "total": 63
   },
   "slopes": {
-    "open": 69,
+    "open": 70,
     "total": 116,
     "open_km": null,
     "total_km": 139
@@ -49,29 +122,29 @@
       "total": 2
     },
     "chairlift": {
-      "open": 15,
+      "open": 16,
       "total": 21
     },
     "drag_lift": {
       "open": 11,
-      "total": 24
+      "total": 25
     },
     "funicular": {
       "open": 1,
       "total": 1
     },
     "gondola": {
-      "open": 7,
+      "open": 8,
       "total": 9
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 42,
+      "open": 43,
       "total": 53,
       "open_km": null,
       "total_km": null
@@ -90,6 +163,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/chamonix.details.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-03",
@@ -100,24 +174,28 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2100,
+        "upper_bound": 2600,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2100,
+        "lower_bound": 2600,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-13T16:00:00+01:00",
-    "valid_from": "2026-12-13T16:00:00+01:00",
-    "valid_until": "2026-12-14T18:00:00+01:00"
+    "published_at": "2026-12-14T16:00:00+01:00",
+    "valid_from": "2026-12-14T16:00:00+01:00",
+    "valid_until": "2026-12-15T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

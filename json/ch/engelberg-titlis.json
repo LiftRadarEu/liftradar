@@ -15,12 +15,12 @@
   },
   "website": "https://www.titlis.ch",
   "status": "open",
-  "fetched_at": "2026-12-14T13:41:27.703760+01:00",
+  "fetched_at": "2026-12-15T08:21:29.547872+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 91,
-    "valley_cm": 7,
-    "fresh_cm": 6,
+    "mountain_cm": 87,
+    "valley_cm": 6,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,8 +28,8 @@
       {
         "name": "Titlisboden (SLF)",
         "elevation_m": 2149,
-        "depth_cm": 91,
-        "fresh_cm": 6,
+        "depth_cm": 87,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,7 +37,7 @@
       {
         "name": "Engelberg (SLF)",
         "elevation_m": 1023,
-        "depth_cm": 7,
+        "depth_cm": 6,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -124,11 +124,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "new_snow",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T08:00:00+01:00",
-    "valid_from": "2026-12-14T08:00:00+01:00",
-    "valid_until": "2026-12-14T17:00:00+01:00"
+    "published_at": "2026-12-15T08:00:00+01:00",
+    "valid_from": "2026-12-15T08:00:00+01:00",
+    "valid_until": "2026-12-15T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -13,8 +13,8 @@
     "lon": 10.0589
   },
   "website": "https://www.sonnenkopf.com",
-  "status": "closed",
-  "fetched_at": "2026-12-14T13:41:27.702109+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-15T08:21:29.545772+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,30 +26,30 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 8,
     "total": 10
   },
   "slopes": {
-    "open": 0,
+    "open": 10,
     "total": 22,
-    "open_km": 0.0,
+    "open_km": 14.5,
     "total_km": 31
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 4
     },
     "drag_lift": {
-      "open": 0,
+      "open": 4,
       "total": 4
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
@@ -61,15 +61,15 @@
       "total_km": null
     },
     "easy": {
-      "open": 0,
+      "open": 5,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": 8.5,
       "total_km": 13
     },
     "intermediate": {
-      "open": 0,
+      "open": 5,
       "total": 11,
-      "open_km": 0.0,
+      "open_km": 6.0,
       "total_km": 16
     },
     "difficult": {
@@ -79,7 +79,7 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-14T10:48:17+01:00",
+  "lifts_updated_at": "2026-12-15T06:07:48+01:00",
   "details": "json/at/sonnenkopf.details.json",
   "season": null,
   "avalanche": null,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gitschberg-jochtal",
   "country": "it",
-  "fetched_at": "2026-12-14T13:41:27.704080+01:00",
-  "updated_at": "2026-12-14T11:20:55.332074+01:00",
+  "fetched_at": "2026-12-15T08:21:29.548266+01:00",
+  "updated_at": "2026-12-15T07:20:28.928989+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -287,7 +287,7 @@
       "ref": null,
       "name": "Tasa",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1156,
       "map_length_m": 1180,
       "capacity_per_hour": 675,
@@ -629,7 +629,7 @@
       "name": "Tasa",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1400,
       "map_length_m": 1290,
       "map_bottom_m": 1305,

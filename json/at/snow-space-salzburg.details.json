@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "snow-space-salzburg",
   "country": "at",
-  "fetched_at": "2026-12-14T13:41:30.440058+01:00",
+  "fetched_at": "2026-12-15T08:21:32.160089+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -19,6 +19,21 @@
       "top_m": null,
       "map_bottom_m": 919,
       "map_top_m": 1370,
+      "stations": null
+    },
+    {
+      "id": "lift-1a-piggyjet-ul",
+      "ref": null,
+      "name": "1a Piggyjet ÜL",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 100,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 925,
+      "map_top_m": 935,
       "stations": null
     },
     {
@@ -157,21 +172,6 @@
       "stations": null
     },
     {
-      "id": "lift-1a-piggyjet-ul",
-      "ref": null,
-      "name": "1a Piggyjet ÜL",
-      "type": "drag_lift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 100,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 925,
-      "map_top_m": 935,
-      "stations": null
-    },
-    {
       "id": "lift-1b-hofleitenjet-ul",
       "ref": null,
       "name": "1b Hofleitenjet ÜL",
@@ -289,6 +289,21 @@
       "top_m": null,
       "map_bottom_m": 1177,
       "map_top_m": 1194,
+      "stations": null
+    },
+    {
+      "id": "lift-13c-edelweiss-schnurlift",
+      "ref": null,
+      "name": "13c Edelweiss Schnurlift",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -469,21 +484,6 @@
       "top_m": null,
       "map_bottom_m": 1602,
       "map_top_m": 1804,
-      "stations": null
-    },
-    {
-      "id": "lift-13c-edelweiss-schnurlift",
-      "ref": null,
-      "name": "13c Edelweiss Schnurlift",
-      "type": "drag_lift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
       "stations": null
     },
     {
@@ -984,6 +984,18 @@
       "map_top_m": 1187
     },
     {
+      "id": "slope-13c-ubungshang-edelweiss",
+      "ref": null,
+      "name": "13c Übungshang Edelweiss",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-15-kogelalmabfahrt",
       "ref": null,
       "name": "15 Kogelalmabfahrt",
@@ -1126,18 +1138,6 @@
       "map_length_m": 1220,
       "map_bottom_m": 1499,
       "map_top_m": 1711
-    },
-    {
-      "id": "slope-13c-ubungshang-edelweiss",
-      "ref": null,
-      "name": "13c Übungshang Edelweiss",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "slope-14-kammabfahrt",

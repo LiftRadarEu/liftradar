@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grandvalira",
   "country": "ad",
-  "fetched_at": "2026-12-14T13:41:27.717298+01:00",
-  "updated_at": "2026-12-14T11:09:00+01:00",
+  "fetched_at": "2026-12-15T08:21:29.567607+01:00",
+  "updated_at": "2026-12-15T08:21:00+01:00",
   "source": "https://www.grandvalira.com/",
   "lifts": [
     {
@@ -1565,7 +1565,7 @@
       "name": "Pi de Migdia",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 960,
       "map_bottom_m": 2036,
@@ -2477,7 +2477,7 @@
       "name": "Pala Nova",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 2110,
       "map_bottom_m": 2108,

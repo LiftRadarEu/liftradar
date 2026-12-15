@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "piancavallo",
   "country": "it",
-  "fetched_at": "2026-12-14T13:41:27.704813+01:00",
+  "fetched_at": "2026-12-15T08:21:29.549086+01:00",
   "updated_at": "2026-12-14T12:51:12+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
@@ -94,6 +94,21 @@
       "top_m": 1610,
       "map_bottom_m": 1291,
       "map_top_m": 1629,
+      "stations": null
+    },
+    {
+      "id": "L_10235408",
+      "ref": null,
+      "name": "113 – Skilift Collalto",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
