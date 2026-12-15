@@ -18,6 +18,7 @@
 // go on when they fail, as the site works without them; the others stop the build.
 
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -168,13 +169,22 @@ node("countries.mjs", out);
 // With --expose-gc, og.mjs frees resvg's pixels as it goes; it draws only the images not in the cache (--image-cache,
 // .cache/og when left out), which pages.yml keeps between deploys.
 const imageCache = resolve(values["image-cache"] ?? join(root, ".cache", "og"));
-optional("The resort images", () =>
+optional("The resort images", () => {
   execFileSync(
     process.execPath,
     ["--expose-gc", join(root, "scripts", "og.mjs"), out, "--images", images, "--cache", imageCache],
     { stdio: "inherit" },
-  ),
-);
+  );
+  // A hash of every image and its address, in build.txt beside them: pages.yml deploys them only when the deployed
+  // one differs (DEVELOPMENT.md "Social preview"). Written only once they're all drawn: without it (og.mjs failed),
+  // pages.yml leaves the deployed images as they are rather than replace them with a part of them.
+  const hash = createHash("sha256");
+  for (const file of readdirSync(images, { recursive: true, encoding: "utf8" }).sort()) {
+    const path = join(images, file);
+    if (statSync(path).isFile()) hash.update(`${file.split(sep).join("/")}\0`).update(readFileSync(path));
+  }
+  writeFileSync(join(images, "build.txt"), `${hash.digest("hex").slice(0, 32)}\n`);
+});
 node("resorts.mjs", out, "--images", images);
 node("areas.mjs", out);
 // After the translated pages, the country pages and the ski tiles: it lists them (DEVELOPMENT.md "Sitemap").

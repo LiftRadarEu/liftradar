@@ -99,16 +99,22 @@ jobs:
           key: og-${{ hashFiles('og-cache/*.png') }}
 
       # The resort images, on a Worker of their own (images/wrangler.jsonc, at img.liftradar.eu; DEVELOPMENT.md
-      # "Social preview"), as the site may hold only 20,000 files: before the site, whose pages name them. An image
-      # that doesn't change isn't uploaded again. A failure doesn't stop the site: only new or changed resorts' cards
-      # miss their image until the next deploy. A preview leaves them as they are: its pages show the deployed ones.
+      # "Social preview"), as the site may hold only 20,000 files: before the site, whose pages name them. Only when
+      # they changed, in about a third of the deploys: the build's build.txt (a hash of them all) differs from the
+      # deployed one. Without it the build didn't draw them all, and the deployed ones stay. A failure doesn't stop
+      # the site: only new or changed resorts' cards miss their image until the next deploy tries again. A preview
+      # leaves them as they are: its pages show the deployed ones.
       - name: Deploy the resort images to Cloudflare
         continue-on-error: true
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         if: ${{ !inputs.preview }}
-        run: site/node_modules/.bin/wrangler deploy --config site/images/wrangler.jsonc --assets _images
+        run: |
+          if [ ! -f _images/build.txt ]; then echo "The resort images weren't all drawn: the deployed ones stay."; exit 0; fi
+          deployed=$(curl -fsS --max-time 20 https://img.liftradar.eu/build.txt || true)
+          if [ "$deployed" = "$(cat _images/build.txt)" ]; then echo "The resort images haven't changed: not deployed."; exit 0; fi
+          site/node_modules/.bin/wrangler deploy --config site/images/wrangler.jsonc --assets _images
 
       # An assets-only Worker (wrangler.jsonc), uploaded from here: the site is combined
       # from two branches, so Cloudflare's own Git builds can't make it. wrangler is the one
