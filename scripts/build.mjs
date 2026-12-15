@@ -2,7 +2,7 @@
 // Builds the site as it's deployed: the pages and the data, combined into one folder (DEVELOPMENT.md "Running locally").
 // pages.yml runs it before uploading the folder to Cloudflare; locally, `npm run build` (then `npm run preview`):
 //
-//   node scripts/build.mjs [--data <dir>] [--sources <file>] [--out <dir>] [--image-cache <dir>]
+//   node scripts/build.mjs [--data <dir>] [--sources <file>] [--out <dir>] [--images <dir>] [--image-cache <dir>]
 //   node scripts/build.mjs --check      the links the build stops on, in web/ as it is (npm run check)
 //
 // --data: where json/, history/ and schema/ are (the data branch), with ski/ if the ski tiles are there too
@@ -10,6 +10,8 @@
 // --sources: liftradar-fetcher's data/sources_page.json, the sources page's descriptions (not in the data); its
 //         checkout next to this repo when left out (sources-page.mjs).
 // --out:  the folder to build into, emptied first; _site when left out, as wrangler.jsonc reads it.
+// --images: the folder to draw the resort images into, emptied first, for their own Worker (images/wrangler.jsonc, at
+//         img.liftradar.eu; DEVELOPMENT.md "Social preview"), not the site's 20,000 files; _images when left out.
 // --image-cache: the resort images of the last build, which og.mjs draws only when they change; .cache/og when left out.
 //
 // The steps that only make the site smaller or faster (the 3D engine, minifying, compacting the index) warn and
@@ -31,11 +33,13 @@ const { values } = parseArgs({
     sources: { type: "string" },
     out: { type: "string" },
     check: { type: "boolean" },
+    images: { type: "string" },
     "image-cache": { type: "string" },
   },
 });
 const data = resolve(values.data ?? web);
 const out = resolve(values.out ?? join(root, "_site"));
+const images = resolve(values.images ?? join(root, "_images"));
 const sourcesPage = resolve(values.sources ?? FETCHER_SOURCES_PAGE);
 
 // What the site takes from the data. The site itself is all of web/, but for what DEVELOPMENT.md "Running locally"
@@ -112,11 +116,23 @@ const holds = (dir, inner) => inner === dir || inner.startsWith(dir + sep);
 if (holds(out, root) || holds(out, data) || (holds(root, out) && out !== join(root, "_site"))) {
   throw new Error(`--out ${out} would empty the repo or the data: give a folder of its own`);
 }
+// The same for the images' folder (in the repo only _images), apart from the site's.
+if (
+  holds(images, root) ||
+  holds(images, data) ||
+  holds(images, out) ||
+  holds(out, images) ||
+  (holds(root, images) && images !== join(root, "_images"))
+) {
+  throw new Error(`--images ${images} would empty the repo, the data or the site: give a folder of its own`);
+}
 for (const part of DATA_PARTS) {
   if (!existsSync(join(data, part))) throw new Error(`No ${part}/ in ${data}: give the data branch with --data`);
 }
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
+rmSync(images, { recursive: true, force: true });
+mkdirSync(images, { recursive: true });
 for (const file of readdirSync(web)) {
   if (LOCAL.includes(file) || (file.startsWith(".") && file !== ".well-known")) continue;
   cpSync(join(web, file), join(out, file), { recursive: true });
@@ -147,16 +163,19 @@ node("home.mjs", out);
 node("countries.mjs", out);
 // Each resort's page in each language, at /resort/<country>/<id> (DEVELOPMENT.md "Resort pages"), and each ski
 // area's, at /area/<id>. The site links to them: without them it doesn't go out.
-// Each resort's preview image (og.mjs), before its pages, which name it as their og:image when it's there.
+// Each resort's preview image (og.mjs), before its pages, which name it as their og:image when it's there: in their own
+// folder (--images), which pages.yml deploys to their own Worker.
 // With --expose-gc, og.mjs frees resvg's pixels as it goes; it draws only the images not in the cache (--image-cache,
 // .cache/og when left out), which pages.yml keeps between deploys.
 const imageCache = resolve(values["image-cache"] ?? join(root, ".cache", "og"));
 optional("The resort images", () =>
-  execFileSync(process.execPath, ["--expose-gc", join(root, "scripts", "og.mjs"), out, "--cache", imageCache], {
-    stdio: "inherit",
-  }),
+  execFileSync(
+    process.execPath,
+    ["--expose-gc", join(root, "scripts", "og.mjs"), out, "--images", images, "--cache", imageCache],
+    { stdio: "inherit" },
+  ),
 );
-node("resorts.mjs", out);
+node("resorts.mjs", out, "--images", images);
 node("areas.mjs", out);
 // After the translated pages, the country pages and the ski tiles: it lists them (DEVELOPMENT.md "Sitemap").
 node("sitemap.mjs", out);

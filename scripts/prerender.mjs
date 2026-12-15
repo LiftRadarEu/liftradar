@@ -11,6 +11,9 @@ import { bundled } from "./bundle.mjs";
 import { CHANGES_DIR, changesFile } from "./changes.mjs";
 
 export const SITE = "https://liftradar.eu";
+// Where the resort images are served (imagePath()): a Worker of their own (images/wrangler.jsonc), as the site may hold
+// only 20,000 files (DEVELOPMENT.md "Social preview").
+export const IMAGES = "https://img.liftradar.eu";
 
 /** @typedef {(path: string, ...args: any[]) => Promise<any>} Draw */
 
@@ -115,8 +118,8 @@ export function checkFailed(kind, failed, total) {
   }
 }
 
-// A resort's preview image (og.mjs) on the site, for its pages' og:image in the language: /og/ for English and
-// /<language>/og/ for the others (/og/pl/ is Poland's).
+// A resort's preview image (og.mjs), for its pages' og:image in the language, at IMAGES and in the build's images
+// folder: /og/ for English and /<language>/og/ for the others (/og/pl/ is Poland's).
 /** @param {{ country: string, id: string }} r @param {string} language */
 export const imagePath = (r, language = "en") =>
   `${language === "en" ? "" : `/${language}`}/og/${r.country}/${r.id}.png`;

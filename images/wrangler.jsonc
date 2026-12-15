@@ -1,0 +1,15 @@
+// Cloudflare: a Worker serving only the resort images (the og:image of the resorts' pages, scripts/og.mjs), at
+// img.liftradar.eu (DEVELOPMENT.md "Social preview"), with its own 20,000 files, apart from the site's. No script:
+// every address is a file, and a missing image is a 404. pages.yml deploys it before the site, from the folder
+// scripts/build.mjs draws them into (--assets: the directory here is relative to this file). The domain is attached in
+// Cloudflare (Workers & Pages → liftradar-images → Settings → Domains & Routes → Custom domain), not here: deploys
+// leave it as it is.
+{
+  "name": "liftradar-images",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true, // liftradar-images.liftradar.workers.dev, to check a deploy
+  "assets": {
+    "directory": "../_images",
+    "not_found_handling": "none"
+  }
+}
