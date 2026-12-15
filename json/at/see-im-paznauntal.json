@@ -15,8 +15,8 @@
   },
   "website": "https://www.see.at",
   "ski_region": "silvretta-skipass",
-  "status": "closed",
-  "fetched_at": "2026-12-15T09:42:25.621239+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-15T13:43:05.100425+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,18 +28,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 8,
     "total": 10
   },
   "slopes": {
-    "open": 0,
+    "open": 20,
     "total": 26,
-    "open_km": 0.0,
+    "open_km": 34.8,
     "total_km": 43
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-03T17:57:00+01:00",
+  "lifts_updated_at": "2026-12-14T17:03:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-13",

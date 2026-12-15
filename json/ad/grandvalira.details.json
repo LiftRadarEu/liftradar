@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grandvalira",
   "country": "ad",
-  "fetched_at": "2026-12-15T09:40:47.492392+01:00",
-  "updated_at": "2026-12-15T08:45:00+01:00",
+  "fetched_at": "2026-12-15T13:41:27.086334+01:00",
+  "updated_at": "2026-12-15T11:54:00+01:00",
   "source": "https://www.grandvalira.com/",
   "lifts": [
     {
@@ -791,7 +791,7 @@
       "ref": null,
       "name": "TK Moretó",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 130,
       "capacity_per_hour": null,
@@ -1061,7 +1061,7 @@
       "ref": null,
       "name": "TSF2 Coll dels Isards",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 750,
       "capacity_per_hour": null,

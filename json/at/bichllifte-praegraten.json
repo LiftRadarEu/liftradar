@@ -13,8 +13,8 @@
     "lon": 12.3629
   },
   "website": "https://www.virgental.at/winter/skigebiete-skifahren/skigebiet-praegraten/",
-  "status": "closed",
-  "fetched_at": "2026-12-15T09:41:42.361969+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-15T13:42:19.577333+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,18 +26,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 2
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 2,
-    "open_km": 0.0,
+    "open_km": 1.5,
     "total_km": 2
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-03T17:57:00+01:00",
+  "lifts_updated_at": "2026-12-14T17:03:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-24",

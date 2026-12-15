@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "courmayeur",
   "country": "it",
-  "fetched_at": "2026-12-15T08:21:29.548326+01:00",
+  "fetched_at": "2026-12-15T13:41:27.068470+01:00",
   "updated_at": "2026-12-14T12:51:00+01:00",
   "source": "https://www.courmayeur-montblanc.com/",
   "lifts": [
-    {
-      "id": "lift-arp",
-      "ref": null,
-      "name": "Arp",
-      "type": "cable_car",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 470,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2617,
-      "map_top_m": 2746,
-      "stations": null
-    },
     {
       "id": "lift-courmayeur",
       "ref": null,
@@ -67,78 +52,18 @@
       "stations": null
     },
     {
-      "id": "lift-aretu",
+      "id": "lift-arp",
       "ref": null,
-      "name": "Aretu",
-      "type": "chairlift",
-      "status": "open",
+      "name": "Arp",
+      "type": "cable_car",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": 1430,
+      "map_length_m": 470,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1895,
-      "map_top_m": 2272,
-      "stations": null
-    },
-    {
-      "id": "lift-bertolini",
-      "ref": null,
-      "name": "Bertolini",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1500,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1768,
-      "map_top_m": 2275,
-      "stations": null
-    },
-    {
-      "id": "lift-dzeleuna",
-      "ref": null,
-      "name": "Dzeleuna",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 640,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1884,
-      "map_top_m": 2072,
-      "stations": null
-    },
-    {
-      "id": "lift-gabba",
-      "ref": null,
-      "name": "Gabba",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 920,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2028,
-      "map_top_m": 2307,
-      "stations": null
-    },
-    {
-      "id": "lift-peindeint",
-      "ref": null,
-      "name": "Peindeint",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1230,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1664,
-      "map_top_m": 2028,
+      "map_bottom_m": 2617,
+      "map_top_m": 2746,
       "stations": null
     },
     {
@@ -157,6 +82,21 @@
       "stations": null
     },
     {
+      "id": "lift-aretu",
+      "ref": null,
+      "name": "Aretu",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1430,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1895,
+      "map_top_m": 2272,
+      "stations": null
+    },
+    {
       "id": "lift-zerotta",
       "ref": null,
       "name": "Zerotta",
@@ -172,18 +112,63 @@
       "stations": null
     },
     {
-      "id": "lift-checrouit",
+      "id": "lift-peindeint",
       "ref": null,
-      "name": "Checrouit",
-      "type": "gondola",
+      "name": "Peindeint",
+      "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1850,
+      "map_length_m": 1230,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1705,
-      "map_top_m": 2254,
+      "map_bottom_m": 1664,
+      "map_top_m": 2028,
+      "stations": null
+    },
+    {
+      "id": "lift-dzeleuna",
+      "ref": null,
+      "name": "Dzeleuna",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 640,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1884,
+      "map_top_m": 2072,
+      "stations": null
+    },
+    {
+      "id": "lift-bertolini",
+      "ref": null,
+      "name": "Bertolini",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1500,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1768,
+      "map_top_m": 2275,
+      "stations": null
+    },
+    {
+      "id": "lift-gabba",
+      "ref": null,
+      "name": "Gabba",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 920,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2028,
+      "map_top_m": 2307,
       "stations": null
     },
     {
@@ -202,6 +187,21 @@
       "stations": null
     },
     {
+      "id": "lift-checrouit",
+      "ref": null,
+      "name": "Checrouit",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1850,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1705,
+      "map_top_m": 2254,
+      "stations": null
+    },
+    {
       "id": "lift-maison-vieille",
       "ref": null,
       "name": "Maison Vieille",
@@ -217,21 +217,6 @@
       "stations": null
     },
     {
-      "id": "lift-chiecco",
-      "ref": null,
-      "name": "Chiecco",
-      "type": "drag_lift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 290,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1680,
-      "map_top_m": 1753,
-      "stations": null
-    },
-    {
       "id": "lift-le-greye",
       "ref": null,
       "name": "Le Greye",
@@ -244,6 +229,21 @@
       "top_m": null,
       "map_bottom_m": 2008,
       "map_top_m": 2297,
+      "stations": null
+    },
+    {
+      "id": "lift-chiecco",
+      "ref": null,
+      "name": "Chiecco",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 290,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1680,
+      "map_top_m": 1753,
       "stations": null
     },
     {
@@ -597,18 +597,6 @@
       "map_top_m": 2305
     },
     {
-      "id": "slope-21-youla",
-      "ref": null,
-      "name": "21 - Youla",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1770,
-      "map_bottom_m": 2279,
-      "map_top_m": 2617
-    },
-    {
       "id": "slope-21-20-raccordo",
       "ref": null,
       "name": "21 –> 20 - Raccordo",
@@ -619,6 +607,18 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
+    },
+    {
+      "id": "slope-21-youla",
+      "ref": null,
+      "name": "21 - Youla",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1770,
+      "map_bottom_m": 2279,
+      "map_top_m": 2617
     },
     {
       "id": "slope-21a-youla",
@@ -643,6 +643,18 @@
       "map_length_m": 2880,
       "map_bottom_m": 1196,
       "map_top_m": 1686
+    },
+    {
+      "id": "slope-26-snow-park",
+      "ref": null,
+      "name": "26 - Snow Park",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-27-lassy",
@@ -703,18 +715,6 @@
       "map_length_m": 340,
       "map_bottom_m": 2615,
       "map_top_m": 2691
-    },
-    {
-      "id": "slope-26-snow-park",
-      "ref": null,
-      "name": "26 - Snow Park",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "slope-5-pista-dell-orso",

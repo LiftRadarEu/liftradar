@@ -15,7 +15,7 @@
   },
   "website": "https://www.titlis.ch",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.547872+01:00",
+  "fetched_at": "2026-12-15T13:41:27.067984+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 87,
@@ -46,11 +46,11 @@
     ]
   },
   "lifts": {
-    "open": 9,
+    "open": 11,
     "total": 20
   },
   "slopes": {
-    "open": 10,
+    "open": 14,
     "total": 26,
     "open_km": null,
     "total_km": 82
@@ -65,11 +65,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 4,
+      "open": 5,
       "total": 6
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 5
     },
     "funicular": {
@@ -89,15 +89,15 @@
       "total_km": 14
     },
     "intermediate": {
-      "open": 9,
+      "open": 12,
       "total": 14,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 5,
-      "open_km": 2.0,
+      "open_km": 3.5,
       "total_km": 10
     },
     "other": {

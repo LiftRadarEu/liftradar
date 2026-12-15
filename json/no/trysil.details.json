@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "trysil",
   "country": "no",
-  "fetched_at": "2026-12-15T09:40:47.489683+01:00",
+  "fetched_at": "2026-12-15T13:41:27.081847+01:00",
   "updated_at": "2026-12-15T07:53:34+01:00",
   "source": "https://fnugg.no/trysil/",
   "lifts": [
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "TR1 Rullebånd Eventyr",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 40,
       "capacity_per_hour": null,

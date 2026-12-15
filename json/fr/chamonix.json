@@ -18,7 +18,7 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-15T09:40:47.485100+01:00",
+  "fetched_at": "2026-12-15T13:41:27.073971+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 300,
@@ -103,11 +103,11 @@
     ]
   },
   "lifts": {
-    "open": 39,
+    "open": 38,
     "total": 63
   },
   "slopes": {
-    "open": 69,
+    "open": 68,
     "total": 116,
     "open_km": null,
     "total_km": 139
@@ -126,7 +126,7 @@
       "total": 21
     },
     "drag_lift": {
-      "open": 11,
+      "open": 10,
       "total": 25
     },
     "funicular": {
@@ -144,19 +144,19 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 43,
+      "open": 44,
       "total": 53,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 21,
+      "open": 18,
       "total": 46,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 5,
+      "open": 6,
       "total": 17,
       "open_km": null,
       "total_km": null

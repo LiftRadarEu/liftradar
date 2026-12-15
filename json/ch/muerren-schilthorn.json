@@ -16,7 +16,7 @@
   "website": "https://www.schilthorn.ch",
   "ski_region": "jungfrau-ski-region",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.547922+01:00",
+  "fetched_at": "2026-12-15T13:41:27.068051+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 106,
@@ -51,7 +51,7 @@
     "total": 13
   },
   "slopes": {
-    "open": 12,
+    "open": 11,
     "total": 27,
     "open_km": null,
     "total_km": 56
@@ -88,9 +88,9 @@
       "total_km": 21
     },
     "difficult": {
-      "open": 2,
+      "open": 1,
       "total": 9,
-      "open_km": 3.6,
+      "open_km": 1.9,
       "total_km": 11
     },
     "other": {
@@ -100,7 +100,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T07:25:12+01:00",
+  "lifts_updated_at": "2026-12-15T12:30:06+01:00",
   "details": "json/ch/muerren-schilthorn.details.json",
   "season": null,
   "avalanche": {

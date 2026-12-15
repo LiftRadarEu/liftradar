@@ -14,7 +14,7 @@
   },
   "website": "https://www.oetscher.at",
   "status": "open",
-  "fetched_at": "2026-12-15T09:40:47.480345+01:00",
+  "fetched_at": "2026-12-15T13:41:27.066094+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 8
   },
   "slopes": {
-    "open": 5,
+    "open": 6,
     "total": 10,
-    "open_km": 6.2,
+    "open_km": 6.5,
     "total_km": 16
   },
   "lifts_by_type": {
@@ -45,15 +45,15 @@
       "total": 3
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 5,
       "total": 5,
-      "open_km": 5.1,
+      "open_km": 5.4,
       "total_km": 6
     },
     "intermediate": {
@@ -69,7 +69,7 @@
       "total_km": 4
     }
   },
-  "lifts_updated_at": "2026-12-15T09:15:01+01:00",
+  "lifts_updated_at": "2026-12-15T13:11:50+01:00",
   "details": "json/at/oetscher.details.json",
   "season": null,
   "avalanche": null,

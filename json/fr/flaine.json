@@ -14,7 +14,7 @@
   "website": "https://www.flaine.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.554071+01:00",
+  "fetched_at": "2026-12-15T13:41:27.073989+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 205,
@@ -45,11 +45,11 @@
     ]
   },
   "lifts": {
-    "open": 12,
+    "open": 13,
     "total": 23
   },
   "slopes": {
-    "open": 27,
+    "open": 26,
     "total": 60,
     "open_km": null,
     "total_km": 92
@@ -64,7 +64,7 @@
       "total": 9
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 8
     },
     "gondola": {
@@ -74,7 +74,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 23,
+      "open": 22,
       "total": 33,
       "open_km": null,
       "total_km": null

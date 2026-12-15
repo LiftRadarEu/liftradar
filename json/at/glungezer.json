@@ -14,13 +14,13 @@
   },
   "website": "https://www.hall-wattens.at",
   "status": "open",
-  "fetched_at": "2026-12-15T09:42:04.118088+01:00",
+  "fetched_at": "2026-12-15T13:43:19.694901+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-03-31",
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -73,7 +73,7 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-15T09:14:41+01:00",
+  "lifts_updated_at": "2026-12-15T13:06:18+01:00",
   "details": "json/at/glungezer.details.json",
   "season": null,
   "avalanche": {
@@ -106,10 +106,6 @@
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.snowcard.tirol.at/",
-        "attribution_required": null
-      },
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true

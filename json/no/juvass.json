@@ -16,7 +16,7 @@
   },
   "website": "https://gpss.no",
   "status": "closed",
-  "fetched_at": "2026-12-15T09:40:47.490716+01:00",
+  "fetched_at": "2026-12-15T13:41:27.083474+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -53,13 +53,37 @@
   },
   "lifts_updated_at": "2026-10-10T09:54:41+02:00",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3028",
+    "region": "Jotunheimen",
+    "danger_level": 3,
+    "danger": "considerable",
+    "ratings": [
+      {
+        "level": "considerable",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "new_snow",
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-14T15:31:09+01:00",
+    "valid_from": "2026-12-15T00:00:00+01:00",
+    "valid_until": "2026-12-15T23:59:59+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/galdhopiggen/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

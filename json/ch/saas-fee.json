@@ -14,7 +14,7 @@
   "website": "https://www.saas-fee.ch",
   "ski_region": "saastal",
   "status": "open",
-  "fetched_at": "2026-12-15T09:40:47.481240+01:00",
+  "fetched_at": "2026-12-15T13:41:27.067558+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 31,
@@ -49,9 +49,9 @@
     "total": 23
   },
   "slopes": {
-    "open": 18,
+    "open": 19,
     "total": 34,
-    "open_km": 67.3,
+    "open_km": 68.3,
     "total_km": 100
   },
   "lifts_by_type": {
@@ -80,9 +80,9 @@
       "total_km": 10
     },
     "easy": {
-      "open": 4,
+      "open": 5,
       "total": 10,
-      "open_km": 20.0,
+      "open_km": 21.0,
       "total_km": 32
     },
     "intermediate": {
@@ -98,7 +98,7 @@
       "total_km": 5
     }
   },
-  "lifts_updated_at": "2026-12-15T09:15:56+01:00",
+  "lifts_updated_at": "2026-12-15T13:07:58+01:00",
   "details": "json/ch/saas-fee.details.json",
   "season": null,
   "avalanche": {

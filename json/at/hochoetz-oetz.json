@@ -16,13 +16,13 @@
   "website": "https://www.oetztal.com",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-15T09:42:07.370575+01:00",
+  "fetched_at": "2026-12-15T13:42:46.616299+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 40,
-    "valley_cm": 20,
+    "mountain_cm": 50,
+    "valley_cm": 5,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-26",
+    "last_snowfall": "2026-12-13",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -81,7 +81,7 @@
       "total_km": 4
     }
   },
-  "lifts_updated_at": "2026-12-15T09:16:34+01:00",
+  "lifts_updated_at": "2026-12-15T13:07:11+01:00",
   "details": "json/at/hochoetz-oetz.details.json",
   "season": null,
   "avalanche": {

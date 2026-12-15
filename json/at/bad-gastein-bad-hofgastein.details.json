@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bad-gastein-bad-hofgastein",
   "country": "at",
-  "fetched_at": "2026-12-15T09:40:50.347638+01:00",
-  "updated_at": "2026-12-15T09:25:40+01:00",
+  "fetched_at": "2026-12-15T13:41:30.037325+01:00",
+  "updated_at": "2026-12-15T13:08:55+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "7 Weitmoser",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 933,
       "map_length_m": 960,
       "capacity_per_hour": 2656,
@@ -617,7 +617,7 @@
       "name": "H5a Weitmoser",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 700,
       "map_length_m": null,
       "map_bottom_m": null,

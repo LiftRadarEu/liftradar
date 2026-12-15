@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "sulden",
   "country": "it",
-  "fetched_at": "2026-12-15T08:21:29.548687+01:00",
-  "updated_at": "2026-12-15T06:08:33+01:00",
+  "fetched_at": "2026-12-15T13:41:27.068873+01:00",
+  "updated_at": "2026-12-15T13:06:12+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -407,7 +407,7 @@
       "name": "Hochleiten",
       "difficulty": "ski_route",
       "colour": null,
-      "status": "closed",
+      "status": "unknown",
       "length_m": 3000,
       "map_length_m": 1240,
       "map_bottom_m": 2323,

@@ -15,11 +15,11 @@
   },
   "website": "https://www.gg-resort.at",
   "status": "open",
-  "fetched_at": "2026-12-15T09:42:05.249171+01:00",
+  "fetched_at": "2026-12-15T13:42:43.661393+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 80,
+    "valley_cm": 40,
     "fresh_cm": null,
     "last_snowfall": "2026-12-11",
     "condition": null,
@@ -80,7 +80,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T09:15:50+01:00",
+  "lifts_updated_at": "2026-12-15T13:06:05+01:00",
   "details": "json/at/grossglockner-resort-kals-matrei.details.json",
   "season": null,
   "avalanche": {

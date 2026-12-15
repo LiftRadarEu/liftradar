@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grossglockner-resort-kals-matrei",
   "country": "at",
-  "fetched_at": "2026-12-15T09:42:05.249171+01:00",
-  "updated_at": "2026-12-15T09:15:50+01:00",
+  "fetched_at": "2026-12-15T13:42:43.661393+01:00",
+  "updated_at": "2026-12-15T13:06:05+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "Goldried II",
       "type": "chairlift",
-      "status": "preparation",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1450,
       "capacity_per_hour": null,

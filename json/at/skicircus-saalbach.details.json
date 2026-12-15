@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "skicircus-saalbach",
   "country": "at",
-  "fetched_at": "2026-12-15T09:40:50.348254+01:00",
-  "updated_at": "2026-12-15T09:30:29+01:00",
+  "fetched_at": "2026-12-15T13:41:30.038035+01:00",
+  "updated_at": "2026-12-15T13:39:48+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -176,7 +176,7 @@
       "ref": "45",
       "name": "C2 Spieleck 6er",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1715,
       "map_length_m": 1710,
       "capacity_per_hour": 2389,
@@ -1637,7 +1637,7 @@
       "name": "153",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1190,
       "map_length_m": 1290,
       "map_bottom_m": 1390,

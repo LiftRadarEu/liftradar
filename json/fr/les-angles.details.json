@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "les-angles",
   "country": "fr",
-  "fetched_at": "2026-12-15T08:21:29.554688+01:00",
+  "fetched_at": "2026-12-15T13:41:27.074615+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -750,11 +750,23 @@
       "map_top_m": 2130
     },
     {
+      "id": "73637",
+      "ref": null,
+      "name": "CECILE HERNANDEZ",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": 110,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "3238",
       "ref": null,
       "name": "OURS",
-      "difficulty": "easy",
-      "colour": "blue",
+      "difficulty": "intermediate",
+      "colour": "red",
       "status": "closed",
       "length_m": 110,
       "map_length_m": null,

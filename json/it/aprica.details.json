@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "aprica",
   "country": "it",
-  "fetched_at": "2026-12-15T09:40:47.482286+01:00",
+  "fetched_at": "2026-12-15T13:41:27.069407+01:00",
   "updated_at": null,
   "source": "https://www.apricaonline.com/",
   "lifts": [
@@ -402,6 +402,18 @@
       "map_top_m": null
     },
     {
+      "id": "slope-direttissima-inferiore",
+      "ref": null,
+      "name": "Direttissima inferiore",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "open",
+      "length_m": 1400,
+      "map_length_m": 1300,
+      "map_bottom_m": 1246,
+      "map_top_m": 1662
+    },
+    {
       "id": "slope-campetti",
       "ref": null,
       "name": "Campetti",
@@ -532,18 +544,6 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
-    },
-    {
-      "id": "slope-direttissima-inferiore",
-      "ref": null,
-      "name": "Direttissima inferiore",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "closed",
-      "length_m": 1400,
-      "map_length_m": 1300,
-      "map_bottom_m": 1246,
-      "map_top_m": 1662
     },
     {
       "id": "slope-valscesa-est",

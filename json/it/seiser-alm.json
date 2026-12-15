@@ -16,7 +16,7 @@
   "website": "https://www.seiseralm.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.548116+01:00",
+  "fetched_at": "2026-12-15T13:41:27.068249+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -51,9 +51,9 @@
     "total": 22
   },
   "slopes": {
-    "open": 51,
+    "open": 54,
     "total": 65,
-    "open_km": 47.1,
+    "open_km": 52.5,
     "total_km": 60
   },
   "lifts_by_type": {
@@ -72,15 +72,15 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 23,
+      "open": 24,
       "total": 28,
-      "open_km": 18.6,
+      "open_km": 18.8,
       "total_km": 22
     },
     "intermediate": {
-      "open": 25,
+      "open": 27,
       "total": 33,
-      "open_km": 25.8,
+      "open_km": 31.0,
       "total_km": 35
     },
     "difficult": {
@@ -90,7 +90,7 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-13T11:20:58.532308+01:00",
+  "lifts_updated_at": "2026-12-15T11:20:19.925237+01:00",
   "details": "json/it/seiser-alm.details.json",
   "season": {
     "opens": {

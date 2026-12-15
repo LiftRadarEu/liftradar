@@ -15,7 +15,7 @@
   },
   "website": "https://www.sogndalskisenter.no/",
   "status": "closed",
-  "fetched_at": "2026-12-15T09:40:47.490008+01:00",
+  "fetched_at": "2026-12-15T13:41:27.082367+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -73,13 +73,37 @@
       "checked": null
     }
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3029",
+    "region": "Indre Sogn",
+    "danger_level": 3,
+    "danger": "considerable",
+    "ratings": [
+      {
+        "level": "considerable",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "new_snow",
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-14T15:31:09+01:00",
+    "valid_from": "2026-12-15T00:00:00+01:00",
+    "valid_until": "2026-12-15T23:59:59+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/sogndal/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

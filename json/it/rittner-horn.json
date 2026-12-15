@@ -18,7 +18,7 @@
   "website": "https://www.rittnerhorn.com/",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-15T08:21:29.548811+01:00",
+  "fetched_at": "2026-12-15T13:41:27.069024+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -29,20 +29,20 @@
     "condition_type": null,
     "stations": [
       {
-        "name": "Station in the mountain Rittner Horn",
-        "elevation_m": null,
-        "depth_cm": 20,
-        "fresh_cm": 20,
-        "temperature_c": -4.4,
-        "condition": null,
-        "condition_type": null
-      },
-      {
         "name": "Station in vally Pemmern",
         "elevation_m": null,
         "depth_cm": 20,
         "fresh_cm": 10,
-        "temperature_c": -3.3,
+        "temperature_c": 4.0,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Station in the mountain Rittner Horn",
+        "elevation_m": null,
+        "depth_cm": 20,
+        "fresh_cm": 20,
+        "temperature_c": 2.8,
         "condition": null,
         "condition_type": null
       }

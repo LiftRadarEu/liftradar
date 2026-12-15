@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "oetscher",
   "country": "at",
-  "fetched_at": "2026-12-15T09:40:47.480345+01:00",
-  "updated_at": "2026-12-15T09:15:01+01:00",
+  "fetched_at": "2026-12-15T13:41:27.066094+01:00",
+  "updated_at": "2026-12-15T13:11:50+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": "F",
       "name": "Kälberhalt",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 65,
       "map_length_m": 310,
       "capacity_per_hour": 1015,
@@ -242,7 +242,7 @@
       "name": "Kälberhaltpiste",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 280,
       "map_length_m": 580,
       "map_bottom_m": 815,

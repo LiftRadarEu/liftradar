@@ -14,8 +14,8 @@
   },
   "website": "https://www.patscherkofelbahn.at",
   "status": "closed",
-  "fetched_at": "2026-12-15T09:42:23.481683+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-15T13:43:19.700719+01:00",
+  "status_from": "2026-12-15T09:42:23.481683+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -76,10 +76,6 @@
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.snowcard.tirol.at/",
-        "attribution_required": null
-      },
       {
         "url": "https://avalanche.report/",
         "attribution_required": null

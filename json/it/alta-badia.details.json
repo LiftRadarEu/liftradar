@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alta-badia",
   "country": "it",
-  "fetched_at": "2026-12-15T09:40:47.481633+01:00",
-  "updated_at": "2026-12-15T09:00:08.056949+01:00",
+  "fetched_at": "2026-12-15T13:41:27.068207+01:00",
+  "updated_at": "2026-12-15T13:20:25.536020+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1739,7 +1739,7 @@
       "name": "Gardenaccia nera",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 800,
       "map_length_m": 230,
       "map_bottom_m": 1693,

@@ -16,15 +16,15 @@
   },
   "website": "https://www.prazdelys-sommand.com",
   "status": "closed",
-  "fetched_at": "2026-12-15T09:40:47.485205+01:00",
+  "fetched_at": "2026-12-15T13:41:27.074153+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 40,
+    "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": "2026-12-11",
-    "condition": null,
-    "condition_type": null,
+    "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "Haut Fleury",
@@ -91,7 +91,6 @@
     }
   },
   "lifts_updated_at": null,
-  "details": "json/fr/praz-de-lys-sommand.details.json",
   "season": {
     "opens": {
       "date": "2026-12-19",

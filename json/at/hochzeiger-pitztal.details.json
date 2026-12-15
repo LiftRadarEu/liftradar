@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochzeiger-pitztal",
   "country": "at",
-  "fetched_at": "2026-12-15T09:42:08.003975+01:00",
-  "updated_at": "2026-12-15T09:16:02+01:00",
+  "fetched_at": "2026-12-15T13:42:47.832787+01:00",
+  "updated_at": "2026-12-15T13:07:58+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -281,7 +281,7 @@
       "name": "10 Panorama-Abfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 4000,
       "map_length_m": 4340,
       "map_bottom_m": 1811,
