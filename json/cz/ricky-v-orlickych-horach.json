@@ -15,15 +15,15 @@
   },
   "website": "https://www.skiricky.cz",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.600858+01:00",
+  "fetched_at": "2026-12-16T09:41:03.545997+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 140,
     "valley_cm": 55,
-    "fresh_cm": 5,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "prachový",
-    "condition_type": "powder",
+    "condition": "vlhký",
+    "condition_type": "wet",
     "stations": []
   },
   "lifts": {
@@ -31,9 +31,9 @@
     "total": 4
   },
   "slopes": {
-    "open": 4,
+    "open": 5,
     "total": 5,
-    "open_km": 3.0,
+    "open_km": 4.2,
     "total_km": 5
   },
   "lifts_by_type": {
@@ -58,9 +58,9 @@
       "total_km": 2
     },
     "intermediate": {
-      "open": 1,
+      "open": 2,
       "total": 2,
-      "open_km": 0.3,
+      "open_km": 1.5,
       "total_km": 2
     },
     "difficult": {

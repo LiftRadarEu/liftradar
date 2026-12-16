@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gargellen",
   "country": "at",
-  "fetched_at": "2026-12-16T08:21:32.593368+01:00",
-  "updated_at": "2026-12-16T08:11:40+01:00",
+  "fetched_at": "2026-12-16T09:41:03.537341+01:00",
+  "updated_at": "2026-12-16T08:39:33+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "D Kristallbahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 810,
       "map_length_m": 830,
       "capacity_per_hour": 2350,

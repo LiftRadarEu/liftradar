@@ -14,7 +14,7 @@
   },
   "website": "https://www.narvikfjellet.no/",
   "status": "closed",
-  "fetched_at": "2026-12-15T13:41:27.082164+01:00",
+  "fetched_at": "2026-12-16T09:41:03.560906+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -82,11 +82,11 @@
   "avalanche": {
     "region_id": "NO-3015",
     "region": "Ofoten",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -95,9 +95,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-14T15:31:08+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-15T23:59:59+01:00"
+    "published_at": "2026-12-15T15:37:24+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-16T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

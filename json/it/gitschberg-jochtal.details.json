@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gitschberg-jochtal",
   "country": "it",
-  "fetched_at": "2026-12-16T08:21:32.596812+01:00",
-  "updated_at": "2026-12-15T07:20:28.928989+01:00",
+  "fetched_at": "2026-12-16T09:41:03.541010+01:00",
+  "updated_at": "2026-12-16T09:00:11.224417+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -218,7 +218,7 @@
       "ref": null,
       "name": "Pobist",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 461,
       "map_length_m": 470,
       "capacity_per_hour": 900,

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "paganella",
   "country": "it",
-  "fetched_at": "2026-12-16T08:21:32.597160+01:00",
+  "fetched_at": "2026-12-16T09:41:03.541456+01:00",
   "updated_at": null,
   "source": "https://www.paganella.net/",
   "lifts": [
@@ -314,7 +314,7 @@
       "name": "La Rocca",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": 1900,
       "map_length_m": 2040,
       "map_bottom_m": 1038,

@@ -15,7 +15,7 @@
   },
   "website": "https://www.evolene-region.ch",
   "status": "closed",
-  "fetched_at": "2026-12-15T09:40:47.480900+01:00",
+  "fetched_at": "2026-12-16T09:41:03.538877+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,7 +28,7 @@
       {
         "name": "Bréona (SLF)",
         "elevation_m": 2602,
-        "depth_cm": 42,
+        "depth_cm": 40,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -93,23 +93,22 @@
   "avalanche": {
     "region_id": "CH-4122",
     "region": "Val d'Hérens",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "wind_slab"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-15T08:00:00+01:00",
-    "valid_from": "2026-12-15T08:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-16T08:00:00+01:00",
+    "valid_from": "2026-12-16T08:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

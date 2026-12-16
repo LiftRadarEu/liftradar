@@ -16,7 +16,7 @@
   },
   "website": "https://salenfjallen.se/",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.614438+01:00",
+  "fetched_at": "2026-12-16T09:41:03.563092+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -28,11 +28,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 23,
-    "total": 58
+    "open": 25,
+    "total": 57
   },
   "slopes": {
-    "open": 20,
+    "open": 21,
     "total": 48,
     "open_km": null,
     "total_km": null
@@ -43,21 +43,17 @@
       "total": 7
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 4
     },
     "drag_lift": {
       "open": 19,
       "total": 46
-    },
-    "other": {
-      "open": 0,
-      "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 18,
       "total": 33,
       "open_km": null,
       "total_km": null

@@ -14,7 +14,7 @@
   },
   "website": "https://www.heidadorf.ch",
   "status": "closed",
-  "fetched_at": "2026-12-15T13:41:27.067876+01:00",
+  "fetched_at": "2026-12-16T09:41:03.540315+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,7 +28,7 @@
         "name": "Rothorn",
         "elevation_m": 2300,
         "depth_cm": 25,
-        "fresh_cm": 5,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -75,7 +75,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-15T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-16T09:31:00+01:00",
   "details": "json/ch/visperterminen.details.json",
   "lift_history": "history/ch/visperterminen.lifts.json",
   "season": {
@@ -93,23 +93,22 @@
   "avalanche": {
     "region_id": "CH-4221",
     "region": "Lower Visp valleys",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "wind_slab"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-15T08:00:00+01:00",
-    "valid_from": "2026-12-15T08:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-16T08:00:00+01:00",
+    "valid_from": "2026-12-16T08:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

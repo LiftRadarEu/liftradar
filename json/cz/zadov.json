@@ -15,15 +15,15 @@
   },
   "website": "https://www.lazadov.cz",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.601117+01:00",
+  "fetched_at": "2026-12-16T09:41:03.546359+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 100,
-    "valley_cm": 80,
-    "fresh_cm": 19,
+    "mountain_cm": 90,
+    "valley_cm": 60,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "vlhký",
-    "condition_type": "wet",
+    "condition": "zmrzlý",
+    "condition_type": "hard",
     "stations": []
   },
   "lifts": {
@@ -31,9 +31,9 @@
     "total": 7
   },
   "slopes": {
-    "open": 3,
+    "open": 4,
     "total": 8,
-    "open_km": 1.1,
+    "open_km": 1.9,
     "total_km": 5
   },
   "lifts_by_type": {
@@ -58,9 +58,9 @@
       "total_km": 3
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": 0.8,
       "total_km": 3
     }
   },

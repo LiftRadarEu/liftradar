@@ -16,11 +16,11 @@
   },
   "website": "https://www.aletscharena.ch",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.068064+01:00",
+  "fetched_at": "2026-12-16T09:41:03.540566+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 76,
-    "valley_cm": 68,
+    "mountain_cm": 73,
+    "valley_cm": 65,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "Flesch (SLF)",
         "elevation_m": 2500,
-        "depth_cm": 76,
+        "depth_cm": 73,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -38,7 +38,7 @@
       {
         "name": "Kühboden (SLF)",
         "elevation_m": 2210,
-        "depth_cm": 68,
+        "depth_cm": 65,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -51,7 +51,7 @@
     "total": 35
   },
   "slopes": {
-    "open": 54,
+    "open": 55,
     "total": 118,
     "open_km": null,
     "total_km": 104
@@ -84,13 +84,13 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 34,
+      "open": 37,
       "total": 55,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 18,
+      "open": 17,
       "total": 48,
       "open_km": null,
       "total_km": null
@@ -102,7 +102,7 @@
       "total_km": null
     },
     "ski_route": {
-      "open": 1,
+      "open": 0,
       "total": 10,
       "open_km": null,
       "total_km": null
@@ -114,30 +114,30 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-16T09:40:00+01:00",
   "details": "json/ch/aletsch-arena.details.json",
   "lift_history": "history/ch/aletsch-arena.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-4214",
     "region": "Riederalp",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow",
+      "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-15T08:00:00+01:00",
-    "valid_from": "2026-12-15T08:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-16T08:00:00+01:00",
+    "valid_from": "2026-12-16T08:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

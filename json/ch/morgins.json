@@ -14,7 +14,7 @@
   "website": "https://www.regiondentsdumidi.ch",
   "linked_area": "portes-du-soleil",
   "status": "closed",
-  "fetched_at": "2026-12-15T09:40:47.481192+01:00",
+  "fetched_at": "2026-12-16T09:41:03.539672+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
       {
         "name": "Les Collines (SLF)",
         "elevation_m": 2022,
-        "depth_cm": 81,
+        "depth_cm": 77,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -99,23 +99,23 @@
   "avalanche": {
     "region_id": "CH-1312",
     "region": "Monthey - Val d'Illiez",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow",
+      "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-15T08:00:00+01:00",
-    "valid_from": "2026-12-15T08:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-16T08:00:00+01:00",
+    "valid_from": "2026-12-16T08:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

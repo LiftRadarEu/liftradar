@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "piancavallo",
   "country": "it",
-  "fetched_at": "2026-12-16T08:21:32.597823+01:00",
-  "updated_at": "2026-12-14T12:51:12+01:00",
+  "fetched_at": "2026-12-16T09:41:03.542232+01:00",
+  "updated_at": "2026-12-16T08:55:42+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -56,7 +56,7 @@
       "ref": null,
       "name": "105 Seggiovia Busa Grande",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 530,
       "map_length_m": 580,
       "capacity_per_hour": 1750,
@@ -404,7 +404,7 @@
       "name": "6 Busa Grande",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 800,
       "map_length_m": 1460,
       "map_bottom_m": 1267,

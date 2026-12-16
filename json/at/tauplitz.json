@@ -16,7 +16,7 @@
   },
   "website": "https://www.dietauplitz.com",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.593534+01:00",
+  "fetched_at": "2026-12-16T09:41:03.537552+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,10 +29,10 @@
   },
   "lifts": {
     "open": 12,
-    "total": 16
+    "total": 17
   },
   "slopes": {
-    "open": 28,
+    "open": 27,
     "total": 37,
     "open_km": null,
     "total_km": 43
@@ -48,7 +48,7 @@
     },
     "drag_lift": {
       "open": 7,
-      "total": 10
+      "total": 11
     },
     "gondola": {
       "open": 1,
@@ -57,7 +57,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 13,
+      "open": 12,
       "total": 19,
       "open_km": null,
       "total_km": null
@@ -75,7 +75,7 @@
       "total_km": 4
     }
   },
-  "lifts_updated_at": "2026-12-15T15:15:44+01:00",
+  "lifts_updated_at": "2026-12-16T09:34:59+01:00",
   "details": "json/at/tauplitz.details.json",
   "lift_history": "history/at/tauplitz.lifts.json",
   "season": null,

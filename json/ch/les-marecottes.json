@@ -14,10 +14,10 @@
   },
   "website": "https://www.verticalp-lesmarecottes.ch",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.595457+01:00",
+  "fetched_at": "2026-12-16T09:41:03.539458+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 145,
+    "mountain_cm": 130,
     "valley_cm": 75,
     "fresh_cm": null,
     "last_snowfall": "2026-12-13",
@@ -36,7 +36,7 @@
       {
         "name": "Golettaz 2220m",
         "elevation_m": 2220,
-        "depth_cm": 145,
+        "depth_cm": 130,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -49,7 +49,7 @@
     "total": 4
   },
   "slopes": {
-    "open": 5,
+    "open": 7,
     "total": 10,
     "open_km": null,
     "total_km": 15
@@ -74,13 +74,13 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 3,
       "total": 4,
-      "open_km": 1.5,
+      "open_km": 7.5,
       "total_km": 14
     },
     "intermediate": {
-      "open": 3,
+      "open": 4,
       "total": 5,
       "open_km": null,
       "total_km": null
@@ -92,7 +92,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-16T08:16:00+01:00",
+  "lifts_updated_at": "2026-12-16T09:31:00+01:00",
   "details": "json/ch/les-marecottes.details.json",
   "lift_history": "history/ch/les-marecottes.lifts.json",
   "season": {

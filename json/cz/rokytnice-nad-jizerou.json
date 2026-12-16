@@ -16,12 +16,12 @@
   },
   "website": "https://www.skiareal-rokytnice.cz",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.600560+01:00",
+  "fetched_at": "2026-12-16T09:41:03.545637+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 170,
     "valley_cm": 60,
-    "fresh_cm": 140,
+    "fresh_cm": null,
     "last_snowfall": null,
     "condition": "prachový",
     "condition_type": "powder",
@@ -32,9 +32,9 @@
     "total": 9
   },
   "slopes": {
-    "open": 9,
+    "open": 8,
     "total": 11,
-    "open_km": 9.9,
+    "open_km": 9.0,
     "total_km": 12
   },
   "lifts_by_type": {
@@ -65,9 +65,9 @@
       "total_km": 5
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 1,
-      "open_km": 0.9,
+      "open_km": 0.0,
       "total_km": 1
     }
   },

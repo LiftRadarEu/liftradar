@@ -15,7 +15,7 @@
   },
   "website": "https://pirineu365.cat/portaine/inici/",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.616197+01:00",
+  "fetched_at": "2026-12-16T09:41:03.565263+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -37,17 +37,17 @@
     "total_km": 27
   },
   "lifts_by_type": {
-    "carpet": {
+    "chairlift": {
       "open": 1,
       "total": 1
     },
-    "chairlift": {
-      "open": 2,
-      "total": 2
+    "drag_lift": {
+      "open": 0,
+      "total": 1
     },
     "other": {
-      "open": 3,
-      "total": 4
+      "open": 5,
+      "total": 5
     }
   },
   "slopes_by_difficulty": {
@@ -74,12 +74,33 @@
   "details": "json/es/port-aine.details.json",
   "lift_history": "history/es/port-aine.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "ES-CT-PA",
+    "region": "Pallaresa",
+    "danger_level": null,
+    "danger": null,
+    "ratings": [
+      {
+        "level": "no_snow",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [],
+    "published_at": "2026-12-15T00:00:00+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-16T23:59:59.999999+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://pirineu365.cat/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.icgc.cat/",
         "attribution_required": null
       }
     ],

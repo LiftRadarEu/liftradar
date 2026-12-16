@@ -13,20 +13,20 @@
   },
   "website": "https://www.cauterets.com",
   "status": "closed",
-  "fetched_at": "2026-12-15T13:41:27.075004+01:00",
+  "fetched_at": "2026-12-16T09:41:03.550466+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 25,
+    "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
-    "condition": "hard",
-    "condition_type": "hard",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Cauterets Lys",
         "elevation_m": 2400,
-        "depth_cm": 25,
+        "depth_cm": 10,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "hard",
@@ -82,7 +82,9 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-11T11:03:15.899000+01:00",
+  "lifts_updated_at": "2026-12-16T09:38:25.285000+01:00",
+  "details": "json/fr/cauterets.details.json",
+  "lift_history": "history/fr/cauterets.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-66",
@@ -104,9 +106,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T16:00:00+01:00",
-    "valid_from": "2026-12-14T16:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T16:00:00+01:00",
+    "valid_from": "2026-12-15T16:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

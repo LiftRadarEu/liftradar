@@ -14,7 +14,7 @@
   },
   "website": "https://www.airolo.ch",
   "status": "closed",
-  "fetched_at": "2026-12-15T09:40:47.480681+01:00",
+  "fetched_at": "2026-12-16T09:41:03.538308+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
       {
         "name": "Vallascia (SLF)",
         "elevation_m": 2268,
-        "depth_cm": 26,
+        "depth_cm": 22,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -37,7 +37,7 @@
         "name": "Pesciüm (SLF)",
         "elevation_m": 1770,
         "depth_cm": 28,
-        "fresh_cm": 0,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -111,9 +111,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-15T08:00:00+01:00",
-    "valid_from": "2026-12-15T08:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-16T08:00:00+01:00",
+    "valid_from": "2026-12-16T08:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

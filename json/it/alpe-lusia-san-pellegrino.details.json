@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alpe-lusia-san-pellegrino",
   "country": "it",
-  "fetched_at": "2026-12-16T08:21:32.596829+01:00",
-  "updated_at": "2026-12-16T07:20:12.635285+01:00",
+  "fetched_at": "2026-12-16T09:41:03.541031+01:00",
+  "updated_at": "2026-12-16T09:20:25.915296+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -716,7 +716,7 @@
       "name": "Costabella",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1380,
       "map_length_m": 1460,
       "map_bottom_m": 1931,
@@ -992,7 +992,7 @@
       "name": "Panoramica",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1769,
       "map_length_m": 1500,
       "map_bottom_m": 1857,

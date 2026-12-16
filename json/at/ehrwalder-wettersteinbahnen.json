@@ -15,7 +15,7 @@
   },
   "website": "https://www.wetterstein-bahnen.at",
   "status": "closed",
-  "fetched_at": "2026-12-15T13:42:33.369528+01:00",
+  "fetched_at": "2026-12-16T09:42:28.403157+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -76,7 +76,7 @@
       "total_km": 4
     }
   },
-  "lifts_updated_at": "2026-12-15T13:06:36+01:00",
+  "lifts_updated_at": "2026-12-15T15:29:55+01:00",
   "details": "json/at/ehrwalder-wettersteinbahnen.details.json",
   "lift_history": "history/at/ehrwalder-wettersteinbahnen.lifts.json",
   "season": {
@@ -114,9 +114,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

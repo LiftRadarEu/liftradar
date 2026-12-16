@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "beitostolen",
   "country": "no",
-  "fetched_at": "2026-12-16T08:21:32.612551+01:00",
-  "updated_at": "2026-12-15T12:23:25+01:00",
+  "fetched_at": "2026-12-16T09:41:03.560852+01:00",
+  "updated_at": "2026-12-16T09:26:15+01:00",
   "source": "https://fnugg.no/beitostolen/",
   "lifts": [
     {
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "Beitoheisen i Raudalen",
       "type": "other",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1330,
       "capacity_per_hour": null,
@@ -311,7 +311,7 @@
       "name": "Turisten i Raudalen",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

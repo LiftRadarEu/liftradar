@@ -15,7 +15,7 @@
   },
   "website": "https://www.skigebiet-balderschwang.de",
   "status": "closed",
-  "fetched_at": "2026-12-15T09:40:47.488880+01:00",
+  "fetched_at": "2026-12-16T09:41:03.558482+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -70,43 +70,12 @@
   "details": "json/de/balderschwang.details.json",
   "lift_history": "history/de/balderschwang.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "DE-BY-11",
-    "region": "Allgäu Prealps",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": "treeline",
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": "treeline",
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wind_slab",
-      "persistent_weak_layers",
-      "wet_snow"
-    ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.skigebiet-balderschwang.de/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.lawinenwarndienst.bayern.de/",
         "attribution_required": null
       }
     ],

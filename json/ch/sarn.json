@@ -15,7 +15,7 @@
   },
   "website": "https://www.sarn-heinzenberg.ch",
   "status": "closed",
-  "fetched_at": "2026-12-15T09:40:47.481261+01:00",
+  "fetched_at": "2026-12-16T09:41:03.539848+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,7 +28,7 @@
       {
         "name": "Schneehöhe im Ort",
         "elevation_m": 1300,
-        "depth_cm": 15,
+        "depth_cm": 12,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -37,7 +37,7 @@
       {
         "name": "Schneehöhe im Pistengebiet oben",
         "elevation_m": 1700,
-        "depth_cm": 45,
+        "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -89,7 +89,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T07:16:00+01:00",
+  "lifts_updated_at": "2026-12-16T06:10:00+01:00",
   "details": "json/ch/sarn.details.json",
   "lift_history": "history/ch/sarn.lifts.json",
   "season": {
@@ -121,9 +121,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-15T08:00:00+01:00",
-    "valid_from": "2026-12-15T08:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-16T08:00:00+01:00",
+    "valid_from": "2026-12-16T08:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

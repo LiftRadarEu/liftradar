@@ -14,10 +14,10 @@
   },
   "website": "https://www.beitostolen.com/",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.612551+01:00",
+  "fetched_at": "2026-12-16T09:41:03.560852+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 15,
+    "mountain_cm": 16,
     "valley_cm": null,
     "fresh_cm": 3,
     "last_snowfall": null,
@@ -26,18 +26,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 5,
     "total": 7
   },
   "slopes": {
-    "open": 6,
+    "open": 7,
     "total": 23,
     "open_km": null,
     "total_km": 11
   },
   "lifts_by_type": {
     "other": {
-      "open": 4,
+      "open": 5,
       "total": 7
     }
   },
@@ -49,7 +49,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 2,
+      "open": 3,
       "total": 10,
       "open_km": null,
       "total_km": null
@@ -61,7 +61,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T12:23:25+01:00",
+  "lifts_updated_at": "2026-12-16T09:26:15+01:00",
   "details": "json/no/beitostolen.details.json",
   "lift_history": "history/no/beitostolen.lifts.json",
   "season": {

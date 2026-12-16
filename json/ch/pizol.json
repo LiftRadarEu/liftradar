@@ -15,7 +15,7 @@
   },
   "website": "https://pizol.com",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.595775+01:00",
+  "fetched_at": "2026-12-16T09:41:03.539771+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -50,9 +50,9 @@
     "total": 12
   },
   "slopes": {
-    "open": 22,
+    "open": 24,
     "total": 40,
-    "open_km": 32.7,
+    "open_km": 33.4,
     "total_km": 50
   },
   "lifts_by_type": {
@@ -75,9 +75,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 11,
+      "open": 12,
       "total": 14,
-      "open_km": 16.2,
+      "open_km": 16.5,
       "total_km": 20
     },
     "intermediate": {
@@ -87,9 +87,9 @@
       "total_km": 21
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 6,
-      "open_km": 0.3,
+      "open_km": 0.7,
       "total_km": 7
     },
     "ski_route": {
@@ -99,7 +99,7 @@
       "total_km": 8
     }
   },
-  "lifts_updated_at": "2026-12-16T08:16:00+01:00",
+  "lifts_updated_at": "2026-12-16T09:31:00+01:00",
   "details": "json/ch/pizol.details.json",
   "lift_history": "history/ch/pizol.lifts.json",
   "season": {

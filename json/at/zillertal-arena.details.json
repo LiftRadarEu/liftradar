@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zillertal-arena",
   "country": "at",
-  "fetched_at": "2026-12-16T08:23:52.197555+01:00",
-  "updated_at": "2026-12-16T05:00:52+01:00",
+  "fetched_at": "2026-12-16T09:43:38.869439+01:00",
+  "updated_at": "2026-12-16T09:31:03+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "Mühlachalm",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 340,
       "capacity_per_hour": 621,
@@ -854,7 +854,7 @@
       "name": "Königsleiten Nr. 52c Larmach",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 900,
       "map_bottom_m": 1554,

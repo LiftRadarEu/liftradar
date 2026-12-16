@@ -14,7 +14,7 @@
   "website": "https://montgenevre.com",
   "linked_area": "via-lattea",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.074989+01:00",
+  "fetched_at": "2026-12-16T09:41:03.550448+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,7 +30,7 @@
     "total": 22
   },
   "slopes": {
-    "open": 19,
+    "open": 16,
     "total": 49,
     "open_km": null,
     "total_km": 95
@@ -61,13 +61,13 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 5,
+      "open": 3,
       "total": 17,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 2,
+      "open": 1,
       "total": 9,
       "open_km": null,
       "total_km": null
@@ -84,16 +84,22 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T16:00:00+01:00",
-    "valid_from": "2026-12-14T16:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T16:00:00+01:00",
+    "valid_from": "2026-12-15T16:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

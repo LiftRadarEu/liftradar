@@ -15,7 +15,7 @@
   },
   "website": "https://www.wendelsteinbahn.de",
   "status": "no_report",
-  "fetched_at": "2026-12-15T09:40:47.489252+01:00",
+  "fetched_at": "2026-12-16T09:41:03.559404+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -40,42 +40,10 @@
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
-  "avalanche": {
-    "region_id": "DE-BY-43",
-    "region": "Bavarian Prealps East",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": "treeline",
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": "treeline",
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wind_slab",
-      "persistent_weak_layers",
-      "wet_snow"
-    ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://www.lawinenwarndienst.bayern.de/",
-        "attribution_required": null
-      }
-    ],
+    "conditions": [],
     "resort_info": [
       {
         "url": "https://www.wendelsteinbahn.de/",

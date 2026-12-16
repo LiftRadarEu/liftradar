@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "karpacz",
   "country": "pl",
-  "fetched_at": "2026-12-15T13:41:27.072623+01:00",
-  "updated_at": "2026-12-14T00:00:00+01:00",
+  "fetched_at": "2026-12-16T09:41:03.547112+01:00",
+  "updated_at": "2026-12-16T00:00:00+01:00",
   "source": "https://karpaczskiarena.pl/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "ZBYSZEK",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 2281,
       "map_length_m": 2280,
       "capacity_per_hour": null,
@@ -173,7 +173,7 @@
       "name": "N3 LICZYKRUPA",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 900,
       "map_length_m": null,
       "map_bottom_m": null,

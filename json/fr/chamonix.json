@@ -18,13 +18,13 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.603217+01:00",
+  "fetched_at": "2026-12-16T09:41:03.549020+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 300,
     "valley_cm": 5,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-14",
+    "last_snowfall": "2026-12-13",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
@@ -107,7 +107,7 @@
     "total": 63
   },
   "slopes": {
-    "open": 76,
+    "open": 75,
     "total": 116,
     "open_km": null,
     "total_km": 139
@@ -156,7 +156,7 @@
       "total_km": null
     },
     "difficult": {
-      "open": 8,
+      "open": 7,
       "total": 17,
       "open_km": null,
       "total_km": null

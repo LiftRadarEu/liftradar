@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "espot",
   "country": "es",
-  "fetched_at": "2026-12-16T08:21:32.616177+01:00",
+  "fetched_at": "2026-12-16T09:41:03.565239+01:00",
   "updated_at": null,
   "source": "https://pirineu365.cat/",
   "lifts": [
-    {
-      "id": "lift-debutants-i",
-      "ref": null,
-      "name": "Debutants I",
-      "type": "carpet",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 160,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1884,
-      "map_top_m": 1911,
-      "stations": null
-    },
     {
       "id": "lift-debutants-ii",
       "ref": null,
@@ -37,18 +22,18 @@
       "stations": null
     },
     {
-      "id": "lift-tsd-bosc",
+      "id": "lift-debutants-i",
       "ref": null,
-      "name": "TSD Bosc",
-      "type": "chairlift",
-      "status": "open",
+      "name": "Debutants I",
+      "type": "carpet",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": 1160,
+      "map_length_m": 160,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1910,
-      "map_top_m": 2290,
+      "map_bottom_m": 1884,
+      "map_top_m": 1911,
       "stations": null
     },
     {
@@ -64,6 +49,21 @@
       "top_m": null,
       "map_bottom_m": 1511,
       "map_top_m": 1940,
+      "stations": null
+    },
+    {
+      "id": "lift-tsd-bosc",
+      "ref": null,
+      "name": "TSD Bosc",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1160,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1910,
+      "map_top_m": 2290,
       "stations": null
     },
     {

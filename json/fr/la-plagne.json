@@ -17,12 +17,12 @@
   "website": "https://www.la-plagne.com",
   "linked_area": "paradiski",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.073460+01:00",
+  "fetched_at": "2026-12-16T09:41:03.548327+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 139,
     "valley_cm": 25,
-    "fresh_cm": 2,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-14",
     "condition": "Soufflée",
     "condition_type": "windblown",
@@ -49,7 +49,7 @@
         "name": "LIVE 3000",
         "elevation_m": 3000,
         "depth_cm": 139,
-        "fresh_cm": 2,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Soufflée",
         "condition_type": "windblown"
@@ -61,7 +61,7 @@
     "total": 77
   },
   "slopes": {
-    "open": 103,
+    "open": 99,
     "total": 139,
     "open_km": null,
     "total_km": 225
@@ -90,13 +90,13 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 82,
+      "open": 80,
       "total": 87,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 19,
+      "open": 17,
       "total": 33,
       "open_km": null,
       "total_km": null
@@ -126,9 +126,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T16:00:00+01:00",
+    "valid_from": "2026-12-15T16:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

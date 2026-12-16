@@ -15,7 +15,7 @@
   },
   "website": "https://www.martinky.com",
   "status": "no_report",
-  "fetched_at": "2026-12-15T09:40:47.488258+01:00",
+  "fetched_at": "2026-12-16T09:41:03.557120+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -43,23 +43,36 @@
   "avalanche": {
     "region_id": "SK-08",
     "region": "Lúčianska Malá Fatra",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
-      "wind_slab",
-      "new_snow"
+      "wet_snow",
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-16T00:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-17T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

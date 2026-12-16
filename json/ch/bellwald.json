@@ -14,7 +14,7 @@
   },
   "website": "https://www.bellwald.ch",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.594486+01:00",
+  "fetched_at": "2026-12-16T09:41:03.538469+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -54,13 +54,13 @@
     ]
   },
   "lifts": {
-    "open": 1,
+    "open": 3,
     "total": 5
   },
   "slopes": {
-    "open": 1,
+    "open": 8,
     "total": 13,
-    "open_km": 0.4,
+    "open_km": 16.6,
     "total_km": 20
   },
   "lifts_by_type": {
@@ -69,7 +69,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
@@ -79,31 +79,31 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": 5.0,
       "total_km": 6
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": 5.4,
       "total_km": 6
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 3,
-      "open_km": 0.4,
+      "open_km": 1.0,
       "total_km": 2
     },
     "other": {
-      "open": 0,
+      "open": 2,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": 5.2,
       "total_km": 8
     }
   },
-  "lifts_updated_at": "2026-12-16T08:16:00+01:00",
+  "lifts_updated_at": "2026-12-16T09:31:00+01:00",
   "details": "json/ch/bellwald.details.json",
   "lift_history": "history/ch/bellwald.lifts.json",
   "season": {
