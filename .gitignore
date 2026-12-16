@@ -15,6 +15,8 @@ node_modules/
 .wrangler/
 # The built site (scripts/build.mjs), and the resort images it keeps for the next build
 /_site
+# The resort images' Worker's folder (images/wrangler.jsonc), from the build
+/_images
 # The ski tiles' Worker's folder (ski-tiles/wrangler.jsonc)
 /_tiles
 /.cache

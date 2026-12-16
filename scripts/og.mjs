@@ -6,7 +6,9 @@
 // networks and chats keep an image for days, so today's numbers go in the pages' og:description instead. One image
 // in each language (the country's name and the facts' words, from i18n/). SVG to PNG with resvg, and the Inter font from npm (only in the build).
 //
-//   node scripts/og.mjs <site directory> [--cache <dir>]   from <dir>/json/index.json, in the build (build.mjs)
+//   node scripts/og.mjs <site directory> [--images <dir>] [--cache <dir>]
+//                                                   from <dir>/json/index.json, in the build (build.mjs), into the images
+//                                                   Worker's folder (--images; the site directory when left out)
 //   node scripts/og.mjs <directory> --sample        from made-up resorts, for npm run check
 
 import { createHash } from "node:crypto";
@@ -138,9 +140,9 @@ const DRAWING = createHash("sha256")
 // it gets one every few images, and a collection when node runs with --expose-gc (build.mjs), or 4,700 images take 15 GB.
 /**
  * @param {string | null} out
- * @param {{ sample?: boolean, seen?: Record<string, any> | null, cache?: string | null }} options
+ * @param {{ sample?: boolean, seen?: Record<string, any> | null, cache?: string | null, images?: string | null }} options
  */
-export async function writeResortImages(out, { sample = false, seen = null, cache = null } = {}) {
+export async function writeResortImages(out, { sample = false, seen = null, cache = null, images = null } = {}) {
   const read = sample ? sampleReader() : reader(/** @type {string} */ (out));
   const heights = elevations(read);
   if (cache) mkdirSync(cache, { recursive: true });
@@ -152,7 +154,7 @@ export async function writeResortImages(out, { sample = false, seen = null, cach
     for (const r of read("json/index.json")?.resorts ?? []) {
       const texts = imageTexts(r, heights.get(`${r.country}/${r.id}`) ?? null, language, t);
       if (!out) continue;
-      const file = join(out, imagePath(r, language));
+      const file = join(images ?? out, imagePath(r, language));
       mkdirSync(dirname(file), { recursive: true });
       const kept =
         cache &&
@@ -186,14 +188,15 @@ export async function writeResortImages(out, { sample = false, seen = null, cach
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const [out, ...rest] = process.argv.slice(2);
   if (!out) {
-    console.error("Usage: og.mjs <site directory> [--sample] [--cache <dir>]");
+    console.error("Usage: og.mjs <site directory> [--sample] [--images <dir>] [--cache <dir>]");
     process.exit(2);
   }
-  const at = rest.indexOf("--cache");
+  const option = (name) => (rest.includes(name) ? rest[rest.indexOf(name) + 1] : null);
   const started = Date.now();
   const { drawn, cached } = await writeResortImages(out, {
     sample: rest.includes("--sample"),
-    cache: at >= 0 ? rest[at + 1] : null,
+    cache: option("--cache"),
+    images: option("--images"),
   });
   const time = ((Date.now() - started) / 1000).toFixed(1);
   console.log(`Resort images: ${drawn + cached}, ${drawn} drawn, ${cached} from the cache (${time} s)`);

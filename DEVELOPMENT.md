@@ -68,7 +68,7 @@ and the short way to run it, is in the [README](README.md).
   km of slopes and with a halo that keeps it apart from its neighbours. On a computer the card shows all of it, on a
   phone the part around the Alps. Redraw them only if resorts appear outside their frame.
 
-`.github/workflows/pages.yml` combines both with `scripts/build.mjs` (as `npm run build` does locally, see [Running locally](#running-locally)), which adds the 3D engine, generates the translated pages (see [Translations](#translations)), the sources page's list (see [Sources page](#sources-page)) and the sitemap, minifies `assets/*.js` and `*.css` with esbuild, compacts `json/index.json` and versions the asset links, and deploys to the Cloudflare Worker `liftradar`
+`.github/workflows/pages.yml` combines both with `scripts/build.mjs` (as `npm run build` does locally, see [Running locally](#running-locally)), which adds the 3D engine, generates the translated pages (see [Translations](#translations)), the sources page's list (see [Sources page](#sources-page)) and the sitemap, minifies `assets/*.js` and `*.css` with esbuild, compacts `json/index.json` and versions the asset links, and deploys to the Cloudflare Worker `liftradar`, after the resort images to theirs (see [Social preview](#social-preview))
 (the files, plus the MCP server at `/mcp`, see [MCP](#mcp); `wrangler.jsonc`; needs the `CLOUDFLARE_API_TOKEN` and
 `CLOUDFLARE_ACCOUNT_ID` secrets), on every push to `main` and after every data update. It's
 also at <https://liftradar.liftradar.workers.dev>. `_headers` lets any origin read `json/`,
@@ -307,13 +307,24 @@ chats; the translations get theirs from `i18n/<language>.json`, and `og:url` fol
 run scripts, so `area?g=…` and `resort?r=…` (which send the visitor on) show the site's card; the country pages and the
 resorts' and areas' own pages ([Resort pages](#resort-pages)) have their own texts. Each resort's own pages also have
 an image of their own in each language, `og/<country>/<id>.png` in English and `<language>/og/<country>/<id>.png`
-(`imagePath()` in `scripts/prerender.mjs`): `scripts/og.mjs` draws them on deploy, before the pages, in the site
+(`imagePath()` in `scripts/prerender.mjs`) on `https://img.liftradar.eu` (`IMAGES` there): `scripts/og.mjs` draws them on deploy, before the pages, in the site
 image's look, with the resort's name, region and country (`Intl`'s name in the language), and its size (lifts, km of
 slopes, its lowest and highest lift from the ski tiles' elevations; the words from `i18n/`, which `npm run check`
 checks as the pages'), with SVG to PNG by [resvg](https://github.com/thx/resvg-js) and the Inter font (both npm
 packages, only in the build). Drawing them all takes about 95 s, so the build keeps them in a cache (`--image-cache`,
 `.cache/og` locally; `pages.yml` keeps it between deploys with `actions/cache`), each named by a hash of what it shows
-(the drawing code, the fonts and the texts): it draws only those that changed, usually a few. That's six files per resort (about 5,600), and each language adds about 2,000 files to the site (its page and image per resort, its area and day pages): the whole site is about 16,200 files in December 2026, of the 20,000 Cloudflare takes. Nothing of today goes in it: social networks and chats keep an image for days, so today's numbers are in
+(the drawing code, the fonts and the texts): it draws only those that changed, usually a few. They're six files per
+resort (about 6,000), so they're not in the site, which Cloudflare limits to 20,000 files: the build draws them into a
+folder of their own (`--images`, `_images/` when left out, git-ignored), and `pages.yml` deploys it, before the site,
+to a Worker of their own, `liftradar-images` (`images/wrangler.jsonc`, no script), with 20,000 files of its own. It
+deploys them only when they changed (about a third of the deploys): the build writes a hash of every image and its
+address to `build.txt` beside them, once they're all drawn, and `pages.yml` compares it with
+`https://img.liftradar.eu/build.txt`; without it, the deployed images stay as they are. Its
+domain is attached in Cloudflare by hand (Workers & Pages → liftradar-images → Settings → Domains & Routes → Custom
+domain: `img.liftradar.eu`). The images were on the site at `/og/` and `/<language>/og/` until December 2026:
+`web/_redirects` sends those addresses there, for the cards social networks keep. Each language still adds about 1,050
+files to the site (its page per resort, its area and day pages) and about 1,000 images; the site is about 13,500 files
+in December 2026. Nothing of today goes in the images: social networks and chats keep an image for days, so today's numbers are in
 `og:description`; an image that doesn't change isn't uploaded again on deploy. Without it (the build goes on if it
 fails, and `npm run dev` doesn't draw them) a page has the site's image. The site's image,
 `assets/og.png` (1200×630, also the README's header), is drawn in `scripts/og-image.svg`; after changing it:
@@ -361,7 +372,7 @@ Then, to work on the pages:
 npm run dev -- --data ../liftradar-data   # http://localhost:8000
 ```
 
-It serves `web/` as it is (`scripts/serve.mjs`): an edit shows on reload, `/cs/`, `/de/`, `/fr/`, `/it/` and `/pl/`
+It serves `web/` as it is (`scripts/serve.mjs`): an edit shows on reload, `/cs/`, `/de/`, `/es/`, `/fr/`, `/it/`, `/nl/` and `/pl/`
 translated as they're asked for, `/about` as `about.html` and missing addresses as `404.html`, as on Cloudflare.
 It unpacks the 3D engine first if it isn't here yet (see [3D engine](#3d-engine)). Without `--data` it reads
 `json/`, `history/`, `schema/` and `ski/` from `web/`, where you can link them instead (git-ignored):
@@ -372,7 +383,7 @@ as in [Ski tiles](#ski-tiles), or unpacked from the release `ski-latest`, into t
 To see exactly what's deployed, build it, then serve the build with the MCP server, as Cloudflare does:
 
 ```sh
-npm run build -- --data ../liftradar-data  # into _site/ (git-ignored), as pages.yml does
+npm run build -- --data ../liftradar-data  # into _site/ and _images/ (git-ignored), as pages.yml does
 npm run preview                            # http://localhost:8787, /mcp included
 ```
 
@@ -425,7 +436,7 @@ the map's libraries and terrain), is written in `sources.html`.
 
 ## Translations
 
-The site is written in English; `/cs/`, `/de/`, `/fr/`, `/it/` and `/pl/` are generated from it on deploy by
+The site is written in English; `/cs/`, `/de/`, `/es/`, `/fr/`, `/it/`, `/nl/` and `/pl/` are generated from it on deploy by
 `scripts/translate.mjs`, from `i18n/<language>.json`, which map English to each language. The data stays at the root, and isn't translated (`condition`
 is in the source's language). What can be translated:
 
@@ -459,8 +470,9 @@ Another language needs its own `i18n/<language>.json`, an entry in `LANGUAGES` i
 the language menu of each page's header (and of `scripts/country.html`), its `hreflang` alternates, its flag in
 `assets/style.css` (`.lang-menu a[hreflang]`), its country slugs in `assets/countries.js`, and its paths in
 `.well-known/apple-app-site-association` once the app knows the language (`languages` in its `DeepLink.swift`: until
-then, its links would open an app that can't read them; the apps read `/cs/` from 1.7.0 on); `<html lang>` then sets the dates, numbers and country names. Each language
-adds about 2,000 files to the site, which Cloudflare limits to 20,000 (see the resort images above).
+then, its links would open an app that can't read them; the apps read `/cs/` from 1.7.0 on, and don't know `/es/` and `/nl/` yet); `<html lang>` then sets the dates, numbers and country names. Each language
+adds about 1,050 files to the site, which Cloudflare limits to 20,000, and about 1,000 to the resort images' Worker
+(see the resort images above).
 
 ## Country pages
 
@@ -530,7 +542,8 @@ The site links to these pages (`resortPage()` and `areaPage()` in `pages.js`, re
 read gets no page (a warning in the build). `INDEXED` in `resorts.mjs` and `areas.mjs` can make them `noindex` again.
 To check a change before it goes out: run "Deploy site" (`pages.yml`) by hand on the branch, with "preview": the version is
 uploaded to Cloudflare without being deployed, at <https://preview-liftradar.liftradar.workers.dev> and an address
-of its own (both in the run's summary), while liftradar.eu keeps serving the deployed one.
+of its own (both in the run's summary), while liftradar.eu keeps serving the deployed one. The resort images aren't
+uploaded with it: its pages name those on `img.liftradar.eu`.
 
 ## Today page
 
