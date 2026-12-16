@@ -16,7 +16,7 @@
   "website": "https://www.spieljochbahn.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-15T13:43:09.342195+01:00",
+  "fetched_at": "2026-12-16T08:23:38.180351+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -87,8 +87,9 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-15T13:06:30+01:00",
+  "lifts_updated_at": "2026-12-16T07:16:10+01:00",
   "details": "json/at/spieljochbahn-fuegen.details.json",
+  "lift_history": "history/at/spieljochbahn-fuegen.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-11",
@@ -120,9 +121,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

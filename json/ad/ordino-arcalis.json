@@ -15,7 +15,7 @@
   },
   "website": "https://www.ordinoarcalis.com/",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.086360+01:00",
+  "fetched_at": "2026-12-16T08:21:32.617154+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -74,8 +74,9 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T12:43:00+01:00",
+  "lifts_updated_at": "2026-12-16T08:21:00+01:00",
   "details": "json/ad/ordino-arcalis.details.json",
+  "lift_history": "history/ad/ordino-arcalis.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-04",
@@ -98,9 +99,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T00:00:00+01:00",
-    "valid_from": "2026-12-14T16:00:00+01:00",
-    "valid_until": "2026-12-15T15:59:59+01:00"
+    "published_at": "2026-12-15T00:00:00+01:00",
+    "valid_from": "2026-12-15T16:00:00+01:00",
+    "valid_until": "2026-12-16T15:59:59+01:00"
   },
   "sources": [],
   "source_details": {

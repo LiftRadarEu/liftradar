@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pitztal",
   "country": "at",
-  "fetched_at": "2026-12-15T13:41:27.062367+01:00",
-  "updated_at": "2026-12-15T13:06:27+01:00",
+  "fetched_at": "2026-12-16T08:21:32.589760+01:00",
+  "updated_at": "2026-12-15T15:17:17+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -293,7 +293,7 @@
       "name": "Hirschtal",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": 525,
       "map_length_m": 250,
       "map_bottom_m": 2239,
@@ -413,7 +413,7 @@
       "name": "Pitz-Live",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": 1475,
       "map_length_m": 1360,
       "map_bottom_m": 2700,
@@ -516,18 +516,6 @@
       "map_top_m": 2343
     },
     {
-      "id": "R_18911",
-      "ref": "8",
-      "name": "Seekogel",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "open",
-      "length_m": 275,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "R_18298",
       "ref": "35",
       "name": "35 - Rot",
@@ -595,6 +583,18 @@
       "colour": null,
       "status": "unknown",
       "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "R_18911",
+      "ref": "8",
+      "name": "Seekogel",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "open",
+      "length_m": 275,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null

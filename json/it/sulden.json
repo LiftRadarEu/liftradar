@@ -16,7 +16,7 @@
   "website": "https://www.seilbahnensulden.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.068873+01:00",
+  "fetched_at": "2026-12-16T08:21:32.597323+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -68,6 +68,7 @@
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "details": "json/it/sulden.details.json",
+  "lift_history": "history/it/sulden.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-32-BZ-14",
@@ -78,12 +79,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": "treeline",
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": "treeline",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -92,9 +93,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

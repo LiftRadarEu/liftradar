@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "berwang",
   "country": "at",
-  "fetched_at": "2026-12-15T13:42:17.379799+01:00",
-  "updated_at": "2026-12-15T13:06:05+01:00",
+  "fetched_at": "2026-12-16T08:22:39.075634+01:00",
+  "updated_at": "2026-12-16T07:41:32+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -626,7 +626,7 @@
       "ref": null,
       "name": "Obere Karbahn II",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 877,
       "map_length_m": 910,
       "capacity_per_hour": 2400,
@@ -887,7 +887,7 @@
       "name": "11a rot",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": 1500,
       "map_length_m": 940,
       "map_bottom_m": 1444,

@@ -15,7 +15,7 @@
   },
   "website": "https://www.madesimo.eu",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.069373+01:00",
+  "fetched_at": "2026-12-16T08:21:32.597860+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -80,6 +80,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/it/madesimo.details.json",
+  "lift_history": "history/it/madesimo.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-25-SO-01",
@@ -104,9 +105,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-16T00:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-17T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

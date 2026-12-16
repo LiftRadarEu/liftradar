@@ -14,19 +14,19 @@
   },
   "website": "https://www.trysil.com/",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.081847+01:00",
+  "fetched_at": "2026-12-16T08:21:32.612276+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 23,
     "valley_cm": 75,
-    "fresh_cm": 10,
+    "fresh_cm": 6,
     "last_snowfall": null,
     "condition": "Variable forhold",
     "condition_type": "variable",
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 8,
     "total": 40
   },
   "slopes": {
@@ -45,11 +45,11 @@
       "total": 4
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "other": {
-      "open": 4,
+      "open": 5,
       "total": 28
     }
   },
@@ -79,8 +79,9 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T07:53:34+01:00",
+  "lifts_updated_at": "2026-12-16T07:43:00+01:00",
   "details": "json/no/trysil.details.json",
+  "lift_history": "history/no/trysil.lifts.json",
   "season": {
     "opens": {
       "date": "2026-11-27",

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "schladming",
   "country": "at",
-  "fetched_at": "2026-12-15T13:41:27.066262+01:00",
+  "fetched_at": "2026-12-16T08:21:32.593848+01:00",
   "updated_at": null,
   "source": "https://www.schladming-dachstein.at/",
   "lifts": [
@@ -984,6 +984,18 @@
       "map_top_m": 1595
     },
     {
+      "id": "slope-skiroute-burgstallalm",
+      "ref": null,
+      "name": "Skiroute Burgstallalm",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1550,
+      "map_bottom_m": 1598,
+      "map_top_m": 1902
+    },
+    {
       "id": "slope-jagerabfahrt",
       "ref": null,
       "name": "Jagerabfahrt",
@@ -994,18 +1006,6 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
-    },
-    {
-      "id": "slope-skiroute-burgstallalm",
-      "ref": null,
-      "name": "Skiroute Burgstallalm",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1550,
-      "map_bottom_m": 1598,
-      "map_top_m": 1902
     },
     {
       "id": "slope-skiroute-mitterhaus",
@@ -1272,6 +1272,18 @@
       "map_top_m": null
     },
     {
+      "id": "slope-2c-wollis-piste",
+      "ref": null,
+      "name": "2C Wollis Piste",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-2d-blockis-piste",
       "ref": null,
       "name": "2D Blöckis Piste",
@@ -1318,6 +1330,18 @@
       "map_length_m": 1350,
       "map_bottom_m": 1644,
       "map_top_m": 1840
+    },
+    {
+      "id": "slope-3b-skiweg-seilbahn",
+      "ref": null,
+      "name": "3B Skiweg Seilbahn",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-4-weltcup-abfahrt",
@@ -1450,30 +1474,6 @@
       "map_length_m": 2870,
       "map_bottom_m": 1258,
       "map_top_m": 1845
-    },
-    {
-      "id": "slope-2c-wollis-piste",
-      "ref": null,
-      "name": "2C Wollis Piste",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
-      "id": "slope-3b-skiweg-seilbahn",
-      "ref": null,
-      "name": "3B Skiweg Seilbahn",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "slope-3c-skiweg-prenner-talabfahrt",

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "garmisch-classic",
   "country": "de",
-  "fetched_at": "2026-12-15T13:41:27.080386+01:00",
-  "updated_at": "2026-12-15T13:08:03+01:00",
+  "fetched_at": "2026-12-16T08:21:32.610526+01:00",
+  "updated_at": "2026-12-15T16:39:25+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -206,7 +206,7 @@
       "ref": null,
       "name": "E Trögllift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 420,
       "capacity_per_hour": null,
@@ -563,7 +563,7 @@
       "name": "8 Trögllifthang",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 370,
       "map_bottom_m": 1360,

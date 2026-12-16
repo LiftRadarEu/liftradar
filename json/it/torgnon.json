@@ -15,7 +15,7 @@
   "website": "https://www.torgnon.info",
   "ski_region": "valle-d-aosta",
   "status": "closed",
-  "fetched_at": "2026-12-15T13:41:27.068527+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481812+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -72,6 +72,7 @@
   },
   "lifts_updated_at": "2026-12-14T08:00:00+01:00",
   "details": "json/it/torgnon.details.json",
+  "lift_history": "history/it/torgnon.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-05",

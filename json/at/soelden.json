@@ -17,10 +17,10 @@
   "website": "https://www.soelden.com",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.062284+01:00",
+  "fetched_at": "2026-12-16T08:21:32.589630+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 125,
+    "mountain_cm": 122,
     "valley_cm": 20,
     "fresh_cm": 15,
     "last_snowfall": "2026-12-14",
@@ -30,27 +30,27 @@
       {
         "name": "Glacier",
         "elevation_m": 3000,
-        "depth_cm": 125,
+        "depth_cm": 122,
         "fresh_cm": 15,
-        "temperature_c": -0.7,
+        "temperature_c": 2.3,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       },
       {
         "name": "Giggijoch",
         "elevation_m": 2525,
-        "depth_cm": 61,
+        "depth_cm": 60,
         "fresh_cm": 3,
-        "temperature_c": 2.4,
+        "temperature_c": 3.2,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       },
       {
         "name": "Gaislachkogl",
         "elevation_m": 2110,
-        "depth_cm": 54,
+        "depth_cm": 52,
         "fresh_cm": 3,
-        "temperature_c": 3.2,
+        "temperature_c": 6.6,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       },
@@ -59,7 +59,7 @@
         "elevation_m": 1363,
         "depth_cm": 20,
         "fresh_cm": 0,
-        "temperature_c": 4.7,
+        "temperature_c": 1.4,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       }
@@ -70,9 +70,9 @@
     "total": 31
   },
   "slopes": {
-    "open": 37,
+    "open": 39,
     "total": 58,
-    "open_km": 126.3,
+    "open_km": 129.2,
     "total_km": 147
   },
   "lifts_by_type": {
@@ -105,15 +105,15 @@
       "total_km": 7
     },
     "easy": {
-      "open": 18,
+      "open": 19,
       "total": 21,
-      "open_km": 73.9,
+      "open_km": 75.3,
       "total_km": 78
     },
     "intermediate": {
-      "open": 11,
+      "open": 12,
       "total": 15,
-      "open_km": 29.8,
+      "open_km": 31.3,
       "total_km": 37
     },
     "difficult": {
@@ -123,8 +123,9 @@
       "total_km": 23
     }
   },
-  "lifts_updated_at": "2026-12-15T13:06:03+01:00",
+  "lifts_updated_at": "2026-12-16T08:01:22+01:00",
   "details": "json/at/soelden.details.json",
+  "lift_history": "history/at/soelden.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-20",
@@ -149,9 +150,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

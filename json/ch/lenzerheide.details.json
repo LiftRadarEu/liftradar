@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "lenzerheide",
   "country": "ch",
-  "fetched_at": "2026-12-15T13:41:27.067304+01:00",
-  "updated_at": "2026-12-15T13:36:00+01:00",
+  "fetched_at": "2026-12-16T08:21:32.595417+01:00",
+  "updated_at": "2026-12-16T08:16:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -725,7 +725,7 @@
       "name": "42b • Ravugn",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": 4500,
       "map_length_m": 3040,
       "map_bottom_m": 1537,

@@ -12,7 +12,7 @@
   "website": "https://www.sybelles.ski",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.073700+01:00",
+  "fetched_at": "2026-12-16T08:21:32.602926+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -88,6 +88,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/fr/saint-sorlin-d-arves.details.json",
+  "lift_history": "history/fr/saint-sorlin-d-arves.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-12",
@@ -110,9 +111,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T16:00:00+01:00",
+    "valid_from": "2026-12-15T16:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -15,10 +15,10 @@
   "website": "https://www.saintfrancoislongchamp.com",
   "linked_area": "grand-domaine",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.073649+01:00",
+  "fetched_at": "2026-12-16T08:21:32.602871+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
+    "mountain_cm": 80,
     "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": "2026-12-12",
@@ -37,7 +37,7 @@
       {
         "name": "Altitude",
         "elevation_m": 2550,
-        "depth_cm": 60,
+        "depth_cm": 80,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -91,6 +91,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/fr/saint-francois-longchamp.details.json",
+  "lift_history": "history/fr/saint-francois-longchamp.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-10",
@@ -106,9 +107,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T16:00:00+01:00",
+    "valid_from": "2026-12-15T16:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

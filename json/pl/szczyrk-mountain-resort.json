@@ -18,7 +18,7 @@
   "website": "https://www.szczyrkowski.pl",
   "ski_region": "tatry-mountain-resorts",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.072410+01:00",
+  "fetched_at": "2026-12-16T08:21:32.601458+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -30,13 +30,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 9
   },
   "slopes": {
-    "open": 7,
+    "open": 8,
     "total": 21,
-    "open_km": 11.7,
+    "open_km": 13.0,
     "total_km": 32
   },
   "lifts_by_type": {
@@ -45,7 +45,7 @@
       "total": 6
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "gondola": {
@@ -55,9 +55,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 7,
       "total": 13,
-      "open_km": 8.9,
+      "open_km": 10.2,
       "total_km": 20
     },
     "intermediate": {
@@ -75,6 +75,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/pl/szczyrk-mountain-resort.details.json",
+  "lift_history": "history/pl/szczyrk-mountain-resort.lifts.json",
   "season": null,
   "avalanche": null,
   "sources": [],

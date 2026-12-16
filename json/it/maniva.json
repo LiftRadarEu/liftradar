@@ -16,7 +16,7 @@
   },
   "website": "https://www.manivaski.it/",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.070195+01:00",
+  "fetched_at": "2026-12-16T08:21:32.598842+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -69,6 +69,7 @@
   },
   "lifts_updated_at": "2026-12-13T16:12:00+01:00",
   "details": "json/it/maniva.details.json",
+  "lift_history": "history/it/maniva.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-25-BS-01",
@@ -93,9 +94,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-16T00:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-17T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

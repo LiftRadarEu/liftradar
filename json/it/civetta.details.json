@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "civetta",
   "country": "it",
-  "fetched_at": "2026-12-15T13:41:27.068435+01:00",
-  "updated_at": "2026-12-15T13:20:25.451855+01:00",
+  "fetched_at": "2026-12-16T08:21:32.596847+01:00",
+  "updated_at": "2026-12-15T17:20:12.676214+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1100,7 +1100,7 @@
       "name": "Salere",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3700,
       "map_length_m": 2570,
       "map_bottom_m": 1408,

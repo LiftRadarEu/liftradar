@@ -15,7 +15,7 @@
   },
   "website": "https://www.sognskisenter.no",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.082432+01:00",
+  "fetched_at": "2026-12-16T08:21:32.612900+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -68,6 +68,7 @@
   },
   "lifts_updated_at": "2026-12-08T20:24:23+01:00",
   "details": "json/no/sogn-skisenter.details.json",
+  "lift_history": "history/no/sogn-skisenter.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "NO-3029",
@@ -86,9 +87,9 @@
       "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-14T15:31:09+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-15T23:59:59+01:00"
+    "published_at": "2026-12-15T15:37:25+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-16T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

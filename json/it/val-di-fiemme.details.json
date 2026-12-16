@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fiemme",
   "country": "it",
-  "fetched_at": "2026-12-15T13:41:27.068327+01:00",
-  "updated_at": "2026-12-15T11:20:20.888041+01:00",
+  "fetched_at": "2026-12-16T08:21:32.596726+01:00",
+  "updated_at": "2026-12-16T07:20:12.985915+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -59,7 +59,7 @@
       "ref": null,
       "name": "Campo Scuola Doss dei Laresi",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": 100,
       "map_length_m": 120,
       "capacity_per_hour": 500,
@@ -836,7 +836,7 @@
       "name": "Olimpia 3",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2500,
       "map_length_m": 2740,
       "map_bottom_m": 862,

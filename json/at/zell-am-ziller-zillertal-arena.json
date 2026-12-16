@@ -17,7 +17,7 @@
   "website": "https://www.zillertalarena.com",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-15T13:43:22.589277+01:00",
+  "fetched_at": "2026-12-16T08:23:52.197555+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -29,13 +29,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 37,
+    "open": 38,
     "total": 52
   },
   "slopes": {
-    "open": 51,
+    "open": 53,
     "total": 85,
-    "open_km": 94.6,
+    "open_km": 101.2,
     "total_km": 150
   },
   "lifts_by_type": {
@@ -48,7 +48,7 @@
       "total": 19
     },
     "drag_lift": {
-      "open": 5,
+      "open": 6,
       "total": 15
     },
     "gondola": {
@@ -58,9 +58,9 @@
   },
   "slopes_by_difficulty": {
     "ski_route": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": 3.4,
       "total_km": 6
     },
     "easy": {
@@ -70,7 +70,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 28,
+      "open": 29,
       "total": 47,
       "open_km": null,
       "total_km": null
@@ -82,8 +82,9 @@
       "total_km": 12
     }
   },
-  "lifts_updated_at": "2026-12-15T10:17:25+01:00",
+  "lifts_updated_at": "2026-12-16T05:00:52+01:00",
   "details": "json/at/zillertal-arena.details.json",
+  "lift_history": "history/at/zillertal-arena.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-17-01",
@@ -92,19 +93,25 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 1800,
+        "period": "all_day"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
       "persistent_weak_layers",
-      "wind_slab"
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

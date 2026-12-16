@@ -15,15 +15,15 @@
   "website": "https://www.lescarroz.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.074038+01:00",
+  "fetched_at": "2026-12-16T08:21:32.603274+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 120,
+    "mountain_cm": 115,
     "valley_cm": 0,
-    "fresh_cm": 8,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-14",
-    "condition": "Dure",
-    "condition_type": "hard",
+    "condition": "Douce",
+    "condition_type": "packed",
     "stations": [
       {
         "name": "VILLAGE",
@@ -37,20 +37,20 @@
       {
         "name": "LA KÉDEUZE",
         "elevation_m": 1800,
-        "depth_cm": 75,
-        "fresh_cm": 6,
+        "depth_cm": 70,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "TÊTE DES SAIX",
         "elevation_m": 2120,
-        "depth_cm": 120,
-        "fresh_cm": 8,
+        "depth_cm": 115,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
+        "condition": "Douce",
+        "condition_type": "packed"
       }
     ]
   },
@@ -104,6 +104,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/fr/les-carroz.details.json",
+  "lift_history": "history/fr/les-carroz.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-12",
@@ -115,20 +116,26 @@
   "avalanche": {
     "region_id": "FR-01",
     "region": "Chablais",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "all_day"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T16:00:00+01:00",
-    "valid_from": "2026-12-14T16:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T15:00:00+01:00",
+    "valid_from": "2026-12-15T15:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

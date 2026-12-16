@@ -14,7 +14,7 @@
   },
   "website": "https://pirineu365.cat/lamolina/inici/",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.085400+01:00",
+  "fetched_at": "2026-12-16T08:21:32.616112+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -36,25 +36,17 @@
     "total_km": 71
   },
   "lifts_by_type": {
-    "carpet": {
-      "open": 0,
-      "total": 1
-    },
     "chairlift": {
       "open": 1,
-      "total": 2
+      "total": 3
     },
     "drag_lift": {
       "open": 0,
       "total": 1
     },
-    "gondola": {
-      "open": 1,
-      "total": 1
-    },
     "other": {
-      "open": 2,
-      "total": 11
+      "open": 3,
+      "total": 12
     }
   },
   "slopes_by_difficulty": {
@@ -79,34 +71,14 @@
   },
   "lifts_updated_at": null,
   "details": "json/es/la-molina.details.json",
+  "lift_history": "history/es/la-molina.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "ES-CT-VN",
-    "region": "Vessant Nord Cadí - Moixeró",
-    "danger_level": null,
-    "danger": null,
-    "ratings": [
-      {
-        "level": "no_snow",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-14T00:00:00+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-15T23:59:59.999999+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://pirineu365.cat/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.icgc.cat/",
         "attribution_required": null
       }
     ],

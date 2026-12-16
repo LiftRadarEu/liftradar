@@ -18,7 +18,7 @@
   "website": "https://www.gstaad.ch",
   "ski_region": "gstaad",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.067115+01:00",
+  "fetched_at": "2026-12-16T08:21:32.595181+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -96,8 +96,9 @@
       "total_km": 14
     }
   },
-  "lifts_updated_at": "2026-12-15T09:36:00+01:00",
+  "lifts_updated_at": "2026-12-16T08:00:00+01:00",
   "details": "json/ch/gstaad.details.json",
+  "lift_history": "history/ch/gstaad.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-1222",
@@ -116,9 +117,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-15T08:00:00+01:00",
-    "valid_from": "2026-12-15T08:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-16T08:00:00+01:00",
+    "valid_from": "2026-12-16T08:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

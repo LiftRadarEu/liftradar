@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "mayrhofen",
   "country": "at",
-  "fetched_at": "2026-12-15T13:42:30.592934+01:00",
-  "updated_at": "2026-12-15T13:07:55+01:00",
+  "fetched_at": "2026-12-16T08:22:56.141603+01:00",
+  "updated_at": "2026-12-16T08:19:12+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -815,7 +815,7 @@
       "name": "25 Albert's Penken Tour",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2900,
       "map_length_m": 1650,
       "map_bottom_m": 1718,

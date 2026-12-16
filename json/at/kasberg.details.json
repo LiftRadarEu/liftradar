@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "kasberg",
   "country": "at",
-  "fetched_at": "2026-12-15T13:41:27.066057+01:00",
-  "updated_at": "2026-12-15T13:06:26+01:00",
+  "fetched_at": "2026-12-16T08:21:32.593586+01:00",
+  "updated_at": "2026-12-16T07:40:01+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -215,7 +215,7 @@
       "name": "2a Wald-Abfahrt",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 800,
       "map_length_m": 600,
       "map_bottom_m": 1486,
@@ -359,7 +359,7 @@
       "name": "10 Ochsenboden-Abfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1350,
       "map_length_m": 1140,
       "map_bottom_m": 1343,

@@ -14,7 +14,7 @@
   },
   "website": "https://www.stubaier-gletscher.com",
   "status": "open",
-  "fetched_at": "2026-12-15T13:43:10.866503+01:00",
+  "fetched_at": "2026-12-16T08:23:39.745272+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
@@ -26,7 +26,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 16,
+    "open": 17,
     "total": 25
   },
   "slopes": {
@@ -41,7 +41,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 5,
+      "open": 6,
       "total": 7
     },
     "drag_lift": {
@@ -79,8 +79,9 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-15T13:06:03+01:00",
+  "lifts_updated_at": "2026-12-16T07:35:47+01:00",
   "details": "json/at/stubaier-gletscher.details.json",
+  "lift_history": "history/at/stubaier-gletscher.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-22",
@@ -105,9 +106,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

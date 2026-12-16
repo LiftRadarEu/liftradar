@@ -16,7 +16,7 @@
   "website": "https://www.larosiere.net",
   "linked_area": "espace-san-bernardo",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.075073+01:00",
+  "fetched_at": "2026-12-16T08:21:32.604375+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,11 +28,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 18,
+    "open": 17,
     "total": 20
   },
   "slopes": {
-    "open": 30,
+    "open": 33,
     "total": 40,
     "open_km": null,
     "total_km": 64
@@ -47,7 +47,7 @@
       "total": 10
     },
     "drag_lift": {
-      "open": 8,
+      "open": 7,
       "total": 9
     }
   },
@@ -59,7 +59,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 11,
+      "open": 14,
       "total": 15,
       "open_km": null,
       "total_km": null
@@ -73,6 +73,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/fr/la-rosiere.details.json",
+  "lift_history": "history/fr/la-rosiere.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-12",
@@ -95,9 +96,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T16:00:00+01:00",
+    "valid_from": "2026-12-15T16:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

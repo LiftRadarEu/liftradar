@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "muerren-schilthorn",
   "country": "ch",
-  "fetched_at": "2026-12-15T13:41:27.068051+01:00",
-  "updated_at": "2026-12-15T12:30:06+01:00",
+  "fetched_at": "2026-12-16T08:21:32.596388+01:00",
+  "updated_at": "2026-12-16T07:00:08+01:00",
   "source": "https://www.jungfrau.ch/",
   "lifts": [
     {
@@ -300,6 +300,18 @@
       "map_top_m": null
     },
     {
+      "id": "muerren_schilthorn_valleyRun_3_lauterbrunnen",
+      "ref": null,
+      "name": "3 Lauterbrunnen",
+      "difficulty": "other",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "muerren_schilthorn_track_2_11_engetal",
       "ref": null,
       "name": "11 Engetal",
@@ -408,18 +420,6 @@
       "map_top_m": 2435
     },
     {
-      "id": "muerren_schilthorn_valleyRun_3_lauterbrunnen",
-      "ref": null,
-      "name": "3 Lauterbrunnen",
-      "difficulty": "other",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "muerren_schilthorn_track_1_10_schilthorn_abfahrt",
       "ref": null,
       "name": "10 Schilthorn Abfahrt",
@@ -437,7 +437,7 @@
       "name": "16 Kanonenrohr - Mürren",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1670,
       "map_length_m": 1200,
       "map_bottom_m": 1899,

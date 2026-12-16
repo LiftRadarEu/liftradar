@@ -15,15 +15,15 @@
   },
   "website": "https://gausta.com/gausta-skisenter",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.081963+01:00",
+  "fetched_at": "2026-12-16T08:21:32.612399+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
     "valley_cm": null,
-    "fresh_cm": 4,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Deilig vårsnø",
-    "condition_type": "spring",
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -62,8 +62,9 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T07:45:26+01:00",
+  "lifts_updated_at": "2026-12-16T07:45:22+01:00",
   "details": "json/no/gausta.details.json",
+  "lift_history": "history/no/gausta.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-04",
@@ -92,9 +93,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-14T15:31:09+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-15T23:59:59+01:00"
+    "published_at": "2026-12-15T15:37:25+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-16T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

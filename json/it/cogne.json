@@ -16,7 +16,7 @@
   "website": "https://www.visitcogne.it",
   "ski_region": "valle-d-aosta",
   "status": "closed",
-  "fetched_at": "2026-12-15T13:41:27.068614+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481859+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -73,6 +73,7 @@
   },
   "lifts_updated_at": "2026-12-15T08:20:00+01:00",
   "details": "json/it/cogne.details.json",
+  "lift_history": "history/it/cogne.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-23-AO-12",

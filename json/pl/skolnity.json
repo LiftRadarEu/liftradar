@@ -16,8 +16,8 @@
   "website": "https://skolnity.pl",
   "ski_region": "grupa-pingwina",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.072690+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-16T08:21:32.601793+01:00",
+  "status_from": "2026-12-15T09:40:47.484317+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -62,7 +62,7 @@
     }
   },
   "lifts_updated_at": "2026-12-13T19:32:00+01:00",
-  "details": "json/pl/skolnity.details.json",
+  "lift_history": "history/pl/skolnity.lifts.json",
   "season": null,
   "avalanche": null,
   "sources": [],

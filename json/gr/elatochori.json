@@ -15,9 +15,9 @@
     "lon": 22.2067
   },
   "website": "http://www.elatohori-ski.gr",
-  "status": "closed",
-  "fetched_at": "2026-12-15T13:41:27.086802+01:00",
-  "status_from": null,
+  "status": "no_report",
+  "fetched_at": "2026-12-16T08:21:32.617687+01:00",
+  "status_from": "2026-12-13T08:21:27.976789+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -32,9 +32,9 @@
     "total": 5
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 9,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 13
   },
   "lifts_by_type": null,

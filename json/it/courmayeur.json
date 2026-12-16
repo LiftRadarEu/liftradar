@@ -16,7 +16,7 @@
   "website": "https://www.courmayeur-montblanc.com",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.068470+01:00",
+  "fetched_at": "2026-12-16T08:21:32.596883+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -28,7 +28,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 18,
+    "open": 17,
     "total": 20
   },
   "slopes": {
@@ -51,7 +51,7 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 3,
+      "open": 2,
       "total": 3
     },
     "gondola": {
@@ -79,8 +79,9 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-14T12:51:00+01:00",
+  "lifts_updated_at": "2026-12-15T17:00:00+01:00",
   "details": "json/it/courmayeur.details.json",
+  "lift_history": "history/it/courmayeur.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-23-AO-22",
@@ -103,11 +104,11 @@
     ],
     "problems": [
       "wind_slab",
-      "wet_snow"
+      "gliding_snow"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-16T00:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-17T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

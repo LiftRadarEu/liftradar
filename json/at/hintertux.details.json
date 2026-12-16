@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hintertux",
   "country": "at",
-  "fetched_at": "2026-12-15T13:41:27.061934+01:00",
-  "updated_at": "2026-12-15T13:07:50+01:00",
+  "fetched_at": "2026-12-16T08:21:32.589315+01:00",
+  "updated_at": "2026-12-16T08:05:36+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "Gletscherbus 1",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 1412,
       "map_length_m": 1460,
       "capacity_per_hour": 3200,
@@ -56,7 +56,7 @@
       "ref": null,
       "name": "4er Fernerhaus",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 2390,
       "capacity_per_hour": 1750,

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "tarnaby",
   "country": "se",
-  "fetched_at": "2026-12-15T13:41:27.084312+01:00",
+  "fetched_at": "2026-12-16T08:21:32.614942+01:00",
   "updated_at": null,
   "source": "https://tarnabyalpint.se/",
   "lifts": [
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "Lasseliften (3)",
       "type": "other",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

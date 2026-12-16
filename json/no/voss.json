@@ -15,15 +15,15 @@
   },
   "website": "https://www.vossresort.no/",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.082036+01:00",
+  "fetched_at": "2026-12-16T08:21:32.612460+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
     "valley_cm": 55,
-    "fresh_cm": 5,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Nysnø og nypreparert",
-    "condition_type": "fresh",
+    "condition": "Våt snø",
+    "condition_type": "wet",
     "stations": []
   },
   "lifts": {
@@ -76,8 +76,9 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T07:07:46+01:00",
+  "lifts_updated_at": "2026-12-16T06:53:19+01:00",
   "details": "json/no/voss.details.json",
+  "lift_history": "history/no/voss.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-04",
@@ -93,22 +94,23 @@
   "avalanche": {
     "region_id": "NO-3031",
     "region": "Voss",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "wet_snow"
     ],
-    "published_at": "2026-12-14T15:31:09+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-15T23:59:59+01:00"
+    "published_at": "2026-12-15T15:37:25+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-16T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

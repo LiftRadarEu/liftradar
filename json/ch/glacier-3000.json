@@ -16,7 +16,7 @@
   "website": "https://www.glacier3000.ch",
   "ski_region": "gstaad",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.067000+01:00",
+  "fetched_at": "2026-12-16T08:21:32.595075+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 358,
@@ -96,8 +96,9 @@
       "total_km": 6
     }
   },
-  "lifts_updated_at": "2026-12-15T10:15:00+01:00",
+  "lifts_updated_at": "2026-12-16T08:07:00+01:00",
   "details": "json/ch/glacier-3000.details.json",
+  "lift_history": "history/ch/glacier-3000.lifts.json",
   "season": {
     "opens": {
       "date": "2026-11-07",
@@ -113,23 +114,23 @@
   "avalanche": {
     "region_id": "CH-1114",
     "region": "Bex - Villars",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow",
+      "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-15T08:00:00+01:00",
-    "valid_from": "2026-12-15T08:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-16T08:00:00+01:00",
+    "valid_from": "2026-12-16T08:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

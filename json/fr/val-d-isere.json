@@ -14,7 +14,7 @@
   "website": "https://www.valdisere.com",
   "linked_area": "tignes-val-d-isere",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.073510+01:00",
+  "fetched_at": "2026-12-16T08:21:32.602723+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
@@ -45,7 +45,7 @@
     ]
   },
   "lifts": {
-    "open": 30,
+    "open": 31,
     "total": 37
   },
   "slopes": {
@@ -64,7 +64,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 16,
+      "open": 17,
       "total": 19
     },
     "drag_lift": {
@@ -102,6 +102,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/fr/val-d-isere.details.json",
+  "lift_history": "history/fr/val-d-isere.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-06",
@@ -117,9 +118,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T16:00:00+01:00",
+    "valid_from": "2026-12-15T16:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

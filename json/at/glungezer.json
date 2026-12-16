@@ -14,7 +14,7 @@
   },
   "website": "https://www.hall-wattens.at",
   "status": "open",
-  "fetched_at": "2026-12-15T13:43:19.694901+01:00",
+  "fetched_at": "2026-12-16T08:23:48.934930+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -73,8 +73,9 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-15T13:06:18+01:00",
+  "lifts_updated_at": "2026-12-15T15:15:51+01:00",
   "details": "json/at/glungezer.details.json",
+  "lift_history": "history/at/glungezer.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-15",
@@ -99,9 +100,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

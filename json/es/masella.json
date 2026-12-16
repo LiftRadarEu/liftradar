@@ -14,7 +14,7 @@
   },
   "website": "https://www.masella.com",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.085715+01:00",
+  "fetched_at": "2026-12-16T08:21:32.616435+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -58,33 +58,12 @@
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
-  "avalanche": {
-    "region_id": "ES-CT-VN",
-    "region": "Vessant Nord Cadí - Moixeró",
-    "danger_level": null,
-    "danger": null,
-    "ratings": [
-      {
-        "level": "no_snow",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-14T00:00:00+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-15T23:59:59.999999+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.masella.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.icgc.cat/",
         "attribution_required": null
       }
     ],

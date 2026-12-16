@@ -18,7 +18,7 @@
   "website": "https://www.alpelusia.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.068416+01:00",
+  "fetched_at": "2026-12-16T08:21:32.596829+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -30,13 +30,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 19,
+    "open": 20,
     "total": 21
   },
   "slopes": {
-    "open": 32,
+    "open": 34,
     "total": 64,
-    "open_km": 41.0,
+    "open_km": 46.7,
     "total_km": 88
   },
   "lifts_by_type": {
@@ -53,7 +53,7 @@
       "total": 5
     },
     "gondola": {
-      "open": 2,
+      "open": 3,
       "total": 3
     }
   },
@@ -65,9 +65,9 @@
       "total_km": 30
     },
     "intermediate": {
-      "open": 13,
+      "open": 15,
       "total": 30,
-      "open_km": 21.5,
+      "open_km": 27.2,
       "total_km": 48
     },
     "difficult": {
@@ -77,8 +77,9 @@
       "total_km": 10
     }
   },
-  "lifts_updated_at": "2026-12-15T13:20:25.280034+01:00",
+  "lifts_updated_at": "2026-12-16T07:20:12.635285+01:00",
   "details": "json/it/alpe-lusia-san-pellegrino.details.json",
+  "lift_history": "history/it/alpe-lusia-san-pellegrino.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-04",
@@ -107,9 +108,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

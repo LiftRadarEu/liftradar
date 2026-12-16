@@ -17,7 +17,7 @@
   "website": "https://www.obereggen.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.068342+01:00",
+  "fetched_at": "2026-12-16T08:21:32.596743+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -105,6 +105,7 @@
   },
   "lifts_updated_at": "2026-12-15T09:20:22.679071+01:00",
   "details": "json/it/obereggen.details.json",
+  "lift_history": "history/it/obereggen.lifts.json",
   "season": {
     "opens": {
       "date": "2026-11-27",
@@ -133,9 +134,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

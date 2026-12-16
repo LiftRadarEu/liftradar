@@ -14,7 +14,7 @@
   },
   "website": "https://www.hoernerbahn.de",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.080207+01:00",
+  "fetched_at": "2026-12-16T08:21:32.610354+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -69,8 +69,9 @@
       "total_km": 7
     }
   },
-  "lifts_updated_at": "2026-12-15T13:06:16+01:00",
+  "lifts_updated_at": "2026-12-15T15:17:54+01:00",
   "details": "json/de/bolsterlang.details.json",
+  "lift_history": "history/de/bolsterlang.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "DE-BY-11",
@@ -81,24 +82,24 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": "treeline",
+        "upper_bound": 1600,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": "treeline",
+        "lower_bound": 1600,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab",
-      "persistent_weak_layers",
-      "wet_snow"
+      "gliding_snow",
+      "wet_snow",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

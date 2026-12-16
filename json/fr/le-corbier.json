@@ -14,7 +14,7 @@
   "website": "https://www.le-corbier.com",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.073666+01:00",
+  "fetched_at": "2026-12-16T08:21:32.602889+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -90,6 +90,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/fr/le-corbier.details.json",
+  "lift_history": "history/fr/le-corbier.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-09",
@@ -105,9 +106,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T16:00:00+01:00",
+    "valid_from": "2026-12-15T16:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

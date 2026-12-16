@@ -16,7 +16,7 @@
   "website": "https://www.valdallos.com",
   "linked_area": "espace-lumiere",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.074409+01:00",
+  "fetched_at": "2026-12-16T08:21:32.603668+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -92,6 +92,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/fr/val-d-allos.details.json",
+  "lift_history": "history/fr/val-d-allos.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-12",
@@ -107,16 +108,22 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T16:00:00+01:00",
-    "valid_from": "2026-12-14T16:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T16:00:00+01:00",
+    "valid_from": "2026-12-15T16:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

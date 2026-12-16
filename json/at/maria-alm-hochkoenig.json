@@ -16,7 +16,7 @@
   "website": "https://www.hochkoenig.at",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:30.037356+01:00",
+  "fetched_at": "2026-12-16T08:21:35.914575+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 125,
@@ -83,6 +83,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/at/hochkoenig.details.json",
+  "lift_history": "history/at/hochkoenig.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-04",

@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "espot",
   "country": "es",
-  "fetched_at": "2026-12-15T13:41:27.085465+01:00",
+  "fetched_at": "2026-12-16T08:21:32.616177+01:00",
   "updated_at": null,
   "source": "https://pirineu365.cat/",
   "lifts": [
-    {
-      "id": "lift-debutants-ii",
-      "ref": null,
-      "name": "Debutants II",
-      "type": "carpet",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 160,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1910,
-      "map_top_m": 1930,
-      "stations": null
-    },
     {
       "id": "lift-debutants-i",
       "ref": null,
@@ -34,6 +19,21 @@
       "top_m": null,
       "map_bottom_m": 1884,
       "map_top_m": 1911,
+      "stations": null
+    },
+    {
+      "id": "lift-debutants-ii",
+      "ref": null,
+      "name": "Debutants II",
+      "type": "carpet",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 160,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1910,
+      "map_top_m": 1930,
       "stations": null
     },
     {

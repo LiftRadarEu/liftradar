@@ -16,7 +16,7 @@
   },
   "website": "https://nordkette.com",
   "status": "open",
-  "fetched_at": "2026-12-15T13:42:59.386463+01:00",
+  "fetched_at": "2026-12-16T08:23:27.620250+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,26 +28,26 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 2,
     "total": 6
   },
   "slopes": {
-    "open": 1,
+    "open": 0,
     "total": 8,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 11
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 2
     },
     "funicular": {
@@ -57,7 +57,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 0,
       "total": 1,
       "open_km": null,
       "total_km": null
@@ -83,6 +83,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/at/nordkette-innsbruck.details.json",
+  "lift_history": "history/at/nordkette-innsbruck.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-01",
@@ -114,9 +115,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

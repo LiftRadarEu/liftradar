@@ -17,7 +17,7 @@
   "website": "https://www.jasna.sk",
   "ski_region": "tatry-mountain-resorts",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.078405+01:00",
+  "fetched_at": "2026-12-16T08:21:32.608337+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -33,9 +33,9 @@
     "total": 21
   },
   "slopes": {
-    "open": 18,
+    "open": 20,
     "total": 40,
-    "open_km": 25.9,
+    "open_km": 28.9,
     "total_km": 51
   },
   "lifts_by_type": {
@@ -64,9 +64,9 @@
       "total_km": 28
     },
     "intermediate": {
-      "open": 5,
+      "open": 7,
       "total": 14,
-      "open_km": 5.3,
+      "open_km": 8.3,
       "total_km": 18
     },
     "difficult": {
@@ -78,28 +78,41 @@
   },
   "lifts_updated_at": null,
   "details": "json/sk/jasna.details.json",
+  "lift_history": "history/sk/jasna.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "SK-05",
     "region": "Nízke Tatry - západ",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
-      "new_snow",
-      "wind_slab",
-      "persistent_weak_layers"
+      "wet_snow",
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-16T00:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-17T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

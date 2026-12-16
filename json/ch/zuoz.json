@@ -15,7 +15,7 @@
   "website": "https://www.zuozski.ch",
   "ski_region": "engadin-st-moritz",
   "status": "closed",
-  "fetched_at": "2026-12-15T13:41:27.067931+01:00",
+  "fetched_at": "2026-12-15T09:40:47.481476+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -91,6 +91,7 @@
   },
   "lifts_updated_at": "2026-12-12T12:25:00+01:00",
   "details": "json/ch/zuoz.details.json",
+  "lift_history": "history/ch/zuoz.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-7113",

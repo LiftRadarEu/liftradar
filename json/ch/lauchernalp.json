@@ -14,10 +14,10 @@
   },
   "website": "https://www.loetschental.ch",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.067272+01:00",
+  "fetched_at": "2026-12-16T08:21:32.595370+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 147,
+    "mountain_cm": 141,
     "valley_cm": 14,
     "fresh_cm": null,
     "last_snowfall": "2026-12-13",
@@ -36,7 +36,7 @@
       {
         "name": "Lauchernalp",
         "elevation_m": 1968,
-        "depth_cm": 65,
+        "depth_cm": 62,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -45,7 +45,7 @@
       {
         "name": "Gandegg",
         "elevation_m": 2720,
-        "depth_cm": 147,
+        "depth_cm": 141,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -105,8 +105,9 @@
       "total_km": 8
     }
   },
-  "lifts_updated_at": "2026-12-15T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-16T08:16:00+01:00",
   "details": "json/ch/lauchernalp.details.json",
+  "lift_history": "history/ch/lauchernalp.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-05",
@@ -122,23 +123,23 @@
   "avalanche": {
     "region_id": "CH-4211",
     "region": "Leukerbad - Lötschental",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow",
+      "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-15T08:00:00+01:00",
-    "valid_from": "2026-12-15T08:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-16T08:00:00+01:00",
+    "valid_from": "2026-12-16T08:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

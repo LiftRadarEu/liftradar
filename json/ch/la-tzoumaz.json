@@ -16,7 +16,7 @@
   "website": "https://www.latzoumaz.ch",
   "linked_area": "4-vallees",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.067235+01:00",
+  "fetched_at": "2026-12-16T08:21:32.595325+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -51,7 +51,7 @@
     "total": 8
   },
   "slopes": {
-    "open": 10,
+    "open": 11,
     "total": 13,
     "open_km": null,
     "total_km": 55
@@ -76,7 +76,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 3,
       "total": 4,
       "open_km": null,
       "total_km": null
@@ -88,28 +88,30 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T07:47:00+01:00",
+  "lifts_updated_at": "2026-12-16T08:13:00+01:00",
   "details": "json/ch/la-tzoumaz.details.json",
+  "lift_history": "history/ch/la-tzoumaz.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-4115",
     "region": "Martigny - Verbier",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow"
+      "persistent_weak_layers",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-15T08:00:00+01:00",
-    "valid_from": "2026-12-15T08:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-16T08:00:00+01:00",
+    "valid_from": "2026-12-16T08:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

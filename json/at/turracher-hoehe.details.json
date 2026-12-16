@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "turracher-hoehe",
   "country": "at",
-  "fetched_at": "2026-12-15T13:42:08.633657+01:00",
-  "updated_at": "2026-12-15T13:06:04+01:00",
+  "fetched_at": "2026-12-16T08:22:25.421622+01:00",
+  "updated_at": "2026-12-15T15:55:01+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -650,7 +650,7 @@
       "name": "6 Schafkopfabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 500,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -710,7 +710,7 @@
       "name": "37 Alibi für Fis Abfahrt",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

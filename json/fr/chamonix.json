@@ -18,12 +18,12 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.073971+01:00",
+  "fetched_at": "2026-12-16T08:21:32.603217+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 300,
     "valley_cm": 5,
-    "fresh_cm": 15,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-14",
     "condition": "Fraîche",
     "condition_type": "fresh",
@@ -68,7 +68,7 @@
         "name": "Flégère",
         "elevation_m": 2385,
         "depth_cm": 182,
-        "fresh_cm": 15,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -94,7 +94,7 @@
       {
         "name": "Grands Montets",
         "elevation_m": 2765,
-        "depth_cm": 280,
+        "depth_cm": 260,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Douce",
@@ -107,7 +107,7 @@
     "total": 63
   },
   "slopes": {
-    "open": 68,
+    "open": 76,
     "total": 116,
     "open_km": null,
     "total_km": 139
@@ -150,13 +150,13 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 18,
+      "open": 24,
       "total": 46,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 6,
+      "open": 8,
       "total": 17,
       "open_km": null,
       "total_km": null
@@ -164,6 +164,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/fr/chamonix.details.json",
+  "lift_history": "history/fr/chamonix.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-03",
@@ -174,20 +175,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2600,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2600,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-14T16:00:00+01:00",
-    "valid_from": "2026-12-14T16:00:00+01:00",
-    "valid_until": "2026-12-15T18:00:00+01:00"
+    "published_at": "2026-12-15T15:00:00+01:00",
+    "valid_from": "2026-12-15T15:00:00+01:00",
+    "valid_until": "2026-12-16T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

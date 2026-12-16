@@ -18,7 +18,7 @@
   "website": "https://www.visitfiemme.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.068327+01:00",
+  "fetched_at": "2026-12-16T08:21:32.596726+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -30,18 +30,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 20,
+    "open": 21,
     "total": 22
   },
   "slopes": {
-    "open": 45,
+    "open": 46,
     "total": 58,
     "open_km": null,
     "total_km": 64
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
@@ -65,7 +65,7 @@
       "total_km": 22
     },
     "intermediate": {
-      "open": 22,
+      "open": 23,
       "total": 28,
       "open_km": null,
       "total_km": null
@@ -77,8 +77,9 @@
       "total_km": 10
     }
   },
-  "lifts_updated_at": "2026-12-15T11:20:20.888041+01:00",
+  "lifts_updated_at": "2026-12-16T07:20:12.985915+01:00",
   "details": "json/it/val-di-fiemme.details.json",
+  "lift_history": "history/it/val-di-fiemme.lifts.json",
   "season": {
     "opens": {
       "date": "2026-11-28",
@@ -107,9 +108,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-14T17:00:00+01:00",
-    "valid_from": "2026-12-14T17:00:00+01:00",
-    "valid_until": "2026-12-15T17:00:00+01:00"
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

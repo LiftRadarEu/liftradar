@@ -15,7 +15,7 @@
   },
   "website": "https://pirineu365.cat/espot/inici/",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.085465+01:00",
+  "fetched_at": "2026-12-16T08:21:32.616177+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -72,34 +72,14 @@
   },
   "lifts_updated_at": null,
   "details": "json/es/espot.details.json",
+  "lift_history": "history/es/espot.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "ES-CT-PA",
-    "region": "Pallaresa",
-    "danger_level": null,
-    "danger": null,
-    "ratings": [
-      {
-        "level": "no_snow",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-14T00:00:00+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-15T23:59:59.999999+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://pirineu365.cat/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.icgc.cat/",
         "attribution_required": null
       }
     ],

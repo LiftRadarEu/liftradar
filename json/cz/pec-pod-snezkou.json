@@ -16,7 +16,7 @@
   "website": "https://www.skiresort.cz",
   "ski_region": "skiresort-cerna-hora-pec",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.071744+01:00",
+  "fetched_at": "2026-12-16T08:21:32.600747+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 140,
@@ -28,40 +28,40 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 10,
     "total": 14
   },
   "slopes": {
-    "open": 6,
+    "open": 11,
     "total": 20,
-    "open_km": 5.2,
+    "open_km": 8.6,
     "total_km": 15
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 3,
+      "open": 6,
       "total": 10
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 7,
       "total": 10,
-      "open_km": 2.9,
+      "open_km": 4.1,
       "total_km": 6
     },
     "intermediate": {
-      "open": 2,
+      "open": 4,
       "total": 9,
-      "open_km": 2.3,
+      "open_km": 4.5,
       "total_km": 8
     },
     "difficult": {
@@ -73,38 +73,14 @@
   },
   "lifts_updated_at": null,
   "details": "json/cz/pec-pod-snezkou.details.json",
+  "lift_history": "history/cz/pec-pod-snezkou.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "CZ-04",
-    "region": "Krkonoše",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "new_snow",
-      "wind_slab",
-      "wet_snow"
-    ],
-    "published_at": "2026-12-15T07:42:00+01:00",
-    "valid_from": "2026-12-15T07:42:00+01:00",
-    "valid_until": "2026-12-16T07:42:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],

@@ -14,15 +14,15 @@
   },
   "website": "https://www.norwaysbest.com/nn/myrkdalen/skisenter",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.081991+01:00",
+  "fetched_at": "2026-12-16T08:21:32.612428+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
     "valley_cm": 50,
-    "fresh_cm": 7,
+    "fresh_cm": 15,
     "last_snowfall": null,
-    "condition": "Våt snø",
-    "condition_type": "wet",
+    "condition": "Nysnø og nypreparert",
+    "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
@@ -65,8 +65,9 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T07:12:38+01:00",
+  "lifts_updated_at": "2026-12-16T07:06:02+01:00",
   "details": "json/no/myrkdalen.details.json",
+  "lift_history": "history/no/myrkdalen.lifts.json",
   "season": {
     "opens": {
       "date": "2026-11-27",
@@ -82,22 +83,23 @@
   "avalanche": {
     "region_id": "NO-3031",
     "region": "Voss",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "wet_snow"
     ],
-    "published_at": "2026-12-14T15:31:09+01:00",
-    "valid_from": "2026-12-15T00:00:00+01:00",
-    "valid_until": "2026-12-15T23:59:59+01:00"
+    "published_at": "2026-12-15T15:37:25+01:00",
+    "valid_from": "2026-12-16T00:00:00+01:00",
+    "valid_until": "2026-12-16T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "soelden",
   "country": "at",
-  "fetched_at": "2026-12-15T13:41:27.062284+01:00",
-  "updated_at": "2026-12-15T13:06:03+01:00",
+  "fetched_at": "2026-12-16T08:21:32.589630+01:00",
+  "updated_at": "2026-12-16T08:01:22+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -575,7 +575,7 @@
       "name": "Piste Nr. 8",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1400,
       "map_length_m": 3810,
       "map_bottom_m": 1493,
@@ -731,7 +731,7 @@
       "name": "Piste Nr. 18",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1500,
       "map_length_m": 1560,
       "map_bottom_m": 2377,

@@ -14,7 +14,7 @@
   },
   "website": "https://www.klippitz.at",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.066141+01:00",
+  "fetched_at": "2026-12-16T08:21:32.593727+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,9 +30,9 @@
     "total": 6
   },
   "slopes": {
-    "open": 3,
+    "open": 5,
     "total": 13,
-    "open_km": 3.5,
+    "open_km": 7.3,
     "total_km": 28
   },
   "lifts_by_type": {
@@ -57,9 +57,9 @@
       "total_km": 3
     },
     "easy": {
-      "open": 3,
+      "open": 5,
       "total": 9,
-      "open_km": 3.5,
+      "open_km": 7.3,
       "total_km": null
     },
     "intermediate": {
@@ -69,8 +69,9 @@
       "total_km": 6
     }
   },
-  "lifts_updated_at": "2026-12-15T13:06:30+01:00",
+  "lifts_updated_at": "2026-12-15T15:35:57+01:00",
   "details": "json/at/klippitztoerl.details.json",
+  "lift_history": "history/at/klippitztoerl.lifts.json",
   "season": null,
   "avalanche": null,
   "sources": [],

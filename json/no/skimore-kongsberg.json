@@ -15,7 +15,7 @@
   },
   "website": "https://kongsberg.skimore.no",
   "status": "open",
-  "fetched_at": "2026-12-15T13:41:27.083524+01:00",
+  "fetched_at": "2026-12-16T08:21:32.614104+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -64,6 +64,7 @@
   },
   "lifts_updated_at": null,
   "details": "json/no/skimore-kongsberg.details.json",
+  "lift_history": "history/no/skimore-kongsberg.lifts.json",
   "season": {
     "opens": {
       "date": "2026-11-28",
