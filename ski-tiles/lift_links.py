@@ -60,9 +60,10 @@ COLOURS = {
 }  # fmt: skip
 ROMAN = re.compile(r"\b(i{1,3}|iv|v|vi{0,3}|[1-9])\b$")
 SECTION = re.compile(r"^t[1-9]$")  # a French tronçon (section) at a lift's name's end: "Jandri T1", "T2"
-CODE = re.compile(r"^\s*([A-Za-z]{0,2}\d{1,3}[a-z]?|[IVX]{1,4}|[A-Z])[.)]?(\s+(?=\S)|$)")
+# A number may end in a capital letter as well ("3B Skiweg Seilbahn", "14A - F. Brignone", "1L • Leysin-Berneuse").
+CODE = re.compile(r"^\s*([A-Za-z]{0,2}\d{1,3}[A-Za-z]?|[IVX]{1,4}|[A-Z])[.)]?(\s+(?=\S)|$)")
 NUMBER = re.compile(r"\b(?:nr\.?|no\.?|piste|pista|skiroute)\s*(\d{1,3}[a-z]?)\b", re.IGNORECASE)
-TYPE_CODE = re.compile(r"^\d+[A-Z]{2,}\b")  # 10EUB, 6SK: a lift type, not a number
+TYPE_CODE = re.compile(r"^(\d+[A-Z]{2,}|3S)\b")  # 10EUB, 6SK, a 3S gondola: a lift type, not a number
 # Kinds of slope that mustn't match each other: a ski way isn't a practice area.
 CATEGORIES = [
     ("way", ("skiweg", "schiweg", "verbindung", "umfahrung", "ziehweg", "zubringer")),
