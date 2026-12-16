@@ -313,6 +313,7 @@
   },
   "lifts_updated_at": "2026-12-03T16:39:17+01:00",
   "details": "json/at/hintertux.details.json",
+  "lift_history": "history/at/hintertux.lifts.json",
   "avalanche": {
     "region_id": "AT-07-23-02",
     "region": "Zillertal Alps Northwest",
@@ -406,7 +407,8 @@
     length. A <code>status</code> is <code>open</code>, <code>closed</code>, <code>preparation</code> or <code>unknown</code>.
     The <code>map_…</code> values are measured on OpenSkiData's map (ODbL), and <code>bottom</code> and <code>top</code>
     are the ski area's lowest and highest points. Most other resorts have the file too, with only <code>bottom</code> and
-    <code>top</code>, and <code>lifts</code> and <code>slopes</code> <code>null</code>.</p>
+    <code>top</code>, and <code>lifts</code> and <code>slopes</code> <code>null</code>. The index has each resort's
+    <code>details</code> as well: to read the lists of many resorts, ask only for the files it names.</p>
   <pre><code>{
   "id": "hintertux", "country": "at",
   "fetched_at": "2026-12-03T19:56:57.180819+01:00", "updated_at": "2026-12-03T16:39:17+01:00",
@@ -439,7 +441,8 @@
 
   <h3 id="lift-history"><span data-i18n>Lift by lift</span> <span class="may-change" data-i18n>may change</span></h3>
   <pre><code>GET https://liftradar.eu/history/&lt;country&gt;/&lt;id&gt;.lifts.json</code></pre>
-  <p data-i18n="api-lift-history">When each lift opened and closed, for the resorts with a <a href="#details">details file</a>, over
+  <p data-i18n="api-lift-history">When each lift opened and closed, for the resorts with a <a href="#details">details file</a>
+    (the report's and the index's <code>lift_history</code> then give the address; a resort without it has no such file), over
     this season and the last, since 21 November 2026: <code>lifts</code> (each lift's <code>id</code>, <code>ref</code>, <code>name</code>,
     <code>type</code>, <code>first_seen</code>, and <code>last_seen</code>, <code>null</code> while it's listed) and
     <code>changes</code>, one list per value as in the <a href="#history">history</a>: <code>time</code>, <code>lift</code>

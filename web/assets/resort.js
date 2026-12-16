@@ -687,11 +687,12 @@ async function loadHistory(r) {
   return /** @type {ResortHistory} */ (await response.json()).runs;
 }
 
-// Experimental: when each lift opened and closed (history/<country>/<id>.lifts.json), where the source lists its
+// Experimental: when each lift opened and closed (the file `lift_history` names), where the source lists its
 // lifts; null without one.
 /** @param {Resort} r @returns {Promise<LiftHistory | null>} */
 async function loadLiftHistory(r) {
-  const response = await fetch(`/history/${r.country}/${r.id}.lifts.json`, { cache: "no-cache" });
+  if (!r.lift_history) return null;
+  const response = await fetch(`/${r.lift_history}`, { cache: "no-cache" });
   return response.ok ? response.json() : null;
 }
 

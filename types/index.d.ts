@@ -50,6 +50,14 @@ export type Conditions = SourceRef[]
  * Pages with the resort's fixed information only: the size of its ski area, slope lengths.
  */
 export type ResortInfo = SourceRef[]
+/**
+ * Experimental, may change or go away without notice: the path (from the site's root) of a file listing every lift and slope with its status (resort-details.schema.json). Left out when the resort's sources don't list them, or this run couldn't read them (a file with only the resort's bottom and top may still be there).
+ */
+export type Details = string
+/**
+ * Experimental, may change or go away without notice: the path (from the site's root) of the file with when each of the resort's lifts opened and closed (lift-history.schema.json). Left out when its sources have never listed its lifts: then there's no such file to read.
+ */
+export type LiftHistory = string
 export type Resorts = IndexResort[]
 
 export interface SnowConditionsForAllResorts {
@@ -58,8 +66,8 @@ generated_at: GeneratedAt
 resorts: Resorts
 }
 /**
- * What the site's table, map and sources page read of a report, and the groups it's in (for API clients);
- * the rest is in the resort's own file.
+ * What the site's table, map and sources page read of a report, the groups it's in (for API clients) and which
+ * of its other files exist; the rest is in the resort's own file.
  */
 export interface IndexResort {
 id: Id
@@ -78,6 +86,8 @@ slopes: (SlopeCounts | null)
 avalanche: (IndexAvalanche | null)
 sources: Sources
 source_details: SourceDetails
+details?: Details
+lift_history?: LiftHistory
 }
 /**
  * A point in the ski area (or its main village), for maps.

@@ -5,7 +5,7 @@
 
 import * as maplibregl from "maplibre-gl";
 import { darkMode, firstLabel, hoverTip } from "./basemap.js";
-import { resortKey, SKI_URL } from "./data.js";
+import { loadIndex, resortKey, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
@@ -207,7 +207,8 @@ function skiLabel({ properties: p }) {
 // tips: false for no tooltips (the map page, where a click on the area shows the resort). The resorts'
 // outlines go in the source "ski-areas" and their links in "ski-links" (the map page fills them).
 // Resolves once the tiles of the first view are drawn, with the features of every tile loaded (it grows as more load).
-// onStates: called when the statuses of a resort in view have loaded (for a legend).
+// onStates: called when the statuses of a resort in view have loaded (for a legend). index: the page's, when it has
+// it (otherwise it's loaded here), for which resorts have a details file to ask for.
 function skiLayers(
   map,
   ski,
@@ -217,6 +218,7 @@ function skiLayers(
     minZoom = SKI_MIN_ZOOM,
     tips = true,
     onStates = /** @type {(() => void) | null} */ (null),
+    index = /** @type {Index | Promise<Index> | null} */ (null),
   } = {},
 ) {
   const empty = { type: "FeatureCollection", features: [] };
@@ -264,12 +266,19 @@ function skiLayers(
       p.heights = `${p.bottom} → ${p.top} m (${p.top - p.bottom} m)`;
     }
   };
+  // The resorts with a details file that lists their lifts and slopes (the index's `details`), so that only theirs
+  // are asked for; null when the index can't be read, or is older than `details` in it: every resort's then.
+  const listed = Promise.resolve(index ?? loadIndex())
+    .then((i) => (i.resorts.some((r) => r.details) ? new Set(i.resorts.filter((r) => r.details).map(resortKey)) : null))
+    .catch(() => null);
   /** @param {SkiTile} tile */
-  const loadStates = (tile) => {
+  const loadStates = async (tile) => {
+    const keys = await listed;
     for (const f of [...tile.lifts, ...tile.runs]) {
       const resort = f.item?.split("/").slice(0, 2).join("/");
       if (!resort || asked.has(resort)) continue;
       asked.add(resort);
+      if (keys && !keys.has(resort)) continue;
       fetch(`/json/${resort}.details.json`, { cache: "no-cache" })
         .then((response) => (response.ok ? /** @type {Promise<ResortDetails>} */ (response.json()) : null))
         .then((details) => {
