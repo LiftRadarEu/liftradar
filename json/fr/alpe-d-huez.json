@@ -16,7 +16,7 @@
   },
   "website": "https://www.alpedhuez.com",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.550428+01:00",
+  "fetched_at": "2026-12-16T13:41:31.653442+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 190,
@@ -32,8 +32,8 @@
         "depth_cm": 68,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Dure",
+        "condition_type": "hard"
       },
       {
         "name": "Pic Blanc",
@@ -50,8 +50,8 @@
         "depth_cm": 15,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraiche",
-        "condition_type": "fresh"
+        "condition": "Dure",
+        "condition_type": "hard"
       },
       {
         "name": "Auris",
@@ -68,8 +68,8 @@
         "depth_cm": 10,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Dure",
+        "condition_type": "hard"
       },
       {
         "name": "Vaujany – Montfrais",
@@ -77,8 +77,8 @@
         "depth_cm": 53,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Dure",
+        "condition_type": "hard"
       },
       {
         "name": "Dôme des Rousses",
@@ -92,11 +92,11 @@
     ]
   },
   "lifts": {
-    "open": 47,
+    "open": 49,
     "total": 52
   },
   "slopes": {
-    "open": 69,
+    "open": 71,
     "total": 87,
     "open_km": null,
     "total_km": 250
@@ -111,7 +111,7 @@
       "total": 10
     },
     "chairlift": {
-      "open": 13,
+      "open": 14,
       "total": 17
     },
     "drag_lift": {
@@ -119,7 +119,7 @@
       "total": 9
     },
     "gondola": {
-      "open": 11,
+      "open": 12,
       "total": 12
     },
     "other": {
@@ -129,13 +129,13 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 45,
+      "open": 46,
       "total": 58,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 18,
+      "open": 19,
       "total": 22,
       "open_km": null,
       "total_km": null

@@ -14,7 +14,7 @@
   },
   "website": "https://www.les2alpes.com",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.549323+01:00",
+  "fetched_at": "2026-12-16T13:41:31.652685+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,11 +26,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 37,
+    "open": 34,
     "total": 44
   },
   "slopes": {
-    "open": 67,
+    "open": 59,
     "total": 112,
     "open_km": null,
     "total_km": 220
@@ -49,7 +49,7 @@
       "total": 16
     },
     "drag_lift": {
-      "open": 11,
+      "open": 9,
       "total": 17
     },
     "funicular": {
@@ -57,7 +57,7 @@
       "total": 1
     },
     "gondola": {
-      "open": 3,
+      "open": 2,
       "total": 3
     },
     "other": {
@@ -67,19 +67,19 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 49,
+      "open": 43,
       "total": 72,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 14,
+      "open": 13,
       "total": 23,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 3,
+      "open": 2,
       "total": 14,
       "open_km": null,
       "total_km": null

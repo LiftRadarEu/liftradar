@@ -14,7 +14,7 @@
   },
   "website": "https://www.suomutunturi.fi",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.557721+01:00",
+  "fetched_at": "2026-12-16T13:41:31.657540+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,12 +31,31 @@
   },
   "slopes": {
     "open": 3,
-    "total": 11,
+    "total": 10,
     "open_km": null,
     "total_km": 14
   },
   "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": null,
+      "total": 3,
+      "open_km": null,
+      "total_km": null
+    },
+    "intermediate": {
+      "open": null,
+      "total": 4,
+      "open_km": null,
+      "total_km": null
+    },
+    "difficult": {
+      "open": null,
+      "total": 3,
+      "open_km": null,
+      "total_km": null
+    }
+  },
   "lifts_updated_at": null,
   "season": null,
   "avalanche": null,

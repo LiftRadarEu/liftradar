@@ -15,7 +15,7 @@
   },
   "website": "https://cervenohorskesedlo.eu",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.546235+01:00",
+  "fetched_at": "2026-12-16T13:41:31.650747+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -42,11 +42,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 5
     }
   },
@@ -68,12 +68,35 @@
   "details": "json/cz/cervenohorske-sedlo.details.json",
   "lift_history": "history/cz/cervenohorske-sedlo.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "CZ-06",
+    "region": "Jeseníky",
+    "danger_level": 1,
+    "danger": "low",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wet_snow"
+    ],
+    "published_at": "2026-12-16T08:18:00+01:00",
+    "valid_from": "2026-12-16T08:18:00+01:00",
+    "valid_until": "2026-12-17T08:18:00+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],

@@ -15,33 +15,33 @@
   "website": "https://www.saintfrancoislongchamp.com",
   "linked_area": "grand-domaine",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.548589+01:00",
+  "fetched_at": "2026-12-16T13:41:31.652202+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 80,
-    "valley_cm": 30,
+    "mountain_cm": 70,
+    "valley_cm": 23,
     "fresh_cm": null,
     "last_snowfall": "2026-12-12",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
+    "condition": "Douce",
+    "condition_type": "packed",
     "stations": [
       {
         "name": "Station",
         "elevation_m": 1650,
-        "depth_cm": 30,
+        "depth_cm": 23,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "Altitude",
         "elevation_m": 2550,
-        "depth_cm": 80,
+        "depth_cm": 70,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
+        "condition": null,
+        "condition_type": null
       }
     ]
   },

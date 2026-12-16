@@ -14,7 +14,7 @@
   },
   "website": "https://vuokatti.fi",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.609809+01:00",
+  "fetched_at": "2026-12-16T13:41:31.657311+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -36,34 +36,36 @@
     ]
   },
   "lifts": {
-    "open": 5,
-    "total": 10
+    "open": 4,
+    "total": 9
   },
   "slopes": {
-    "open": 5,
-    "total": 17,
-    "open_km": 1.6,
-    "total_km": 11
+    "open": 3,
+    "total": 14,
+    "open_km": null,
+    "total_km": null
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 2,
-      "total": 2
+  "lifts_by_type": null,
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": null,
+      "total": 7,
+      "open_km": null,
+      "total_km": null
     },
-    "chairlift": {
-      "open": 0,
-      "total": 2
+    "intermediate": {
+      "open": null,
+      "total": 6,
+      "open_km": null,
+      "total_km": null
     },
-    "drag_lift": {
-      "open": 2,
-      "total": 5
-    },
-    "other": {
-      "open": 1,
-      "total": 1
+    "difficult": {
+      "open": null,
+      "total": 1,
+      "open_km": null,
+      "total_km": null
     }
   },
-  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
   "avalanche": null,

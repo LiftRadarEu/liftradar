@@ -12,15 +12,15 @@
   "website": "https://www.lessaisies.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.548449+01:00",
+  "fetched_at": "2026-12-16T13:41:31.652107+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 97,
     "valley_cm": 64,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
+    "condition": "Douce",
+    "condition_type": "packed",
     "stations": [
       {
         "name": "Sommet de Brichou",
@@ -28,8 +28,8 @@
         "depth_cm": 97,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "Col des Saisies",
@@ -37,8 +37,8 @@
         "depth_cm": 64,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
+        "condition": "Douce",
+        "condition_type": "packed"
       }
     ]
   },
@@ -79,15 +79,15 @@
     },
     "intermediate": {
       "open": 11,
-      "total": 20,
+      "total": 19,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
       "open": 2,
-      "total": 4,
-      "open_km": 1.8,
-      "total_km": 4
+      "total": 5,
+      "open_km": null,
+      "total_km": null
     }
   },
   "lifts_updated_at": null,

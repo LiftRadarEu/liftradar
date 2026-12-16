@@ -16,7 +16,7 @@
   "website": "https://www.ok-bergbahnen.com",
   "ski_region": "oberstdorf-kleinwalsertal",
   "status": "closed",
-  "fetched_at": "2026-12-16T09:41:03.558422+01:00",
+  "fetched_at": "2026-12-16T13:41:31.658004+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -42,12 +42,43 @@
   "lifts_updated_at": null,
   "lift_history": "history/de/fellhorn-kanzelwand.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "DE-BY-12",
+    "region": "Allgäu Alps Central",
+    "danger_level": 3,
+    "danger": "considerable",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 1600,
+        "period": "all_day"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 1600,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "gliding_snow",
+      "wet_snow",
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.ok-bergbahnen.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.lawinenwarndienst.bayern.de/",
         "attribution_required": null
       }
     ],

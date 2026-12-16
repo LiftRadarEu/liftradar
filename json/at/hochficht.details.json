@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochficht",
   "country": "at",
-  "fetched_at": "2026-12-16T08:21:32.593569+01:00",
-  "updated_at": "2026-12-15T16:21:22+01:00",
+  "fetched_at": "2026-12-16T13:41:31.645350+01:00",
+  "updated_at": "2026-12-16T10:53:35+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -293,7 +293,7 @@
       "name": "7b Zwieselweg",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": 800,
       "map_length_m": 630,
       "map_bottom_m": 955,

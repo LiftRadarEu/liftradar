@@ -13,8 +13,8 @@
     "lon": 10.0149
   },
   "website": "https://www.nuovalizzola.it/",
-  "status": "closed",
-  "fetched_at": "2026-12-16T09:41:03.544064+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-16T13:41:31.649514+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,24 +30,14 @@
     "total": 5
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 10,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 22
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 0,
-      "total": 1
-    },
-    "chairlift": {
-      "open": 0,
-      "total": 4
-    }
-  },
+  "lifts_by_type": null,
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/it/lizzola.details.json",
   "lift_history": "history/it/lizzola.lifts.json",
   "season": {
     "opens": {
@@ -81,15 +71,16 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.nuovalizzola.it/",
-        "attribution_required": null
-      },
-      {
         "url": "https://bollettini.aineva.it/",
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.nuovalizzola.it/",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

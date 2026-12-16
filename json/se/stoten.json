@@ -13,10 +13,10 @@
   },
   "website": "https://www.stoten.se/",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.563409+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-16T13:41:31.661251+01:00",
+  "status_from": "2026-12-16T09:41:03.563409+01:00",
   "snow": {
-    "mountain_cm": 60,
+    "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
@@ -73,7 +73,6 @@
     }
   },
   "lifts_updated_at": null,
-  "details": "json/se/stoten.details.json",
   "lift_history": "history/se/stoten.lifts.json",
   "season": null,
   "avalanche": null,

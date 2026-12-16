@@ -15,16 +15,16 @@
   },
   "website": "https://www.glacier3000.ch",
   "ski_region": "gstaad",
-  "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.538935+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-16T13:41:31.646251+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 358,
-    "valley_cm": 358,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-12",
-    "condition": "powder",
-    "condition_type": "powder",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "in place",
@@ -47,46 +47,46 @@
     ]
   },
   "lifts": {
-    "open": 10,
+    "open": 0,
     "total": 11
   },
   "slopes": {
-    "open": 10,
+    "open": 0,
     "total": 17,
-    "open_km": 20.5,
+    "open_km": 0.0,
     "total_km": 32
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 2,
+      "open": 0,
       "total": 3
     },
     "chairlift": {
-      "open": 3,
+      "open": 0,
       "total": 3
     },
     "drag_lift": {
-      "open": 5,
+      "open": 0,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 0,
       "total": 6,
-      "open_km": 9.7,
+      "open_km": 0.0,
       "total_km": 10
     },
     "intermediate": {
-      "open": 3,
+      "open": 0,
       "total": 4,
-      "open_km": 3.8,
+      "open_km": 0.0,
       "total_km": 6
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 4,
-      "open_km": 7.0,
+      "open_km": 0.0,
       "total_km": 10
     },
     "ski_route": {
@@ -96,7 +96,7 @@
       "total_km": 6
     }
   },
-  "lifts_updated_at": "2026-12-16T09:05:00+01:00",
+  "lifts_updated_at": "2026-12-16T13:22:00+01:00",
   "details": "json/ch/glacier-3000.details.json",
   "lift_history": "history/ch/glacier-3000.lifts.json",
   "season": {

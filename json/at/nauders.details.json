@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "nauders",
   "country": "at",
-  "fetched_at": "2026-12-16T08:23:24.254860+01:00",
-  "updated_at": "2026-12-15T15:58:47+01:00",
+  "fetched_at": "2026-12-16T13:42:59.760715+01:00",
+  "updated_at": "2026-12-16T11:33:47+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "E Lärchenhanglift I",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1600,
       "capacity_per_hour": 1450,

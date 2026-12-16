@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fiemme",
   "country": "it",
-  "fetched_at": "2026-12-16T09:41:03.540911+01:00",
-  "updated_at": "2026-12-16T09:20:26.185763+01:00",
+  "fetched_at": "2026-12-16T13:41:31.647524+01:00",
+  "updated_at": "2026-12-16T11:23:21.782270+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -594,7 +594,7 @@
       "id": "urn:odhactivitypoi:dss:slope:8_1661503429",
       "ref": null,
       "name": "Cervo Fun Slope",
-      "difficulty": "intermediate",
+      "difficulty": "other",
       "colour": null,
       "status": "closed",
       "length_m": null,
@@ -786,7 +786,7 @@
       "id": "urn:odhactivitypoi:dss:slope:8_1661503380",
       "ref": null,
       "name": "Morea Snowpark",
-      "difficulty": "intermediate",
+      "difficulty": "other",
       "colour": null,
       "status": "open",
       "length_m": null,

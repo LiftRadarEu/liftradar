@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "madonna-di-campiglio",
   "country": "it",
-  "fetched_at": "2026-12-16T09:41:03.541349+01:00",
+  "fetched_at": "2026-12-16T13:41:31.647822+01:00",
   "updated_at": null,
   "source": "https://www.ski.it/",
   "lifts": [
@@ -202,6 +202,21 @@
       "stations": null
     },
     {
+      "id": "lift-patascoss",
+      "ref": null,
+      "name": "Patascoss",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1790,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1699,
+      "map_top_m": 2148,
+      "stations": null
+    },
+    {
       "id": "lift-pinzolo-campiglio-express-iii-colarin-patascoss",
       "ref": null,
       "name": "Pinzolo Campiglio express III Colarin-Patascoss",
@@ -274,21 +289,6 @@
       "top_m": null,
       "map_bottom_m": 1875,
       "map_top_m": 2087,
-      "stations": null
-    },
-    {
-      "id": "lift-patascoss",
-      "ref": null,
-      "name": "Patascoss",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1790,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1699,
-      "map_top_m": 2148,
       "stations": null
     },
     {

@@ -16,7 +16,7 @@
   },
   "website": "https://www.baqueira.es",
   "status": "no_report",
-  "fetched_at": "2026-12-16T09:41:30.512263+01:00",
+  "fetched_at": "2026-12-16T13:41:52.147549+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -42,10 +42,34 @@
   "lifts_updated_at": null,
   "lift_history": "history/es/baqueira-beret.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "ES-CT-L-01",
+    "region": "North and center of Aran",
+    "danger_level": 1,
+    "danger": "low",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-15T17:00:00+01:00",
+    "valid_from": "2026-12-15T17:00:00+01:00",
+    "valid_until": "2026-12-16T17:00:00+01:00"
+  },
   "sources": [],
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://lauegi.report/",
+        "attribution_required": null
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.baqueira.es/",

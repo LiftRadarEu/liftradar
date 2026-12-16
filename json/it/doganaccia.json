@@ -13,8 +13,8 @@
     "lon": 10.7758
   },
   "website": "https://www.doganaccia2000.it/",
-  "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.599927+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-16T13:41:31.649914+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,51 +26,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 0,
     "total": 6
   },
   "slopes": {
-    "open": 2,
+    "open": null,
     "total": 11,
     "open_km": null,
     "total_km": 15
   },
-  "lifts_by_type": {
-    "cable_car": {
-      "open": 1,
-      "total": 2
-    },
-    "carpet": {
-      "open": 1,
-      "total": 2
-    },
-    "drag_lift": {
-      "open": 1,
-      "total": 2
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 2,
-      "total": 6,
-      "open_km": null,
-      "total_km": null
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 3,
-      "open_km": null,
-      "total_km": null
-    },
-    "difficult": {
-      "open": 0,
-      "total": 2,
-      "open_km": null,
-      "total_km": null
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/it/doganaccia.details.json",
   "lift_history": "history/it/doganaccia.lifts.json",
   "season": null,
   "avalanche": null,

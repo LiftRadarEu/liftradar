@@ -15,7 +15,7 @@
   },
   "website": "https://www.yllas.fi",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.609566+01:00",
+  "fetched_at": "2026-12-16T13:41:31.657128+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -37,11 +37,11 @@
     ]
   },
   "lifts": {
-    "open": 11,
+    "open": 13,
     "total": 26
   },
   "slopes": {
-    "open": 11,
+    "open": 12,
     "total": 63,
     "open_km": null,
     "total_km": 53
@@ -54,10 +54,6 @@
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://ski.fi/",
-        "attribution_required": null
-      },
       {
         "url": "https://ski.yllas.fi/",
         "attribution_required": null

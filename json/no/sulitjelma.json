@@ -14,15 +14,15 @@
   },
   "website": "https://www.sulitjelma-fjellandsby.no/",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.613521+01:00",
+  "fetched_at": "2026-12-16T13:41:31.660309+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
     "valley_cm": null,
-    "fresh_cm": 15,
+    "fresh_cm": 3,
     "last_snowfall": null,
-    "condition": "Nysnø og nypreparert",
-    "condition_type": "fresh",
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -55,7 +55,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-08T15:42:05+01:00",
+  "lifts_updated_at": "2026-12-16T09:43:30+01:00",
   "details": "json/no/sulitjelma.details.json",
   "lift_history": "history/no/sulitjelma.lifts.json",
   "season": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "rauris",
   "country": "at",
-  "fetched_at": "2026-12-16T08:21:35.915511+01:00",
-  "updated_at": "2026-12-15T15:18:11+01:00",
+  "fetched_at": "2026-12-16T13:41:34.194026+01:00",
+  "updated_at": "2026-12-16T11:20:06+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "G Kreuzbodenlift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 350,
       "capacity_per_hour": 657,

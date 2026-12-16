@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grindelwald-wengen",
   "country": "ch",
-  "fetched_at": "2026-12-16T09:41:03.540502+01:00",
-  "updated_at": "2026-12-16T08:00:08+01:00",
+  "fetched_at": "2026-12-16T13:41:31.647228+01:00",
+  "updated_at": "2026-12-16T10:20:13+01:00",
   "source": "https://www.jungfrau.ch/",
   "lifts": [
     {
@@ -648,6 +648,54 @@
       "map_top_m": null
     },
     {
+      "id": "grindelwald_wengen_valleyRun_3_holenstein",
+      "ref": null,
+      "name": "3 Grindelwald Grund via Holenstein➔Aspen",
+      "difficulty": "other",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "grindelwald_wengen_valleyRun_21_aspen",
+      "ref": null,
+      "name": "21 Grindelwald Grund via Tschuggen➔Aspen",
+      "difficulty": "other",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "grindelwald_wengen_valleyRun_22_mettlen",
+      "ref": null,
+      "name": "22 Grindelwald Grund via Mettlen➔Brandegg",
+      "difficulty": "other",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "grindelwald_wengen_valleyRun_36_wengen",
+      "ref": null,
+      "name": "36 Wengen",
+      "difficulty": "other",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 150,
+      "map_bottom_m": 1287,
+      "map_top_m": 1301
+    },
+    {
       "id": "grindelwald_wengen_track_4_22_brandegg_-_grindelwald_grund",
       "ref": null,
       "name": "22 Brandegg - Grindelwald Grund",
@@ -850,54 +898,6 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
-    },
-    {
-      "id": "grindelwald_wengen_valleyRun_3_holenstein",
-      "ref": null,
-      "name": "3 Grindelwald Grund via Holenstein➔Aspen",
-      "difficulty": "other",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
-      "id": "grindelwald_wengen_valleyRun_21_aspen",
-      "ref": null,
-      "name": "21 Grindelwald Grund via Tschuggen➔Aspen",
-      "difficulty": "other",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
-      "id": "grindelwald_wengen_valleyRun_22_mettlen",
-      "ref": null,
-      "name": "22 Grindelwald Grund via Mettlen➔Brandegg",
-      "difficulty": "other",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
-      "id": "grindelwald_wengen_valleyRun_36_wengen",
-      "ref": null,
-      "name": "36 Wengen",
-      "difficulty": "other",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 150,
-      "map_bottom_m": 1287,
-      "map_top_m": 1301
     },
     {
       "id": "grindelwald_wengen_track_36_bumps",

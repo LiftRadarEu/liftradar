@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ischgl-silvretta-arena",
   "country": "at",
-  "fetched_at": "2026-12-16T09:42:50.700517+01:00",
-  "updated_at": "2026-12-16T09:38:01+01:00",
+  "fetched_at": "2026-12-16T13:42:51.688703+01:00",
+  "updated_at": "2026-12-16T13:37:13+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -206,7 +206,7 @@
       "ref": null,
       "name": "C1 Höllbodenbahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1265,
       "map_length_m": 1310,
       "capacity_per_hour": 4200,
@@ -1172,7 +1172,7 @@
       "name": "40a Palinkopf - Gampenalp",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3000,
       "map_length_m": null,
       "map_bottom_m": null,

@@ -14,8 +14,8 @@
     "lon": 13.465
   },
   "website": "https://www.campofelice.it/",
-  "status": "closed",
-  "fetched_at": "2026-12-16T08:21:32.597936+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-16T13:41:31.648524+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,34 +27,34 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 6,
     "total": 14
   },
   "slopes": {
-    "open": 0,
+    "open": 6,
     "total": 24,
-    "open_km": 0.0,
+    "open_km": 5.6,
     "total_km": 32
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 3
     },
     "chairlift": {
-      "open": 0,
+      "open": 4,
       "total": 9
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 0,
+      "open": 6,
       "total": 24,
-      "open_km": 0.0,
+      "open_km": 5.6,
       "total_km": 32
     }
   },

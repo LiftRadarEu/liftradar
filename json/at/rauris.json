@@ -14,19 +14,19 @@
   },
   "website": "https://www.hochalmbahnen.at",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:35.915511+01:00",
+  "fetched_at": "2026-12-16T13:41:34.194026+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 120,
+    "valley_cm": 10,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-14",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 9,
+    "open": 8,
     "total": 10
   },
   "slopes": {
@@ -41,7 +41,7 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 6,
+      "open": 5,
       "total": 6
     },
     "gondola": {
@@ -75,7 +75,7 @@
       "total_km": 5
     }
   },
-  "lifts_updated_at": "2026-12-15T15:18:11+01:00",
+  "lifts_updated_at": "2026-12-16T11:20:06+01:00",
   "details": "json/at/rauris.details.json",
   "lift_history": "history/at/rauris.lifts.json",
   "season": null,

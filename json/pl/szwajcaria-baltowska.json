@@ -14,7 +14,7 @@
   },
   "website": "https://szwajcariabaltowska.pl",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.547440+01:00",
+  "fetched_at": "2026-12-16T13:41:31.651558+01:00",
   "status_from": "2026-12-16T08:21:32.601985+01:00",
   "snow": {
     "mountain_cm": null,
@@ -47,7 +47,12 @@
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://szwajcariabaltowska.pl/",
+        "attribution_required": null
+      }
+    ],
     "resort_info": [
       {
         "url": "https://openskimap.org/",

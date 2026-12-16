@@ -14,7 +14,7 @@
   },
   "website": "https://www.brandnertal.at",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.537368+01:00",
+  "fetched_at": "2026-12-16T13:41:31.645200+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,9 +30,9 @@
     "total": 15
   },
   "slopes": {
-    "open": 11,
+    "open": 12,
     "total": 33,
-    "open_km": 28.9,
+    "open_km": 29.6,
     "total_km": 64
   },
   "lifts_by_type": {
@@ -55,9 +55,9 @@
   },
   "slopes_by_difficulty": {
     "ski_route": {
-      "open": 0,
+      "open": 1,
       "total": 8,
-      "open_km": 0.0,
+      "open_km": 0.6,
       "total_km": 16
     },
     "easy": {
@@ -79,7 +79,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-16T09:13:26+01:00",
+  "lifts_updated_at": "2026-12-16T10:16:22+01:00",
   "details": "json/at/brandnertal.details.json",
   "lift_history": "history/at/brandnertal.lifts.json",
   "season": null,

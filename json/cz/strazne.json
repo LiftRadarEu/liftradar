@@ -14,7 +14,7 @@
   },
   "website": "https://www.strazne.eu",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.546491+01:00",
+  "fetched_at": "2026-12-16T13:41:31.650916+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -65,12 +65,35 @@
   "details": "json/cz/strazne.details.json",
   "lift_history": "history/cz/strazne.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "CZ-04",
+    "region": "Krkonoše",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wet_snow"
+    ],
+    "published_at": "2026-12-16T08:02:00+01:00",
+    "valid_from": "2026-12-16T08:02:00+01:00",
+    "valid_until": "2026-12-17T08:02:00+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],

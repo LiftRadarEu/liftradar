@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obergurgl-hochgurgl",
   "country": "at",
-  "fetched_at": "2026-12-16T09:43:14.850457+01:00",
-  "updated_at": "2026-12-16T09:33:42+01:00",
+  "fetched_at": "2026-12-16T13:43:02.351904+01:00",
+  "updated_at": "2026-12-16T10:20:41+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -206,7 +206,7 @@
       "ref": null,
       "name": "SL Vorder Wurmkogllift II",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 180,
       "map_length_m": 340,
       "capacity_per_hour": 1000,
@@ -221,7 +221,7 @@
       "ref": null,
       "name": "SL Vorderer Wurmkogllift I",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 1530,
       "map_length_m": 1600,
       "capacity_per_hour": 962,

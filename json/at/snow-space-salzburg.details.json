@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "snow-space-salzburg",
   "country": "at",
-  "fetched_at": "2026-12-16T08:21:35.914919+01:00",
+  "fetched_at": "2026-12-16T13:41:34.193561+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -984,6 +984,30 @@
       "map_top_m": 1187
     },
     {
+      "id": "slope-14-kammabfahrt",
+      "ref": null,
+      "name": "14 Kammabfahrt",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-14-steilhang-mulde",
+      "ref": null,
+      "name": "14 Steilhang Mulde",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-15-kogelalmabfahrt",
       "ref": null,
       "name": "15 Kogelalmabfahrt",
@@ -1140,34 +1164,10 @@
       "map_top_m": null
     },
     {
-      "id": "slope-14-kammabfahrt",
-      "ref": null,
-      "name": "14 Kammabfahrt",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "slope-14-skiweg-topliner",
       "ref": null,
       "name": "14 Skiweg Topliner",
       "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
-      "id": "slope-14-steilhang-mulde",
-      "ref": null,
-      "name": "14 Steilhang Mulde",
-      "difficulty": "difficult",
       "colour": null,
       "status": "closed",
       "length_m": null,
@@ -1284,6 +1284,18 @@
       "map_top_m": 1802
     },
     {
+      "id": "slope-30-sonntagskogel",
+      "ref": null,
+      "name": "30 Sonntagskogel",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1650,
+      "map_bottom_m": 1547,
+      "map_top_m": 1804
+    },
+    {
       "id": "slope-31-hirschkogel",
       "ref": null,
       "name": "31 Hirschkogel",
@@ -1366,18 +1378,6 @@
       "map_length_m": 290,
       "map_bottom_m": 1272,
       "map_top_m": 1294
-    },
-    {
-      "id": "slope-30-sonntagskogel",
-      "ref": null,
-      "name": "30 Sonntagskogel",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1650,
-      "map_bottom_m": 1547,
-      "map_top_m": 1804
     },
     {
       "id": "slope-30-habergeiss-ritt",

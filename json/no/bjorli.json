@@ -14,15 +14,15 @@
   },
   "website": "https://www.bjorli.no/",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.561066+01:00",
+  "fetched_at": "2026-12-16T13:41:31.659616+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 95,
     "valley_cm": null,
-    "fresh_cm": 1,
+    "fresh_cm": 2,
     "last_snowfall": null,
-    "condition": "Faste og fine forhold",
-    "condition_type": "packed",
+    "condition": "Nysnø og nypreparert",
+    "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
@@ -67,7 +67,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T09:30:15+01:00",
+  "lifts_updated_at": "2026-12-16T10:11:36+01:00",
   "details": "json/no/bjorli.details.json",
   "lift_history": "history/no/bjorli.lifts.json",
   "season": {

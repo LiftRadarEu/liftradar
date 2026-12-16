@@ -16,7 +16,7 @@
   "website": "https://www.corvatsch-diavolezza.ch",
   "ski_region": "engadin-st-moritz",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.538662+01:00",
+  "fetched_at": "2026-12-16T13:41:31.646080+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -60,9 +60,9 @@
     "total": 14
   },
   "slopes": {
-    "open": 10,
+    "open": 11,
     "total": 26,
-    "open_km": 49.9,
+    "open_km": 51.7,
     "total_km": 121
   },
   "lifts_by_type": {
@@ -87,9 +87,9 @@
       "total_km": 20
     },
     "intermediate": {
-      "open": 9,
+      "open": 10,
       "total": 20,
-      "open_km": 43.2,
+      "open_km": 45.0,
       "total_km": 83
     },
     "difficult": {
@@ -99,7 +99,7 @@
       "total_km": 19
     }
   },
-  "lifts_updated_at": "2026-12-16T09:31:00+01:00",
+  "lifts_updated_at": "2026-12-16T13:31:00+01:00",
   "details": "json/ch/corvatsch.details.json",
   "lift_history": "history/ch/corvatsch.lifts.json",
   "season": {

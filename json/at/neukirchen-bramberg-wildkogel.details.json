@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "neukirchen-bramberg-wildkogel",
   "country": "at",
-  "fetched_at": "2026-12-16T09:43:11.338721+01:00",
-  "updated_at": "2026-12-16T09:36:52+01:00",
+  "fetched_at": "2026-12-16T13:43:00.812358+01:00",
+  "updated_at": "2026-12-16T12:37:57+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "VIII Braunkogel",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 780,
       "capacity_per_hour": null,
@@ -482,7 +482,7 @@
       "name": "12 Frühmesser - Ganzeralm",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "preparation",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1170,
       "map_bottom_m": 1838,

@@ -14,7 +14,7 @@
   },
   "website": "https://ukkohalla.fi",
   "status": "closed",
-  "fetched_at": "2026-12-16T09:41:03.557370+01:00",
+  "fetched_at": "2026-12-16T13:41:31.657236+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -37,16 +37,35 @@
   },
   "lifts": {
     "open": 0,
-    "total": 5
+    "total": 4
   },
   "slopes": {
     "open": 0,
-    "total": 16,
+    "total": 17,
     "open_km": 0.0,
     "total_km": 11
   },
   "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 0,
+      "total": 8,
+      "open_km": 0.0,
+      "total_km": null
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 8,
+      "open_km": 0.0,
+      "total_km": null
+    },
+    "difficult": {
+      "open": 0,
+      "total": 1,
+      "open_km": 0.0,
+      "total_km": null
+    }
+  },
   "lifts_updated_at": null,
   "season": null,
   "avalanche": null,

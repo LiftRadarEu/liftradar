@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ski-arlberg",
   "country": "at",
-  "fetched_at": "2026-12-16T09:41:03.537834+01:00",
+  "fetched_at": "2026-12-16T13:41:31.645557+01:00",
   "updated_at": null,
   "source": "https://www.skiarlberg.at/",
   "lifts": [
@@ -1764,6 +1764,18 @@
       "map_top_m": 2636
     },
     {
+      "id": "slope-86-schindlerkar",
+      "ref": null,
+      "name": "86 Schindlerkar",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": 2237,
+      "map_length_m": 2310,
+      "map_bottom_m": 2121,
+      "map_top_m": 2621
+    },
+    {
       "id": "slope-100-valfagehr",
       "ref": null,
       "name": "100 Valfagehr",
@@ -1786,18 +1798,6 @@
       "map_length_m": 2790,
       "map_bottom_m": 1386,
       "map_top_m": 1710
-    },
-    {
-      "id": "slope-103-mittelstationrauz-stuben",
-      "ref": null,
-      "name": "103 Mittelstation–Rauz-Stuben",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 2460,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "slope-piste-rauzlift",
@@ -2052,18 +2052,6 @@
       "map_top_m": 2328
     },
     {
-      "id": "slope-86-schindlerkar",
-      "ref": null,
-      "name": "86 Schindlerkar",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": 2237,
-      "map_length_m": 2310,
-      "map_bottom_m": 2121,
-      "map_top_m": 2621
-    },
-    {
       "id": "slope-87-schindlerkar-steilhang",
       "ref": null,
       "name": "87 Schindlerkar Steilhang",
@@ -2136,13 +2124,25 @@
       "map_top_m": 2275
     },
     {
-      "id": "slope-103-mittelstationrauz-stuben-2",
+      "id": "slope-103-mittelstationrauz-stuben",
       "ref": null,
       "name": "103 Mittelstation–Rauz-Stuben",
       "difficulty": "easy",
       "colour": null,
       "status": "closed",
       "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-103-mittelstationrauz-stuben-2",
+      "ref": null,
+      "name": "103 Mittelstation–Rauz-Stuben",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 2460,
       "map_length_m": 2620,
       "map_bottom_m": 1630,
       "map_top_m": 1898
@@ -2460,6 +2460,18 @@
       "map_top_m": 2441
     },
     {
+      "id": "slope-171-rinderhutte",
+      "ref": null,
+      "name": "171 Rinderhütte",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": 775,
+      "map_length_m": 600,
+      "map_bottom_m": 2321,
+      "map_top_m": 2438
+    },
+    {
       "id": "slope-172-madloch-zug",
       "ref": null,
       "name": "172 Madloch - Zug",
@@ -2652,6 +2664,30 @@
       "map_top_m": 2166
     },
     {
+      "id": "slope-227-speed-sulzen",
+      "ref": null,
+      "name": "227 Speed Sulzen",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 954,
+      "map_length_m": 1090,
+      "map_bottom_m": 2040,
+      "map_top_m": 2295
+    },
+    {
+      "id": "slope-228-furkamahder",
+      "ref": null,
+      "name": "228 Furkamähder",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 759,
+      "map_length_m": 770,
+      "map_bottom_m": 1874,
+      "map_top_m": 2043
+    },
+    {
       "id": "slope-235-mohnenmahder",
       "ref": null,
       "name": "235 Mohnenmähder",
@@ -2662,6 +2698,18 @@
       "map_length_m": 2390,
       "map_bottom_m": 1866,
       "map_top_m": 2304
+    },
+    {
+      "id": "slope-237-seeli",
+      "ref": null,
+      "name": "237 Seeli",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 757,
+      "map_length_m": 810,
+      "map_bottom_m": 2037,
+      "map_top_m": 2186
     },
     {
       "id": "slope-238-hasensprung",
@@ -2698,6 +2746,18 @@
       "map_length_m": 1250,
       "map_bottom_m": 1868,
       "map_top_m": 2116
+    },
+    {
+      "id": "slope-242-muttamahd",
+      "ref": null,
+      "name": "242 Muttamahd",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": 449,
+      "map_length_m": 620,
+      "map_bottom_m": 1793,
+      "map_top_m": 1902
     },
     {
       "id": "slope-243-weibermahd",
@@ -2892,18 +2952,6 @@
       "map_top_m": 2441
     },
     {
-      "id": "slope-171-rinderhutte",
-      "ref": null,
-      "name": "171 Rinderhütte",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": 775,
-      "map_length_m": 600,
-      "map_bottom_m": 2321,
-      "map_top_m": 2438
-    },
-    {
       "id": "slope-173-madloch-lech",
       "ref": null,
       "name": "173 Madloch - Lech",
@@ -3096,30 +3144,6 @@
       "map_top_m": 2295
     },
     {
-      "id": "slope-227-speed-sulzen",
-      "ref": null,
-      "name": "227 Speed Sulzen",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": 954,
-      "map_length_m": 1090,
-      "map_bottom_m": 2040,
-      "map_top_m": 2295
-    },
-    {
-      "id": "slope-228-furkamahder",
-      "ref": null,
-      "name": "228 Furkamähder",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": 759,
-      "map_length_m": 770,
-      "map_bottom_m": 1874,
-      "map_top_m": 2043
-    },
-    {
       "id": "slope-229-furkamahder",
       "ref": null,
       "name": "229 Furkamähder",
@@ -3144,18 +3168,6 @@
       "map_top_m": 2268
     },
     {
-      "id": "slope-237-seeli",
-      "ref": null,
-      "name": "237 Seeli",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": 757,
-      "map_length_m": 810,
-      "map_bottom_m": 2037,
-      "map_top_m": 2186
-    },
-    {
       "id": "slope-241-bergeralpe",
       "ref": null,
       "name": "241 Bergeralpe",
@@ -3166,18 +3178,6 @@
       "map_length_m": 1090,
       "map_bottom_m": 1777,
       "map_top_m": 2076
-    },
-    {
-      "id": "slope-242-muttamahd",
-      "ref": null,
-      "name": "242 Muttamahd",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": 449,
-      "map_length_m": 620,
-      "map_bottom_m": 1793,
-      "map_top_m": 1902
     },
     {
       "id": "slope-251-salober",
@@ -3468,6 +3468,18 @@
       "map_top_m": 2040
     },
     {
+      "id": "slope-301-walserschuss",
+      "ref": null,
+      "name": "301 Walserschuss",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": 500,
+      "map_length_m": 250,
+      "map_bottom_m": 1736,
+      "map_top_m": 1834
+    },
+    {
       "id": "slope-302-walserstutz",
       "ref": null,
       "name": "302 Walserstutz",
@@ -3634,18 +3646,6 @@
       "map_length_m": 1500,
       "map_bottom_m": 1584,
       "map_top_m": 1716
-    },
-    {
-      "id": "slope-301-walserschuss",
-      "ref": null,
-      "name": "301 Walserschuss",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": 500,
-      "map_length_m": 250,
-      "map_bottom_m": 1736,
-      "map_top_m": 1834
     },
     {
       "id": "slope-304-bildegg",

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochoetz-oetz",
   "country": "at",
-  "fetched_at": "2026-12-16T08:23:10.744638+01:00",
-  "updated_at": "2026-12-15T15:16:40+01:00",
+  "fetched_at": "2026-12-16T13:42:47.927002+01:00",
+  "updated_at": "2026-12-16T10:05:21+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -311,7 +311,7 @@
       "name": "Piste Nr 14-Balbach-Ochsengarten",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1000,
       "map_length_m": 840,
       "map_bottom_m": 1628,

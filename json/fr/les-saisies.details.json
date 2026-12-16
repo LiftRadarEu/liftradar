@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "les-saisies",
   "country": "fr",
-  "fetched_at": "2026-12-16T09:41:03.548449+01:00",
+  "fetched_at": "2026-12-16T13:41:31.652107+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -1361,7 +1361,7 @@
     {
       "id": "72593",
       "ref": null,
-      "name": "LANCHES BAS",
+      "name": "LANCHES PARTIE BAS",
       "difficulty": "intermediate",
       "colour": "red",
       "status": "closed",
@@ -1373,7 +1373,7 @@
     {
       "id": "5073",
       "ref": null,
-      "name": "LANCHES HAUT",
+      "name": "LANCHES PARTIE HAUT",
       "difficulty": "intermediate",
       "colour": "red",
       "status": "closed",
@@ -1390,18 +1390,6 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
-      "id": "72588",
-      "ref": null,
-      "name": "LIAISON CHEVREUILS-ETERLOU",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 67,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
@@ -1513,6 +1501,18 @@
       "map_length_m": 1120,
       "map_bottom_m": 1583,
       "map_top_m": 1856
+    },
+    {
+      "id": "73671",
+      "ref": null,
+      "name": "PLAN PARTIE BASSE",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     }
   ],
   "bottom": {

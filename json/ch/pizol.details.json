@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pizol",
   "country": "ch",
-  "fetched_at": "2026-12-16T09:41:03.539771+01:00",
-  "updated_at": "2026-12-16T09:31:00+01:00",
+  "fetched_at": "2026-12-16T13:41:31.646773+01:00",
+  "updated_at": "2026-12-16T13:31:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -218,7 +218,7 @@
       "name": "2 • See-Egg",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": 2000,
       "map_length_m": 3780,
       "map_bottom_m": 1627,
@@ -230,7 +230,7 @@
       "name": "3 • Täli",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": 1300,
       "map_length_m": null,
       "map_bottom_m": null,

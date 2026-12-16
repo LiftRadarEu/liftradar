@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fassa",
   "country": "it",
-  "fetched_at": "2026-12-16T08:21:32.596617+01:00",
-  "updated_at": "2026-12-15T09:20:22.567283+01:00",
+  "fetched_at": "2026-12-16T13:41:31.647463+01:00",
+  "updated_at": "2026-12-16T11:23:21.338775+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1140,7 +1140,7 @@
       "id": "urn:odhactivitypoi:dss:slope:5_612217",
       "ref": null,
       "name": "Family Park Canazei",
-      "difficulty": "intermediate",
+      "difficulty": "other",
       "colour": null,
       "status": "closed",
       "length_m": 400,
@@ -1272,7 +1272,7 @@
       "id": "urn:odhactivitypoi:dss:slope:5_216054",
       "ref": null,
       "name": "Raccordo",
-      "difficulty": "intermediate",
+      "difficulty": "other",
       "colour": null,
       "status": "closed",
       "length_m": null,

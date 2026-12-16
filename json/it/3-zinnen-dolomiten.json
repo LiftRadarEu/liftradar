@@ -19,7 +19,7 @@
   "website": "https://www.dreizinnen.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.596706+01:00",
+  "fetched_at": "2026-12-16T13:41:31.647509+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -67,18 +67,24 @@
     },
     "intermediate": {
       "open": 22,
-      "total": 32,
+      "total": 29,
       "open_km": 33.6,
-      "total_km": 55
+      "total_km": 41
     },
     "difficult": {
       "open": 9,
       "total": 15,
       "open_km": null,
       "total_km": null
+    },
+    "other": {
+      "open": 0,
+      "total": 3,
+      "open_km": 0.0,
+      "total_km": 15
     }
   },
-  "lifts_updated_at": "2026-12-14T17:00:07.632081+01:00",
+  "lifts_updated_at": "2026-12-16T11:23:21.675501+01:00",
   "details": "json/it/3-zinnen-dolomiten.details.json",
   "lift_history": "history/it/3-zinnen-dolomiten.lifts.json",
   "season": {

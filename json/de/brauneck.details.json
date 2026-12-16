@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "brauneck",
   "country": "de",
-  "fetched_at": "2026-12-16T08:21:32.610390+01:00",
-  "updated_at": "2026-12-16T08:13:15+01:00",
+  "fetched_at": "2026-12-16T13:41:31.657872+01:00",
+  "updated_at": "2026-12-16T12:52:36+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "I Florihang-Lift I+II",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 410,
       "capacity_per_hour": null,
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "C Schrödelstein 6er-Sesselbahn",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 830,
       "capacity_per_hour": null,

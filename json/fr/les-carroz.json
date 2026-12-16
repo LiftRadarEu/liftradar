@@ -15,13 +15,13 @@
   "website": "https://www.lescarroz.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.603274+01:00",
+  "fetched_at": "2026-12-16T13:41:31.652561+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 115,
+    "mountain_cm": 110,
     "valley_cm": 0,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-14",
+    "last_snowfall": null,
     "condition": "Douce",
     "condition_type": "packed",
     "stations": [
@@ -31,13 +31,13 @@
         "depth_cm": 0,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "LA KÉDEUZE",
         "elevation_m": 1800,
-        "depth_cm": 70,
+        "depth_cm": 65,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Douce",
@@ -46,7 +46,7 @@
       {
         "name": "TÊTE DES SAIX",
         "elevation_m": 2120,
-        "depth_cm": 115,
+        "depth_cm": 110,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Douce",
@@ -59,7 +59,7 @@
     "total": 16
   },
   "slopes": {
-    "open": 9,
+    "open": 10,
     "total": 29,
     "open_km": null,
     "total_km": 34
@@ -84,7 +84,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 8,
+      "open": 9,
       "total": 18,
       "open_km": null,
       "total_km": null

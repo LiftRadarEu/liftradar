@@ -17,7 +17,7 @@
   "website": "https://www.soelden.com",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.533249+01:00",
+  "fetched_at": "2026-12-16T13:41:31.642165+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 122,
@@ -32,16 +32,16 @@
         "elevation_m": 3000,
         "depth_cm": 122,
         "fresh_cm": 15,
-        "temperature_c": 1.5,
+        "temperature_c": 0.6,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       },
       {
         "name": "Giggijoch",
         "elevation_m": 2525,
-        "depth_cm": 60,
+        "depth_cm": 59,
         "fresh_cm": 3,
-        "temperature_c": 4.4,
+        "temperature_c": 5.4,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       },
@@ -50,7 +50,7 @@
         "elevation_m": 2110,
         "depth_cm": 51,
         "fresh_cm": 3,
-        "temperature_c": 7.6,
+        "temperature_c": 6.7,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       },
@@ -59,7 +59,7 @@
         "elevation_m": 1363,
         "depth_cm": 20,
         "fresh_cm": 0,
-        "temperature_c": 1.9,
+        "temperature_c": 5.1,
         "condition": "Fresh snow",
         "condition_type": "fresh"
       }
@@ -70,9 +70,9 @@
     "total": 31
   },
   "slopes": {
-    "open": 39,
+    "open": 40,
     "total": 58,
-    "open_km": 129.2,
+    "open_km": 131.8,
     "total_km": 147
   },
   "lifts_by_type": {
@@ -111,9 +111,9 @@
       "total_km": 78
     },
     "intermediate": {
-      "open": 12,
+      "open": 13,
       "total": 15,
-      "open_km": 31.3,
+      "open_km": 33.9,
       "total_km": 37
     },
     "difficult": {
@@ -123,7 +123,7 @@
       "total_km": 23
     }
   },
-  "lifts_updated_at": "2026-12-16T09:30:55+01:00",
+  "lifts_updated_at": "2026-12-16T10:01:41+01:00",
   "details": "json/at/soelden.details.json",
   "lift_history": "history/at/soelden.lifts.json",
   "season": null,

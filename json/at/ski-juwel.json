@@ -18,7 +18,7 @@
   },
   "website": "https://www.skijuwel.com",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:42.580502+01:00",
+  "fetched_at": "2026-12-16T13:42:01.278080+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -30,18 +30,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 20,
+    "open": 22,
     "total": 43
   },
   "slopes": {
-    "open": 39,
+    "open": 41,
     "total": 74,
-    "open_km": 58.9,
+    "open_km": 63.6,
     "total_km": 114
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 2,
       "total": 4
     },
     "chairlift": {
@@ -49,7 +49,7 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 5,
+      "open": 6,
       "total": 22
     },
     "gondola": {
@@ -59,7 +59,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 12,
+      "open": 13,
       "total": 22,
       "open_km": null,
       "total_km": null
@@ -77,9 +77,9 @@
       "total_km": 13
     },
     "ski_route": {
-      "open": 1,
+      "open": 2,
       "total": 6,
-      "open_km": 4.3,
+      "open_km": 5.0,
       "total_km": 17
     }
   },
