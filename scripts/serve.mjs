@@ -7,7 +7,7 @@
 //         "Running locally" links them.
 // --sources: liftradar-fetcher's data/sources_page.json, for the sources page; its checkout next to this repo when left
 //         out (sources-page.mjs).
-// Each request reads the files again, so an edit shows on reload. /cs/, /de/, /es/, /fr/, /it/ and /pl/ are translated as they're
+// Each request reads the files again, so an edit shows on reload. /cs/, /de/, /es/, /fr/, /it/, /nl/ and /pl/ are translated as they're
 // asked for, from i18n/, the Today page's day files and pages made (scripts/changes.mjs), the home page, the country pages and the resorts' own pages built (scripts/home.mjs, countries.mjs, resorts.mjs). As on Cloudflare, /about serves about.html, and a missing file 404.html. Only this computer
 // can reach it. The 3D engine is unpacked first when it isn't here yet.
 
