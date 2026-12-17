@@ -1,6 +1,6 @@
 # Website cleanup plan
 
-Response to [issue #91](https://github.com/mironiasty/liftradar/issues/91) (Tim Maurice Bayer's proposal), checked
+Response to [issue #91](https://github.com/LiftRadarEu/liftradar/issues/91) (Tim Maurice Bayer's proposal), checked
 against `main` at 4a821dea (2026-11-25). Each step is its own PR with no change in behaviour.
 
 **Status (2026-11-26):** all done (A–F); the CDN hashes from "Small extras" are in #97. Vite stays "not now".
