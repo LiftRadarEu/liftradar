@@ -1,0 +1,73 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "wexl-arena",
+  "country": "at",
+  "fetched_at": "2026-12-17T08:21:24.170763+01:00",
+  "updated_at": null,
+  "source": "https://www.wexlarena.at/",
+  "lifts": [
+    {
+      "id": "lift-forderband-40m",
+      "ref": null,
+      "name": "Förderband 40m",
+      "type": "carpet",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-forderband-90m",
+      "ref": null,
+      "name": "Förderband 90m",
+      "type": "carpet",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-tellerlift",
+      "ref": null,
+      "name": "Tellerlift",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-schlepplift",
+      "ref": null,
+      "name": "Schlepplift",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    }
+  ],
+  "slopes": [],
+  "bottom": null,
+  "top": null
+}

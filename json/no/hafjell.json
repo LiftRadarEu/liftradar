@@ -15,15 +15,15 @@
   },
   "website": "https://www.alpinco.com/no/hafjell",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.659270+01:00",
+  "fetched_at": "2026-12-17T08:21:24.180908+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
     "valley_cm": 50,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Faste og fine forhold",
-    "condition_type": "packed",
+    "condition": "Deilig vårsnø",
+    "condition_type": "spring",
     "stations": []
   },
   "lifts": {
@@ -66,7 +66,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T08:40:04+01:00",
+  "lifts_updated_at": "2026-12-16T15:50:09+01:00",
   "details": "json/no/hafjell.details.json",
   "lift_history": "history/no/hafjell.lifts.json",
   "season": null,

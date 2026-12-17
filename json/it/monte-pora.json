@@ -14,7 +14,7 @@
   },
   "website": "https://www.montepora.com/",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.648509+01:00",
+  "fetched_at": "2026-12-17T08:21:24.173010+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,7 +26,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 1,
     "total": 7
   },
   "slopes": {
@@ -37,11 +37,11 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 0,
       "total": 4
     },
     "drag_lift": {
@@ -76,22 +76,35 @@
   "avalanche": {
     "region_id": "IT-25-BG-01",
     "region": "OROBIE CENTRALI",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": 1800,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 1800,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
-      "wind_slab"
+      "persistent_weak_layers",
+      "new_snow"
     ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-16T00:00:00+01:00",
-    "valid_until": "2026-12-17T00:00:00+01:00"
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-17T00:00:00+01:00",
+    "valid_until": "2026-12-18T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

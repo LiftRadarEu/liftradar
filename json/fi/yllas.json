@@ -15,7 +15,7 @@
   },
   "website": "https://www.yllas.fi",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.657128+01:00",
+  "fetched_at": "2026-12-17T08:21:24.179376+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -54,6 +54,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://ski.fi/",
+        "attribution_required": null
+      },
       {
         "url": "https://ski.yllas.fi/",
         "attribution_required": null

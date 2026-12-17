@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obertauern",
   "country": "at",
-  "fetched_at": "2026-12-16T13:41:34.193902+01:00",
-  "updated_at": "2026-12-16T12:40:12+01:00",
+  "fetched_at": "2026-12-17T08:21:27.117557+01:00",
+  "updated_at": "2026-12-16T16:25:36+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -236,7 +236,7 @@
       "ref": null,
       "name": "20 Gamskarlift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 420,
       "capacity_per_hour": 1000,
@@ -386,7 +386,7 @@
       "ref": null,
       "name": "19 Übungslift",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 200,
       "capacity_per_hour": 500,

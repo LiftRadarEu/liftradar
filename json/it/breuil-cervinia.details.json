@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "breuil-cervinia",
   "country": "it",
-  "fetched_at": "2026-12-16T13:41:31.647642+01:00",
-  "updated_at": "2026-12-16T09:23:00+01:00",
+  "fetched_at": "2026-12-17T08:21:24.172373+01:00",
+  "updated_at": "2026-12-17T08:07:00+01:00",
   "source": "https://www.cervinia.it/",
   "lifts": [
     {
@@ -421,9 +421,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1460,
+      "map_bottom_m": 2266,
+      "map_top_m": 2441
     },
     {
       "id": "slope-7-100-fontaine",
@@ -493,9 +493,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1920,
+      "map_bottom_m": 2436,
+      "map_top_m": 2887
     },
     {
       "id": "slope-6-canalino",
@@ -913,9 +913,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1330,
-      "map_bottom_m": 3403,
-      "map_top_m": 3714
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-6bis-teodulo-plan-maison",
@@ -935,7 +935,7 @@
       "name": "7 Ventina-Cime Bianche Laghi",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 3180,
       "map_bottom_m": 2810,

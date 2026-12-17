@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alta-badia",
   "country": "it",
-  "fetched_at": "2026-12-16T13:41:31.647420+01:00",
-  "updated_at": "2026-12-16T09:20:26.052756+01:00",
+  "fetched_at": "2026-12-17T08:21:24.172209+01:00",
+  "updated_at": "2026-12-17T07:00:05.657405+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -449,7 +449,7 @@
       "ref": null,
       "name": "Crep de Mont",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1136,
       "map_length_m": 1170,
       "capacity_per_hour": 364,
@@ -1362,18 +1362,6 @@
       "map_top_m": 2017
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:3_215697",
-      "ref": null,
-      "name": "Codes",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:3_1764579529",
       "ref": null,
       "name": "Codes",
@@ -1381,6 +1369,18 @@
       "colour": null,
       "status": "open",
       "length_m": 350,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:3_215697",
+      "ref": null,
+      "name": "Codes",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 500,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null

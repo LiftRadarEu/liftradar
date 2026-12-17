@@ -14,7 +14,7 @@
   },
   "website": "https://zugspitze.de",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.657944+01:00",
+  "fetched_at": "2026-12-17T08:21:24.179931+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,11 +26,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 7
   },
   "slopes": {
-    "open": 5,
+    "open": 8,
     "total": 13,
     "open_km": null,
     "total_km": 20
@@ -41,7 +41,7 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "funicular": {
@@ -55,60 +55,29 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 4,
       "total": 6,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 3,
+      "open": 4,
       "total": 7,
       "open_km": null,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-15T16:35:39+01:00",
+  "lifts_updated_at": "2026-12-16T16:53:17+01:00",
   "details": "json/de/zugspitze.details.json",
   "lift_history": "history/de/zugspitze.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "DE-BY-30",
-    "region": "Werdenfels Alps",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1600,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1600,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "gliding_snow",
-      "wet_snow",
-      "persistent_weak_layers"
-    ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-15T17:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.lawinenwarndienst.bayern.de/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

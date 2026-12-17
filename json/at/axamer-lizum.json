@@ -14,7 +14,7 @@
   },
   "website": "https://www.axamer-lizum.at",
   "status": "open",
-  "fetched_at": "2026-12-16T13:43:23.209497+01:00",
+  "fetched_at": "2026-12-17T08:23:35.544286+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -79,7 +79,7 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-16T07:42:01+01:00",
+  "lifts_updated_at": "2026-12-16T16:57:27+01:00",
   "details": "json/at/axamer-lizum.details.json",
   "lift_history": "history/at/axamer-lizum.lifts.json",
   "season": null,
@@ -104,11 +104,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "wind_slab"
+      "gliding_snow"
     ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-15T17:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-16T17:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

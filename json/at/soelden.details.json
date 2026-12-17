@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "soelden",
   "country": "at",
-  "fetched_at": "2026-12-16T13:41:31.642165+01:00",
-  "updated_at": "2026-12-16T10:01:41+01:00",
+  "fetched_at": "2026-12-17T08:21:24.167736+01:00",
+  "updated_at": "2026-12-17T08:01:05+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -386,7 +386,7 @@
       "ref": "B21",
       "name": "SL Innerwald I",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 350,
       "map_length_m": 450,
       "capacity_per_hour": 1000,
@@ -515,7 +515,7 @@
       "name": "Piste Nr. 50",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2200,
       "map_length_m": 770,
       "map_bottom_m": 1460,

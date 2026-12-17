@@ -12,7 +12,7 @@
   "website": "https://arosalenzerheide.swiss",
   "linked_area": "arosa-lenzerheide",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.645931+01:00",
+  "fetched_at": "2026-12-17T08:21:24.171132+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -52,7 +52,7 @@
     ]
   },
   "lifts": {
-    "open": 9,
+    "open": 7,
     "total": 14
   },
   "slopes": {
@@ -63,7 +63,7 @@
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 2,
       "total": 3
     },
     "chairlift": {
@@ -75,7 +75,7 @@
       "total": 4
     },
     "gondola": {
-      "open": 2,
+      "open": 1,
       "total": 2
     }
   },
@@ -111,7 +111,7 @@
       "total_km": 5
     }
   },
-  "lifts_updated_at": "2026-12-16T13:42:00+01:00",
+  "lifts_updated_at": "2026-12-17T08:22:00+01:00",
   "details": "json/ch/arosa.details.json",
   "lift_history": "history/ch/arosa.lifts.json",
   "season": null,
@@ -130,12 +130,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

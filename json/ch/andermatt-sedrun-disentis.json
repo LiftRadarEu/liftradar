@@ -16,11 +16,11 @@
   },
   "website": "https://www.andermatt-sedrun-disentis.ch",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.647194+01:00",
+  "fetched_at": "2026-12-17T08:21:24.172034+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 69,
-    "valley_cm": 40,
+    "mountain_cm": 66,
+    "valley_cm": 38,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "Gütsch (SLF)",
         "elevation_m": 2209,
-        "depth_cm": 69,
+        "depth_cm": 66,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -38,7 +38,7 @@
       {
         "name": "Andermatt (SLF)",
         "elevation_m": 1440,
-        "depth_cm": 40,
+        "depth_cm": 38,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -115,9 +115,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

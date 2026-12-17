@@ -13,7 +13,7 @@
   },
   "website": "https://www.apricaonline.com/",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.648493+01:00",
+  "fetched_at": "2026-12-17T08:21:24.172999+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -91,23 +91,23 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": 1800,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "wind_slab"
+      "new_snow",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-16T00:00:00+01:00",
-    "valid_until": "2026-12-17T00:00:00+01:00"
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-17T00:00:00+01:00",
+    "valid_until": "2026-12-18T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

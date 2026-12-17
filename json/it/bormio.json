@@ -15,7 +15,7 @@
   "website": "https://www.bormioski.eu",
   "ski_region": "alta-valtellina",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.648206+01:00",
+  "fetched_at": "2026-12-17T08:21:24.172793+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,7 +31,7 @@
     "total": 22
   },
   "slopes": {
-    "open": 13,
+    "open": 16,
     "total": 50,
     "open_km": null,
     "total_km": 75
@@ -60,25 +60,25 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 6,
       "total": 15,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 7,
+      "open": 8,
       "total": 28,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 7,
       "open_km": null,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T13:35:00+01:00",
+  "lifts_updated_at": "2026-12-17T08:15:00+01:00",
   "details": "json/it/bormio.details.json",
   "lift_history": "history/it/bormio.lifts.json",
   "season": null,
@@ -91,23 +91,23 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": 1800,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "wind_slab"
+      "new_snow",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-16T00:00:00+01:00",
-    "valid_until": "2026-12-17T00:00:00+01:00"
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-17T00:00:00+01:00",
+    "valid_until": "2026-12-18T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

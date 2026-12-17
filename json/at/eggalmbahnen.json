@@ -18,7 +18,7 @@
   "website": "https://www.mayrhofen.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-16T13:42:33.678246+01:00",
+  "fetched_at": "2026-12-17T08:22:40.661903+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -83,7 +83,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T11:52:34+01:00",
+  "lifts_updated_at": "2026-12-17T08:02:07+01:00",
   "details": "json/at/mayrhofen.details.json",
   "lift_history": "history/at/mayrhofen.lifts.json",
   "season": null,
@@ -108,11 +108,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "wind_slab"
+      "gliding_snow"
     ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-15T17:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-16T17:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

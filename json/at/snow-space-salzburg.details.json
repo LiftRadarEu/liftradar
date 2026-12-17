@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "snow-space-salzburg",
   "country": "at",
-  "fetched_at": "2026-12-16T13:41:34.193561+01:00",
+  "fetched_at": "2026-12-17T08:21:27.117299+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -82,21 +82,6 @@
       "stations": null
     },
     {
-      "id": "lift-spacejet-1",
-      "ref": null,
-      "name": "Spacejet 1",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1390,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 884,
-      "map_top_m": 1193,
-      "stations": null
-    },
-    {
       "id": "lift-5b-bingojet-ul",
       "ref": null,
       "name": "5b Bingojet ÜL",
@@ -154,6 +139,21 @@
       "top_m": null,
       "map_bottom_m": null,
       "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-spacejet-1",
+      "ref": null,
+      "name": "Spacejet 1",
+      "type": "chairlift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1390,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 884,
+      "map_top_m": 1193,
       "stations": null
     },
     {
@@ -232,36 +232,6 @@
       "stations": null
     },
     {
-      "id": "lift-rote-8er-gondel-1",
-      "ref": null,
-      "name": "Rote 8er Gondel 1",
-      "type": "gondola",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1130,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 932,
-      "map_top_m": 1183,
-      "stations": null
-    },
-    {
-      "id": "lift-rote-8er-gondel-2",
-      "ref": null,
-      "name": "Rote 8er Gondel 2",
-      "type": "gondola",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 2380,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1178,
-      "map_top_m": 1825,
-      "stations": null
-    },
-    {
       "id": "lift-13a-wagrainis-schnurlift",
       "ref": null,
       "name": "13a Wagrainis Schnurlift",
@@ -289,6 +259,21 @@
       "top_m": null,
       "map_bottom_m": 1177,
       "map_top_m": 1194,
+      "stations": null
+    },
+    {
+      "id": "lift-13c-edelweiss-schnurlift",
+      "ref": null,
+      "name": "13c Edelweiss Schnurlift",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -487,18 +472,33 @@
       "stations": null
     },
     {
-      "id": "lift-13c-edelweiss-schnurlift",
+      "id": "lift-rote-8er-gondel-1",
       "ref": null,
-      "name": "13c Edelweiss Schnurlift",
-      "type": "drag_lift",
+      "name": "Rote 8er Gondel 1",
+      "type": "gondola",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1130,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 932,
+      "map_top_m": 1183,
+      "stations": null
+    },
+    {
+      "id": "lift-rote-8er-gondel-2",
+      "ref": null,
+      "name": "Rote 8er Gondel 2",
+      "type": "gondola",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 2380,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1178,
+      "map_top_m": 1825,
       "stations": null
     },
     {
@@ -984,6 +984,18 @@
       "map_top_m": 1187
     },
     {
+      "id": "slope-13c-ubungshang-edelweiss",
+      "ref": null,
+      "name": "13c Übungshang Edelweiss",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-14-kammabfahrt",
       "ref": null,
       "name": "14 Kammabfahrt",
@@ -1150,18 +1162,6 @@
       "map_length_m": 1220,
       "map_bottom_m": 1499,
       "map_top_m": 1711
-    },
-    {
-      "id": "slope-13c-ubungshang-edelweiss",
-      "ref": null,
-      "name": "13c Übungshang Edelweiss",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "slope-14-skiweg-topliner",

@@ -14,8 +14,8 @@
     "lon": 17.0648
   },
   "website": "https://www.bonera.cz",
-  "status": "closed",
-  "fetched_at": "2026-12-16T13:41:31.650762+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-17T08:21:24.174692+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,18 +27,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 3
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 6,
-    "open_km": 0.0,
+    "open_km": 2.7,
     "total_km": 9
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
@@ -54,9 +54,9 @@
       "total_km": 1
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": 2.7,
       "total_km": 4
     },
     "difficult": {
@@ -76,35 +76,12 @@
   "details": "json/cz/ramzova.details.json",
   "lift_history": "history/cz/ramzova.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "CZ-06",
-    "region": "Jeseníky",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wet_snow"
-    ],
-    "published_at": "2026-12-16T08:18:00+01:00",
-    "valid_from": "2026-12-16T08:18:00+01:00",
-    "valid_until": "2026-12-17T08:18:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],

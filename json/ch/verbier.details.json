@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "verbier",
   "country": "ch",
-  "fetched_at": "2026-12-16T13:41:31.647042+01:00",
-  "updated_at": "2026-12-16T13:43:00+01:00",
+  "fetched_at": "2026-12-17T08:21:24.171924+01:00",
+  "updated_at": "2026-12-17T08:23:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -206,7 +206,7 @@
       "ref": null,
       "name": "304 • Tapis Esserts",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -581,7 +581,7 @@
       "name": "Col des Mines",
       "difficulty": "ski_route",
       "colour": "yellow",
-      "status": "open",
+      "status": "closed",
       "length_m": 3300,
       "map_length_m": 2950,
       "map_bottom_m": 1948,

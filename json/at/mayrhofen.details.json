@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "mayrhofen",
   "country": "at",
-  "fetched_at": "2026-12-16T13:42:33.678246+01:00",
-  "updated_at": "2026-12-16T11:52:34+01:00",
+  "fetched_at": "2026-12-17T08:22:40.661903+01:00",
+  "updated_at": "2026-12-17T08:02:07+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -403,12 +403,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": 138,
-      "map_length_m": 110,
+      "map_length_m": null,
       "capacity_per_hour": 710,
       "bottom_m": 1967,
       "top_m": 1996,
-      "map_bottom_m": 1779,
-      "map_top_m": 1794,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -823,12 +823,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 110,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1779,
+      "map_top_m": 1794,
       "stations": null
     },
     {
@@ -838,12 +838,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 120,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1779,
+      "map_top_m": 1789,
       "stations": null
     },
     {

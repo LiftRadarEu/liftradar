@@ -16,11 +16,11 @@
   "website": "https://www.tvgd.ch",
   "linked_area": "villars-gryon-les-diablerets",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.646561+01:00",
+  "fetched_at": "2026-12-17T08:21:24.171578+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
-    "valley_cm": 75,
+    "valley_cm": 73,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
     "condition": "mainly: hard / partially: powder",
@@ -47,7 +47,7 @@
       {
         "name": "In the ski area above",
         "elevation_m": null,
-        "depth_cm": 75,
+        "depth_cm": 73,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -103,7 +103,7 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-16T07:29:00+01:00",
+  "lifts_updated_at": "2026-12-17T07:22:00+01:00",
   "details": "json/ch/les-diablerets.details.json",
   "lift_history": "history/ch/les-diablerets.lifts.json",
   "season": null,
@@ -124,9 +124,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

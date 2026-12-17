@@ -1,0 +1,68 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort.schema.json",
+  "id": "schetteregg",
+  "country": "at",
+  "name": "Schetteregg",
+  "aliases": [
+    "Egg",
+    "Bregenzerwald"
+  ],
+  "region": "Vorarlberg",
+  "location": {
+    "lat": 47.4168,
+    "lon": 9.9827
+  },
+  "website": "https://www.schetteregg.at/",
+  "status": "closed",
+  "fetched_at": "2026-12-17T08:21:24.170716+01:00",
+  "status_from": null,
+  "snow": {
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
+  },
+  "lifts": {
+    "open": 0,
+    "total": 7
+  },
+  "slopes": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 0,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 1
+    },
+    "other": {
+      "open": 0,
+      "total": 4
+    }
+  },
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": null,
+  "details": "json/at/schetteregg.details.json",
+  "lift_history": "history/at/schetteregg.lifts.json",
+  "season": null,
+  "avalanche": null,
+  "sources": [],
+  "source_details": {
+    "conditions": [
+      {
+        "url": "https://www.schetteregg.at/",
+        "attribution_required": null
+      }
+    ],
+    "resort_info": []
+  },
+  "errors": []
+}

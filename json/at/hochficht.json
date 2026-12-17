@@ -14,7 +14,7 @@
   },
   "website": "https://skisport.com/hochficht/de/",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.645350+01:00",
+  "fetched_at": "2026-12-17T08:21:24.170308+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -37,7 +37,7 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "chairlift": {
@@ -45,7 +45,7 @@
       "total": 3
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "gondola": {
@@ -79,7 +79,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-16T10:53:35+01:00",
+  "lifts_updated_at": "2026-12-17T08:16:14+01:00",
   "details": "json/at/hochficht.details.json",
   "lift_history": "history/at/hochficht.lifts.json",
   "season": null,

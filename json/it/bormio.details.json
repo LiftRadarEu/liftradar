@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bormio",
   "country": "it",
-  "fetched_at": "2026-12-16T13:41:31.648206+01:00",
-  "updated_at": "2026-12-16T13:35:00+01:00",
+  "fetched_at": "2026-12-17T08:21:24.172793+01:00",
+  "updated_at": "2026-12-17T08:15:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -622,9 +622,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 960,
+      "map_bottom_m": 2783,
+      "map_top_m": 3007
     },
     {
       "id": "slope-o-la-rocca",
@@ -644,7 +644,7 @@
       "name": "A4 Stelvio",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 520,
       "map_bottom_m": 1207,
@@ -656,7 +656,7 @@
       "name": "A3 Stelvio",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 980,
       "map_bottom_m": 1325,
@@ -730,9 +730,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 960,
-      "map_bottom_m": 2783,
-      "map_top_m": 3007
+      "map_length_m": 590,
+      "map_bottom_m": 2237,
+      "map_top_m": 2456
     },
     {
       "id": "slope-j-s-ambrogio",
@@ -788,7 +788,7 @@
       "name": "W Bosco Basso",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1560,
       "map_bottom_m": 1305,

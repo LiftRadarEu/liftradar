@@ -2,19 +2,19 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "dombas",
   "country": "no",
-  "fetched_at": "2026-12-16T13:41:31.660557+01:00",
+  "fetched_at": "2026-12-17T08:21:24.181797+01:00",
   "updated_at": null,
   "source": null,
   "lifts": null,
   "slopes": null,
   "bottom": {
-    "lat": 62.07647,
-    "lon": 9.14538,
+    "lat": 62.07649,
+    "lon": 9.14544,
     "elevation_m": 752
   },
   "top": {
-    "lat": 62.06672,
-    "lon": 9.16709,
-    "elevation_m": 1070
+    "lat": 62.06738,
+    "lon": 9.16642,
+    "elevation_m": 1091
   }
 }

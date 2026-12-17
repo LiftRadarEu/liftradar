@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "benecko",
   "country": "cz",
-  "fetched_at": "2026-12-16T13:41:31.650427+01:00",
+  "fetched_at": "2026-12-17T08:21:24.174458+01:00",
   "updated_at": null,
   "source": "https://www.kudyznudy.cz/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 510,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 685,
+      "map_top_m": 809,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 770,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 668,
+      "map_top_m": 851,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 310,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 784,
+      "map_top_m": 853,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 160,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 791,
+      "map_top_m": 821,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 120,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 878,
+      "map_top_m": 900,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 140,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 822,
+      "map_top_m": 849,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 50,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 810,
+      "map_top_m": 816,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 100,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 777,
+      "map_top_m": 792,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "carpet",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 30,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 796,
+      "map_top_m": 800,
       "stations": null
     },
     {
@@ -148,12 +148,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 370,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 674,
+      "map_top_m": 785,
       "stations": null
     },
     {
@@ -163,12 +163,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 180,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 762,
+      "map_top_m": 794,
       "stations": null
     },
     {
@@ -178,12 +178,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 60,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 674,
+      "map_top_m": 682,
       "stations": null
     },
     {
@@ -193,12 +193,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 110,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 795,
+      "map_top_m": 808,
       "stations": null
     }
   ],
@@ -211,9 +211,9 @@
       "colour": null,
       "status": "open",
       "length_m": 850,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 830,
+      "map_bottom_m": 668,
+      "map_top_m": 851
     },
     {
       "id": "slope-liska",
@@ -223,9 +223,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 550,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 640,
+      "map_bottom_m": 686,
+      "map_top_m": 809
     },
     {
       "id": "slope-hsk",
@@ -235,9 +235,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 320,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 330,
+      "map_bottom_m": 784,
+      "map_top_m": 853
     },
     {
       "id": "slope-family-arena-krakonos",
@@ -247,9 +247,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 165,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 180,
+      "map_bottom_m": 791,
+      "map_top_m": 821
     },
     {
       "id": "slope-havrland-kid-park",
@@ -259,9 +259,9 @@
       "colour": null,
       "status": "open",
       "length_m": 115,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 40,
+      "map_bottom_m": 796,
+      "map_top_m": 800
     },
     {
       "id": "slope-barka",
@@ -271,9 +271,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 150,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 150,
+      "map_bottom_m": 822,
+      "map_top_m": 849
     },
     {
       "id": "slope-sychrov",
@@ -295,9 +295,9 @@
       "colour": null,
       "status": "open",
       "length_m": 100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 110,
+      "map_bottom_m": 777,
+      "map_top_m": 792
     },
     {
       "id": "slope-family-arena-cinkac-iii",
@@ -307,9 +307,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 510,
+      "map_bottom_m": 674,
+      "map_top_m": 785
     },
     {
       "id": "slope-kejnos-kid-park",
@@ -319,9 +319,9 @@
       "colour": null,
       "status": "open",
       "length_m": 60,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 70,
+      "map_bottom_m": 674,
+      "map_top_m": 682
     },
     {
       "id": "slope-family-arena-cinkac-i",
@@ -331,9 +331,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 400,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 380,
+      "map_bottom_m": 674,
+      "map_top_m": 785
     },
     {
       "id": "slope-family-arena-cinkac-ii",
@@ -343,9 +343,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 410,
+      "map_bottom_m": 674,
+      "map_top_m": 785
     },
     {
       "id": "slope-family-arena-zvon-i",
@@ -355,9 +355,9 @@
       "colour": null,
       "status": "open",
       "length_m": 200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 190,
+      "map_bottom_m": 762,
+      "map_top_m": 794
     },
     {
       "id": "slope-family-arena-zvon-ii",
@@ -367,9 +367,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 210,
+      "map_bottom_m": 762,
+      "map_top_m": 783
     }
   ],
   "bottom": {

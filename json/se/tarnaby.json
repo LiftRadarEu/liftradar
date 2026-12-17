@@ -15,10 +15,10 @@
   },
   "website": "https://tarnabyalpint.se/",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.661457+01:00",
-  "status_from": "2026-12-16T08:21:32.614942+01:00",
+  "fetched_at": "2026-12-17T08:21:24.182465+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 50,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
@@ -69,6 +69,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/se/tarnaby.details.json",
   "lift_history": "history/se/tarnaby.lifts.json",
   "season": null,
   "avalanche": null,

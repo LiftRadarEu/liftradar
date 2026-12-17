@@ -1,0 +1,93 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "suior",
+  "country": "ro",
+  "fetched_at": "2026-12-17T08:21:24.184175+01:00",
+  "updated_at": null,
+  "source": "https://suior.ro/",
+  "lifts": [],
+  "slopes": [
+    {
+      "id": "slope-suior-1",
+      "ref": null,
+      "name": "Șuior 1",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 1500,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-suior-2",
+      "ref": null,
+      "name": "Șuior 2",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 1200,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-suior-3",
+      "ref": null,
+      "name": "Șuior 3",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": 350,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-suior-4",
+      "ref": null,
+      "name": "Șuior 4",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "closed",
+      "length_m": 350,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-incepatori",
+      "ref": null,
+      "name": "Începători",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": 150,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-nocturna",
+      "ref": null,
+      "name": "Nocturnă",
+      "difficulty": "other",
+      "colour": null,
+      "status": "open",
+      "length_m": 1500,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    }
+  ],
+  "bottom": {
+    "lat": 47.67718,
+    "lon": 23.78104,
+    "elevation_m": 678
+  },
+  "top": {
+    "lat": 47.6572,
+    "lon": 23.78605,
+    "elevation_m": 1239
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "sonntag-stein",
+  "country": "at",
+  "fetched_at": "2026-12-17T08:21:24.170749+01:00",
+  "updated_at": null,
+  "source": "https://www.walsertal.at/",
+  "lifts": [
+    {
+      "id": "lift-pendelbahn-sonntag-stein",
+      "ref": null,
+      "name": "Pendelbahn Sonntag-Stein",
+      "type": "cable_car",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-doppelsessellift-oberpartnom",
+      "ref": null,
+      "name": "Doppelsessellift Oberpartnom",
+      "type": "chairlift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    }
+  ],
+  "slopes": [],
+  "bottom": null,
+  "top": null
+}

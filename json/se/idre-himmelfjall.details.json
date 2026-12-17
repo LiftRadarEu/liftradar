@@ -2,19 +2,19 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "idre-himmelfjall",
   "country": "se",
-  "fetched_at": "2026-12-16T13:41:31.661236+01:00",
+  "fetched_at": "2026-12-17T08:21:24.182309+01:00",
   "updated_at": null,
   "source": null,
   "lifts": null,
   "slopes": null,
   "bottom": {
-    "lat": 61.89226,
-    "lon": 12.75158,
-    "elevation_m": 590
+    "lat": 61.89239,
+    "lon": 12.73637,
+    "elevation_m": 550
   },
   "top": {
-    "lat": 61.90877,
-    "lon": 12.78055,
-    "elevation_m": 870
+    "lat": 61.90908,
+    "lon": 12.78122,
+    "elevation_m": 868
   }
 }

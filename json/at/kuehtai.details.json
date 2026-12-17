@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "kuehtai",
   "country": "at",
-  "fetched_at": "2026-12-16T13:42:56.254514+01:00",
+  "fetched_at": "2026-12-17T08:23:06.751977+01:00",
   "updated_at": null,
   "source": "https://www.kuehtai.info/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 200,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2017,
+      "map_top_m": 2064,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2040,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1957,
+      "map_top_m": 2406,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1780,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2018,
+      "map_top_m": 2507,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1240,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1943,
+      "map_top_m": 2340,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 590,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2018,
+      "map_top_m": 2202,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1060,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2010,
+      "map_top_m": 2329,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1670,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1939,
+      "map_top_m": 2442,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 890,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1956,
+      "map_top_m": 2196,
       "stations": null
     },
     {
@@ -131,14 +131,14 @@
       "ref": null,
       "name": "Schwarzmooslift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1020,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2262,
+      "map_top_m": 2430,
       "stations": null
     },
     {
@@ -148,12 +148,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 480,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1946,
+      "map_top_m": 2064,
       "stations": null
     },
     {
@@ -163,12 +163,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 210,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2006,
+      "map_top_m": 2028,
       "stations": null
     },
     {
@@ -178,12 +178,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 60,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2019,
+      "map_top_m": 2031,
       "stations": null
     }
   ],
@@ -196,9 +196,9 @@
       "colour": null,
       "status": "open",
       "length_m": 3200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2280,
+      "map_bottom_m": 2032,
+      "map_top_m": 2506
     },
     {
       "id": "slope-hochalter-2",
@@ -208,9 +208,9 @@
       "colour": null,
       "status": "open",
       "length_m": 2300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3220,
+      "map_bottom_m": 2003,
+      "map_top_m": 2506
     },
     {
       "id": "slope-hochalter-3",
@@ -220,9 +220,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 3500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3180,
+      "map_bottom_m": 2018,
+      "map_top_m": 2507
     },
     {
       "id": "slope-gaiskogel",
@@ -232,9 +232,9 @@
       "colour": null,
       "status": "open",
       "length_m": 2000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1030,
+      "map_bottom_m": 2012,
+      "map_top_m": 2277
     },
     {
       "id": "slope-gaiskogel-2",
@@ -244,9 +244,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 550,
+      "map_bottom_m": 2204,
+      "map_top_m": 2328
     },
     {
       "id": "slope-gaiskogel-3",
@@ -256,9 +256,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 930,
+      "map_bottom_m": 2014,
+      "map_top_m": 2286
     },
     {
       "id": "slope-gaiskogel-4",
@@ -268,9 +268,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1870,
+      "map_bottom_m": 2010,
+      "map_top_m": 2281
     },
     {
       "id": "slope-wiesberg",
@@ -280,9 +280,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 700,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 690,
+      "map_bottom_m": 2020,
+      "map_top_m": 2205
     },
     {
       "id": "slope-wiesberg-2",
@@ -292,9 +292,9 @@
       "colour": null,
       "status": "open",
       "length_m": 800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1250,
+      "map_bottom_m": 2018,
+      "map_top_m": 2203
     },
     {
       "id": "slope-gaiskogel-5",
@@ -304,9 +304,9 @@
       "colour": null,
       "status": "open",
       "length_m": 300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 830,
+      "map_bottom_m": 2204,
+      "map_top_m": 2329
     },
     {
       "id": "slope-dreiseen",
@@ -316,9 +316,9 @@
       "colour": null,
       "status": "open",
       "length_m": 5700,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3920,
+      "map_bottom_m": 1956,
+      "map_top_m": 2406
     },
     {
       "id": "slope-wiesberg-3",
@@ -340,9 +340,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 840,
+      "map_bottom_m": 1964,
+      "map_top_m": 2130
     },
     {
       "id": "slope-alpenrosen-2",
@@ -352,9 +352,9 @@
       "colour": null,
       "status": "open",
       "length_m": 4300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1890,
+      "map_bottom_m": 1951,
+      "map_top_m": 2184
     },
     {
       "id": "slope-hohemut-alpenrosen",
@@ -364,9 +364,9 @@
       "colour": null,
       "status": "open",
       "length_m": 2600,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1830,
+      "map_bottom_m": 1944,
+      "map_top_m": 2270
     },
     {
       "id": "slope-hohemut",
@@ -374,11 +374,11 @@
       "name": "HoheMut",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1700,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1380,
+      "map_bottom_m": 1944,
+      "map_top_m": 2340
     },
     {
       "id": "slope-kaiserbahn",
@@ -388,9 +388,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 2000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1910,
+      "map_bottom_m": 1942,
+      "map_top_m": 2443
     },
     {
       "id": "slope-kaiserbahn-2",
@@ -400,9 +400,9 @@
       "colour": null,
       "status": "open",
       "length_m": 3400,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3010,
+      "map_bottom_m": 1972,
+      "map_top_m": 2443
     },
     {
       "id": "slope-schwarzmoos",
@@ -410,11 +410,11 @@
       "name": "Schwarzmoos",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1180,
+      "map_bottom_m": 2281,
+      "map_top_m": 2404
     },
     {
       "id": "slope-schwarzmoos-2",
@@ -422,11 +422,11 @@
       "name": "Schwarzmoos",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1130,
+      "map_bottom_m": 2261,
+      "map_top_m": 2428
     },
     {
       "id": "slope-1-gaiskogel",
@@ -436,9 +436,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 620,
+      "map_bottom_m": 2178,
+      "map_top_m": 2329
     },
     {
       "id": "slope-2-hohe-mut",
@@ -448,9 +448,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 320,
+      "map_bottom_m": 2211,
+      "map_top_m": 2343
     },
     {
       "id": "slope-kuhteppich-ubungshang",
@@ -460,9 +460,9 @@
       "colour": null,
       "status": "open",
       "length_m": 800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 500,
+      "map_bottom_m": 2006,
+      "map_top_m": 2030
     },
     {
       "id": "slope-skiweg-loisl-s-schirm",
@@ -482,11 +482,11 @@
       "name": "Sonnenlift-Skiweg",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 850,
+      "map_bottom_m": 1945,
+      "map_top_m": 2026
     },
     {
       "id": "slope-sonnenlift-ubungshang",
@@ -494,11 +494,11 @@
       "name": "Sonnenlift-Übungshang",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 400,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 460,
+      "map_bottom_m": 1938,
+      "map_top_m": 2025
     },
     {
       "id": "slope-startbahn-skiweg",
@@ -508,9 +508,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 400,
+      "map_bottom_m": 2011,
+      "map_top_m": 2059
     },
     {
       "id": "slope-startbahn-ubungshang-ost",
@@ -520,9 +520,9 @@
       "colour": null,
       "status": "open",
       "length_m": 400,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 230,
+      "map_bottom_m": 2016,
+      "map_top_m": 2064
     },
     {
       "id": "slope-startbahn-ubungshang-west",
@@ -532,9 +532,9 @@
       "colour": null,
       "status": "open",
       "length_m": 400,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 250,
+      "map_bottom_m": 2017,
+      "map_top_m": 2064
     },
     {
       "id": "slope-wiesberg-freestyle",

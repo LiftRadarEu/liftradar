@@ -15,7 +15,7 @@
   },
   "website": "https://www.kouty.cz",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.650688+01:00",
+  "fetched_at": "2026-12-17T08:21:24.174641+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 150,
@@ -31,9 +31,9 @@
     "total": 5
   },
   "slopes": {
-    "open": 3,
+    "open": 4,
     "total": 7,
-    "open_km": 3.4,
+    "open_km": 4.7,
     "total_km": 10
   },
   "lifts_by_type": {
@@ -52,9 +52,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 4,
       "total": 4,
-      "open_km": 1.0,
+      "open_km": 4.7,
       "total_km": 5
     },
     "intermediate": {
@@ -64,9 +64,9 @@
       "total_km": 1
     },
     "other": {
-      "open": 1,
+      "open": 0,
       "total": 2,
-      "open_km": 2.5,
+      "open_km": 0.0,
       "total_km": 5
     }
   },
@@ -74,35 +74,12 @@
   "details": "json/cz/kouty-nad-desnou.details.json",
   "lift_history": "history/cz/kouty-nad-desnou.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "CZ-06",
-    "region": "Jeseníky",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wet_snow"
-    ],
-    "published_at": "2026-12-16T08:18:00+01:00",
-    "valid_from": "2026-12-16T08:18:00+01:00",
-    "valid_until": "2026-12-17T08:18:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],

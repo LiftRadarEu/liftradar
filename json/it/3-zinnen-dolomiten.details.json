@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "3-zinnen-dolomiten",
   "country": "it",
-  "fetched_at": "2026-12-16T13:41:31.647509+01:00",
+  "fetched_at": "2026-12-17T08:21:24.172277+01:00",
   "updated_at": "2026-12-16T11:23:21.675501+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -37,12 +37,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 355,
-      "map_length_m": null,
+      "map_length_m": 310,
       "capacity_per_hour": 870,
       "bottom_m": 1213,
       "top_m": 1282,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1211,
+      "map_top_m": 1261,
       "stations": {
         "bottom": {
           "lat": 46.604681,
@@ -61,12 +61,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": 1977,
-      "map_length_m": null,
+      "map_length_m": 2130,
       "capacity_per_hour": 1400,
       "bottom_m": 1211,
       "top_m": 1943,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1212,
+      "map_top_m": 1941,
       "stations": {
         "bottom": {
           "lat": 46.604805,
@@ -592,21 +592,6 @@
       }
     },
     {
-      "id": "urn:odhactivitypoi:dss:lift:7_560",
-      "ref": null,
-      "name": "Waldheim",
-      "type": "drag_lift",
-      "status": "open",
-      "length_m": 475,
-      "map_length_m": 460,
-      "capacity_per_hour": 712,
-      "bottom_m": 1328,
-      "top_m": 1415,
-      "map_bottom_m": 1312,
-      "map_top_m": 1392,
-      "stations": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:lift:7_561",
       "ref": null,
       "name": "Waldheim",
@@ -629,6 +614,21 @@
           "lon": 12.349119
         }
       }
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:lift:7_560",
+      "ref": null,
+      "name": "Waldheim",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": 475,
+      "map_length_m": 460,
+      "capacity_per_hour": 712,
+      "bottom_m": 1328,
+      "top_m": 1415,
+      "map_bottom_m": 1312,
+      "map_top_m": 1392,
+      "stations": null
     },
     {
       "id": "urn:odhactivitypoi:dss:lift:7_540",
@@ -1368,18 +1368,6 @@
       "map_top_m": 1978
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:7_183151",
-      "ref": null,
-      "name": "Sonnleiten",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:7_183150",
       "ref": null,
       "name": "Sonnleiten",
@@ -1387,6 +1375,18 @@
       "colour": null,
       "status": "open",
       "length_m": 1400,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:7_183151",
+      "ref": null,
+      "name": "Sonnleiten",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1100,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
@@ -1572,18 +1572,6 @@
       "map_top_m": 1606
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:7_28554915",
-      "ref": null,
-      "name": "Variante Family Drei Zinnen",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 630,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:7_301103",
       "ref": null,
       "name": "Variante Family Drei Zinnen",
@@ -1591,6 +1579,18 @@
       "colour": null,
       "status": "open",
       "length_m": 600,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:7_28554915",
+      "ref": null,
+      "name": "Variante Family Drei Zinnen",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 630,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null

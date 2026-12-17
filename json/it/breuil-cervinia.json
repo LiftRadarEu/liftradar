@@ -18,7 +18,7 @@
   "linked_area": "matterhorn-ski-paradise",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.647642+01:00",
+  "fetched_at": "2026-12-17T08:21:24.172373+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -34,7 +34,7 @@
     "total": 23
   },
   "slopes": {
-    "open": 51,
+    "open": 52,
     "total": 52,
     "open_km": null,
     "total_km": 157
@@ -69,7 +69,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 30,
+      "open": 31,
       "total": 31,
       "open_km": null,
       "total_km": null
@@ -81,36 +81,30 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T09:23:00+01:00",
+  "lifts_updated_at": "2026-12-17T08:07:00+01:00",
   "details": "json/it/breuil-cervinia.details.json",
   "lift_history": "history/it/breuil-cervinia.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-23-AO-20",
     "region": "D - CERVINIA E ALTA VALPELLINE",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 1,
+    "danger": "low",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2300,
-        "period": "all_day"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": 2300,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab",
-      "gliding_snow"
+      "gliding_snow",
+      "wind_slab"
     ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-16T00:00:00+01:00",
-    "valid_until": "2026-12-17T00:00:00+01:00"
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-17T00:00:00+01:00",
+    "valid_until": "2026-12-18T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

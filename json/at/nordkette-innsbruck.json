@@ -16,7 +16,7 @@
   },
   "website": "https://nordkette.com",
   "status": "open",
-  "fetched_at": "2026-12-16T13:43:01.273683+01:00",
+  "fetched_at": "2026-12-17T08:23:11.948429+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,26 +28,26 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 2,
     "total": 6
   },
   "slopes": {
-    "open": 2,
+    "open": 0,
     "total": 8,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 11
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 2
     },
     "funicular": {
@@ -57,7 +57,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 0,
       "total": 1,
       "open_km": null,
       "total_km": null
@@ -75,7 +75,7 @@
       "total_km": null
     },
     "ski_route": {
-      "open": 1,
+      "open": 0,
       "total": 5,
       "open_km": null,
       "total_km": null
@@ -113,11 +113,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "wind_slab"
+      "gliding_snow"
     ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-15T17:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-16T17:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

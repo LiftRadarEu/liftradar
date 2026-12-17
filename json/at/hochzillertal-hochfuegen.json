@@ -17,7 +17,7 @@
   "website": "https://www.ski-optimal.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-16T13:42:50.390980+01:00",
+  "fetched_at": "2026-12-17T08:23:00.025907+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -29,13 +29,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 26,
+    "open": 27,
     "total": 37
   },
   "slopes": {
-    "open": 34,
+    "open": 35,
     "total": 50,
-    "open_km": 73.8,
+    "open_km": 76.0,
     "total_km": 91
   },
   "lifts_by_type": {
@@ -52,7 +52,7 @@
       "total": 17
     },
     "gondola": {
-      "open": 5,
+      "open": 6,
       "total": 6
     }
   },
@@ -76,13 +76,13 @@
       "total_km": null
     },
     "difficult": {
-      "open": 6,
+      "open": 7,
       "total": 14,
-      "open_km": 5.5,
+      "open_km": 7.8,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T10:24:50+01:00",
+  "lifts_updated_at": "2026-12-17T07:11:46+01:00",
   "details": "json/at/hochzillertal-hochfuegen.details.json",
   "lift_history": "history/at/hochzillertal-hochfuegen.lifts.json",
   "season": null,
@@ -107,11 +107,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "wind_slab"
+      "gliding_snow"
     ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-15T17:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-16T17:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

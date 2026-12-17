@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "saint-gervais",
   "country": "fr",
-  "fetched_at": "2026-12-16T13:41:31.652470+01:00",
+  "fetched_at": "2026-12-17T08:21:24.175939+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -1036,6 +1036,18 @@
       "map_length_m": 1940,
       "map_bottom_m": 1506,
       "map_top_m": 1934
+    },
+    {
+      "id": "73674",
+      "ref": null,
+      "name": "CROIX DU CHRIST",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "70405",

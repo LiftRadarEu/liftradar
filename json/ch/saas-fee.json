@@ -14,10 +14,10 @@
   "website": "https://www.saas-fee.ch",
   "ski_region": "saastal",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.646793+01:00",
+  "fetched_at": "2026-12-17T08:21:24.171742+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 31,
+    "mountain_cm": 30,
     "valley_cm": 25,
     "fresh_cm": 0,
     "last_snowfall": null,
@@ -27,7 +27,7 @@
       {
         "name": "Gibidum (SLF)",
         "elevation_m": 2680,
-        "depth_cm": 31,
+        "depth_cm": 30,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -116,11 +116,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

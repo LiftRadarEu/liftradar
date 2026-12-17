@@ -15,7 +15,7 @@
   },
   "website": "https://www.sunnmorsalpane.no",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.659672+01:00",
+  "fetched_at": "2026-12-17T08:21:24.181182+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -74,11 +74,11 @@
   "avalanche": {
     "region_id": "NO-3024",
     "region": "Sunnmøre",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -88,9 +88,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-15T15:37:25+01:00",
-    "valid_from": "2026-12-16T00:00:00+01:00",
-    "valid_until": "2026-12-16T23:59:59+01:00"
+    "published_at": "2026-12-16T15:33:21+01:00",
+    "valid_from": "2026-12-17T00:00:00+01:00",
+    "valid_until": "2026-12-17T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

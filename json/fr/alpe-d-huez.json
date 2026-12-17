@@ -16,7 +16,7 @@
   },
   "website": "https://www.alpedhuez.com",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.653442+01:00",
+  "fetched_at": "2026-12-17T08:21:24.176627+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 190,
@@ -59,8 +59,8 @@
         "depth_cm": 15,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
+        "condition": "Humide",
+        "condition_type": "wet"
       },
       {
         "name": "Oz",
@@ -92,56 +92,56 @@
     ]
   },
   "lifts": {
-    "open": 49,
+    "open": 5,
     "total": 52
   },
   "slopes": {
-    "open": 71,
+    "open": 1,
     "total": 87,
     "open_km": null,
     "total_km": 250
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 0,
       "total": 3
     },
     "carpet": {
-      "open": 10,
+      "open": 0,
       "total": 10
     },
     "chairlift": {
-      "open": 14,
+      "open": 0,
       "total": 17
     },
     "drag_lift": {
-      "open": 9,
+      "open": 0,
       "total": 9
     },
     "gondola": {
-      "open": 12,
+      "open": 5,
       "total": 12
     },
     "other": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 46,
+      "open": 0,
       "total": 58,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 19,
+      "open": 1,
       "total": 22,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 6,
+      "open": 0,
       "total": 7,
       "open_km": null,
       "total_km": null
@@ -165,16 +165,22 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-15T16:00:00+01:00",
-    "valid_from": "2026-12-15T16:00:00+01:00",
-    "valid_until": "2026-12-16T18:00:00+01:00"
+    "published_at": "2026-12-16T16:00:00+01:00",
+    "valid_from": "2026-12-16T16:00:00+01:00",
+    "valid_until": "2026-12-17T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

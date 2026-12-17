@@ -14,25 +14,41 @@
   },
   "website": "https://szwajcariabaltowska.pl",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.651558+01:00",
-  "status_from": "2026-12-16T08:21:32.601985+01:00",
+  "fetched_at": "2026-12-17T08:21:24.175251+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 80,
+    "valley_cm": 80,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
   },
-  "lifts": null,
+  "lifts": {
+    "open": 3,
+    "total": 6
+  },
   "slopes": {
     "open": 4,
     "total": 5,
     "open_km": 2.1,
     "total_km": 3
   },
-  "lifts_by_type": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 3
+    },
+    "chairlift": {
+      "open": 1,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 1,
+      "total": 2
+    }
+  },
   "slopes_by_difficulty": {
     "easy": {
       "open": 4,
@@ -42,6 +58,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/pl/szwajcaria-baltowska.details.json",
   "lift_history": "history/pl/szwajcaria-baltowska.lifts.json",
   "season": null,
   "avalanche": null,
@@ -53,12 +70,7 @@
         "attribution_required": null
       }
     ],
-    "resort_info": [
-      {
-        "url": "https://openskimap.org/",
-        "attribution_required": null
-      }
-    ]
+    "resort_info": []
   },
   "errors": []
 }

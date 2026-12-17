@@ -15,7 +15,7 @@
   },
   "website": "https://www.bergbahnen-scuol.ch",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.646856+01:00",
+  "fetched_at": "2026-12-17T08:21:24.171793+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -50,9 +50,9 @@
     "total": 12
   },
   "slopes": {
-    "open": 8,
+    "open": 12,
     "total": 26,
-    "open_km": 17.0,
+    "open_km": 22.5,
     "total_km": 70
   },
   "lifts_by_type": {
@@ -75,15 +75,15 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 6,
       "total": 12,
-      "open_km": 10.0,
+      "open_km": 11.5,
       "total_km": 26
     },
     "intermediate": {
-      "open": 3,
+      "open": 5,
       "total": 10,
-      "open_km": 6.5,
+      "open_km": 10.5,
       "total_km": 34
     },
     "difficult": {
@@ -93,7 +93,7 @@
       "total_km": 10
     }
   },
-  "lifts_updated_at": "2026-12-16T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-17T08:15:00+01:00",
   "details": "json/ch/scuol.details.json",
   "lift_history": "history/ch/scuol.lifts.json",
   "season": {
@@ -123,12 +123,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

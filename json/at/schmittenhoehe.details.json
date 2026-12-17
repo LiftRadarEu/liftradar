@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "schmittenhoehe",
   "country": "at",
-  "fetched_at": "2026-12-16T13:41:34.194110+01:00",
-  "updated_at": "2026-12-16T13:27:39+01:00",
+  "fetched_at": "2026-12-17T08:21:27.117710+01:00",
+  "updated_at": "2026-12-17T07:01:59+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -193,11 +193,11 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 790,
+      "map_length_m": 860,
       "capacity_per_hour": 2800,
       "bottom_m": 1728,
       "top_m": 1964,
-      "map_bottom_m": 1753,
+      "map_bottom_m": 1723,
       "map_top_m": 1964,
       "stations": null
     },
@@ -671,7 +671,7 @@
       "name": "20 Südabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2235,
       "map_length_m": 2160,
       "map_bottom_m": 938,
@@ -877,9 +877,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1130,
+      "map_length_m": 1040,
       "map_bottom_m": 1694,
-      "map_top_m": 1787
+      "map_top_m": 1772
     },
     {
       "id": "R_97831",
@@ -901,8 +901,8 @@
       "colour": null,
       "status": "open",
       "length_m": 1818,
-      "map_length_m": 1300,
-      "map_bottom_m": 1787,
+      "map_length_m": 1950,
+      "map_bottom_m": 1722,
       "map_top_m": 1962
     },
     {
@@ -913,8 +913,8 @@
       "colour": null,
       "status": "open",
       "length_m": 1151,
-      "map_length_m": 2270,
-      "map_bottom_m": 1753,
+      "map_length_m": 2110,
+      "map_bottom_m": 1768,
       "map_top_m": 1924
     },
     {

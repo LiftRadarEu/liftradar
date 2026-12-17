@@ -1,0 +1,172 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "szwajcaria-baltowska",
+  "country": "pl",
+  "fetched_at": "2026-12-17T08:21:24.175251+01:00",
+  "updated_at": null,
+  "source": "https://szwajcariabaltowska.pl/",
+  "lifts": [
+    {
+      "id": "lift-wyciag-orczykowy",
+      "ref": null,
+      "name": "Wyciąg orczykowy",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-kolej-krzesekowa-4-osobowa",
+      "ref": null,
+      "name": "Kolej krzesełkowa 4-osobowa",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-wyciag-tasmowy-trasa-5",
+      "ref": null,
+      "name": "Wyciąg taśmowy (Trasa 5)",
+      "type": "carpet",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-wyciag-tasmowy-osla-aczka-k-trasy-1",
+      "ref": null,
+      "name": "Wyciąg taśmowy (Ośla łączka k/trasy 1)",
+      "type": "carpet",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-wyciag-tasmowy-osla-aczka-k-trasy-5",
+      "ref": null,
+      "name": "Wyciąg taśmowy (Ośla łączka k/trasy 5)",
+      "type": "carpet",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-wyrwiraczka-osla-aczka-k-trasy-5",
+      "ref": null,
+      "name": "Wyrwirączka (Ośla łączka k/trasy 5)",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    }
+  ],
+  "slopes": [
+    {
+      "id": "slope-trasa-1",
+      "ref": null,
+      "name": "Trasa 1",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 350,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-trasa-2",
+      "ref": null,
+      "name": "Trasa 2",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 570,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-trasa-3",
+      "ref": null,
+      "name": "Trasa 3",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 700,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-trasa-4",
+      "ref": null,
+      "name": "Trasa 4",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 500,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-trasa-5",
+      "ref": null,
+      "name": "Trasa 5",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 350,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    }
+  ],
+  "bottom": {
+    "lat": 51.01409,
+    "lon": 21.55105,
+    "elevation_m": 148
+  },
+  "top": {
+    "lat": 51.01188,
+    "lon": 21.5462,
+    "elevation_m": 217
+  }
+}

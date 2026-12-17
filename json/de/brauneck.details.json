@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "brauneck",
   "country": "de",
-  "fetched_at": "2026-12-16T13:41:31.657872+01:00",
-  "updated_at": "2026-12-16T12:52:36+01:00",
+  "fetched_at": "2026-12-17T08:21:24.179887+01:00",
+  "updated_at": "2026-12-17T07:52:07+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "C Schrödelstein 6er-Sesselbahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 830,
       "capacity_per_hour": null,
@@ -479,7 +479,7 @@
       "name": "1 Weltcupabfahrt",
       "difficulty": "difficult",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 3500,
       "map_length_m": 3480,
       "map_bottom_m": 804,

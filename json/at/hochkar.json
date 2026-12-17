@@ -14,7 +14,7 @@
   },
   "website": "https://www.hochkar.com",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.645428+01:00",
+  "fetched_at": "2026-12-17T08:21:24.170350+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,9 +30,9 @@
     "total": 8
   },
   "slopes": {
-    "open": 16,
+    "open": 18,
     "total": 27,
-    "open_km": 11.2,
+    "open_km": 12.5,
     "total_km": 19
   },
   "lifts_by_type": {
@@ -53,9 +53,9 @@
       "total_km": 1
     },
     "easy": {
-      "open": 8,
+      "open": 10,
       "total": 10,
-      "open_km": 5.0,
+      "open_km": 6.3,
       "total_km": 7
     },
     "intermediate": {
@@ -71,7 +71,7 @@
       "total_km": 4
     }
   },
-  "lifts_updated_at": "2026-12-16T06:43:40+01:00",
+  "lifts_updated_at": "2026-12-16T16:13:30+01:00",
   "details": "json/at/hochkar.details.json",
   "lift_history": "history/at/hochkar.lifts.json",
   "season": null,

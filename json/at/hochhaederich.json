@@ -1,0 +1,86 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort.schema.json",
+  "id": "hochhaederich",
+  "country": "at",
+  "name": "Hochhäderich",
+  "aliases": [
+    "Alpenarena Hochhäderich",
+    "Alpenarena",
+    "Hittisau",
+    "Riefensberg"
+  ],
+  "region": "Vorarlberg",
+  "location": {
+    "lat": 47.4818,
+    "lon": 10.0032
+  },
+  "website": "https://www.alpenarena.com/de",
+  "status": "open",
+  "fetched_at": "2026-12-17T08:21:24.170726+01:00",
+  "status_from": null,
+  "snow": {
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
+  },
+  "lifts": {
+    "open": 2,
+    "total": 5
+  },
+  "slopes": {
+    "open": 4,
+    "total": 9,
+    "open_km": null,
+    "total_km": null
+  },
+  "lifts_by_type": {
+    "chairlift": {
+      "open": 1,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 1,
+      "total": 4
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 2,
+      "total": 2,
+      "open_km": null,
+      "total_km": null
+    },
+    "intermediate": {
+      "open": 1,
+      "total": 5,
+      "open_km": null,
+      "total_km": null
+    },
+    "difficult": {
+      "open": 1,
+      "total": 2,
+      "open_km": null,
+      "total_km": null
+    }
+  },
+  "lifts_updated_at": null,
+  "details": "json/at/hochhaederich.details.json",
+  "lift_history": "history/at/hochhaederich.lifts.json",
+  "season": null,
+  "avalanche": null,
+  "sources": [],
+  "source_details": {
+    "conditions": [
+      {
+        "url": "https://www.alpenarena.com/",
+        "attribution_required": null
+      }
+    ],
+    "resort_info": []
+  },
+  "errors": []
+}

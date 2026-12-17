@@ -15,7 +15,7 @@
   },
   "website": "https://www.puysaintvincent.com",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.652831+01:00",
+  "fetched_at": "2026-12-17T08:21:24.176199+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 150,
@@ -59,7 +59,7 @@
     "total": 8
   },
   "slopes": {
-    "open": 19,
+    "open": 36,
     "total": 36,
     "open_km": null,
     "total_km": 75
@@ -76,13 +76,13 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 12,
+      "open": 22,
       "total": 22,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 4,
+      "open": 11,
       "total": 11,
       "open_km": null,
       "total_km": null
@@ -107,20 +107,20 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": 2400,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": 2400,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-15T16:00:00+01:00",
-    "valid_from": "2026-12-15T16:00:00+01:00",
-    "valid_until": "2026-12-16T18:00:00+01:00"
+    "published_at": "2026-12-16T16:00:00+01:00",
+    "valid_from": "2026-12-16T16:00:00+01:00",
+    "valid_until": "2026-12-17T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

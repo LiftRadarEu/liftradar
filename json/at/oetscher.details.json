@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "oetscher",
   "country": "at",
-  "fetched_at": "2026-12-16T13:41:31.645447+01:00",
-  "updated_at": "2026-12-16T09:10:15+01:00",
+  "fetched_at": "2026-12-17T08:21:24.170359+01:00",
+  "updated_at": "2026-12-17T07:40:03+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -182,7 +182,7 @@
       "name": "Naturschneepiste Riffelabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 4800,
       "map_length_m": 2660,
       "map_bottom_m": 853,

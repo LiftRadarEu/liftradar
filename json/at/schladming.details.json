@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "schladming",
   "country": "at",
-  "fetched_at": "2026-12-16T13:41:31.645591+01:00",
+  "fetched_at": "2026-12-17T08:21:24.170928+01:00",
   "updated_at": null,
   "source": "https://www.schladming-dachstein.at/",
   "lifts": [
@@ -1039,9 +1039,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": 1870,
-      "map_bottom_m": 744,
-      "map_top_m": 1269
+      "map_length_m": 2870,
+      "map_bottom_m": 1258,
+      "map_top_m": 1845
     },
     {
       "id": "slope-sepp-walcher-abfahrt",
@@ -1224,6 +1224,18 @@
       "map_top_m": 1859
     },
     {
+      "id": "slope-wollis-waldweg",
+      "ref": null,
+      "name": "Wollis Waldweg",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-1b-skiweg-markt-haus",
       "ref": null,
       "name": "1B Skiweg Markt Haus",
@@ -1255,9 +1267,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": 900,
-      "map_bottom_m": 1265,
-      "map_top_m": 1306
+      "map_length_m": 2870,
+      "map_bottom_m": 724,
+      "map_top_m": 1416
     },
     {
       "id": "slope-2b-skiweg-ennsling",
@@ -1267,9 +1279,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 410,
+      "map_bottom_m": 782,
+      "map_top_m": 848
     },
     {
       "id": "slope-2c-wollis-piste",
@@ -1339,9 +1351,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1130,
+      "map_bottom_m": 1451,
+      "map_top_m": 1534
     },
     {
       "id": "slope-4-weltcup-abfahrt",
@@ -1371,25 +1383,13 @@
       "id": "slope-6-die-schonste",
       "ref": null,
       "name": "6 Die Schönste",
-      "difficulty": "difficult",
+      "difficulty": "easy",
       "colour": null,
       "status": "open",
       "length_m": null,
       "map_length_m": 2080,
       "map_bottom_m": 920,
       "map_top_m": 1382
-    },
-    {
-      "id": "slope-6-die-schonste-2",
-      "ref": null,
-      "name": "6 Die Schönste",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 3730,
-      "map_bottom_m": 1332,
-      "map_top_m": 1722
     },
     {
       "id": "slope-6a-skiweg-kaiblingalm",
@@ -1452,18 +1452,6 @@
       "map_top_m": null
     },
     {
-      "id": "slope-wollis-waldweg",
-      "ref": null,
-      "name": "Wollis Waldweg",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "slope-1a-fis-talabfahrt",
       "ref": null,
       "name": "1A FIS-Talabfahrt",
@@ -1471,9 +1459,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 2870,
-      "map_bottom_m": 1258,
-      "map_top_m": 1845
+      "map_length_m": 1870,
+      "map_bottom_m": 744,
+      "map_top_m": 1269
     },
     {
       "id": "slope-3c-skiweg-prenner-talabfahrt",
@@ -1483,9 +1471,21 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 2870,
-      "map_bottom_m": 724,
-      "map_top_m": 1416
+      "map_length_m": 900,
+      "map_bottom_m": 1265,
+      "map_top_m": 1306
+    },
+    {
+      "id": "slope-6-die-schonste-2",
+      "ref": null,
+      "name": "6 Die Schönste",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 3730,
+      "map_bottom_m": 1332,
+      "map_top_m": 1722
     },
     {
       "id": "slope-1-gasselhohe-abfahrt-weltcupstrecke",

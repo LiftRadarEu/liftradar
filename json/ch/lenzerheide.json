@@ -14,7 +14,7 @@
   "website": "https://arosalenzerheide.swiss",
   "linked_area": "arosa-lenzerheide",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.646546+01:00",
+  "fetched_at": "2026-12-17T08:21:24.171567+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 42,
@@ -54,11 +54,11 @@
     ]
   },
   "lifts": {
-    "open": 15,
+    "open": 17,
     "total": 29
   },
   "slopes": {
-    "open": 32,
+    "open": 35,
     "total": 90,
     "open_km": null,
     "total_km": 163
@@ -73,11 +73,11 @@
       "total": 13
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 13
     },
     "gondola": {
-      "open": 1,
+      "open": 2,
       "total": 2
     }
   },
@@ -89,7 +89,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 8,
+      "open": 11,
       "total": 32,
       "open_km": null,
       "total_km": null
@@ -113,18 +113,18 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-16T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-17T08:15:00+01:00",
   "details": "json/ch/lenzerheide.details.json",
   "lift_history": "history/ch/lenzerheide.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-5221",
     "region": "Domleschg - Lenzerheide",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -134,9 +134,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

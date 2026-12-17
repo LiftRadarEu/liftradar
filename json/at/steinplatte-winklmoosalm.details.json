@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "steinplatte-winklmoosalm",
   "country": "at",
-  "fetched_at": "2026-12-16T13:43:11.164610+01:00",
+  "fetched_at": "2026-12-17T08:23:22.818712+01:00",
   "updated_at": null,
   "source": "https://www.steinplatte.tirol/",
   "lifts": [
@@ -339,6 +339,18 @@
       "map_top_m": 1547
     },
     {
+      "id": "21",
+      "ref": null,
+      "name": "Alte Rennstrecke (Nr. 11)",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 500,
+      "map_length_m": 800,
+      "map_bottom_m": 1257,
+      "map_top_m": 1446
+    },
+    {
       "id": "22",
       "ref": null,
       "name": "Möseralm (Nr. 12)",
@@ -349,6 +361,18 @@
       "map_length_m": 2770,
       "map_bottom_m": 1286,
       "map_top_m": 1501
+    },
+    {
+      "id": "23",
+      "ref": null,
+      "name": "Rennstrecke (Nr. 13)",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": 1100,
+      "map_length_m": 940,
+      "map_bottom_m": 1232,
+      "map_top_m": 1448
     },
     {
       "id": "24",
@@ -433,30 +457,6 @@
       "map_length_m": 920,
       "map_bottom_m": 1218,
       "map_top_m": 1446
-    },
-    {
-      "id": "21",
-      "ref": null,
-      "name": "Alte Rennstrecke (Nr. 11)",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": 500,
-      "map_length_m": 800,
-      "map_bottom_m": 1257,
-      "map_top_m": 1446
-    },
-    {
-      "id": "23",
-      "ref": null,
-      "name": "Rennstrecke (Nr. 13)",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1100,
-      "map_length_m": 940,
-      "map_bottom_m": 1232,
-      "map_top_m": 1448
     },
     {
       "id": "65",

@@ -16,11 +16,11 @@
   },
   "website": "https://www.aletscharena.ch",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.647272+01:00",
+  "fetched_at": "2026-12-17T08:21:24.172097+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 73,
-    "valley_cm": 65,
+    "mountain_cm": 71,
+    "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -29,16 +29,7 @@
       {
         "name": "Flesch (SLF)",
         "elevation_m": 2500,
-        "depth_cm": 73,
-        "fresh_cm": 0,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Kühboden (SLF)",
-        "elevation_m": 2210,
-        "depth_cm": 65,
+        "depth_cm": 71,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -51,7 +42,7 @@
     "total": 35
   },
   "slopes": {
-    "open": 55,
+    "open": 27,
     "total": 118,
     "open_km": null,
     "total_km": 104
@@ -84,13 +75,13 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 37,
+      "open": 18,
       "total": 55,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 17,
+      "open": 8,
       "total": 48,
       "open_km": null,
       "total_km": null
@@ -114,7 +105,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-17T08:20:00+01:00",
   "details": "json/ch/aletsch-arena.details.json",
   "lift_history": "history/ch/aletsch-arena.lifts.json",
   "season": null,
@@ -132,12 +123,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
+      "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

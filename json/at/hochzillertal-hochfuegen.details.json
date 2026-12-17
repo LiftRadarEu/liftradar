@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochzillertal-hochfuegen",
   "country": "at",
-  "fetched_at": "2026-12-16T13:42:50.390980+01:00",
-  "updated_at": "2026-12-16T10:24:50+01:00",
+  "fetched_at": "2026-12-17T08:23:00.025907+01:00",
+  "updated_at": "2026-12-17T07:11:46+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "Hochzillertal III",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 3063,
       "map_length_m": 3090,
       "capacity_per_hour": null,
@@ -581,7 +581,7 @@
       "name": "1 Stephan Eberharter Goldpiste Mitte",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2240,
       "map_length_m": null,
       "map_bottom_m": null,

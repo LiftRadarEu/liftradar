@@ -14,11 +14,11 @@
   },
   "website": "https://www.loetschental.ch",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.646511+01:00",
+  "fetched_at": "2026-12-17T08:21:24.171546+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 141,
-    "valley_cm": 14,
+    "mountain_cm": 138,
+    "valley_cm": 10,
     "fresh_cm": null,
     "last_snowfall": "2026-12-13",
     "condition": "powder",
@@ -27,7 +27,7 @@
       {
         "name": "Wiler",
         "elevation_m": 1400,
-        "depth_cm": 14,
+        "depth_cm": 10,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -36,7 +36,7 @@
       {
         "name": "Lauchernalp",
         "elevation_m": 1968,
-        "depth_cm": 62,
+        "depth_cm": 58,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -45,7 +45,7 @@
       {
         "name": "Gandegg",
         "elevation_m": 2720,
-        "depth_cm": 141,
+        "depth_cm": 138,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -105,7 +105,7 @@
       "total_km": 8
     }
   },
-  "lifts_updated_at": "2026-12-16T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-17T08:15:00+01:00",
   "details": "json/ch/lauchernalp.details.json",
   "lift_history": "history/ch/lauchernalp.lifts.json",
   "season": {
@@ -134,12 +134,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
+      "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

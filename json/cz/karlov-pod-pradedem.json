@@ -15,7 +15,7 @@
   },
   "website": "https://www.skikarlov.cz",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.650707+01:00",
+  "fetched_at": "2026-12-17T08:21:24.174653+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -80,35 +80,12 @@
   "details": "json/cz/karlov-pod-pradedem.details.json",
   "lift_history": "history/cz/karlov-pod-pradedem.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "CZ-06",
-    "region": "Jeseníky",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wet_snow"
-    ],
-    "published_at": "2026-12-16T08:18:00+01:00",
-    "valid_from": "2026-12-16T08:18:00+01:00",
-    "valid_until": "2026-12-17T08:18:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],
