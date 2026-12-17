@@ -79,10 +79,12 @@ function header(code, resorts, index) {
   );
 }
 
-// How much is open: resorts and km of slopes, larger, then lifts and the regions with a resort open.
+// How much is open: resorts and km of slopes, larger, then lifts and the regions with a resort open; lifts instead of
+// km when under 55% of the open resorts give their km open.
 /** @param {IndexResort[]} resorts */
 function tiles(resorts) {
   const s = openTotals(resorts);
+  const km = s.kmFull ? s.km : null;
   const share = (/** @type {number} */ open, /** @type {number | null} */ total) =>
     total ? t("{share}% open", { share: Math.round((100 * open) / total) }) : null;
   const regions = byRegion(resorts).filter(([name]) => name);
@@ -99,19 +101,19 @@ function tiles(resorts) {
         meter(s.open, resorts.length),
         share(s.open, resorts.length),
       ),
-      s.km
+      km
         ? tile(
             t("Slopes"),
-            [pair(Math.round(s.kmOpen), Math.round(s.km)), el("small", {}, "\u00a0km")],
-            meter(s.kmOpen, s.km),
-            share(s.kmOpen, s.km),
+            [pair(Math.round(s.kmOpen), Math.round(km)), el("small", {}, "\u00a0km")],
+            meter(s.kmOpen, km),
+            share(s.kmOpen, km),
           )
         : tile(t("Lifts"), pair(s.liftsOpen, s.lifts), meter(s.liftsOpen, s.lifts), share(s.liftsOpen, s.lifts)),
     ),
     el(
       "div",
       { class: "tiles" },
-      s.km ? tile(t("Lifts"), pair(s.liftsOpen, s.lifts), meter(s.liftsOpen, s.lifts)) : "",
+      km ? tile(t("Lifts"), pair(s.liftsOpen, s.lifts), meter(s.liftsOpen, s.lifts)) : "",
       regions.length > 1
         ? tile(t("Regions with a resort open"), pair(regionsOpen, regions.length), meter(regionsOpen, regions.length))
         : "",

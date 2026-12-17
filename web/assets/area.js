@@ -71,6 +71,8 @@ function requested() {
 /** @param {Groups["groups"][string]} group @param {IndexResort[]} members */
 function tiles(group, members) {
   const s = openTotals(members);
+  // The number of slopes when under 55% of the open resorts give their km open.
+  const km = s.kmFull ? s.km : null;
   const share = (open, total) =>
     s.open && total ? t("{share}% open", { share: Math.round((100 * open) / total) }) : null;
   const snow = highest(members, (r) => r.snow.mountain_cm, true);
@@ -80,9 +82,9 @@ function tiles(group, members) {
   // A linked area leads with its km, as it sells itself; a pass with how many of its resorts are open.
   const slopes = tile(
     t("Slopes"),
-    s.km ? [pair(s.kmOpen, s.km), el("small", {}, " km")] : pair(s.slopesOpen, s.slopes),
-    s.open ? meter(s.km ? s.kmOpen : s.slopesOpen, s.km ?? s.slopes) : null,
-    share(s.km ? s.kmOpen : s.slopesOpen, s.km ?? s.slopes),
+    km ? [pair(s.kmOpen, km), el("small", {}, " km")] : pair(s.slopesOpen, s.slopes),
+    s.open ? meter(km ? s.kmOpen : s.slopesOpen, km ?? s.slopes) : null,
+    share(km ? s.kmOpen : s.slopesOpen, km ?? s.slopes),
   );
   const lifts = tile(
     t("Lifts"),

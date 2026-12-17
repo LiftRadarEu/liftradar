@@ -123,7 +123,9 @@ export function orderedMembers(keys, resorts) {
 
 /**
  * Resorts' totals: how many are open, and the open lifts, slopes and km of the open ones out of all the resorts'
- * (of those that give them: null when none does).
+ * (of those that give them: null when none does). `kmFull` says whether most open resorts (55%) give their km open
+ * (or none is open): most French ones give only how many slopes are open, and their sum, a resort's few km, would
+ * read as the whole country's.
  * @param {IndexResort[]} resorts
  */
 export function openTotals(resorts) {
@@ -134,14 +136,17 @@ export function openTotals(resorts) {
       .filter(present);
     return values.length ? values.reduce((a, b) => a + b, 0) : null;
   };
+  const open = resorts.filter((r) => statusKey(r) === "open");
+  const kmKnown = open.filter((r) => present(r.slopes?.open_km)).length;
   return {
-    open: resorts.filter((r) => statusKey(r) === "open").length,
+    open: open.length,
     liftsOpen: sum((r) => r.lifts?.open, true) ?? 0,
     lifts: sum((r) => r.lifts?.total),
     slopesOpen: sum((r) => r.slopes?.open, true) ?? 0,
     slopes: sum((r) => r.slopes?.total),
     kmOpen: sum((r) => r.slopes?.open_km, true) ?? 0,
     km: sum((r) => r.slopes?.total_km),
+    kmFull: kmKnown >= 0.55 * open.length,
   };
 }
 
