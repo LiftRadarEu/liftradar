@@ -303,7 +303,10 @@
     "text": "<b>Le total des km de pistes</b> est généralement la taille annoncée par la station, sinon la longueur des pistes mesurée sur la carte (OpenStreetMap), en général plus faible. Les stations le comptent différemment, certaines avec les itinéraires. Quand aucune taille n'est publiée, nous additionnons les longueurs de pistes signalées, ce qui peut être très sous-estimé.",
     "en": "c1a1662d"
   },
-  "<b>Open km</b> is the length of the open slopes, added up. It's only as complete as the source, so it can run low, and some open resorts don't have it.": "<b>Les km ouverts</b> sont la somme des longueurs des pistes ouvertes. Ils ne sont pas plus complets que la source, peuvent donc être sous-estimés, et certaines stations ouvertes ne les ont pas.",
+  "about-open-km": {
+    "text": "<b>Les km ouverts</b> sont la somme des longueurs des pistes ouvertes. Ils ne sont pas plus complets que la source, peuvent donc être sous-estimés, et certaines stations ouvertes ne les ont pas. Quand une station ne les donne pas mais liste ses pistes ouvertes, nous les estimons d'après les longueurs des pistes sur la carte et les marquons d'un ≈ (≈12/40 km).",
+    "en": "9447ebc8"
+  },
   "about-counts": {
     "text": "<b>Les nombres de remontées et de pistes</b> peuvent différer de ceux annoncés, car les plans des pistes incluent les téléskis d'apprentissage et les tapis : le plan de la SkiWelt compte 147 remontées, le domaine en annonce 81. Certaines stations ne signalent que les remontées.",
     "en": "d5a4b230"
@@ -862,7 +865,7 @@
   "Its name, the other names it goes by, and its state, canton or region": "Son nom, les autres noms sous lesquels on la connaît, et son Land, canton ou région",
   "<code>{\"lat\", \"lon\"}</code>: a point in the ski area or its main village": "<code>{\"lat\", \"lon\"}</code> : un point du domaine skiable ou de son village principal",
   "<code>mountain_cm</code> and <code>valley_cm</code>, the highest and lowest depth measured, and <code>fresh_cm</code>": "<code>mountain_cm</code> et <code>valley_cm</code>, la plus grande et la plus petite hauteur mesurée, et <code>fresh_cm</code>",
-  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>": "Ouvertes et au total ; les pistes aussi en km, <code>open_km</code> et <code>total_km</code>",
+  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>; <code>open_km_estimated</code> is true where <code>open_km</code> is our estimate from the slopes' lengths on the map": "Ouvertes et au total ; les pistes aussi en km, <code>open_km</code> et <code>total_km</code> ; <code>open_km_estimated</code> vaut true quand <code>open_km</code> est notre estimation d'après les longueurs des pistes sur la carte",
   "<code>danger_level</code> (1–5) and <code>danger</code>, or <code>null</code> without a current bulletin": "<code>danger_level</code> (1–5) et <code>danger</code>, ou <code>null</code> sans bulletin en cours",
   "The groups it's in, left out when there are none": "Les groupes dont elle fait partie ; absent quand il n'y en a pas",
   "The sites the values come from": "Les sites d'où viennent les valeurs",

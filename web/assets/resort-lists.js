@@ -348,6 +348,7 @@ function colourCount(slopes) {
     total: slopes.length,
     open_km: lengths ? km(open) : null,
     total_km: lengths ? Math.ceil(km(slopes)) : null,
+    open_km_estimated: false, // the source's own lengths
   };
 }
 

@@ -11,13 +11,14 @@ import { loadRecent, recentCard } from "./changes.js";
 import { chart } from "./chart.js";
 import { historyPath, loadGroups, loadIndex, resortKey, resortPath } from "./data.js";
 import { closeOnOutside, el } from "./dom.js";
-import { capitalized, pair, present } from "./format.js";
+import { capitalized, kmPair, pair, present } from "./format.js";
 import { countryName, t } from "./i18n.js";
 import { areaPage, backLink, comparePage, countryPagePath, moveTo, rememberBack, resortPage } from "./pages.js";
 import { addPistes, geometryBounds, loadSki, SKI_MIN_ZOOM, skiPoint } from "./ski.js";
 import {
   dangerName,
   highest,
+  kmApprox,
   mainCountry,
   openTotals,
   orderedMembers,
@@ -83,7 +84,7 @@ function tiles(group, members) {
   // A linked area leads with its km, as it sells itself; a pass with how many of its resorts are open.
   const slopes = tile(
     t("Slopes"),
-    km ? [pair(s.kmOpen, km), el("small", {}, " km")] : pair(s.slopesOpen, s.slopes),
+    km ? [kmApprox(s, 0) + pair(s.kmOpen, km), el("small", {}, " km")] : pair(s.slopesOpen, s.slopes),
     s.open ? meter(km ? s.kmOpen : s.slopesOpen, km ?? s.slopes) : null,
     share(km ? s.kmOpen : s.slopesOpen, km ?? s.slopes),
   );
@@ -179,7 +180,7 @@ function memberStats(r) {
   const liftsText = lifts?.total ? t("{n} lifts", { n: open ? pair(lifts.open, lifts.total) : lifts.total }) : "–";
   const slopesText = slopes?.total_km
     ? open
-      ? pair(slopes.open_km, slopes.total_km, " km")
+      ? kmPair(slopes)
       : t("{km} km of slopes", { km: slopes.total_km })
     : slopes?.total
       ? t("{n} slopes", { n: open ? pair(slopes.open, slopes.total) : slopes.total })

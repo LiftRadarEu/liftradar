@@ -17,7 +17,7 @@ import {
   withFilters,
   writeFilters,
 } from "./filters.js";
-import { capitalized, dash, fold, matchedAlias, pair, resortSearchText } from "./format.js";
+import { capitalized, dash, fold, kmPair, matchedAlias, pair, resortSearchText } from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton, placeName } from "./home-place.js";
 import { countryName, DATE_LOCALE, LANG, t } from "./i18n.js";
 import { comparePage, countryPagePath, LIST_KEY, rememberBack, resortPage } from "./pages.js";
@@ -312,7 +312,7 @@ function openMeter(open, total, active) {
 
 /** @param {IndexResort["slopes"]} slopes @param {boolean} active */
 function slopesCell(slopes, active) {
-  const km = pair(slopes?.open_km, slopes?.total_km, " km");
+  const km = kmPair(slopes);
   const counts = pair(slopes?.open, slopes?.total);
   const cell = value(t("Slopes"), counts === "–" ? km : counts, openMeter(slopes?.open, slopes?.total, active));
   if (km !== "–") cell.append(el("div", { class: "sub-line" }, km));
@@ -593,7 +593,7 @@ function favoriteCard(r) {
   /** @type {[string, string][]} */
   const shown = [
     [t("Lifts"), pair(lifts?.open, lifts?.total)],
-    [t("Slopes"), slopeCount === "–" ? pair(slopes?.open_km, slopes?.total_km, " km") : slopeCount],
+    [t("Slopes"), slopeCount === "–" ? kmPair(slopes) : slopeCount],
     [t("Mountain"), dash(snow.mountain_cm, " cm")],
     [t("Fresh"), snow.fresh_cm ? `+${snow.fresh_cm} cm` : "–"],
   ];

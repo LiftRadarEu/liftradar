@@ -298,7 +298,8 @@ function createServer(env, origin) {
       title: "One ski resort's history",
       description:
         "The key numbers of one resort over the last days, one row per run (up to three a day): status, open and total " +
-        "lifts and slopes, open km and snow depths. Collected since 24 October 2026. Where its source lists the " +
+        "lifts and slopes, open km (slopes_open_km_estimated: our estimate from the slopes' lengths on the map) and " +
+        "snow depths. Collected since 24 October 2026. Where its source lists the " +
         "lifts one by one (since 21 November 2026), lift_changes has each lift's openings and closings in those " +
         "days: its status when first listed, then each change.",
       inputSchema: {
@@ -322,6 +323,7 @@ function createServer(env, origin) {
           slopes_open: runs.slopes_open[i],
           slopes_total: runs.slopes_total[i],
           slopes_open_km: runs.slopes_open_km[i],
+          slopes_open_km_estimated: runs.slopes_open_km_estimated?.[i] ?? false,
           mountain_cm: runs.mountain_cm[i],
           valley_cm: runs.valley_cm[i],
           fresh_cm: runs.fresh_cm[i],

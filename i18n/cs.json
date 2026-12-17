@@ -319,7 +319,10 @@
     "text": "<b>Celková délka sjezdovek</b> je obvykle velikost, kterou uvádí středisko, jinak délka sjezdovek změřená na mapě (OpenStreetMap), obvykle nižší. Střediska ji počítají různě, některá i s neupravovanými trasami. Když velikost zveřejněná není, sečteme nahlášené délky sjezdovek, což může dát hodnotu výrazně nižší.",
     "en": "c1a1662d"
   },
-  "<b>Open km</b> is the length of the open slopes, added up. It's only as complete as the source, so it can run low, and some open resorts don't have it.": "<b>Otevřené km</b> jsou součet délek otevřených sjezdovek. Jsou jen tak úplné jako zdroj, takže mohou být podhodnocené, a některá otevřená střediska je nemají.",
+  "about-open-km": {
+    "text": "<b>Otevřené km</b> jsou součet délek otevřených sjezdovek. Jsou jen tak úplné jako zdroj, takže mohou být podhodnocené, a některá otevřená střediska je nemají. Kde je středisko neuvádí, ale vypisuje otevřené sjezdovky, odhadujeme je z délek sjezdovek na mapě a označujeme je ≈ (≈12/40 km).",
+    "en": "9447ebc8"
+  },
   "about-counts": {
     "text": "<b>Počty vleků a sjezdovek</b> se mohou lišit od inzerovaných, protože mapy sjezdovek zahrnují cvičné vleky a pásy: mapa SkiWelt uvádí 147 vleků, oblast inzeruje 81. Některá střediska uvádějí jen vleky.",
     "en": "d5a4b230"
@@ -902,7 +905,7 @@
   "Its name, the other names it goes by, and its state, canton or region": "Jeho název, další názvy, pod kterými je známé, a jeho spolková země, kanton nebo region",
   "<code>{\"lat\", \"lon\"}</code>: a point in the ski area or its main village": "<code>{\"lat\", \"lon\"}</code>: bod v lyžařské oblasti nebo v její hlavní obci",
   "<code>mountain_cm</code> and <code>valley_cm</code>, the highest and lowest depth measured, and <code>fresh_cm</code>": "<code>mountain_cm</code> a <code>valley_cm</code>, nejvyšší a nejnižší naměřená výška sněhu, a <code>fresh_cm</code>",
-  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>": "Otevřené a celkem; sjezdovky i v km, <code>open_km</code> a <code>total_km</code>",
+  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>; <code>open_km_estimated</code> is true where <code>open_km</code> is our estimate from the slopes' lengths on the map": "Otevřené a celkem; sjezdovky i v km, <code>open_km</code> a <code>total_km</code>; <code>open_km_estimated</code> je true, kde je <code>open_km</code> náš odhad z délek sjezdovek na mapě",
   "<code>danger_level</code> (1–5) and <code>danger</code>, or <code>null</code> without a current bulletin": "<code>danger_level</code> (1–5) a <code>danger</code>, nebo <code>null</code> bez aktuální zprávy",
   "The groups it's in, left out when there are none": "Skupiny, do kterých patří; vynecháno, když žádné nejsou",
   "The sites the values come from": "Weby, ze kterých hodnoty pocházejí",

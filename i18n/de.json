@@ -302,7 +302,10 @@
     "text": "<b>Gesamte Pistenkilometer</b> sind meist die vom Skigebiet beworbene Größe oder sonst die auf der Karte gemessene Pistenlänge (OpenStreetMap), die meist niedriger ausfällt. Skigebiete zählen das unterschiedlich, manche mit Skirouten. Wo keine Größe veröffentlicht ist, addieren wir die gemeldeten Pistenlängen, was deutlich zu niedrig sein kann.",
     "en": "c1a1662d"
   },
-  "<b>Open km</b> is the length of the open slopes, added up. It's only as complete as the source, so it can run low, and some open resorts don't have it.": "<b>Offene km</b> sind die addierten Längen der offenen Pisten. Sie sind nur so vollständig wie die Quelle, können also zu niedrig ausfallen, und einige offene Skigebiete haben sie nicht.",
+  "about-open-km": {
+    "text": "<b>Offene km</b> sind die addierten Längen der offenen Pisten. Sie sind nur so vollständig wie die Quelle, können also zu niedrig ausfallen, und einige offene Skigebiete haben sie nicht. Wo ein Skigebiet sie nicht angibt, aber seine offenen Pisten auflistet, schätzen wir sie aus den Längen der Pisten auf der Karte und markieren sie mit ≈ (≈12/40 km).",
+    "en": "9447ebc8"
+  },
   "about-counts": {
     "text": "<b>Lift- und Pistenzahlen</b> können von den beworbenen abweichen, weil Pistenpläne Übungslifte und Förderbänder enthalten: Der Plan der SkiWelt führt 147 Lifte auf, das Gebiet wirbt mit 81. Einige Skigebiete melden nur Lifte.",
     "en": "d5a4b230"
@@ -861,7 +864,7 @@
   "Its name, the other names it goes by, and its state, canton or region": "Sein Name, die anderen Namen, unter denen es bekannt ist, und sein Bundesland, Kanton oder seine Region",
   "<code>{\"lat\", \"lon\"}</code>: a point in the ski area or its main village": "<code>{\"lat\", \"lon\"}</code>: ein Punkt im Skigebiet oder in seinem Hauptort",
   "<code>mountain_cm</code> and <code>valley_cm</code>, the highest and lowest depth measured, and <code>fresh_cm</code>": "<code>mountain_cm</code> und <code>valley_cm</code>, die höchste und niedrigste gemessene Schneehöhe, und <code>fresh_cm</code>",
-  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>": "Geöffnet und insgesamt; Pisten auch in km, <code>open_km</code> und <code>total_km</code>",
+  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>; <code>open_km_estimated</code> is true where <code>open_km</code> is our estimate from the slopes' lengths on the map": "Geöffnet und insgesamt; Pisten auch in km, <code>open_km</code> und <code>total_km</code>; <code>open_km_estimated</code> ist true, wo <code>open_km</code> unsere Schätzung aus den Längen der Pisten auf der Karte ist",
   "<code>danger_level</code> (1–5) and <code>danger</code>, or <code>null</code> without a current bulletin": "<code>danger_level</code> (1–5) und <code>danger</code>, oder <code>null</code> ohne aktuellen Lagebericht",
   "The groups it's in, left out when there are none": "Die Gruppen, zu denen es gehört; fehlt, wenn es keine gibt",
   "The sites the values come from": "Die Websites, von denen die Werte stammen",

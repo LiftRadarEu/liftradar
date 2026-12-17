@@ -4,7 +4,7 @@
 
 // Black slopes' colour: black in both themes, as on the slope maps (resort.css edges the squares in dark mode).
 
-import { capitalized, number, pair, present } from "./format.js";
+import { capitalized, kmPair, number, pair, present } from "./format.js";
 import { t } from "./i18n.js";
 export const SLOPE_BLACK = "#111";
 
@@ -69,9 +69,7 @@ export function liftsAndSlopes(r) {
   const parts = [];
   if (lifts?.total) parts.push(t("{n} lifts", { n: open ? pair(lifts.open, lifts.total) : lifts.total }));
   if (slopes?.total_km) {
-    parts.push(
-      open ? pair(slopes.open_km, slopes.total_km, " km") : t("{km} km of slopes", { km: number(slopes.total_km) }),
-    );
+    parts.push(open ? kmPair(slopes) : t("{km} km of slopes", { km: number(slopes.total_km) }));
   } else if (slopes?.total) {
     parts.push(t("{n} slopes", { n: open ? pair(slopes.open, slopes.total) : slopes.total }));
   }
@@ -125,7 +123,8 @@ export function orderedMembers(keys, resorts) {
  * Resorts' totals: how many are open, and the open lifts, slopes and km of the open ones out of all the resorts'
  * (of those that give them: null when none does). `kmFull` says whether most open resorts (55%) give their km open
  * (or none is open): most French ones give only how many slopes are open, and their sum, a resort's few km, would
- * read as the whole country's.
+ * read as the whole country's. `kmEstimated`: the part of `kmOpen` that's our estimate (`open_km_estimated`), for
+ * `kmApprox`.
  * @param {IndexResort[]} resorts
  */
 export function openTotals(resorts) {
@@ -145,6 +144,7 @@ export function openTotals(resorts) {
     slopesOpen: sum((r) => r.slopes?.open, true) ?? 0,
     slopes: sum((r) => r.slopes?.total),
     kmOpen: sum((r) => r.slopes?.open_km, true) ?? 0,
+    kmEstimated: sum((r) => (r.slopes?.open_km_estimated ? r.slopes.open_km : null), true) ?? 0,
     km: sum((r) => r.slopes?.total_km),
     kmFull: kmKnown >= 0.55 * open.length,
   };
@@ -164,4 +164,13 @@ export function highest(resorts, value, onlyOpen = false) {
     if ((!onlyOpen || statusKey(r) === "open") && present(v) && v > 0 && (!best || v > best.v)) best = { v, r };
   }
   return best;
+}
+
+/**
+ * "≈" for a sum of open km when more than `share` of it is our estimate (`openTotals`' `kmEstimated`): a country's or
+ * Europe's from 10%, an area's (share 0) from any of its resorts'.
+ * @param {{ kmOpen: number, kmEstimated: number }} totals
+ */
+export function kmApprox(totals, share = 0.1) {
+  return totals.kmEstimated > share * totals.kmOpen ? "≈" : "";
 }

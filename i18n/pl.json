@@ -314,7 +314,10 @@
     "text": "<b>Łączna długość tras</b> to zwykle rozmiar podawany przez ośrodek, a w jego braku długość tras zmierzona na mapie (OpenStreetMap), zwykle mniejsza. Ośrodki liczą to różnie, niektóre razem z trasami nieratrakowanymi. Gdy rozmiar nie jest publikowany, sumujemy zgłoszone długości tras, co może dać wartość znacznie zaniżoną.",
     "en": "c1a1662d"
   },
-  "<b>Open km</b> is the length of the open slopes, added up. It's only as complete as the source, so it can run low, and some open resorts don't have it.": "<b>Otwarte km</b> to suma długości otwartych tras. Jest tak kompletna jak źródło, więc może być zaniżona, a niektóre otwarte ośrodki jej nie mają.",
+  "about-open-km": {
+    "text": "<b>Otwarte km</b> to suma długości otwartych tras. Jest tak kompletna jak źródło, więc może być zaniżona, a niektóre otwarte ośrodki jej nie mają. Gdy ośrodek ich nie podaje, ale wymienia otwarte trasy, szacujemy je z długości tras na mapie i oznaczamy znakiem ≈ (≈12/40 km).",
+    "en": "9447ebc8"
+  },
   "about-counts": {
     "text": "<b>Liczby wyciągów i tras</b> mogą się różnić od reklamowanych, bo mapy tras obejmują wyciągi szkoleniowe i taśmy: mapa SkiWelt wymienia 147 wyciągów, a teren reklamuje 81. Niektóre ośrodki podają tylko wyciągi.",
     "en": "d5a4b230"
@@ -897,7 +900,7 @@
   "Its name, the other names it goes by, and its state, canton or region": "Jego nazwa, inne nazwy, pod którymi jest znany, oraz jego kraj związkowy, kanton lub region",
   "<code>{\"lat\", \"lon\"}</code>: a point in the ski area or its main village": "<code>{\"lat\", \"lon\"}</code>: punkt w ośrodku lub w jego głównej miejscowości",
   "<code>mountain_cm</code> and <code>valley_cm</code>, the highest and lowest depth measured, and <code>fresh_cm</code>": "<code>mountain_cm</code> i <code>valley_cm</code>, największa i najmniejsza zmierzona grubość, oraz <code>fresh_cm</code>",
-  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>": "Otwarte i wszystkie; trasy także w km, <code>open_km</code> i <code>total_km</code>",
+  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>; <code>open_km_estimated</code> is true where <code>open_km</code> is our estimate from the slopes' lengths on the map": "Otwarte i wszystkie; trasy także w km, <code>open_km</code> i <code>total_km</code>; <code>open_km_estimated</code> jest true, gdy <code>open_km</code> to nasze oszacowanie z długości tras na mapie",
   "<code>danger_level</code> (1–5) and <code>danger</code>, or <code>null</code> without a current bulletin": "<code>danger_level</code> (1–5) i <code>danger</code> albo <code>null</code> bez aktualnego komunikatu",
   "The groups it's in, left out when there are none": "Grupy, do których należy; pominięte, gdy nie ma żadnej",
   "The sites the values come from": "Strony, z których pochodzą wartości",

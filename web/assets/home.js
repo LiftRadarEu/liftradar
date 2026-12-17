@@ -15,7 +15,7 @@ import { fold, matchedAlias, pair, present, resortSearchText } from "./format.js
 import { homePlace, homePlaceOff, onHomePlaceChange, PIN_ICON, placeName } from "./home-place.js";
 import { countryName, DATE_LOCALE, dateFormat, LANG, t } from "./i18n.js";
 import { areaPage, comparePage, countryPagePath, rememberBack, resortPage } from "./pages.js";
-import { highest, openTotals, STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
+import { highest, kmApprox, openTotals, STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
 import { meter, tile, updatedPill } from "./widgets.js";
 
 /** @import { RecentChange } from "./changes.js" */
@@ -270,7 +270,8 @@ function showToday(day) {
       ),
     ]),
     tile(t("Open slopes"), [
-      `${number(km)} km`,
+      // The day's files don't say which km are estimated: the index (loaded first) does, for today.
+      `${kmApprox(openTotals(resorts))}${number(km)} km`,
       delta(
         km,
         before((r) => r.km),
@@ -379,7 +380,10 @@ function showCountries(sparks) {
           "span",
           { class: "cc-numbers muted" },
           totals.kmOpen && totals.kmFull
-            ? t("{lifts} lifts · {km} km of slopes", { lifts: number(totals.liftsOpen), km: number(totals.kmOpen) })
+            ? t("{lifts} lifts · {km} km of slopes", {
+                lifts: number(totals.liftsOpen),
+                km: kmApprox(totals) + number(totals.kmOpen),
+              })
             : t("{lifts} lifts · {slopes} slopes", {
                 lifts: number(totals.liftsOpen),
                 slopes: number(totals.slopesOpen),
@@ -448,7 +452,7 @@ function rankRow(r) {
       { class: "rk-numbers" },
       ...(isOpen
         ? [
-            el("b", {}, `${number(Math.round(r.slopes?.open_km ?? 0))} km`),
+            el("b", {}, `${r.slopes?.open_km_estimated ? "≈" : ""}${number(Math.round(r.slopes?.open_km ?? 0))} km`),
             el("span", { class: "muted" }, `${pair(r.lifts?.open, r.lifts?.total)} ${t("lifts")}`),
           ]
         : [el("span", { class: "muted" }, STATUS_LABELS[statusKey(r)])]),
@@ -548,7 +552,7 @@ function showRegion() {
         tile(t("Open resorts"), number(totals.open), t("of {n} we follow", { n: here.length })),
         tile(t("Open lifts"), number(totals.liftsOpen)),
         totals.kmFull
-          ? tile(t("Open slopes"), `${number(Math.round(totals.kmOpen))} km`)
+          ? tile(t("Open slopes"), `${kmApprox(totals)}${number(Math.round(totals.kmOpen))} km`)
           : tile(t("Open slopes"), number(totals.slopesOpen)),
         snow
           ? tile(t("Most fresh snow"), `${snow.v} cm`, el("a", { href: resortPage(snow.r) }, snow.r.name))
@@ -711,13 +715,19 @@ export async function prerender() {
   const day = await drawPage();
   const open = resorts.filter((r) => statusKey(r) === "open");
   const km = open.reduce((sum, r) => sum + (r.slopes?.open_km ?? 0), 0);
+  const kmEstimated = open.reduce((sum, r) => sum + (r.slopes?.open_km_estimated ? (r.slopes.open_km ?? 0) : 0), 0);
   const lifts = open.reduce((sum, r) => sum + (r.lifts?.open ?? 0), 0);
   return {
     html: /** @type {HTMLElement} */ (document.querySelector("main")).innerHTML,
     title: document.title,
     description: t(
       "{open} of {n} ski resorts across Europe are open, with {lifts} lifts and {km} km of slopes: the day's news, fresh snow and every resort, from the resorts' own reports, updated three times a day.",
-      { open: number(open.length), n: number(resorts.length), lifts: number(lifts), km: number(Math.round(km)) },
+      {
+        open: number(open.length),
+        n: number(resorts.length),
+        lifts: number(lifts),
+        km: kmApprox({ kmOpen: km, kmEstimated }) + number(Math.round(km)),
+      },
     ),
     day: day?.day ?? null,
   };

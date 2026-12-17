@@ -22,7 +22,8 @@ const TIMELINE_ROWS = 8;
 /**
  * One day: its date in Vienna and its run with a report that has the most open.
  * @typedef {{ day: string, status: string, lifts_open: number|null, lifts_total: number|null,
- *   slopes_open: number|null, slopes_total: number|null, slopes_open_km: number|null, fresh: number }} TimelineDay
+ *   slopes_open: number|null, slopes_total: number|null, slopes_open_km: number|null, slopes_open_km_estimated: boolean,
+ *   fresh: number }} TimelineDay
  */
 /**
  * A row. `title` is the event in words: the summary's latest event, and the row's tooltip. The row shows it short:
@@ -71,6 +72,7 @@ export function timelineDays(runs) {
       slopes_open: runs.slopes_open[i],
       slopes_total: runs.slopes_total[i],
       slopes_open_km: runs.slopes_open_km[i],
+      slopes_open_km_estimated: runs.slopes_open_km_estimated?.[i] ?? false,
       fresh: 0,
     };
     const kept = days.get(day);
@@ -115,15 +117,17 @@ function openOf(open, total, what) {
 }
 
 // "24 of 31 lifts and 22 of 58 slopes open (94 km)", and which of them is the season's most with `best`.
-/** @param {Pick<TimelineDay, "lifts_total"|"slopes_total"|"slopes_open_km">} d @param {number|string|null} lifts
+/** A day's open km, "≈" in front where they're our estimate. @param {Pick<TimelineDay, "slopes_open_km"|"slopes_open_km_estimated">} d */
+const openKm = (d) => `${d.slopes_open_km_estimated ? "≈" : ""}${d.slopes_open_km?.toLocaleString(LANG)} km`;
+
+/** @param {Pick<TimelineDay, "lifts_total"|"slopes_total"|"slopes_open_km"|"slopes_open_km_estimated">} d @param {number|string|null} lifts
  * @param {number|string|null} slopes @param {{ lifts: boolean, slopes: boolean }} [best] */
 function openLine(d, lifts, slopes, best) {
   const parts = [openOf(lifts, d.lifts_total, "lifts"), openOf(slopes, d.slopes_total, "slopes")].filter(
     (p) => p !== null,
   );
   if (!parts.length) return "";
-  const list =
-    both(/** @type {string[]} */ (parts)) + (d.slopes_open_km ? ` (${d.slopes_open_km.toLocaleString(LANG)} km)` : "");
+  const list = both(/** @type {string[]} */ (parts)) + (d.slopes_open_km ? ` (${openKm(d)})` : "");
   if (best?.lifts && best.slopes) return t("{list} open, the most this season", { list });
   if (best?.lifts) return t("{list} open, the most lifts this season", { list });
   if (best?.slopes) return t("{list} open, the most slopes this season", { list });
@@ -376,7 +380,7 @@ function stateChips(d, best) {
     const number = total === null ? `${open}` : `${open}/${total}`;
     parts.push(el("span", { class: "tl-chip" }, timelineIcon(what), best?.[what] ? el("b", {}, number) : number));
   }
-  if (d.slopes_open_km) parts.push(el("span", { class: "tl-km" }, `${d.slopes_open_km.toLocaleString(LANG)} km`));
+  if (d.slopes_open_km) parts.push(el("span", { class: "tl-km" }, openKm(d)));
   return parts;
 }
 
