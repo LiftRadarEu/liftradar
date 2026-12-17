@@ -25,7 +25,7 @@ if (existsSync(join(out, "viewer.js"))) {
   process.exit(0);
 }
 
-const url = `https://github.com/mironiasty/liftradar-engine/releases/download/${tag}/viewer-${tag.replace(/^v/, "")}.tar.gz`;
+const url = `https://github.com/LiftRadarEu/liftradar-engine/releases/download/${tag}/viewer-${tag.replace(/^v/, "")}.tar.gz`;
 const response = await fetch(url);
 if (!response.ok) throw new Error(`engine ${tag}: ${url} gave ${response.status}`);
 const archive = Buffer.from(await response.arrayBuffer());

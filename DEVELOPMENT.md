@@ -8,7 +8,7 @@ and the short way to run it, is in the [README](README.md).
 
 - **Data** (branch `data`): published by the fetcher three times a day (08:20, 09:40, 13:40). Don't edit it by hand: every publish replaces
   it. What each file holds, and its format, is in liftradar-fetcher's README
-  ([Output](https://github.com/mironiasty/liftradar-fetcher#output) and "Data details"), with a JSON Schema for each in
+  ([Output](https://github.com/LiftRadarEu/fetcher#output) and "Data details"), with a JSON Schema for each in
   `schema/`; here only what the site reads it for:
   - `json/index.json`: every resort, with only what the table, map, sources, area and country pages read; the full
     report is `json/<country>/<resort>.json`, with the experimental `.details.json` (every lift and slope) and
@@ -880,7 +880,7 @@ lists: the apps fill only those. A change that older apps can't draw needs a new
 
 ## 3D engine
 
-liftradar-engine's resort viewer (https://github.com/mironiasty/liftradar-engine, a public repo; its
+liftradar-engine's resort viewer (https://github.com/LiftRadarEu/liftradar-engine, a public repo; its
 `web/src/viewer.ts`) draws `3d.html` where the browser has WebGPU (`assets/scene.js` loads the version
 `/engine.json` pins). It isn't in git: each engine release `v<version>` carries it as `viewer-<version>.tar.gz`
 (`viewer.js`, the engine's WebAssembly beside it, and its types, `viewer.d.ts`), with the archives' sums in
@@ -892,9 +892,9 @@ goes on without `/engine/`.
 
 To move the site to a newer engine:
 
-1. Pick the engine's release (`gh release list -R mironiasty/liftradar-engine`; liftradar-engine's
+1. Pick the engine's release (`gh release list -R LiftRadarEu/liftradar-engine`; liftradar-engine's
    `tools/release.sh` makes them) and take its viewer's sum:
-   `gh release download v<version> -R mironiasty/liftradar-engine -p SHA256SUMS -O - | grep viewer`.
+   `gh release download v<version> -R LiftRadarEu/liftradar-engine -p SHA256SUMS -O - | grep viewer`.
 2. Put `v<version>` and that sum in `engine.json`, and run `node scripts/engine.mjs` to fetch it into
    `web/engine/<tag>/`.
 3. Compare the new `web/engine/<tag>/viewer.d.ts` with `types/viewer.d.ts`, the copy `assets/scene.js` is type

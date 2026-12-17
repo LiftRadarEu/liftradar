@@ -5,6 +5,6 @@
   "description": "Which ski resorts in Europe are open today: lifts, slopes, snow, avalanche danger and history",
   "version": "1.0.0",
   "websiteUrl": "https://liftradar.eu/api#mcp",
-  "repository": { "url": "https://github.com/mironiasty/liftradar", "source": "github" },
+  "repository": { "url": "https://github.com/LiftRadarEu/liftradar", "source": "github" },
   "remotes": [{ "type": "streamable-http", "url": "https://liftradar.eu/mcp" }]
 }
