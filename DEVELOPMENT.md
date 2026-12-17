@@ -718,6 +718,9 @@ once a day; its own vector tiles may not be used directly.
 - `ski/v1/lengths.json` (experimental): `data_time`, and `resorts`, `{"<country>/<id>": {"lifts": {<item id>:
   metres}, "slopes": {…}}}`, the length on the map of each lift and slope of the details files that
   `lift_links.py` matched (below), rounded to 10 m. liftradar-fetcher reads it every run, as the details' `map_length_m`.
+  With them, `lift_types`: `{<item id>: OpenSkiData's liftType}` of each matched lift (the type of most of its
+  lines' length; none when its sections differ by halves), which liftradar-fetcher gives the lifts whose source has
+  no type (`other`).
 - `ski/v1/elevations.json` (experimental): `data_time`, and `resorts`, `{"<country>/<id>": {"bottom": [lon, lat,
   elevation], "top": […]}}`, the lowest and highest point of the resort's lifts (`lr`, disused and abandoned ones
   and rack railways left out), from OpenSkiData's elevations. liftradar-fetcher reads it every run, for the details' `bottom` and

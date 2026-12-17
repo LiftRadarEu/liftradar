@@ -803,7 +803,24 @@ def lengths(
         kind: {item: sum(measured.get(id(f)) or line_metres(f["c"]) for f in fs) for item, fs in found.items()}
         for kind, found in lines.items()
     }
-    return by_resort(total, lambda m: int(round(m, -1)) if m >= 10 else None)
+    out = by_resort(total, lambda m: int(round(m, -1)) if m >= 10 else None)
+    for resort, types in by_resort({"lifts": lines.get("lifts", {})}, line_type).items():
+        if types["lifts"]:
+            out.setdefault(resort, {"lifts": {}, "slopes": {}})["lift_types"] = types["lifts"]
+    return out
+
+
+def line_type(fs: list[dict]) -> str | None:
+    """OpenSkiData's type of a linked lift's lines (`liftType`: chair_lift, platter, magic_carpet, ...), for the
+    sources that give no type: the one most of its length has, None when its sections differ by halves or have none."""
+    by_type: dict[str, float] = defaultdict(float)
+    for f in fs:
+        if f.get("type"):
+            by_type[f["type"]] += line_metres(f["c"])
+    if not by_type:
+        return None
+    best = max(by_type, key=by_type.__getitem__)
+    return best if by_type[best] > sum(by_type.values()) / 2 else None
 
 
 def item_ends(lines: dict, full: dict[int, list] | None = None) -> dict:
@@ -1040,7 +1057,8 @@ def profile_summary(found: dict) -> str:
 def length_summary(measured: dict) -> str:
     lifts = sum(len(r["lifts"]) for r in measured.values())
     slopes = sum(len(r["slopes"]) for r in measured.values())
-    return f"measured {lifts} lifts and {slopes} slopes on the map"
+    types = sum(len(r.get("lift_types", {})) for r in measured.values())
+    return f"measured {lifts} lifts and {slopes} slopes on the map, the type of {types} lifts"
 
 
 def main() -> None:
