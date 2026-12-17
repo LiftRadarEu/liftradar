@@ -13,11 +13,11 @@
     "lon": 7.1067
   },
   "website": "https://www.saint-bernard.ch/fr/destination/champex-lac-26/",
-  "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.646043+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-17T09:40:51.386836+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 27,
+    "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-11-22",
@@ -36,13 +36,13 @@
     ]
   },
   "lifts": {
-    "open": 1,
+    "open": 0,
     "total": 4
   },
   "slopes": {
-    "open": 1,
+    "open": 0,
     "total": 11,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 15
   },
   "lifts_by_type": {
@@ -51,15 +51,15 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 0,
       "total": 3,
-      "open_km": 0.2,
+      "open_km": 0.0,
       "total_km": 12
     },
     "intermediate": {
@@ -77,11 +77,11 @@
     "ski_route": {
       "open": 0,
       "total": 4,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T12:37:00+01:00",
+  "lifts_updated_at": "2026-12-16T16:57:00+01:00",
   "details": "json/ch/champex-lac.details.json",
   "lift_history": "history/ch/champex-lac.lifts.json",
   "season": null,
@@ -102,9 +102,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

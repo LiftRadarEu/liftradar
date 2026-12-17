@@ -15,7 +15,7 @@
   },
   "website": "https://pirineu365.cat/portaine/inici/",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.183162+01:00",
+  "fetched_at": "2026-12-17T09:40:51.403028+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -31,7 +31,7 @@
     "total": 7
   },
   "slopes": {
-    "open": 6,
+    "open": 7,
     "total": 25,
     "open_km": null,
     "total_km": 27
@@ -41,17 +41,9 @@
       "open": 2,
       "total": 2
     },
-    "chairlift": {
-      "open": 2,
-      "total": 2
-    },
-    "drag_lift": {
-      "open": 1,
-      "total": 2
-    },
     "other": {
-      "open": 1,
-      "total": 1
+      "open": 4,
+      "total": 5
     }
   },
   "slopes_by_difficulty": {
@@ -62,7 +54,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 2,
+      "open": 3,
       "total": 11,
       "open_km": null,
       "total_km": null

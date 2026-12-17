@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "skicircus-saalbach",
   "country": "at",
-  "fetched_at": "2026-12-17T08:21:27.117750+01:00",
-  "updated_at": "2026-12-17T07:01:59+01:00",
+  "fetched_at": "2026-12-17T09:40:54.025337+01:00",
+  "updated_at": "2026-12-17T09:35:54+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -1157,7 +1157,7 @@
       "name": "40",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3040,
       "map_length_m": 3940,
       "map_bottom_m": 1096,
@@ -1241,7 +1241,7 @@
       "name": "52",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 980,
       "map_length_m": 1100,
       "map_bottom_m": 1553,

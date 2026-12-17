@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "champery",
   "country": "ch",
-  "fetched_at": "2026-12-16T13:41:31.646025+01:00",
-  "updated_at": "2026-12-16T13:31:00+01:00",
+  "fetched_at": "2026-12-17T09:40:51.386818+01:00",
+  "updated_at": "2026-12-17T09:30:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -517,9 +517,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": 700,
-      "map_length_m": 510,
-      "map_bottom_m": 2059,
-      "map_top_m": 2136
+      "map_length_m": 150,
+      "map_bottom_m": 1585,
+      "map_top_m": 1603
     },
     {
       "id": "slope-26-vautna",

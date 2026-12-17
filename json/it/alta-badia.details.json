@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alta-badia",
   "country": "it",
-  "fetched_at": "2026-12-17T08:21:24.172209+01:00",
-  "updated_at": "2026-12-17T07:00:05.657405+01:00",
+  "fetched_at": "2026-12-17T09:40:51.388175+01:00",
+  "updated_at": "2026-12-17T09:20:16.924374+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1362,18 +1362,6 @@
       "map_top_m": 2017
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:3_1764579529",
-      "ref": null,
-      "name": "Codes",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 350,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:3_215697",
       "ref": null,
       "name": "Codes",
@@ -1381,6 +1369,18 @@
       "colour": null,
       "status": "open",
       "length_m": 500,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:3_1764579529",
+      "ref": null,
+      "name": "Codes",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 350,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
@@ -1595,7 +1595,7 @@
       "name": "Crep De Mont",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1400,
       "map_length_m": 1260,
       "map_bottom_m": 1709,
@@ -1859,7 +1859,7 @@
       "name": "La Crusc 2 variante",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 400,
       "map_length_m": 4490,
       "map_bottom_m": 1341,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zermatt",
   "country": "ch",
-  "fetched_at": "2026-12-16T13:41:31.647141+01:00",
-  "updated_at": "2026-12-16T13:40:00+01:00",
+  "fetched_at": "2026-12-17T09:40:51.387909+01:00",
+  "updated_at": "2026-12-17T09:40:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -367,6 +367,21 @@
       "stations": null
     },
     {
+      "id": "lift-e1-tuftern-tufternkumme",
+      "ref": null,
+      "name": "E1 • Tuftern - Tufternkumme",
+      "type": "gondola",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
       "id": "lift-e2-tufternkumme-rothorn",
       "ref": null,
       "name": "E2 • Tufternkumme - Rothorn",
@@ -409,21 +424,6 @@
       "top_m": null,
       "map_bottom_m": 2188,
       "map_top_m": 2261,
-      "stations": null
-    },
-    {
-      "id": "lift-e1-tuftern-tufternkumme",
-      "ref": null,
-      "name": "E1 • Tuftern - Tufternkumme",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
       "stations": null
     },
     {
@@ -964,9 +964,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 1600,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1330,
+      "map_bottom_m": 3403,
+      "map_top_m": 3714
     },
     {
       "id": "slope-84-ventina-glacier",
@@ -1075,6 +1075,18 @@
       "map_length_m": 2320,
       "map_bottom_m": 2275,
       "map_top_m": 2578
+    },
+    {
+      "id": "slope-9-tuftern",
+      "ref": null,
+      "name": "9 • Tuftern",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 5000,
+      "map_length_m": 4340,
+      "map_bottom_m": 1995,
+      "map_top_m": 2593
     },
     {
       "id": "slope-11-rotweng-unten",
@@ -1195,18 +1207,6 @@
       "map_length_m": 1480,
       "map_bottom_m": 2002,
       "map_top_m": 2491
-    },
-    {
-      "id": "slope-9-tuftern",
-      "ref": null,
-      "name": "9 • Tuftern",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 5000,
-      "map_length_m": 4340,
-      "map_bottom_m": 1995,
-      "map_top_m": 2593
     },
     {
       "id": "slope-10-paradise",

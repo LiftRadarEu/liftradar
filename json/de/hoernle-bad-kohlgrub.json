@@ -15,7 +15,7 @@
   },
   "website": "https://www.hoernlebahn.de",
   "status": "no_report",
-  "fetched_at": "2026-12-16T13:41:31.658585+01:00",
+  "fetched_at": "2026-12-17T09:40:51.399213+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -43,30 +43,23 @@
   "avalanche": {
     "region_id": "DE-BY-20",
     "region": "Ammergau Alps North",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1600,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1600,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
       "gliding_snow",
-      "wet_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-15T17:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-16T17:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

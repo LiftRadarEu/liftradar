@@ -17,7 +17,7 @@
   "website": "https://www.plose.org",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.172327+01:00",
+  "fetched_at": "2026-12-17T09:40:51.388337+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,9 +33,9 @@
     "total": 8
   },
   "slopes": {
-    "open": 10,
+    "open": 12,
     "total": 19,
-    "open_km": 19.2,
+    "open_km": 30.3,
     "total_km": 40
   },
   "lifts_by_type": {
@@ -60,19 +60,19 @@
       "total_km": 19
     },
     "intermediate": {
-      "open": 2,
+      "open": 3,
       "total": 7,
-      "open_km": 2.8,
+      "open_km": 5.7,
       "total_km": 12
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": 8.2,
       "total_km": 10
     }
   },
-  "lifts_updated_at": "2026-12-13T07:21:04.150080+01:00",
+  "lifts_updated_at": "2026-12-17T09:20:16.728675+01:00",
   "details": "json/it/plose.details.json",
   "lift_history": "history/it/plose.lifts.json",
   "season": {

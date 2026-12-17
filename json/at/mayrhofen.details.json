@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "mayrhofen",
   "country": "at",
-  "fetched_at": "2026-12-17T08:22:40.661903+01:00",
-  "updated_at": "2026-12-17T08:02:07+01:00",
+  "fetched_at": "2026-12-17T09:41:53.393864+01:00",
+  "updated_at": "2026-12-17T08:25:53+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -191,7 +191,7 @@
       "ref": null,
       "name": "Penkenkuli",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 168,
       "map_length_m": 180,
       "capacity_per_hour": 859,

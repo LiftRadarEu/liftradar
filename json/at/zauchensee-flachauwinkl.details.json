@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zauchensee-flachauwinkl",
   "country": "at",
-  "fetched_at": "2026-12-17T08:21:27.117908+01:00",
+  "fetched_at": "2026-12-17T09:40:54.025540+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -405,6 +405,30 @@
       "map_top_m": 1926
     },
     {
+      "id": "slope-kuchlberg-rinne",
+      "ref": null,
+      "name": "Kuchlberg Rinne",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 460,
+      "map_bottom_m": 1349,
+      "map_top_m": 1505
+    },
+    {
+      "id": "slope-kuchlberg-leit-n",
+      "ref": null,
+      "name": "Kuchlberg Leit'n",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 460,
+      "map_bottom_m": 1349,
+      "map_top_m": 1526
+    },
+    {
       "id": "slope-unterberg-steilhang",
       "ref": null,
       "name": "Unterberg Steilhang",
@@ -535,30 +559,6 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
-    },
-    {
-      "id": "slope-kuchlberg-rinne",
-      "ref": null,
-      "name": "Kuchlberg Rinne",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 460,
-      "map_bottom_m": 1349,
-      "map_top_m": 1505
-    },
-    {
-      "id": "slope-kuchlberg-leit-n",
-      "ref": null,
-      "name": "Kuchlberg Leit'n",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 460,
-      "map_bottom_m": 1349,
-      "map_top_m": 1526
     }
   ],
   "bottom": {

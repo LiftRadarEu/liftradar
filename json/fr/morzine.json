@@ -15,7 +15,7 @@
   "website": "https://www.morzine-avoriaz.com",
   "linked_area": "portes-du-soleil",
   "status": "closed",
-  "fetched_at": "2026-12-16T13:41:31.652640+01:00",
+  "fetched_at": "2026-12-17T09:40:51.393397+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -74,7 +74,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T12:02:39+01:00",
+  "lifts_updated_at": "2026-12-17T09:40:14+01:00",
   "details": "json/fr/morzine.details.json",
   "lift_history": "history/fr/morzine.lifts.json",
   "season": {
@@ -88,26 +88,20 @@
   "avalanche": {
     "region_id": "FR-01",
     "region": "Chablais",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2000,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-15T15:00:00+01:00",
-    "valid_from": "2026-12-15T15:00:00+01:00",
-    "valid_until": "2026-12-16T18:00:00+01:00"
+    "published_at": "2026-12-16T16:00:00+01:00",
+    "valid_from": "2026-12-16T16:00:00+01:00",
+    "valid_until": "2026-12-17T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -17,7 +17,7 @@
   },
   "website": "https://www.damuels-mellau.at",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.170181+01:00",
+  "fetched_at": "2026-12-17T09:40:51.385486+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,7 @@
     "total": 28
   },
   "slopes": {
-    "open": 30,
+    "open": 32,
     "total": 65,
     "open_km": null,
     "total_km": 109
@@ -54,9 +54,9 @@
   },
   "slopes_by_difficulty": {
     "ski_route": {
-      "open": 0,
+      "open": 1,
       "total": 14,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null
     },
     "easy": {
@@ -66,7 +66,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 13,
+      "open": 14,
       "total": 19,
       "open_km": null,
       "total_km": null
@@ -84,7 +84,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T13:11:37+01:00",
+  "lifts_updated_at": "2026-12-17T09:05:42+01:00",
   "details": "json/at/damuels-mellau-faschina.details.json",
   "lift_history": "history/at/damuels-mellau-faschina.lifts.json",
   "season": null,

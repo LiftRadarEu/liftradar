@@ -14,7 +14,7 @@
   },
   "website": "https://www.hoernerbahn.de",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.179859+01:00",
+  "fetched_at": "2026-12-17T09:40:51.398493+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -73,13 +73,36 @@
   "details": "json/de/bolsterlang.details.json",
   "lift_history": "history/de/bolsterlang.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "DE-BY-11",
+    "region": "Allgäu Prealps",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "gliding_snow"
+    ],
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-16T17:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.lawinenwarndienst.bayern.de/",
+        "attribution_required": null
       }
     ],
     "resort_info": []

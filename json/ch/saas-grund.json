@@ -14,7 +14,7 @@
   "website": "https://www.hohsaas.ch",
   "ski_region": "saastal",
   "status": "closed",
-  "fetched_at": "2026-12-16T13:41:31.646809+01:00",
+  "fetched_at": "2026-12-17T09:40:51.387557+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
       {
         "name": "Gibidum (SLF)",
         "elevation_m": 2680,
-        "depth_cm": 31,
+        "depth_cm": 30,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -88,7 +88,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-17T09:31:00+01:00",
   "details": "json/ch/saas-grund.details.json",
   "lift_history": "history/ch/saas-grund.lifts.json",
   "season": {
@@ -117,11 +117,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

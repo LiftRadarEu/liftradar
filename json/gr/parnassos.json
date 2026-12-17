@@ -17,8 +17,8 @@
   },
   "website": "https://parnassos-ski.gr",
   "status": "closed",
-  "fetched_at": "2026-12-16T13:41:31.663444+01:00",
-  "status_from": "2026-12-16T09:41:03.566942+01:00",
+  "fetched_at": "2026-12-17T09:40:51.404026+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -73,6 +73,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/gr/parnassos.details.json",
   "lift_history": "history/gr/parnassos.lifts.json",
   "season": null,
   "avalanche": null,

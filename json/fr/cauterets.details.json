@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "cauterets",
   "country": "fr",
-  "fetched_at": "2026-12-16T13:41:31.653470+01:00",
-  "updated_at": "2026-12-16T09:38:25.285000+01:00",
+  "fetched_at": "2026-12-17T09:40:51.394201+01:00",
+  "updated_at": "2026-12-17T09:15:01.332000+01:00",
   "source": "https://www.cauterets.com/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "gondola",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 3760,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 925,
+      "map_top_m": 1839,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1890,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1729,
+      "map_top_m": 2306,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1330,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1978,
+      "map_top_m": 2420,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1330,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1834,
+      "map_top_m": 2276,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 820,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1998,
+      "map_top_m": 2358,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 580,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1877,
+      "map_top_m": 2072,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 360,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1797,
+      "map_top_m": 1881,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "carpet",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 130,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1847,
+      "map_top_m": 1861,
       "stations": null
     },
     {
@@ -193,9 +193,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 220,
+      "map_bottom_m": 1811,
+      "map_top_m": 1842
     },
     {
       "id": "yeti",
@@ -217,9 +217,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2160,
+      "map_bottom_m": 1959,
+      "map_top_m": 2284
     },
     {
       "id": "chardon",
@@ -229,9 +229,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 700,
+      "map_bottom_m": 1881,
+      "map_top_m": 2040
     },
     {
       "id": "cretes",
@@ -241,9 +241,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3500,
+      "map_bottom_m": 1725,
+      "map_top_m": 2422
     },
     {
       "id": "dryade",
@@ -253,9 +253,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1230,
+      "map_bottom_m": 1975,
+      "map_top_m": 2250
     },
     {
       "id": "gentiane",
@@ -265,9 +265,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1590,
+      "map_bottom_m": 1846,
+      "map_top_m": 2173
     },
     {
       "id": "gentiane-variante",
@@ -277,9 +277,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2060,
+      "map_bottom_m": 1796,
+      "map_top_m": 2288
     },
     {
       "id": "nouvelle-piste-des-cretes",
@@ -301,9 +301,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 520,
+      "map_bottom_m": 1729,
+      "map_top_m": 1813
     },
     {
       "id": "ancolie",
@@ -313,9 +313,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 360,
+      "map_bottom_m": 2241,
+      "map_top_m": 2410
     },
     {
       "id": "asphodele",
@@ -325,9 +325,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1080,
+      "map_bottom_m": 1736,
+      "map_top_m": 1998
     },
     {
       "id": "campanule",
@@ -337,9 +337,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 990,
+      "map_bottom_m": 1743,
+      "map_top_m": 1976
     },
     {
       "id": "edelweiss",
@@ -349,9 +349,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1180,
+      "map_bottom_m": 2056,
+      "map_top_m": 2361
     },
     {
       "id": "mahl-blanc",
@@ -361,9 +361,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 990,
+      "map_bottom_m": 2226,
+      "map_top_m": 2312
     },
     {
       "id": "martagon",
@@ -373,9 +373,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1020,
+      "map_bottom_m": 1887,
+      "map_top_m": 2154
     },
     {
       "id": "stade-de-slalom",
@@ -397,9 +397,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 690,
+      "map_bottom_m": 1972,
+      "map_top_m": 2220
     },
     {
       "id": "orchis",
@@ -409,9 +409,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1050,
+      "map_bottom_m": 1898,
+      "map_top_m": 2243
     },
     {
       "id": "genepi",

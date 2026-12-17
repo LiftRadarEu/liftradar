@@ -15,11 +15,11 @@
   "website": "https://www.grand-massif.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.175999+01:00",
+  "fetched_at": "2026-12-17T09:40:51.393309+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
-    "valley_cm": 45,
+    "valley_cm": 40,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
     "condition": "Dure",
@@ -37,7 +37,7 @@
       {
         "name": "PLATEAU DES SAIX",
         "elevation_m": 1600,
-        "depth_cm": 45,
+        "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Douce",
@@ -50,7 +50,7 @@
     "total": 12
   },
   "slopes": {
-    "open": 17,
+    "open": 13,
     "total": 33,
     "open_km": null,
     "total_km": null
@@ -75,7 +75,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 10,
+      "open": 6,
       "total": 18,
       "open_km": null,
       "total_km": null

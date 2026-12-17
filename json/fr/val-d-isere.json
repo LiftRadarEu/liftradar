@@ -14,23 +14,42 @@
   "website": "https://www.valdisere.com",
   "linked_area": "tignes-val-d-isere",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.652073+01:00",
-  "status_from": "2026-12-16T09:41:03.548400+01:00",
+  "fetched_at": "2026-12-17T09:40:51.392848+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 109,
+    "valley_cm": 55,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "condition": "Neige damée",
+    "condition_type": "packed",
+    "stations": [
+      {
+        "name": "Altitude",
+        "elevation_m": 3000,
+        "depth_cm": 109,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      },
+      {
+        "name": "Station",
+        "elevation_m": 1800,
+        "depth_cm": 55,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      }
+    ]
   },
   "lifts": {
     "open": 31,
     "total": 37
   },
   "slopes": {
-    "open": 64,
+    "open": 65,
     "total": 78,
     "open_km": null,
     "total_km": 100
@@ -69,7 +88,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 20,
+      "open": 21,
       "total": 24,
       "open_km": null,
       "total_km": null
@@ -82,6 +101,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/val-d-isere.details.json",
   "lift_history": "history/fr/val-d-isere.lifts.json",
   "season": null,
   "avalanche": {
@@ -98,13 +118,17 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-15T16:00:00+01:00",
-    "valid_from": "2026-12-15T16:00:00+01:00",
-    "valid_until": "2026-12-16T18:00:00+01:00"
+    "published_at": "2026-12-16T16:00:00+01:00",
+    "valid_from": "2026-12-16T16:00:00+01:00",
+    "valid_until": "2026-12-17T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

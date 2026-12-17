@@ -19,7 +19,7 @@
   "linked_area": "sella-ronda",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.172209+01:00",
+  "fetched_at": "2026-12-17T09:40:51.388175+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -35,7 +35,7 @@
     "total": 47
   },
   "slopes": {
-    "open": 82,
+    "open": 84,
     "total": 109,
     "open_km": null,
     "total_km": 130
@@ -60,15 +60,15 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 61,
+      "open": 62,
       "total": 82,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 18,
+      "open": 19,
       "total": 23,
-      "open_km": 23.7,
+      "open_km": 24.1,
       "total_km": 28
     },
     "difficult": {
@@ -78,7 +78,7 @@
       "total_km": 6
     }
   },
-  "lifts_updated_at": "2026-12-17T07:00:05.657405+01:00",
+  "lifts_updated_at": "2026-12-17T09:20:16.924374+01:00",
   "details": "json/it/alta-badia.details.json",
   "lift_history": "history/it/alta-badia.lifts.json",
   "season": {

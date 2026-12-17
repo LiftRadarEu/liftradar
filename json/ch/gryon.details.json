@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gryon",
   "country": "ch",
-  "fetched_at": "2026-12-16T13:41:31.646316+01:00",
-  "updated_at": "2026-12-16T08:37:00+01:00",
+  "fetched_at": "2026-12-17T09:40:51.387096+01:00",
+  "updated_at": "2026-12-17T08:57:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 440,
+      "map_length_m": 400,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
       "map_bottom_m": 1348,
-      "map_top_m": 1454,
+      "map_top_m": 1445,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 410,
+      "map_length_m": 370,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
       "map_bottom_m": 1697,
-      "map_top_m": 1766,
+      "map_top_m": 1761,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 860,
+      "map_length_m": 800,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
       "map_bottom_m": 1530,
-      "map_top_m": 1772,
+      "map_top_m": 1763,
       "stations": null
     },
     {
@@ -118,9 +118,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 1500,
-      "map_length_m": 1700,
+      "map_length_m": 810,
       "map_bottom_m": 1530,
-      "map_top_m": 1772
+      "map_top_m": 1762
     },
     {
       "id": "slope-41a-la-croix-bleu",
@@ -130,9 +130,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 1400,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1440,
+      "map_bottom_m": 1759,
+      "map_top_m": 1984
     },
     {
       "id": "slope-42-la-croix-rouge",
@@ -142,8 +142,8 @@
       "colour": "red",
       "status": "closed",
       "length_m": 500,
-      "map_length_m": 2000,
-      "map_bottom_m": 1432,
+      "map_length_m": 560,
+      "map_bottom_m": 1818,
       "map_top_m": 1976
     },
     {
@@ -166,9 +166,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1310,
+      "map_bottom_m": 1625,
+      "map_top_m": 1805
     },
     {
       "id": "slope-45-leurins-jaune-frience",
@@ -178,9 +178,9 @@
       "colour": "yellow",
       "status": "closed",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2010,
+      "map_bottom_m": 1516,
+      "map_top_m": 1821
     },
     {
       "id": "slope-46-fracherets-rouge",
@@ -190,9 +190,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 860,
+      "map_bottom_m": 1601,
+      "map_top_m": 1768
     },
     {
       "id": "slope-47-sodoleuvre-bleue",
@@ -202,9 +202,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 2400,
-      "map_length_m": 2460,
-      "map_bottom_m": 1509,
-      "map_top_m": 1984
+      "map_length_m": 1950,
+      "map_bottom_m": 1438,
+      "map_top_m": 1763
     },
     {
       "id": "slope-48-sodoleuvre-rouge",
@@ -214,8 +214,8 @@
       "colour": "red",
       "status": "closed",
       "length_m": 1300,
-      "map_length_m": 990,
-      "map_bottom_m": 1509,
+      "map_length_m": 1160,
+      "map_bottom_m": 1457,
       "map_top_m": 1753
     },
     {
@@ -226,9 +226,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 1300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 960,
+      "map_bottom_m": 1509,
+      "map_top_m": 1764
     },
     {
       "id": "slope-50-gryonne",
@@ -238,9 +238,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 800,
-      "map_length_m": 900,
+      "map_length_m": 690,
       "map_bottom_m": 1346,
-      "map_top_m": 1509
+      "map_top_m": 1445
     }
   ],
   "bottom": {

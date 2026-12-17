@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "avoriaz",
   "country": "fr",
-  "fetched_at": "2026-12-16T13:41:31.653501+01:00",
-  "updated_at": "2026-12-16T12:02:39+01:00",
+  "fetched_at": "2026-12-17T09:40:51.394243+01:00",
+  "updated_at": "2026-12-17T09:40:14+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -431,7 +431,7 @@
       "ref": null,
       "name": "TK DES TRASHERS",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 180,
       "capacity_per_hour": null,
@@ -667,7 +667,7 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": 1690,
+      "map_length_m": 1550,
       "map_bottom_m": 1524,
       "map_top_m": 1716
     },
@@ -679,7 +679,7 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": 4180,
+      "map_length_m": 4690,
       "map_bottom_m": 1690,
       "map_top_m": 2246
     },
@@ -761,7 +761,7 @@
       "name": "CHAUX FLEURIE",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 950,
       "map_bottom_m": 1689,

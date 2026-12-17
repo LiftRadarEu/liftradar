@@ -14,7 +14,7 @@
   },
   "website": "https://www.airolo.ch",
   "status": "closed",
-  "fetched_at": "2026-12-16T13:41:31.645871+01:00",
+  "fetched_at": "2026-12-17T09:40:51.386642+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -36,7 +36,7 @@
       {
         "name": "Pesciüm (SLF)",
         "elevation_m": 1770,
-        "depth_cm": 28,
+        "depth_cm": 27,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -97,11 +97,11 @@
   "avalanche": {
     "region_id": "CH-6111",
     "region": "Val Bedretto",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -111,9 +111,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -15,7 +15,7 @@
   },
   "website": "https://pirineu365.cat/vallter/inici/",
   "status": "closed",
-  "fetched_at": "2026-12-16T09:41:03.565215+01:00",
+  "fetched_at": "2026-12-17T09:40:51.402995+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -55,33 +55,12 @@
   "details": "json/es/vallter.details.json",
   "lift_history": "history/es/vallter.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "ES-CT-TF",
-    "region": "Ter - Freser",
-    "danger_level": null,
-    "danger": null,
-    "ratings": [
-      {
-        "level": "no_snow",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-15T00:00:00+01:00",
-    "valid_from": "2026-12-16T00:00:00+01:00",
-    "valid_until": "2026-12-16T23:59:59.999999+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://pirineu365.cat/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.icgc.cat/",
         "attribution_required": null
       }
     ],

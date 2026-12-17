@@ -16,7 +16,7 @@
   "website": "https://www.ischgl.com",
   "ski_region": "silvretta-skipass",
   "status": "open",
-  "fetched_at": "2026-12-17T08:23:02.306503+01:00",
+  "fetched_at": "2026-12-17T09:42:07.994665+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -33,13 +33,56 @@
   },
   "slopes": {
     "open": 65,
-    "total": 88,
+    "total": 89,
     "open_km": 200.0,
     "total_km": 239
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-16T17:02:00+01:00",
+  "lifts_by_type": {
+    "carpet": {
+      "open": 2,
+      "total": 5
+    },
+    "chairlift": {
+      "open": 24,
+      "total": 25
+    },
+    "drag_lift": {
+      "open": 7,
+      "total": 9
+    },
+    "gondola": {
+      "open": 5,
+      "total": 7
+    }
+  },
+  "slopes_by_difficulty": {
+    "ski_route": {
+      "open": 0,
+      "total": 11,
+      "open_km": 0.0,
+      "total_km": null
+    },
+    "easy": {
+      "open": 19,
+      "total": 20,
+      "open_km": null,
+      "total_km": null
+    },
+    "intermediate": {
+      "open": 34,
+      "total": 41,
+      "open_km": null,
+      "total_km": null
+    },
+    "difficult": {
+      "open": 12,
+      "total": 17,
+      "open_km": null,
+      "total_km": null
+    }
+  },
+  "lifts_updated_at": "2026-12-17T09:34:26+01:00",
+  "details": "json/at/ischgl-silvretta-arena.details.json",
   "lift_history": "history/at/ischgl-silvretta-arena.lifts.json",
   "season": null,
   "avalanche": {
@@ -75,6 +118,10 @@
       {
         "url": "https://www.snowcard.tirol.at/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

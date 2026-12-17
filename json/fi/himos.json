@@ -13,7 +13,7 @@
   },
   "website": "https://himos.fi",
   "status": "closed",
-  "fetched_at": "2026-12-16T13:41:31.657206+01:00",
+  "fetched_at": "2026-12-17T09:40:51.397912+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,7 +26,7 @@
       {
         "name": "Halli lentoasema (FMI)",
         "elevation_m": null,
-        "depth_cm": 18,
+        "depth_cm": 14,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -36,35 +36,16 @@
   },
   "lifts": {
     "open": 0,
-    "total": 15
+    "total": 17
   },
   "slopes": {
     "open": 0,
-    "total": 21,
+    "total": 26,
     "open_km": 0.0,
     "total_km": 14
   },
   "lifts_by_type": null,
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 7,
-      "open_km": 0.0,
-      "total_km": null
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 6,
-      "open_km": 0.0,
-      "total_km": null
-    },
-    "difficult": {
-      "open": 0,
-      "total": 8,
-      "open_km": 0.0,
-      "total_km": null
-    }
-  },
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
   "avalanche": null,

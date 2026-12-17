@@ -14,11 +14,11 @@
   "website": "https://arosalenzerheide.swiss",
   "linked_area": "arosa-lenzerheide",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.171567+01:00",
+  "fetched_at": "2026-12-17T09:40:51.387294+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 42,
-    "valley_cm": 30,
+    "mountain_cm": 40,
+    "valley_cm": 28,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
     "condition": null,
@@ -27,7 +27,7 @@
       {
         "name": "In the ski area below",
         "elevation_m": null,
-        "depth_cm": 42,
+        "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -36,7 +36,7 @@
       {
         "name": "In the ski area above",
         "elevation_m": null,
-        "depth_cm": 64,
+        "depth_cm": 62,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -45,7 +45,7 @@
       {
         "name": "in place",
         "elevation_m": null,
-        "depth_cm": 30,
+        "depth_cm": 28,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -54,11 +54,11 @@
     ]
   },
   "lifts": {
-    "open": 17,
+    "open": 16,
     "total": 29
   },
   "slopes": {
-    "open": 35,
+    "open": 33,
     "total": 90,
     "open_km": null,
     "total_km": 163
@@ -69,7 +69,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 10,
+      "open": 9,
       "total": 13
     },
     "drag_lift": {
@@ -83,7 +83,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 24,
+      "open": 22,
       "total": 48,
       "open_km": null,
       "total_km": null
@@ -113,7 +113,7 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-17T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-17T09:30:00+01:00",
   "details": "json/ch/lenzerheide.details.json",
   "lift_history": "history/ch/lenzerheide.lifts.json",
   "season": null,

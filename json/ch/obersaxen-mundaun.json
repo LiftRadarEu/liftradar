@@ -15,7 +15,7 @@
   },
   "website": "https://www.obersaxen-mundaun.ch",
   "status": "closed",
-  "fetched_at": "2026-12-16T13:41:31.646740+01:00",
+  "fetched_at": "2026-12-17T09:40:51.387492+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,7 +28,7 @@
       {
         "name": "Snow depth valley",
         "elevation_m": 1281,
-        "depth_cm": 31,
+        "depth_cm": 29,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -37,7 +37,7 @@
       {
         "name": "Snow depth measuring station Miraniga",
         "elevation_m": 1420,
-        "depth_cm": 35,
+        "depth_cm": 33,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -46,7 +46,7 @@
       {
         "name": "Snow depth peak",
         "elevation_m": 2310,
-        "depth_cm": 60,
+        "depth_cm": 58,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -98,7 +98,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-17T09:30:00+01:00",
   "details": "json/ch/obersaxen-mundaun.details.json",
   "lift_history": "history/ch/obersaxen-mundaun.lifts.json",
   "season": {
@@ -116,11 +116,11 @@
   "avalanche": {
     "region_id": "CH-5214",
     "region": "Obersaxen - Safien Valley",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -130,9 +130,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "risoul",
   "country": "fr",
-  "fetched_at": "2026-12-17T08:21:24.176190+01:00",
+  "fetched_at": "2026-12-17T09:40:51.393574+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "R7 Razis",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1210,
       "capacity_per_hour": null,

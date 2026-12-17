@@ -15,11 +15,11 @@
   "website": "https://www.matterhornparadise.ch",
   "linked_area": "matterhorn-ski-paradise",
   "status": "open",
-  "fetched_at": "2026-12-16T13:41:31.647141+01:00",
+  "fetched_at": "2026-12-17T09:40:51.387909+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 58,
-    "valley_cm": 10,
+    "mountain_cm": 56,
+    "valley_cm": 8,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -28,7 +28,7 @@
       {
         "name": "Triftchumme (SLF)",
         "elevation_m": 2752,
-        "depth_cm": 58,
+        "depth_cm": 56,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -37,7 +37,7 @@
       {
         "name": "Zermatt (SLF)",
         "elevation_m": 1600,
-        "depth_cm": 10,
+        "depth_cm": 8,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -50,7 +50,7 @@
     "total": 36
   },
   "slopes": {
-    "open": 33,
+    "open": 34,
     "total": 88,
     "open_km": null,
     "total_km": 200
@@ -89,7 +89,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 27,
+      "open": 28,
       "total": 51,
       "open_km": null,
       "total_km": null
@@ -107,7 +107,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-17T09:40:00+01:00",
   "details": "json/ch/zermatt.details.json",
   "lift_history": "history/ch/zermatt.lifts.json",
   "season": null,
@@ -125,11 +125,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

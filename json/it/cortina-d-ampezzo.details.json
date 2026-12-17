@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "cortina-d-ampezzo",
   "country": "it",
-  "fetched_at": "2026-12-17T08:21:24.172184+01:00",
-  "updated_at": "2026-12-16T09:20:25.966428+01:00",
+  "fetched_at": "2026-12-17T09:40:51.388144+01:00",
+  "updated_at": "2026-12-17T09:20:16.786340+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -897,18 +897,6 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:1_215848",
-      "ref": null,
-      "name": "Cacciatori",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": 545,
-      "map_length_m": 10,
-      "map_bottom_m": 2438,
-      "map_top_m": 2441
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:1_30683525",
       "ref": null,
       "name": "Cacciatori",
@@ -919,6 +907,18 @@
       "map_length_m": 1430,
       "map_bottom_m": 1747,
       "map_top_m": 2604
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:1_215848",
+      "ref": null,
+      "name": "Cacciatori",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 545,
+      "map_length_m": 10,
+      "map_bottom_m": 2438,
+      "map_top_m": 2441
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:1_13503193",
@@ -1058,7 +1058,7 @@
       "name": "Col Drusciè B",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1428,
       "map_length_m": 1570,
       "map_bottom_m": 1431,

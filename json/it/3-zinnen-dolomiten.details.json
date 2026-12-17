@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "3-zinnen-dolomiten",
   "country": "it",
-  "fetched_at": "2026-12-17T08:21:24.172277+01:00",
-  "updated_at": "2026-12-16T11:23:21.675501+01:00",
+  "fetched_at": "2026-12-17T09:40:51.388267+01:00",
+  "updated_at": "2026-12-17T09:00:08.140859+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -146,7 +146,7 @@
       "ref": null,
       "name": "Hasenkoepfl",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 1403,
       "map_length_m": 1470,
       "capacity_per_hour": 3600,

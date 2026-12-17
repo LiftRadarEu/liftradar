@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "geilo",
   "country": "no",
-  "fetched_at": "2026-12-17T08:21:24.180900+01:00",
-  "updated_at": "2026-12-16T09:10:23+01:00",
+  "fetched_at": "2026-12-17T09:40:51.399900+01:00",
+  "updated_at": "2026-12-17T08:54:12+01:00",
   "source": "https://fnugg.no/geilo/",
   "lifts": [
     {
@@ -446,7 +446,7 @@
       "name": "26-Geiloløypa",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

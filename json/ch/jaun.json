@@ -13,13 +13,13 @@
     "lon": 7.2896
   },
   "website": "https://jaun-gastlosen.ch",
-  "status": "open",
-  "fetched_at": "2026-12-16T08:21:32.595247+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-17T09:40:51.387162+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 96,
-    "valley_cm": 55,
-    "fresh_cm": 0,
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -27,7 +27,7 @@
       {
         "name": "Fochsen (SLF)",
         "elevation_m": 1707,
-        "depth_cm": 96,
+        "depth_cm": 92,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -36,7 +36,7 @@
       {
         "name": "Jaunpass (SLF)",
         "elevation_m": 1520,
-        "depth_cm": 55,
+        "depth_cm": 52,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 1,
+    "open": 0,
     "total": 5
   },
   "slopes": {
-    "open": 1,
+    "open": 0,
     "total": 18,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 25
   },
   "lifts_by_type": {
@@ -60,15 +60,15 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 0,
       "total": 8,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null
     },
     "intermediate": {
@@ -90,7 +90,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-16T04:03:00+01:00",
+  "lifts_updated_at": "2026-12-17T04:03:00+01:00",
   "details": "json/ch/jaun.details.json",
   "lift_history": "history/ch/jaun.lifts.json",
   "season": {
@@ -119,12 +119,12 @@
       }
     ],
     "problems": [
-      "wind_slab",
+      "no_distinct_avalanche_problem",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -14,7 +14,7 @@
   },
   "website": "https://moosalp.ch",
   "status": "closed",
-  "fetched_at": "2026-12-16T13:41:31.646698+01:00",
+  "fetched_at": "2026-12-17T09:40:51.387445+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
       {
         "name": "Chiematte (SLF)",
         "elevation_m": 2205,
-        "depth_cm": 105,
+        "depth_cm": 103,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -75,7 +75,7 @@
       "total_km": 5
     }
   },
-  "lifts_updated_at": "2026-12-16T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-17T09:30:00+01:00",
   "details": "json/ch/moosalp.details.json",
   "lift_history": "history/ch/moosalp.lifts.json",
   "season": {
@@ -106,9 +106,9 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

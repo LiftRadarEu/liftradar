@@ -15,7 +15,7 @@
   "website": "https://www.vialattea.it/",
   "linked_area": "via-lattea",
   "status": "open",
-  "fetched_at": "2026-12-16T09:41:03.542070+01:00",
+  "fetched_at": "2026-12-17T09:40:51.389082+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,7 +31,7 @@
     "total": 8
   },
   "slopes": {
-    "open": 28,
+    "open": 26,
     "total": 55,
     "open_km": null,
     "total_km": null
@@ -54,7 +54,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 19,
+      "open": 17,
       "total": 35,
       "open_km": null,
       "total_km": null
@@ -73,18 +73,12 @@
   "avalanche": {
     "region_id": "IT-21-TO-03",
     "region": "Alpi Graie",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 1,
+    "danger": "low",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -92,9 +86,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-15T17:00:00+01:00",
-    "valid_from": "2026-12-16T00:00:00+01:00",
-    "valid_until": "2026-12-17T00:00:00+01:00"
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-17T00:00:00+01:00",
+    "valid_until": "2026-12-18T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

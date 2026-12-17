@@ -15,7 +15,7 @@
   },
   "website": "https://www.sogndalskisenter.no/",
   "status": "closed",
-  "fetched_at": "2026-12-16T09:41:03.561192+01:00",
+  "fetched_at": "2026-12-17T09:40:51.400334+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -77,23 +77,22 @@
   "avalanche": {
     "region_id": "NO-3029",
     "region": "Indre Sogn",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-15T15:37:25+01:00",
-    "valid_from": "2026-12-16T00:00:00+01:00",
-    "valid_until": "2026-12-16T23:59:59+01:00"
+    "published_at": "2026-12-16T15:33:21+01:00",
+    "valid_from": "2026-12-17T00:00:00+01:00",
+    "valid_until": "2026-12-17T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

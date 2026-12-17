@@ -14,8 +14,8 @@
   },
   "website": "https://www.discoverpoiana.ro",
   "status": "closed",
-  "fetched_at": "2026-12-16T13:41:31.663724+01:00",
-  "status_from": "2026-12-16T08:21:32.617979+01:00",
+  "fetched_at": "2026-12-17T09:40:51.404286+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -80,6 +80,7 @@
     }
   },
   "lifts_updated_at": null,
+  "details": "json/ro/poiana-brasov.details.json",
   "lift_history": "history/ro/poiana-brasov.lifts.json",
   "season": null,
   "avalanche": null,

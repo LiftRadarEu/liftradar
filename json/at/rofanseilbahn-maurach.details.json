@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "rofanseilbahn-maurach",
   "country": "at",
-  "fetched_at": "2026-12-17T08:23:13.583082+01:00",
-  "updated_at": "2026-12-17T08:03:17+01:00",
+  "fetched_at": "2026-12-17T09:42:20.065459+01:00",
+  "updated_at": "2026-12-17T08:41:04+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "name": "1a Waldabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 890,
       "map_bottom_m": 1465,
@@ -98,7 +98,7 @@
       "name": "2 Rofanabfahrt",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1320,
       "map_bottom_m": 1419,

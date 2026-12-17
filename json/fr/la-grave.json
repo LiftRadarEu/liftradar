@@ -16,7 +16,7 @@
   },
   "website": "https://www.la-grave.com",
   "status": "no_report",
-  "fetched_at": "2026-12-16T13:41:31.655788+01:00",
+  "fetched_at": "2026-12-17T09:40:51.396491+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -48,16 +48,22 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-15T16:00:00+01:00",
-    "valid_from": "2026-12-15T16:00:00+01:00",
-    "valid_until": "2026-12-16T18:00:00+01:00"
+    "published_at": "2026-12-16T16:00:00+01:00",
+    "valid_from": "2026-12-16T16:00:00+01:00",
+    "valid_until": "2026-12-17T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

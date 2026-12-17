@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hafjell",
   "country": "no",
-  "fetched_at": "2026-12-17T08:21:24.180908+01:00",
-  "updated_at": "2026-12-16T15:50:09+01:00",
+  "fetched_at": "2026-12-17T09:40:51.399912+01:00",
+  "updated_at": "2026-12-17T08:25:15+01:00",
   "source": "https://fnugg.no/hafjell/",
   "lifts": [
     {
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "H. Vidsynexpressen",
       "type": "other",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1920,
       "capacity_per_hour": null,
@@ -206,7 +206,7 @@
       "ref": null,
       "name": "O. Hafjell 360",
       "type": "other",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2060,
       "capacity_per_hour": null,

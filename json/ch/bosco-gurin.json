@@ -14,7 +14,7 @@
   },
   "website": "https://www.bosco-gurin.ch",
   "status": "closed",
-  "fetched_at": "2026-12-16T09:41:03.538496+01:00",
+  "fetched_at": "2026-12-17T09:40:51.386748+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,7 +28,7 @@
         "name": "Hendar Furggu (SLF)",
         "elevation_m": 2299,
         "depth_cm": 6,
-        "fresh_cm": 0,
+        "fresh_cm": 4,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -106,11 +106,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-16T08:00:00+01:00",
-    "valid_from": "2026-12-16T08:00:00+01:00",
-    "valid_until": "2026-12-16T17:00:00+01:00"
+    "published_at": "2026-12-17T08:00:00+01:00",
+    "valid_from": "2026-12-17T08:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

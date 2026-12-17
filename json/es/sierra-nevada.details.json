@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "sierra-nevada",
   "country": "es",
-  "fetched_at": "2026-12-16T13:41:31.662449+01:00",
-  "updated_at": "2026-12-16T12:37:03+01:00",
+  "fetched_at": "2026-12-17T09:40:51.403078+01:00",
+  "updated_at": "2026-12-17T09:29:04+01:00",
   "source": "https://sierranevada.es/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "Tc. Al-Andalus",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 2610,
       "capacity_per_hour": null,
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "Tc. Borreguiles",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 3660,
       "capacity_per_hour": null,
@@ -103,7 +103,7 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 3140,
+      "map_length_m": 3010,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "Ts. Veleta",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1570,
       "capacity_per_hour": null,
@@ -133,11 +133,11 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 680,
+      "map_length_m": 660,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2685,
+      "map_bottom_m": 2686,
       "map_top_m": 2800,
       "stations": null
     },
@@ -223,12 +223,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 810,
+      "map_length_m": 800,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2765,
-      "map_top_m": 2914,
+      "map_bottom_m": 2766,
+      "map_top_m": 2913,
       "stations": null
     },
     {
@@ -817,7 +817,7 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 2340,
+      "map_length_m": 2350,
       "map_bottom_m": 2570,
       "map_top_m": 3050
     },
@@ -841,9 +841,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 220,
-      "map_bottom_m": 2753,
-      "map_top_m": 2790
+      "map_length_m": 200,
+      "map_bottom_m": 2726,
+      "map_top_m": 2754
     },
     {
       "id": "slope-termopilas",
@@ -889,8 +889,8 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 640,
-      "map_bottom_m": 2824,
+      "map_length_m": 490,
+      "map_bottom_m": 2827,
       "map_top_m": 2934
     },
     {
@@ -913,9 +913,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 170,
+      "map_bottom_m": 2792,
+      "map_top_m": 2824
     },
     {
       "id": "slope-la-vereda",
@@ -925,9 +925,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 160,
+      "map_bottom_m": 2761,
+      "map_top_m": 2787
     },
     {
       "id": "slope-diagonal-stadium",
@@ -947,9 +947,9 @@
       "name": "Zorro",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": 1970,
+      "map_length_m": 1980,
       "map_bottom_m": 2674,
       "map_top_m": 3047
     },
@@ -983,7 +983,7 @@
       "name": "Peseta",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 820,
       "map_bottom_m": 2914,
@@ -1057,7 +1057,7 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": 810,
+      "map_length_m": 890,
       "map_bottom_m": 2683,
       "map_top_m": 2799
     },
@@ -1069,9 +1069,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1030,
+      "map_length_m": 680,
       "map_bottom_m": 2685,
-      "map_top_m": 2787
+      "map_top_m": 2785
     },
     {
       "id": "slope-principiantes-iv",
@@ -1081,9 +1081,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 230,
+      "map_bottom_m": 2695,
+      "map_top_m": 2714
     },
     {
       "id": "slope-principiantes-v",
@@ -1129,9 +1129,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 540,
+      "map_bottom_m": 2693,
+      "map_top_m": 2780
     },
     {
       "id": "slope-pinata-1",
@@ -1418,7 +1418,7 @@
       "status": "closed",
       "length_m": null,
       "map_length_m": 730,
-      "map_bottom_m": 2716,
+      "map_bottom_m": 2714,
       "map_top_m": 2820
     },
     {
@@ -1429,9 +1429,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 420,
+      "map_bottom_m": 2268,
+      "map_top_m": 2342
     },
     {
       "id": "slope-poniente",
@@ -1513,8 +1513,8 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 680,
-      "map_bottom_m": 2466,
+      "map_length_m": 610,
+      "map_bottom_m": 2484,
       "map_top_m": 2618
     },
     {
@@ -1549,7 +1549,7 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 260,
+      "map_length_m": 250,
       "map_bottom_m": 2636,
       "map_top_m": 2648
     },
@@ -1561,7 +1561,7 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1890,
+      "map_length_m": 1870,
       "map_bottom_m": 2374,
       "map_top_m": 2719
     },
@@ -1573,7 +1573,7 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1270,
+      "map_length_m": 1220,
       "map_bottom_m": 2380,
       "map_top_m": 2648
     },
@@ -1609,9 +1609,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 430,
+      "map_length_m": 370,
       "map_bottom_m": 2531,
-      "map_top_m": 2654
+      "map_top_m": 2637
     },
     {
       "id": "slope-vibora",
@@ -1621,8 +1621,8 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 330,
-      "map_bottom_m": 2567,
+      "map_length_m": 300,
+      "map_bottom_m": 2575,
       "map_top_m": 2648
     },
     {
@@ -1633,9 +1633,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 670,
-      "map_bottom_m": 2498,
-      "map_top_m": 2662
+      "map_length_m": 450,
+      "map_bottom_m": 2546,
+      "map_top_m": 2659
     },
     {
       "id": "slope-boulevard",
@@ -1645,8 +1645,8 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 450,
-      "map_bottom_m": 2338,
+      "map_length_m": 440,
+      "map_bottom_m": 2342,
       "map_top_m": 2380
     },
     {
@@ -1669,7 +1669,7 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 420,
+      "map_length_m": 410,
       "map_bottom_m": 2367,
       "map_top_m": 2428
     },
@@ -1729,9 +1729,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 370,
+      "map_length_m": 250,
       "map_bottom_m": 2248,
-      "map_top_m": 2334
+      "map_top_m": 2318
     },
     {
       "id": "slope-manzanilla",
@@ -1789,9 +1789,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 790,
+      "map_length_m": 970,
       "map_bottom_m": 2310,
-      "map_top_m": 2499
+      "map_top_m": 2550
     },
     {
       "id": "slope-mirador",
@@ -1801,9 +1801,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 610,
+      "map_length_m": 460,
       "map_bottom_m": 2198,
-      "map_top_m": 2367
+      "map_top_m": 2345
     },
     {
       "id": "slope-salida-puente-i",
@@ -1813,9 +1813,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 150,
+      "map_bottom_m": 2537,
+      "map_top_m": 2558
     },
     {
       "id": "slope-variante-loma-dilar",
@@ -1825,7 +1825,7 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 3920,
+      "map_length_m": 3870,
       "map_bottom_m": 2185,
       "map_top_m": 2854
     },
@@ -1837,8 +1837,8 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1000,
-      "map_bottom_m": 2276,
+      "map_length_m": 980,
+      "map_bottom_m": 2279,
       "map_top_m": 2508
     },
     {
@@ -1849,9 +1849,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 430,
+      "map_length_m": 520,
       "map_bottom_m": 2443,
-      "map_top_m": 2466
+      "map_top_m": 2484
     },
     {
       "id": "slope-pista-half-pipe",
@@ -1873,9 +1873,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 300,
-      "map_bottom_m": 2430,
-      "map_top_m": 2492
+      "map_length_m": 340,
+      "map_bottom_m": 2424,
+      "map_top_m": 2484
     },
     {
       "id": "slope-ribera-del-genil",
@@ -1885,9 +1885,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1000,
+      "map_bottom_m": 2570,
+      "map_top_m": 2654
     },
     {
       "id": "slope-levante",

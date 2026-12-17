@@ -15,7 +15,7 @@
   "website": "https://www.bormioski.eu",
   "ski_region": "alta-valtellina",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.172793+01:00",
+  "fetched_at": "2026-12-17T09:40:51.388977+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,7 +31,7 @@
     "total": 22
   },
   "slopes": {
-    "open": 16,
+    "open": 17,
     "total": 50,
     "open_km": null,
     "total_km": 75
@@ -72,13 +72,13 @@
       "total_km": null
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 7,
       "open_km": null,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-17T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-17T09:34:00+01:00",
   "details": "json/it/bormio.details.json",
   "lift_history": "history/it/bormio.lifts.json",
   "season": null,

@@ -15,7 +15,7 @@
   },
   "website": "https://www.fjellhaugen.no",
   "status": "closed",
-  "fetched_at": "2026-12-16T09:41:03.562445+01:00",
+  "fetched_at": "2026-12-17T09:40:51.401258+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -77,12 +77,11 @@
       }
     ],
     "problems": [
-      "wind_slab",
-      "wet_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-15T15:37:25+01:00",
-    "valid_from": "2026-12-16T00:00:00+01:00",
-    "valid_until": "2026-12-16T23:59:59+01:00"
+    "published_at": "2026-12-16T15:33:22+01:00",
+    "valid_from": "2026-12-17T00:00:00+01:00",
+    "valid_until": "2026-12-17T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

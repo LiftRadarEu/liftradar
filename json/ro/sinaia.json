@@ -16,9 +16,9 @@
     "lon": 25.535
   },
   "website": "https://sinaiago.ro",
-  "status": "no_report",
-  "fetched_at": "2026-12-16T13:41:31.663739+01:00",
-  "status_from": "2026-12-13T08:21:27.977008+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-17T09:40:51.404308+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -33,9 +33,9 @@
     "total": 11
   },
   "slopes": {
-    "open": null,
+    "open": 0,
     "total": 25,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 27
   },
   "lifts_by_type": null,

@@ -15,7 +15,7 @@
   "website": "https://www.verbier.ch",
   "linked_area": "4-vallees",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.171924+01:00",
+  "fetched_at": "2026-12-17T09:40:51.387811+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 170,
@@ -64,11 +64,11 @@
     ]
   },
   "lifts": {
-    "open": 12,
+    "open": 13,
     "total": 17
   },
   "slopes": {
-    "open": 20,
+    "open": 22,
     "total": 28,
     "open_km": null,
     "total_km": 103
@@ -79,7 +79,7 @@
       "total": 1
     },
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "chairlift": {
@@ -119,13 +119,13 @@
       "total_km": null
     },
     "ski_route": {
-      "open": 2,
+      "open": 4,
       "total": 6,
       "open_km": null,
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-17T08:23:00+01:00",
+  "lifts_updated_at": "2026-12-17T09:42:00+01:00",
   "details": "json/ch/verbier.details.json",
   "lift_history": "history/ch/verbier.lifts.json",
   "season": null,

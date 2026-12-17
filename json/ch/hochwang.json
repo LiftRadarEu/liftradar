@@ -14,7 +14,7 @@
   },
   "website": "https://arosalenzerheide.swiss",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.171457+01:00",
+  "fetched_at": "2026-12-17T09:40:51.387148+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -58,9 +58,9 @@
     "total": 4
   },
   "slopes": {
-    "open": 5,
+    "open": 7,
     "total": 10,
-    "open_km": 10.0,
+    "open_km": 13.0,
     "total_km": 19
   },
   "lifts_by_type": {
@@ -81,9 +81,9 @@
       "total_km": 10
     },
     "intermediate": {
-      "open": 2,
+      "open": 4,
       "total": 5,
-      "open_km": 3.5,
+      "open_km": 6.5,
       "total_km": 8
     },
     "difficult": {
@@ -93,7 +93,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-14T11:35:00+01:00",
+  "lifts_updated_at": "2026-12-17T08:53:00+01:00",
   "details": "json/ch/hochwang.details.json",
   "lift_history": "history/ch/hochwang.lifts.json",
   "season": null,
