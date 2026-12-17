@@ -13,7 +13,16 @@ import { closeOnOutside, el } from "./dom.js";
 import { pair, present } from "./format.js";
 import { countryName, LANG, t } from "./i18n.js";
 import { areaPage, backLink, rememberBack, resortPage } from "./pages.js";
-import { highest, openTotals, orderedMembers, STATUS_COLORS, STATUS_LABELS, statusKey, statusLine } from "./status.js";
+import {
+  highest,
+  kmApprox,
+  openTotals,
+  orderedMembers,
+  STATUS_COLORS,
+  STATUS_LABELS,
+  statusKey,
+  statusLine,
+} from "./status.js";
 import { liftLoader, memberSummary, meter, tile, updatedPill } from "./widgets.js";
 // The header's pin ("My region"), on every page.
 import "./home-place.js";
@@ -104,7 +113,7 @@ function tiles(resorts) {
       km
         ? tile(
             t("Slopes"),
-            [pair(Math.round(s.kmOpen), Math.round(km)), el("small", {}, "\u00a0km")],
+            [kmApprox(s) + pair(Math.round(s.kmOpen), Math.round(km)), el("small", {}, "\u00a0km")],
             meter(s.kmOpen, km),
             share(s.kmOpen, km),
           )

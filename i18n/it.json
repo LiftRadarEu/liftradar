@@ -303,7 +303,10 @@
     "text": "<b>Il totale dei km di piste</b> è di solito la dimensione dichiarata dalla stazione, altrimenti la lunghezza delle piste misurata sulla mappa (OpenStreetMap), di solito inferiore. Le stazioni lo contano in modo diverso, alcune con gli itinerari sciistici. Dove non è pubblicata alcuna dimensione sommiamo le lunghezze delle piste comunicate, che può risultare molto bassa.",
     "en": "c1a1662d"
   },
-  "<b>Open km</b> is the length of the open slopes, added up. It's only as complete as the source, so it can run low, and some open resorts don't have it.": "<b>I km aperti</b> sono la lunghezza delle piste aperte, sommata. Sono completi quanto la fonte, quindi possono risultare bassi, e alcune stazioni aperte non li hanno.",
+  "about-open-km": {
+    "text": "<b>I km aperti</b> sono la lunghezza delle piste aperte, sommata. Sono completi quanto la fonte, quindi possono risultare bassi, e alcune stazioni aperte non li hanno. Dove una stazione non li indica ma elenca le piste aperte, li stimiamo dalle lunghezze delle piste sulla mappa e li segniamo con ≈ (≈12/40 km).",
+    "en": "9447ebc8"
+  },
   "about-counts": {
     "text": "<b>I numeri di impianti e piste</b> possono differire da quelli dichiarati, perché le mappe delle piste includono skilift per principianti e tappeti: la mappa della SkiWelt elenca 147 impianti, il comprensorio ne dichiara 81. Alcune stazioni comunicano solo gli impianti.",
     "en": "d5a4b230"
@@ -862,7 +865,7 @@
   "Its name, the other names it goes by, and its state, canton or region": "Il suo nome, gli altri nomi con cui è nota, e il suo Land, cantone o regione",
   "<code>{\"lat\", \"lon\"}</code>: a point in the ski area or its main village": "<code>{\"lat\", \"lon\"}</code>: un punto del comprensorio o del suo paese principale",
   "<code>mountain_cm</code> and <code>valley_cm</code>, the highest and lowest depth measured, and <code>fresh_cm</code>": "<code>mountain_cm</code> e <code>valley_cm</code>, l'altezza massima e minima misurata, e <code>fresh_cm</code>",
-  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>": "Aperti e totali; le piste anche in km, <code>open_km</code> e <code>total_km</code>",
+  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>; <code>open_km_estimated</code> is true where <code>open_km</code> is our estimate from the slopes' lengths on the map": "Aperti e totali; le piste anche in km, <code>open_km</code> e <code>total_km</code>; <code>open_km_estimated</code> è true dove <code>open_km</code> è una nostra stima dalle lunghezze delle piste sulla mappa",
   "<code>danger_level</code> (1–5) and <code>danger</code>, or <code>null</code> without a current bulletin": "<code>danger_level</code> (1–5) e <code>danger</code>, o <code>null</code> senza un bollettino in corso",
   "The groups it's in, left out when there are none": "I gruppi di cui fa parte; assente quando non ce ne sono",
   "The sites the values come from": "I siti da cui vengono i valori",

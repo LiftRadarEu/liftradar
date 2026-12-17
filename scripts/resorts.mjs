@@ -82,7 +82,8 @@ export async function resortPage(
   const km = (v) => number.format(v);
   // The slopes as the resort reports them: open of all in km, else in slopes, when it's open; else their length.
   const slopesText = () => {
-    if (open && present(slopes?.open_km) && slopes?.total_km) return `${km(slopes.open_km)}/${km(slopes.total_km)} km`;
+    if (open && present(slopes?.open_km) && slopes?.total_km)
+      return `${slopes.open_km_estimated ? "≈" : ""}${km(slopes.open_km)}/${km(slopes.total_km)} km`;
     if (open && present(slopes?.open) && slopes?.total) return `${slopes.open}/${slopes.total}`;
     if (slopes?.total_km) return `${km(slopes.total_km)} km`;
     return slopes?.total ? String(slopes.total) : null;

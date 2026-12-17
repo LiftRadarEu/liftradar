@@ -5,7 +5,7 @@
 import { historyPath, loadGroups, loadIndex, resortKey, resortPath, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { favoriteButton, favorites } from "./favorites.js";
-import { capitalized, dash, fold, matchedAlias, pair, present, resortSearchText } from "./format.js";
+import { capitalized, dash, fold, kmPair, matchedAlias, pair, present, resortSearchText } from "./format.js";
 import { countryName, DATE_LOCALE, dateFormat, t, viennaTime } from "./i18n.js";
 import { areaPage, backLink, countryPagePath, resortPage } from "./pages.js";
 import { dangerName, SLOPE_BLACK, STATUS_LABELS, statusKey } from "./status.js";
@@ -275,7 +275,7 @@ function sections(columns) {
           cell: (c) =>
             c.r?.slopes?.total_km
               ? [
-                  pair(isOpen(c) ? c.r.slopes.open_km : 0, c.r.slopes.total_km, " km"),
+                  isOpen(c) ? kmPair(c.r.slopes) : pair(0, c.r.slopes.total_km, " km"),
                   meter(isOpen(c) ? c.r.slopes.open_km : 0, c.r.slopes.total_km),
                 ]
               : "–",

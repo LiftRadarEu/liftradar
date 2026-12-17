@@ -11,6 +11,10 @@ export type LiftsTotal = (number | null)[]
 export type SlopesOpen = (number | null)[]
 export type SlopesTotal = (number | null)[]
 export type SlopesOpenKm = (number | null)[]
+/**
+ * Whether that run's slopes_open_km is our estimate (the report's slopes.open_km_estimated); false for runs before 17.12.2026
+ */
+export type SlopesOpenKmEstimated = boolean[]
 export type MountainCm = (number | null)[]
 export type ValleyCm = (number | null)[]
 export type FreshCm = (number | null)[]
@@ -36,6 +40,7 @@ lifts_total: LiftsTotal
 slopes_open: SlopesOpen
 slopes_total: SlopesTotal
 slopes_open_km: SlopesOpenKm
+slopes_open_km_estimated: SlopesOpenKmEstimated
 mountain_cm: MountainCm
 valley_cm: ValleyCm
 fresh_cm: FreshCm

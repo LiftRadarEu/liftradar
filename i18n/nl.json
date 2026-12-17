@@ -308,7 +308,10 @@
     "text": "<b>Totaal aantal km pistes</b> is meestal de grootte die het skigebied adverteert, of anders de lengte van de pistes gemeten op de kaart (OpenStreetMap), die lager uitvalt. Skigebieden tellen dit verschillend, sommige met skiroutes. Waar geen grootte gepubliceerd is, tellen we de gemelde pistelengtes op, wat veel te laag kan zijn.",
     "en": "c1a1662d"
   },
-  "<b>Open km</b> is the length of the open slopes, added up. It's only as complete as the source, so it can run low, and some open resorts don't have it.": "<b>Open km</b> is de lengte van de open pistes, opgeteld. Het is maar zo volledig als de bron, dus het kan te laag uitvallen, en sommige open skigebieden hebben het niet.",
+  "about-open-km": {
+    "text": "<b>Open km</b> is de lengte van de open pistes, opgeteld. Het is maar zo volledig als de bron, dus het kan te laag uitvallen, en sommige open skigebieden hebben het niet. Waar een skigebied het niet geeft maar zijn open pistes wel opsomt, schatten we het uit de lengtes van de pistes op de kaart en markeren het met ≈ (≈12/40 km).",
+    "en": "9447ebc8"
+  },
   "about-counts": {
     "text": "<b>Aantallen liften en pistes</b> kunnen afwijken van de geadverteerde, omdat pistekaarten oefenliften en rolbanden meetellen: de kaart van de SkiWelt toont 147 liften, het gebied adverteert er 81. Sommige skigebieden melden alleen liften.",
     "en": "d5a4b230"
@@ -867,7 +870,7 @@
   "Its name, the other names it goes by, and its state, canton or region": "De naam, de andere namen waaronder het bekend is, en de deelstaat, het kanton of de regio",
   "<code>{\"lat\", \"lon\"}</code>: a point in the ski area or its main village": "<code>{\"lat\", \"lon\"}</code>: een punt in het skigebied of het hoofddorp",
   "<code>mountain_cm</code> and <code>valley_cm</code>, the highest and lowest depth measured, and <code>fresh_cm</code>": "<code>mountain_cm</code> en <code>valley_cm</code>, de hoogste en laagste gemeten sneeuwhoogte, en <code>fresh_cm</code>",
-  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>": "Open en totaal; pistes ook in km, <code>open_km</code> en <code>total_km</code>",
+  "Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>; <code>open_km_estimated</code> is true where <code>open_km</code> is our estimate from the slopes' lengths on the map": "Open en totaal; pistes ook in km, <code>open_km</code> en <code>total_km</code>; <code>open_km_estimated</code> is true waar <code>open_km</code> onze schatting is uit de lengtes van de pistes op de kaart",
   "<code>danger_level</code> (1–5) and <code>danger</code>, or <code>null</code> without a current bulletin": "<code>danger_level</code> (1–5) en <code>danger</code>, of <code>null</code> zonder actueel bulletin",
   "The groups it's in, left out when there are none": "De groepen waarin het zit, weggelaten als er geen zijn",
   "The sites the values come from": "De sites waar de waarden vandaan komen",

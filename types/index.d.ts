@@ -31,6 +31,10 @@ export type Open1 = (number | null)
 export type Total1 = (number | null)
 export type OpenKm = (number | null)
 export type TotalKm = (number | null)
+/**
+ * open_km is our estimate, not the resort's figure: the open slopes' share of the slope lengths measured on the map (OpenSkiData, © OpenStreetMap contributors, ODbL) times total_km, the slopes without a length counted as long as the resort's others of their difficulty. Always false when open_km is null or 0
+ */
+export type OpenKmEstimated = boolean
 export type DangerLevel = (number | null)
 export type Danger = (("low" | "moderate" | "considerable" | "high" | "very_high") | null)
 /**
@@ -117,6 +121,7 @@ open: Open1
 total: Total1
 open_km: OpenKm
 total_km: TotalKm
+open_km_estimated: OpenKmEstimated
 }
 export interface IndexAvalanche {
 danger_level: DangerLevel

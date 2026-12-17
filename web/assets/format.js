@@ -54,4 +54,12 @@ export function pair(a, b, unit = "") {
   return missing(a) && missing(b) ? "–" : `${shown(a)}/${shown(b)}${unit}`;
 }
 
+// A resort's open and total km, "≈" in front where the open km are our estimate (`open_km_estimated`: the open slopes'
+// share of their lengths on the map, where the resort gives no open km).
+/** @param {{ open_km?: number | null, total_km?: number | null, open_km_estimated?: boolean } | null | undefined} slopes */
+export function kmPair(slopes) {
+  const text = pair(slopes?.open_km, slopes?.total_km, " km");
+  return slopes?.open_km_estimated && text !== "–" ? `≈${text}` : text;
+}
+
 export const capitalized = (text) => text[0].toUpperCase() + text.slice(1);

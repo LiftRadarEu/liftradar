@@ -14,7 +14,7 @@ import { baseMap, cssColor } from "./basemap.js";
 import { loadElevations, loadIndex, resortKey } from "./data.js";
 import { closeOnOutside, el } from "./dom.js";
 import { filterQuery, RANGE_FILTERS, rangeText, readPlaces, readRange, withFilters, writeFilters } from "./filters.js";
-import { capitalized, dash, fold, pair } from "./format.js";
+import { capitalized, dash, fold, kmPair, pair } from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton } from "./home-place.js";
 import { countryName, LANG, t, viennaTime } from "./i18n.js";
 import { rememberBack, resortPage } from "./pages.js";
@@ -53,6 +53,7 @@ const METRICS = {
     label: t("Slope length (km)"),
     open: (r) => r.slopes?.open_km,
     total: (r) => r.slopes?.total_km,
+    estimated: (r) => r.slopes?.open_km_estimated, // its open value: "≈" in front
     hints: { open: t("Open slope km, shown for open resorts."), total: t("All slope km of the area.") },
   },
   snow: { label: t("Snow"), value: (r) => r.snow.mountain_cm, hint: t("Snow depth on the mountain, cm.") },
@@ -72,7 +73,7 @@ function labelText(r, status, { metric, mode }) {
   const openOnly = !m.value && mode === "open";
   const v = (m.value ?? m[mode])(r);
   if ((openOnly && status !== "open") || v === null || v === undefined) return "";
-  return String(Math.round(v));
+  return (mode === "open" && m.estimated?.(r) ? "≈" : "") + String(Math.round(v));
 }
 
 function hintText({ metric, mode }) {
@@ -115,7 +116,7 @@ function popup(r, status, in3d) {
   const liftCount = pair(lifts?.open, lifts?.total);
   add(t("Lifts"), liftCount, liftCount, ...openBar(lifts?.open, lifts?.total, active));
   const counts = pair(slopes?.open, slopes?.total);
-  const km = pair(slopes?.open_km, slopes?.total_km, " km");
+  const km = kmPair(slopes);
   if (counts === "–") add(t("Slopes"), km);
   else
     add(

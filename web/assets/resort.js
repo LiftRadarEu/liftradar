@@ -6,7 +6,7 @@ import { chart } from "./chart.js";
 import { historyPath, loadGroups, loadIndex, resortKey, resortPath } from "./data.js";
 import { closeOnOutside, el } from "./dom.js";
 import { favoriteButton } from "./favorites.js";
-import { number, pair, present } from "./format.js";
+import { kmPair, number, pair, present } from "./format.js";
 import { countryName, DATE_LOCALE, dateFormat, LANG, t, viennaTime } from "./i18n.js";
 import { areaPage, backLink, countryPagePath, moveTo, resortOnMap, resortPage } from "./pages.js";
 import { breakdown, label, listsDrawn, stations } from "./resort-lists.js";
@@ -159,14 +159,12 @@ function tiles(r) {
       linked(
         tile(
           t("Slopes"),
-          present(slopes?.open) || present(slopes?.total)
-            ? pair(slopes?.open, slopes?.total)
-            : pair(slopes?.open_km, slopes?.total_km, " km"),
+          present(slopes?.open) || present(slopes?.total) ? pair(slopes?.open, slopes?.total) : kmPair(slopes),
           active && slopes?.total ? meter(slopes.open, slopes.total) : null,
           noteWith(
             present(slopes?.open) || present(slopes?.total)
               ? present(slopes?.total_km)
-                ? pair(slopes?.open_km, slopes?.total_km, " km")
+                ? kmPair(slopes)
                 : null
               : null,
             active ? deltaSlot("slopes") : null,
@@ -262,7 +260,11 @@ function sinceYesterday(r, runs) {
   const change = {
     lifts: diff(r.lifts?.open, runs.lifts_open[best]),
     slopes: diff(r.slopes?.open, runs.slopes_open[best]),
-    km: diff(r.slopes?.open_km, runs.slopes_open_km?.[best]),
+    // Not between our estimate and the resort's own figure: they're measured differently.
+    km:
+      Boolean(r.slopes?.open_km_estimated) === Boolean(runs.slopes_open_km_estimated?.[best])
+        ? diff(r.slopes?.open_km, runs.slopes_open_km?.[best])
+        : null,
   };
   return change.lifts || change.slopes || change.km ? change : null;
 }
@@ -372,7 +374,7 @@ function summary(r, checked) {
             : null,
           present(slopes?.open_km) && slopes?.total_km
             ? t("{open} of {total} km of slopes", {
-                open: number.format(slopes.open_km),
+                open: (slopes.open_km_estimated ? "≈" : "") + number.format(slopes.open_km),
                 total: number.format(slopes.total_km),
               })
             : present(slopes?.open) && slopes?.total

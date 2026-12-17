@@ -63,7 +63,9 @@ export async function areaPage(id, language, strings, { draw, seen = null }) {
     ? [
         `${t("Resorts open")} ${open.length}/${members.length}`,
         lifts ? `${t("Lifts")} ${sum(open, (r) => r.lifts?.open)}/${lifts}` : null,
-        km ? `${t("Slopes")} ${number.format(sum(open, (r) => r.slopes?.open_km))}/${number.format(km)} km` : null,
+        km
+          ? `${t("Slopes")} ${open.some((r) => r.slopes?.open_km_estimated) ? "≈" : ""}${number.format(sum(open, (r) => r.slopes?.open_km))}/${number.format(km)} km`
+          : null,
       ]
     : [
         lifts ? t("{n} lifts|count", { n: lifts }) : null,

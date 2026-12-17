@@ -227,7 +227,7 @@
       <tr><td><code>location</code></td><td data-i18n><code>{"lat", "lon"}</code>: a point in the ski area or its main village</td></tr>
       <tr><td><code>status</code>, <code>checked_at</code></td><td data-i18n><code>open</code>, <code>closed</code> or <code>no_report</code>, and when its values were read (the report's <code>status_from</code>, or else its <code>fetched_at</code>)</td></tr>
       <tr><td><code>snow</code></td><td data-i18n><code>mountain_cm</code> and <code>valley_cm</code>, the highest and lowest depth measured, and <code>fresh_cm</code></td></tr>
-      <tr><td><code>lifts</code>, <code>slopes</code></td><td data-i18n>Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code></td></tr>
+      <tr><td><code>lifts</code>, <code>slopes</code></td><td data-i18n>Open and total; slopes also in km, <code>open_km</code> and <code>total_km</code>; <code>open_km_estimated</code> is true where <code>open_km</code> is our estimate from the slopes' lengths on the map</td></tr>
       <tr><td><code>avalanche</code></td><td data-i18n><code>danger_level</code> (1–5) and <code>danger</code>, or <code>null</code> without a current bulletin</td></tr>
       <tr><td><code>linked_area</code>, <code>ski_region</code></td><td data-i18n>The groups it's in, left out when there are none</td></tr>
       <tr><td><code>source_details</code></td><td data-i18n>The sites the values come from</td></tr>
@@ -299,7 +299,7 @@
     ]
   },
   "lifts": { "open": 17, "total": 21 },
-  "slopes": { "open": 19, "total": 32, "open_km": 58.0, "total_km": 64 },
+  "slopes": { "open": 19, "total": 32, "open_km": 58.0, "total_km": 64, "open_km_estimated": false },
   "lifts_by_type": {
     "cable_car": { "open": 3, "total": 3 },
     "chairlift": { "open": 4, "total": 6 },
@@ -307,10 +307,10 @@
     "gondola": { "open": 3, "total": 3 }
   },
   "slopes_by_difficulty": {
-    "ski_route": { "open": 0, "total": 5, "open_km": 0.0, "total_km": 16 },
-    "easy": { "open": 9, "total": 11, "open_km": null, "total_km": null },
-    "intermediate": { "open": 10, "total": 12, "open_km": null, "total_km": null },
-    "difficult": { "open": 0, "total": 4, "open_km": 0.0, "total_km": null }
+    "ski_route": { "open": 0, "total": 5, "open_km": 0.0, "total_km": 16, "open_km_estimated": false },
+    "easy": { "open": 9, "total": 11, "open_km": null, "total_km": null, "open_km_estimated": false },
+    "intermediate": { "open": 10, "total": 12, "open_km": null, "total_km": null, "open_km_estimated": false },
+    "difficult": { "open": 0, "total": 4, "open_km": 0.0, "total_km": null, "open_km_estimated": false }
   },
   "lifts_updated_at": "2026-12-03T16:39:17+01:00",
   "details": "json/at/hintertux.details.json",
