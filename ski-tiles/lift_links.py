@@ -223,6 +223,7 @@ LIFT_TYPES = {
     "drag_lift": {"t-bar", "j-bar", "platter", "drag_lift", "rope_tow"},
     "carpet": {"magic_carpet", "rope_tow"},
     "metro": {"railway", "funicular"},  # the U-Bahn Serfaus, an underground railway
+    "railway": {"railway"},  # rack railways (Gornergrat, the Zugspitzbahn)
 }
 DIFFICULTIES = {
     "easy": {"novice", "easy"},

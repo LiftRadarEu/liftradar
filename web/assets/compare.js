@@ -126,6 +126,7 @@ const LIFT_TYPES = {
   carpet: t("Carpets"),
   funicular: t("Funiculars"),
   metro: t("Metros"),
+  railway: t("Railways"),
   other: t("Other"),
 };
 const DIFFICULTIES = {
