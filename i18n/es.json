@@ -499,8 +499,8 @@
   },
   "Phone apps": "Apps para móvil",
   "privacy-apps": {
-    "text": "Las apps solo piden acceso a internet. No tienen acceso a tu ubicación, contactos, fotos ni archivos. Las tiendas de apps (App Store, Google Play) pueden recoger sus propios datos sobre instalaciones y fallos según sus propias condiciones.",
-    "en": "91e10d8a"
+    "text": "Las apps piden acceso a internet y, si lo permites, a tu ubicación, que usan para la navegación: para mostrar dónde estás en el mapa. Tu ubicación se usa solo en tu dispositivo y nunca se envía a nosotros ni a nadie más; puedes desactivar el acceso en cualquier momento en los ajustes del teléfono. Las apps no tienen acceso a tus contactos, fotos ni archivos. Las tiendas de apps (App Store, Google Play) pueden recoger sus propios datos sobre instalaciones y fallos según sus propias condiciones.",
+    "en": "b4bfe1c3"
   },
   "Your rights": "Tus derechos",
   "privacy-rights": {
@@ -1189,7 +1189,7 @@
   "Now · forecast for {time}": "Ahora · previsión para las {time}",
   "New snow in 7 days": "Nieve nueva en 7 días",
   "Vert.|short": "Desn.",
-  "LiftRadar: the website liftradar.eu and the Android and iOS apps. Effective 15 December 2026.": "LiftRadar: la web liftradar.eu y las apps para Android e iOS. En vigor desde el 15 de diciembre de 2026.",
+  "LiftRadar: the website liftradar.eu and the Android and iOS apps. Effective 17 December 2026.": "LiftRadar: la web liftradar.eu y las apps para Android e iOS. En vigor desde el 17 de diciembre de 2026.",
   "Visit statistics": "Estadísticas de visitas",
   "privacy-statistics": {
     "text": "Para saber qué páginas se usan y lo rápido que cargan, la web usa <a href=\"https://www.cloudflare.com/web-analytics/\">Cloudflare Web Analytics</a>. En cada página que abres, un script de Cloudflare envía la dirección de la página, la página de la que vienes, tu navegador y tipo de dispositivo, tu país y cuánto tardó en cargar la página. No usa cookies ni nada guardado en tu dispositivo, no te asigna ningún identificador y no te sigue a otras webs. Solo vemos totales, como visitas por página o por país. La base jurídica es nuestro interés legítimo en saber cómo se usa la web (art. 6.1.f del RGPD). Un bloqueador de contenido detiene el script; la web funciona igual sin él. Las apps no tienen estadísticas de este tipo.",
