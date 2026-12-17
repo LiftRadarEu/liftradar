@@ -378,7 +378,7 @@ function showCountries(sparks) {
         el(
           "span",
           { class: "cc-numbers muted" },
-          totals.kmOpen
+          totals.kmOpen && totals.kmFull
             ? t("{lifts} lifts · {km} km of slopes", { lifts: number(totals.liftsOpen), km: number(totals.kmOpen) })
             : t("{lifts} lifts · {slopes} slopes", {
                 lifts: number(totals.liftsOpen),
@@ -547,7 +547,9 @@ function showRegion() {
         { class: "tiles" },
         tile(t("Open resorts"), number(totals.open), t("of {n} we follow", { n: here.length })),
         tile(t("Open lifts"), number(totals.liftsOpen)),
-        tile(t("Open slopes"), `${number(Math.round(totals.kmOpen))} km`),
+        totals.kmFull
+          ? tile(t("Open slopes"), `${number(Math.round(totals.kmOpen))} km`)
+          : tile(t("Open slopes"), number(totals.slopesOpen)),
         snow
           ? tile(t("Most fresh snow"), `${snow.v} cm`, el("a", { href: resortPage(snow.r) }, snow.r.name))
           : tile(t("Most fresh snow"), "–", t("No fresh snow reported")),
