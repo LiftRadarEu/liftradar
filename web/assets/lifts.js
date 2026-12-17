@@ -2,7 +2,8 @@
 // (today.js).
 
 // An icon for each lift type in "Lifts by type" (drawn in design/lift-icons.html): lines in the text's colour on
-// 24×24; only the funicular's car is solid, with its windows in the card's colour.
+// 24×24; only the funicular's car is solid, with its windows in the card's colour. The railway is a rack railway's
+// car climbing its track, the rack's teeth under it (all the railways the data has are rack railways).
 
 import { el } from "./dom.js";
 import { t } from "./i18n.js";
@@ -31,6 +32,12 @@ export const LIFT_ICONS = {
     '<rect x="4" y="5" width="16" height="12.5" rx="3"/><path d="M4 11.5h16M12 5v6.5"/>' +
     '<circle cx="8" cy="14.6" r="1.1" fill="currentColor" stroke="none"/>' +
     '<circle cx="16" cy="14.6" r="1.1" fill="currentColor" stroke="none"/><path d="M7 17.5 5 21M17 17.5l2 3.5M2 21h20"/>',
+  railway:
+    '<path d="M5.64 17.28 17.64 11.28 14.55 5.11 2.55 11.11z"/>' +
+    '<path d="M6.16 13.33 14.16 9.33 13.27 7.54 5.27 11.54z" fill="currentColor" stroke="none"/>' +
+    '<circle cx="8.14" cy="16.03" r="1.1" fill="currentColor" stroke="none"/>' +
+    '<circle cx="15.14" cy="12.53" r="1.1" fill="currentColor" stroke="none"/>' +
+    '<path d="M2 21 22 11M5 19.5l.89 1.79M9 17.5l.89 1.79M13 15.5l.89 1.79M17 13.5l.89 1.79"/>',
   other:
     '<path d="M2 6.6 22 4.6M6.5 8.6h11M10.2 21 11.4 8.6M13.8 21 12.6 8.6M9 21h6"/>' +
     '<circle cx="8" cy="6.9" r="1.1"/><circle cx="16" cy="6.1" r="1.1"/>',
@@ -52,5 +59,6 @@ export const LIFT_TYPE = {
   carpet: t("Magic carpet"),
   funicular: t("Funicular"),
   metro: t("Metro"),
+  railway: t("Railway"),
   other: t("Other"),
 };

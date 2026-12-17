@@ -877,8 +877,8 @@
     "en": "4301984a"
   },
   "api-lifts-by-type": {
-    "text": "Aperti e totali per tipo: <code>gondola</code>, <code>cable_car</code>, <code>chairlift</code>, <code>drag_lift</code>, <code>carpet</code>, <code>funicular</code>, <code>metro</code>, <code>other</code>",
-    "en": "a2421c7a"
+    "text": "Aperti e totali per tipo: <code>gondola</code>, <code>cable_car</code>, <code>chairlift</code>, <code>drag_lift</code>, <code>carpet</code>, <code>funicular</code>, <code>metro</code>, <code>railway</code>, <code>other</code>",
+    "en": "5277ed74"
   },
   "Open and total by difficulty: <code>easy</code>, <code>intermediate</code>, <code>difficult</code>, <code>ski_route</code>, <code>other</code>": "Aperte e totali per difficoltà: <code>easy</code>, <code>intermediate</code>, <code>difficult</code>, <code>ski_route</code>, <code>other</code>",
   "api-avalanche": {
@@ -1134,6 +1134,7 @@
   "Beta": "Beta",
   "Metro": "Metropolitana",
   "Metros": "Metropolitane",
+  "Railways": "Treni",
   "As of {time}, {name} is open: {facts}.": "{time} – la stazione {name} è aperta: {facts}.",
   "As of {time}, {name} is open.": "{time} – la stazione {name} è aperta.",
   "As of {time}, {name} is closed.": "{time} – la stazione {name} è chiusa.",
