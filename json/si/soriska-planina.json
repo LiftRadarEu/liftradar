@@ -15,7 +15,7 @@
   },
   "website": "https://www.soriska-planina.si",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.403532+01:00",
+  "fetched_at": "2026-12-17T13:41:43.451244+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -60,16 +60,39 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-17T05:00:15+01:00",
+  "lifts_updated_at": "2026-12-17T10:00:14+01:00",
   "details": "json/si/soriska-planina.details.json",
   "lift_history": "history/si/soriska-planina.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "SI-8",
+    "region": "Eastern Julian Alps",
+    "danger_level": 1,
+    "danger": "low",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-16T17:00:00+01:00",
+    "valid_from": "2026-12-16T17:00:00+01:00",
+    "valid_until": "2026-12-17T17:00:00+01:00"
+  },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.soriska-planina.si/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://meteo.arso.gov.si/",
         "attribution_required": null
       }
     ],

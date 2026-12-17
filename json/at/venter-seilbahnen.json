@@ -2,9 +2,9 @@
   "$schema": "https://liftradar.eu/schema/resort.schema.json",
   "id": "venter-seilbahnen",
   "country": "at",
-  "name": "Venter Seilbahnen",
+  "name": "Vent",
   "aliases": [
-    "Vent",
+    "Venter Seilbahnen",
     "Ötztal"
   ],
   "region": "Tirol",
@@ -12,10 +12,10 @@
     "lat": 46.8668,
     "lon": 10.8927
   },
-  "website": "https://www.oetztal.com",
+  "website": "https://www.oetztal.com/en/regions-villages/vent",
   "ski_region": "oetztal",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:42:30.416588+01:00",
+  "fetched_at": "2026-12-17T13:43:44.092143+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,

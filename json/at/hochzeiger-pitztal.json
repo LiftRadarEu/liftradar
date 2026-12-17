@@ -15,7 +15,7 @@
   },
   "website": "https://www.hochzeiger.com",
   "status": "open",
-  "fetched_at": "2026-12-17T08:22:58.208402+01:00",
+  "fetched_at": "2026-12-17T13:43:19.905549+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -31,9 +31,9 @@
     "total": 9
   },
   "slopes": {
-    "open": 19,
+    "open": 20,
     "total": 24,
-    "open_km": 42.0,
+    "open_km": 43.8,
     "total_km": 54
   },
   "lifts_by_type": {
@@ -64,9 +64,9 @@
       "total_km": 16
     },
     "intermediate": {
-      "open": 10,
+      "open": 11,
       "total": 12,
-      "open_km": 24.4,
+      "open_km": 26.2,
       "total_km": 28
     },
     "difficult": {
@@ -76,7 +76,7 @@
       "total_km": 11
     }
   },
-  "lifts_updated_at": "2026-12-16T10:36:36+01:00",
+  "lifts_updated_at": "2026-12-17T10:30:10+01:00",
   "details": "json/at/hochzeiger-pitztal.details.json",
   "lift_history": "history/at/hochzeiger-pitztal.lifts.json",
   "season": null,

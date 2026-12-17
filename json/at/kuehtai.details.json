@@ -2,23 +2,23 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "kuehtai",
   "country": "at",
-  "fetched_at": "2026-12-17T08:23:06.751977+01:00",
+  "fetched_at": "2026-12-17T13:43:27.970408+01:00",
   "updated_at": null,
-  "source": "https://www.kuehtai.info/",
+  "source": "https://www.oetztal.com/",
   "lifts": [
     {
-      "id": "lift-startbahn",
+      "id": "lift-alpenrosenlift",
       "ref": null,
-      "name": "StartBahn",
-      "type": "chairlift",
+      "name": "Alpenrosenlift",
+      "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 200,
+      "map_length_m": 890,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2017,
-      "map_top_m": 2064,
+      "map_bottom_m": 1956,
+      "map_top_m": 2196,
       "stations": null
     },
     {
@@ -34,6 +34,21 @@
       "top_m": null,
       "map_bottom_m": 1957,
       "map_top_m": 2406,
+      "stations": null
+    },
+    {
+      "id": "lift-gaiskogelbahn",
+      "ref": null,
+      "name": "GaisKogelBahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1060,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2010,
+      "map_top_m": 2329,
       "stations": null
     },
     {
@@ -67,36 +82,6 @@
       "stations": null
     },
     {
-      "id": "lift-wiesbergbahn",
-      "ref": null,
-      "name": "WiesBergBahn",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 590,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2018,
-      "map_top_m": 2202,
-      "stations": null
-    },
-    {
-      "id": "lift-gaiskogelbahn",
-      "ref": null,
-      "name": "GaisKogelBahn",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1060,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2010,
-      "map_top_m": 2329,
-      "stations": null
-    },
-    {
       "id": "lift-kaiserbahn",
       "ref": null,
       "name": "KaiserBahn",
@@ -112,18 +97,18 @@
       "stations": null
     },
     {
-      "id": "lift-alpenrosenlift",
+      "id": "lift-kuhteppich",
       "ref": null,
-      "name": "Alpenrosenlift",
-      "type": "drag_lift",
+      "name": "KühTeppich",
+      "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": 890,
+      "map_length_m": 210,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1956,
-      "map_top_m": 2196,
+      "map_bottom_m": 2006,
+      "map_top_m": 2028,
       "stations": null
     },
     {
@@ -157,24 +142,39 @@
       "stations": null
     },
     {
-      "id": "lift-kuhteppich",
+      "id": "lift-startbahn",
       "ref": null,
-      "name": "KühTeppich",
-      "type": "carpet",
+      "name": "StartBahn",
+      "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 210,
+      "map_length_m": 200,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2006,
-      "map_top_m": 2028,
+      "map_bottom_m": 2017,
+      "map_top_m": 2064,
+      "stations": null
+    },
+    {
+      "id": "lift-wiesbergbahn",
+      "ref": null,
+      "name": "WiesBergBahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 590,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2018,
+      "map_top_m": 2202,
       "stations": null
     },
     {
       "id": "lift-wunderteppich",
       "ref": null,
-      "name": "Wunderteppich",
+      "name": "WunderTeppich",
       "type": "carpet",
       "status": "open",
       "length_m": null,
@@ -383,7 +383,7 @@
     {
       "id": "slope-kaiserbahn",
       "ref": "15",
-      "name": "KaiserBahn.",
+      "name": "KaiserBahn",
       "difficulty": "intermediate",
       "colour": null,
       "status": "closed",
@@ -429,30 +429,6 @@
       "map_top_m": 2428
     },
     {
-      "id": "slope-1-gaiskogel",
-      "ref": null,
-      "name": "1 Gaiskogel",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1100,
-      "map_length_m": 620,
-      "map_bottom_m": 2178,
-      "map_top_m": 2329
-    },
-    {
-      "id": "slope-2-hohe-mut",
-      "ref": null,
-      "name": "2 Hohe Mut",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": 300,
-      "map_length_m": 320,
-      "map_bottom_m": 2211,
-      "map_top_m": 2343
-    },
-    {
       "id": "slope-kuhteppich-ubungshang",
       "ref": null,
       "name": "KühTeppich-Übungshang",
@@ -477,18 +453,6 @@
       "map_top_m": null
     },
     {
-      "id": "slope-sonnenlift-skiweg",
-      "ref": null,
-      "name": "Sonnenlift-Skiweg",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 1000,
-      "map_length_m": 850,
-      "map_bottom_m": 1945,
-      "map_top_m": 2026
-    },
-    {
       "id": "slope-sonnenlift-ubungshang",
       "ref": null,
       "name": "Sonnenlift-Übungshang",
@@ -499,6 +463,18 @@
       "map_length_m": 460,
       "map_bottom_m": 1938,
       "map_top_m": 2025
+    },
+    {
+      "id": "slope-sonnenlift-skiweg",
+      "ref": null,
+      "name": "Sonnenlift-Skiweg",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 1000,
+      "map_length_m": 850,
+      "map_bottom_m": 1945,
+      "map_top_m": 2026
     },
     {
       "id": "slope-startbahn-skiweg",
@@ -535,6 +511,30 @@
       "map_length_m": 250,
       "map_bottom_m": 2017,
       "map_top_m": 2064
+    },
+    {
+      "id": "slope-skiroute-1-gaiskogel",
+      "ref": null,
+      "name": "Skiroute 1 Gaiskogel",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1100,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-skiroute-2-hohe-mut",
+      "ref": null,
+      "name": "Skiroute 2 Hohe Mut",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "closed",
+      "length_m": 300,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-wiesberg-freestyle",

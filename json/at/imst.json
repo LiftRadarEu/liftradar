@@ -14,13 +14,13 @@
   },
   "website": "https://www.imster-bergbahnen.at",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:42:07.280375+01:00",
+  "fetched_at": "2026-12-17T13:43:22.583357+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-02-22",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -37,7 +37,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-07-27T08:30:00+02:00",
+  "lifts_updated_at": "2026-12-17T09:43:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-02-02",

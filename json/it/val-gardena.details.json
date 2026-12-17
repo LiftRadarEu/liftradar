@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-gardena",
   "country": "it",
-  "fetched_at": "2026-12-17T08:21:24.172219+01:00",
-  "updated_at": "2026-12-15T19:23:09.880291+01:00",
+  "fetched_at": "2026-12-17T13:41:43.427068+01:00",
+  "updated_at": "2026-12-17T11:00:33.147519+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1055,7 +1055,7 @@
       "ref": null,
       "name": "St. Cristina - Monte Pana",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 795,
       "map_length_m": 850,
       "capacity_per_hour": 900,
@@ -1563,18 +1563,6 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:4_216114",
-      "ref": null,
-      "name": "Dantercepies",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 700,
-      "map_length_m": 710,
-      "map_bottom_m": 2138,
-      "map_top_m": 2289
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:4_216112",
       "ref": null,
       "name": "Dantercepies",
@@ -1585,6 +1573,18 @@
       "map_length_m": 710,
       "map_bottom_m": 1939,
       "map_top_m": 2120
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:4_216114",
+      "ref": null,
+      "name": "Dantercepies",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 700,
+      "map_length_m": 710,
+      "map_bottom_m": 2138,
+      "map_top_m": 2289
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_216113",
@@ -1599,18 +1599,6 @@
       "map_top_m": 1675
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:4_71489779",
-      "ref": null,
-      "name": "Dantercepies-Verbindung",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 20,
-      "map_length_m": 640,
-      "map_bottom_m": 1812,
-      "map_top_m": 1962
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:4_71460569",
       "ref": null,
       "name": "Dantercepies-Verbindung",
@@ -1621,6 +1609,18 @@
       "map_length_m": 3660,
       "map_bottom_m": 1561,
       "map_top_m": 2294
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:4_71489779",
+      "ref": null,
+      "name": "Dantercepies-Verbindung",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 20,
+      "map_length_m": 640,
+      "map_bottom_m": 1812,
+      "map_top_m": 1962
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_216115",

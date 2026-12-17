@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "voss",
   "country": "no",
-  "fetched_at": "2026-12-17T08:21:24.180982+01:00",
+  "fetched_at": "2026-12-17T13:41:43.446154+01:00",
   "updated_at": "2026-12-17T06:52:27+01:00",
   "source": "https://fnugg.no/voss/",
   "lifts": [
@@ -207,12 +207,12 @@
       "map_top_m": null
     },
     {
-      "id": "slope-6a-storslalomlypa-vre-og-nedre-giantslalom-slope",
+      "id": "slope-6a-storslalomlypa-vre-del-giantslalom-slope-upper-part",
       "ref": null,
-      "name": "6a.  Storslalomløypa øvre og nedre / Giantslalom Slope",
+      "name": "6a.  Storslalomløypa øvre del / Giantslalom Slope upper part",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

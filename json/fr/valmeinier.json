@@ -15,11 +15,11 @@
   "website": "https://www.valmeinier.com",
   "linked_area": "galibier-thabor",
   "status": "open",
-  "fetched_at": "2026-12-17T09:40:51.393067+01:00",
+  "fetched_at": "2026-12-17T13:41:43.434656+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
-    "valley_cm": 36,
+    "valley_cm": 34,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": "Fraîche",
@@ -28,7 +28,7 @@
       {
         "name": "VALMEINIER",
         "elevation_m": 1800,
-        "depth_cm": 36,
+        "depth_cm": 34,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -46,7 +46,7 @@
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 7,
     "total": 15
   },
   "slopes": {
@@ -61,7 +61,7 @@
       "total": 10
     },
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 5
     }
   },

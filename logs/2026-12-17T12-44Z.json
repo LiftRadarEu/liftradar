@@ -1,0 +1,169 @@
+{
+  "time": "2026-12-17T13:44:29+01:00",
+  "resorts": [
+    {
+      "id": "pila",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "live: ConnectTimeout: pila.it"
+      ]
+    },
+    {
+      "id": "tarvisio",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "sella-nevea",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "zoncolan",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "forni-di-sopra",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "sappada",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "piancavallo",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "ovindoli",
+      "country": "it",
+      "status": "no_report",
+      "status_from": "2026-12-10T08:21:27.960765+01:00",
+      "errors": [
+        "status: ValueError: no 'Piste aperte' counter on Ovindoli's page"
+      ]
+    },
+    {
+      "id": "lagorai",
+      "country": "it",
+      "status": "no_report",
+      "status_from": "2026-12-11T08:21:35.929699+01:00",
+      "errors": [
+        "status: ValueError: no skilagorai-impianti counter on SkiLagorai's page"
+      ]
+    },
+    {
+      "id": "roccaraso",
+      "country": "it",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: HTTPStatusError: Client error '401 Unauthorized' for url 'https://roccaraso.net/impianti-e-piste/index.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+      ]
+    },
+    {
+      "id": "cienkow",
+      "country": "pl",
+      "status": "closed",
+      "status_from": "2026-12-16T08:21:32.601900+01:00",
+      "errors": [
+        "status: ValueError: no slope table (layout changed?)"
+      ]
+    },
+    {
+      "id": "les-orres",
+      "country": "fr",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: ValueError: no 'td.couleur' on the page"
+      ]
+    },
+    {
+      "id": "salla",
+      "country": "fi",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://ski.salla.fi/aukioloajat-talvi/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      ]
+    },
+    {
+      "id": "baqueira-beret",
+      "country": "es",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "cerler",
+      "country": "es",
+      "status": "no_report",
+      "status_from": "2026-12-02T09:00:52.691010+01:00",
+      "errors": [
+        "status: ValueError: no 'Estación cerrada': the open report isn't read yet (see docs/todo.md)"
+      ]
+    },
+    {
+      "id": "golte",
+      "country": "si",
+      "status": "no_report",
+      "status_from": "2026-12-06T19:50:08.497315+01:00",
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.golte.si/zima/smucanje/proge/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      ]
+    },
+    {
+      "id": "elatochori",
+      "country": "gr",
+      "status": "no_report",
+      "status_from": "2026-12-13T08:21:27.976789+01:00",
+      "errors": [
+        "status: ValueError: no lift and slope counts (layout changed?)"
+      ]
+    }
+  ],
+  "warnings": [
+    "vaset: open before its opening day (2026-12-19): closed",
+    "baqueira-beret: status: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.baqueira.es/bb-content/headless/spotlio/baqueira'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403; listed with its size only",
+    "www.turismofvg.it: timed out 3 times in a row: asked again in 60 s",
+    "strbske-pleso: area size not used: 1 validation error for SlopeCounts\n  Value error, open_km (8.2) exceeds total_km (8) [type=value_error, input_value={'open': 11, 'total': 12,...': 8.2, 'total_km': 7.2}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+    "hochzillertal-hochfuegen: open km 78.2 below the map's 80.7: the map's kept",
+    "neukirchen-bramberg-wildkogel: open km 63.5 take in a slope of 63500 m: left out",
+    "villard-de-lans: its report lists nothing since its opening day (2026-12-12): no_report",
+    "serre-chevalier: its report lists nothing since its opening day (2026-12-05): no_report",
+    "bg/uzana: 1 lifts and 1 km, under 2 lifts and 2 km; take it off with scripts/remove_resorts.py"
+  ]
+}

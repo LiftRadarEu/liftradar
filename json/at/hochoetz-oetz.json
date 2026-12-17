@@ -13,10 +13,10 @@
     "lat": 47.2042,
     "lon": 10.8927
   },
-  "website": "https://www.oetztal.com",
+  "website": "https://www.oetztal.com/en/regions-villages/oetz-region",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-17T08:22:56.650909+01:00",
+  "fetched_at": "2026-12-17T13:43:19.044732+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -56,12 +56,6 @@
     }
   },
   "slopes_by_difficulty": {
-    "ski_route": {
-      "open": 1,
-      "total": 6,
-      "open_km": 0.4,
-      "total_km": 4
-    },
     "easy": {
       "open": 4,
       "total": 4,
@@ -79,9 +73,15 @@
       "total": 3,
       "open_km": 4.0,
       "total_km": 4
+    },
+    "ski_route": {
+      "open": 1,
+      "total": 6,
+      "open_km": 0.4,
+      "total_km": 4
     }
   },
-  "lifts_updated_at": "2026-12-17T07:55:27+01:00",
+  "lifts_updated_at": null,
   "details": "json/at/hochoetz-oetz.details.json",
   "lift_history": "history/at/hochoetz-oetz.lifts.json",
   "season": null,
@@ -120,8 +120,8 @@
         "attribution_required": null
       },
       {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
+        "url": "https://www.oetztal.com/",
+        "attribution_required": null
       },
       {
         "url": "https://avalanche.report/",

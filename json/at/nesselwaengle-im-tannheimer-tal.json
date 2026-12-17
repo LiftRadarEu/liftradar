@@ -14,9 +14,9 @@
     "lon": 10.6196
   },
   "website": "https://www.tannheimertal.com",
-  "status": "no_report",
-  "fetched_at": "2026-12-17T09:42:37.779496+01:00",
-  "status_from": "2026-12-11T09:45:35.233199+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-17T13:43:30.453797+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -26,11 +26,19 @@
     "condition_type": null,
     "stations": []
   },
-  "lifts": null,
-  "slopes": null,
+  "lifts": {
+    "open": 0,
+    "total": 5
+  },
+  "slopes": {
+    "open": 0,
+    "total": 6,
+    "open_km": 0.0,
+    "total_km": null
+  },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_updated_at": "2026-12-16T17:03:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-01",
@@ -62,6 +70,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.snowcard.tirol.at/",
+        "attribution_required": null
+      },
       {
         "url": "https://avalanche.report/",
         "attribution_required": null

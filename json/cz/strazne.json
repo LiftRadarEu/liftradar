@@ -14,7 +14,7 @@
   },
   "website": "https://www.strazne.eu",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.174803+01:00",
+  "fetched_at": "2026-12-17T13:41:43.432532+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -26,18 +26,18 @@
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 2,
     "total": 4
   },
   "slopes": {
-    "open": 1,
+    "open": 2,
     "total": 4,
-    "open_km": 0.4,
+    "open_km": 0.9,
     "total_km": 2
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 4
     }
   },
@@ -49,9 +49,9 @@
       "total_km": 1
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": 0.5,
       "total_km": 1
     },
     "other": {

@@ -14,7 +14,7 @@
   "website": "https://engstligenalp.ch",
   "ski_region": "skiregion-adelboden-lenk",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.386981+01:00",
+  "fetched_at": "2026-12-17T13:41:43.425246+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -24,15 +24,6 @@
     "condition": null,
     "condition_type": null,
     "stations": [
-      {
-        "name": "in place",
-        "elevation_m": null,
-        "depth_cm": 6,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
       {
         "name": "In the ski area below",
         "elevation_m": null,
@@ -99,7 +90,7 @@
       "total_km": 2
     }
   },
-  "lifts_updated_at": "2026-12-17T09:30:00+01:00",
+  "lifts_updated_at": "2026-12-17T13:30:00+01:00",
   "details": "json/ch/engstligenalp.details.json",
   "lift_history": "history/ch/engstligenalp.lifts.json",
   "season": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "cortina-d-ampezzo",
   "country": "it",
-  "fetched_at": "2026-12-17T09:40:51.388144+01:00",
-  "updated_at": "2026-12-17T09:20:16.786340+01:00",
+  "fetched_at": "2026-12-17T13:41:43.427001+01:00",
+  "updated_at": "2026-12-17T11:00:32.777939+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -98,30 +98,6 @@
       "map_bottom_m": 2448,
       "map_top_m": 2604,
       "stations": null
-    },
-    {
-      "id": "urn:odhactivitypoi:dss:lift:1_229",
-      "ref": null,
-      "name": "Col Drusciè /Ra Valles",
-      "type": "cable_car",
-      "status": "closed",
-      "length_m": 1494,
-      "map_length_m": 1660,
-      "capacity_per_hour": 1100,
-      "bottom_m": 1770,
-      "top_m": 2463,
-      "map_bottom_m": 1767,
-      "map_top_m": 2467,
-      "stations": {
-        "bottom": {
-          "lat": 46.543701,
-          "lon": 12.103425
-        },
-        "top": {
-          "lat": 46.547981,
-          "lon": 12.085658
-        }
-      }
     },
     {
       "id": "urn:odhactivitypoi:dss:lift:1_216",

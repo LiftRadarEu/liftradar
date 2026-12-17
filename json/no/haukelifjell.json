@@ -15,15 +15,15 @@
   },
   "website": "https://www.haukelifjell.com",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.181128+01:00",
+  "fetched_at": "2026-12-17T13:41:43.446417+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
+    "mountain_cm": 40,
     "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Variable forhold",
-    "condition_type": "variable",
+    "condition": "Nysnø og nypreparert",
+    "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
@@ -62,7 +62,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-11-24T13:53:33+01:00",
+  "lifts_updated_at": "2026-12-17T10:47:25+01:00",
   "details": "json/no/haukelifjell.details.json",
   "lift_history": "history/no/haukelifjell.lifts.json",
   "season": {

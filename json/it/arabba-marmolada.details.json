@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "arabba-marmolada",
   "country": "it",
-  "fetched_at": "2026-12-17T08:21:24.172262+01:00",
-  "updated_at": "2026-12-17T07:20:13.120119+01:00",
+  "fetched_at": "2026-12-17T13:41:43.427154+01:00",
+  "updated_at": "2026-12-17T11:21:04.448566+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -905,7 +905,7 @@
       "name": "Variante Avoie",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 390,
       "map_length_m": 440,
       "map_bottom_m": 1771,

@@ -2,8 +2,9 @@
   "$schema": "https://liftradar.eu/schema/resort.schema.json",
   "id": "niederthai",
   "country": "at",
-  "name": "Niederthai",
+  "name": "Umhausen-Niederthai",
   "aliases": [
+    "Niederthai",
     "Umhausen",
     "Ötztal"
   ],
@@ -12,11 +13,11 @@
     "lat": 47.1261,
     "lon": 10.9692
   },
-  "website": "https://www.oetztal.com",
+  "website": "https://www.oetztal.com/en/regions-villages/umhausen-niederthai-region",
   "ski_region": "oetztal",
-  "status": "no_report",
-  "fetched_at": "2026-12-17T09:42:37.780716+01:00",
-  "status_from": "2026-11-11T11:32:30.478387+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-17T13:41:43.424081+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -27,18 +28,38 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
-    "total": 4
+    "open": 1,
+    "total": 3
   },
   "slopes": {
-    "open": null,
-    "total": null,
-    "open_km": null,
+    "open": 1,
+    "total": 3,
+    "open_km": 1.0,
     "total_km": 4
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "drag_lift": {
+      "open": 1,
+      "total": 3
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 1,
+      "total": 2,
+      "open_km": 1.0,
+      "total_km": 2
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 1,
+      "open_km": 0.0,
+      "total_km": 2
+    }
+  },
   "lifts_updated_at": null,
+  "details": "json/at/niederthai.details.json",
+  "lift_history": "history/at/niederthai.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-14-02",
@@ -70,6 +91,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.oetztal.com/",
+        "attribution_required": null
+      },
       {
         "url": "https://avalanche.report/",
         "attribution_required": null

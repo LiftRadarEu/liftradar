@@ -16,11 +16,11 @@
   "website": "https://www.courchevel.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.175570+01:00",
+  "fetched_at": "2026-12-17T13:41:43.434142+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 106,
-    "valley_cm": 50,
+    "valley_cm": 49,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "COURCHEVEL CROISETTE",
         "elevation_m": 1850,
-        "depth_cm": 50,
+        "depth_cm": 49,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -47,11 +47,11 @@
     ]
   },
   "lifts": {
-    "open": 41,
+    "open": 40,
     "total": 57
   },
   "slopes": {
-    "open": 83,
+    "open": 79,
     "total": 114,
     "open_km": null,
     "total_km": 150
@@ -74,7 +74,7 @@
       "total": 20
     },
     "gondola": {
-      "open": 8,
+      "open": 7,
       "total": 9
     }
   },
@@ -86,13 +86,13 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 27,
+      "open": 24,
       "total": 40,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 7,
+      "open": 6,
       "total": 12,
       "open_km": null,
       "total_km": null

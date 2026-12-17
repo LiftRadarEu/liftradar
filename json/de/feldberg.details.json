@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "feldberg",
   "country": "de",
-  "fetched_at": "2026-12-17T09:40:51.398621+01:00",
-  "updated_at": "2026-12-14T14:06:11+01:00",
+  "fetched_at": "2026-12-17T13:41:43.443810+01:00",
+  "updated_at": "2026-12-17T10:53:09+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -161,7 +161,7 @@
       "ref": null,
       "name": "C Resilift II",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 360,
       "capacity_per_hour": null,
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "C Resilift I",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 360,
       "capacity_per_hour": null,

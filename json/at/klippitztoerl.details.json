@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "klippitztoerl",
   "country": "at",
-  "fetched_at": "2026-12-17T09:40:51.385837+01:00",
-  "updated_at": "2026-12-15T15:35:57+01:00",
+  "fetched_at": "2026-12-17T13:41:43.423478+01:00",
+  "updated_at": "2026-12-17T11:50:04+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "Zauberteppich",
       "type": "other",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

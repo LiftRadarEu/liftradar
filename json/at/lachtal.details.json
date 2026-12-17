@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "lachtal",
   "country": "at",
-  "fetched_at": "2026-12-17T09:40:51.385530+01:00",
-  "updated_at": "2026-12-17T09:31:32+01:00",
+  "fetched_at": "2026-12-17T13:41:43.423064+01:00",
+  "updated_at": "2026-12-17T12:15:43+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -368,7 +368,7 @@
       "name": "10 Rennstrecke Schönberg",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1100,
       "map_length_m": 680,
       "map_bottom_m": 1699,

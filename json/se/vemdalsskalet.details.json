@@ -2,10 +2,25 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "vemdalsskalet",
   "country": "se",
-  "fetched_at": "2026-12-17T08:21:24.182184+01:00",
+  "fetched_at": "2026-12-17T13:41:43.448466+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
+    {
+      "id": "l-214",
+      "ref": null,
+      "name": "B Mini",
+      "type": "other",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 370,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 712,
+      "map_top_m": 749,
+      "stations": null
+    },
     {
       "id": "l-216",
       "ref": null,
@@ -127,18 +142,18 @@
       "stations": null
     },
     {
-      "id": "l-214",
+      "id": "l-214-2",
       "ref": null,
       "name": "B Mini",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": 370,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 712,
-      "map_top_m": 749,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {

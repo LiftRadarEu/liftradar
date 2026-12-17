@@ -19,7 +19,7 @@
   "website": "https://www.lesarcs.com",
   "linked_area": "paradiski",
   "status": "open",
-  "fetched_at": "2026-12-17T09:40:51.392820+01:00",
+  "fetched_at": "2026-12-17T13:41:43.434285+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 230,
@@ -77,11 +77,11 @@
     ]
   },
   "lifts": {
-    "open": 43,
+    "open": 44,
     "total": 52
   },
   "slopes": {
-    "open": 86,
+    "open": 87,
     "total": 115,
     "open_km": null,
     "total_km": 200
@@ -96,7 +96,7 @@
       "total": 5
     },
     "chairlift": {
-      "open": 20,
+      "open": 21,
       "total": 24
     },
     "drag_lift": {
@@ -114,21 +114,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 56,
+      "open": 58,
       "total": 63,
       "open_km": null,
       "total_km": null
     },
     "intermediate": {
-      "open": 25,
+      "open": 26,
       "total": 35,
       "open_km": null,
       "total_km": null
     },
     "difficult": {
-      "open": 5,
+      "open": 3,
       "total": 17,
-      "open_km": 6.0,
+      "open_km": 4.7,
       "total_km": 22
     }
   },

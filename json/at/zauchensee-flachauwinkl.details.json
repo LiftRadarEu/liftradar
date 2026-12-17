@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zauchensee-flachauwinkl",
   "country": "at",
-  "fetched_at": "2026-12-17T09:40:54.025540+01:00",
+  "fetched_at": "2026-12-17T13:41:46.697094+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -273,6 +273,18 @@
       "map_top_m": 1890
     },
     {
+      "id": "slope-unterberg-steilhang",
+      "ref": null,
+      "name": "Unterberg Steilhang",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 510,
+      "map_bottom_m": 1354,
+      "map_top_m": 1546
+    },
+    {
       "id": "slope-gamskogel-weltcupstrecke-oberer-teil",
       "ref": null,
       "name": "Gamskogel Weltcupstrecke Oberer Teil",
@@ -427,18 +439,6 @@
       "map_length_m": 460,
       "map_bottom_m": 1349,
       "map_top_m": 1526
-    },
-    {
-      "id": "slope-unterberg-steilhang",
-      "ref": null,
-      "name": "Unterberg Steilhang",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 510,
-      "map_bottom_m": 1354,
-      "map_top_m": 1546
     },
     {
       "id": "slope-tauernkar-abfahrt",

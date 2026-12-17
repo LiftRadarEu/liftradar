@@ -14,7 +14,7 @@
   },
   "website": "https://www.riesneralm.at",
   "status": "open",
-  "fetched_at": "2026-12-17T09:40:51.385545+01:00",
+  "fetched_at": "2026-12-17T13:41:43.423086+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,7 +26,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 5,
     "total": 8
   },
   "slopes": {
@@ -41,7 +41,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
@@ -69,7 +69,7 @@
       "total_km": 3
     }
   },
-  "lifts_updated_at": "2026-12-15T15:15:58+01:00",
+  "lifts_updated_at": "2026-12-17T12:55:28+01:00",
   "details": "json/at/riesneralm.details.json",
   "lift_history": "history/at/riesneralm.lifts.json",
   "season": null,

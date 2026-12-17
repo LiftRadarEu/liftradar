@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochzeiger-pitztal",
   "country": "at",
-  "fetched_at": "2026-12-17T08:22:58.208402+01:00",
-  "updated_at": "2026-12-16T10:36:36+01:00",
+  "fetched_at": "2026-12-17T13:43:19.905549+01:00",
+  "updated_at": "2026-12-17T10:30:10+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -269,7 +269,7 @@
       "name": "9 Niederjöchl-Abfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1800,
       "map_length_m": null,
       "map_bottom_m": null,

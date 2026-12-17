@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "aprica",
   "country": "it",
-  "fetched_at": "2026-12-17T08:21:24.172999+01:00",
+  "fetched_at": "2026-12-17T13:41:43.428554+01:00",
   "updated_at": null,
   "source": "https://www.apricaonline.com/",
   "lifts": [
@@ -270,6 +270,18 @@
       "map_top_m": 1890
     },
     {
+      "id": "slope-roccolo",
+      "ref": null,
+      "name": "Roccolo",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 1200,
+      "map_length_m": 940,
+      "map_bottom_m": 1692,
+      "map_top_m": 1890
+    },
+    {
       "id": "slope-collegamento-granvia-del-gallo-palabione-magnolta",
       "ref": null,
       "name": "Collegamento \"Granvia del Gallo\" Palabione-Magnolta",
@@ -460,18 +472,6 @@
       "map_length_m": 410,
       "map_bottom_m": 1203,
       "map_top_m": 1246
-    },
-    {
-      "id": "slope-roccolo",
-      "ref": null,
-      "name": "Roccolo",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 1200,
-      "map_length_m": 940,
-      "map_bottom_m": 1692,
-      "map_top_m": 1890
     },
     {
       "id": "slope-magnolta-inferiore-pistone",

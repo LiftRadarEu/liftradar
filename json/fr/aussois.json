@@ -12,7 +12,7 @@
   "website": "https://www.aussois.com",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-17T09:40:51.393118+01:00",
+  "fetched_at": "2026-12-17T13:41:43.434726+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -56,9 +56,9 @@
     "total": 7
   },
   "slopes": {
-    "open": 8,
+    "open": 9,
     "total": 21,
-    "open_km": 23.0,
+    "open_km": 25.6,
     "total_km": 55
   },
   "lifts_by_type": {
@@ -79,9 +79,9 @@
       "total_km": 27
     },
     "intermediate": {
-      "open": 1,
+      "open": 2,
       "total": 7,
-      "open_km": 4.3,
+      "open_km": 6.9,
       "total_km": 20
     },
     "difficult": {

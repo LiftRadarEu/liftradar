@@ -15,7 +15,7 @@
   "website": "https://www.matterhornparadise.ch",
   "linked_area": "matterhorn-ski-paradise",
   "status": "open",
-  "fetched_at": "2026-12-17T09:40:51.387909+01:00",
+  "fetched_at": "2026-12-17T13:41:43.426671+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 56,
@@ -46,18 +46,18 @@
     ]
   },
   "lifts": {
-    "open": 23,
+    "open": 22,
     "total": 36
   },
   "slopes": {
-    "open": 34,
+    "open": 26,
     "total": 88,
     "open_km": null,
     "total_km": 200
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 2,
+      "open": 3,
       "total": 6
     },
     "chairlift": {
@@ -73,7 +73,7 @@
       "total": 2
     },
     "gondola": {
-      "open": 8,
+      "open": 6,
       "total": 9
     },
     "other": {
@@ -89,7 +89,7 @@
       "total_km": null
     },
     "intermediate": {
-      "open": 28,
+      "open": 20,
       "total": 51,
       "open_km": null,
       "total_km": null
@@ -107,7 +107,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-17T09:40:00+01:00",
+  "lifts_updated_at": "2026-12-17T13:40:00+01:00",
   "details": "json/ch/zermatt.details.json",
   "lift_history": "history/ch/zermatt.lifts.json",
   "season": null,

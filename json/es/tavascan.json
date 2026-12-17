@@ -15,7 +15,7 @@
   },
   "website": "https://www.tavascan.net",
   "status": "no_report",
-  "fetched_at": "2026-12-17T09:40:51.403391+01:00",
+  "fetched_at": "2026-12-17T13:41:43.451021+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -40,10 +40,32 @@
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "ES-CT-PA",
+    "region": "Pallaresa",
+    "danger_level": null,
+    "danger": null,
+    "ratings": [
+      {
+        "level": "no_snow",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [],
+    "published_at": "2026-12-16T00:00:00+01:00",
+    "valid_from": "2026-12-17T00:00:00+01:00",
+    "valid_until": "2026-12-17T23:59:59.999999+01:00"
+  },
   "sources": [],
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.icgc.cat/",
+        "attribution_required": null
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.spain.info/",

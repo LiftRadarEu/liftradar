@@ -14,7 +14,7 @@
   },
   "website": "https://www.hall-wattens.at",
   "status": "open",
-  "fetched_at": "2026-12-17T08:23:34.128729+01:00",
+  "fetched_at": "2026-12-17T13:43:17.653389+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -107,6 +107,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.snowcard.tirol.at/",
+        "attribution_required": null
+      },
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true

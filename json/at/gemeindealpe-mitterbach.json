@@ -14,7 +14,7 @@
   },
   "website": "https://www.gemeindealpe.at",
   "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.170386+01:00",
+  "fetched_at": "2026-12-17T13:41:43.423395+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,8 +30,8 @@
     "total": 4
   },
   "slopes": {
-    "open": 8,
-    "total": 11,
+    "open": 7,
+    "total": 10,
     "open_km": null,
     "total_km": 16
   },
@@ -47,8 +47,8 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
-      "total": 5,
+      "open": 3,
+      "total": 4,
       "open_km": null,
       "total_km": null
     },
@@ -65,7 +65,7 @@
       "total_km": null
     }
   },
-  "lifts_updated_at": "2026-12-16T09:24:03+01:00",
+  "lifts_updated_at": "2026-12-17T10:17:40+01:00",
   "details": "json/at/gemeindealpe-mitterbach.details.json",
   "lift_history": "history/at/gemeindealpe-mitterbach.lifts.json",
   "season": null,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gemeindealpe-mitterbach",
   "country": "at",
-  "fetched_at": "2026-12-17T08:21:24.170386+01:00",
-  "updated_at": "2026-12-16T09:24:03+01:00",
+  "fetched_at": "2026-12-17T13:41:43.423395+01:00",
+  "updated_at": "2026-12-17T10:17:40+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -182,7 +182,7 @@
       "name": "8.2 Birkiweg_Birkischlepper",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "unknown",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

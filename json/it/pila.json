@@ -15,7 +15,7 @@
   "website": "https://pila.it",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-17T09:40:51.388442+01:00",
+  "fetched_at": "2026-12-17T13:41:43.427410+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -55,9 +55,21 @@
     }
   },
   "slopes_by_difficulty": {
-    "other": {
-      "open": 21,
-      "total": 38,
+    "easy": {
+      "open": 5,
+      "total": 8,
+      "open_km": null,
+      "total_km": null
+    },
+    "intermediate": {
+      "open": 14,
+      "total": 24,
+      "open_km": null,
+      "total_km": null
+    },
+    "difficult": {
+      "open": 2,
+      "total": 6,
       "open_km": null,
       "total_km": null
     }
@@ -96,10 +108,6 @@
     "conditions": [
       {
         "url": "https://www.lovevda.it/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://pila.it/",
         "attribution_required": null
       },
       {

@@ -15,28 +15,28 @@
     "lon": 13.4
   },
   "website": "https://postalm.ski",
-  "status": "closed",
-  "fetched_at": "2026-12-17T09:40:54.025121+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-17T13:41:46.696358+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 60,
+    "valley_cm": 60,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-14",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": null,
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 8,
     "open_km": null,
     "total_km": null
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-15T17:00:00+01:00",
+  "lifts_updated_at": "2026-12-17T12:41:00+01:00",
   "season": {
     "opens": {
       "date": "2026-12-01",

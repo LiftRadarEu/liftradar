@@ -14,7 +14,7 @@
   "website": "https://arosalenzerheide.swiss",
   "linked_area": "arosa-lenzerheide",
   "status": "open",
-  "fetched_at": "2026-12-17T09:40:51.387294+01:00",
+  "fetched_at": "2026-12-17T13:41:43.425755+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -54,11 +54,11 @@
     ]
   },
   "lifts": {
-    "open": 16,
+    "open": 15,
     "total": 29
   },
   "slopes": {
-    "open": 33,
+    "open": 34,
     "total": 90,
     "open_km": null,
     "total_km": 163
@@ -77,13 +77,13 @@
       "total": 13
     },
     "gondola": {
-      "open": 2,
+      "open": 1,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 22,
+      "open": 23,
       "total": 48,
       "open_km": null,
       "total_km": null
@@ -113,7 +113,7 @@
       "total_km": 1
     }
   },
-  "lifts_updated_at": "2026-12-17T09:30:00+01:00",
+  "lifts_updated_at": "2026-12-17T13:35:00+01:00",
   "details": "json/ch/lenzerheide.details.json",
   "lift_history": "history/ch/lenzerheide.lifts.json",
   "season": null,
