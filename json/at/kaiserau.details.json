@@ -1,0 +1,20 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "kaiserau",
+  "country": "at",
+  "fetched_at": "2026-12-18T09:41:07.693947+01:00",
+  "updated_at": null,
+  "source": null,
+  "lifts": null,
+  "slopes": null,
+  "bottom": {
+    "lat": 47.52915,
+    "lon": 14.48531,
+    "elevation_m": 1133
+  },
+  "top": {
+    "lat": 47.52503,
+    "lon": 14.49604,
+    "elevation_m": 1378
+  }
+}

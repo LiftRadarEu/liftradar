@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obergurgl-hochgurgl",
   "country": "at",
-  "fetched_at": "2026-12-18T08:53:14.907709+01:00",
-  "updated_at": "2026-12-18T08:49:13+01:00",
+  "fetched_at": "2026-12-18T09:42:49.241306+01:00",
+  "updated_at": "2026-12-18T09:31:23+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -341,7 +341,7 @@
       "ref": null,
       "name": "8EUB Hochgurgl I",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 910,
       "map_length_m": 950,
       "capacity_per_hour": 2015,

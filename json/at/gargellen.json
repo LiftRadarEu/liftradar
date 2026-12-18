@@ -15,7 +15,7 @@
   },
   "website": "https://www.montafon.at/gargellen/de",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.671625+01:00",
+  "fetched_at": "2026-12-18T09:41:07.693030+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 3,
     "total": 8
   },
   "slopes": {
@@ -39,7 +39,7 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 2,
+      "open": 1,
       "total": 3
     },
     "drag_lift": {
@@ -81,7 +81,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T08:39:33+01:00",
+  "lifts_updated_at": "2026-12-18T08:51:01+01:00",
   "details": "json/at/gargellen.details.json",
   "lift_history": "history/at/gargellen.lifts.json",
   "season": null,

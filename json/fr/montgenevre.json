@@ -14,7 +14,7 @@
   "website": "https://montgenevre.com",
   "linked_area": "via-lattea",
   "status": "open",
-  "fetched_at": "2026-12-17T09:40:51.394187+01:00",
+  "fetched_at": "2026-12-18T09:41:07.708186+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,15 +26,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 11,
+    "open": 10,
     "total": 22
   },
   "slopes": {
-    "open": 17,
+    "open": 16,
     "total": 49,
-    "open_km": null,
+    "open_km": 34.8,
     "total_km": 95,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -46,7 +46,7 @@
       "total": 11
     },
     "drag_lift": {
-      "open": 4,
+      "open": 3,
       "total": 7
     },
     "gondola": {
@@ -56,21 +56,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 10,
+      "open": 12,
       "total": 23,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 3,
       "total": 17,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 1,
       "total": 9,
       "open_km": null,
       "total_km": null,
@@ -88,22 +88,16 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": 2400,
-        "period": "all_day"
-      },
-      {
         "level": "moderate",
-        "lower_bound": 2400,
+        "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-17T16:00:00+01:00",
+    "valid_from": "2026-12-17T16:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -117,7 +111,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

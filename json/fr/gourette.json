@@ -14,35 +14,16 @@
   },
   "website": "https://www.gourette.com",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677759+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-18T09:41:07.707550+01:00",
+  "status_from": "2026-12-18T08:51:37.677759+01:00",
   "snow": {
-    "mountain_cm": 40,
-    "valley_cm": 0,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Fraîche",
-    "condition_type": "fresh",
-    "stations": [
-      {
-        "name": "Pied de piste",
-        "elevation_m": 1350,
-        "depth_cm": 0,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Absence de neige",
-        "condition_type": "no_snow"
-      },
-      {
-        "name": "Sommet",
-        "elevation_m": 2450,
-        "depth_cm": 40,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      }
-    ]
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 4,
@@ -113,10 +94,6 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
-      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
@@ -124,10 +101,6 @@
     "resort_info": [
       {
         "url": "https://www.n-py.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

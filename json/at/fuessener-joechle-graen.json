@@ -15,7 +15,7 @@
   },
   "website": "https://www.bergbahnen-tannheimertal.at",
   "status": "no_report",
-  "fetched_at": "2026-12-17T09:40:51.386500+01:00",
+  "fetched_at": "2026-12-18T09:41:07.694922+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -44,18 +44,12 @@
   "avalanche": {
     "region_id": "AT-07-01",
     "region": "Allgäu Alps East",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -64,9 +58,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

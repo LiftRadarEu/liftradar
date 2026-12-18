@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "andermatt-sedrun-disentis",
   "country": "ch",
-  "fetched_at": "2026-12-18T08:51:37.673512+01:00",
-  "updated_at": "2026-12-18T07:09:46+01:00",
+  "fetched_at": "2026-12-18T09:41:07.697407+01:00",
+  "updated_at": "2026-12-18T09:36:33+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -296,7 +296,7 @@
       "ref": null,
       "name": "Gütsch-Flyer",
       "type": "chairlift",
-      "status": "preparation",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 630,
       "capacity_per_hour": null,
@@ -446,7 +446,7 @@
       "ref": null,
       "name": "Gütsch-Express 2. Sek",
       "type": "gondola",
-      "status": "preparation",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1940,
       "capacity_per_hour": null,

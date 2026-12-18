@@ -17,7 +17,7 @@
   "website": "https://www.soelden.com",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.669266+01:00",
+  "fetched_at": "2026-12-18T09:41:07.688443+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 118,
@@ -32,25 +32,25 @@
         "elevation_m": 3000,
         "depth_cm": 118,
         "fresh_cm": 0,
-        "temperature_c": -7.2,
+        "temperature_c": -7.1,
         "condition": "Powder - grippy",
         "condition_type": "powder"
       },
       {
         "name": "Giggijoch",
         "elevation_m": 2525,
-        "depth_cm": 59,
+        "depth_cm": 60,
         "fresh_cm": 0,
-        "temperature_c": -4.2,
+        "temperature_c": -4.8,
         "condition": "Powder - grippy",
         "condition_type": "powder"
       },
       {
         "name": "Gaislachkogl",
         "elevation_m": 2110,
-        "depth_cm": 49,
+        "depth_cm": 48,
         "fresh_cm": 0,
-        "temperature_c": -0.7,
+        "temperature_c": -1.8,
         "condition": "Powder - grippy",
         "condition_type": "powder"
       },
@@ -59,7 +59,7 @@
         "elevation_m": 1363,
         "depth_cm": 20,
         "fresh_cm": 0,
-        "temperature_c": 5.8,
+        "temperature_c": 5.1,
         "condition": "Powder - grippy",
         "condition_type": "powder"
       }
@@ -128,7 +128,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:32:04+01:00",
+  "lifts_updated_at": "2026-12-18T09:31:17+01:00",
   "details": "json/at/soelden.details.json",
   "lift_history": "history/at/soelden.lifts.json",
   "season": null,

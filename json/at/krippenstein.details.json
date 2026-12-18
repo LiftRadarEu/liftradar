@@ -1,0 +1,20 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "krippenstein",
+  "country": "at",
+  "fetched_at": "2026-12-18T09:41:07.694176+01:00",
+  "updated_at": null,
+  "source": null,
+  "lifts": null,
+  "slopes": null,
+  "bottom": {
+    "lat": 47.54799,
+    "lon": 13.70536,
+    "elevation_m": 599
+  },
+  "top": {
+    "lat": 47.52316,
+    "lon": 13.69311,
+    "elevation_m": 2067
+  }
+}

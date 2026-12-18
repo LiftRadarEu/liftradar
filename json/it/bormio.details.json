@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bormio",
   "country": "it",
-  "fetched_at": "2026-12-18T08:51:37.674275+01:00",
-  "updated_at": "2026-12-18T08:46:00+01:00",
+  "fetched_at": "2026-12-18T09:41:07.698972+01:00",
+  "updated_at": "2026-12-18T09:41:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -704,7 +704,7 @@
       "name": "A1 Stelvio",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 800,
       "map_bottom_m": 1955,

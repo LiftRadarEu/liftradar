@@ -14,7 +14,7 @@
   },
   "website": "https://www.narvikfjellet.no/",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.400139+01:00",
+  "fetched_at": "2026-12-18T09:41:07.718963+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -37,13 +37,21 @@
     "open_km_estimated": false
   },
   "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 0,
+      "total": 1
+    },
     "gondola": {
       "open": 0,
       "total": 1
     },
     "other": {
       "open": 0,
-      "total": 5
+      "total": 3
     }
   },
   "slopes_by_difficulty": {
@@ -99,9 +107,9 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T15:33:21+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-17T23:59:59+01:00"
+    "published_at": "2026-12-17T15:29:25+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-18T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

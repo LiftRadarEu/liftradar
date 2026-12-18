@@ -14,7 +14,7 @@
   },
   "website": "https://www.stubaier-gletscher.com",
   "status": "open",
-  "fetched_at": "2026-12-18T08:53:25.219885+01:00",
+  "fetched_at": "2026-12-18T09:42:59.400928+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 11,
+    "open": 9,
     "total": 25
   },
   "slopes": {
-    "open": 16,
+    "open": 14,
     "total": 36,
-    "open_km": 43.9,
+    "open_km": 39.1,
     "total_km": 108,
     "open_km_estimated": false
   },
@@ -46,7 +46,7 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 4,
+      "open": 2,
       "total": 10
     },
     "gondola": {
@@ -70,9 +70,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 3,
       "total": 11,
-      "open_km": 10.9,
+      "open_km": 6.2,
       "total_km": 24,
       "open_km_estimated": false
     },
@@ -84,7 +84,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:47:25+01:00",
+  "lifts_updated_at": "2026-12-18T09:24:53+01:00",
   "details": "json/at/stubaier-gletscher.details.json",
   "lift_history": "history/at/stubaier-gletscher.lifts.json",
   "season": null,

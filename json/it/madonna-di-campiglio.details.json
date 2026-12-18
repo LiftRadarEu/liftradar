@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "madonna-di-campiglio",
   "country": "it",
-  "fetched_at": "2026-12-18T08:51:37.673998+01:00",
+  "fetched_at": "2026-12-18T09:41:07.698373+01:00",
   "updated_at": null,
   "source": "https://www.ski.it/",
   "lifts": [
@@ -79,6 +79,21 @@
       "top_m": null,
       "map_bottom_m": 1513,
       "map_top_m": 2098,
+      "stations": null
+    },
+    {
+      "id": "lift-nube-d-argento",
+      "ref": null,
+      "name": "Nube d'Argento",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 880,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1651,
+      "map_top_m": 1799,
       "stations": null
     },
     {
@@ -274,21 +289,6 @@
       "top_m": null,
       "map_bottom_m": 1875,
       "map_top_m": 2087,
-      "stations": null
-    },
-    {
-      "id": "lift-nube-d-argento",
-      "ref": null,
-      "name": "Nube d'Argento",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 880,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1651,
-      "map_top_m": 1799,
       "stations": null
     },
     {

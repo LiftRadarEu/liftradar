@@ -17,15 +17,15 @@
   "website": "https://www.thyon.ch",
   "linked_area": "4-vallees",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.673329+01:00",
+  "fetched_at": "2026-12-18T09:41:07.696950+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
     "valley_cm": 100,
     "fresh_cm": null,
     "last_snowfall": "2026-12-13",
-    "condition": "powder",
-    "condition_type": "powder",
+    "condition": "hard",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "in place",
@@ -57,7 +57,7 @@
     ]
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 10
   },
   "slopes": {
@@ -77,7 +77,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 5
     }
   },
@@ -104,7 +104,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:45:00+01:00",
+  "lifts_updated_at": "2026-12-18T09:30:00+01:00",
   "details": "json/ch/thyon.details.json",
   "lift_history": "history/ch/thyon.lifts.json",
   "season": null,

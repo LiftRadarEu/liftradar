@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "raggal",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.423991+01:00",
+  "fetched_at": "2026-12-18T09:41:07.694309+01:00",
   "updated_at": null,
   "source": "https://www.walsertal.at/",
   "lifts": [
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 150,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 965,
+      "map_top_m": 997,
       "stations": null
     },
     {
@@ -43,16 +43,24 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 750,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 962,
+      "map_top_m": 1206,
       "stations": null
     }
   ],
   "slopes": [],
-  "bottom": null,
-  "top": null
+  "bottom": {
+    "lat": 47.20922,
+    "lon": 9.84401,
+    "elevation_m": 962
+  },
+  "top": {
+    "lat": 47.20292,
+    "lon": 9.82626,
+    "elevation_m": 1254
+  }
 }

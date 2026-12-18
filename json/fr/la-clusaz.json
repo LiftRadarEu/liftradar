@@ -15,53 +15,25 @@
   "linked_area": "la-clusaz-manigod",
   "ski_region": "aravis",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677354+01:00",
+  "fetched_at": "2026-12-18T09:41:07.706656+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 180,
-    "valley_cm": 2,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-14",
-    "condition": "Dure",
-    "condition_type": "hard",
-    "stations": [
-      {
-        "name": "Col Balme",
-        "elevation_m": 2500,
-        "depth_cm": 180,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
-      },
-      {
-        "name": "Bergerie",
-        "elevation_m": 1800,
-        "depth_cm": 80,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      },
-      {
-        "name": "La Clusaz",
-        "elevation_m": 1040,
-        "depth_cm": 2,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 18,
     "total": 33
   },
   "slopes": {
-    "open": 26,
+    "open": 25,
     "total": 55,
-    "open_km": 47.6,
+    "open_km": 47.5,
     "total_km": 125,
     "open_km_estimated": true
   },
@@ -89,7 +61,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 14,
+      "open": 13,
       "total": 31,
       "open_km": null,
       "total_km": null,

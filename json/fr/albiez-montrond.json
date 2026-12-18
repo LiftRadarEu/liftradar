@@ -15,8 +15,8 @@
   },
   "website": "https://www.albiez-montrond.fr",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.393132+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-18T09:41:07.706605+01:00",
+  "status_from": "2026-12-17T09:40:51.393132+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -55,17 +55,13 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

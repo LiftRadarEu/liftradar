@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "melchsee-frutt",
   "country": "ch",
-  "fetched_at": "2026-12-18T08:51:37.673146+01:00",
-  "updated_at": "2026-12-18T08:49:00+01:00",
+  "fetched_at": "2026-12-18T09:41:07.696498+01:00",
+  "updated_at": "2026-12-18T09:33:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -275,7 +275,7 @@
       "name": "4 • Jäst",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "open",
+      "status": "closed",
       "length_m": 1100,
       "map_length_m": 1070,
       "map_bottom_m": 1419,
@@ -431,7 +431,7 @@
       "name": "17 • Vogelbüel",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": 3000,
       "map_length_m": 910,
       "map_bottom_m": 1893,

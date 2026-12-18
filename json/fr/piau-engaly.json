@@ -14,16 +14,35 @@
   },
   "website": "https://www.piau-engaly.com",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.393739+01:00",
+  "fetched_at": "2026-12-18T09:41:07.708335+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-11-27",
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Pied de Pistes",
+        "elevation_m": 1860,
+        "depth_cm": 5,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "hard",
+        "condition_type": "hard"
+      },
+      {
+        "name": "Haut station",
+        "elevation_m": 2600,
+        "depth_cm": 15,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "hard",
+        "condition_type": "hard"
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -32,13 +51,50 @@
   "slopes": {
     "open": 0,
     "total": 41,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 33,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 0,
+      "total": 4
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 4
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 0,
+      "total": 25,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 9,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 7,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-18T09:00:01.514000+01:00",
+  "details": "json/fr/piau-engaly.details.json",
+  "lift_history": "history/fr/piau-engaly.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-66",
@@ -60,16 +116,16 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-17T16:00:00+01:00",
+    "valid_from": "2026-12-17T16:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
+        "url": "https://www.piau-engaly.com/",
+        "attribution_required": null
       },
       {
         "url": "https://meteofrance.com/",
@@ -77,10 +133,6 @@
       }
     ],
     "resort_info": [
-      {
-        "url": "https://piau-engaly.com/",
-        "attribution_required": null
-      },
       {
         "url": "https://openskimap.org/",
         "attribution_required": null

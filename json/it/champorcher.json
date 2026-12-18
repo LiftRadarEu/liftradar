@@ -15,7 +15,7 @@
   "website": "https://monterosaski.eu",
   "ski_region": "valle-d-aosta",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.388479+01:00",
+  "fetched_at": "2026-12-18T09:41:07.698237+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -85,20 +85,28 @@
   "avalanche": {
     "region_id": "IT-23-AO-11",
     "region": "B - VALLE DI CHAMPORCHER",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
-    "problems": [],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-18T08:56:38+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

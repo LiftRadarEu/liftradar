@@ -15,7 +15,7 @@
   },
   "website": "https://www.evolene-region.ch",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.386995+01:00",
+  "fetched_at": "2026-12-18T09:41:07.695775+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -91,7 +91,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-10T14:46:00+01:00",
+  "lifts_updated_at": "2026-12-18T09:16:00+01:00",
   "details": "json/ch/evolene.details.json",
   "lift_history": "history/ch/evolene.lifts.json",
   "season": null,
@@ -109,11 +109,11 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "wind_slab"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

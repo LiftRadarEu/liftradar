@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "chaeserrugg",
   "country": "ch",
-  "fetched_at": "2026-12-18T08:51:37.672677+01:00",
-  "updated_at": "2026-12-18T07:45:00+01:00",
+  "fetched_at": "2026-12-18T09:41:07.695412+01:00",
+  "updated_at": "2026-12-18T09:26:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "M • Chäserrugg",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1850,
       "capacity_per_hour": null,
@@ -161,7 +161,7 @@
       "ref": null,
       "name": "N • Stöfeli - Chäserrugg (2. Sektion)",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1070,
       "capacity_per_hour": null,

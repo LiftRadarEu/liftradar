@@ -1,0 +1,20 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "niederalpl",
+  "country": "at",
+  "fetched_at": "2026-12-18T09:41:07.694589+01:00",
+  "updated_at": null,
+  "source": null,
+  "lifts": null,
+  "slopes": null,
+  "bottom": {
+    "lat": 47.68052,
+    "lon": 15.39597,
+    "elevation_m": 1054
+  },
+  "top": {
+    "lat": 47.684,
+    "lon": 15.37037,
+    "elevation_m": 1418
+  }
+}

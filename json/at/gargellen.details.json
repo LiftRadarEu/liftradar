@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gargellen",
   "country": "at",
-  "fetched_at": "2026-12-18T08:51:37.671625+01:00",
-  "updated_at": "2026-12-16T08:39:33+01:00",
+  "fetched_at": "2026-12-18T09:41:07.693030+01:00",
+  "updated_at": "2026-12-18T08:51:01+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "C Gargellner Köpfe",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 877,
       "map_length_m": 880,
       "capacity_per_hour": 1800,

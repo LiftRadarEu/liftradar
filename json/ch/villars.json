@@ -15,7 +15,7 @@
   "website": "https://www.villars-diablerets.ch",
   "linked_area": "villars-gryon-les-diablerets",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.673439+01:00",
+  "fetched_at": "2026-12-18T09:41:07.697238+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 3,
@@ -46,7 +46,7 @@
     ]
   },
   "lifts": {
-    "open": 14,
+    "open": 13,
     "total": 15
   },
   "slopes": {
@@ -66,7 +66,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 5,
+      "open": 4,
       "total": 6
     },
     "gondola": {
@@ -108,7 +108,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:51:00+01:00",
+  "lifts_updated_at": "2026-12-18T09:30:00+01:00",
   "details": "json/ch/villars.details.json",
   "lift_history": "history/ch/villars.lifts.json",
   "season": null,

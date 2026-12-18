@@ -14,7 +14,7 @@
   },
   "website": "https://www.skilifte-tschappina.ch",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.387716+01:00",
+  "fetched_at": "2026-12-18T09:41:07.697011+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
       {
         "name": "Innerglas (SLF)",
         "elevation_m": 1820,
-        "depth_cm": 24,
+        "depth_cm": 23,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -73,11 +73,11 @@
   "avalanche": {
     "region_id": "CH-5222",
     "region": "Schams",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -87,9 +87,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

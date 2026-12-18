@@ -13,15 +13,15 @@
   },
   "website": "https://www.cauterets.com",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.436244+01:00",
+  "fetched_at": "2026-12-18T09:41:07.708235+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 2,
+    "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-11",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Pont d'Espagne",
@@ -75,7 +75,9 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T12:00:01.302000+01:00",
+  "lifts_updated_at": "2026-12-18T09:15:01.528000+01:00",
+  "details": "json/fr/pont-d-espagne.details.json",
+  "lift_history": "history/fr/pont-d-espagne.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-66",
@@ -97,9 +99,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-17T16:00:00+01:00",
+    "valid_from": "2026-12-17T16:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

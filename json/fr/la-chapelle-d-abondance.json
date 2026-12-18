@@ -15,8 +15,8 @@
   },
   "website": "https://www.haute-savoie-tourisme.org/loisirs/lieux-sportifs/stations-ski/4826027-domaine-skiable-la-chapelle-liberte-espace-liberte",
   "linked_area": "portes-du-soleil",
-  "status": "no_report",
-  "fetched_at": "2026-12-17T09:40:51.396932+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-18T09:41:07.713265+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,18 +29,48 @@
   },
   "lifts": {
     "open": 0,
-    "total": 11
+    "total": 9
   },
   "slopes": {
-    "open": null,
-    "total": null,
-    "open_km": null,
+    "open": 0,
+    "total": 25,
+    "open_km": 0.0,
     "total_km": 27,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_by_type": {
+    "chairlift": {
+      "open": 0,
+      "total": 3
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 5
+    },
+    "gondola": {
+      "open": 0,
+      "total": 1
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 0,
+      "total": 19,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 6,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-18T07:00:17.453000+01:00",
+  "details": "json/fr/la-chapelle-d-abondance.details.json",
+  "lift_history": "history/fr/la-chapelle-d-abondance.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-01",
@@ -56,13 +86,17 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-17T16:00:00+01:00",
+    "valid_from": "2026-12-17T16:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.haute-savoie-tourisme.org/",
+        "attribution_required": null
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

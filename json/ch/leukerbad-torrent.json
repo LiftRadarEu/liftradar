@@ -14,16 +14,16 @@
     "lon": 7.629
   },
   "website": "https://www.leukerbad.ch",
-  "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.425879+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-18T09:41:07.696415+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
-    "valley_cm": 125,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-11",
-    "condition": "mainly: powder / partially: hard",
-    "condition_type": "powder",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "in place",
@@ -55,27 +55,27 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 0,
     "total": 7
   },
   "slopes": {
-    "open": 8,
+    "open": 0,
     "total": 19,
-    "open_km": 16.5,
+    "open_km": 0.0,
     "total_km": 50,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
-      "open": 3,
+      "open": 0,
       "total": 3
     },
     "gondola": {
@@ -85,23 +85,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 0,
       "total": 2,
-      "open_km": 4.3,
+      "open_km": 0.0,
       "total_km": 5,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 0,
       "total": 9,
-      "open_km": 11.8,
+      "open_km": 0.0,
       "total_km": 25,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 5,
-      "open_km": 0.4,
+      "open_km": 0.0,
       "total_km": 13,
       "open_km_estimated": false
     },
@@ -113,7 +113,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-18T09:30:00+01:00",
   "details": "json/ch/leukerbad-torrent.details.json",
   "lift_history": "history/ch/leukerbad-torrent.lifts.json",
   "season": {
@@ -145,9 +145,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

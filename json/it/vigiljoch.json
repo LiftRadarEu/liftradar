@@ -16,7 +16,7 @@
   "website": "https://www.vigiljoch.com/",
   "ski_region": "suedtirol-skiarena",
   "status": "no_report",
-  "fetched_at": "2026-12-17T09:40:51.388918+01:00",
+  "fetched_at": "2026-12-18T09:41:07.698871+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -45,29 +45,41 @@
   "avalanche": {
     "region_id": "IT-32-BZ-15",
     "region": "Ulten Valley",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
+        "upper_bound": "treeline",
+        "period": "earlier"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": "treeline",
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

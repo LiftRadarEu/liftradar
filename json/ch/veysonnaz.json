@@ -15,7 +15,7 @@
   "website": "https://www.veysonnaz.ch",
   "linked_area": "4-vallees",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.673344+01:00",
+  "fetched_at": "2026-12-18T09:41:07.696978+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 15,
@@ -59,9 +59,9 @@
     "total": 10
   },
   "slopes": {
-    "open": 3,
+    "open": 4,
     "total": 9,
-    "open_km": 3.7,
+    "open_km": 6.4,
     "total_km": 10,
     "open_km_estimated": true
   },
@@ -71,7 +71,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
@@ -79,7 +79,7 @@
       "total": 6
     },
     "gondola": {
-      "open": 1,
+      "open": 2,
       "total": 2
     }
   },
@@ -92,14 +92,14 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 3,
       "total": 7,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:52:00+01:00",
+  "lifts_updated_at": "2026-12-18T09:30:00+01:00",
   "details": "json/ch/veysonnaz.details.json",
   "lift_history": "history/ch/veysonnaz.lifts.json",
   "season": {

@@ -16,7 +16,7 @@
   },
   "website": "https://www.brentonicoski.com",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.388702+01:00",
+  "fetched_at": "2026-12-18T09:41:07.698540+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -76,20 +76,29 @@
   "avalanche": {
     "region_id": "IT-32-TN-12",
     "region": "Prealps",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
-    "problems": [],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "problems": [
+      "wind_slab",
+      "new_snow"
+    ],
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

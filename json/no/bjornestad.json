@@ -14,7 +14,7 @@
   },
   "website": "https://www.bski.no",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.401124+01:00",
+  "fetched_at": "2026-12-18T09:41:07.720388+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -37,11 +37,11 @@
     "open_km_estimated": false
   },
   "lifts_by_type": {
-    "drag_lift": {
+    "carpet": {
       "open": 0,
       "total": 1
     },
-    "other": {
+    "drag_lift": {
       "open": 0,
       "total": 1
     }
@@ -96,11 +96,11 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "new_snow"
     ],
-    "published_at": "2026-12-16T15:33:22+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-17T23:59:59+01:00"
+    "published_at": "2026-12-17T15:29:27+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-18T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

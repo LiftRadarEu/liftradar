@@ -14,44 +14,16 @@
   },
   "website": "https://www.lesangles.com",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677822+01:00",
+  "fetched_at": "2026-12-18T09:41:07.707694+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
-    "valley_cm": 15,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-14",
-    "condition": "De culture",
-    "condition_type": "artificial",
-    "stations": [
-      {
-        "name": "Plateau",
-        "elevation_m": 2100,
-        "depth_cm": 20,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      },
-      {
-        "name": "Les Angles",
-        "elevation_m": 1600,
-        "depth_cm": 15,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      },
-      {
-        "name": "Roc d Aude",
-        "elevation_m": 2325,
-        "depth_cm": 20,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 6,

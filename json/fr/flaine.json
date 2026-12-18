@@ -14,35 +14,16 @@
   "website": "https://www.flaine.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677447+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-18T09:41:07.706858+01:00",
+  "status_from": "2026-12-18T08:51:37.677447+01:00",
   "snow": {
-    "mountain_cm": 195,
-    "valley_cm": 45,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Douce",
-    "condition_type": "packed",
-    "stations": [
-      {
-        "name": "FORUM",
-        "elevation_m": 1600,
-        "depth_cm": 45,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
-      },
-      {
-        "name": "GRANDES PLATIERES",
-        "elevation_m": 2500,
-        "depth_cm": 195,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      }
-    ]
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 13,
@@ -129,10 +110,6 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
-      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
@@ -144,10 +121,6 @@
       },
       {
         "url": "https://openskimap.org/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

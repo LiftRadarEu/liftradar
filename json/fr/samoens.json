@@ -15,35 +15,16 @@
   "website": "https://www.grand-massif.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677456+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-18T09:41:07.706884+01:00",
+  "status_from": "2026-12-18T08:51:37.677456+01:00",
   "snow": {
-    "mountain_cm": 110,
-    "valley_cm": 40,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-14",
-    "condition": "Dure",
-    "condition_type": "hard",
-    "stations": [
-      {
-        "name": "TETE DES SAIX",
-        "elevation_m": 2120,
-        "depth_cm": 110,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
-      },
-      {
-        "name": "PLATEAU DES SAIX",
-        "elevation_m": 1600,
-        "depth_cm": 40,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 5,
@@ -130,15 +111,16 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
-      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://openskimap.org/",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "spitzingsee",
   "country": "de",
-  "fetched_at": "2026-12-18T08:51:37.681187+01:00",
-  "updated_at": "2026-12-18T08:13:09+01:00",
+  "fetched_at": "2026-12-18T09:41:07.716111+01:00",
+  "updated_at": "2026-12-18T09:06:52+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -203,7 +203,7 @@
       "name": "3 Roßkopfabfahrt",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "preparation",
       "length_m": 800,
       "map_length_m": 600,
       "map_bottom_m": 1423,
@@ -215,7 +215,7 @@
       "name": "4 Kurvenlift-Talabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "preparation",
       "length_m": 1100,
       "map_length_m": 860,
       "map_bottom_m": 1117,

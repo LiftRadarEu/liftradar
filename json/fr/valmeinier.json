@@ -15,35 +15,16 @@
   "website": "https://www.valmeinier.com",
   "linked_area": "galibier-thabor",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.434656+01:00",
+  "fetched_at": "2026-12-18T09:41:07.706486+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 90,
-    "valley_cm": 34,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Fraîche",
-    "condition_type": "fresh",
-    "stations": [
-      {
-        "name": "VALMEINIER",
-        "elevation_m": 1800,
-        "depth_cm": 34,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "SANDONIERE",
-        "elevation_m": 2750,
-        "depth_cm": 90,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      }
-    ]
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 7,
@@ -68,7 +49,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 13,
+      "open": 14,
       "total": 28,
       "open_km": null,
       "total_km": null,
@@ -82,7 +63,7 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 3,
       "open_km": null,
       "total_km": null,
@@ -114,9 +95,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

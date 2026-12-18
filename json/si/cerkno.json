@@ -14,7 +14,7 @@
   },
   "website": "https://www.hotel-cerkno.com",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.451218+01:00",
+  "fetched_at": "2026-12-18T09:41:07.724361+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
       {
         "name": "Cerkno",
         "elevation_m": null,
-        "depth_cm": 50,
+        "depth_cm": 30,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -79,7 +79,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T12:46:00+01:00",
+  "lifts_updated_at": "2026-12-18T08:16:00+01:00",
   "details": "json/si/cerkno.details.json",
   "lift_history": "history/si/cerkno.lifts.json",
   "season": null,

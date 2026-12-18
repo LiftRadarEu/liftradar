@@ -18,7 +18,7 @@
   "linked_area": "matterhorn-ski-paradise",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.673870+01:00",
+  "fetched_at": "2026-12-18T09:41:07.698109+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -34,9 +34,9 @@
     "total": 23
   },
   "slopes": {
-    "open": 52,
+    "open": 51,
     "total": 52,
-    "open_km": 157.0,
+    "open_km": 150.2,
     "total_km": 157,
     "open_km_estimated": true
   },
@@ -71,7 +71,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 31,
+      "open": 30,
       "total": 31,
       "open_km": null,
       "total_km": null,
@@ -85,7 +85,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:50:00+01:00",
+  "lifts_updated_at": "2026-12-18T09:35:00+01:00",
   "details": "json/it/breuil-cervinia.details.json",
   "lift_history": "history/it/breuil-cervinia.lifts.json",
   "season": null,
@@ -111,7 +111,7 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-17T17:00:00+01:00",
+    "published_at": "2026-12-18T08:56:38+01:00",
     "valid_from": "2026-12-18T00:00:00+01:00",
     "valid_until": "2026-12-19T00:00:00+01:00"
   },

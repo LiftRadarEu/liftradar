@@ -18,89 +18,16 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677437+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-18T09:41:07.706837+01:00",
+  "status_from": "2026-12-18T08:51:37.677437+01:00",
   "snow": {
-    "mountain_cm": 300,
-    "valley_cm": 5,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-13",
-    "condition": "Douce",
-    "condition_type": "packed",
-    "stations": [
-      {
-        "name": "Chamonix",
-        "elevation_m": 1035,
-        "depth_cm": 5,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Aiguille du Midi",
-        "elevation_m": 3842,
-        "depth_cm": 300,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Montenvers",
-        "elevation_m": 1913,
-        "depth_cm": 80,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Brévent",
-        "elevation_m": 2525,
-        "depth_cm": 155,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Flégère",
-        "elevation_m": 2385,
-        "depth_cm": 182,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Balme Tour-Vallorcine",
-        "elevation_m": 2270,
-        "depth_cm": 125,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Les Houches",
-        "elevation_m": 1900,
-        "depth_cm": 32,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Grands Montets",
-        "elevation_m": 2765,
-        "depth_cm": 260,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 39,
@@ -198,10 +125,6 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
-      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
@@ -209,10 +132,6 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

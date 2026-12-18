@@ -15,44 +15,16 @@
   },
   "website": "https://www.puysaintvincent.com",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677645+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-18T09:41:07.707296+01:00",
+  "status_from": "2026-12-18T08:51:37.677645+01:00",
   "snow": {
-    "mountain_cm": 150,
-    "valley_cm": 20,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-25",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
-    "stations": [
-      {
-        "name": "Station 1400",
-        "elevation_m": 1400,
-        "depth_cm": 20,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "Sommet",
-        "elevation_m": 2700,
-        "depth_cm": 150,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "Station 1600",
-        "elevation_m": 1600,
-        "depth_cm": 40,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 8,
@@ -130,10 +102,6 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
-      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
@@ -145,10 +113,6 @@
       },
       {
         "url": "https://www.puysaintvincent.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

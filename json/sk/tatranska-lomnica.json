@@ -15,12 +15,12 @@
   },
   "website": "https://www.vt.sk",
   "ski_region": "tatry-mountain-resorts",
-  "status": "open",
-  "fetched_at": "2026-12-17T08:21:24.178730+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-18T09:41:07.713349+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 70,
-    "valley_cm": 60,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -28,50 +28,29 @@
     "stations": []
   },
   "lifts": {
-    "open": 9,
+    "open": 0,
     "total": 11
   },
   "slopes": {
-    "open": 9,
+    "open": 0,
     "total": 15,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 15,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "cable_car": {
-      "open": 1,
-      "total": 1
-    },
-    "carpet": {
-      "open": 0,
-      "total": 1
-    },
-    "chairlift": {
-      "open": 3,
-      "total": 4
-    },
-    "drag_lift": {
-      "open": 3,
-      "total": 3
-    },
-    "gondola": {
-      "open": 2,
-      "total": 2
-    }
-  },
+  "lifts_by_type": null,
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 0,
       "total": 8,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 0,
       "total": 5,
-      "open_km": 2.5,
+      "open_km": 0.0,
       "total_km": 6,
       "open_km_estimated": false
     },
@@ -104,9 +83,9 @@
       "wet_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

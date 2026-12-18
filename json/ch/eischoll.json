@@ -14,7 +14,7 @@
   },
   "website": "https://www.eischoll.ch",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.386930+01:00",
+  "fetched_at": "2026-12-18T09:41:07.695659+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,10 +25,19 @@
     "condition_type": null,
     "stations": [
       {
-        "name": "Chiematte (SLF)",
-        "elevation_m": 2205,
-        "depth_cm": 103,
-        "fresh_cm": 0,
+        "name": "Eischoll",
+        "elevation_m": 1219,
+        "depth_cm": 30,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Erez",
+        "elevation_m": 2135,
+        "depth_cm": 50,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -83,7 +92,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-10T08:59:00+01:00",
+  "lifts_updated_at": "2026-12-18T06:27:00+01:00",
   "details": "json/ch/eischoll.details.json",
   "lift_history": "history/ch/eischoll.lifts.json",
   "season": {
@@ -101,22 +110,23 @@
   "avalanche": {
     "region_id": "CH-4221",
     "region": "Lower Visp valleys",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -126,7 +136,7 @@
         "attribution_required": true
       },
       {
-        "url": "https://www.slf.ch/en/services-and-products/slf-data-service",
+        "url": "https://www.slf.ch/",
         "attribution_required": null
       }
     ],

@@ -14,7 +14,7 @@
   },
   "website": "https://www.cari.swiss",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.386781+01:00",
+  "fetched_at": "2026-12-18T09:41:07.695385+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,8 +27,8 @@
       {
         "name": "Bassa di Nara (SLF)",
         "elevation_m": 2077,
-        "depth_cm": 14,
-        "fresh_cm": 2,
+        "depth_cm": 16,
+        "fresh_cm": 13,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -72,23 +72,23 @@
   "avalanche": {
     "region_id": "CH-6115",
     "region": "Lower Valle Leventina",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "wind_slab"
+      "new_snow",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -14,21 +14,21 @@
   },
   "website": "https://www.schwarzsee.ch",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.426202+01:00",
+  "fetched_at": "2026-12-18T09:41:07.696790+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-04",
     "condition": null,
     "condition_type": null,
     "stations": [
       {
-        "name": "Fochsen (SLF)",
-        "elevation_m": 1707,
-        "depth_cm": 92,
-        "fresh_cm": 0,
+        "name": "Riggisalp",
+        "elevation_m": 1491,
+        "depth_cm": 30,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -83,7 +83,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-18T09:30:00+01:00",
   "details": "json/ch/schwarzsee.details.json",
   "lift_history": "history/ch/schwarzsee.lifts.json",
   "season": {
@@ -112,12 +112,12 @@
       }
     ],
     "problems": [
-      "no_distinct_avalanche_problem",
+      "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -127,7 +127,7 @@
         "attribution_required": true
       },
       {
-        "url": "https://www.slf.ch/en/services-and-products/slf-data-service",
+        "url": "https://www.slf.ch/",
         "attribution_required": null
       }
     ],

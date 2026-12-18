@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grossarltal-dorfgastein",
   "country": "at",
-  "fetched_at": "2026-12-18T08:51:40.491632+01:00",
+  "fetched_at": "2026-12-18T09:41:10.956109+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -19,21 +19,6 @@
       "top_m": null,
       "map_bottom_m": 868,
       "map_top_m": 1464,
-      "stations": null
-    },
-    {
-      "id": "lift-37-gipfelbahn-fulseck-ii",
-      "ref": null,
-      "name": "37 Gipfelbahn Fulseck II",
-      "type": "gondola",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1920,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1464,
-      "map_top_m": 2027,
       "stations": null
     },
     {
@@ -214,6 +199,21 @@
       "top_m": null,
       "map_bottom_m": 1845,
       "map_top_m": 1896,
+      "stations": null
+    },
+    {
+      "id": "lift-37-gipfelbahn-fulseck-ii",
+      "ref": null,
+      "name": "37 Gipfelbahn Fulseck II",
+      "type": "gondola",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1920,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1464,
+      "map_top_m": 2027,
       "stations": null
     },
     {

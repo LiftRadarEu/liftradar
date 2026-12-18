@@ -15,7 +15,7 @@
   },
   "website": "https://passostelvio.eu",
   "status": "no_report",
-  "fetched_at": "2026-12-17T09:40:51.389008+01:00",
+  "fetched_at": "2026-12-18T09:41:07.699018+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -44,29 +44,29 @@
   "avalanche": {
     "region_id": "IT-25-SO-03",
     "region": "RETICHE ORIENTALI",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
-        "level": "moderate",
-        "lower_bound": 1800,
+        "level": "considerable",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow",
-      "persistent_weak_layers"
+      "wind_slab",
+      "new_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "published_at": "2026-12-18T08:56:38+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -15,35 +15,16 @@
   },
   "website": "https://luz-ardiden.com",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677773+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-18T09:41:07.707588+01:00",
+  "status_from": "2026-12-18T08:51:37.677773+01:00",
   "snow": {
-    "mountain_cm": 18,
-    "valley_cm": 10,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-27",
-    "condition": "Dégradée",
-    "condition_type": "variable",
-    "stations": [
-      {
-        "name": "Pied de piste",
-        "elevation_m": 1730,
-        "depth_cm": 10,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      },
-      {
-        "name": "Sommet",
-        "elevation_m": 2500,
-        "depth_cm": 18,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Dégradée",
-        "condition_type": "variable"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 6,
@@ -124,10 +105,6 @@
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

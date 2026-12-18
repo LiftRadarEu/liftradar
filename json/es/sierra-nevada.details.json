@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "sierra-nevada",
   "country": "es",
-  "fetched_at": "2026-12-17T13:41:43.450552+01:00",
-  "updated_at": "2026-12-17T13:35:17+01:00",
+  "fetched_at": "2026-12-18T09:41:07.723644+01:00",
+  "updated_at": "2026-12-18T09:00:24+01:00",
   "source": "https://sierranevada.es/",
   "lifts": [
     {
@@ -361,7 +361,7 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 6370,
+      "map_length_m": 6210,
       "map_bottom_m": 2151,
       "map_top_m": 3300
     },
@@ -397,8 +397,8 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 460,
-      "map_bottom_m": 3018,
+      "map_length_m": 310,
+      "map_bottom_m": 3047,
       "map_top_m": 3145
     },
     {
@@ -733,8 +733,8 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 700,
-      "map_bottom_m": 2991,
+      "map_length_m": 780,
+      "map_bottom_m": 2984,
       "map_top_m": 3041
     },
     {
@@ -877,9 +877,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 370,
+      "map_length_m": 420,
       "map_bottom_m": 2935,
-      "map_top_m": 3044
+      "map_top_m": 3047
     },
     {
       "id": "slope-la-laja",
@@ -961,7 +961,7 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1150,
+      "map_length_m": 1130,
       "map_bottom_m": 2679,
       "map_top_m": 2875
     },
@@ -1033,7 +1033,7 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 420,
+      "map_length_m": 370,
       "map_bottom_m": 2700,
       "map_top_m": 2762
     },
@@ -1141,8 +1141,8 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 730,
-      "map_bottom_m": 2750,
+      "map_length_m": 680,
+      "map_bottom_m": 2761,
       "map_top_m": 2867
     },
     {
@@ -1153,8 +1153,8 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 460,
-      "map_bottom_m": 2782,
+      "map_length_m": 510,
+      "map_bottom_m": 2774,
       "map_top_m": 2860
     },
     {
@@ -1165,7 +1165,7 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 440,
+      "map_length_m": 430,
       "map_bottom_m": 2691,
       "map_top_m": 2770
     },
@@ -1501,7 +1501,7 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1790,
+      "map_length_m": 1770,
       "map_bottom_m": 2367,
       "map_top_m": 2690
     },
@@ -1561,9 +1561,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1870,
+      "map_length_m": 2040,
       "map_bottom_m": 2374,
-      "map_top_m": 2719
+      "map_top_m": 2743
     },
     {
       "id": "slope-villen",
@@ -1825,7 +1825,7 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 3870,
+      "map_length_m": 3690,
       "map_bottom_m": 2185,
       "map_top_m": 2854
     },
@@ -1849,8 +1849,8 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 520,
-      "map_bottom_m": 2443,
+      "map_length_m": 340,
+      "map_bottom_m": 2445,
       "map_top_m": 2484
     },
     {
@@ -1861,9 +1861,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 210,
+      "map_bottom_m": 2445,
+      "map_top_m": 2488
     },
     {
       "id": "slope-la-curva",

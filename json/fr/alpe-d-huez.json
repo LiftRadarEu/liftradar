@@ -16,7 +16,7 @@
   },
   "website": "https://www.alpedhuez.com",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.678049+01:00",
+  "fetched_at": "2026-12-18T09:41:07.708163+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 190,
@@ -29,11 +29,11 @@
       {
         "name": "Alpe d'Huez",
         "elevation_m": 1800,
-        "depth_cm": 68,
+        "depth_cm": 64,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "Pic Blanc",
@@ -86,37 +86,37 @@
         "depth_cm": 108,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
+        "condition": "Douce",
+        "condition_type": "packed"
       }
     ]
   },
   "lifts": {
-    "open": 18,
+    "open": 48,
     "total": 52
   },
   "slopes": {
-    "open": 15,
+    "open": 69,
     "total": 87,
-    "open_km": 39.0,
+    "open_km": 203.2,
     "total_km": 250,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 3,
       "total": 3
     },
     "carpet": {
-      "open": 3,
+      "open": 10,
       "total": 10
     },
     "chairlift": {
-      "open": 1,
+      "open": 13,
       "total": 17
     },
     "drag_lift": {
-      "open": 3,
+      "open": 9,
       "total": 9
     },
     "funicular": {
@@ -124,27 +124,27 @@
       "total": 1
     },
     "gondola": {
-      "open": 9,
+      "open": 12,
       "total": 12
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 11,
+      "open": 47,
       "total": 58,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 18,
       "total": 22,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 4,
       "total": 7,
       "open_km": null,
       "total_km": null,

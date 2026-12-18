@@ -16,8 +16,8 @@
     "lon": 22.5933
   },
   "website": "https://parnassos-ski.gr",
-  "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.404026+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T09:41:07.725309+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,49 +29,49 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 9,
     "total": 17
   },
   "slopes": {
-    "open": 0,
+    "open": 12,
     "total": 28,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 34,
     "open_km_estimated": false
   },
   "lifts_by_type": {
+    "chairlift": {
+      "open": 3,
+      "total": 5
+    },
     "drag_lift": {
-      "open": 0,
-      "total": 4
+      "open": 4,
+      "total": 10
     },
     "gondola": {
-      "open": 0,
+      "open": 2,
       "total": 2
-    },
-    "other": {
-      "open": 0,
-      "total": 11
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 9,
       "total": 19,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 3,
       "total": 8,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }

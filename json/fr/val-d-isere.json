@@ -14,35 +14,16 @@
   "website": "https://www.valdisere.com",
   "linked_area": "tignes-val-d-isere",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677137+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-18T09:41:07.706166+01:00",
+  "status_from": "2026-12-18T08:51:37.677137+01:00",
   "snow": {
-    "mountain_cm": 108,
-    "valley_cm": 53,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Neige damée",
-    "condition_type": "packed",
-    "stations": [
-      {
-        "name": "Altitude",
-        "elevation_m": 3000,
-        "depth_cm": 108,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Neige damée",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Station",
-        "elevation_m": 1800,
-        "depth_cm": 53,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Neige damée",
-        "condition_type": "packed"
-      }
-    ]
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 31,
@@ -130,10 +111,6 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
-      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
@@ -141,10 +118,6 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

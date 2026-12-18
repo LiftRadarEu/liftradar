@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "heidialm-falkert",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.423606+01:00",
+  "fetched_at": "2026-12-18T09:41:07.693831+01:00",
   "updated_at": "2026-12-15T15:18:15+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 710,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1860,
+      "map_top_m": 2016,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1250,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1861,
+      "map_top_m": 2127,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 70,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1854,
+      "map_top_m": 1864,
       "stations": null
     }
   ],
@@ -61,9 +61,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 590,
+      "map_bottom_m": 1893,
+      "map_top_m": 2036
     },
     {
       "id": "R_112634",
@@ -150,6 +150,14 @@
       "map_top_m": null
     }
   ],
-  "bottom": null,
-  "top": null
+  "bottom": {
+    "lat": 46.85697,
+    "lon": 13.84068,
+    "elevation_m": 1707
+  },
+  "top": {
+    "lat": 46.87021,
+    "lon": 13.81923,
+    "elevation_m": 2127
+  }
 }

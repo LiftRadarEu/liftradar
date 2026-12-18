@@ -16,7 +16,7 @@
   },
   "website": "https://kaimaktsalan.gr",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.404041+01:00",
+  "fetched_at": "2026-12-18T09:41:07.725340+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,7 +29,7 @@
   },
   "lifts": {
     "open": 0,
-    "total": 5
+    "total": 6
   },
   "slopes": {
     "open": 0,
@@ -39,13 +39,17 @@
     "open_km_estimated": false
   },
   "lifts_by_type": {
-    "drag_lift": {
+    "chairlift": {
       "open": 0,
       "total": 1
     },
-    "other": {
+    "drag_lift": {
       "open": 0,
       "total": 4
+    },
+    "other": {
+      "open": 0,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {

@@ -15,7 +15,7 @@
   },
   "website": "https://www.vestvatn.no/",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.401100+01:00",
+  "fetched_at": "2026-12-18T09:41:07.720352+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -38,7 +38,7 @@
     "open_km_estimated": false
   },
   "lifts_by_type": {
-    "other": {
+    "drag_lift": {
       "open": 0,
       "total": 2
     }
@@ -89,9 +89,9 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T15:33:21+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-17T23:59:59+01:00"
+    "published_at": "2026-12-17T15:29:25+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-18T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

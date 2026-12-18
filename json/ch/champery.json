@@ -16,7 +16,7 @@
   "website": "https://skipass-pds-ch.ch",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.672687+01:00",
+  "fetched_at": "2026-12-18T09:41:07.695440+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 76,
@@ -47,13 +47,13 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 14,
     "total": 15
   },
   "slopes": {
-    "open": 11,
+    "open": 20,
     "total": 26,
-    "open_km": 11.9,
+    "open_km": 30.2,
     "total_km": 41,
     "open_km_estimated": true
   },
@@ -67,31 +67,31 @@
       "total": 1
     },
     "chairlift": {
-      "open": 2,
+      "open": 7,
       "total": 7
     },
     "drag_lift": {
-      "open": 2,
+      "open": 6,
       "total": 6
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 11,
       "total": 11,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 7,
       "total": 9,
-      "open_km": 3.7,
+      "open_km": 10.6,
       "total_km": 14,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 5,
       "open_km": null,
       "total_km": null,
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:45:00+01:00",
+  "lifts_updated_at": "2026-12-18T09:32:00+01:00",
   "details": "json/ch/champery.details.json",
   "lift_history": "history/ch/champery.lifts.json",
   "season": {

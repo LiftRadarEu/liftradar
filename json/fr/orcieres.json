@@ -14,14 +14,14 @@
   },
   "website": "https://www.orcieres.com",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.678293+01:00",
+  "fetched_at": "2026-12-18T09:41:07.708809+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
     "valley_cm": 10,
     "fresh_cm": null,
     "last_snowfall": "2026-12-12",
-    "condition": "unknown",
+    "condition": null,
     "condition_type": null,
     "stations": [
       {
@@ -30,7 +30,7 @@
         "depth_cm": 10,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "unknown",
+        "condition": null,
         "condition_type": null
       },
       {
@@ -39,17 +39,17 @@
         "depth_cm": 60,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "unknown",
+        "condition": null,
         "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 17,
     "total": 26
   },
   "slopes": {
-    "open": 13,
+    "open": 27,
     "total": 52,
     "open_km": null,
     "total_km": 50,
@@ -57,28 +57,28 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 3,
       "total": 4
     },
     "chairlift": {
-      "open": 1,
+      "open": 7,
       "total": 8
     },
     "drag_lift": {
-      "open": 1,
+      "open": 7,
       "total": 14
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 8,
+      "open": 19,
       "total": 27,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 6,
       "total": 18,
       "open_km": null,
       "total_km": null,
@@ -92,7 +92,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:50:01.301000+01:00",
+  "lifts_updated_at": "2026-12-18T09:15:01.420000+01:00",
   "details": "json/fr/orcieres.details.json",
   "lift_history": "history/fr/orcieres.lifts.json",
   "season": {

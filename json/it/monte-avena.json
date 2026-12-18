@@ -15,7 +15,7 @@
   },
   "website": "https://www.dolomiti.it/it/impianti-di-risalita/monte-avena",
   "status": "no_report",
-  "fetched_at": "2026-12-17T09:40:51.390364+01:00",
+  "fetched_at": "2026-12-18T09:41:07.701588+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -44,22 +44,28 @@
   "avalanche": {
     "region_id": "IT-34-BL-06",
     "region": "Vette Feltrine, Visentin, Grappa",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "new_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "published_at": "2026-12-18T08:56:38+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

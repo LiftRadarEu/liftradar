@@ -16,7 +16,7 @@
   "website": "https://www.ortlerskiarena.com/de/skigebiete/vinschgau/trafoi-am-ortler.html",
   "ski_region": "suedtirol-skiarena",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.388947+01:00",
+  "fetched_at": "2026-12-18T09:41:07.698918+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -62,9 +62,17 @@
       "open": 0,
       "total": 1
     },
+    "chairlift": {
+      "open": 0,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 1
+    },
     "other": {
       "open": 0,
-      "total": 3
+      "total": 1
     }
   },
   "slopes_by_difficulty": null,
@@ -81,12 +89,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -95,9 +103,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

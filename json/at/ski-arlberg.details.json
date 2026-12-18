@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ski-arlberg",
   "country": "at",
-  "fetched_at": "2026-12-18T08:51:37.672374+01:00",
+  "fetched_at": "2026-12-18T09:41:07.694720+01:00",
   "updated_at": null,
   "source": "https://www.skiarlberg.at/",
   "lifts": [
@@ -2688,18 +2688,6 @@
       "map_top_m": 2295
     },
     {
-      "id": "slope-228-furkamahder",
-      "ref": null,
-      "name": "228 Furkamähder",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 759,
-      "map_length_m": 770,
-      "map_bottom_m": 1874,
-      "map_top_m": 2043
-    },
-    {
       "id": "slope-235-mohnenmahder",
       "ref": null,
       "name": "235 Mohnenmähder",
@@ -3144,6 +3132,18 @@
       "map_top_m": 2295
     },
     {
+      "id": "slope-228-furkamahder",
+      "ref": null,
+      "name": "228 Furkamähder",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 759,
+      "map_length_m": 770,
+      "map_bottom_m": 1874,
+      "map_top_m": 2043
+    },
+    {
       "id": "slope-229-furkamahder",
       "ref": null,
       "name": "229 Furkamähder",
@@ -3312,6 +3312,18 @@
       "map_top_m": 1934
     },
     {
+      "id": "slope-268-graueggen",
+      "ref": null,
+      "name": "268 Graueggen",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": 500,
+      "map_length_m": 600,
+      "map_bottom_m": 1693,
+      "map_top_m": 1881
+    },
+    {
       "id": "slope-269-dorfabfahrt",
       "ref": null,
       "name": "269 Dorfabfahrt",
@@ -3370,6 +3382,18 @@
       "map_length_m": 610,
       "map_bottom_m": 1848,
       "map_top_m": 2033
+    },
+    {
+      "id": "slope-280-holzboden",
+      "ref": null,
+      "name": "280 Holzboden",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": 1000,
+      "map_length_m": 240,
+      "map_bottom_m": 1851,
+      "map_top_m": 1906
     },
     {
       "id": "slope-281-holzboden",
@@ -3576,18 +3600,6 @@
       "map_top_m": 1968
     },
     {
-      "id": "slope-268-graueggen",
-      "ref": null,
-      "name": "268 Graueggen",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": 500,
-      "map_length_m": 600,
-      "map_bottom_m": 1693,
-      "map_top_m": 1881
-    },
-    {
       "id": "slope-271-wartherhorn",
       "ref": null,
       "name": "271 Wartherhorn",
@@ -3634,18 +3646,6 @@
       "map_length_m": 320,
       "map_bottom_m": 1764,
       "map_top_m": 1879
-    },
-    {
-      "id": "slope-280-holzboden",
-      "ref": null,
-      "name": "280 Holzboden",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1000,
-      "map_length_m": 240,
-      "map_bottom_m": 1851,
-      "map_top_m": 1906
     },
     {
       "id": "slope-283-walserschuss",

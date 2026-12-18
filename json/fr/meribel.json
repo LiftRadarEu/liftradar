@@ -15,62 +15,25 @@
   "website": "https://www.meribel.net",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677067+01:00",
+  "fetched_at": "2026-12-18T09:41:07.705999+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 113,
-    "valley_cm": 38,
-    "fresh_cm": 113,
-    "last_snowfall": "2026-12-17",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
-    "stations": [
-      {
-        "name": "Meribel-Mottaret - MOTTARET CENTRE",
-        "elevation_m": 1800,
-        "depth_cm": 38,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "Meribel-Mottaret - SAULIRE",
-        "elevation_m": 2700,
-        "depth_cm": 113,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "Meribel-Alpina - STATION",
-        "elevation_m": 1450,
-        "depth_cm": 38,
-        "fresh_cm": 38,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Meribel-Alpina - ALTITUDE",
-        "elevation_m": 2952,
-        "depth_cm": 113,
-        "fresh_cm": 113,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      }
-    ]
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
-    "open": 36,
+    "open": 37,
     "total": 41
   },
   "slopes": {
-    "open": 59,
+    "open": 58,
     "total": 78,
-    "open_km": 113.1,
+    "open_km": 111.8,
     "total_km": 150,
     "open_km_estimated": true
   },
@@ -80,7 +43,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 15,
+      "open": 16,
       "total": 17
     },
     "drag_lift": {
@@ -101,7 +64,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 21,
+      "open": 20,
       "total": 30,
       "open_km": null,
       "total_km": null,

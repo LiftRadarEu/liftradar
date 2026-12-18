@@ -14,7 +14,7 @@
   "website": "https://www.hohsaas.ch",
   "ski_region": "saastal",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.426152+01:00",
+  "fetched_at": "2026-12-18T09:41:07.696732+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -36,7 +36,7 @@
       {
         "name": "Saas Fee (SLF)",
         "elevation_m": 1790,
-        "depth_cm": 25,
+        "depth_cm": 24,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -92,7 +92,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-18T09:30:00+01:00",
   "details": "json/ch/saas-grund.details.json",
   "lift_history": "history/ch/saas-grund.lifts.json",
   "season": {
@@ -110,11 +110,11 @@
   "avalanche": {
     "region_id": "CH-4223",
     "region": "Saas Fee",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -124,9 +124,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

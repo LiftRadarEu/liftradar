@@ -18,96 +18,23 @@
   },
   "website": "https://www.queyras-montagne.com",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.677672+01:00",
+  "fetched_at": "2026-12-18T09:41:07.707348+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
-    "valley_cm": 10,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-23",
-    "condition": "Douce",
-    "condition_type": "packed",
-    "stations": [
-      {
-        "name": "QUEYRAS - Ceillac - Haut des pistes",
-        "elevation_m": 2450,
-        "depth_cm": 80,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "QUEYRAS - St Véran, Molines - Haut des pistes",
-        "elevation_m": 2830,
-        "depth_cm": 20,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "QUEYRAS - Ceillac - Bas des pistes",
-        "elevation_m": 1700,
-        "depth_cm": 20,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "QUEYRAS - St Véran, Molines - Bas des pistes",
-        "elevation_m": 1740,
-        "depth_cm": 20,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      },
-      {
-        "name": "QUEYRAS - Arvieux - Bas des pistes",
-        "elevation_m": 1690,
-        "depth_cm": 30,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      },
-      {
-        "name": "QUEYRAS - Arvieux - Haut des pistes",
-        "elevation_m": 2105,
-        "depth_cm": 35,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "QUEYRAS - Abriès - Bas des pistes",
-        "elevation_m": 1550,
-        "depth_cm": 10,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      },
-      {
-        "name": "QUEYRAS - Abriès - Haut des pistes",
-        "elevation_m": 2450,
-        "depth_cm": 20,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
-    "open": 18,
+    "open": 19,
     "total": 32
   },
   "slopes": {
-    "open": 36,
+    "open": 35,
     "total": 77,
     "open_km": null,
     "total_km": 125,
@@ -123,13 +50,13 @@
       "total": 5
     },
     "drag_lift": {
-      "open": 11,
+      "open": 12,
       "total": 24
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 23,
+      "open": 22,
       "total": 41,
       "open_km": null,
       "total_km": null,

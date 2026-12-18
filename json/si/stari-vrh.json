@@ -13,26 +13,26 @@
     "lon": 14.185
   },
   "website": "https://starivrh.si",
-  "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.451198+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-18T09:41:07.724336+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 40,
+    "mountain_cm": null,
     "valley_cm": null,
-    "fresh_cm": 0,
+    "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 0,
     "total": 6
   },
   "slopes": {
-    "open": 1,
+    "open": 0,
     "total": 5,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 12,
     "open_km_estimated": false
   },
@@ -42,7 +42,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
@@ -54,27 +54,26 @@
     "easy": {
       "open": 0,
       "total": 1,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 3,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T12:32:00+01:00",
-  "details": "json/si/stari-vrh.details.json",
+  "lifts_updated_at": "2026-12-17T17:16:00+01:00",
   "lift_history": "history/si/stari-vrh.lifts.json",
   "season": null,
   "avalanche": null,

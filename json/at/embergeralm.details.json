@@ -1,0 +1,20 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "embergeralm",
+  "country": "at",
+  "fetched_at": "2026-12-18T09:41:07.693925+01:00",
+  "updated_at": null,
+  "source": null,
+  "lifts": null,
+  "slopes": null,
+  "bottom": {
+    "lat": 46.77042,
+    "lon": 13.15339,
+    "elevation_m": 1659
+  },
+  "top": {
+    "lat": 46.78192,
+    "lon": 13.146,
+    "elevation_m": 2119
+  }
+}

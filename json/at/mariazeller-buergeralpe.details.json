@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "mariazeller-buergeralpe",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.423219+01:00",
+  "fetched_at": "2026-12-18T09:41:07.693360+01:00",
   "updated_at": "2026-12-17T05:28:19+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1370,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 870,
+      "map_top_m": 1250,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1080,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 985,
+      "map_top_m": 1253,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "gondola",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1470,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 877,
+      "map_top_m": 1248,
       "stations": null
     }
   ],
@@ -76,9 +76,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 890,
+      "map_bottom_m": 937,
+      "map_top_m": 1231
     },
     {
       "id": "R_138817",
@@ -88,9 +88,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1150,
+      "map_bottom_m": 915,
+      "map_top_m": 1231
     },
     {
       "id": "R_138818",
@@ -100,9 +100,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1260,
+      "map_bottom_m": 985,
+      "map_top_m": 1142
     },
     {
       "id": "R_138819",
@@ -124,9 +124,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 670,
+      "map_bottom_m": 986,
+      "map_top_m": 1080
     },
     {
       "id": "R_138821",
@@ -148,9 +148,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 900,
+      "map_bottom_m": 877,
+      "map_top_m": 985
     },
     {
       "id": "R_138823",
@@ -160,9 +160,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 820,
+      "map_bottom_m": 985,
+      "map_top_m": 1188
     },
     {
       "id": "R_138824",
@@ -172,9 +172,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 380,
+      "map_bottom_m": 870,
+      "map_top_m": 917
     },
     {
       "id": "R_138830",
@@ -196,9 +196,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 760,
+      "map_bottom_m": 896,
+      "map_top_m": 1010
     },
     {
       "id": "R_138867",
@@ -208,11 +208,19 @@
       "colour": null,
       "status": "unknown",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 50,
+      "map_bottom_m": 911,
+      "map_top_m": 945
     }
   ],
-  "bottom": null,
-  "top": null
+  "bottom": {
+    "lat": 47.78462,
+    "lon": 15.31038,
+    "elevation_m": 871
+  },
+  "top": {
+    "lat": 47.78606,
+    "lon": 15.32875,
+    "elevation_m": 1256
+  }
 }

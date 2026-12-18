@@ -13,8 +13,8 @@
     "lon": 11.7874
   },
   "website": "https://www.merakeralpinsenter.com/",
-  "status": "closed",
-  "fetched_at": "2026-12-16T13:41:31.659631+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-18T09:41:07.719128+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,9 +30,9 @@
     "total": 6
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 8,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 9,
     "open_km_estimated": false
   },
@@ -44,23 +44,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": null,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": null,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": null,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }

@@ -15,16 +15,35 @@
   },
   "website": "https://www.areches-beaufort.com",
   "status": "closed",
-  "fetched_at": "2026-12-17T09:40:51.392946+01:00",
+  "fetched_at": "2026-12-18T09:41:07.708356+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-11",
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "1200m",
+        "elevation_m": 1200,
+        "depth_cm": 20,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "hard",
+        "condition_type": "hard"
+      },
+      {
+        "name": "2050m",
+        "elevation_m": 2050,
+        "depth_cm": 130,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -32,14 +51,55 @@
   },
   "slopes": {
     "open": 0,
-    "total": 30,
-    "open_km": null,
+    "total": 32,
+    "open_km": 0.0,
     "total_km": 50,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 0,
+      "total": 4
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 8
+    },
+    "gondola": {
+      "open": 0,
+      "total": 1
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 0,
+      "total": 15,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 12,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 5,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-17T08:57:44.950000+01:00",
+  "details": "json/fr/areches-beaufort.details.json",
+  "lift_history": "history/fr/areches-beaufort.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-19",
@@ -62,28 +122,23 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
+        "url": "https://www.areches-beaufort.com/",
+        "attribution_required": null
       },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
     ],
-    "resort_info": [
-      {
-        "url": "https://www.areches-beaufort.com/",
-        "attribution_required": null
-      }
-    ]
+    "resort_info": []
   },
   "errors": []
 }
