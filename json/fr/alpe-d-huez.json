@@ -16,7 +16,7 @@
   },
   "website": "https://www.alpedhuez.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.436182+01:00",
+  "fetched_at": "2026-12-18T08:51:37.678049+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 190,
@@ -92,59 +92,63 @@
     ]
   },
   "lifts": {
-    "open": 49,
+    "open": 18,
     "total": 52
   },
   "slopes": {
-    "open": 70,
+    "open": 15,
     "total": 87,
-    "open_km": null,
-    "total_km": 250
+    "open_km": 39.0,
+    "total_km": 250,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 1,
       "total": 3
     },
     "carpet": {
-      "open": 10,
+      "open": 3,
       "total": 10
     },
     "chairlift": {
-      "open": 14,
+      "open": 1,
       "total": 17
     },
     "drag_lift": {
-      "open": 9,
+      "open": 3,
       "total": 9
     },
-    "gondola": {
-      "open": 12,
-      "total": 12
-    },
-    "other": {
+    "funicular": {
       "open": 1,
       "total": 1
+    },
+    "gondola": {
+      "open": 9,
+      "total": 12
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 46,
+      "open": 11,
       "total": 58,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 18,
+      "open": 4,
       "total": 22,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 6,
+      "open": 0,
       "total": 7,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -178,9 +182,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-17T16:00:00+01:00",
+    "valid_from": "2026-12-17T16:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -201,6 +205,10 @@
       },
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

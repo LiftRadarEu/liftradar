@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fiemme",
   "country": "it",
-  "fetched_at": "2026-12-17T13:41:43.427197+01:00",
-  "updated_at": "2026-12-16T11:23:21.782270+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673757+01:00",
+  "updated_at": "2026-12-17T17:23:12.081994+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -514,9 +514,9 @@
       "colour": null,
       "status": "open",
       "length_m": 850,
-      "map_length_m": 280,
-      "map_bottom_m": 1992,
-      "map_top_m": 2046
+      "map_length_m": 580,
+      "map_bottom_m": 1938,
+      "map_top_m": 2052
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:8_1849210",
@@ -526,9 +526,9 @@
       "colour": null,
       "status": "open",
       "length_m": 850,
-      "map_length_m": 580,
-      "map_bottom_m": 1938,
-      "map_top_m": 2052
+      "map_length_m": 280,
+      "map_bottom_m": 1992,
+      "map_top_m": 2046
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:8_184616",
@@ -704,7 +704,7 @@
       "name": "Dolomitica",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 800,
       "map_length_m": null,
       "map_bottom_m": null,

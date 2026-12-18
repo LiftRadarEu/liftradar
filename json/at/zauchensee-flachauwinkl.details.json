@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zauchensee-flachauwinkl",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:46.697094+01:00",
+  "fetched_at": "2026-12-18T08:51:40.492434+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -34,6 +34,21 @@
       "top_m": null,
       "map_bottom_m": 1354,
       "map_top_m": 1590,
+      "stations": null
+    },
+    {
+      "id": "lift-unterbergbahn-ii",
+      "ref": null,
+      "name": "Unterbergbahn II",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1310,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1570,
+      "map_top_m": 1856,
       "stations": null
     },
     {
@@ -112,6 +127,21 @@
       "stations": null
     },
     {
+      "id": "lift-tauernkarlift",
+      "ref": null,
+      "name": "Tauernkarlift",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1080,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1682,
+      "map_top_m": 1882,
+      "stations": null
+    },
+    {
       "id": "lift-zauberteppich-kinderland",
       "ref": null,
       "name": "Zauberteppich Kinderland",
@@ -169,36 +199,6 @@
       "top_m": null,
       "map_bottom_m": 1011,
       "map_top_m": 1606,
-      "stations": null
-    },
-    {
-      "id": "lift-unterbergbahn-ii",
-      "ref": null,
-      "name": "Unterbergbahn II",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1310,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1570,
-      "map_top_m": 1856,
-      "stations": null
-    },
-    {
-      "id": "lift-tauernkarlift",
-      "ref": null,
-      "name": "Tauernkarlift",
-      "type": "drag_lift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1080,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1682,
-      "map_top_m": 1882,
       "stations": null
     },
     {
@@ -345,6 +345,18 @@
       "map_top_m": 1588
     },
     {
+      "id": "slope-tauernkarlift-abfahrt",
+      "ref": null,
+      "name": "Tauernkarlift Abfahrt",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1140,
+      "map_bottom_m": 1685,
+      "map_top_m": 1883
+    },
+    {
       "id": "slope-flachauwinkl-highliner-ii-blau",
       "ref": null,
       "name": "Flachauwinkl Highliner II Blau",
@@ -451,18 +463,6 @@
       "map_length_m": 1620,
       "map_bottom_m": 1371,
       "map_top_m": 1890
-    },
-    {
-      "id": "slope-tauernkarlift-abfahrt",
-      "ref": null,
-      "name": "Tauernkarlift Abfahrt",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1140,
-      "map_bottom_m": 1685,
-      "map_top_m": 1883
     },
     {
       "id": "slope-kogelalm",

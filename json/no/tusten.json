@@ -13,7 +13,7 @@
   },
   "website": "https://www.tusten.no",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.446690+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682531+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -32,16 +32,17 @@
     "open": 2,
     "total": 6,
     "open_km": null,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
       "open": 2,
-      "total": 2
+      "total": 3
     },
     "other": {
       "open": 0,
-      "total": 2
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
@@ -49,19 +50,22 @@
       "open": 2,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-15T12:52:53+01:00",
@@ -95,9 +99,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-16T15:33:21+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-17T23:59:59+01:00"
+    "published_at": "2026-12-17T15:29:25+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-18T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

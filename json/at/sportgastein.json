@@ -35,7 +35,8 @@
     "open": 0,
     "total": 13,
     "open_km": 0.0,
-    "total_km": 24
+    "total_km": 24,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
@@ -52,25 +53,29 @@
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": 8
+      "total_km": 8,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 6,
       "open_km": 0.0,
-      "total_km": 14
+      "total_km": 14,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T12:39:44+01:00",

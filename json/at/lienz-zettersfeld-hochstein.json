@@ -16,13 +16,13 @@
   },
   "website": "https://www.lienzer-bergbahnen.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:29.500163+01:00",
+  "fetched_at": "2026-12-18T08:53:11.897105+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
     "valley_cm": 20,
     "fresh_cm": null,
-    "last_snowfall": "2026-02-19",
+    "last_snowfall": "2026-12-13",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -35,7 +35,8 @@
     "open": 5,
     "total": 15,
     "open_km": 8.3,
-    "total_km": 21
+    "total_km": 21,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -56,25 +57,29 @@
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 4,
       "total": 5,
       "open_km": 6.4,
-      "total_km": 8
+      "total_km": 8,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 1,
       "total": 7,
       "open_km": 1.9,
-      "total_km": 9
+      "total_km": 9,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T08:17:12+01:00",
@@ -90,22 +95,23 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

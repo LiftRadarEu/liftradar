@@ -15,7 +15,7 @@
   },
   "website": "https://pirineu365.cat/portaine/inici/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.450481+01:00",
+  "fetched_at": "2026-12-18T08:51:37.684389+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -31,10 +31,11 @@
     "total": 7
   },
   "slopes": {
-    "open": 7,
+    "open": 8,
     "total": 25,
-    "open_km": null,
-    "total_km": 27
+    "open_km": 10.2,
+    "total_km": 27,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -42,36 +43,39 @@
       "total": 2
     },
     "chairlift": {
-      "open": 1,
-      "total": 1
+      "open": 2,
+      "total": 2
     },
     "drag_lift": {
-      "open": 0,
-      "total": 1
+      "open": 1,
+      "total": 2
     },
     "other": {
-      "open": 3,
-      "total": 3
+      "open": 1,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 5,
       "total": 10,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 3,
       "total": 11,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -92,9 +96,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T00:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-17T23:59:59.999999+01:00"
+    "published_at": "2026-12-17T00:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-18T23:59:59.999999+01:00"
   },
   "sources": [],
   "source_details": {
@@ -108,7 +112,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

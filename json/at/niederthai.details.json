@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "niederthai",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.424081+01:00",
+  "fetched_at": "2026-12-18T08:51:37.672247+01:00",
   "updated_at": null,
   "source": "https://www.oetztal.com/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 240,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1528,
+      "map_top_m": 1564,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 390,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1565,
+      "map_top_m": 1667,
       "stations": null
     }
   ],
@@ -96,8 +96,8 @@
     "elevation_m": 1528
   },
   "top": {
-    "lat": 47.12613,
-    "lon": 10.96824,
-    "elevation_m": 1564
+    "lat": 47.12195,
+    "lon": 10.95648,
+    "elevation_m": 1667
   }
 }

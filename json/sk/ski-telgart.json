@@ -15,7 +15,7 @@
   },
   "website": "https://skitelgart.sk",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.441531+01:00",
+  "fetched_at": "2026-12-18T08:51:37.680181+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -44,7 +44,8 @@
     "open": 0,
     "total": 9,
     "open_km": 0.0,
-    "total_km": 7
+    "total_km": 7,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

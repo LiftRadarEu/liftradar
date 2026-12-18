@@ -15,7 +15,7 @@
   },
   "website": "https://www.skimore.no/oslo",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.447986+01:00",
+  "fetched_at": "2026-12-18T08:51:37.683237+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,12 +34,21 @@
     "open": 6,
     "total": 21,
     "open_km": null,
-    "total_km": 12
+    "total_km": 12,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
+    "chairlift": {
+      "open": 2,
+      "total": 4
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 1
+    },
     "other": {
-      "open": 3,
-      "total": 8
+      "open": 1,
+      "total": 3
     }
   },
   "slopes_by_difficulty": {
@@ -47,19 +56,22 @@
       "open": 4,
       "total": 11,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
       "total": 8,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

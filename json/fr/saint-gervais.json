@@ -14,10 +14,10 @@
   "website": "https://www.ski-saintgervais.com",
   "linked_area": "evasion-mont-blanc",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.434873+01:00",
+  "fetched_at": "2026-12-18T08:51:37.677403+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 65,
+    "mountain_cm": 63,
     "valley_cm": 3,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
@@ -36,7 +36,7 @@
       {
         "name": "Saint Gervais - Mont Arbois",
         "elevation_m": 1840,
-        "depth_cm": 65,
+        "depth_cm": 63,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Neige damée",
@@ -45,14 +45,15 @@
     ]
   },
   "lifts": {
-    "open": 12,
+    "open": 20,
     "total": 31
   },
   "slopes": {
-    "open": 20,
+    "open": 28,
     "total": 57,
-    "open_km": null,
-    "total_km": 83
+    "open_km": 39.4,
+    "total_km": 83,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -60,36 +61,39 @@
       "total": 2
     },
     "chairlift": {
-      "open": 4,
+      "open": 7,
       "total": 11
     },
     "drag_lift": {
-      "open": 4,
+      "open": 8,
       "total": 14
     },
     "gondola": {
-      "open": 3,
+      "open": 4,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 11,
+      "open": 17,
       "total": 29,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 7,
       "total": 19,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 4,
       "total": 9,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -112,20 +116,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 3000,
+        "upper_bound": 2800,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 3000,
+        "lower_bound": 2800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-17T16:00:00+01:00",
+    "valid_from": "2026-12-17T16:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -142,6 +146,10 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

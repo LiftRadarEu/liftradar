@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "skicircus-saalbach",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:46.696748+01:00",
-  "updated_at": "2026-12-17T12:30:37+01:00",
+  "fetched_at": "2026-12-18T08:51:40.492273+01:00",
+  "updated_at": "2026-12-18T08:51:19+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -236,7 +236,7 @@
       "ref": "2",
       "name": "A6 Schattberg Sprinter",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": 699,
       "map_length_m": 680,
       "capacity_per_hour": 2400,
@@ -506,7 +506,7 @@
       "ref": "51",
       "name": "A4 Westgipfelbahn II",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": 1456,
       "map_length_m": 1460,
       "capacity_per_hour": 2449,

@@ -14,7 +14,7 @@
   },
   "website": "https://www.patscherkofelbahn.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:33.969153+01:00",
+  "fetched_at": "2026-12-18T08:53:17.247314+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -33,11 +33,12 @@
     "open": 7,
     "total": 11,
     "open_km": 12.6,
-    "total_km": 19
+    "total_km": 19,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-16T17:02:00+01:00",
+  "lifts_updated_at": "2026-12-17T17:33:00+01:00",
   "season": {
     "opens": {
       "date": "2026-12-12",
@@ -69,9 +70,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

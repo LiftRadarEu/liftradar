@@ -15,12 +15,12 @@
   "website": "https://www.matterhornparadise.ch",
   "linked_area": "matterhorn-ski-paradise",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.426671+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673474+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 56,
     "valley_cm": 8,
-    "fresh_cm": 0,
+    "fresh_cm": 4,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -29,7 +29,7 @@
         "name": "Triftchumme (SLF)",
         "elevation_m": 2752,
         "depth_cm": 56,
-        "fresh_cm": 0,
+        "fresh_cm": 4,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,22 +46,23 @@
     ]
   },
   "lifts": {
-    "open": 22,
+    "open": 8,
     "total": 36
   },
   "slopes": {
-    "open": 26,
+    "open": 3,
     "total": 88,
-    "open_km": null,
-    "total_km": 200
+    "open_km": 7.3,
+    "total_km": 200,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 1,
       "total": 6
     },
     "chairlift": {
-      "open": 7,
+      "open": 1,
       "total": 10
     },
     "drag_lift": {
@@ -69,56 +70,60 @@
       "total": 5
     },
     "funicular": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "gondola": {
-      "open": 6,
+      "open": 2,
       "total": 9
     },
-    "other": {
+    "railway": {
       "open": 4,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 2,
       "total": 13,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 20,
+      "open": 1,
       "total": 51,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 8,
       "open_km": 0.0,
-      "total_km": 9
+      "total_km": 9,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 0,
       "total": 16,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-18T08:50:00+01:00",
   "details": "json/ch/zermatt.details.json",
   "lift_history": "history/ch/zermatt.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-4222",
     "region": "Zermatt",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -128,9 +133,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -147,6 +152,10 @@
     "resort_info": [
       {
         "url": "https://www.zermatt.ch/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

@@ -17,7 +17,7 @@
   "website": "https://www.skiworldahrntal.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427828+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674108+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 119,
@@ -63,8 +63,9 @@
   "slopes": {
     "open": 30,
     "total": 30,
-    "open_km": null,
-    "total_km": 42
+    "open_km": 42.0,
+    "total_km": 42,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -85,19 +86,22 @@
       "open": 10,
       "total": 10,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 11,
       "total": 11,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 9,
       "total": 9,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -127,9 +131,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -147,7 +151,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

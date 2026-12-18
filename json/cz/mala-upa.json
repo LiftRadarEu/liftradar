@@ -15,7 +15,7 @@
   },
   "website": "https://www.skimu.cz",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.431992+01:00",
+  "fetched_at": "2026-12-18T08:51:37.676031+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -27,33 +27,36 @@
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 3,
     "total": 9
   },
   "slopes": {
-    "open": 1,
+    "open": 3,
     "total": 13,
-    "open_km": 1.0,
-    "total_km": 7
+    "open_km": 1.5,
+    "total_km": 7,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 1,
+      "open": 3,
       "total": 9
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 10,
-      "open_km": 0.0,
-      "total_km": 5
+      "open_km": 0.5,
+      "total_km": 5,
+      "open_km_estimated": false
     },
     "other": {
       "open": 1,
       "total": 3,
       "open_km": 1.0,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -76,9 +79,9 @@
     "problems": [
       "wet_snow"
     ],
-    "published_at": "2026-12-17T07:32:00+01:00",
-    "valid_from": "2026-12-17T07:32:00+01:00",
-    "valid_until": "2026-12-18T07:32:00+01:00"
+    "published_at": "2026-12-18T07:32:00+01:00",
+    "valid_from": "2026-12-18T07:32:00+01:00",
+    "valid_until": "2026-12-19T07:32:00+01:00"
   },
   "sources": [],
   "source_details": {

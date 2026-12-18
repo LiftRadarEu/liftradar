@@ -13,7 +13,7 @@
   },
   "website": "https://www.jarvsobacken.se/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.448941+01:00",
+  "fetched_at": "2026-12-18T08:51:37.683668+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -42,7 +42,8 @@
     "open": 16,
     "total": 25,
     "open_km": null,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

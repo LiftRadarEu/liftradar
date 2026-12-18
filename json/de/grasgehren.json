@@ -15,11 +15,11 @@
     "lon": 10.1765
   },
   "website": "https://www.hoernerdoerfer.de/skigebiet-berg-naturerlebnis-grasgehren-allgaeu",
-  "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.444079+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T08:51:37.681380+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 70,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
@@ -38,14 +38,15 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 11
   },
   "slopes": {
-    "open": 0,
+    "open": 9,
     "total": 19,
-    "open_km": 0.0,
-    "total_km": 11
+    "open_km": 5.8,
+    "total_km": 11,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -53,20 +54,21 @@
       "total": 2
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "drag_lift": {
-      "open": 0,
+      "open": 4,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 0,
+      "open": 9,
       "total": 19,
-      "open_km": 0.0,
-      "total_km": null
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -89,9 +91,9 @@
     "problems": [
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -108,6 +110,10 @@
     "resort_info": [
       {
         "url": "https://www.hoernerdoerfer.de/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

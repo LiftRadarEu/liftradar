@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "san-martino-di-castrozza",
   "country": "it",
-  "fetched_at": "2026-12-17T13:41:43.427250+01:00",
-  "updated_at": "2026-12-17T13:00:10.460302+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673786+01:00",
+  "updated_at": "2026-12-18T07:00:31.109880+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -284,7 +284,7 @@
       "ref": null,
       "name": "Punta Ces",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1443,
       "map_length_m": 1610,
       "capacity_per_hour": 1800,

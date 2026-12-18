@@ -15,39 +15,48 @@
   },
   "website": "https://www.vossresort.no/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.446154+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682249+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
     "valley_cm": 55,
-    "fresh_cm": 20,
+    "fresh_cm": 10,
     "last_snowfall": null,
     "condition": "Nysnø og nypreparert",
     "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 6,
     "total": 10
   },
   "slopes": {
     "open": 8,
     "total": 24,
     "open_km": null,
-    "total_km": 40
+    "total_km": 40,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
-    "drag_lift": {
-      "open": 0,
+    "carpet": {
+      "open": 1,
       "total": 1
+    },
+    "chairlift": {
+      "open": 2,
+      "total": 2
+    },
+    "drag_lift": {
+      "open": 1,
+      "total": 5
     },
     "gondola": {
       "open": 1,
       "total": 1
     },
     "other": {
-      "open": 3,
-      "total": 8
+      "open": 1,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
@@ -55,28 +64,32 @@
       "open": 6,
       "total": 18,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 1,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T06:52:27+01:00",
+  "lifts_updated_at": "2026-12-18T07:04:08+01:00",
   "details": "json/no/voss.details.json",
   "lift_history": "history/no/voss.lifts.json",
   "season": {
@@ -107,9 +120,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-16T15:33:22+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-17T23:59:59+01:00"
+    "published_at": "2026-12-17T15:29:26+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-18T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

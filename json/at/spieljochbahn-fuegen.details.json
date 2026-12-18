@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "spieljochbahn-fuegen",
   "country": "at",
-  "fetched_at": "2026-12-17T13:43:40.987507+01:00",
-  "updated_at": "2026-12-17T13:10:17+01:00",
+  "fetched_at": "2026-12-18T08:53:23.002595+01:00",
+  "updated_at": "2026-12-18T07:34:40+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -236,7 +236,7 @@
       "name": "5 Talabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 5605,
       "map_length_m": 3470,
       "map_bottom_m": 640,

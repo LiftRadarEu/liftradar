@@ -14,7 +14,7 @@
   },
   "website": "https://www.hochkar.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.423329+01:00",
+  "fetched_at": "2026-12-18T08:51:37.671852+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,18 +26,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 6,
     "total": 8
   },
   "slopes": {
-    "open": 18,
+    "open": 21,
     "total": 27,
-    "open_km": 12.5,
-    "total_km": 19
+    "open_km": 14.5,
+    "total_km": 19,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 5,
+      "open": 4,
       "total": 6
     },
     "drag_lift": {
@@ -47,31 +48,35 @@
   },
   "slopes_by_difficulty": {
     "ski_route": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
-      "total_km": 1
+      "open_km": 0.4,
+      "total_km": 1,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 10,
       "total": 10,
       "open_km": 6.3,
-      "total_km": 7
+      "total_km": 7,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 8,
+      "open": 9,
       "total": 11,
-      "open_km": 6.2,
-      "total_km": 9
+      "open_km": 6.9,
+      "total_km": 9,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 4,
-      "open_km": 0.0,
-      "total_km": 4
+      "open_km": 0.9,
+      "total_km": 4,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T16:13:30+01:00",
+  "lifts_updated_at": "2026-12-18T08:37:32+01:00",
   "details": "json/at/hochkar.details.json",
   "lift_history": "history/at/hochkar.lifts.json",
   "season": null,

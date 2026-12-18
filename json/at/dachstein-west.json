@@ -15,7 +15,7 @@
   },
   "website": "https://www.dachstein.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:46.695132+01:00",
+  "fetched_at": "2026-12-18T08:51:40.491449+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -31,14 +31,15 @@
     "total": 21
   },
   "slopes": {
-    "open": 27,
+    "open": 31,
     "total": 52,
-    "open_km": null,
-    "total_km": 51
+    "open_km": 33.1,
+    "total_km": 51,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 2,
       "total": 3
     },
     "chairlift": {
@@ -50,37 +51,41 @@
       "total": 5
     },
     "gondola": {
-      "open": 4,
+      "open": 3,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "ski_route": {
-      "open": 0,
+      "open": 1,
       "total": 6,
-      "open_km": 0.0,
-      "total_km": null
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
     },
     "easy": {
-      "open": 8,
+      "open": 9,
       "total": 16,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 16,
+      "open": 18,
       "total": 27,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 3,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T16:22:10+01:00",
+  "lifts_updated_at": "2026-12-18T08:46:23+01:00",
   "details": "json/at/dachstein-west.details.json",
   "lift_history": "history/at/dachstein-west.lifts.json",
   "season": {
@@ -111,6 +116,10 @@
     "resort_info": [
       {
         "url": "https://www.dachstein.at/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

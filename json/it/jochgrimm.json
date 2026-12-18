@@ -17,7 +17,7 @@
   "website": "https://jochgrimm.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427234+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673776+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -55,7 +55,8 @@
     "open": 3,
     "total": 7,
     "open_km": 3.5,
-    "total_km": 7
+    "total_km": 7,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -72,13 +73,15 @@
       "open": 2,
       "total": 4,
       "open_km": 1.5,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 1,
       "total": 3,
       "open_km": 1.9,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-05T09:21:24.487946+01:00",
@@ -109,10 +112,12 @@
         "period": "all_day"
       }
     ],
-    "problems": [],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

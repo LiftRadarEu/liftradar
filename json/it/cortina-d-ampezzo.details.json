@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "cortina-d-ampezzo",
   "country": "it",
-  "fetched_at": "2026-12-17T13:41:43.427001+01:00",
-  "updated_at": "2026-12-17T11:00:32.777939+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673654+01:00",
+  "updated_at": "2026-12-17T19:20:16.671840+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -398,7 +398,7 @@
       "ref": null,
       "name": "Olimpia",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1212,
       "map_length_m": 1250,
       "capacity_per_hour": 2400,
@@ -1082,7 +1082,7 @@
       "name": "Costón del Falco",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1109,
       "map_length_m": 1830,
       "map_bottom_m": 1452,
@@ -1101,18 +1101,6 @@
       "map_top_m": 2167
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:1_1703176754",
-      "ref": null,
-      "name": "Donarié",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 601,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:1_215872",
       "ref": null,
       "name": "Donarié",
@@ -1123,6 +1111,18 @@
       "map_length_m": 660,
       "map_bottom_m": 1046,
       "map_top_m": 1146
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:1_1703176754",
+      "ref": null,
+      "name": "Donarié",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 601,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:1_215873",
@@ -1442,7 +1442,7 @@
       "name": "Redoncè",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 917,
       "map_length_m": 1300,
       "map_bottom_m": 1373,
@@ -1492,9 +1492,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 656,
-      "map_length_m": 1470,
-      "map_bottom_m": 1452,
-      "map_top_m": 1661
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:1_215911",
@@ -1504,9 +1504,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 656,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1470,
+      "map_bottom_m": 1452,
+      "map_top_m": 1661
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:1_215912",
@@ -1773,7 +1773,7 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:1_215930",
+      "id": "urn:odhactivitypoi:dss:slope:1_1771490254",
       "ref": null,
       "name": "Vertigine Bianca",
       "difficulty": "difficult",
@@ -1785,7 +1785,7 @@
       "map_top_m": 2073
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:1_1771490254",
+      "id": "urn:odhactivitypoi:dss:slope:1_215930",
       "ref": null,
       "name": "Vertigine Bianca",
       "difficulty": "difficult",

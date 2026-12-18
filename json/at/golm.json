@@ -16,7 +16,7 @@
   },
   "website": "https://www.golm.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.422875+01:00",
+  "fetched_at": "2026-12-18T08:51:37.671610+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,18 +28,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 9,
+    "open": 6,
     "total": 9
   },
   "slopes": {
-    "open": 8,
+    "open": 5,
     "total": 17,
-    "open_km": 18.4,
-    "total_km": 45
+    "open_km": 9.3,
+    "total_km": 45,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 4,
+      "open": 1,
       "total": 4
     },
     "drag_lift": {
@@ -56,28 +57,32 @@
       "open": 0,
       "total": 5,
       "open_km": 0.0,
-      "total_km": 18
+      "total_km": 18,
+      "open_km_estimated": false
     },
     "easy": {
-      "open": 5,
+      "open": 4,
       "total": 6,
-      "open_km": 9.9,
-      "total_km": 14
+      "open_km": 6.3,
+      "total_km": 14,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 1,
       "total": 5,
-      "open_km": 8.5,
-      "total_km": 12
+      "open_km": 3.0,
+      "total_km": 12,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T12:38:44+01:00",
+  "lifts_updated_at": "2026-12-18T07:58:08+01:00",
   "details": "json/at/golm.details.json",
   "lift_history": "history/at/golm.lifts.json",
   "season": null,

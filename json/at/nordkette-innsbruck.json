@@ -16,7 +16,7 @@
   },
   "website": "https://nordkette.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:32.209098+01:00",
+  "fetched_at": "2026-12-18T08:53:15.911349+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,8 +34,9 @@
   "slopes": {
     "open": 6,
     "total": 8,
-    "open_km": null,
-    "total_km": 11
+    "open_km": 8.2,
+    "total_km": 11,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
@@ -60,25 +61,29 @@
       "open": 1,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 1,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 3,
       "total": 5,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -115,9 +120,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -138,6 +143,10 @@
     "resort_info": [
       {
         "url": "https://www.tirol.at/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

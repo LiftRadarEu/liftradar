@@ -15,7 +15,7 @@
   },
   "website": "https://maleciche.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.433445+01:00",
+  "fetched_at": "2026-12-18T08:51:37.676750+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 250,
@@ -34,7 +34,8 @@
     "open": null,
     "total": 6,
     "open_km": null,
-    "total_km": 4
+    "total_km": 4,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {

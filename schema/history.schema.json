@@ -103,6 +103,14 @@
           "title": "Slopes Open Km",
           "type": "array"
         },
+        "slopes_open_km_estimated": {
+          "description": "Whether that run's slopes_open_km is our estimate (the report's slopes.open_km_estimated); false for runs before 17.12.2026",
+          "items": {
+            "type": "boolean"
+          },
+          "title": "Slopes Open Km Estimated",
+          "type": "array"
+        },
         "mountain_cm": {
           "items": {
             "anyOf": [
@@ -157,6 +165,7 @@
         "slopes_open",
         "slopes_total",
         "slopes_open_km",
+        "slopes_open_km_estimated",
         "mountain_cm",
         "valley_cm",
         "fresh_cm"

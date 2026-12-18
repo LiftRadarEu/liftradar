@@ -14,7 +14,7 @@
   },
   "website": "https://kjerringaasen.no",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.447059+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682734+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,12 +33,17 @@
     "open": 0,
     "total": 7,
     "open_km": 0.0,
-    "total_km": 3
+    "total_km": 3,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
     "other": {
       "open": 0,
-      "total": 3
+      "total": 2
     }
   },
   "slopes_by_difficulty": {
@@ -46,13 +51,15 @@
       "open": 0,
       "total": 4,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-03-03T10:38:31+01:00",

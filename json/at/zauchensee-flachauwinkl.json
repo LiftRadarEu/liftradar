@@ -17,7 +17,7 @@
   "linked_area": "snow-space-salzburg-flachauwinkl-zauchensee",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:46.697094+01:00",
+  "fetched_at": "2026-12-18T08:51:40.492434+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -29,14 +29,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 11,
+    "open": 13,
     "total": 16
   },
   "slopes": {
-    "open": 16,
+    "open": 17,
     "total": 26,
-    "open_km": null,
-    "total_km": 42
+    "open_km": 29.9,
+    "total_km": 42,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -44,11 +45,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 5,
+      "open": 6,
       "total": 6
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 5
     },
     "funicular": {
@@ -62,28 +63,32 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 6,
       "total": 8,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 9,
       "total": 11,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 0,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -121,6 +126,10 @@
       },
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

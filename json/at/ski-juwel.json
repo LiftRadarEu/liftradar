@@ -18,7 +18,7 @@
   },
   "website": "https://www.skijuwel.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:42:24.832226+01:00",
+  "fetched_at": "2026-12-18T08:52:09.603264+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -30,14 +30,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 22,
+    "open": 34,
     "total": 43
   },
   "slopes": {
-    "open": 41,
+    "open": 53,
     "total": 74,
-    "open_km": 64.3,
-    "total_km": 114
+    "open_km": 82.0,
+    "total_km": 114,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -45,42 +46,46 @@
       "total": 4
     },
     "chairlift": {
-      "open": 6,
+      "open": 7,
       "total": 7
     },
     "drag_lift": {
-      "open": 6,
+      "open": 16,
       "total": 22
     },
     "gondola": {
-      "open": 8,
+      "open": 9,
       "total": 10
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 13,
+      "open": 18,
       "total": 22,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 24,
+      "open": 27,
       "total": 35,
-      "open_km": 38.5,
-      "total_km": 56
+      "open_km": 42.2,
+      "total_km": 56,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 6,
       "total": 11,
-      "open_km": 1.5,
-      "total_km": 13
+      "open_km": 8.6,
+      "total_km": 13,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 2,
       "total": 6,
       "open_km": 5.0,
-      "total_km": 17
+      "total_km": 17,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -110,9 +115,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

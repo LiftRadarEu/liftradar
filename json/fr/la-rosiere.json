@@ -16,7 +16,7 @@
   "website": "https://www.larosiere.net",
   "linked_area": "espace-san-bernardo",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.436296+01:00",
+  "fetched_at": "2026-12-18T08:51:37.678104+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,14 +28,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 17,
+    "open": 20,
     "total": 20
   },
   "slopes": {
     "open": 31,
     "total": 40,
-    "open_km": null,
-    "total_km": 64
+    "open_km": 49.7,
+    "total_km": 64,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -43,11 +44,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 9,
+      "open": 10,
       "total": 10
     },
     "drag_lift": {
-      "open": 7,
+      "open": 9,
       "total": 9
     }
   },
@@ -56,19 +57,22 @@
       "open": 19,
       "total": 21,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 12,
       "total": 15,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -96,9 +100,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -119,6 +123,10 @@
       },
       {
         "url": "https://www.lathuile.it/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

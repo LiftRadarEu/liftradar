@@ -16,7 +16,7 @@
   },
   "website": "https://www.grapa.ski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.432943+01:00",
+  "fetched_at": "2026-12-18T08:51:37.676482+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
@@ -35,7 +35,8 @@
     "open": 7,
     "total": 11,
     "open_km": 3.8,
-    "total_km": 5
+    "total_km": 5,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -56,13 +57,15 @@
       "open": 4,
       "total": 8,
       "open_km": 1.3,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 3,
       "total": 3,
       "open_km": 2.5,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

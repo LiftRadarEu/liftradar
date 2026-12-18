@@ -19,7 +19,7 @@
   "website": "https://www.lesarcs.com",
   "linked_area": "paradiski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.434285+01:00",
+  "fetched_at": "2026-12-18T08:51:37.677114+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 230,
@@ -81,10 +81,11 @@
     "total": 52
   },
   "slopes": {
-    "open": 87,
+    "open": 91,
     "total": 115,
-    "open_km": null,
-    "total_km": 200
+    "open_km": 162.8,
+    "total_km": 200,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
@@ -114,22 +115,25 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 58,
+      "open": 60,
       "total": 63,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 26,
       "total": 35,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 5,
       "total": 17,
-      "open_km": 4.7,
-      "total_km": 22
+      "open_km": 6.0,
+      "total_km": 22,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -157,9 +161,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -176,6 +180,10 @@
     "resort_info": [
       {
         "url": "https://www.lesarcs.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

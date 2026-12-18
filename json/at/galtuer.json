@@ -15,7 +15,7 @@
   "website": "https://www.galtuer.com",
   "ski_region": "silvretta-skipass",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:14.021059+01:00",
+  "fetched_at": "2026-12-18T08:52:56.419766+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 85,
@@ -27,26 +27,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
+    "open": 2,
     "total": 9
   },
   "slopes": {
     "open": 15,
     "total": 26,
     "open_km": 25.9,
-    "total_km": 42
+    "total_km": 42,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 3,
+      "open": 0,
       "total": 3
     },
     "drag_lift": {
-      "open": 3,
+      "open": 2,
       "total": 4
     },
     "gondola": {
-      "open": 2,
+      "open": 0,
       "total": 2
     }
   },
@@ -55,28 +56,32 @@
       "open": 0,
       "total": 4,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 4,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 10,
       "total": 13,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 5,
       "open_km": 2.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T10:00:20+01:00",
+  "lifts_updated_at": "2026-12-18T08:41:50+01:00",
   "details": "json/at/galtuer.details.json",
   "lift_history": "history/at/galtuer.lifts.json",
   "season": null,
@@ -103,9 +108,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

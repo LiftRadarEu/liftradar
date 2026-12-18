@@ -14,7 +14,7 @@
   },
   "website": "https://knaben.no/knaben-alpinsenter/",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.447751+01:00",
+  "fetched_at": "2026-12-17T09:40:51.401217+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,8 @@
     "open": 0,
     "total": 3,
     "open_km": 0.0,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "other": {
@@ -46,7 +47,8 @@
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2024-02-18T12:43:02+01:00",

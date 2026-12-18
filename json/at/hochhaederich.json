@@ -16,7 +16,7 @@
   },
   "website": "https://www.alpenarena.com/de",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.423970+01:00",
+  "fetched_at": "2026-12-18T08:51:37.672186+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,14 +28,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 3,
     "total": 5
   },
   "slopes": {
-    "open": 4,
+    "open": 7,
     "total": 9,
     "open_km": null,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -43,7 +44,7 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 4
     }
   },
@@ -52,19 +53,22 @@
       "open": 2,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 4,
       "total": 5,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

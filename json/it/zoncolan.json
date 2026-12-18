@@ -16,7 +16,7 @@
   },
   "website": "https://www.turismofvg.it/it/montagna365/ski-area-zoncolan",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.428392+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674394+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,14 +28,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 8,
     "total": 11
   },
   "slopes": {
-    "open": 14,
+    "open": 15,
     "total": 32,
-    "open_km": 10.1,
-    "total_km": 23
+    "open_km": 10.8,
+    "total_km": 23,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -43,7 +44,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 2,
+      "open": 4,
       "total": 5
     },
     "drag_lift": {
@@ -60,55 +61,35 @@
       "open": 11,
       "total": 13,
       "open_km": 8.0,
-      "total_km": 9
+      "total_km": 9,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 4,
       "total": 13,
-      "open_km": 2.0,
-      "total_km": 11
+      "open_km": 2.8,
+      "total_km": 11,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 6,
       "open_km": 0.0,
-      "total_km": 5
+      "total_km": 5,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-13T16:41:08+01:00",
+  "lifts_updated_at": "2026-12-17T16:37:53+01:00",
   "details": "json/it/zoncolan.details.json",
   "lift_history": "history/it/zoncolan.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "IT-36-UD-02",
-    "region": "ALPI CARNICHE ORIENTALI",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wind_slab"
-    ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://bollettini.aineva.it/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

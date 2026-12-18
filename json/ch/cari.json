@@ -14,7 +14,7 @@
   },
   "website": "https://www.cari.swiss",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.424935+01:00",
+  "fetched_at": "2026-12-17T09:40:51.386781+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -43,7 +43,8 @@
     "open": 0,
     "total": 11,
     "open_km": 0.0,
-    "total_km": 19
+    "total_km": 19,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -60,7 +61,8 @@
       "open": 0,
       "total": 11,
       "open_km": 0.0,
-      "total_km": 19
+      "total_km": 19,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-11T14:32:24+01:00",

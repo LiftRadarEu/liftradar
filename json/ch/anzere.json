@@ -52,7 +52,8 @@
     "open": 12,
     "total": 35,
     "open_km": null,
-    "total_km": 58
+    "total_km": 58,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -77,31 +78,36 @@
       "open": 4,
       "total": 10,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 6,
       "total": 13,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 6,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 0,
       "total": 5,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "other": {
       "open": 1,
       "total": 1,
       "open_km": 1.0,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T10:30:00+01:00",

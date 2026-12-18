@@ -18,7 +18,7 @@
   },
   "website": "https://www.queyras-montagne.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.435412+01:00",
+  "fetched_at": "2026-12-18T08:51:37.677672+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -103,26 +103,27 @@
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 18,
     "total": 32
   },
   "slopes": {
-    "open": 35,
+    "open": 36,
     "total": 77,
     "open_km": null,
-    "total_km": 125
+    "total_km": 125,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 3,
       "total": 3
     },
     "chairlift": {
-      "open": 0,
+      "open": 4,
       "total": 5
     },
     "drag_lift": {
-      "open": 0,
+      "open": 11,
       "total": 24
     }
   },
@@ -131,19 +132,22 @@
       "open": 23,
       "total": 41,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 12,
       "total": 30,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 6,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -157,22 +161,16 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": 2400,
-        "period": "all_day"
-      },
-      {
         "level": "moderate",
-        "lower_bound": 2400,
+        "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-17T16:00:00+01:00",
+    "valid_from": "2026-12-17T16:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

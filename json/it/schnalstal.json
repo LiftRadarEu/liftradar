@@ -17,7 +17,7 @@
   "website": "https://www.schnalstal.com",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427879+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674135+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -46,7 +46,8 @@
     "open": 14,
     "total": 22,
     "open_km": null,
-    "total_km": 42
+    "total_km": 42,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -80,12 +81,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -94,9 +95,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

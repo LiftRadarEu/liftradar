@@ -15,7 +15,7 @@
   "website": "https://www.alpecimbra.it",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427741+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674061+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -34,7 +34,8 @@
     "open": null,
     "total": 74,
     "open_km": 53.0,
-    "total_km": 74
+    "total_km": 74,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -59,19 +60,22 @@
       "open": null,
       "total": 37,
       "open_km": 30.0,
-      "total_km": 37
+      "total_km": 37,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": null,
       "total": 33,
       "open_km": 23.0,
-      "total_km": 33
+      "total_km": 33,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": null,
       "total": 4,
       "open_km": 0.0,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -79,20 +83,29 @@
   "avalanche": {
     "region_id": "IT-32-TN-06",
     "region": "Folgaria - Lavarone",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
-    "problems": [],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "problems": [
+      "wind_slab",
+      "new_snow"
+    ],
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

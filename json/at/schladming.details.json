@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "schladming",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.424387+01:00",
+  "fetched_at": "2026-12-18T08:51:37.672404+01:00",
   "updated_at": null,
   "source": "https://www.schladming-dachstein.at/",
   "lifts": [
@@ -85,7 +85,7 @@
       "id": "lift-hopsi-express",
       "ref": null,
       "name": "Hopsi Express",
-      "type": "other",
+      "type": "funicular",
       "status": "open",
       "length_m": null,
       "map_length_m": 190,
@@ -1387,9 +1387,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": 2080,
-      "map_bottom_m": 920,
-      "map_top_m": 1382
+      "map_length_m": 3730,
+      "map_bottom_m": 1332,
+      "map_top_m": 1722
     },
     {
       "id": "slope-6a-skiweg-kaiblingalm",
@@ -1483,9 +1483,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 3730,
-      "map_bottom_m": 1332,
-      "map_top_m": 1722
+      "map_length_m": 2080,
+      "map_bottom_m": 920,
+      "map_top_m": 1382
     },
     {
       "id": "slope-1-gasselhohe-abfahrt-weltcupstrecke",

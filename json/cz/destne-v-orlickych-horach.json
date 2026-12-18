@@ -14,7 +14,7 @@
   },
   "website": "https://www.skidestne.cz",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.432048+01:00",
+  "fetched_at": "2026-12-18T08:51:37.676062+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 180,
@@ -33,7 +33,8 @@
     "open": 8,
     "total": 11,
     "open_km": 3.9,
-    "total_km": 6
+    "total_km": 6,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -54,19 +55,22 @@
       "open": 6,
       "total": 8,
       "open_km": 2.1,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 1,
       "total": 1,
       "open_km": 0.8,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 2,
       "open_km": 0.9,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

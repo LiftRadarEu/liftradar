@@ -349,13 +349,20 @@
           ],
           "default": null,
           "title": "Total Km"
+        },
+        "open_km_estimated": {
+          "default": false,
+          "description": "open_km is our estimate, not the resort's figure: the open slopes' share of the slope lengths measured on the map (OpenSkiData, © OpenStreetMap contributors, ODbL) times total_km, the slopes without a length counted as long as the resort's others of their difficulty. Always false when open_km is null or 0",
+          "title": "Open Km Estimated",
+          "type": "boolean"
         }
       },
       "required": [
         "open",
         "total",
         "open_km",
-        "total_km"
+        "total_km",
+        "open_km_estimated"
       ],
       "title": "SlopeCounts",
       "type": "object"
@@ -793,6 +800,7 @@
               "carpet",
               "funicular",
               "metro",
+              "railway",
               "other"
             ]
           },

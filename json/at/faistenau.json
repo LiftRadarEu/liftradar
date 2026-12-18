@@ -14,7 +14,7 @@
   },
   "website": "https://www.oberwaldlift-faistenau.at",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:46.695630+01:00",
+  "fetched_at": "2026-12-17T09:40:54.024656+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,8 @@
     "open": null,
     "total": null,
     "open_km": 0.0,
-    "total_km": 1
+    "total_km": 1,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

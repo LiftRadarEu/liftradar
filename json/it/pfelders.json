@@ -18,40 +18,40 @@
   "website": "https://www.pfelders.info",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427999+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674191+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 45,
-    "valley_cm": 30,
-    "fresh_cm": 22,
-    "last_snowfall": "2026-12-11",
+    "mountain_cm": 73,
+    "valley_cm": 40,
+    "fresh_cm": 10,
+    "last_snowfall": "2026-12-18",
     "condition": null,
     "condition_type": null,
     "stations": [
       {
-        "name": "Grünboden",
+        "name": "Pfelders Karjoch",
         "elevation_m": null,
-        "depth_cm": 45,
-        "fresh_cm": 20,
-        "temperature_c": -2.4,
+        "depth_cm": 73,
+        "fresh_cm": 8,
+        "temperature_c": -4.0,
         "condition": null,
         "condition_type": null
       },
       {
-        "name": "Pfelders Karjoch",
+        "name": "Grünboden",
         "elevation_m": null,
-        "depth_cm": 65,
-        "fresh_cm": 22,
-        "temperature_c": -6.0,
+        "depth_cm": 45,
+        "fresh_cm": 10,
+        "temperature_c": -2.2,
         "condition": null,
         "condition_type": null
       },
       {
         "name": "Pfelders town",
         "elevation_m": null,
-        "depth_cm": 30,
-        "fresh_cm": 15,
-        "temperature_c": -0.9,
+        "depth_cm": 40,
+        "fresh_cm": 10,
+        "temperature_c": -1.0,
         "condition": null,
         "condition_type": null
       }
@@ -65,15 +65,16 @@
     "open": 10,
     "total": 13,
     "open_km": null,
-    "total_km": 18
+    "total_km": 18,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
-    "drag_lift": {
-      "open": 1,
+    "chairlift": {
+      "open": 2,
       "total": 2
     },
-    "other": {
-      "open": 2,
+    "drag_lift": {
+      "open": 1,
       "total": 2
     }
   },
@@ -85,29 +86,41 @@
   "avalanche": {
     "region_id": "IT-32-BZ-07-01",
     "region": "Upper Passeier Valley",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
+        "upper_bound": "treeline",
+        "period": "earlier"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": "treeline",
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

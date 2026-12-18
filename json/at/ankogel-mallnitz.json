@@ -14,31 +14,32 @@
     "lon": 13.1706
   },
   "website": "https://www.ankogel-mallnitz.at",
-  "status": "closed",
-  "fetched_at": "2026-12-17T13:42:47.972811+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T08:52:34.883991+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 60,
+    "valley_cm": 50,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
-    "condition": null,
-    "condition_type": null,
+    "condition": "griffig",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 4,
     "total": 6
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 12,
-    "open_km": 0.0,
-    "total_km": 13
+    "open_km": 4.0,
+    "total_km": 13,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-16T12:31:39+01:00",
+  "lifts_updated_at": "2026-12-18T08:23:23+01:00",
   "season": {
     "opens": {
       "date": "2026-12-18",

@@ -15,7 +15,7 @@
   },
   "website": "https://www.christlum.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:18.904610+01:00",
+  "fetched_at": "2026-12-18T08:53:03.039166+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -31,7 +31,8 @@
     "open": null,
     "total": 10,
     "open_km": 0.0,
-    "total_km": 27
+    "total_km": 27,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
@@ -60,9 +61,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

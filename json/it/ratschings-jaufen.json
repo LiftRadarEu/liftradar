@@ -16,7 +16,7 @@
   "website": "https://www.ratschings-jaufen.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427954+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674169+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 15,
@@ -31,7 +31,7 @@
         "elevation_m": null,
         "depth_cm": 15,
         "fresh_cm": null,
-        "temperature_c": -1.8,
+        "temperature_c": 1.9,
         "condition": null,
         "condition_type": null
       },
@@ -40,7 +40,7 @@
         "elevation_m": null,
         "depth_cm": 50,
         "fresh_cm": null,
-        "temperature_c": -1.5,
+        "temperature_c": -2.0,
         "condition": null,
         "condition_type": null
       }
@@ -53,8 +53,9 @@
   "slopes": {
     "open": 15,
     "total": 24,
-    "open_km": null,
-    "total_km": 28
+    "open_km": 17.5,
+    "total_km": 28,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "drag_lift": {
@@ -74,29 +75,41 @@
   "avalanche": {
     "region_id": "IT-32-BZ-04-02",
     "region": "Ratschings",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
+        "upper_bound": "treeline",
+        "period": "earlier"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": "treeline",
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -117,6 +130,10 @@
     "resort_info": [
       {
         "url": "https://www.ratschings-jaufen.it/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

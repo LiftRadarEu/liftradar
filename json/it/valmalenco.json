@@ -15,7 +15,7 @@
   },
   "website": "https://www.sondrioevalmalenco.it/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.428956+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674677+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,8 +33,9 @@
   "slopes": {
     "open": 12,
     "total": 18,
-    "open_km": null,
-    "total_km": 50
+    "open_km": 34.0,
+    "total_km": 50,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
@@ -55,19 +56,22 @@
       "open": 7,
       "total": 8,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 5,
       "total": 7,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-16T18:26:00+01:00",
@@ -77,29 +81,29 @@
   "avalanche": {
     "region_id": "IT-25-SO-02",
     "region": "RETICHE CENTRALI",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
-        "level": "moderate",
-        "lower_bound": 1800,
+        "level": "considerable",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow",
-      "persistent_weak_layers"
+      "wind_slab",
+      "new_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -116,6 +120,10 @@
     "resort_info": [
       {
         "url": "https://www.sondrioevalmalenco.it/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

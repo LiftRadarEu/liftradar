@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alta-badia",
   "country": "it",
-  "fetched_at": "2026-12-17T13:41:43.427051+01:00",
-  "updated_at": "2026-12-17T09:20:16.924374+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673679+01:00",
+  "updated_at": "2026-12-18T07:21:08.376452+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -761,7 +761,7 @@
       "ref": null,
       "name": "Pezzei",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 438,
       "map_length_m": 450,
       "capacity_per_hour": 900,
@@ -1895,7 +1895,7 @@
       "name": "Pezzei",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 469,
       "map_length_m": 420,
       "map_bottom_m": 1612,

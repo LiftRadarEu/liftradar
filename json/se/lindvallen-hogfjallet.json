@@ -16,10 +16,10 @@
   },
   "website": "https://salenfjallen.se/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.448402+01:00",
+  "fetched_at": "2026-12-18T08:51:37.683397+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 70,
+    "mountain_cm": 93,
     "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
@@ -28,47 +28,51 @@
     "stations": []
   },
   "lifts": {
-    "open": 28,
-    "total": 57
+    "open": 34,
+    "total": 60
   },
   "slopes": {
-    "open": 24,
+    "open": 26,
     "total": 48,
     "open_km": null,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 4,
+      "open": 5,
       "total": 7
     },
     "chairlift": {
-      "open": 2,
-      "total": 4
+      "open": 0,
+      "total": 6
     },
     "drag_lift": {
-      "open": 22,
-      "total": 46
+      "open": 29,
+      "total": 47
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 20,
+      "open": 22,
       "total": 33,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 4,
       "total": 12,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

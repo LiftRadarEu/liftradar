@@ -15,7 +15,7 @@
   "website": "https://www.meribel.net",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.434184+01:00",
+  "fetched_at": "2026-12-18T08:51:37.677067+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 113,
@@ -64,14 +64,15 @@
     ]
   },
   "lifts": {
-    "open": 35,
+    "open": 36,
     "total": 41
   },
   "slopes": {
-    "open": 57,
+    "open": 59,
     "total": 78,
-    "open_km": null,
-    "total_km": 150
+    "open_km": 113.1,
+    "total_km": 150,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -79,7 +80,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 14,
+      "open": 15,
       "total": 17
     },
     "drag_lift": {
@@ -96,19 +97,22 @@
       "open": 34,
       "total": 38,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 19,
+      "open": 21,
       "total": 30,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 4,
       "total": 10,
       "open_km": 4.4,
-      "total_km": 13
+      "total_km": 13,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -136,9 +140,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -155,6 +159,10 @@
     "resort_info": [
       {
         "url": "https://www.meribel.net/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

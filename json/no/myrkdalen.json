@@ -14,58 +14,66 @@
   },
   "website": "https://www.norwaysbest.com/nn/myrkdalen/skisenter",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.446117+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682230+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 55,
     "valley_cm": 50,
-    "fresh_cm": 14,
+    "fresh_cm": 6,
     "last_snowfall": null,
     "condition": "Nysnø og nypreparert",
     "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 11
   },
   "slopes": {
-    "open": 7,
+    "open": 8,
     "total": 26,
-    "open_km": null,
-    "total_km": 29
+    "open_km": 8.4,
+    "total_km": 29,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
-    "drag_lift": {
-      "open": 2,
-      "total": 8
+    "carpet": {
+      "open": 1,
+      "total": 1
     },
-    "other": {
+    "chairlift": {
+      "open": 2,
+      "total": 2
+    },
+    "drag_lift": {
       "open": 3,
-      "total": 3
+      "total": 8
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 6,
       "total": 15,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
       "total": 8,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T06:57:05+01:00",
+  "lifts_updated_at": "2026-12-18T06:46:16+01:00",
   "details": "json/no/myrkdalen.details.json",
   "lift_history": "history/no/myrkdalen.lifts.json",
   "season": {
@@ -96,9 +104,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-16T15:33:22+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-17T23:59:59+01:00"
+    "published_at": "2026-12-17T15:29:26+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-18T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {
@@ -115,6 +123,10 @@
     "resort_info": [
       {
         "url": "https://www.norwaysbest.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

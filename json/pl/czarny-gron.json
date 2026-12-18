@@ -16,7 +16,7 @@
   "website": "https://www.czarnygron.pl",
   "ski_region": "grupa-pingwina",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.433306+01:00",
+  "fetched_at": "2026-12-18T08:51:37.676677+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,17 +34,22 @@
   "slopes": {
     "open": 4,
     "total": 5,
-    "open_km": null,
-    "total_km": 3
+    "open_km": 2.9,
+    "total_km": 3,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
     "chairlift": {
       "open": 2,
       "total": 2
     },
     "other": {
-      "open": 2,
-      "total": 2
+      "open": 1,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
@@ -52,19 +57,22 @@
       "open": 1,
       "total": 1,
       "open_km": 1.3,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 1,
       "total": 1,
       "open_km": 0.8,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     },
     "other": {
       "open": 2,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

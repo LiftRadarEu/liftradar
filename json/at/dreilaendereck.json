@@ -16,7 +16,7 @@
   },
   "website": "https://www.3laendereck.at",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:42:56.737007+01:00",
+  "fetched_at": "2026-12-16T09:42:09.914932+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -35,7 +35,8 @@
     "open": 0,
     "total": 9,
     "open_km": 0.0,
-    "total_km": 15
+    "total_km": 15,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -52,19 +53,22 @@
       "open": 0,
       "total": 6,
       "open_km": 0.0,
-      "total_km": 5
+      "total_km": 5,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 6
+      "total_km": 6,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-15T15:15:50+01:00",

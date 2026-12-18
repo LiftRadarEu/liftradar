@@ -21,7 +21,7 @@
   "linked_area": "sella-ronda",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427068+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673690+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -59,7 +59,8 @@
     "open": 109,
     "total": 124,
     "open_km": 111.6,
-    "total_km": 130
+    "total_km": 130,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -92,19 +93,22 @@
       "open": 42,
       "total": 50,
       "open_km": 27.9,
-      "total_km": 32
+      "total_km": 32,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 56,
       "total": 61,
       "open_km": 72.1,
-      "total_km": 80
+      "total_km": 80,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 11,
       "total": 13,
       "open_km": 11.6,
-      "total_km": 18
+      "total_km": 18,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T11:00:33.147519+01:00",
@@ -125,22 +129,34 @@
   "avalanche": {
     "region_id": "IT-32-BZ-18-02",
     "region": "Gröden Dolomites",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

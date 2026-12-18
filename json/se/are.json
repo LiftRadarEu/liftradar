@@ -18,7 +18,7 @@
   },
   "website": "https://aresweden.com/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.448371+01:00",
+  "fetched_at": "2026-12-18T08:51:37.683379+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 109,
@@ -30,14 +30,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 9,
-    "total": 49
+    "open": 36,
+    "total": 48
   },
   "slopes": {
-    "open": 13,
+    "open": 41,
     "total": 85,
     "open_km": null,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -45,15 +46,15 @@
       "total": 1
     },
     "carpet": {
-      "open": 1,
+      "open": 4,
       "total": 4
     },
     "chairlift": {
-      "open": 3,
+      "open": 8,
       "total": 8
     },
     "drag_lift": {
-      "open": 3,
+      "open": 23,
       "total": 33
     },
     "funicular": {
@@ -63,30 +64,29 @@
     "gondola": {
       "open": 0,
       "total": 1
-    },
-    "other": {
-      "open": 1,
-      "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 30,
       "total": 51,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 11,
       "total": 30,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

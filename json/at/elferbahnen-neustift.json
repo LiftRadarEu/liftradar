@@ -14,8 +14,8 @@
     "lon": 11.3189
   },
   "website": "https://www.elfer.at",
-  "status": "closed",
-  "fetched_at": "2026-12-17T13:43:12.480113+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T08:52:54.580383+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,18 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 4
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 4,
-    "open_km": 0.0,
-    "total_km": 1
+    "open_km": 0.5,
+    "total_km": 1,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-16T17:02:00+01:00",
+  "lifts_updated_at": "2026-12-17T19:16:00+01:00",
   "season": {
     "opens": {
       "date": "2026-12-18",
@@ -70,9 +71,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

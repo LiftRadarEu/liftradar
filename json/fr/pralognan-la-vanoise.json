@@ -14,7 +14,7 @@
   },
   "website": "https://www.pralognan.com",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.437449+01:00",
+  "fetched_at": "2026-12-17T09:40:51.394953+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,8 @@
     "open": 0,
     "total": 25,
     "open_km": 0.0,
-    "total_km": 26
+    "total_km": 26,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

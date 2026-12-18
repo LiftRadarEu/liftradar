@@ -13,7 +13,7 @@
   },
   "website": "https://www.vsa.no",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.447815+01:00",
+  "fetched_at": "2026-12-18T08:51:37.683140+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,12 +32,17 @@
     "open": 0,
     "total": 3,
     "open_km": 0.0,
-    "total_km": 1
+    "total_km": 1,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 2
+    },
     "other": {
       "open": 0,
-      "total": 3
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
@@ -45,7 +50,8 @@
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2024-02-05T17:24:27+01:00",

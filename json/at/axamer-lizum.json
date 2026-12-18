@@ -14,7 +14,7 @@
   },
   "website": "https://www.axamer-lizum.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:42:38.803675+01:00",
+  "fetched_at": "2026-12-18T08:52:27.898186+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -26,14 +26,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 4,
     "total": 10
   },
   "slopes": {
     "open": 11,
     "total": 32,
     "open_km": 15.3,
-    "total_km": 47
+    "total_km": 47,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -45,11 +46,11 @@
       "total": 4
     },
     "funicular": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "gondola": {
-      "open": 2,
+      "open": 0,
       "total": 2
     }
   },
@@ -58,28 +59,32 @@
       "open": 0,
       "total": 8,
       "open_km": 0.0,
-      "total_km": 23
+      "total_km": 23,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 6,
       "total": 11,
       "open_km": 5.4,
-      "total_km": 8
+      "total_km": 8,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 5,
       "total": 12,
       "open_km": 9.9,
-      "total_km": 17
+      "total_km": 17,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T11:09:43+01:00",
+  "lifts_updated_at": "2026-12-18T08:49:23+01:00",
   "details": "json/at/axamer-lizum.details.json",
   "lift_history": "history/at/axamer-lizum.lifts.json",
   "season": null,
@@ -106,9 +111,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

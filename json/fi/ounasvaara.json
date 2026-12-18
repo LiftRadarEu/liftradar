@@ -14,7 +14,7 @@
   },
   "website": "https://ounasvaara.fi",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.443089+01:00",
+  "fetched_at": "2026-12-18T08:51:37.680869+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -43,7 +43,8 @@
     "open": 5,
     "total": 11,
     "open_km": null,
-    "total_km": 5
+    "total_km": 5,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": {
@@ -51,19 +52,22 @@
       "open": null,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": null,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": null,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

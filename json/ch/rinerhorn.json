@@ -13,13 +13,13 @@
   },
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
-  "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.426953+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T08:51:37.673629+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 52,
+    "valley_cm": 36,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -27,7 +27,7 @@
       {
         "name": "Bärentälli (SLF)",
         "elevation_m": 2558,
-        "depth_cm": 54,
+        "depth_cm": 52,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -36,7 +36,7 @@
       {
         "name": "Matta Frauenkirch (SLF)",
         "elevation_m": 1655,
-        "depth_cm": 37,
+        "depth_cm": 36,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -45,49 +45,54 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 5
   },
   "slopes": {
-    "open": 0,
+    "open": 9,
     "total": 17,
-    "open_km": 0.0,
-    "total_km": 56
+    "open_km": 22.1,
+    "total_km": 56,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 4,
       "total": 4
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 3,
       "total": 4,
-      "open_km": 0.0,
-      "total_km": 12
+      "open_km": 5.6,
+      "total_km": 12,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 6,
       "total": 7,
-      "open_km": 0.0,
-      "total_km": 21
+      "open_km": 16.5,
+      "total_km": 21,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 13
+      "total_km": 13,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 4,
       "open_km": 0.0,
-      "total_km": 11
+      "total_km": 11,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -97,11 +102,11 @@
   "avalanche": {
     "region_id": "CH-5231",
     "region": "Albulatal",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -111,9 +116,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

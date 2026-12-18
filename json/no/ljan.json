@@ -15,7 +15,7 @@
   },
   "website": "https://www.ljanalpin.no",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.447782+01:00",
+  "fetched_at": "2026-12-18T08:51:37.683119+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,7 +34,8 @@
     "open": 0,
     "total": 2,
     "open_km": 0.0,
-    "total_km": 1
+    "total_km": 1,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "other": {
@@ -47,13 +48,14 @@
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2025-11-19T22:22:55+01:00",
   "season": {
     "opens": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "source": null,
       "checked": null
     },

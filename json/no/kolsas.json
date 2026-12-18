@@ -13,7 +13,7 @@
   },
   "website": "https://kolsasbakken.no/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.446885+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682639+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -32,16 +32,17 @@
     "open": 2,
     "total": 4,
     "open_km": null,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
     "drag_lift": {
       "open": 1,
       "total": 3
-    },
-    "other": {
-      "open": 1,
-      "total": 1
     }
   },
   "slopes_by_difficulty": {
@@ -49,13 +50,15 @@
       "open": 2,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-05T15:46:15+01:00",

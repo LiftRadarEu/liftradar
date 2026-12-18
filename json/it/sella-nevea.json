@@ -15,7 +15,7 @@
   },
   "website": "https://www.turismofvg.it/en/mountain365/ski-area-sella-nevea",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.428367+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674383+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,7 +34,8 @@
     "open": 8,
     "total": 12,
     "open_km": 6.5,
-    "total_km": 11
+    "total_km": 11,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -59,55 +60,35 @@
       "open": 5,
       "total": 5,
       "open_km": 2.3,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
       "total": 4,
       "open_km": 3.8,
-      "total_km": 6
+      "total_km": 6,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 3,
       "open_km": 0.5,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-11T04:22:53+01:00",
   "details": "json/it/sella-nevea.details.json",
   "lift_history": "history/it/sella-nevea.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "IT-36-UD-04",
-    "region": "CANIN",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wind_slab"
-    ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://bollettini.aineva.it/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

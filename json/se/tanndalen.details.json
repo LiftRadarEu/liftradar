@@ -1,0 +1,20 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "tanndalen",
+  "country": "se",
+  "fetched_at": "2026-12-18T08:51:37.683621+01:00",
+  "updated_at": null,
+  "source": null,
+  "lifts": null,
+  "slopes": null,
+  "bottom": {
+    "lat": 62.53974,
+    "lon": 12.30635,
+    "elevation_m": 744
+  },
+  "top": {
+    "lat": 62.55105,
+    "lon": 12.23716,
+    "elevation_m": 1020
+  }
+}

@@ -12,7 +12,7 @@
   "website": "https://www.lessaisies.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.434372+01:00",
+  "fetched_at": "2026-12-18T08:51:37.677161+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 97,
@@ -49,8 +49,9 @@
   "slopes": {
     "open": 68,
     "total": 90,
-    "open_km": null,
-    "total_km": 84
+    "open_km": 65.2,
+    "total_km": 84,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -75,19 +76,22 @@
       "open": 55,
       "total": 65,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 11,
       "total": 20,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 5,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -108,9 +112,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -127,6 +131,10 @@
     "resort_info": [
       {
         "url": "https://www.lessaisies.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

@@ -16,7 +16,7 @@
   "linked_area": "campiglio-dolomiti-di-brenta",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427621+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673998+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 107,
@@ -28,14 +28,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 19,
+    "open": 18,
     "total": 21
   },
   "slopes": {
     "open": 34,
     "total": 41,
     "open_km": 52.1,
-    "total_km": 59
+    "total_km": 59,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -47,7 +48,7 @@
       "total": 2
     },
     "gondola": {
-      "open": 8,
+      "open": 7,
       "total": 8
     }
   },
@@ -56,19 +57,22 @@
       "open": 15,
       "total": 16,
       "open_km": 27.7,
-      "total_km": 29
+      "total_km": 29,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 15,
       "total": 17,
       "open_km": 20.6,
-      "total_km": 23
+      "total_km": 23,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 4,
       "total": 8,
       "open_km": 3.8,
-      "total_km": 8
+      "total_km": 8,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -78,18 +82,18 @@
   "avalanche": {
     "region_id": "IT-32-TN-04",
     "region": "Northern Brenta - Peller",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2400,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "moderate",
-        "lower_bound": 2400,
+        "level": "considerable",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -98,9 +102,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

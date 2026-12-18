@@ -15,11 +15,11 @@
   },
   "website": "https://skisaariselka.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.442799+01:00",
+  "fetched_at": "2026-12-18T08:51:37.680716+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": 37,
+    "valley_cm": 36,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -28,7 +28,7 @@
       {
         "name": "Inari Saariselkä matkailukeskus (FMI)",
         "elevation_m": null,
-        "depth_cm": 37,
+        "depth_cm": 36,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -44,7 +44,8 @@
     "open": 6,
     "total": 23,
     "open_km": null,
-    "total_km": 18
+    "total_km": 18,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": {
@@ -52,19 +53,22 @@
       "open": null,
       "total": 16,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": null,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": null,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

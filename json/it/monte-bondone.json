@@ -16,7 +16,7 @@
   "website": "https://www.skimontebondone.it",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427797+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674090+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -35,7 +35,8 @@
     "open": 7,
     "total": 15,
     "open_km": 8.6,
-    "total_km": 18
+    "total_km": 18,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -48,19 +49,22 @@
       "open": 3,
       "total": 5,
       "open_km": 2.9,
-      "total_km": 5
+      "total_km": 5,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 4,
       "total": 9,
       "open_km": 5.7,
-      "total_km": 12
+      "total_km": 12,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -70,20 +74,29 @@
   "avalanche": {
     "region_id": "IT-32-TN-03",
     "region": "Bondone and Stivo",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
-    "problems": [],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "problems": [
+      "wind_slab",
+      "new_snow"
+    ],
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

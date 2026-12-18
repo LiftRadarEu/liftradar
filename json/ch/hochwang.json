@@ -14,7 +14,7 @@
   },
   "website": "https://arosalenzerheide.swiss",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.425495+01:00",
+  "fetched_at": "2026-12-18T08:51:37.672942+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -61,7 +61,8 @@
     "open": 7,
     "total": 10,
     "open_km": 13.0,
-    "total_km": 19
+    "total_km": 19,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -78,19 +79,22 @@
       "open": 3,
       "total": 4,
       "open_km": 6.5,
-      "total_km": 10
+      "total_km": 10,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 4,
       "total": 5,
       "open_km": 6.5,
-      "total_km": 8
+      "total_km": 8,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T13:07:00+01:00",
@@ -112,11 +116,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "gliding_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -14,7 +14,7 @@
   "website": "https://montgenevre.com",
   "linked_area": "via-lattea",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.436205+01:00",
+  "fetched_at": "2026-12-17T09:40:51.394187+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,8 @@
     "open": 17,
     "total": 49,
     "open_km": null,
-    "total_km": 95
+    "total_km": 95,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -58,19 +59,22 @@
       "open": 10,
       "total": 23,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 5,
       "total": 17,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 9,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

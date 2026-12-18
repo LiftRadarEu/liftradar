@@ -15,7 +15,7 @@
   },
   "website": "https://www.fagerfjell.no/",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.447486+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682979+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,7 +34,8 @@
     "open": 0,
     "total": 6,
     "open_km": 0.0,
-    "total_km": 3
+    "total_km": 3,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
@@ -51,13 +52,15 @@
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-04-13T09:49:31+02:00",

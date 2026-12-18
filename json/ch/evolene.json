@@ -15,7 +15,7 @@
   },
   "website": "https://www.evolene-region.ch",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.425273+01:00",
+  "fetched_at": "2026-12-17T09:40:51.386995+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -44,7 +44,8 @@
     "open": 0,
     "total": 15,
     "open_km": 0.0,
-    "total_km": 45
+    "total_km": 45,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -65,25 +66,29 @@
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": 16
+      "total_km": 16,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 5,
       "open_km": 0.0,
-      "total_km": 11
+      "total_km": 11,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 6,
       "open_km": 0.0,
-      "total_km": 15
+      "total_km": 15,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-10T14:46:00+01:00",

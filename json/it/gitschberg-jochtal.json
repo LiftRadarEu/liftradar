@@ -18,7 +18,7 @@
   "website": "https://www.gitschberg-jochtal.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427286+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673838+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -73,8 +73,9 @@
   "slopes": {
     "open": 21,
     "total": 31,
-    "open_km": null,
-    "total_km": 55
+    "open_km": 43.6,
+    "total_km": 55,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
@@ -95,19 +96,22 @@
       "open": 10,
       "total": 15,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 10,
       "total": 13,
       "open_km": 26.9,
-      "total_km": 29
+      "total_km": 29,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 3,
       "open_km": 3.2,
-      "total_km": 8
+      "total_km": 8,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-16T09:00:11.224417+01:00",
@@ -134,12 +138,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -148,9 +152,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -171,6 +175,10 @@
     "resort_info": [
       {
         "url": "https://www.gitschberg-jochtal.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

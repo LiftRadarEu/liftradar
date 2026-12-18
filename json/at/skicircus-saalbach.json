@@ -19,7 +19,7 @@
   "website": "https://www.saalbach.com/de/winter",
   "ski_region": "ski-alpin-card",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:46.696748+01:00",
+  "fetched_at": "2026-12-18T08:51:40.492273+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -31,14 +31,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 66,
+    "open": 64,
     "total": 73
   },
   "slopes": {
     "open": 106,
     "total": 156,
-    "open_km": null,
-    "total_km": 270
+    "open_km": 187.2,
+    "total_km": 270,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -54,7 +55,7 @@
       "total": 17
     },
     "gondola": {
-      "open": 32,
+      "open": 30,
       "total": 32
     }
   },
@@ -63,28 +64,32 @@
       "open": 0,
       "total": 18,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 66,
       "total": 79,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 33,
       "total": 49,
       "open_km": 44.2,
-      "total_km": 63
+      "total_km": 63,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 7,
       "total": 10,
       "open_km": 7.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T12:30:37+01:00",
+  "lifts_updated_at": "2026-12-18T08:51:19+01:00",
   "details": "json/at/skicircus-saalbach.details.json",
   "lift_history": "history/at/skicircus-saalbach.lifts.json",
   "season": {
@@ -115,6 +120,10 @@
     "resort_info": [
       {
         "url": "https://www.saalbach.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

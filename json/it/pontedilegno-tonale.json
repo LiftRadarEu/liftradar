@@ -18,7 +18,7 @@
   "website": "https://www.pontedilegnotonale.com",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427683+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674032+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -34,10 +34,11 @@
     "total": 29
   },
   "slopes": {
-    "open": 26,
+    "open": 27,
     "total": 46,
-    "open_km": 36.6,
-    "total_km": 68
+    "open_km": 37.6,
+    "total_km": 68,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -59,22 +60,25 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 10,
+      "open": 11,
       "total": 14,
-      "open_km": 12.2,
-      "total_km": 18
+      "open_km": 13.1,
+      "total_km": 18,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 14,
       "total": 25,
       "open_km": 20.3,
-      "total_km": 41
+      "total_km": 41,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 7,
       "open_km": 4.2,
-      "total_km": 10
+      "total_km": 10,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -84,29 +88,29 @@
   "avalanche": {
     "region_id": "IT-25-BS-01",
     "region": "ADAMELLO",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
-        "level": "moderate",
-        "lower_bound": 1800,
+        "level": "considerable",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow",
-      "persistent_weak_layers"
+      "wind_slab",
+      "new_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

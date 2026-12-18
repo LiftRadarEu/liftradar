@@ -14,7 +14,7 @@
   },
   "website": "https://www.weissensee.com",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.423544+01:00",
+  "fetched_at": "2026-12-16T09:41:03.537810+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,8 @@
     "open": 0,
     "total": 5,
     "open_km": 0.0,
-    "total_km": 7
+    "total_km": 7,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -54,19 +55,22 @@
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-15T15:15:49+01:00",

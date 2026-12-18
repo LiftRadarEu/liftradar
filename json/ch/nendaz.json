@@ -16,7 +16,7 @@
   "website": "https://www.nendaz.ch",
   "linked_area": "4-vallees",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.426029+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673180+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 15,
@@ -63,7 +63,8 @@
     "open": 4,
     "total": 23,
     "open_km": 9.9,
-    "total_km": 48
+    "total_km": 48,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -96,28 +97,32 @@
       "open": 2,
       "total": 7,
       "open_km": 2.2,
-      "total_km": 6
+      "total_km": 6,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
       "total": 12,
       "open_km": 7.7,
-      "total_km": 33
+      "total_km": 33,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 6
+      "total_km": 6,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-18T08:45:00+01:00",
   "details": "json/ch/nendaz.details.json",
   "lift_history": "history/ch/nendaz.lifts.json",
   "season": {
@@ -146,12 +151,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
+      "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -14,10 +14,10 @@
   },
   "website": "https://pirineu365.cat/lamolina/inici/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.450375+01:00",
+  "fetched_at": "2026-12-18T08:51:37.684334+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 35,
+    "mountain_cm": 40,
     "valley_cm": 20,
     "fresh_cm": null,
     "last_snowfall": null,
@@ -32,8 +32,9 @@
   "slopes": {
     "open": 6,
     "total": 67,
-    "open_km": null,
-    "total_km": 71
+    "open_km": 8.8,
+    "total_km": 71,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -58,19 +59,22 @@
       "open": 4,
       "total": 38,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
       "total": 23,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 6,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -91,9 +95,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T00:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-17T23:59:59.999999+01:00"
+    "published_at": "2026-12-17T00:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-18T23:59:59.999999+01:00"
   },
   "sources": [],
   "source_details": {
@@ -107,7 +111,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

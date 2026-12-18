@@ -15,7 +15,7 @@
   },
   "website": "https://uvdal.no/skimore-uvdal/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.446477+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682431+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -34,7 +34,8 @@
     "open": 10,
     "total": 28,
     "open_km": null,
-    "total_km": 24
+    "total_km": 24,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -42,12 +43,12 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
-      "total": 1
+      "open": 2,
+      "total": 3
     },
     "other": {
-      "open": 1,
-      "total": 3
+      "open": 0,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
@@ -55,19 +56,22 @@
       "open": 6,
       "total": 19,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
       "total": 6,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-11-24T21:48:20+01:00",

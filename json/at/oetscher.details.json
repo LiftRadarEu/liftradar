@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "oetscher",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.423347+01:00",
-  "updated_at": "2026-12-17T07:40:03+01:00",
+  "fetched_at": "2026-12-18T08:51:37.671862+01:00",
+  "updated_at": "2026-12-17T19:13:21+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -134,7 +134,7 @@
       "name": "Kleine Ötscherabfahrt",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "preparation",
       "length_m": 1560,
       "map_length_m": 1180,
       "map_bottom_m": 996,
@@ -170,7 +170,7 @@
       "name": "Distelpiste FIS RTL",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "preparation",
       "length_m": 700,
       "map_length_m": 1030,
       "map_bottom_m": 1048,

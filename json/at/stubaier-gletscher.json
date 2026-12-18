@@ -14,7 +14,7 @@
   },
   "website": "https://www.stubaier-gletscher.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:41.684557+01:00",
+  "fetched_at": "2026-12-18T08:53:25.219885+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
@@ -26,14 +26,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 17,
+    "open": 11,
     "total": 25
   },
   "slopes": {
-    "open": 20,
+    "open": 16,
     "total": 36,
-    "open_km": 50.4,
-    "total_km": 108
+    "open_km": 43.9,
+    "total_km": 108,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -41,7 +42,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 6,
+      "open": 3,
       "total": 7
     },
     "drag_lift": {
@@ -49,7 +50,7 @@
       "total": 10
     },
     "gondola": {
-      "open": 5,
+      "open": 2,
       "total": 5
     }
   },
@@ -58,28 +59,32 @@
       "open": 1,
       "total": 7,
       "open_km": 5.6,
-      "total_km": 31
+      "total_km": 31,
+      "open_km_estimated": false
     },
     "easy": {
-      "open": 12,
+      "open": 10,
       "total": 17,
-      "open_km": 32.5,
-      "total_km": 39
+      "open_km": 27.4,
+      "total_km": 39,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 7,
+      "open": 5,
       "total": 11,
-      "open_km": 12.3,
-      "total_km": 24
+      "open_km": 10.9,
+      "total_km": 24,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T07:35:51+01:00",
+  "lifts_updated_at": "2026-12-18T08:47:25+01:00",
   "details": "json/at/stubaier-gletscher.details.json",
   "lift_history": "history/at/stubaier-gletscher.lifts.json",
   "season": null,
@@ -104,11 +109,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "gliding_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

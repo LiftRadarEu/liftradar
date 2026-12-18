@@ -16,7 +16,7 @@
   "website": "https://www.seiseralm.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427091+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673700+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -47,22 +47,23 @@
     ]
   },
   "lifts": {
-    "open": 18,
+    "open": 20,
     "total": 22
   },
   "slopes": {
-    "open": 54,
+    "open": 61,
     "total": 65,
-    "open_km": 52.5,
-    "total_km": 60
+    "open_km": 57.4,
+    "total_km": 60,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 15,
+      "open": 16,
       "total": 16
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "gondola": {
@@ -72,25 +73,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 24,
+      "open": 26,
       "total": 28,
-      "open_km": 18.8,
-      "total_km": 22
+      "open_km": 20.7,
+      "total_km": 22,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 27,
+      "open": 32,
       "total": 33,
-      "open_km": 31.0,
-      "total_km": 35
+      "open_km": 34.0,
+      "total_km": 35,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 3,
       "total": 4,
       "open_km": 2.7,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-15T11:20:19.925237+01:00",
+  "lifts_updated_at": "2026-12-18T07:21:08.631532+01:00",
   "details": "json/it/seiser-alm.details.json",
   "lift_history": "history/it/seiser-alm.lifts.json",
   "season": {
@@ -108,22 +112,34 @@
   "avalanche": {
     "region_id": "IT-32-BZ-18-02",
     "region": "Gröden Dolomites",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

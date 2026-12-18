@@ -15,11 +15,11 @@
   },
   "website": "https://pyha.fi",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.442917+01:00",
+  "fetched_at": "2026-12-18T08:51:37.680770+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": 33,
+    "valley_cm": 34,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -28,7 +28,7 @@
       {
         "name": "Kemijärvi lentokenttä (FMI)",
         "elevation_m": null,
-        "depth_cm": 33,
+        "depth_cm": 34,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -44,7 +44,8 @@
     "open": 5,
     "total": 18,
     "open_km": null,
-    "total_km": 15
+    "total_km": 15,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -69,19 +70,22 @@
       "open": 4,
       "total": 13,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 3,
       "open_km": 1.2,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-15T14:56:00+01:00",

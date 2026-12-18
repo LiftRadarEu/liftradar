@@ -18,7 +18,7 @@
   },
   "website": "https://pelionskicentre.gr",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.452184+01:00",
+  "fetched_at": "2026-12-18T08:51:37.685188+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -36,8 +36,9 @@
   "slopes": {
     "open": 6,
     "total": 6,
-    "open_km": null,
-    "total_km": 7
+    "open_km": 7.0,
+    "total_km": 7,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
@@ -54,7 +55,8 @@
       "open": 6,
       "total": 6,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -70,7 +72,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

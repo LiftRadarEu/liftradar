@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "feldberg",
   "country": "de",
-  "fetched_at": "2026-12-17T13:41:43.443810+01:00",
-  "updated_at": "2026-12-17T10:53:09+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681242+01:00",
+  "updated_at": "2026-12-18T08:44:00+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -353,7 +353,7 @@
       "name": "Seebuckabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 910,
       "map_bottom_m": 1273,

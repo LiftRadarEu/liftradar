@@ -16,7 +16,7 @@
   },
   "website": "https://www.brentonicoski.com",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.427778+01:00",
+  "fetched_at": "2026-12-17T09:40:51.388702+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -35,7 +35,8 @@
     "open": 0,
     "total": 26,
     "open_km": 0.0,
-    "total_km": 22
+    "total_km": 22,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -52,19 +53,22 @@
       "open": null,
       "total": null,
       "open_km": 0.0,
-      "total_km": 6
+      "total_km": 6,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": null,
       "total": null,
       "open_km": 0.0,
-      "total_km": 14
+      "total_km": 14,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": null,
       "total": null,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

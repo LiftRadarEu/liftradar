@@ -53,7 +53,8 @@
     "open": 0,
     "total": 29,
     "open_km": 0.0,
-    "total_km": 56
+    "total_km": 56,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -74,25 +75,29 @@
       "open": 0,
       "total": 13,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 8,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": 5
+      "total_km": 5,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 5,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T11:05:05+01:00",

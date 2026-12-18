@@ -14,7 +14,7 @@
   },
   "website": "https://vemdalen.se/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.448466+01:00",
+  "fetched_at": "2026-12-18T08:51:37.683423+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -26,51 +26,51 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
-    "total": 14
+    "open": 12,
+    "total": 13
   },
   "slopes": {
-    "open": 9,
+    "open": 13,
     "total": 24,
     "open_km": null,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 4,
       "total": 4
     },
     "drag_lift": {
-      "open": 3,
+      "open": 6,
       "total": 7
-    },
-    "other": {
-      "open": 0,
-      "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 6,
       "total": 11,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 5,
       "total": 7,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 6,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

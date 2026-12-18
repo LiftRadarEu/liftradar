@@ -15,7 +15,7 @@
   },
   "website": "https://www.hogevarde.no",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.446871+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682632+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,12 +34,17 @@
     "open": 0,
     "total": 5,
     "open_km": 0.0,
-    "total_km": 3
+    "total_km": 3,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
-    "other": {
+    "carpet": {
       "open": 0,
-      "total": 4
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 3
     }
   },
   "slopes_by_difficulty": {
@@ -47,13 +52,15 @@
       "open": 0,
       "total": 4,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-10-21T15:51:48+02:00",

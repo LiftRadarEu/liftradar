@@ -4,7 +4,7 @@
   "country": "de",
   "name": "Winterberg",
   "aliases": [
-    "Skiliftkarussell Winterberg"
+    "Kerngebiet Winterberg"
   ],
   "region": "Nordrhein-Westfalen",
   "location": {
@@ -12,8 +12,9 @@
     "lon": 8.498
   },
   "website": "https://www.skiliftkarussell.de",
+  "ski_region": "skiliftkarussell-winterberg",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.443607+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681140+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,7 +33,8 @@
     "open": 20,
     "total": 41,
     "open_km": 10.7,
-    "total_km": 22
+    "total_km": 22,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -53,25 +55,29 @@
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 12,
       "total": 22,
       "open_km": 5.9,
-      "total_km": 12
+      "total_km": 12,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 7,
       "total": 12,
       "open_km": 4.3,
-      "total_km": 7
+      "total_km": 7,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 4,
       "open_km": 0.4,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T08:35:47+01:00",

@@ -14,7 +14,7 @@
   },
   "website": "https://www.koralpe-kaernten.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:42:52.977871+01:00",
+  "fetched_at": "2026-12-18T08:52:39.700234+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 25,
@@ -33,7 +33,8 @@
     "open": null,
     "total": null,
     "open_km": 13.0,
-    "total_km": 18
+    "total_km": 18,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

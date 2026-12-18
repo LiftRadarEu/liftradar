@@ -12,7 +12,7 @@
   "website": "https://www.aussois.com",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.434726+01:00",
+  "fetched_at": "2026-12-18T08:51:37.677321+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -59,7 +59,8 @@
     "open": 9,
     "total": 21,
     "open_km": 25.6,
-    "total_km": 55
+    "total_km": 55,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -76,19 +77,22 @@
       "open": 7,
       "total": 11,
       "open_km": 18.7,
-      "total_km": 27
+      "total_km": 27,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
       "total": 7,
       "open_km": 6.9,
-      "total_km": 20
+      "total_km": 20,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": 9
+      "total_km": 9,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -116,9 +120,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

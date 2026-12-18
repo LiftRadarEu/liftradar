@@ -16,31 +16,31 @@
   "website": "https://www.ladurns.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427974+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674182+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 55,
-    "valley_cm": 20,
+    "mountain_cm": 20,
+    "valley_cm": 55,
     "fresh_cm": 10,
-    "last_snowfall": "2026-12-14",
+    "last_snowfall": "2026-12-18",
     "condition": null,
     "condition_type": null,
     "stations": [
-      {
-        "name": "Montain Station Ladurns",
-        "elevation_m": null,
-        "depth_cm": 55,
-        "fresh_cm": 10,
-        "temperature_c": -3.0,
-        "condition": null,
-        "condition_type": null
-      },
       {
         "name": "Vally Station Ladurns",
         "elevation_m": null,
         "depth_cm": 20,
         "fresh_cm": 10,
         "temperature_c": -1.0,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Montain Station Ladurns",
+        "elevation_m": null,
+        "depth_cm": 55,
+        "fresh_cm": 5,
+        "temperature_c": -3.0,
         "condition": null,
         "condition_type": null
       }
@@ -54,7 +54,8 @@
     "open": 5,
     "total": 10,
     "open_km": null,
-    "total_km": 18
+    "total_km": 18,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -78,29 +79,41 @@
   "avalanche": {
     "region_id": "IT-32-BZ-04-01",
     "region": "Stubai Alps South",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
+        "upper_bound": "treeline",
+        "period": "earlier"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": "treeline",
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

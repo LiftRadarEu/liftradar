@@ -15,7 +15,7 @@
   },
   "website": "https://www.rofanseilbahn.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:34.163631+01:00",
+  "fetched_at": "2026-12-18T08:53:16.982320+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -33,8 +33,9 @@
   "slopes": {
     "open": 5,
     "total": 6,
-    "open_km": null,
-    "total_km": 11
+    "open_km": 9.0,
+    "total_km": 11,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
@@ -55,25 +56,29 @@
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 2,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T09:53:50+01:00",
@@ -110,9 +115,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -133,6 +138,10 @@
     "resort_info": [
       {
         "url": "https://www.tirol.at/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

@@ -14,7 +14,7 @@
   },
   "website": "https://www.laberra.ch",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.425573+01:00",
+  "fetched_at": "2026-12-17T09:40:51.387194+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -43,7 +43,8 @@
     "open": 0,
     "total": 10,
     "open_km": 0.0,
-    "total_km": 20
+    "total_km": 20,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -64,13 +65,15 @@
       "open": 0,
       "total": 5,
       "open_km": 0.0,
-      "total_km": 9
+      "total_km": 9,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 5,
       "open_km": 0.0,
-      "total_km": 12
+      "total_km": 12,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T04:03:00+01:00",

@@ -15,7 +15,7 @@
   "website": "https://pila.it",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427410+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673899+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -32,9 +32,10 @@
   },
   "slopes": {
     "open": 21,
-    "total": 38,
+    "total": 37,
     "open_km": null,
-    "total_km": 70
+    "total_km": 70,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -55,26 +56,15 @@
     }
   },
   "slopes_by_difficulty": {
-    "easy": {
-      "open": 5,
-      "total": 8,
+    "other": {
+      "open": 21,
+      "total": 37,
       "open_km": null,
-      "total_km": null
-    },
-    "intermediate": {
-      "open": 14,
-      "total": 24,
-      "open_km": null,
-      "total_km": null
-    },
-    "difficult": {
-      "open": 2,
-      "total": 6,
-      "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T08:00:00+01:00",
+  "lifts_updated_at": "2026-12-18T08:30:00+01:00",
   "details": "json/it/pila.details.json",
   "lift_history": "history/it/pila.lifts.json",
   "season": {
@@ -88,26 +78,38 @@
   "avalanche": {
     "region_id": "IT-23-AO-04",
     "region": "A - POLLEIN SAINT MARCEL",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
-    "problems": [],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.lovevda.it/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://pila.it/",
         "attribution_required": null
       },
       {

@@ -16,7 +16,7 @@
   "website": "https://www.oetztal.com/en/regions-villages/oetz-region",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:19.044732+01:00",
+  "fetched_at": "2026-12-18T08:53:03.411164+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -35,7 +35,8 @@
     "open": 14,
     "total": 20,
     "open_km": 34.9,
-    "total_km": 41
+    "total_km": 41,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -60,25 +61,29 @@
       "open": 4,
       "total": 4,
       "open_km": 12.0,
-      "total_km": 12
+      "total_km": 12,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 6,
       "total": 7,
       "open_km": 18.5,
-      "total_km": 22
+      "total_km": 22,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 3,
       "total": 3,
       "open_km": 4.0,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 1,
       "total": 6,
       "open_km": 0.4,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -108,9 +113,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

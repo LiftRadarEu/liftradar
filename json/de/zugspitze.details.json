@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zugspitze",
   "country": "de",
-  "fetched_at": "2026-12-17T13:41:43.443767+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681219+01:00",
   "updated_at": "2026-12-16T16:53:17+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
@@ -55,7 +55,7 @@
       "id": "L_34424",
       "ref": null,
       "name": "Zahnradbahn",
-      "type": "funicular",
+      "type": "railway",
       "status": "open",
       "length_m": 19000,
       "map_length_m": null,

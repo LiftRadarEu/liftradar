@@ -15,26 +15,27 @@
   "website": "https://www.skiresort.cz",
   "ski_region": "skiresort-cerna-hora-pec",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.431924+01:00",
+  "fetched_at": "2026-12-18T08:51:37.675996+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
     "valley_cm": 80,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "mokrý",
-    "condition_type": "wet",
+    "condition": "zmrzlý",
+    "condition_type": "hard",
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 7,
     "total": 13
   },
   "slopes": {
-    "open": 7,
+    "open": 10,
     "total": 18,
-    "open_km": 8.9,
-    "total_km": 18
+    "open_km": 9.6,
+    "total_km": 18,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -42,11 +43,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 1,
+      "open": 3,
       "total": 8
     },
     "gondola": {
@@ -56,22 +57,25 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 4,
       "total": 10,
-      "open_km": 0.5,
-      "total_km": 6
+      "open_km": 1.2,
+      "total_km": 6,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 6,
       "total": 7,
       "open_km": 8.4,
-      "total_km": 10
+      "total_km": 10,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -94,9 +98,9 @@
     "problems": [
       "wet_snow"
     ],
-    "published_at": "2026-12-17T07:32:00+01:00",
-    "valid_from": "2026-12-17T07:32:00+01:00",
-    "valid_until": "2026-12-18T07:32:00+01:00"
+    "published_at": "2026-12-18T07:32:00+01:00",
+    "valid_from": "2026-12-18T07:32:00+01:00",
+    "valid_until": "2026-12-19T07:32:00+01:00"
   },
   "sources": [],
   "source_details": {

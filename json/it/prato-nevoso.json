@@ -14,7 +14,7 @@
   "website": "https://pratonevoso.com/",
   "linked_area": "mondole-ski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.428727+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674556+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,8 +32,9 @@
   "slopes": {
     "open": 6,
     "total": 14,
-    "open_km": null,
-    "total_km": 36
+    "open_km": 17.0,
+    "total_km": 36,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -41,14 +42,10 @@
       "total": 2
     },
     "chairlift": {
-      "open": 1,
-      "total": 1
+      "open": 2,
+      "total": 2
     },
     "gondola": {
-      "open": 1,
-      "total": 1
-    },
-    "other": {
       "open": 1,
       "total": 1
     }
@@ -58,19 +55,22 @@
       "open": 3,
       "total": 6,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 3,
       "total": 5,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-10T17:26:00+01:00",
@@ -80,20 +80,29 @@
   "avalanche": {
     "region_id": "IT-21-CN-01",
     "region": "Alpi Cozie Sud di confine",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
-    "problems": [],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "problems": [
+      "new_snow",
+      "wind_slab"
+    ],
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -110,6 +119,10 @@
     "resort_info": [
       {
         "url": "https://www.visitcuneese.it/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

@@ -13,7 +13,7 @@
   },
   "website": "https://www.obertauern.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:46.696313+01:00",
+  "fetched_at": "2026-12-18T08:51:40.492081+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 105,
@@ -31,8 +31,9 @@
   "slopes": {
     "open": 65,
     "total": 86,
-    "open_km": null,
-    "total_km": 100
+    "open_km": 79.2,
+    "total_km": 100,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -57,31 +58,36 @@
       "open": 1,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 38,
       "total": 41,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 21,
       "total": 34,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 5,
       "total": 9,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T10:37:58+01:00",
@@ -104,6 +110,10 @@
     "resort_info": [
       {
         "url": "https://info.obertauern.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

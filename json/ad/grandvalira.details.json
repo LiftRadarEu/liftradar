@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grandvalira",
   "country": "ad",
-  "fetched_at": "2026-12-17T13:41:43.451550+01:00",
-  "updated_at": "2026-12-17T08:27:00+01:00",
+  "fetched_at": "2026-12-18T08:51:37.684909+01:00",
+  "updated_at": "2026-12-18T08:23:00+01:00",
   "source": "https://www.grandvalira.com/",
   "lifts": [
     {
@@ -551,7 +551,7 @@
       "ref": null,
       "name": "TLC Espiolets",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

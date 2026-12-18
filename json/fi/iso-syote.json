@@ -14,7 +14,7 @@
   },
   "website": "https://www.isosyote.fi",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.442895+01:00",
+  "fetched_at": "2026-12-18T08:51:37.680760+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -43,7 +43,8 @@
     "open": 4,
     "total": 18,
     "open_km": 3.4,
-    "total_km": 13
+    "total_km": 13,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {

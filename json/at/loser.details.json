@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "loser",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.423173+01:00",
-  "updated_at": "2026-12-17T08:30:40+01:00",
+  "fetched_at": "2026-12-18T08:51:37.671755+01:00",
+  "updated_at": "2026-12-18T08:30:34+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 120,
       "capacity_per_hour": 700,
       "bottom_m": 860,
       "top_m": 880,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 868,
+      "map_top_m": 889,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 3600,
       "capacity_per_hour": 1800,
       "bottom_m": 850,
       "top_m": 1360,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 853,
+      "map_top_m": 1647,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 790,
       "capacity_per_hour": 1800,
       "bottom_m": 1550,
       "top_m": 1770,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1546,
+      "map_top_m": 1765,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 20,
       "capacity_per_hour": 1000,
       "bottom_m": 1580,
       "top_m": 1670,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1675,
+      "map_top_m": 1677,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 470,
       "capacity_per_hour": 1000,
       "bottom_m": 1530,
       "top_m": 1670,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1523,
+      "map_top_m": 1676,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1340,
       "capacity_per_hour": 1954,
       "bottom_m": 858,
       "top_m": 1212,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 852,
+      "map_top_m": 1208,
       "stations": null
     },
     {
@@ -166,9 +166,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 620,
+      "map_bottom_m": 1525,
+      "map_top_m": 1672
     },
     {
       "id": "R_109147",
@@ -178,9 +178,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 480,
+      "map_bottom_m": 1624,
+      "map_top_m": 1675
     },
     {
       "id": "R_109148",
@@ -190,9 +190,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 390,
+      "map_bottom_m": 1579,
+      "map_top_m": 1675
     },
     {
       "id": "R_109149",
@@ -202,9 +202,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 450,
+      "map_bottom_m": 1606,
+      "map_top_m": 1650
     },
     {
       "id": "R_109150",
@@ -224,11 +224,11 @@
       "name": "6 Loserfenster",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 840,
+      "map_bottom_m": 1546,
+      "map_top_m": 1767
     },
     {
       "id": "R_109152",
@@ -238,9 +238,9 @@
       "colour": null,
       "status": "open",
       "length_m": 3500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1220,
+      "map_bottom_m": 1545,
+      "map_top_m": 1766
     },
     {
       "id": "R_109153",
@@ -262,9 +262,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 590,
+      "map_bottom_m": 1299,
+      "map_top_m": 1353
     },
     {
       "id": "R_109155",
@@ -274,9 +274,9 @@
       "colour": null,
       "status": "open",
       "length_m": 3000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2120,
+      "map_bottom_m": 854,
+      "map_top_m": 1353
     },
     {
       "id": "R_109156",
@@ -286,9 +286,9 @@
       "colour": null,
       "status": "open",
       "length_m": 2000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1450,
+      "map_bottom_m": 854,
+      "map_top_m": 1205
     },
     {
       "id": "R_109157",
@@ -296,11 +296,11 @@
       "name": "21 Rehkogel",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1820,
+      "map_bottom_m": 861,
+      "map_top_m": 1208
     },
     {
       "id": "R_109158",
@@ -310,9 +310,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 570,
+      "map_bottom_m": 962,
+      "map_top_m": 1116
     },
     {
       "id": "R_109159",
@@ -322,9 +322,9 @@
       "colour": null,
       "status": "open",
       "length_m": 2000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1290,
+      "map_bottom_m": 872,
+      "map_top_m": 1179
     },
     {
       "id": "R_109160",
@@ -334,9 +334,9 @@
       "colour": null,
       "status": "open",
       "length_m": 3000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1430,
+      "map_bottom_m": 1353,
+      "map_top_m": 1545
     },
     {
       "id": "R_109169",
@@ -346,9 +346,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 5120,
+      "map_bottom_m": 886,
+      "map_top_m": 1398
     },
     {
       "id": "R_109170",
@@ -358,9 +358,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1890,
+      "map_bottom_m": 1398,
+      "map_top_m": 1593
     },
     {
       "id": "R_109172",
@@ -382,9 +382,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3130,
+      "map_bottom_m": 890,
+      "map_top_m": 1201
     },
     {
       "id": "R_109174",
@@ -394,11 +394,19 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 410,
+      "map_bottom_m": 1579,
+      "map_top_m": 1604
     }
   ],
-  "bottom": null,
-  "top": null
+  "bottom": {
+    "lat": 47.66061,
+    "lon": 13.74496,
+    "elevation_m": 854
+  },
+  "top": {
+    "lat": 47.66389,
+    "lon": 13.7813,
+    "elevation_m": 1765
+  }
 }

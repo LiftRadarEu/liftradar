@@ -15,7 +15,7 @@
   },
   "website": "https://www.feuerkogel.info",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:46.697137+01:00",
+  "fetched_at": "2026-12-18T08:51:40.492453+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -34,7 +34,8 @@
     "open": null,
     "total": 15,
     "open_km": null,
-    "total_km": 11
+    "total_km": 11,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": {
@@ -42,22 +43,25 @@
       "open": null,
       "total": 9,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": null,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": null,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T08:23:00+01:00",
+  "lifts_updated_at": "2026-12-17T17:00:00+01:00",
   "season": {
     "opens": {
       "date": "2026-12-12",

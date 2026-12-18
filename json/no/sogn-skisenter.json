@@ -15,7 +15,7 @@
   },
   "website": "https://www.sognskisenter.no",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.446652+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682512+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -34,16 +34,13 @@
     "open": 1,
     "total": 10,
     "open_km": null,
-    "total_km": 13
+    "total_km": 13,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
       "open": 1,
-      "total": 3
-    },
-    "other": {
-      "open": 0,
-      "total": 1
+      "total": 4
     }
   },
   "slopes_by_difficulty": {
@@ -51,19 +48,22 @@
       "open": 0,
       "total": 7,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-08T20:24:23+01:00",
@@ -84,11 +84,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-16T15:33:21+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-17T23:59:59+01:00"
+    "published_at": "2026-12-17T15:29:26+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-18T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

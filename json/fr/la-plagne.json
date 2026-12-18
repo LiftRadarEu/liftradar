@@ -64,7 +64,8 @@
     "open": 103,
     "total": 139,
     "open_km": null,
-    "total_km": 225
+    "total_km": 225,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -93,19 +94,22 @@
       "open": 82,
       "total": 87,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 19,
       "total": 33,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 19,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

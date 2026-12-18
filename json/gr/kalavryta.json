@@ -16,7 +16,7 @@
   },
   "website": "https://kalavritaski.gr",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.452164+01:00",
+  "fetched_at": "2026-12-18T08:51:37.685177+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,8 +34,9 @@
   "slopes": {
     "open": 3,
     "total": 14,
-    "open_km": null,
-    "total_km": 25
+    "open_km": 6.2,
+    "total_km": 25,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
@@ -56,19 +57,22 @@
       "open": 2,
       "total": 7,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 1,
       "total": 5,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -84,7 +88,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

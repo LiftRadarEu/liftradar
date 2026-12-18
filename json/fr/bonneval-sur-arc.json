@@ -12,7 +12,7 @@
   "website": "https://www.bonneval-sur-arc.com",
   "ski_region": "haute-maurienne-vanoise",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.434767+01:00",
+  "fetched_at": "2026-12-17T09:40:51.393145+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -50,7 +50,8 @@
     "open": 0,
     "total": 26,
     "open_km": 0.0,
-    "total_km": 32
+    "total_km": 32,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -67,19 +68,22 @@
       "open": 0,
       "total": 16,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 7,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

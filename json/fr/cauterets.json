@@ -42,7 +42,8 @@
     "open": 0,
     "total": 23,
     "open_km": 0.0,
-    "total_km": 36
+    "total_km": 36,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -67,19 +68,22 @@
       "open": 0,
       "total": 13,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 8,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T12:00:01.302000+01:00",

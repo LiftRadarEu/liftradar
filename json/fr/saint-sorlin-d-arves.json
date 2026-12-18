@@ -12,7 +12,7 @@
   "website": "https://www.sybelles.ski",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.434588+01:00",
+  "fetched_at": "2026-12-18T08:51:37.677249+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -49,8 +49,9 @@
   "slopes": {
     "open": 22,
     "total": 37,
-    "open_km": null,
-    "total_km": 50
+    "open_km": 32.6,
+    "total_km": 50,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -71,19 +72,22 @@
       "open": 16,
       "total": 22,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 4,
       "total": 8,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 7,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -111,9 +115,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -130,6 +134,10 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

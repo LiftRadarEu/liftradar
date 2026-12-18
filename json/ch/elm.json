@@ -14,7 +14,7 @@
   },
   "website": "https://www.elm.ch",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.425192+01:00",
+  "fetched_at": "2026-12-17T09:40:51.386945+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -61,7 +61,8 @@
     "open": 0,
     "total": 16,
     "open_km": 0.0,
-    "total_km": 41
+    "total_km": 41,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -86,19 +87,22 @@
       "open": 0,
       "total": 6,
       "open_km": 0.0,
-      "total_km": 17
+      "total_km": 17,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 9,
       "open_km": 0.0,
-      "total_km": 22
+      "total_km": 22,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-16T16:53:00+01:00",

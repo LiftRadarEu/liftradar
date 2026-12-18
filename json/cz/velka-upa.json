@@ -14,8 +14,8 @@
   },
   "website": "https://www.skiresort.cz/skiarealy/velka-upa/",
   "ski_region": "skiresort-cerna-hora-pec",
-  "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.432658+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T08:51:37.676336+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,37 +27,40 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 4
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 3,
-    "open_km": 0.0,
-    "total_km": 3
+    "open_km": 2.2,
+    "total_km": 3,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
-      "total_km": 1
+      "open_km": 0.6,
+      "total_km": 1,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 1,
-      "open_km": 0.0,
-      "total_km": 2
+      "open_km": 1.6,
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -87,9 +90,9 @@
     "problems": [
       "wet_snow"
     ],
-    "published_at": "2026-12-17T07:32:00+01:00",
-    "valid_from": "2026-12-17T07:32:00+01:00",
-    "valid_until": "2026-12-18T07:32:00+01:00"
+    "published_at": "2026-12-18T07:32:00+01:00",
+    "valid_from": "2026-12-18T07:32:00+01:00",
+    "valid_until": "2026-12-19T07:32:00+01:00"
   },
   "sources": [],
   "source_details": {

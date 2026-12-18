@@ -18,7 +18,7 @@
   "website": "https://www.alpelusia.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427308+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673846+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -37,7 +37,8 @@
     "open": 35,
     "total": 64,
     "open_km": 48.0,
-    "total_km": 88
+    "total_km": 88,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -62,28 +63,32 @@
       "open": 17,
       "total": 27,
       "open_km": 14.2,
-      "total_km": 30
+      "total_km": 30,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 16,
       "total": 28,
       "open_km": 28.6,
-      "total_km": 46
+      "total_km": 46,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 7,
       "open_km": 5.3,
-      "total_km": 10
+      "total_km": 10,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T17:20:28.742931+01:00",
+  "lifts_updated_at": "2026-12-17T15:20:17.100411+01:00",
   "details": "json/it/alpe-lusia-san-pellegrino.details.json",
   "lift_history": "history/it/alpe-lusia-san-pellegrino.lifts.json",
   "season": {
@@ -101,22 +106,29 @@
   "avalanche": {
     "region_id": "IT-32-TN-16",
     "region": "Fassa Valley",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "new_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

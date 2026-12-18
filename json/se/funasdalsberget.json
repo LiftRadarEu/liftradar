@@ -13,8 +13,8 @@
     "lon": 12.5404
   },
   "website": "https://www.funasdalen.se/",
-  "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.449541+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-18T08:51:37.683986+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,10 +30,11 @@
     "total": 5
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 18,
-    "open_km": 0.0,
-    "total_km": null
+    "open_km": null,
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

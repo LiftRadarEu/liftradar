@@ -15,7 +15,7 @@
   },
   "website": "https://www.serfaus-fiss-ladis.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:37.973360+01:00",
+  "fetched_at": "2026-12-18T08:53:19.621105+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,26 +27,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 34,
+    "open": 18,
     "total": 38
   },
   "slopes": {
-    "open": 61,
+    "open": 25,
     "total": 104,
-    "open_km": 122.5,
-    "total_km": 214
+    "open_km": 124.0,
+    "total_km": 214,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 15,
+      "open": 5,
       "total": 16
     },
     "drag_lift": {
-      "open": 7,
+      "open": 5,
       "total": 10
     },
     "gondola": {
-      "open": 11,
+      "open": 7,
       "total": 11
     },
     "metro": {
@@ -56,28 +57,32 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 14,
       "total": 20,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 36,
+      "open": 10,
       "total": 53,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 7,
+      "open": 0,
       "total": 19,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 1,
       "total": 12,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -107,9 +112,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

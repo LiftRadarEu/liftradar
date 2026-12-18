@@ -13,9 +13,9 @@
     "lon": 14.8953
   },
   "website": "https://www.golte.si",
-  "status": "no_report",
-  "fetched_at": "2026-12-17T13:41:43.451180+01:00",
-  "status_from": "2026-12-06T19:50:08.497315+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T08:51:37.684720+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -26,26 +26,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 7
   },
   "slopes": {
-    "open": null,
+    "open": 5,
     "total": 15,
     "open_km": null,
-    "total_km": 12
+    "total_km": 12,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
@@ -55,55 +56,70 @@
   },
   "slopes_by_difficulty": {
     "ski_route": {
-      "open": null,
+      "open": 0,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "other": {
-      "open": null,
+      "open": 5,
       "total": 13,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
+  "details": "json/si/golte.details.json",
   "lift_history": "history/si/golte.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "SI-4",
     "region": "Savinja Alps and Carinthia",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": 1800,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 1800,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
+      "new_snow",
       "wind_slab"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
       {
+        "url": "https://www.golte.si/",
+        "attribution_required": null
+      },
+      {
         "url": "https://meteo.arso.gov.si/",
         "attribution_required": null
       }
     ],
-    "resort_info": [
-      {
-        "url": "https://www.golte.si/",
-        "attribution_required": null
-      }
-    ]
+    "resort_info": []
   },
   "errors": []
 }

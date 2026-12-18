@@ -15,7 +15,7 @@
   "website": "https://www.bormioski.eu",
   "ski_region": "alta-valtellina",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.428151+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674275+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,14 +27,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 10,
+    "open": 9,
     "total": 22
   },
   "slopes": {
     "open": 17,
     "total": 50,
-    "open_km": null,
-    "total_km": 75
+    "open_km": 23.8,
+    "total_km": 75,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
@@ -46,7 +47,7 @@
       "total": 6
     },
     "chairlift": {
-      "open": 4,
+      "open": 3,
       "total": 7
     },
     "drag_lift": {
@@ -63,51 +64,54 @@
       "open": 6,
       "total": 15,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 8,
       "total": 28,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 3,
       "total": 7,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:39:00+01:00",
+  "lifts_updated_at": "2026-12-18T08:46:00+01:00",
   "details": "json/it/bormio.details.json",
   "lift_history": "history/it/bormio.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-25-SO-03",
     "region": "RETICHE ORIENTALI",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
-        "level": "moderate",
-        "lower_bound": 1800,
+        "level": "considerable",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow",
-      "persistent_weak_layers"
+      "wind_slab",
+      "new_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -121,7 +125,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

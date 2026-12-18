@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "biberwier-marienberg",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.423919+01:00",
+  "fetched_at": "2026-12-18T08:51:37.672162+01:00",
   "updated_at": null,
   "source": "https://www.bergbahnen-langes.at/",
   "lifts": [
@@ -11,14 +11,14 @@
       "ref": null,
       "name": "B1 Marienbergbahn I",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 950,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1013,
+      "map_top_m": 1177,
       "stations": null
     },
     {
@@ -26,14 +26,14 @@
       "ref": null,
       "name": "B2 Marienbergbahn II",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1570,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1176,
+      "map_top_m": 1672,
       "stations": null
     },
     {
@@ -41,14 +41,14 @@
       "ref": null,
       "name": "B3 Schöner Hanglift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 820,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1153,
+      "map_top_m": 1355,
       "stations": null
     },
     {
@@ -56,14 +56,14 @@
       "ref": null,
       "name": "B4 Jochlift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 790,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1617,
+      "map_top_m": 1843,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 810,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1624,
+      "map_top_m": 1811,
       "stations": null
     },
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "B6 Biberland mit Förderband",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -104,11 +104,11 @@
       "name": "1 Talabfahrt Biberwier",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1800,
+      "map_bottom_m": 1013,
+      "map_top_m": 1355
     },
     {
       "id": "slope-1a-talabfahrt",
@@ -116,7 +116,7 @@
       "name": "1a Talabfahrt",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -130,9 +130,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2270,
+      "map_bottom_m": 1176,
+      "map_top_m": 1670
     },
     {
       "id": "slope-3-knableslochabfahrt-biberwier",
@@ -140,11 +140,11 @@
       "name": "3 Knäbleslochabfahrt Biberwier",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1920,
+      "map_bottom_m": 1349,
+      "map_top_m": 1670
     },
     {
       "id": "slope-4-marienberg-gratabfahrt-biberwier",
@@ -152,11 +152,11 @@
       "name": "4 Marienberg - Gratabfahrt Biberwier",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 980,
+      "map_bottom_m": 1613,
+      "map_top_m": 1819
     },
     {
       "id": "slope-5-jochliftabfahrt-biberwier",
@@ -164,11 +164,11 @@
       "name": "5 Jochliftabfahrt Biberwier",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 690,
+      "map_bottom_m": 1617,
+      "map_top_m": 1793
     },
     {
       "id": "slope-6-almliftabfahrt-biberwier",
@@ -178,9 +178,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1910,
+      "map_bottom_m": 1623,
+      "map_top_m": 1823
     },
     {
       "id": "slope-10-almliftroute-biberwier",
@@ -202,11 +202,19 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 830,
+      "map_bottom_m": 1450,
+      "map_top_m": 1770
     }
   ],
-  "bottom": null,
-  "top": null
+  "bottom": {
+    "lat": 47.37372,
+    "lon": 10.89116,
+    "elevation_m": 1013
+  },
+  "top": {
+    "lat": 47.3499,
+    "lon": 10.90159,
+    "elevation_m": 1843
+  }
 }

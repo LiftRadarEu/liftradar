@@ -14,7 +14,7 @@
   },
   "website": "https://www.rommealpin.se/",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.448899+01:00",
+  "fetched_at": "2026-12-16T09:41:03.563594+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -43,7 +43,8 @@
     "open": 0,
     "total": 34,
     "open_km": 0.0,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

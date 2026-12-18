@@ -14,7 +14,7 @@
   },
   "website": "https://www.les2alpes.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.435175+01:00",
+  "fetched_at": "2026-12-18T08:51:37.677557+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,14 +26,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 34,
+    "open": 37,
     "total": 44
   },
   "slopes": {
-    "open": 60,
+    "open": 70,
     "total": 112,
-    "open_km": null,
-    "total_km": 220
+    "open_km": 135.9,
+    "total_km": 220,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
@@ -41,7 +42,7 @@
       "total": 2
     },
     "carpet": {
-      "open": 3,
+      "open": 4,
       "total": 4
     },
     "chairlift": {
@@ -49,46 +50,46 @@
       "total": 16
     },
     "drag_lift": {
-      "open": 10,
+      "open": 11,
       "total": 17
     },
     "funicular": {
-      "open": 1,
-      "total": 1
+      "open": 2,
+      "total": 2
     },
     "gondola": {
-      "open": 2,
+      "open": 3,
       "total": 3
-    },
-    "other": {
-      "open": 1,
-      "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 44,
+      "open": 50,
       "total": 72,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 14,
+      "open": 15,
       "total": 23,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 4,
       "total": 14,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "other": {
       "open": 1,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -104,20 +105,20 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-17T16:00:00+01:00",
+    "valid_from": "2026-12-17T16:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -134,6 +135,10 @@
     "resort_info": [
       {
         "url": "https://www.les2alpes.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

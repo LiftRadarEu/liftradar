@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "brandnertal",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.422931+01:00",
-  "updated_at": "2026-12-16T10:16:22+01:00",
+  "fetched_at": "2026-12-18T08:51:37.671636+01:00",
+  "updated_at": "2026-12-18T07:43:19+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -527,7 +527,7 @@
       "name": "Skiroute 17",
       "difficulty": "ski_route",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3500,
       "map_length_m": null,
       "map_bottom_m": null,

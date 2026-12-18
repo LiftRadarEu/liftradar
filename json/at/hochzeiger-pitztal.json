@@ -15,7 +15,7 @@
   },
   "website": "https://www.hochzeiger.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:19.905549+01:00",
+  "fetched_at": "2026-12-18T08:53:03.732024+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -34,7 +34,8 @@
     "open": 20,
     "total": 24,
     "open_km": 43.8,
-    "total_km": 54
+    "total_km": 54,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -55,25 +56,29 @@
       "open": 3,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 3,
       "total": 4,
       "open_km": 10.3,
-      "total_km": 16
+      "total_km": 16,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 11,
       "total": 12,
       "open_km": 26.2,
-      "total_km": 28
+      "total_km": 28,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 3,
       "total": 5,
       "open_km": 7.3,
-      "total_km": 11
+      "total_km": 11,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T10:30:10+01:00",
@@ -103,9 +108,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

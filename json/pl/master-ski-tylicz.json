@@ -13,9 +13,9 @@
     "lon": 21.0237
   },
   "website": "https://master-ski.pl",
-  "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.433147+01:00",
-  "status_from": null,
+  "status": "no_report",
+  "fetched_at": "2026-12-18T08:51:37.676590+01:00",
+  "status_from": "2026-12-16T08:21:32.601737+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -26,22 +26,23 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 0,
     "total": 6
   },
   "slopes": {
-    "open": 11,
+    "open": null,
     "total": 12,
-    "open_km": 8.5,
-    "total_km": 10
+    "open_km": null,
+    "total_km": 10,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "drag_lift": {
@@ -51,14 +52,14 @@
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 11,
+      "open": null,
       "total": 12,
-      "open_km": 8.5,
-      "total_km": 10
+      "open_km": null,
+      "total_km": 10,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-11T02:14:04+01:00",
-  "details": "json/pl/master-ski-tylicz.details.json",
   "lift_history": "history/pl/master-ski-tylicz.lifts.json",
   "season": null,
   "avalanche": null,

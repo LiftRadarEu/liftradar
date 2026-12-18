@@ -16,7 +16,7 @@
   "website": "https://www.nauders.com",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:30.718227+01:00",
+  "fetched_at": "2026-12-18T08:53:13.131160+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -34,8 +34,9 @@
   "slopes": {
     "open": 18,
     "total": 26,
-    "open_km": null,
-    "total_km": 75
+    "open_km": 45.9,
+    "total_km": 75,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -60,19 +61,22 @@
       "open": 7,
       "total": 8,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 10,
       "total": 13,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 5,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -102,9 +106,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -126,7 +130,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

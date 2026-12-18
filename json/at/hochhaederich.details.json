@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochhaederich",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.423970+01:00",
+  "fetched_at": "2026-12-18T08:51:37.672186+01:00",
   "updated_at": null,
   "source": "https://www.alpenarena.com/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 440,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1215,
+      "map_top_m": 1331,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 230,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1230,
+      "map_top_m": 1262,
       "stations": null
     },
     {
@@ -41,14 +41,14 @@
       "ref": null,
       "name": "Hochhädrich I",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1060,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1220,
+      "map_top_m": 1499,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1060,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1220,
+      "map_top_m": 1498,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 440,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1232,
+      "map_top_m": 1353,
       "stations": null
     }
   ],
@@ -103,9 +103,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 900,
+      "map_bottom_m": 1232,
+      "map_top_m": 1353
     },
     {
       "id": "slope-panoramaabfahrt",
@@ -113,11 +113,11 @@
       "name": "Panoramaabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1630,
+      "map_bottom_m": 1220,
+      "map_top_m": 1498
     },
     {
       "id": "slope-skiweg",
@@ -125,7 +125,7 @@
       "name": "Skiweg",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -137,11 +137,11 @@
       "name": "Waldabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 650,
+      "map_bottom_m": 1250,
+      "map_top_m": 1415
     },
     {
       "id": "slope-familienabfahrt",
@@ -151,9 +151,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 930,
+      "map_bottom_m": 1216,
+      "map_top_m": 1353
     },
     {
       "id": "slope-pfangerabfahrt",
@@ -163,9 +163,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 690,
+      "map_bottom_m": 1216,
+      "map_top_m": 1321
     },
     {
       "id": "slope-klein-haderle-abfahrten",
@@ -187,11 +187,19 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 520,
+      "map_bottom_m": 1232,
+      "map_top_m": 1353
     }
   ],
-  "bottom": null,
-  "top": null
+  "bottom": {
+    "lat": 47.48916,
+    "lon": 9.98343,
+    "elevation_m": 1216
+  },
+  "top": {
+    "lat": 47.48062,
+    "lon": 9.99471,
+    "elevation_m": 1485
+  }
 }

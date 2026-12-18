@@ -14,7 +14,7 @@
   },
   "website": "https://www.ovronnaz.ch",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.426082+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673203+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -45,18 +45,19 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 7
   },
   "slopes": {
-    "open": 5,
+    "open": 6,
     "total": 11,
-    "open_km": 19.6,
-    "total_km": 35
+    "open_km": 23.1,
+    "total_km": 35,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 3,
+      "open": 4,
       "total": 4
     },
     "drag_lift": {
@@ -69,34 +70,39 @@
       "open": 1,
       "total": 2,
       "open_km": 0.3,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 3,
       "total": 4,
       "open_km": 15.8,
-      "total_km": 18
+      "total_km": 18,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     },
     "other": {
-      "open": 1,
+      "open": 2,
       "total": 2,
-      "open_km": 3.5,
-      "total_km": 7
+      "open_km": 7.0,
+      "total_km": 7,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-18T08:46:00+01:00",
   "details": "json/ch/ovronnaz.details.json",
   "lift_history": "history/ch/ovronnaz.lifts.json",
   "season": {
@@ -125,12 +131,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
+      "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

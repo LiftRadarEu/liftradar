@@ -19,7 +19,7 @@
   "linked_area": "sella-ronda",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427051+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673679+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,14 +31,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 43,
+    "open": 44,
     "total": 47
   },
   "slopes": {
-    "open": 84,
+    "open": 85,
     "total": 109,
-    "open_km": null,
-    "total_km": 130
+    "open_km": 99.5,
+    "total_km": 130,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
@@ -46,7 +47,7 @@
       "total": 24
     },
     "drag_lift": {
-      "open": 7,
+      "open": 8,
       "total": 11
     },
     "funicular": {
@@ -60,25 +61,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 62,
+      "open": 63,
       "total": 82,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 19,
       "total": 23,
       "open_km": 24.1,
-      "total_km": 28
+      "total_km": 28,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 3,
       "total": 4,
       "open_km": 3.5,
-      "total_km": 6
+      "total_km": 6,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T09:20:16.924374+01:00",
+  "lifts_updated_at": "2026-12-18T07:21:08.376452+01:00",
   "details": "json/it/alta-badia.details.json",
   "lift_history": "history/it/alta-badia.lifts.json",
   "season": {
@@ -96,22 +100,34 @@
   "avalanche": {
     "region_id": "IT-32-BZ-18-02",
     "region": "Gröden Dolomites",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

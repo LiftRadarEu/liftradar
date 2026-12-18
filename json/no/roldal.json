@@ -15,7 +15,7 @@
   },
   "website": "https://www.roldal.com/",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.446324+01:00",
+  "fetched_at": "2026-12-17T09:40:51.400150+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,7 +34,8 @@
     "open": 0,
     "total": 18,
     "open_km": 0.0,
-    "total_km": 15
+    "total_km": 15,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "other": {
@@ -47,19 +48,22 @@
       "open": 0,
       "total": 12,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 4,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-11-14T12:17:14+01:00",

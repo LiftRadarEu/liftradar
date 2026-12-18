@@ -14,7 +14,7 @@
   },
   "website": "https://altocampoo.com",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.450719+01:00",
+  "fetched_at": "2026-12-16T09:41:03.565518+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,8 @@
     "open": 0,
     "total": 23,
     "open_km": 0.0,
-    "total_km": 24
+    "total_km": 24,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -50,13 +51,15 @@
       "open": 0,
       "total": 14,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 9,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-11-09T12:23:00+01:00",

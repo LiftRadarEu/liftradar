@@ -16,7 +16,7 @@
   },
   "website": "https://zugspitze.de",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.443834+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681253+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,14 +28,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
+    "open": 14,
     "total": 19
   },
   "slopes": {
-    "open": 6,
+    "open": 13,
     "total": 24,
-    "open_km": null,
-    "total_km": 40
+    "open_km": 20.9,
+    "total_km": 40,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -43,18 +44,18 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 8
     },
     "gondola": {
-      "open": 1,
+      "open": 4,
       "total": 5
     },
-    "other": {
+    "railway": {
       "open": 1,
       "total": 1
     }
@@ -64,28 +65,32 @@
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "easy": {
-      "open": 2,
+      "open": 6,
       "total": 9,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 5,
       "total": 9,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 2,
       "total": 5,
-      "open_km": 0.0,
-      "total_km": null
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T12:04:35+01:00",
+  "lifts_updated_at": "2026-12-17T17:00:58+01:00",
   "details": "json/de/garmisch-classic.details.json",
   "lift_history": "history/de/garmisch-classic.lifts.json",
   "season": null,
@@ -106,9 +111,9 @@
       "gliding_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -125,6 +130,10 @@
     "resort_info": [
       {
         "url": "https://zugspitze.de/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

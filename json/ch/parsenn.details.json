@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "parsenn",
   "country": "ch",
-  "fetched_at": "2026-12-17T13:41:43.426888+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673595+01:00",
   "updated_at": null,
   "source": "https://www.davos.ch/",
   "lifts": [
@@ -97,11 +97,26 @@
       "stations": null
     },
     {
+      "id": "113",
+      "ref": null,
+      "name": "Kreuzweg | Skilift",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 380,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2334,
+      "map_top_m": 2435,
+      "stations": null
+    },
+    {
       "id": "109",
       "ref": null,
       "name": "Totalp | 4er Sesselbahn",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2320,
       "capacity_per_hour": null,
@@ -116,7 +131,7 @@
       "ref": null,
       "name": "Meierhoftälli | 4er Sesselbahn",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1620,
       "capacity_per_hour": null,
@@ -124,21 +139,6 @@
       "top_m": null,
       "map_bottom_m": 2230,
       "map_top_m": 2584,
-      "stations": null
-    },
-    {
-      "id": "113",
-      "ref": null,
-      "name": "Kreuzweg | Skilift",
-      "type": "drag_lift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 380,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2334,
-      "map_top_m": 2435,
       "stations": null
     },
     {
@@ -251,7 +251,7 @@
       "ref": null,
       "name": "Schwarzseealp | 2er Sessellift",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1560,
       "capacity_per_hour": null,
@@ -411,6 +411,30 @@
       "map_top_m": 2337
     },
     {
+      "id": "145",
+      "ref": null,
+      "name": "Obersäss - Schifer",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 3200,
+      "map_length_m": 2460,
+      "map_bottom_m": 1563,
+      "map_top_m": 2086
+    },
+    {
+      "id": "149",
+      "ref": null,
+      "name": "Casanna Alp - Schifer",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 1200,
+      "map_length_m": 1150,
+      "map_bottom_m": 1649,
+      "map_top_m": 1770
+    },
+    {
       "id": "123",
       "ref": null,
       "name": "Gipfel Nord - Kreuzweg",
@@ -507,18 +531,6 @@
       "map_top_m": 2417
     },
     {
-      "id": "145",
-      "ref": null,
-      "name": "Obersäss - Schifer",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 3200,
-      "map_length_m": 2460,
-      "map_bottom_m": 1563,
-      "map_top_m": 2086
-    },
-    {
       "id": "147",
       "ref": null,
       "name": "Verbindungspiste 22/21 Klosters",
@@ -529,18 +541,6 @@
       "map_length_m": 40,
       "map_bottom_m": 2337,
       "map_top_m": 2345
-    },
-    {
-      "id": "149",
-      "ref": null,
-      "name": "Casanna Alp - Schifer",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 1200,
-      "map_length_m": 1150,
-      "map_bottom_m": 1649,
-      "map_top_m": 1770
     },
     {
       "id": "151",
@@ -639,6 +639,42 @@
       "map_top_m": 2202
     },
     {
+      "id": "165",
+      "ref": null,
+      "name": "Mäder Rechts",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 2140,
+      "map_length_m": 1540,
+      "map_bottom_m": 2023,
+      "map_top_m": 2310
+    },
+    {
+      "id": "167",
+      "ref": null,
+      "name": "Mäder Direkt",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 2120,
+      "map_length_m": 400,
+      "map_bottom_m": 2088,
+      "map_top_m": 2124
+    },
+    {
+      "id": "169",
+      "ref": null,
+      "name": "Schwarzseealp",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 1900,
+      "map_length_m": 1330,
+      "map_bottom_m": 1837,
+      "map_top_m": 2280
+    },
+    {
       "id": "173",
       "ref": null,
       "name": "Hochroute - Casanna Alp",
@@ -661,42 +697,6 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
-    },
-    {
-      "id": "165",
-      "ref": null,
-      "name": "Mäder Rechts",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 2140,
-      "map_length_m": 1540,
-      "map_bottom_m": 2023,
-      "map_top_m": 2310
-    },
-    {
-      "id": "167",
-      "ref": null,
-      "name": "Mäder Direkt",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 2120,
-      "map_length_m": 400,
-      "map_bottom_m": 2088,
-      "map_top_m": 2124
-    },
-    {
-      "id": "169",
-      "ref": null,
-      "name": "Schwarzseealp",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 1900,
-      "map_length_m": 1330,
-      "map_bottom_m": 1837,
-      "map_top_m": 2280
     },
     {
       "id": "171",

@@ -14,7 +14,7 @@
   },
   "website": "https://www.petzen.net",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.423501+01:00",
+  "fetched_at": "2026-12-16T09:41:03.537764+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,8 @@
     "open": 0,
     "total": 21,
     "open_km": 0.0,
-    "total_km": 11
+    "total_km": 11,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -54,25 +55,29 @@
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 0,
       "total": 6,
       "open_km": 0.0,
-      "total_km": 13
+      "total_km": 13,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 11,
       "open_km": 0.0,
-      "total_km": 10
+      "total_km": 10,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-15T15:15:24+01:00",

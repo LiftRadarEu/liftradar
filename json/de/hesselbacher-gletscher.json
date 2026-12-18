@@ -14,7 +14,7 @@
   },
   "website": "https://www.hesselbachergletscher.de",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.443399+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681039+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,8 @@
     "open": null,
     "total": null,
     "open_km": null,
-    "total_km": 1
+    "total_km": 1,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

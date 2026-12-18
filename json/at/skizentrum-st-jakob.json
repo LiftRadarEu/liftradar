@@ -16,7 +16,7 @@
   },
   "website": "https://www.stjakob-ski.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:40.483235+01:00",
+  "fetched_at": "2026-12-18T08:53:22.505276+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -35,11 +35,12 @@
     "open": 9,
     "total": 19,
     "open_km": 0.0,
-    "total_km": 17
+    "total_km": 17,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-16T17:03:00+01:00",
+  "lifts_updated_at": "2026-12-17T17:33:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-27",
@@ -50,22 +51,23 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

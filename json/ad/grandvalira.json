@@ -18,11 +18,11 @@
   },
   "website": "https://www.grandvalira.com/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.451550+01:00",
+  "fetched_at": "2026-12-18T08:51:37.684909+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
-    "valley_cm": 5,
+    "valley_cm": 6,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -30,14 +30,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 29,
+    "open": 30,
     "total": 73
   },
   "slopes": {
     "open": 26,
     "total": 140,
-    "open_km": null,
-    "total_km": 215
+    "open_km": 59.2,
+    "total_km": 215,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -49,7 +50,7 @@
       "total": 29
     },
     "drag_lift": {
-      "open": 10,
+      "open": 11,
       "total": 31
     },
     "gondola": {
@@ -62,22 +63,25 @@
       "open": 19,
       "total": 76,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 5,
       "total": 44,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 20,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T08:27:00+01:00",
+  "lifts_updated_at": "2026-12-18T08:23:00+01:00",
   "details": "json/ad/grandvalira.details.json",
   "lift_history": "history/ad/grandvalira.lifts.json",
   "season": {
@@ -88,37 +92,21 @@
     },
     "closes": null
   },
-  "avalanche": {
-    "region_id": "AD-01",
-    "region": "North Zone",
-    "danger_level": null,
-    "danger": null,
-    "ratings": [
-      {
-        "level": "no_snow",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-16T00:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T15:59:59+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
     "conditions": [
       {
         "url": "https://www.grandvalira.com/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.meteo.ad/",
-        "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

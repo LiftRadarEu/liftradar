@@ -13,7 +13,7 @@
   },
   "website": "https://www.flottsbro.se/",
   "status": "no_report",
-  "fetched_at": "2026-12-17T13:41:43.450192+01:00",
+  "fetched_at": "2026-12-18T08:51:37.684254+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,7 +32,8 @@
     "open": null,
     "total": 5,
     "open_km": null,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

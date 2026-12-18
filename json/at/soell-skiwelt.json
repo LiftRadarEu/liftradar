@@ -19,7 +19,7 @@
   },
   "website": "https://www.skiwelt.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:03.171825+01:00",
+  "fetched_at": "2026-12-18T08:52:47.388043+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -31,14 +31,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 65,
+    "open": 67,
     "total": 83
   },
   "slopes": {
-    "open": 139,
+    "open": 150,
     "total": 227,
     "open_km": 141.3,
-    "total_km": 275
+    "total_km": 275,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -46,7 +47,7 @@
       "total": 12
     },
     "chairlift": {
-      "open": 27,
+      "open": 29,
       "total": 33
     },
     "drag_lift": {
@@ -60,28 +61,32 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 79,
+      "open": 84,
       "total": 114,
-      "open_km": 78.8,
-      "total_km": 111
+      "open_km": 84.4,
+      "total_km": 111,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 52,
+      "open": 58,
       "total": 85,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 5,
       "total": 9,
       "open_km": 5.0,
-      "total_km": 10
+      "total_km": 10,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 3,
       "total": 19,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -111,9 +116,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

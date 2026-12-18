@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gemeindealpe-mitterbach",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.423395+01:00",
-  "updated_at": "2026-12-17T10:17:40+01:00",
+  "fetched_at": "2026-12-18T08:51:37.671883+01:00",
+  "updated_at": "2026-12-17T14:52:52+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2200,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 803,
+      "map_top_m": 1295,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 980,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1292,
+      "map_top_m": 1622,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 680,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1129,
+      "map_top_m": 1295,
       "stations": null
     },
     {
@@ -88,9 +88,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 310,
+      "map_bottom_m": 1206,
+      "map_top_m": 1252
     },
     {
       "id": "R_112328",
@@ -158,7 +158,7 @@
       "name": "7 Speedmessstrecke",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -213,6 +213,14 @@
       "map_top_m": null
     }
   ],
-  "bottom": null,
-  "top": null
+  "bottom": {
+    "lat": 47.81061,
+    "lon": 15.289,
+    "elevation_m": 804
+  },
+  "top": {
+    "lat": 47.81157,
+    "lon": 15.2482,
+    "elevation_m": 1622
+  }
 }

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochzillertal-hochfuegen",
   "country": "at",
-  "fetched_at": "2026-12-17T13:43:21.080608+01:00",
-  "updated_at": "2026-12-17T13:10:17+01:00",
+  "fetched_at": "2026-12-18T08:53:04.906153+01:00",
+  "updated_at": "2026-12-18T07:13:54+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -341,7 +341,7 @@
       "ref": null,
       "name": "Wimbachexpress",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": 2181,
       "map_length_m": 2200,
       "capacity_per_hour": null,
@@ -845,7 +845,7 @@
       "name": "16 Funpark",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1490,
       "map_length_m": null,
       "map_bottom_m": null,

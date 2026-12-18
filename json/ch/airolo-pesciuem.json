@@ -14,7 +14,7 @@
   },
   "website": "https://www.airolo.ch",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.424734+01:00",
+  "fetched_at": "2026-12-17T09:40:51.386642+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -52,7 +52,8 @@
     "open": 0,
     "total": 21,
     "open_km": 0.0,
-    "total_km": 30
+    "total_km": 30,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -77,19 +78,22 @@
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 6,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 14,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-03-29T14:45:00+02:00",

@@ -14,7 +14,7 @@
   },
   "website": "https://vuokatti.fi",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.442979+01:00",
+  "fetched_at": "2026-12-18T08:51:37.680809+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -43,7 +43,8 @@
     "open": 5,
     "total": 17,
     "open_km": 1.6,
-    "total_km": 11
+    "total_km": 11,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {

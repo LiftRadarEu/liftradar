@@ -13,7 +13,7 @@
   },
   "website": "https://hasselaski.se/",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.448819+01:00",
+  "fetched_at": "2026-12-16T09:41:03.563499+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,7 +32,8 @@
     "open": 0,
     "total": 20,
     "open_km": 0.0,
-    "total_km": 15
+    "total_km": 15,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "other": {
@@ -45,19 +46,22 @@
       "open": 0,
       "total": 13,
       "open_km": 0.0,
-      "total_km": 9
+      "total_km": 9,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 5,
       "open_km": 0.0,
-      "total_km": 5
+      "total_km": 5,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

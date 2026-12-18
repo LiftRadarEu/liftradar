@@ -16,11 +16,11 @@
   "website": "https://www.spieljochbahn.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:40.987507+01:00",
+  "fetched_at": "2026-12-18T08:53:23.002595+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
-    "valley_cm": 15,
+    "valley_cm": 10,
     "fresh_cm": null,
     "last_snowfall": "2026-12-15",
     "condition": null,
@@ -32,10 +32,11 @@
     "total": 10
   },
   "slopes": {
-    "open": 8,
+    "open": 9,
     "total": 13,
-    "open_km": 10.7,
-    "total_km": 23
+    "open_km": 16.3,
+    "total_km": 23,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -60,34 +61,39 @@
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 3,
       "total": 3,
       "open_km": 4.1,
-      "total_km": 5
+      "total_km": 5,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 5,
       "total": 7,
-      "open_km": 6.4,
-      "total_km": null
+      "open_km": 12.0,
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     },
     "other": {
       "open": 1,
       "total": 1,
       "open_km": 0.2,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:10:17+01:00",
+  "lifts_updated_at": "2026-12-18T07:34:40+01:00",
   "details": "json/at/spieljochbahn-fuegen.details.json",
   "lift_history": "history/at/spieljochbahn-fuegen.lifts.json",
   "season": {
@@ -121,9 +127,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -19,7 +19,7 @@
   "website": "https://www.dreizinnen.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427175+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673746+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -35,10 +35,11 @@
     "total": 30
   },
   "slopes": {
-    "open": 61,
+    "open": 60,
     "total": 86,
-    "open_km": null,
-    "total_km": 115
+    "open_km": 77.5,
+    "total_km": 115,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -46,11 +47,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 5,
+      "open": 6,
       "total": 7
     },
     "drag_lift": {
-      "open": 12,
+      "open": 11,
       "total": 15
     },
     "gondola": {
@@ -60,31 +61,35 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 30,
+      "open": 29,
       "total": 39,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 22,
+      "open": 21,
       "total": 29,
-      "open_km": 33.6,
-      "total_km": 41
+      "open_km": 30.2,
+      "total_km": 41,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 9,
+      "open": 10,
       "total": 15,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": 15
+      "total_km": 15,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T09:00:08.140859+01:00",
+  "lifts_updated_at": "2026-12-17T17:23:12.022491+01:00",
   "details": "json/it/3-zinnen-dolomiten.details.json",
   "lift_history": "history/it/3-zinnen-dolomiten.lifts.json",
   "season": {
@@ -102,22 +107,34 @@
   "avalanche": {
     "region_id": "IT-32-BZ-20",
     "region": "Sexten Dolomites",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -16,7 +16,7 @@
   "website": "https://www.praloup.com",
   "linked_area": "espace-lumiere",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.435437+01:00",
+  "fetched_at": "2026-12-17T09:40:51.393638+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -35,7 +35,8 @@
     "open": 0,
     "total": 57,
     "open_km": 0.0,
-    "total_km": 100
+    "total_km": 100,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -60,19 +61,22 @@
       "open": 0,
       "total": 28,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 25,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 4,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

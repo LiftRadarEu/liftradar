@@ -16,7 +16,7 @@
   },
   "website": "https://postalm.ski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:46.696358+01:00",
+  "fetched_at": "2026-12-18T08:51:40.492101+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -27,12 +27,16 @@
     "condition_type": null,
     "stations": []
   },
-  "lifts": null,
+  "lifts": {
+    "open": 5,
+    "total": 5
+  },
   "slopes": {
     "open": null,
     "total": 8,
     "open_km": null,
-    "total_km": null
+    "total_km": 5,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

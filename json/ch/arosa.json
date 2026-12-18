@@ -12,7 +12,7 @@
   "website": "https://arosalenzerheide.swiss",
   "linked_area": "arosa-lenzerheide",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.424822+01:00",
+  "fetched_at": "2026-12-18T08:51:37.672616+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -52,22 +52,23 @@
     ]
   },
   "lifts": {
-    "open": 9,
+    "open": 4,
     "total": 14
   },
   "slopes": {
-    "open": 16,
+    "open": 18,
     "total": 45,
-    "open_km": 23.6,
-    "total_km": 63
+    "open_km": 25.9,
+    "total_km": 63,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 2,
       "total": 3
     },
     "chairlift": {
-      "open": 3,
+      "open": 0,
       "total": 5
     },
     "drag_lift": {
@@ -75,7 +76,7 @@
       "total": 4
     },
     "gondola": {
-      "open": 2,
+      "open": 1,
       "total": 2
     }
   },
@@ -84,34 +85,39 @@
       "open": 11,
       "total": 21,
       "open_km": 13.3,
-      "total_km": 29
+      "total_km": 29,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 7,
       "total": 16,
-      "open_km": 10.3,
-      "total_km": 22
+      "open_km": 12.6,
+      "total_km": 22,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 4,
       "open_km": 0.0,
-      "total_km": 6
+      "total_km": 6,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 5
+      "total_km": 5,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:41:00+01:00",
+  "lifts_updated_at": "2026-12-18T08:48:00+01:00",
   "details": "json/ch/arosa.details.json",
   "lift_history": "history/ch/arosa.lifts.json",
   "season": null,
@@ -130,11 +136,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "gliding_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

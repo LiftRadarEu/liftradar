@@ -16,7 +16,7 @@
   "website": "https://www.oetztal.com/en/regions-villages/umhausen-niederthai-region",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.424081+01:00",
+  "fetched_at": "2026-12-18T08:51:37.672247+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -35,7 +35,8 @@
     "open": 1,
     "total": 3,
     "open_km": 1.0,
-    "total_km": 4
+    "total_km": 4,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
@@ -48,13 +49,15 @@
       "open": 1,
       "total": 2,
       "open_km": 1.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -84,9 +87,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

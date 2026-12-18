@@ -16,11 +16,11 @@
   },
   "website": "https://www.aletscharena.ch",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.426869+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673583+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 71,
-    "valley_cm": 60,
+    "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -34,27 +34,19 @@
         "temperature_c": null,
         "condition": null,
         "condition_type": null
-      },
-      {
-        "name": "Kühboden (SLF)",
-        "elevation_m": 2210,
-        "depth_cm": 60,
-        "fresh_cm": 0,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 19,
+    "open": 18,
     "total": 35
   },
   "slopes": {
-    "open": 55,
+    "open": 51,
     "total": 118,
     "open_km": null,
-    "total_km": 104
+    "total_km": 104,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -66,7 +58,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 5,
+      "open": 4,
       "total": 8
     },
     "drag_lift": {
@@ -84,37 +76,42 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 36,
+      "open": 34,
       "total": 55,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 18,
+      "open": 16,
       "total": 48,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 0,
       "total": 10,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-18T08:50:00+01:00",
   "details": "json/ch/aletsch-arena.details.json",
   "lift_history": "history/ch/aletsch-arena.lifts.json",
   "season": null,
@@ -135,9 +132,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -17,7 +17,7 @@
   "website": "https://www.obereggen.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427218+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673768+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -73,7 +73,8 @@
     "open": 19,
     "total": 19,
     "open_km": 20.8,
-    "total_km": 21
+    "total_km": 21,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -94,13 +95,15 @@
       "open": 8,
       "total": 8,
       "open_km": 7.3,
-      "total_km": 8
+      "total_km": 8,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 11,
       "total": 11,
       "open_km": 13.6,
-      "total_km": 14
+      "total_km": 14,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-15T09:20:22.679071+01:00",
@@ -121,22 +124,34 @@
   "avalanche": {
     "region_id": "IT-32-BZ-18-02",
     "region": "Gröden Dolomites",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

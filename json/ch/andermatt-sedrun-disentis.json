@@ -16,11 +16,11 @@
   },
   "website": "https://www.andermatt-sedrun-disentis.ch",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.426754+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673512+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 66,
-    "valley_cm": 38,
+    "mountain_cm": 64,
+    "valley_cm": 36,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "Gütsch (SLF)",
         "elevation_m": 2209,
-        "depth_cm": 66,
+        "depth_cm": 64,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -38,7 +38,7 @@
       {
         "name": "Andermatt (SLF)",
         "elevation_m": 1440,
-        "depth_cm": 38,
+        "depth_cm": 36,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -47,14 +47,15 @@
     ]
   },
   "lifts": {
-    "open": 17,
+    "open": 15,
     "total": 34
   },
   "slopes": {
-    "open": 38,
+    "open": 21,
     "total": 82,
-    "open_km": null,
-    "total_km": 180
+    "open_km": 42.4,
+    "total_km": 180,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
@@ -62,50 +63,53 @@
       "total": 4
     },
     "chairlift": {
-      "open": 9,
+      "open": 7,
       "total": 12
     },
     "drag_lift": {
-      "open": 3,
+      "open": 5,
       "total": 15
     },
     "gondola": {
-      "open": 3,
+      "open": 1,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 14,
+      "open": 6,
       "total": 30,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 17,
+      "open": 12,
       "total": 35,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 7,
+      "open": 3,
       "total": 17,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T09:53:00+01:00",
+  "lifts_updated_at": "2026-12-18T07:09:46+01:00",
   "details": "json/ch/andermatt-sedrun-disentis.details.json",
   "lift_history": "history/ch/andermatt-sedrun-disentis.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-2223",
     "region": "Northern Urseren",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -115,9 +119,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -134,6 +138,10 @@
     "resort_info": [
       {
         "url": "https://andermatt-sedrun-disentis.ch/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

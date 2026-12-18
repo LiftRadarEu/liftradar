@@ -15,7 +15,7 @@
   },
   "website": "https://www.laterns.net",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.423020+01:00",
+  "fetched_at": "2026-12-18T08:51:37.671683+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,8 +33,9 @@
   "slopes": {
     "open": 5,
     "total": 11,
-    "open_km": null,
-    "total_km": 27
+    "open_km": 10.6,
+    "total_km": 27,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
@@ -51,28 +52,32 @@
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 2,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
       "total": 5,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T09:00:23+01:00",
+  "lifts_updated_at": "2026-12-18T08:42:05+01:00",
   "details": "json/at/laterns-gapfohl.details.json",
   "lift_history": "history/at/laterns-gapfohl.lifts.json",
   "season": null,
@@ -88,6 +93,10 @@
     "resort_info": [
       {
         "url": "https://www.laterns.net/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

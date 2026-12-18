@@ -14,8 +14,8 @@
     "lon": 10.2126
   },
   "website": "https://www.go-ofterschwang.de",
-  "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.443650+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T08:51:37.681161+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,26 +27,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 7
   },
   "slopes": {
-    "open": 0,
+    "open": 5,
     "total": 17,
-    "open_km": 0.0,
-    "total_km": 19
+    "open_km": 7.3,
+    "total_km": 19,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 3
     },
     "gondola": {
-      "open": 0,
+      "open": 2,
       "total": 2
     }
   },
@@ -55,28 +56,32 @@
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     },
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 6,
-      "open_km": 0.0,
-      "total_km": 5
+      "open_km": 2.8,
+      "total_km": 5,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 6,
-      "open_km": 0.0,
-      "total_km": 10
+      "open_km": 2.8,
+      "total_km": 10,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 4,
-      "open_km": 0.0,
-      "total_km": 4
+      "open_km": 1.8,
+      "total_km": 4,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-15T15:16:54+01:00",
+  "lifts_updated_at": "2026-12-18T07:56:09+01:00",
   "details": "json/de/ofterschwang-gunzesried.details.json",
   "lift_history": "history/de/ofterschwang-gunzesried.lifts.json",
   "season": null,
@@ -96,9 +101,9 @@
     "problems": [
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -15,7 +15,7 @@
   },
   "website": "https://skilifte-kreuzberg.de",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.444058+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681370+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -44,7 +44,8 @@
     "open": null,
     "total": null,
     "open_km": null,
-    "total_km": 9
+    "total_km": 9,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {

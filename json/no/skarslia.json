@@ -15,7 +15,7 @@
   },
   "website": "https://www.skarslia.no",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.447454+01:00",
+  "fetched_at": "2026-12-17T09:40:51.401020+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,7 +34,8 @@
     "open": 0,
     "total": 6,
     "open_km": 0.0,
-    "total_km": 3
+    "total_km": 3,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "other": {
@@ -47,19 +48,22 @@
       "open": 0,
       "total": 3,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-11-17T15:24:20+01:00",

@@ -17,30 +17,21 @@
   "website": "https://www.meran2000.com",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427931+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674157+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 15,
-    "valley_cm": 15,
-    "fresh_cm": 2,
-    "last_snowfall": "2026-12-11",
+    "mountain_cm": 20,
+    "valley_cm": 18,
+    "fresh_cm": 5,
+    "last_snowfall": "2026-12-18",
     "condition": null,
     "condition_type": null,
     "stations": [
       {
         "name": "2.300 m - Kesselberg",
         "elevation_m": 2300,
-        "depth_cm": 15,
-        "fresh_cm": 2,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "1.600 m - Falzeben",
-        "elevation_m": 1600,
-        "depth_cm": 15,
-        "fresh_cm": 2,
+        "depth_cm": 20,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -48,8 +39,17 @@
       {
         "name": "2.000 m - Summit station Piffing",
         "elevation_m": 2000,
-        "depth_cm": 15,
-        "fresh_cm": 2,
+        "depth_cm": 20,
+        "fresh_cm": 5,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "1.600 m - Falzeben",
+        "elevation_m": 1600,
+        "depth_cm": 18,
+        "fresh_cm": 3,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -64,7 +64,8 @@
     "open": 7,
     "total": 11,
     "open_km": null,
-    "total_km": 40
+    "total_km": 40,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -88,22 +89,41 @@
   "avalanche": {
     "region_id": "IT-32-BZ-08-01",
     "region": "Hirzer Range",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

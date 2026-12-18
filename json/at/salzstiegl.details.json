@@ -1,0 +1,20 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "salzstiegl",
+  "country": "at",
+  "fetched_at": "2026-12-18T08:51:37.672270+01:00",
+  "updated_at": null,
+  "source": null,
+  "lifts": null,
+  "slopes": null,
+  "bottom": {
+    "lat": 47.06071,
+    "lon": 14.87962,
+    "elevation_m": 1293
+  },
+  "top": {
+    "lat": 47.05597,
+    "lon": 14.86552,
+    "elevation_m": 1711
+  }
+}

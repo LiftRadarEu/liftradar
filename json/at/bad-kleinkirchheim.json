@@ -13,7 +13,7 @@
   },
   "website": "https://www.badkleinkirchheim.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:42:27.492710+01:00",
+  "fetched_at": "2026-12-18T08:52:11.652322+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -25,57 +25,62 @@
     "stations": []
   },
   "lifts": {
-    "open": 11,
+    "open": 22,
     "total": 23
   },
   "slopes": {
-    "open": 13,
+    "open": 25,
     "total": 36,
-    "open_km": 21.8,
-    "total_km": 103
+    "open_km": 69.0,
+    "total_km": 103,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
-      "open": 4,
+      "open": 8,
       "total": 8
     },
     "drag_lift": {
-      "open": 5,
+      "open": 9,
       "total": 9
     },
     "gondola": {
-      "open": 2,
+      "open": 3,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 8,
       "total": 8,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 8,
+      "open": 15,
       "total": 20,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "ski_route": {
-      "open": 0,
+      "open": 1,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

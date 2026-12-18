@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "belalp",
   "country": "ch",
-  "fetched_at": "2026-12-17T13:41:43.424845+01:00",
-  "updated_at": "2026-12-17T13:30:00+01:00",
+  "fetched_at": "2026-12-18T08:51:37.672626+01:00",
+  "updated_at": "2026-12-18T08:45:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "E • Sparrhorngrat",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 860,
       "capacity_per_hour": null,
@@ -212,7 +212,7 @@
       "name": "5 • Grat",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": 800,
       "map_length_m": 760,
       "map_bottom_m": 2673,

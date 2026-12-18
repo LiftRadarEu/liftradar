@@ -15,7 +15,7 @@
   },
   "website": "https://luz-ardiden.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.435646+01:00",
+  "fetched_at": "2026-12-18T08:51:37.677773+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 18,
@@ -46,22 +46,23 @@
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 6,
     "total": 9
   },
   "slopes": {
     "open": 6,
     "total": 29,
     "open_km": null,
-    "total_km": 60
+    "total_km": 60,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
-      "open": 1,
+      "open": 3,
       "total": 6
     },
     "drag_lift": {
@@ -74,19 +75,22 @@
       "open": 6,
       "total": 11,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 15,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -113,9 +117,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-17T16:00:00+01:00",
+    "valid_from": "2026-12-17T16:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

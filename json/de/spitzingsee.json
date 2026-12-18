@@ -17,7 +17,7 @@
   },
   "website": "https://www.alpenbahnen-spitzingsee.de",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.443704+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681187+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -36,7 +36,8 @@
     "open": 3,
     "total": 8,
     "open_km": 5.6,
-    "total_km": 14
+    "total_km": 14,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -53,22 +54,25 @@
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 3,
       "total": 5,
       "open_km": 5.6,
-      "total_km": 9
+      "total_km": 9,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 5
+      "total_km": 5,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-15T15:16:20+01:00",
+  "lifts_updated_at": "2026-12-18T08:13:09+01:00",
   "details": "json/de/spitzingsee.details.json",
   "lift_history": "history/de/spitzingsee.lifts.json",
   "season": null,
@@ -88,9 +92,9 @@
     "problems": [
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

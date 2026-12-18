@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "tusten",
   "country": "no",
-  "fetched_at": "2026-12-17T13:41:43.446690+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682531+01:00",
   "updated_at": "2026-12-15T12:52:53+01:00",
   "source": "https://fnugg.no/tusten/",
   "lifts": [
@@ -55,7 +55,7 @@
       "id": "lift-langheisen-1649-meter",
       "ref": null,
       "name": "Langheisen 1649 meter",
-      "type": "other",
+      "type": "drag_lift",
       "status": "closed",
       "length_m": null,
       "map_length_m": 1650,

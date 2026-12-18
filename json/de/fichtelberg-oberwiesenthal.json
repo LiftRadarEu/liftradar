@@ -15,7 +15,7 @@
   },
   "website": "https://www.fichtelberg-ski.de",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.443748+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681209+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,14 +27,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 6,
     "total": 7
   },
   "slopes": {
-    "open": 1,
+    "open": 5,
     "total": 11,
-    "open_km": null,
-    "total_km": 16
+    "open_km": 7.3,
+    "total_km": 16,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -46,7 +47,7 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 3,
       "total": 4
     },
     "gondola": {
@@ -56,25 +57,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 4,
       "total": 6,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 4,
-      "open_km": 0.0,
-      "total_km": null
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-15T15:15:59+01:00",
+  "lifts_updated_at": "2026-12-18T07:50:46+01:00",
   "details": "json/de/fichtelberg-oberwiesenthal.details.json",
   "lift_history": "history/de/fichtelberg-oberwiesenthal.lifts.json",
   "season": null,
@@ -90,6 +94,10 @@
     "resort_info": [
       {
         "url": "https://www.fichtelberg-ski.de/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

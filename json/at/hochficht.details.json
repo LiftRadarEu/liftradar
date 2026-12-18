@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochficht",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.423245+01:00",
-  "updated_at": "2026-12-17T08:16:14+01:00",
+  "fetched_at": "2026-12-18T08:51:37.671805+01:00",
+  "updated_at": "2026-12-18T07:05:39+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -56,7 +56,7 @@
       "ref": "R4",
       "name": "R4 Reischa Junior Park",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": 185,
       "map_length_m": 180,
       "capacity_per_hour": null,

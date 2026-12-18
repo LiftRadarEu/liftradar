@@ -15,7 +15,7 @@
   },
   "website": "https://suior.ro",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.452707+01:00",
+  "fetched_at": "2026-12-18T08:51:37.685404+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,7 +31,8 @@
     "open": 4,
     "total": 6,
     "open_km": 4.3,
-    "total_km": 6
+    "total_km": 6,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": {
@@ -39,25 +40,29 @@
       "open": 1,
       "total": 1,
       "open_km": 0.1,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
       "total": 3,
       "open_km": 2.7,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 1
+      "total_km": 1,
+      "open_km_estimated": false
     },
     "other": {
       "open": 1,
       "total": 1,
       "open_km": 1.5,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

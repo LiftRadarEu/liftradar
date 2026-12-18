@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "spitzingsee",
   "country": "de",
-  "fetched_at": "2026-12-17T13:41:43.443704+01:00",
-  "updated_at": "2026-12-15T15:16:20+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681187+01:00",
+  "updated_at": "2026-12-18T08:13:09+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "C Roßkopf-2er-Sesselbahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "preparation",
       "length_m": 353,
       "map_length_m": 360,
       "capacity_per_hour": 1068,
@@ -56,7 +56,7 @@
       "ref": null,
       "name": "D Kurvenlift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 1070,
       "capacity_per_hour": null,

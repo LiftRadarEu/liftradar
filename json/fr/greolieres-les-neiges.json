@@ -14,7 +14,7 @@
   },
   "website": "https://www.stations-greolieres-audibergue.com",
   "status": "no_report",
-  "fetched_at": "2026-12-17T13:41:43.437622+01:00",
+  "fetched_at": "2026-12-18T08:51:37.678576+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,8 @@
     "open": null,
     "total": 25,
     "open_km": null,
-    "total_km": 30
+    "total_km": 30,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

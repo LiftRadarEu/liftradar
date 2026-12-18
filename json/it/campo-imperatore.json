@@ -15,7 +15,7 @@
   },
   "website": "https://www.ilgransasso.it/",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.430627+01:00",
+  "fetched_at": "2026-12-18T08:51:37.675413+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,7 +34,8 @@
     "open": 0,
     "total": 11,
     "open_km": 0.0,
-    "total_km": 13
+    "total_km": 13,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -51,7 +52,8 @@
       "open": 0,
       "total": 11,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

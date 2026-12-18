@@ -13,13 +13,13 @@
   },
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
-  "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.426937+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T08:51:37.673619+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 68,
+    "valley_cm": 36,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -27,7 +27,7 @@
       {
         "name": "Madrisa (SLF)",
         "elevation_m": 2147,
-        "depth_cm": 69,
+        "depth_cm": 68,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -36,7 +36,7 @@
       {
         "name": "Klosters KW (SLF)",
         "elevation_m": 1190,
-        "depth_cm": 37,
+        "depth_cm": 36,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -45,57 +45,62 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 8,
     "total": 9
   },
   "slopes": {
-    "open": 0,
+    "open": 9,
     "total": 14,
-    "open_km": 0.0,
-    "total_km": 28
+    "open_km": 18.1,
+    "total_km": 28,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 0,
+      "open": 4,
       "total": 5
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 4,
       "total": 4,
-      "open_km": 0.0,
-      "total_km": 6
+      "open_km": 5.7,
+      "total_km": 6,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 4,
       "total": 7,
-      "open_km": 0.0,
-      "total_km": 16
+      "open_km": 11.2,
+      "total_km": 16,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
-      "total_km": 3
+      "open_km": 1.2,
+      "total_km": 3,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -117,11 +122,12 @@
     ],
     "problems": [
       "persistent_weak_layers",
+      "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

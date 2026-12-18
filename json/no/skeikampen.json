@@ -13,58 +13,66 @@
   },
   "website": "https://www.skeikampen.no/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.446134+01:00",
+  "fetched_at": "2026-12-18T08:51:37.682240+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
     "valley_cm": 60,
-    "fresh_cm": 0,
+    "fresh_cm": 5,
     "last_snowfall": null,
-    "condition": "Faste og fine forhold",
-    "condition_type": "packed",
+    "condition": "Nysnø og nypreparert",
+    "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 11
   },
   "slopes": {
-    "open": 4,
+    "open": 6,
     "total": 21,
     "open_km": null,
-    "total_km": 22
+    "total_km": 22,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
       "open": 2,
       "total": 2
     },
-    "other": {
-      "open": 3,
-      "total": 9
+    "chairlift": {
+      "open": 2,
+      "total": 2
+    },
+    "drag_lift": {
+      "open": 2,
+      "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 3,
       "total": 11,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 2,
       "total": 7,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-13T09:15:38+01:00",
+  "lifts_updated_at": "2026-12-17T15:08:17+01:00",
   "details": "json/no/skeikampen.details.json",
   "lift_history": "history/no/skeikampen.lifts.json",
   "season": {

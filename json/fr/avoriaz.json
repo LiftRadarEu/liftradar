@@ -15,7 +15,7 @@
   "website": "https://www.avoriaz.com",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.436270+01:00",
+  "fetched_at": "2026-12-18T08:51:37.678092+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,22 +27,23 @@
     "stations": []
   },
   "lifts": {
-    "open": 23,
+    "open": 4,
     "total": 29
   },
   "slopes": {
-    "open": 28,
+    "open": 7,
     "total": 34,
-    "open_km": null,
-    "total_km": 75
+    "open_km": 12.7,
+    "total_km": 75,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 17,
+      "open": 2,
       "total": 17
     },
     "drag_lift": {
-      "open": 4,
+      "open": 0,
       "total": 10
     },
     "gondola": {
@@ -52,25 +53,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 21,
+      "open": 7,
       "total": 22,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 7,
+      "open": 0,
       "total": 8,
-      "open_km": null,
-      "total_km": null
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 4,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T10:47:58+01:00",
+  "lifts_updated_at": "2026-12-18T08:47:20+01:00",
   "details": "json/fr/avoriaz.details.json",
   "lift_history": "history/fr/avoriaz.lifts.json",
   "season": null,
@@ -88,9 +92,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-17T16:00:00+01:00",
+    "valid_from": "2026-12-17T16:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -107,6 +111,10 @@
     "resort_info": [
       {
         "url": "https://www.avoriaz.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

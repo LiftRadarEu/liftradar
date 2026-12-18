@@ -14,7 +14,7 @@
   },
   "website": "https://www.bergbahnen-stjohann.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:41.191338+01:00",
+  "fetched_at": "2026-12-18T08:53:24.004264+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -26,47 +26,51 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 9,
     "total": 9
   },
   "slopes": {
-    "open": 9,
+    "open": 18,
     "total": 20,
-    "open_km": 21.6,
-    "total_km": 40
+    "open_km": 36.6,
+    "total_km": 40,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "gondola": {
-      "open": 4,
+      "open": 5,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 11,
       "total": 12,
-      "open_km": 9.5,
-      "total_km": 25
+      "open_km": 21.2,
+      "total_km": 25,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 6,
       "total": 7,
-      "open_km": 12.1,
-      "total_km": 16
+      "open_km": 14.9,
+      "total_km": 16,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 1,
-      "open_km": 0.0,
-      "total_km": 1
+      "open_km": 0.5,
+      "total_km": 1,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -96,9 +100,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

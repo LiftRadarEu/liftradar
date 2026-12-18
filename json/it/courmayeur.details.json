@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "courmayeur",
   "country": "it",
-  "fetched_at": "2026-12-17T13:41:43.427373+01:00",
-  "updated_at": "2026-12-17T11:54:00+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673882+01:00",
+  "updated_at": "2026-12-18T08:27:00+01:00",
   "source": "https://www.courmayeur-montblanc.com/",
   "lifts": [
     {
@@ -221,7 +221,7 @@
       "ref": null,
       "name": "Le Greye",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1020,
       "capacity_per_hour": null,
@@ -650,7 +650,7 @@
       "name": "26 - Snow Park",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

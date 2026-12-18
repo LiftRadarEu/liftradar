@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "kuehtai",
   "country": "at",
-  "fetched_at": "2026-12-17T13:43:27.970408+01:00",
+  "fetched_at": "2026-12-18T08:53:11.397584+01:00",
   "updated_at": null,
   "source": "https://www.oetztal.com/",
   "lifts": [
@@ -520,9 +520,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 620,
+      "map_bottom_m": 2178,
+      "map_top_m": 2329
     },
     {
       "id": "slope-skiroute-2-hohe-mut",
@@ -532,9 +532,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 300,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 320,
+      "map_bottom_m": 2211,
+      "map_top_m": 2343
     },
     {
       "id": "slope-wiesberg-freestyle",

@@ -14,7 +14,7 @@
   "website": "https://www.lesmenuires.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.434242+01:00",
+  "fetched_at": "2026-12-18T08:51:37.677090+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 75,
@@ -58,10 +58,11 @@
     "total": 31
   },
   "slopes": {
-    "open": 54,
-    "total": 88,
-    "open_km": null,
-    "total_km": 160
+    "open": 58,
+    "total": 89,
+    "open_km": 112.9,
+    "total_km": 160,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
@@ -87,22 +88,25 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 35,
-      "total": 54,
+      "open": 39,
+      "total": 55,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 16,
       "total": 25,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 3,
       "total": 9,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -130,9 +134,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T16:00:00+01:00",
-    "valid_from": "2026-12-16T16:00:00+01:00",
-    "valid_until": "2026-12-17T18:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -149,6 +153,10 @@
     "resort_info": [
       {
         "url": "https://static.lesmenuires.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

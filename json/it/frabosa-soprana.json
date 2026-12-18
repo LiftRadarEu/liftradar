@@ -14,7 +14,7 @@
   "website": "https://frabosaski.it/",
   "linked_area": "mondole-ski",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.428747+01:00",
+  "fetched_at": "2026-12-17T09:40:51.389381+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,8 @@
     "open": 0,
     "total": 13,
     "open_km": 0.0,
-    "total_km": 20
+    "total_km": 20,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -54,19 +55,22 @@
       "open": 0,
       "total": 5,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 7,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-10T17:26:00+01:00",

@@ -17,7 +17,7 @@
   "website": "https://www.skipasscortina.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427001+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673654+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,14 +29,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 14,
+    "open": 15,
     "total": 34
   },
   "slopes": {
-    "open": 23,
+    "open": 25,
     "total": 89,
-    "open_km": null,
-    "total_km": 120
+    "open_km": 32.6,
+    "total_km": 120,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
@@ -44,7 +45,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 10,
+      "open": 11,
       "total": 22
     },
     "drag_lift": {
@@ -58,25 +59,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 11,
+      "open": 13,
       "total": 36,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 11,
       "total": 40,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 13,
       "open_km": 0.9,
-      "total_km": 13
+      "total_km": 13,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T11:00:32.777939+01:00",
+  "lifts_updated_at": "2026-12-17T19:20:16.671840+01:00",
   "details": "json/it/cortina-d-ampezzo.details.json",
   "lift_history": "history/it/cortina-d-ampezzo.lifts.json",
   "season": {
@@ -94,22 +98,28 @@
   "avalanche": {
     "region_id": "IT-34-BL-02",
     "region": "Ampezzo - Cadore",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "new_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

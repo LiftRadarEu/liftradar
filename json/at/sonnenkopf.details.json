@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "sonnenkopf",
   "country": "at",
-  "fetched_at": "2026-12-17T13:41:43.422954+01:00",
-  "updated_at": "2026-12-17T11:57:39+01:00",
+  "fetched_at": "2026-12-18T08:51:37.671648+01:00",
+  "updated_at": "2026-12-18T08:11:23+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "Übungslift",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

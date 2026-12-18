@@ -14,7 +14,7 @@
   },
   "website": "https://www.melchsee-frutt.ch",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.425955+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673146+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -54,18 +54,19 @@
     ]
   },
   "lifts": {
-    "open": 14,
+    "open": 7,
     "total": 15
   },
   "slopes": {
-    "open": 10,
+    "open": 4,
     "total": 17,
-    "open_km": 27.3,
-    "total_km": 40
+    "open_km": 9.2,
+    "total_km": 40,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "carpet": {
@@ -73,39 +74,42 @@
       "total": 1
     },
     "chairlift": {
-      "open": 4,
+      "open": 1,
       "total": 4
     },
     "drag_lift": {
-      "open": 7,
+      "open": 5,
       "total": 8
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 2,
       "total": 5,
-      "open_km": 12.3,
-      "total_km": 23
+      "open_km": 7.7,
+      "total_km": 23,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 1,
       "total": 7,
-      "open_km": 7.5,
-      "total_km": 10
+      "open_km": 0.4,
+      "total_km": 10,
+      "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 1,
       "total": 5,
-      "open_km": 7.5,
-      "total_km": 8
+      "open_km": 1.1,
+      "total_km": 8,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-18T08:49:00+01:00",
   "details": "json/ch/melchsee-frutt.details.json",
   "lift_history": "history/ch/melchsee-frutt.lifts.json",
   "season": {
@@ -133,9 +137,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-17T08:00:00+01:00",
-    "valid_from": "2026-12-17T08:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-18T08:00:00+01:00",
+    "valid_from": "2026-12-18T08:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

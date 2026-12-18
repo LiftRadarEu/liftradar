@@ -15,7 +15,7 @@
   },
   "website": "https://szrenicaskiarena.pl",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.433225+01:00",
+  "fetched_at": "2026-12-18T08:51:37.676633+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,8 +33,9 @@
   "slopes": {
     "open": 1,
     "total": 5,
-    "open_km": null,
-    "total_km": 11
+    "open_km": 1.6,
+    "total_km": 11,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -55,7 +56,8 @@
       "open": 1,
       "total": 5,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -71,7 +73,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

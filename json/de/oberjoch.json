@@ -14,8 +14,8 @@
     "lon": 10.413
   },
   "website": "https://www.badhindelang.de",
-  "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.443977+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T08:51:37.681327+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,27 +27,33 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 5
   },
   "slopes": {
-    "open": 0,
+    "open": 4,
     "total": 20,
-    "open_km": 0.0,
-    "total_km": 32
+    "open_km": 8.2,
+    "total_km": 32,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
-    "other": {
-      "open": 0,
-      "total": 5
+    "chairlift": {
+      "open": 2,
+      "total": 4
+    },
+    "drag_lift": {
+      "open": 1,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 0,
+      "open": 4,
       "total": 20,
-      "open_km": 0.0,
-      "total_km": null
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -78,9 +84,9 @@
       "gliding_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -94,7 +100,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

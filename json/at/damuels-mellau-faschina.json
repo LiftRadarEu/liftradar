@@ -17,7 +17,7 @@
   },
   "website": "https://www.damuels-mellau.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.422998+01:00",
+  "fetched_at": "2026-12-18T08:51:37.671671+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -35,8 +35,9 @@
   "slopes": {
     "open": 34,
     "total": 65,
-    "open_km": null,
-    "total_km": 109
+    "open_km": 69.9,
+    "total_km": 109,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
@@ -57,31 +58,36 @@
       "open": 1,
       "total": 14,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "easy": {
       "open": 16,
       "total": 27,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 16,
       "total": 19,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-17T10:30:52+01:00",
@@ -100,6 +106,10 @@
     "resort_info": [
       {
         "url": "https://www.damuels.travel/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

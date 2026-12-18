@@ -15,7 +15,7 @@
   },
   "website": "https://www.tirolina.at",
   "status": "no_report",
-  "fetched_at": "2026-12-17T13:43:43.510217+01:00",
+  "fetched_at": "2026-12-17T09:42:29.417427+01:00",
   "status_from": "2026-12-03T19:58:13.630719+01:00",
   "snow": {
     "mountain_cm": null,
@@ -34,7 +34,8 @@
     "open": null,
     "total": 3,
     "open_km": null,
-    "total_km": 4
+    "total_km": 4,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

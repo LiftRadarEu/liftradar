@@ -15,7 +15,7 @@
   },
   "website": "https://www.visitpohorje.si",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.451155+01:00",
+  "fetched_at": "2026-12-18T08:51:37.684711+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,10 +31,11 @@
     "total": 16
   },
   "slopes": {
-    "open": 6,
+    "open": 7,
     "total": 25,
-    "open_km": null,
-    "total_km": 35
+    "open_km": 11.6,
+    "total_km": 35,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -56,10 +57,11 @@
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 6,
+      "open": 7,
       "total": 25,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -75,7 +77,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

@@ -15,7 +15,7 @@
   "website": "https://www.kuehtai.info",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-17T13:43:27.970408+01:00",
+  "fetched_at": "2026-12-18T08:53:11.397584+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 98,
@@ -34,7 +34,8 @@
     "open": 23,
     "total": 31,
     "open_km": 36.4,
-    "total_km": 48
+    "total_km": 48,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -59,25 +60,29 @@
       "open": 9,
       "total": 9,
       "open_km": 6.0,
-      "total_km": 6
+      "total_km": 6,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 12,
       "total": 14,
       "open_km": 27.2,
-      "total_km": 33
+      "total_km": 33,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 2,
       "total": 6,
       "open_km": 3.2,
-      "total_km": 8
+      "total_km": 8,
+      "open_km_estimated": false
     },
     "ski_route": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -107,9 +112,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

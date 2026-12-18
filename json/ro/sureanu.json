@@ -16,7 +16,7 @@
   },
   "website": "https://schi-sureanu.ro",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.452665+01:00",
+  "fetched_at": "2026-12-18T08:51:37.685382+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,7 +32,8 @@
     "open": 4,
     "total": 10,
     "open_km": 6.2,
-    "total_km": 13
+    "total_km": 13,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": {
@@ -40,7 +41,8 @@
       "open": 4,
       "total": 10,
       "open_km": 6.2,
-      "total_km": 13
+      "total_km": 13,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

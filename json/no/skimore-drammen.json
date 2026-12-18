@@ -15,7 +15,7 @@
   },
   "website": "https://www.skimore.no/drammen",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.448032+01:00",
+  "fetched_at": "2026-12-18T08:51:37.683261+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,32 +28,35 @@
   },
   "lifts": {
     "open": 0,
-    "total": 1
+    "total": 3
   },
   "slopes": {
     "open": 0,
-    "total": 4,
+    "total": 2,
     "open_km": 0.0,
-    "total_km": 4
+    "total_km": 4,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "other": {
       "open": 0,
-      "total": 1
+      "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
       "open": 0,
-      "total": 3,
+      "total": 1,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
       "open_km": 0.0,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,

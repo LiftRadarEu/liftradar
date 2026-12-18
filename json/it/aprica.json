@@ -13,7 +13,7 @@
   },
   "website": "https://www.apricaonline.com/",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.428554+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674478+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,7 +32,8 @@
     "open": 20,
     "total": 32,
     "open_km": null,
-    "total_km": null
+    "total_km": null,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -57,25 +58,29 @@
       "open": 9,
       "total": 12,
       "open_km": 21.2,
-      "total_km": 24
+      "total_km": 24,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 8,
       "total": 11,
       "open_km": 8.7,
-      "total_km": 14
+      "total_km": 14,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 3,
       "total": 6,
       "open_km": 3.9,
-      "total_km": 8
+      "total_km": 8,
+      "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 3,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -85,29 +90,29 @@
   "avalanche": {
     "region_id": "IT-25-SO-04",
     "region": "IT-25-SO-04",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
-        "level": "moderate",
-        "lower_bound": 1800,
+        "level": "considerable",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "new_snow",
-      "persistent_weak_layers"
+      "wind_slab",
+      "new_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

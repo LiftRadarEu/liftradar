@@ -15,7 +15,7 @@
   },
   "website": "https://kubinska.sk",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.441423+01:00",
+  "fetched_at": "2026-12-18T08:51:37.680124+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -27,14 +27,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 5,
     "total": 10
   },
   "slopes": {
-    "open": 4,
+    "open": 6,
     "total": 10,
-    "open_km": 4.8,
-    "total_km": 13
+    "open_km": 6.9,
+    "total_km": 13,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -46,25 +47,27 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 1,
+      "open": 3,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 2,
       "total": 4,
-      "open_km": 0.4,
-      "total_km": 5
+      "open_km": 0.8,
+      "total_km": 5,
+      "open_km_estimated": false
     },
     "other": {
-      "open": 3,
+      "open": 4,
       "total": 6,
-      "open_km": 4.4,
-      "total_km": 9
+      "open_km": 6.1,
+      "total_km": 9,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T07:30:00+01:00",
+  "lifts_updated_at": "2026-12-18T07:30:00+01:00",
   "details": "json/sk/kubinska-hola.details.json",
   "lift_history": "history/sk/kubinska-hola.lifts.json",
   "season": {

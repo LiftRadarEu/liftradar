@@ -18,7 +18,7 @@
   "website": "https://www.visitfiemme.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427197+01:00",
+  "fetched_at": "2026-12-18T08:51:37.673757+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -34,10 +34,11 @@
     "total": 22
   },
   "slopes": {
-    "open": 47,
+    "open": 48,
     "total": 58,
-    "open_km": null,
-    "total_km": 64
+    "open_km": 55.0,
+    "total_km": 64,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -59,31 +60,35 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 18,
+      "open": 19,
       "total": 20,
-      "open_km": 15.8,
-      "total_km": 22
+      "open_km": 16.6,
+      "total_km": 22,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 22,
       "total": 26,
       "open_km": 30.7,
-      "total_km": 33
+      "total_km": 33,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 6,
       "total": 10,
       "open_km": 7.5,
-      "total_km": 10
+      "total_km": 10,
+      "open_km_estimated": false
     },
     "other": {
       "open": 1,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T11:23:21.782270+01:00",
+  "lifts_updated_at": "2026-12-17T17:23:12.081994+01:00",
   "details": "json/it/val-di-fiemme.details.json",
   "lift_history": "history/it/val-di-fiemme.lifts.json",
   "season": {
@@ -101,22 +106,29 @@
   "avalanche": {
     "region_id": "IT-32-TN-09",
     "region": "Latemar",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "new_snow"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

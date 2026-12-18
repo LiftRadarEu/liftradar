@@ -14,7 +14,7 @@
   },
   "website": "https://www.skilift-emmet.de",
   "status": "closed",
-  "fetched_at": "2026-12-17T13:41:43.443559+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681119+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,14 @@
   },
   "lifts": {
     "open": 0,
-    "total": 3
+    "total": 2
   },
   "slopes": {
     "open": null,
     "total": null,
     "open_km": null,
-    "total_km": 2
+    "total_km": 2,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,

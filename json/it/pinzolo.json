@@ -16,7 +16,7 @@
   "linked_area": "campiglio-dolomiti-di-brenta",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427645+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674010+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -28,14 +28,15 @@
     "stations": []
   },
   "lifts": {
-    "open": 10,
+    "open": 13,
     "total": 14
   },
   "slopes": {
-    "open": 9,
+    "open": 11,
     "total": 21,
-    "open_km": 10.2,
-    "total_km": 23
+    "open_km": 12.5,
+    "total_km": 23,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
@@ -43,11 +44,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 4,
+      "open": 6,
       "total": 6
     },
     "gondola": {
-      "open": 5,
+      "open": 6,
       "total": 6
     }
   },
@@ -56,19 +57,22 @@
       "open": 6,
       "total": 7,
       "open_km": 3.5,
-      "total_km": 4
+      "total_km": 4,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 5,
       "total": 7,
-      "open_km": 6.7,
-      "total_km": 12
+      "open_km": 9.0,
+      "total_km": 12,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 7,
       "open_km": 0.0,
-      "total_km": 8
+      "total_km": 8,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -78,18 +82,18 @@
   "avalanche": {
     "region_id": "IT-32-TN-04",
     "region": "Northern Brenta - Peller",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2400,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "moderate",
-        "lower_bound": 2400,
+        "level": "considerable",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -98,9 +102,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

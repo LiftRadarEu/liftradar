@@ -16,7 +16,7 @@
   },
   "website": "https://www.strednica.sk",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.441328+01:00",
+  "fetched_at": "2026-12-18T08:51:37.680071+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -35,7 +35,8 @@
     "open": 2,
     "total": 9,
     "open_km": 0.6,
-    "total_km": 4
+    "total_km": 4,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -52,13 +53,15 @@
       "open": 2,
       "total": 7,
       "open_km": 0.6,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -82,9 +85,9 @@
       "wet_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-18T00:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-19T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

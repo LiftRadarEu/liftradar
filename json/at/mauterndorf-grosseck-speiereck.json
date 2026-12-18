@@ -15,13 +15,13 @@
   },
   "website": "https://www.grosseck-speiereck.at",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:46.696250+01:00",
+  "fetched_at": "2026-12-18T08:51:40.492043+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 60,
+    "valley_cm": 40,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-14",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -31,10 +31,11 @@
     "total": 10
   },
   "slopes": {
-    "open": 12,
+    "open": 13,
     "total": 19,
-    "open_km": 27.5,
-    "total_km": 50
+    "open_km": 34.7,
+    "total_km": 50,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -55,25 +56,39 @@
       "open": 7,
       "total": 9,
       "open_km": 17.2,
-      "total_km": 22
+      "total_km": 22,
+      "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 6,
       "total": 8,
-      "open_km": 10.3,
-      "total_km": 24
+      "open_km": 17.5,
+      "total_km": 24,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
       "open_km": 0.0,
-      "total_km": 3
+      "total_km": 3,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
   "details": "json/at/mauterndorf-grosseck-speiereck.details.json",
   "lift_history": "history/at/mauterndorf-grosseck-speiereck.lifts.json",
-  "season": null,
+  "season": {
+    "opens": {
+      "date": "2026-12-04",
+      "source": null,
+      "checked": null
+    },
+    "closes": {
+      "date": "2027-04-04",
+      "source": null,
+      "checked": null
+    }
+  },
   "avalanche": null,
   "sources": [],
   "source_details": {

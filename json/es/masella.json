@@ -14,7 +14,7 @@
   },
   "website": "https://www.masella.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.450786+01:00",
+  "fetched_at": "2026-12-18T08:51:37.684536+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -52,7 +52,8 @@
     "open": 8,
     "total": 65,
     "open_km": null,
-    "total_km": 74
+    "total_km": 74,
+    "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
@@ -72,9 +73,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-16T00:00:00+01:00",
-    "valid_from": "2026-12-17T00:00:00+01:00",
-    "valid_until": "2026-12-17T23:59:59.999999+01:00"
+    "published_at": "2026-12-17T00:00:00+01:00",
+    "valid_from": "2026-12-18T00:00:00+01:00",
+    "valid_until": "2026-12-18T23:59:59.999999+01:00"
   },
   "sources": [],
   "source_details": {

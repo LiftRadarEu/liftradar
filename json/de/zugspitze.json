@@ -14,7 +14,7 @@
   },
   "website": "https://zugspitze.de",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.443767+01:00",
+  "fetched_at": "2026-12-18T08:51:37.681219+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,8 +32,9 @@
   "slopes": {
     "open": 8,
     "total": 13,
-    "open_km": null,
-    "total_km": 20
+    "open_km": 12.9,
+    "total_km": 20,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
@@ -44,13 +45,13 @@
       "open": 1,
       "total": 2
     },
-    "funicular": {
-      "open": 1,
-      "total": 1
-    },
     "gondola": {
       "open": 2,
       "total": 2
+    },
+    "railway": {
+      "open": 1,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
@@ -58,13 +59,15 @@
       "open": 4,
       "total": 6,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 4,
       "total": 7,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": "2026-12-16T16:53:17+01:00",
@@ -88,9 +91,9 @@
       "gliding_snow",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:00:00+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -107,6 +110,10 @@
     "resort_info": [
       {
         "url": "https://zugspitze.de/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

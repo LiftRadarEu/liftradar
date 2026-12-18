@@ -16,7 +16,7 @@
   },
   "website": "https://www.banskoski.com",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.451644+01:00",
+  "fetched_at": "2026-12-18T08:51:37.684945+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -56,18 +56,19 @@
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 9,
     "total": 14
   },
   "slopes": {
     "open": 9,
     "total": 17,
-    "open_km": null,
-    "total_km": 35
+    "open_km": 19.0,
+    "total_km": 35,
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 3,
+      "open": 4,
       "total": 9
     },
     "drag_lift": {
@@ -84,25 +85,29 @@
       "open": 2,
       "total": 4,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 4,
       "total": 10,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 1,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     },
     "other": {
       "open": 2,
       "total": 2,
       "open_km": null,
-      "total_km": null
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -128,6 +133,10 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

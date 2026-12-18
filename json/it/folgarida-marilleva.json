@@ -18,7 +18,7 @@
   "linked_area": "campiglio-dolomiti-di-brenta",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.427665+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674022+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 67,
@@ -37,7 +37,8 @@
     "open": 29,
     "total": 37,
     "open_km": 50.5,
-    "total_km": 62
+    "total_km": 62,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -58,19 +59,22 @@
       "open": 14,
       "total": 18,
       "open_km": 20.4,
-      "total_km": 23
+      "total_km": 23,
+      "open_km_estimated": false
     },
     "intermediate": {
       "open": 9,
       "total": 11,
       "open_km": 21.2,
-      "total_km": 26
+      "total_km": 26,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 6,
       "total": 8,
       "open_km": 8.9,
-      "total_km": 14
+      "total_km": 14,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
@@ -80,18 +84,18 @@
   "avalanche": {
     "region_id": "IT-32-TN-04",
     "region": "Northern Brenta - Peller",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2400,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "moderate",
-        "lower_bound": 2400,
+        "level": "considerable",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -100,9 +104,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

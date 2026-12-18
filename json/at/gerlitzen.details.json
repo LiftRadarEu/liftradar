@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gerlitzen",
   "country": "at",
-  "fetched_at": "2026-12-17T13:42:28.053514+01:00",
-  "updated_at": "2026-12-17T07:55:31+01:00",
+  "fetched_at": "2026-12-18T08:52:12.618593+01:00",
+  "updated_at": "2026-12-18T08:16:24+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -341,7 +341,7 @@
       "name": "2 Panoramaabfahrt",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3000,
       "map_length_m": 1100,
       "map_bottom_m": 1661,
@@ -437,7 +437,7 @@
       "name": "13 Klösterleabfahrt II",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3000,
       "map_length_m": 1920,
       "map_bottom_m": 1506,

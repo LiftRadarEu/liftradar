@@ -18,7 +18,7 @@
   "website": "https://www.watles.net/",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.428045+01:00",
+  "fetched_at": "2026-12-18T08:51:37.674215+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
@@ -56,16 +56,21 @@
     "open": 3,
     "total": 4,
     "open_km": null,
-    "total_km": 18
+    "total_km": 18,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
+    "chairlift": {
+      "open": 1,
+      "total": 1
+    },
     "drag_lift": {
       "open": 1,
       "total": 1
     },
     "other": {
-      "open": 2,
-      "total": 2
+      "open": 1,
+      "total": 1
     }
   },
   "slopes_by_difficulty": null,
@@ -96,9 +101,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-16T17:00:00+01:00",
-    "valid_from": "2026-12-16T17:00:00+01:00",
-    "valid_until": "2026-12-17T17:00:00+01:00"
+    "published_at": "2026-12-17T17:30:34+01:00",
+    "valid_from": "2026-12-17T17:00:00+01:00",
+    "valid_until": "2026-12-18T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

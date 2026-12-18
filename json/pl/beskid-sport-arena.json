@@ -15,7 +15,7 @@
   },
   "website": "https://beskidsportarena.pl",
   "status": "open",
-  "fetched_at": "2026-12-17T13:41:43.432867+01:00",
+  "fetched_at": "2026-12-18T08:51:37.676446+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,7 +34,8 @@
     "open": 3,
     "total": 4,
     "open_km": 2.4,
-    "total_km": 4
+    "total_km": 4,
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
@@ -51,13 +52,15 @@
       "open": 2,
       "total": 2,
       "open_km": 1.4,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
       "total": 2,
       "open_km": 1.0,
-      "total_km": 2
+      "total_km": 2,
+      "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
