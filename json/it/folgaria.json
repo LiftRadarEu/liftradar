@@ -15,25 +15,25 @@
   "website": "https://www.alpecimbra.it",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.674061+01:00",
+  "fetched_at": "2026-12-18T13:41:36.879993+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
-    "valley_cm": 5,
+    "mountain_cm": 30,
+    "valley_cm": 10,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-25",
+    "last_snowfall": "2026-12-18",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 25,
+    "open": 26,
     "total": 29
   },
   "slopes": {
     "open": null,
     "total": 74,
-    "open_km": 53.0,
+    "open_km": 57.0,
     "total_km": 74,
     "open_km_estimated": false
   },
@@ -43,7 +43,7 @@
       "total": 17
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "gondola": {
@@ -66,7 +66,7 @@
     "intermediate": {
       "open": null,
       "total": 33,
-      "open_km": 23.0,
+      "open_km": 27.0,
       "total_km": 33,
       "open_km_estimated": false
     },

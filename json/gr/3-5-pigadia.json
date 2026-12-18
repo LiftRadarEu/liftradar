@@ -16,7 +16,7 @@
   },
   "website": "https://35pigadia.com",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.685163+01:00",
+  "fetched_at": "2026-12-18T13:41:36.892791+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -57,7 +57,7 @@
   },
   "lifts": {
     "open": 3,
-    "total": 7
+    "total": 8
   },
   "slopes": {
     "open": 3,
@@ -78,6 +78,10 @@
     "drag_lift": {
       "open": 2,
       "total": 4
+    },
+    "other": {
+      "open": 0,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {

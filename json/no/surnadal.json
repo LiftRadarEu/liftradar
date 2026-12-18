@@ -14,7 +14,7 @@
   },
   "website": "https://surnadal-alpinsenter.no/",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.720680+01:00",
+  "fetched_at": "2026-12-18T13:41:36.890475+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -59,7 +59,18 @@
     }
   },
   "lifts_updated_at": "2025-03-21T12:09:59+01:00",
-  "season": null,
+  "season": {
+    "opens": {
+      "date": "2026-12-19",
+      "source": null,
+      "checked": null
+    },
+    "closes": {
+      "date": "2027-04-04",
+      "source": null,
+      "checked": null
+    }
+  },
   "avalanche": {
     "region_id": "NO-3022",
     "region": "Trollheimen",

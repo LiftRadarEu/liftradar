@@ -15,7 +15,7 @@
   "website": "https://skisport.com/hinterstoder/de/",
   "ski_region": "hinterstoder-wurzeralm",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.671828+01:00",
+  "fetched_at": "2026-12-18T13:41:36.877407+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,9 +31,9 @@
     "total": 13
   },
   "slopes": {
-    "open": 11,
+    "open": 12,
     "total": 21,
-    "open_km": 21.6,
+    "open_km": 22.1,
     "total_km": 40,
     "open_km_estimated": false
   },
@@ -64,9 +64,9 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 2,
+      "open": 3,
       "total": 5,
-      "open_km": 5.5,
+      "open_km": 6.0,
       "total_km": 12,
       "open_km_estimated": false
     },
@@ -85,7 +85,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T07:59:35+01:00",
+  "lifts_updated_at": "2026-12-18T10:24:51+01:00",
   "details": "json/at/hinterstoder.details.json",
   "lift_history": "history/at/hinterstoder.lifts.json",
   "season": null,

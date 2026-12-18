@@ -15,7 +15,7 @@
   "website": "https://www.galtuer.com",
   "ski_region": "silvretta-skipass",
   "status": "open",
-  "fetched_at": "2026-12-18T09:42:32.496195+01:00",
+  "fetched_at": "2026-12-18T13:43:08.123861+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 85,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 8,
     "total": 9
   },
   "slopes": {
@@ -39,15 +39,15 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "gondola": {
-      "open": 0,
+      "open": 2,
       "total": 2
     }
   },
@@ -81,7 +81,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:18:32+01:00",
+  "lifts_updated_at": "2026-12-18T13:25:03+01:00",
   "details": "json/at/galtuer.details.json",
   "lift_history": "history/at/galtuer.lifts.json",
   "season": null,

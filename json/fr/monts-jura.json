@@ -17,16 +17,44 @@
   },
   "website": "https://www.monts-jura.com",
   "status": "closed",
-  "fetched_at": "2026-12-18T08:51:37.677901+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884415+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 40,
+    "valley_cm": 10,
+    "fresh_cm": 40,
+    "last_snowfall": "2026-12-18",
+    "condition": "De culture",
+    "condition_type": "artificial",
+    "stations": [
+      {
+        "name": "La Vattay",
+        "elevation_m": 1300,
+        "depth_cm": 10,
+        "fresh_cm": 10,
+        "temperature_c": null,
+        "condition": "Dure",
+        "condition_type": "hard"
+      },
+      {
+        "name": "La Faucille - Mont Rond",
+        "elevation_m": 1550,
+        "depth_cm": 25,
+        "fresh_cm": 25,
+        "temperature_c": null,
+        "condition": "Dure",
+        "condition_type": "hard"
+      },
+      {
+        "name": "Lelex - Monthoisey",
+        "elevation_m": 1680,
+        "depth_cm": 40,
+        "fresh_cm": 40,
+        "temperature_c": null,
+        "condition": "De culture",
+        "condition_type": "artificial"
+      }
+    ]
   },
   "lifts": {
     "open": 0,

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "saint-francois-longchamp",
   "country": "fr",
-  "fetched_at": "2026-12-18T09:41:07.706342+01:00",
+  "fetched_at": "2026-12-18T13:41:36.883631+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -659,7 +659,7 @@
       "name": "L'Aigle",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": 1300,
       "map_length_m": 1090,
       "map_bottom_m": 1618,

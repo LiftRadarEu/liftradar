@@ -14,7 +14,7 @@
   },
   "website": "https://www.oetscher.at",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.693508+01:00",
+  "fetched_at": "2026-12-18T13:41:36.877445+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,7 +26,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 8
   },
   "slopes": {
@@ -38,7 +38,7 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
@@ -73,7 +73,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:57:02+01:00",
+  "lifts_updated_at": "2026-12-18T09:50:18+01:00",
   "details": "json/at/oetscher.details.json",
   "lift_history": "history/at/oetscher.lifts.json",
   "season": null,

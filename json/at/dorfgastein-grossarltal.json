@@ -16,7 +16,7 @@
   "website": "https://www.grossarltal.info",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:10.956109+01:00",
+  "fetched_at": "2026-12-18T13:41:40.158045+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 105,
@@ -28,27 +28,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 13,
+    "open": 10,
     "total": 17
   },
   "slopes": {
-    "open": 22,
+    "open": 21,
     "total": 38,
-    "open_km": 42.2,
+    "open_km": 40.0,
     "total_km": 70,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 4,
+      "open": 3,
       "total": 6
     },
     "drag_lift": {
-      "open": 4,
+      "open": 3,
       "total": 5
     },
     "gondola": {
-      "open": 5,
+      "open": 4,
       "total": 6
     }
   },
@@ -61,7 +61,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 9,
+      "open": 8,
       "total": 19,
       "open_km": null,
       "total_km": null,

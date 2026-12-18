@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "breuil-cervinia",
   "country": "it",
-  "fetched_at": "2026-12-18T09:41:07.698109+01:00",
-  "updated_at": "2026-12-18T09:35:00+01:00",
+  "fetched_at": "2026-12-18T13:41:36.879763+01:00",
+  "updated_at": "2026-12-18T11:28:00+01:00",
   "source": "https://www.cervinia.it/",
   "lifts": [
     {
@@ -146,7 +146,7 @@
       "ref": null,
       "name": "Plateau Rosa",
       "type": "cable_car",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2250,
       "capacity_per_hour": null,

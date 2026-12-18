@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "aletsch-arena",
   "country": "ch",
-  "fetched_at": "2026-12-18T09:41:07.697548+01:00",
-  "updated_at": "2026-12-18T09:40:00+01:00",
+  "fetched_at": "2026-12-18T13:41:36.879468+01:00",
+  "updated_at": "2026-12-18T13:40:00+01:00",
   "source": "https://www.aletscharena.ch/",
   "lifts": [
     {
@@ -371,7 +371,7 @@
       "ref": null,
       "name": "Bättmerhitta",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 120,
       "capacity_per_hour": null,

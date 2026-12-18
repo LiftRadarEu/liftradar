@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grebenzen",
   "country": "at",
-  "fetched_at": "2026-12-18T08:51:37.671766+01:00",
-  "updated_at": "2026-12-16T15:05:57+01:00",
+  "fetched_at": "2026-12-18T13:41:36.877358+01:00",
+  "updated_at": "2026-12-18T09:46:22+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -206,7 +206,7 @@
       "name": "3c - Skiweg Starnberg",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -362,7 +362,7 @@
       "name": "8 - Maria Schönanger",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1900,
       "map_bottom_m": 1206,

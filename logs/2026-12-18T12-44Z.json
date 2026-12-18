@@ -1,0 +1,159 @@
+{
+  "time": "2026-12-18T13:44:49+01:00",
+  "resorts": [
+    {
+      "id": "tarvisio",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "sella-nevea",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "zoncolan",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "forni-di-sopra",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-18T09:41:07.699250+01:00",
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "sappada",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "piancavallo",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: ConnectTimeout: www.turismofvg.it"
+      ]
+    },
+    {
+      "id": "ovindoli",
+      "country": "it",
+      "status": "no_report",
+      "status_from": "2026-12-10T08:21:27.960765+01:00",
+      "errors": [
+        "status: ValueError: no 'Piste aperte' counter on Ovindoli's page"
+      ]
+    },
+    {
+      "id": "lagorai",
+      "country": "it",
+      "status": "no_report",
+      "status_from": "2026-12-11T08:21:35.929699+01:00",
+      "errors": [
+        "status: ValueError: no skilagorai-impianti counter on SkiLagorai's page"
+      ]
+    },
+    {
+      "id": "roccaraso",
+      "country": "it",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: HTTPStatusError: Client error '401 Unauthorized' for url 'https://roccaraso.net/impianti-e-piste/index.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+      ]
+    },
+    {
+      "id": "cienkow",
+      "country": "pl",
+      "status": "no_report",
+      "status_from": "2026-12-16T08:21:32.601900+01:00",
+      "errors": [
+        "status: ValueError: no slope table (layout changed?)"
+      ]
+    },
+    {
+      "id": "les-orres",
+      "country": "fr",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: ValueError: no 'td.couleur' on the page"
+      ]
+    },
+    {
+      "id": "salla",
+      "country": "fi",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://ski.salla.fi/aukioloajat-talvi/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      ]
+    },
+    {
+      "id": "baqueira-beret",
+      "country": "es",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "cerler",
+      "country": "es",
+      "status": "no_report",
+      "status_from": "2026-12-02T09:00:52.691010+01:00",
+      "errors": [
+        "status: ValueError: no 'Estación cerrada': the open report isn't read yet (see docs/todo.md)"
+      ]
+    },
+    {
+      "id": "elatochori",
+      "country": "gr",
+      "status": "no_report",
+      "status_from": "2026-12-13T08:21:27.976789+01:00",
+      "errors": [
+        "status: ValueError: no lift and slope counts (layout changed?)"
+      ]
+    }
+  ],
+  "warnings": [
+    "vaset: open before its opening day (2026-12-19): closed",
+    "hamar-lierberget: open before its opening day (2026-12-19): closed",
+    "lifjell: open before its opening day (2026-12-19): closed",
+    "lumiplan bulletin meribel: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "fr/roc-d-enfer: snow condition 'none' has no type: add it to data/snow_conditions.json",
+    "www.turismofvg.it: timed out 3 times in a row: asked again in 60 s",
+    "lumiplan bulletin val-thorens: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "strbske-pleso: area size not used: 1 validation error for SlopeCounts\n  Value error, open_km (8.2) exceeds total_km (8) [type=value_error, input_value={'open': 11, 'total': 12,...en_km_estimated': False}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+    "bulletinv3.lumiplan.pro: timed out 3 times in a row: asked again in 60 s",
+    "lumiplan bulletin les-menuires: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "lumiplan bulletin la-plagne: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "kitzsteinhorn: no OpenStreetMap length for open slopes 40; open km undercounts",
+    "galtuer: open km 23.4 below the map's 25.9: the map's kept",
+    "neukirchen-bramberg-wildkogel: open km 69.2 take in a slope of 63500 m: left out",
+    "villard-de-lans: its report lists nothing since its opening day (2026-12-12): no_report",
+    "neukirchen-bramberg-wildkogel: open km not estimated: the details' open slopes aren't the report's 28",
+    "bg/uzana: 1 lifts and 1 km, under 2 lifts and 2 km; take it off with scripts/remove_resorts.py"
+  ]
+}

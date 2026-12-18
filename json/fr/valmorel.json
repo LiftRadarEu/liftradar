@@ -15,7 +15,7 @@
   "website": "https://www.valmorel.com",
   "linked_area": "grand-domaine",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.706317+01:00",
+  "fetched_at": "2026-12-18T13:41:36.883618+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 25,
+    "open": 24,
     "total": 31
   },
   "slopes": {
-    "open": 37,
+    "open": 34,
     "total": 57,
-    "open_km": 63.8,
+    "open_km": 59.9,
     "total_km": 95,
     "open_km_estimated": true
   },
@@ -47,7 +47,7 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 12,
+      "open": 11,
       "total": 18
     },
     "gondola": {
@@ -64,14 +64,14 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 4,
       "total": 9,
-      "open_km": 8.1,
+      "open_km": 6.7,
       "total_km": 13,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 2,
       "total": 5,
       "open_km": null,
       "total_km": null,

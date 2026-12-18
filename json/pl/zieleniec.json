@@ -14,7 +14,7 @@
   },
   "website": "https://zieleniec.pl",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.676416+01:00",
+  "fetched_at": "2026-12-18T13:41:36.882687+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 15,
+    "open": 17,
     "total": 31
   },
   "slopes": {
-    "open": 22,
+    "open": 25,
     "total": 47,
-    "open_km": 12.2,
+    "open_km": 15.1,
     "total_km": 27,
     "open_km_estimated": false
   },
@@ -42,7 +42,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 5,
+      "open": 7,
       "total": 7
     },
     "drag_lift": {
@@ -52,16 +52,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 19,
+      "open": 20,
       "total": 34,
-      "open_km": 10.0,
+      "open_km": 10.8,
       "total_km": 17,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 5,
       "total": 12,
-      "open_km": 2.2,
+      "open_km": 4.3,
       "total_km": 9,
       "open_km_estimated": false
     },

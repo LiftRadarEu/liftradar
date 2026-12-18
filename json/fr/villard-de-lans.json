@@ -15,8 +15,8 @@
   },
   "website": "https://www.villarddelans.com",
   "status": "no_report",
-  "fetched_at": "2026-12-18T09:41:07.707177+01:00",
-  "status_from": "2026-12-17T09:40:51.393499+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884073+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -69,6 +69,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

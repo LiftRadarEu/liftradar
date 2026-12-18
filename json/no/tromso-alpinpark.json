@@ -13,32 +13,32 @@
     "lon": 19.0694
   },
   "website": "https://tromsoalpinpark.no",
-  "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.719292+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-18T13:41:36.889682+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 30,
+    "valley_cm": 30,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "Våt snø",
+    "condition_type": "wet",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 4
   },
   "slopes": {
-    "open": 0,
+    "open": 3,
     "total": 11,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 5,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
@@ -46,35 +46,48 @@
       "total": 1
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 3,
       "total": 8,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-04-11T11:00:01+02:00",
-  "season": null,
+  "lifts_updated_at": "2026-12-18T10:14:24+01:00",
+  "details": "json/no/tromso-alpinpark.details.json",
+  "lift_history": "history/no/tromso-alpinpark.lifts.json",
+  "season": {
+    "opens": {
+      "date": "2026-12-18",
+      "source": null,
+      "checked": null
+    },
+    "closes": {
+      "date": "2027-04-30",
+      "source": null,
+      "checked": null
+    }
+  },
   "avalanche": {
     "region_id": "NO-3011",
     "region": "Tromsø",

@@ -14,16 +14,35 @@
   "website": "https://www.le-corbier.com",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.706364+01:00",
+  "fetched_at": "2026-12-18T13:41:36.883643+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 100,
+    "valley_cm": 20,
     "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "last_snowfall": "2026-12-11",
+    "condition": "Neige damée",
+    "condition_type": "packed",
+    "stations": [
+      {
+        "name": "L OUILLON",
+        "elevation_m": 2431,
+        "depth_cm": 100,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      },
+      {
+        "name": "LE CORBIER",
+        "elevation_m": 1550,
+        "depth_cm": 20,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      }
+    ]
   },
   "lifts": {
     "open": 9,

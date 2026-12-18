@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hinterstoder",
   "country": "at",
-  "fetched_at": "2026-12-18T08:51:37.671828+01:00",
-  "updated_at": "2026-12-17T07:59:35+01:00",
+  "fetched_at": "2026-12-18T13:41:36.877407+01:00",
+  "updated_at": "2026-12-18T10:24:51+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -425,7 +425,7 @@
       "name": "5a Skiweg zur Weltcupabfahrt",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 500,
       "map_length_m": 170,
       "map_bottom_m": 1365,

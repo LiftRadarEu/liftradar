@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zauchensee-flachauwinkl",
   "country": "at",
-  "fetched_at": "2026-12-18T08:51:40.492434+01:00",
+  "fetched_at": "2026-12-18T13:41:40.158905+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -345,6 +345,18 @@
       "map_top_m": 1588
     },
     {
+      "id": "slope-tauernkar-abfahrt",
+      "ref": null,
+      "name": "Tauernkar Abfahrt",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1620,
+      "map_bottom_m": 1371,
+      "map_top_m": 1890
+    },
+    {
       "id": "slope-tauernkarlift-abfahrt",
       "ref": null,
       "name": "Tauernkarlift Abfahrt",
@@ -451,18 +463,6 @@
       "map_length_m": 460,
       "map_bottom_m": 1349,
       "map_top_m": 1526
-    },
-    {
-      "id": "slope-tauernkar-abfahrt",
-      "ref": null,
-      "name": "Tauernkar Abfahrt",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1620,
-      "map_bottom_m": 1371,
-      "map_top_m": 1890
     },
     {
       "id": "slope-kogelalm",

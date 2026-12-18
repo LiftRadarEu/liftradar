@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochkoenig",
   "country": "at",
-  "fetched_at": "2026-12-18T09:41:10.956059+01:00",
+  "fetched_at": "2026-12-18T13:41:40.158014+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -427,6 +427,21 @@
       "stations": null
     },
     {
+      "id": "lift-c-6er-sesselbahn-fellersbach-schneeberg-muhlbach-a",
+      "ref": null,
+      "name": "C 6er Sesselbahn Fellersbach (Schneeberg,Mühlbach)a",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1540,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1329,
+      "map_top_m": 1821,
+      "stations": null
+    },
+    {
       "id": "lift-e-8er-kabinenbahn-kings-cab-schneeberg-muhlbach",
       "ref": null,
       "name": "E 8er Kabinenbahn Kings Cab (Schneeberg, Mühlbach)",
@@ -514,21 +529,6 @@
       "top_m": null,
       "map_bottom_m": null,
       "map_top_m": null,
-      "stations": null
-    },
-    {
-      "id": "lift-c-6er-sesselbahn-fellersbach-schneeberg-muhlbach-a",
-      "ref": null,
-      "name": "C 6er Sesselbahn Fellersbach (Schneeberg,Mühlbach)a",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1540,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1329,
-      "map_top_m": 1821,
       "stations": null
     },
     {

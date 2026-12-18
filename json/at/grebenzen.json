@@ -14,7 +14,7 @@
   },
   "website": "https://www.grebenzen.at",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.671766+01:00",
+  "fetched_at": "2026-12-18T13:41:36.877358+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,7 +30,7 @@
     "total": 8
   },
   "slopes": {
-    "open": 13,
+    "open": 15,
     "total": 20,
     "open_km": null,
     "total_km": 27,
@@ -59,14 +59,14 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 3,
+      "open": 4,
       "total": 4,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 7,
       "total": 11,
       "open_km": null,
       "total_km": null,
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T15:05:57+01:00",
+  "lifts_updated_at": "2026-12-18T09:46:22+01:00",
   "details": "json/at/grebenzen.details.json",
   "lift_history": "history/at/grebenzen.lifts.json",
   "season": null,

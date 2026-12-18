@@ -16,7 +16,7 @@
   "website": "https://www.ischgl.com",
   "ski_region": "silvretta-skipass",
   "status": "open",
-  "fetched_at": "2026-12-18T09:42:40.230092+01:00",
+  "fetched_at": "2026-12-18T13:43:16.124109+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 21,
+    "open": 20,
     "total": 46
   },
   "slopes": {
-    "open": 34,
+    "open": 36,
     "total": 89,
-    "open_km": 99.0,
+    "open_km": 104.0,
     "total_km": 239,
     "open_km_estimated": false
   },
@@ -44,7 +44,7 @@
       "total": 5
     },
     "chairlift": {
-      "open": 10,
+      "open": 9,
       "total": 25
     },
     "drag_lift": {
@@ -65,14 +65,14 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 12,
+      "open": 13,
       "total": 20,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 18,
+      "open": 19,
       "total": 41,
       "open_km": null,
       "total_km": null,
@@ -86,7 +86,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:38:35+01:00",
+  "lifts_updated_at": "2026-12-18T13:38:52+01:00",
   "details": "json/at/ischgl-silvretta-arena.details.json",
   "lift_history": "history/at/ischgl-silvretta-arena.lifts.json",
   "season": null,

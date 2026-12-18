@@ -16,25 +16,44 @@
   "website": "https://www.courchevel.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.705961+01:00",
+  "fetched_at": "2026-12-18T13:41:36.883437+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 98,
+    "valley_cm": 48,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "COURCHEVEL CROISETTE",
+        "elevation_m": 1850,
+        "depth_cm": 48,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "SAULIRE",
+        "elevation_m": 2700,
+        "depth_cm": 98,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 41,
     "total": 57
   },
   "slopes": {
-    "open": 83,
+    "open": 81,
     "total": 114,
-    "open_km": 114.0,
+    "open_km": 112.6,
     "total_km": 150,
     "open_km_estimated": true
   },
@@ -69,14 +88,14 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 27,
+      "open": 26,
       "total": 40,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 7,
+      "open": 6,
       "total": 12,
       "open_km": null,
       "total_km": null,

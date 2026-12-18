@@ -16,7 +16,7 @@
   },
   "website": "https://www.lienzer-bergbahnen.at",
   "status": "open",
-  "fetched_at": "2026-12-18T08:53:11.897105+01:00",
+  "fetched_at": "2026-12-18T13:43:23.698803+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -32,9 +32,9 @@
     "total": 7
   },
   "slopes": {
-    "open": 5,
+    "open": 6,
     "total": 15,
-    "open_km": 8.3,
+    "open_km": 10.4,
     "total_km": 21,
     "open_km_estimated": false
   },
@@ -68,9 +68,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 2,
       "total": 7,
-      "open_km": 1.9,
+      "open_km": 3.9,
       "total_km": 9,
       "open_km_estimated": false
     },
@@ -82,7 +82,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T08:17:12+01:00",
+  "lifts_updated_at": "2026-12-18T09:30:45+01:00",
   "details": "json/at/lienz-zettersfeld-hochstein.details.json",
   "lift_history": "history/at/lienz-zettersfeld-hochstein.lifts.json",
   "season": null,

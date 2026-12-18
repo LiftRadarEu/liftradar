@@ -14,7 +14,7 @@
   },
   "website": "https://heiligenblut.at",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.671914+01:00",
+  "fetched_at": "2026-12-18T13:41:36.877505+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,9 +30,9 @@
     "total": 12
   },
   "slopes": {
-    "open": 6,
+    "open": 7,
     "total": 18,
-    "open_km": 15.0,
+    "open_km": 19.1,
     "total_km": 55,
     "open_km_estimated": true
   },
@@ -66,7 +66,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 5,
       "total": 8,
       "open_km": null,
       "total_km": null,
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T07:48:37+01:00",
+  "lifts_updated_at": "2026-12-18T10:00:13+01:00",
   "details": "json/at/heiligenblut.details.json",
   "lift_history": "history/at/heiligenblut.lifts.json",
   "season": null,

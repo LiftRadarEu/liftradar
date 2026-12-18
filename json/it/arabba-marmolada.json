@@ -17,7 +17,7 @@
   "linked_area": "sella-ronda",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.697893+01:00",
+  "fetched_at": "2026-12-18T13:41:36.879642+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,9 +33,9 @@
     "total": 22
   },
   "slopes": {
-    "open": 27,
+    "open": 29,
     "total": 39,
-    "open_km": 51.4,
+    "open_km": 52.7,
     "total_km": 68,
     "open_km_estimated": false
   },
@@ -66,21 +66,21 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 14,
+      "open": 15,
       "total": 16,
-      "open_km": 31.9,
+      "open_km": 32.9,
       "total_km": 34,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": 0.2,
       "total_km": 9,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:00:22.119743+01:00",
+  "lifts_updated_at": "2026-12-18T11:20:16.028970+01:00",
   "details": "json/it/arabba-marmolada.details.json",
   "lift_history": "history/it/arabba-marmolada.lifts.json",
   "season": {

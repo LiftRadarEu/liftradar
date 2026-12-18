@@ -15,35 +15,54 @@
   },
   "website": "https://luz-ardiden.com",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.707588+01:00",
-  "status_from": "2026-12-18T08:51:37.677773+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884277+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 18,
+    "valley_cm": 10,
     "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "last_snowfall": "2026-11-27",
+    "condition": "Dégradée",
+    "condition_type": "variable",
+    "stations": [
+      {
+        "name": "Pied de piste",
+        "elevation_m": 1730,
+        "depth_cm": 10,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "De culture",
+        "condition_type": "artificial"
+      },
+      {
+        "name": "Sommet",
+        "elevation_m": 2500,
+        "depth_cm": 18,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Dégradée",
+        "condition_type": "variable"
+      }
+    ]
   },
   "lifts": {
-    "open": 6,
+    "open": 2,
     "total": 9
   },
   "slopes": {
     "open": 6,
     "total": 29,
-    "open_km": null,
+    "open_km": 16.3,
     "total_km": 60,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "chairlift": {
-      "open": 3,
+      "open": 1,
       "total": 6
     },
     "drag_lift": {
@@ -53,14 +72,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 5,
       "total": 11,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 15,
       "open_km": null,
       "total_km": null,
@@ -106,6 +125,10 @@
   "source_details": {
     "conditions": [
       {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
+      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
@@ -113,6 +136,10 @@
     "resort_info": [
       {
         "url": "https://www.n-py.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

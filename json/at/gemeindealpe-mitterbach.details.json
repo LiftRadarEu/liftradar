@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gemeindealpe-mitterbach",
   "country": "at",
-  "fetched_at": "2026-12-18T08:51:37.671883+01:00",
-  "updated_at": "2026-12-17T14:52:52+01:00",
+  "fetched_at": "2026-12-18T13:41:36.877469+01:00",
+  "updated_at": "2026-12-18T12:15:29+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -56,7 +56,7 @@
       "ref": null,
       "name": "D Übungslift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

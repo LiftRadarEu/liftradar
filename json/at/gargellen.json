@@ -15,7 +15,7 @@
   },
   "website": "https://www.montafon.at/gargellen/de",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.693030+01:00",
+  "fetched_at": "2026-12-18T13:41:36.877192+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,23 +27,23 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 5,
     "total": 8
   },
   "slopes": {
-    "open": 14,
+    "open": 16,
     "total": 23,
-    "open_km": 19.9,
+    "open_km": 22.5,
     "total_km": 31,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 3
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 4
     },
     "gondola": {
@@ -60,9 +60,9 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 9,
+      "open": 11,
       "total": 14,
-      "open_km": 12.5,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
@@ -81,7 +81,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:51:01+01:00",
+  "lifts_updated_at": "2026-12-18T12:10:49+01:00",
   "details": "json/at/gargellen.details.json",
   "lift_history": "history/at/gargellen.lifts.json",
   "season": null,
@@ -101,6 +101,10 @@
       },
       {
         "url": "https://www.vorarlberg.travel/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

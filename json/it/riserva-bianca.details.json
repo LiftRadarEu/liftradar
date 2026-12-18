@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "riserva-bianca",
   "country": "it",
-  "fetched_at": "2026-12-18T09:41:07.699376+01:00",
+  "fetched_at": "2026-12-18T13:41:36.880459+01:00",
   "updated_at": null,
   "source": "https://riservabianca.it/",
   "lifts": [
@@ -157,18 +157,18 @@
       "stations": null
     },
     {
-      "id": "lift-tapis-roulant-1400-riservato-scuole-sci",
+      "id": "lift-1400-tapis-riservato-scuole-sci",
       "ref": null,
-      "name": "Tapis Roulant 1400 (riservato scuole sci)",
+      "name": "1400 Tapis (riservato scuole sci)",
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": 50,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1407,
-      "map_top_m": 1414,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -214,6 +214,21 @@
       "top_m": null,
       "map_bottom_m": 1363,
       "map_top_m": 1743,
+      "stations": null
+    },
+    {
+      "id": "lift-maneggio-tapis-riservato-scuola-sci",
+      "ref": null,
+      "name": "Maneggio Tapis (riservato Scuola sci)",
+      "type": "carpet",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -741,9 +756,9 @@
       "map_top_m": null
     },
     {
-      "id": "slope-tapis-roulant-1400-riservato-scuole-sci",
+      "id": "slope-campo-scuola-1400-riservato-scuole-sci",
       "ref": null,
-      "name": "Tapis Roulant 1400 (riservato scuole sci)",
+      "name": "Campo Scuola 1400 (riservato scuole sci)",
       "difficulty": "easy",
       "colour": null,
       "status": "closed",
@@ -753,16 +768,40 @@
       "map_top_m": null
     },
     {
-      "id": "slope-gegia",
+      "id": "slope-maneggio-alta",
       "ref": null,
-      "name": "Gegia",
-      "difficulty": "easy",
+      "name": "Maneggio Alta",
+      "difficulty": "intermediate",
       "colour": null,
       "status": "closed",
       "length_m": 305,
-      "map_length_m": 650,
-      "map_bottom_m": 1069,
-      "map_top_m": 1163
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-maneggio-bassa",
+      "ref": null,
+      "name": "Maneggio Bassa",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 215,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-campo-scuola-maneggio",
+      "ref": null,
+      "name": "Campo Scuola Maneggio",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 75,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     }
   ],
   "bottom": {

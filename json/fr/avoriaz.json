@@ -15,7 +15,7 @@
   "website": "https://www.avoriaz.com",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.708256+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884629+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,23 +27,23 @@
     "stations": []
   },
   "lifts": {
-    "open": 12,
+    "open": 23,
     "total": 29
   },
   "slopes": {
-    "open": 20,
+    "open": 28,
     "total": 34,
-    "open_km": 48.1,
+    "open_km": 67.0,
     "total_km": 75,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 8,
+      "open": 17,
       "total": 17
     },
     "drag_lift": {
-      "open": 2,
+      "open": 4,
       "total": 10
     },
     "gondola": {
@@ -53,14 +53,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 18,
+      "open": 21,
       "total": 22,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 7,
       "total": 8,
       "open_km": null,
       "total_km": null,
@@ -74,7 +74,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:03:32+01:00",
+  "lifts_updated_at": "2026-12-18T13:40:02+01:00",
   "details": "json/fr/avoriaz.details.json",
   "lift_history": "history/fr/avoriaz.lifts.json",
   "season": null,

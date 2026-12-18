@@ -14,23 +14,42 @@
   "website": "https://www.crestvoland.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.706245+01:00",
+  "fetched_at": "2026-12-18T13:41:36.883580+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 61,
+    "valley_cm": 10,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "condition": "Neige damée",
+    "condition_type": "packed",
+    "stations": [
+      {
+        "name": "Crest-Voland Village",
+        "elevation_m": 1230,
+        "depth_cm": 10,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      },
+      {
+        "name": "Sommet mont Lachat",
+        "elevation_m": 1650,
+        "depth_cm": 61,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      }
+    ]
   },
   "lifts": {
     "open": 1,
     "total": 14
   },
   "slopes": {
-    "open": 7,
+    "open": 2,
     "total": 31,
     "open_km": null,
     "total_km": 34,
@@ -52,14 +71,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 1,
       "total": 21,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 1,
       "total": 10,
       "open_km": null,
       "total_km": null,

@@ -15,15 +15,15 @@
   },
   "website": "https://www.sunnmorsalpane.no",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.682450+01:00",
+  "fetched_at": "2026-12-18T13:41:36.889618+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
-    "valley_cm": 60,
+    "mountain_cm": 30,
+    "valley_cm": 40,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Faste og fine forhold",
-    "condition_type": "packed",
+    "condition": "Variable forhold",
+    "condition_type": "variable",
     "stations": []
   },
   "lifts": {
@@ -59,7 +59,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-13T09:03:21+01:00",
+  "lifts_updated_at": "2026-12-18T12:39:25+01:00",
   "details": "json/no/sunnmorsalpane.details.json",
   "lift_history": "history/no/sunnmorsalpane.lifts.json",
   "season": {

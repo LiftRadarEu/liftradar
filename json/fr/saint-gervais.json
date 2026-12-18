@@ -14,25 +14,44 @@
   "website": "https://www.ski-saintgervais.com",
   "linked_area": "evasion-mont-blanc",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.706762+01:00",
+  "fetched_at": "2026-12-18T13:41:36.883852+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 63,
+    "valley_cm": 3,
     "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "last_snowfall": "2026-12-14",
+    "condition": "Neige damée",
+    "condition_type": "packed",
+    "stations": [
+      {
+        "name": "Saint Gervais - Le Bettex",
+        "elevation_m": 1400,
+        "depth_cm": 3,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      },
+      {
+        "name": "Saint Gervais - Mont Arbois",
+        "elevation_m": 1840,
+        "depth_cm": 63,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Neige damée",
+        "condition_type": "packed"
+      }
+    ]
   },
   "lifts": {
-    "open": 20,
+    "open": 12,
     "total": 31
   },
   "slopes": {
-    "open": 28,
+    "open": 20,
     "total": 57,
-    "open_km": 39.4,
+    "open_km": 27.4,
     "total_km": 83,
     "open_km_estimated": true
   },
@@ -42,35 +61,35 @@
       "total": 2
     },
     "chairlift": {
-      "open": 7,
+      "open": 4,
       "total": 11
     },
     "drag_lift": {
-      "open": 8,
+      "open": 4,
       "total": 14
     },
     "gondola": {
-      "open": 4,
+      "open": 3,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 11,
       "total": 29,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 7,
+      "open": 6,
       "total": 19,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 3,
       "total": 9,
       "open_km": null,
       "total_km": null,

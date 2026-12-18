@@ -15,7 +15,7 @@
   "website": "https://www.verbier.ch",
   "linked_area": "4-vallees",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.697152+01:00",
+  "fetched_at": "2026-12-18T13:41:36.879254+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 170,
@@ -46,7 +46,7 @@
       {
         "name": "Lac des Vaux",
         "elevation_m": 2550,
-        "depth_cm": 108,
+        "depth_cm": 107,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -64,19 +64,19 @@
     ]
   },
   "lifts": {
-    "open": 10,
+    "open": 13,
     "total": 17
   },
   "slopes": {
-    "open": 21,
+    "open": 23,
     "total": 28,
-    "open_km": 73.7,
+    "open_km": 90.3,
     "total_km": 103,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "carpet": {
@@ -84,7 +84,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 5,
+      "open": 6,
       "total": 6
     },
     "drag_lift": {
@@ -92,7 +92,7 @@
       "total": 3
     },
     "gondola": {
-      "open": 2,
+      "open": 3,
       "total": 4
     }
   },
@@ -119,14 +119,14 @@
       "open_km_estimated": false
     },
     "ski_route": {
-      "open": 3,
+      "open": 5,
       "total": 6,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:42:00+01:00",
+  "lifts_updated_at": "2026-12-18T13:43:00+01:00",
   "details": "json/ch/verbier.details.json",
   "lift_history": "history/ch/verbier.lifts.json",
   "season": null,

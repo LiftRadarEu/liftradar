@@ -14,16 +14,35 @@
   },
   "website": "https://www.lansenvercors.com",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.707222+01:00",
-  "status_from": "2026-12-17T09:40:51.393526+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884095+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-03-14",
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Station",
+        "elevation_m": 1400,
+        "depth_cm": 25,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Sommet",
+        "elevation_m": 1827,
+        "depth_cm": 90,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -104,6 +123,10 @@
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

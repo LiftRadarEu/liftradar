@@ -13,16 +13,35 @@
   },
   "website": "https://isola2000.com",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.707449+01:00",
-  "status_from": "2026-12-18T08:51:37.677715+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884211+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 78,
+    "valley_cm": 54,
+    "fresh_cm": 20,
+    "last_snowfall": "2026-12-18",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "STATION",
+        "elevation_m": 2000,
+        "depth_cm": 54,
+        "fresh_cm": 16,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "ALTITUDE",
+        "elevation_m": 2603,
+        "depth_cm": 78,
+        "fresh_cm": 20,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
     "open": 8,
@@ -115,6 +134,10 @@
   "source_details": {
     "conditions": [
       {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
+      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
@@ -122,6 +145,10 @@
     "resort_info": [
       {
         "url": "https://isola2000.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

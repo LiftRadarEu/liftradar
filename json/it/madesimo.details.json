@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "madesimo",
   "country": "it",
-  "fetched_at": "2026-12-18T09:41:07.699349+01:00",
-  "updated_at": "2026-12-15T11:19:10+01:00",
+  "fetched_at": "2026-12-18T13:41:36.880439+01:00",
+  "updated_at": "2026-12-18T11:41:42+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -451,6 +451,18 @@
       "colour": null,
       "status": "closed",
       "length_m": 376,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "R_10304191",
+      "ref": "41",
+      "name": "Campo Scuola Motta",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 103,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null

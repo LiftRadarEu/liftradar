@@ -15,8 +15,8 @@
   },
   "website": "https://www.lelioran.com",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.707814+01:00",
-  "status_from": "2026-12-18T08:51:37.677879+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884395+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -90,7 +90,12 @@
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.lelioran.com/",

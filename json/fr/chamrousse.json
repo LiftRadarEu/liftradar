@@ -16,7 +16,7 @@
   },
   "website": "https://www.chamrousse.com",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.708743+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884840+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 85,
@@ -51,7 +51,7 @@
     "total": 14
   },
   "slopes": {
-    "open": 9,
+    "open": 21,
     "total": 45,
     "open_km": null,
     "total_km": 90,
@@ -77,14 +77,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 16,
       "total": 23,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 5,
       "total": 13,
       "open_km": null,
       "total_km": null,
@@ -98,7 +98,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:40:20.717000+01:00",
+  "lifts_updated_at": "2026-12-18T10:42:43.569000+01:00",
   "details": "json/fr/chamrousse.details.json",
   "lift_history": "history/fr/chamrousse.lifts.json",
   "season": {

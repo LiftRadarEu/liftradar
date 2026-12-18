@@ -15,7 +15,7 @@
   },
   "website": "https://www.katschi.at",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:40.491943+01:00",
+  "fetched_at": "2026-12-18T13:41:40.158353+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 14,
+    "open": 13,
     "total": 16
   },
   "slopes": {
-    "open": 26,
+    "open": 25,
     "total": 36,
-    "open_km": 56.3,
+    "open_km": 54.1,
     "total_km": 80,
     "open_km_estimated": true
   },
@@ -43,11 +43,11 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 6,
+      "open": 7,
       "total": 8
     },
     "gondola": {
-      "open": 4,
+      "open": 2,
       "total": 4
     }
   },
@@ -60,7 +60,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 19,
+      "open": 18,
       "total": 22,
       "open_km": null,
       "total_km": null,
@@ -74,7 +74,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T07:36:48+01:00",
+  "lifts_updated_at": "2026-12-18T10:59:49+01:00",
   "details": "json/at/katschberg-aineck.details.json",
   "lift_history": "history/at/katschberg-aineck.lifts.json",
   "season": {

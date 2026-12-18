@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "san-martino-di-castrozza",
   "country": "it",
-  "fetched_at": "2026-12-18T09:41:07.698000+01:00",
-  "updated_at": "2026-12-18T09:00:22.578816+01:00",
+  "fetched_at": "2026-12-18T13:41:36.879699+01:00",
+  "updated_at": "2026-12-18T11:00:06.770468+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -143,7 +143,7 @@
       "ref": null,
       "name": "Coston andata",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 602,
       "map_length_m": 580,
       "capacity_per_hour": 900,
@@ -158,7 +158,7 @@
       "ref": null,
       "name": "Coston ritorno",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1506,
       "map_length_m": 1070,
       "capacity_per_hour": 900,

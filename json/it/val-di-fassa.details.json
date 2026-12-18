@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fassa",
   "country": "it",
-  "fetched_at": "2026-12-18T08:51:37.673715+01:00",
-  "updated_at": "2026-12-17T17:01:37.979936+01:00",
+  "fetched_at": "2026-12-18T13:41:36.879618+01:00",
+  "updated_at": "2026-12-18T11:00:06.172107+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -281,7 +281,7 @@
       "ref": null,
       "name": "Delle Baite",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 457,
       "map_length_m": 460,
       "capacity_per_hour": 720,

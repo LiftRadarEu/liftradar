@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "skiwelt",
   "country": "at",
-  "fetched_at": "2026-12-18T09:42:25.845724+01:00",
+  "fetched_at": "2026-12-18T13:43:00.343911+01:00",
   "updated_at": null,
   "source": "https://skimap.skiwelt.at/",
   "lifts": [
@@ -1619,7 +1619,7 @@
       "name": "Rigi-Mittelstation Hopfgarten",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2579,
       "map_length_m": 1550,
       "map_bottom_m": 1173,
@@ -1799,7 +1799,7 @@
       "name": "Kraftalm - Kasbichl",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 532,
       "map_length_m": 600,
       "map_bottom_m": 1174,
@@ -1811,7 +1811,7 @@
       "name": "Rigi - Kraftalm Skiweg",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 830,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -2087,7 +2087,7 @@
       "name": "Skiweg (Silleralmschiweg)",
       "difficulty": "ski_route",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1188,
       "map_length_m": 1130,
       "map_bottom_m": 1228,
@@ -2154,28 +2154,16 @@
       "map_top_m": 1336
     },
     {
-      "id": "80-talabfahrt-bis-mittelstation-bergbahn-ellmau-going",
-      "ref": "0",
-      "name": "80 Talabfahrt bis Mittelstation (Bergbahn Ellmau - Going)",
-      "difficulty": "intermediate",
+      "id": "ellmis-zauberteppich-abfahrt-iii",
+      "ref": "89c",
+      "name": "Ellmi´s Zauberteppich Abfahrt III",
+      "difficulty": "easy",
       "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 3640,
-      "map_bottom_m": 814,
-      "map_top_m": 1514
-    },
-    {
-      "id": "nach-scheffau-1",
-      "ref": "62",
-      "name": "nach Scheffau",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": 200,
-      "map_length_m": 420,
-      "map_bottom_m": 1397,
-      "map_top_m": 1429
+      "status": "open",
+      "length_m": 18,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "talabfahrt-hartkaiserbahn",
@@ -2188,18 +2176,6 @@
       "map_length_m": 480,
       "map_bottom_m": 1153,
       "map_top_m": 1255
-    },
-    {
-      "id": "ellmis-zauberteppich-abfahrt-iii",
-      "ref": "89c",
-      "name": "Ellmi´s Zauberteppich Abfahrt III",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 18,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "harmstaett-ellmau-1",
@@ -2248,30 +2224,6 @@
       "map_length_m": 1410,
       "map_bottom_m": 1173,
       "map_top_m": 1301
-    },
-    {
-      "id": "ranhart-1",
-      "ref": "87a",
-      "name": "Umfahrung Seppenbauer",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": 530,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
-      "id": "ranhart-2",
-      "ref": "87a",
-      "name": "Umfahrung Seppenbauer",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1946,
-      "map_length_m": 1760,
-      "map_bottom_m": 1174,
-      "map_top_m": 1344
     },
     {
       "id": "zum-ranhartlift",
@@ -2896,6 +2848,18 @@
       "map_length_m": 360,
       "map_bottom_m": 1281,
       "map_top_m": 1334
+    },
+    {
+      "id": "nach-scheffau-1",
+      "ref": "62",
+      "name": "nach Scheffau",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 200,
+      "map_length_m": 420,
+      "map_bottom_m": 1397,
+      "map_top_m": 1429
     },
     {
       "id": "verbindung-dorf-parkplatz",

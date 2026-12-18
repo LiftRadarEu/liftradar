@@ -17,7 +17,7 @@
   "website": "https://www.jasna.sk",
   "ski_region": "tatry-mountain-resorts",
   "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.679992+01:00",
+  "fetched_at": "2026-12-18T13:41:36.886777+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -33,9 +33,9 @@
     "total": 21
   },
   "slopes": {
-    "open": 23,
+    "open": 24,
     "total": 40,
-    "open_km": 33.2,
+    "open_km": 34.1,
     "total_km": 51,
     "open_km_estimated": false
   },
@@ -73,9 +73,9 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": 0.9,
       "total_km": 9,
       "open_km_estimated": false
     }

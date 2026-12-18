@@ -16,7 +16,7 @@
   },
   "website": "https://www.aletscharena.ch",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:07.697548+01:00",
+  "fetched_at": "2026-12-18T13:41:36.879468+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 71,
@@ -47,7 +47,7 @@
     ]
   },
   "lifts": {
-    "open": 19,
+    "open": 20,
     "total": 35
   },
   "slopes": {
@@ -71,7 +71,7 @@
       "total": 8
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 15
     },
     "funicular": {
@@ -120,7 +120,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:40:00+01:00",
+  "lifts_updated_at": "2026-12-18T13:40:00+01:00",
   "details": "json/ch/aletsch-arena.details.json",
   "lift_history": "history/ch/aletsch-arena.lifts.json",
   "season": null,

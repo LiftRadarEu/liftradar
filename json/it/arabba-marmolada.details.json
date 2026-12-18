@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "arabba-marmolada",
   "country": "it",
-  "fetched_at": "2026-12-18T09:41:07.697893+01:00",
-  "updated_at": "2026-12-18T09:00:22.119743+01:00",
+  "fetched_at": "2026-12-18T13:41:36.879642+01:00",
+  "updated_at": "2026-12-18T11:20:16.028970+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -869,7 +869,7 @@
       "name": "Savinè",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1021,
       "map_length_m": 1250,
       "map_bottom_m": 1797,
@@ -929,7 +929,7 @@
       "name": "Variante Ornella",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 190,
       "map_length_m": 3530,
       "map_bottom_m": 1801,

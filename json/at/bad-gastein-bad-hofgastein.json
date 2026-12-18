@@ -15,7 +15,7 @@
   "website": "https://www.skigastein.com",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-18T09:41:10.955998+01:00",
+  "fetched_at": "2026-12-18T13:41:40.157980+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -27,42 +27,42 @@
     "stations": []
   },
   "lifts": {
-    "open": 14,
+    "open": 7,
     "total": 21
   },
   "slopes": {
-    "open": 21,
+    "open": 14,
     "total": 37,
-    "open_km": 53.9,
+    "open_km": 44.1,
     "total_km": 88,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 5,
+      "open": 2,
       "total": 9
     },
     "drag_lift": {
-      "open": 3,
+      "open": 2,
       "total": 5
     },
     "gondola": {
-      "open": 6,
+      "open": 3,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 9,
+      "open": 5,
       "total": 11,
-      "open_km": 27.0,
+      "open_km": 17.3,
       "total_km": 35,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 8,
       "total": 21,
-      "open_km": null,
+      "open_km": 24.6,
       "total_km": null,
       "open_km_estimated": false
     },
@@ -74,7 +74,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:03:25+01:00",
+  "lifts_updated_at": "2026-12-18T13:28:25+01:00",
   "details": "json/at/bad-gastein-bad-hofgastein.details.json",
   "lift_history": "history/at/bad-gastein-bad-hofgastein.lifts.json",
   "season": null,
@@ -91,12 +91,7 @@
         "attribution_required": true
       }
     ],
-    "resort_info": [
-      {
-        "url": "https://www.openstreetmap.org/copyright",
-        "attribution_required": null
-      }
-    ]
+    "resort_info": []
   },
   "errors": []
 }

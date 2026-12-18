@@ -14,16 +14,44 @@
   },
   "website": "https://www.sauze.com",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.707423+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884198+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-12",
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Sauze 1400",
+        "elevation_m": 1400,
+        "depth_cm": 5,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Sauze 1700",
+        "elevation_m": 1700,
+        "depth_cm": 30,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Col de Fours",
+        "elevation_m": 2400,
+        "depth_cm": 40,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 0,

@@ -14,16 +14,26 @@
   },
   "website": "https://www.sancy.com",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.708072+01:00",
-  "status_from": "2026-12-17T09:40:51.394105+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884528+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 5,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "last_snowfall": "2026-12-11",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "Sommet",
+        "elevation_m": 1700,
+        "depth_cm": 5,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -70,13 +80,17 @@
     }
   },
   "lifts_updated_at": null,
-  "details": "json/fr/chastreix-sancy.details.json",
   "lift_history": "history/fr/chastreix-sancy.lifts.json",
   "season": null,
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      }
+    ],
     "resort_info": [
       {
         "url": "https://openskimap.org/",

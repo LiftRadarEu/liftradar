@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alpe-d-huez",
   "country": "fr",
-  "fetched_at": "2026-12-18T09:41:07.708163+01:00",
+  "fetched_at": "2026-12-18T13:41:36.884579+01:00",
   "updated_at": null,
   "source": "https://live.aten-altitude.com/",
   "lifts": [
@@ -154,6 +154,21 @@
       "top_m": null,
       "map_bottom_m": 1809,
       "map_top_m": 1833,
+      "stations": null
+    },
+    {
+      "id": "lift-chalvet",
+      "ref": null,
+      "name": "Chalvet",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1580,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1641,
+      "map_top_m": 2211,
       "stations": null
     },
     {
@@ -754,21 +769,6 @@
       "top_m": null,
       "map_bottom_m": 2532,
       "map_top_m": 2636,
-      "stations": null
-    },
-    {
-      "id": "lift-chalvet",
-      "ref": null,
-      "name": "Chalvet",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1580,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1641,
-      "map_top_m": 2211,
       "stations": null
     },
     {
@@ -1521,6 +1521,18 @@
       "map_top_m": 2808
     },
     {
+      "id": "slope-campanules",
+      "ref": null,
+      "name": "Campanules",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1590,
+      "map_bottom_m": 1895,
+      "map_top_m": 2218
+    },
+    {
       "id": "slope-chamois",
       "ref": null,
       "name": "Chamois",
@@ -1567,18 +1579,6 @@
       "map_length_m": 1060,
       "map_bottom_m": 2335,
       "map_top_m": 2533
-    },
-    {
-      "id": "slope-dome",
-      "ref": null,
-      "name": "Dôme",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1320,
-      "map_bottom_m": 2617,
-      "map_top_m": 2805
     },
     {
       "id": "slope-fontfroide",
@@ -1701,6 +1701,18 @@
       "map_top_m": 2109
     },
     {
+      "id": "slope-dome",
+      "ref": null,
+      "name": "Dôme",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1320,
+      "map_bottom_m": 2617,
+      "map_top_m": 2805
+    },
+    {
       "id": "slope-olympique",
       "ref": null,
       "name": "Olympique",
@@ -1723,18 +1735,6 @@
       "map_length_m": 1110,
       "map_bottom_m": 1667,
       "map_top_m": 1958
-    },
-    {
-      "id": "slope-campanules",
-      "ref": null,
-      "name": "Campanules",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1590,
-      "map_bottom_m": 1895,
-      "map_top_m": 2218
     },
     {
       "id": "slope-vaujaniate",

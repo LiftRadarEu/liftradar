@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obergurgl-hochgurgl",
   "country": "at",
-  "fetched_at": "2026-12-18T09:42:49.241306+01:00",
-  "updated_at": "2026-12-18T09:31:23+01:00",
+  "fetched_at": "2026-12-18T13:43:25.870032+01:00",
+  "updated_at": "2026-12-18T10:20:32+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "SL Krumpwasserlift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 470,
       "map_length_m": 530,
       "capacity_per_hour": 700,
@@ -191,7 +191,7 @@
       "ref": null,
       "name": "SL Mahdstuhllift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 370,
       "map_length_m": 200,
       "capacity_per_hour": 659,
