@@ -15,8 +15,8 @@
   },
   "website": "https://www.brauneck-bergbahn.de",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.422418+01:00",
-  "status_from": "2026-12-19T08:21:40.280321+01:00",
+  "fetched_at": "2026-12-19T13:41:56.845400+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -31,9 +31,9 @@
     "total": 19
   },
   "slopes": {
-    "open": 14,
+    "open": 15,
     "total": 24,
-    "open_km": 22.7,
+    "open_km": 23.8,
     "total_km": 34,
     "open_km_estimated": true
   },
@@ -57,9 +57,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 3,
       "total": 3,
-      "open_km": 2.4,
+      "open_km": 3.5,
       "total_km": 4,
       "open_km_estimated": false
     },
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T07:49:57+01:00",
+  "lifts_updated_at": "2026-12-19T09:53:44+01:00",
   "details": "json/de/brauneck.details.json",
   "lift_history": "history/de/brauneck.lifts.json",
   "season": null,
@@ -112,6 +112,10 @@
   "source_details": {
     "conditions": [
       {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
         "url": "https://www.lawinenwarndienst.bayern.de/",
         "attribution_required": null
       }
@@ -119,6 +123,10 @@
     "resort_info": [
       {
         "url": "https://www.brauneck-bergbahn.de/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

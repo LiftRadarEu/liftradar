@@ -14,8 +14,8 @@
   },
   "website": "https://www.grebenzen.at",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.405282+01:00",
-  "status_from": "2026-12-18T13:41:36.877358+01:00",
+  "fetched_at": "2026-12-19T13:41:56.833447+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -86,7 +86,12 @@
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.grebenzen.at/",

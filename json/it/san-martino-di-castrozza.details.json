@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "san-martino-di-castrozza",
   "country": "it",
-  "fetched_at": "2026-12-19T08:21:40.260776+01:00",
-  "updated_at": "2026-12-18T17:20:17.116684+01:00",
+  "fetched_at": "2026-12-19T13:41:56.835939+01:00",
+  "updated_at": "2026-12-19T11:00:07.546420+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -356,7 +356,7 @@
       "ref": null,
       "name": "Rosetta",
       "type": "cable_car",
-      "status": "open",
+      "status": "closed",
       "length_m": 1154,
       "map_length_m": 1330,
       "capacity_per_hour": 260,

@@ -14,7 +14,7 @@
   },
   "website": "https://www.bergbahnen-werfenweng.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:44.305846+01:00",
+  "fetched_at": "2026-12-19T13:42:00.559939+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -30,15 +30,63 @@
     "total": 9
   },
   "slopes": {
-    "open": null,
-    "total": null,
+    "open": 14,
+    "total": 18,
     "open_km": null,
     "total_km": 29,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T17:00:00+01:00",
+  "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 2,
+      "total": 2
+    },
+    "drag_lift": {
+      "open": 3,
+      "total": 4
+    },
+    "gondola": {
+      "open": 2,
+      "total": 2
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 8,
+      "total": 10,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 4,
+      "total": 5,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 1,
+      "total": 2,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "ski_route": {
+      "open": 1,
+      "total": 1,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-18T10:13:00+01:00",
+  "details": "json/at/werfenweng.details.json",
+  "lift_history": "history/at/werfenweng.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-05",
@@ -56,6 +104,10 @@
     "conditions": [
       {
         "url": "https://www.salzburgerland.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.bergbahnen-werfenweng.com/",
         "attribution_required": null
       }
     ],

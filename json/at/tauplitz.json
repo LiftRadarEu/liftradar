@@ -16,8 +16,8 @@
   },
   "website": "https://www.dietauplitz.com",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.405229+01:00",
-  "status_from": "2026-12-19T08:21:40.254787+01:00",
+  "fetched_at": "2026-12-19T13:41:56.833407+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -85,10 +85,19 @@
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.dietauplitz.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

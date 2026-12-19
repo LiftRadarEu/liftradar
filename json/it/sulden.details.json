@@ -2,258 +2,442 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "sulden",
   "country": "it",
-  "fetched_at": "2026-12-19T08:57:40.696701+01:00",
-  "updated_at": null,
-  "source": "https://opendatahub.com/",
+  "fetched_at": "2026-12-19T13:41:56.836348+01:00",
+  "updated_at": "2026-12-19T10:35:23+01:00",
+  "source": "https://www.intermaps.com/",
   "lifts": [
     {
-      "id": "smgpoib96b067f8d3b166eb4b27f8366414a7d",
+      "id": "L_33642",
       "ref": null,
-      "name": "Cevedale",
-      "type": "other",
+      "name": "Madriccio",
+      "type": "chairlift",
       "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": 1900,
-      "top_m": 1926,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": {
-        "bottom": {
-          "lat": 46.5168,
-          "lon": 10.5952
-        },
-        "top": {
-          "lat": 46.516602,
-          "lon": 10.5968
-        }
-      }
-    },
-    {
-      "id": "smgpoie4a932c745cc3079cd354a2c852a669c",
-      "ref": null,
-      "name": "Des Alpes",
-      "type": "other",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": 2300,
-      "top_m": 2550,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": {
-        "bottom": {
-          "lat": 46.5186,
-          "lon": 10.5787
-        },
-        "top": {
-          "lat": 46.516998,
-          "lon": 10.5706
-        }
-      }
-    },
-    {
-      "id": "smgpoib1f39be22c69f321e7ab4c796e14cfcf",
-      "ref": null,
-      "name": "Kabinenbahn Kanzel",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": 1900,
-      "top_m": 2350,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": {
-        "bottom": {
-          "lat": 46.524399,
-          "lon": 10.5901
-        },
-        "top": {
-          "lat": 46.5229,
-          "lon": 10.6075
-        }
-      }
-    },
-    {
-      "id": "smgpoi2b5580f5124f17088130772ee6241f9c",
-      "ref": null,
-      "name": "Madritsch",
-      "type": "other",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": 2610,
+      "length_m": 1600,
+      "map_length_m": 1590,
+      "capacity_per_hour": 2000,
+      "bottom_m": 2606,
       "top_m": 2850,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": {
-        "bottom": {
-          "lat": 46.4907,
-          "lon": 10.5992
-        },
-        "top": {
-          "lat": 46.493801,
-          "lon": 10.6191
-        }
-      }
-    },
-    {
-      "id": "smgpoi8d8488748e4c5b8ec76d58249c0640af",
-      "ref": null,
-      "name": "Rosimbahn",
-      "type": "other",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": 1900,
-      "top_m": 2450,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": {
-        "bottom": {
-          "lat": 46.516499,
-          "lon": 10.5943
-        },
-        "top": {
-          "lat": 46.522999,
-          "lon": 10.611
-        }
-      }
-    },
-    {
-      "id": "smgpoif66c6ffdf9b268e639818310838bda52",
-      "ref": null,
-      "name": "Schöntauf I",
-      "type": "other",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": 2820,
-      "top_m": 3150,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": {
-        "bottom": {
-          "lat": 46.497101,
-          "lon": 10.615
-        },
-        "top": {
-          "lat": 46.498699,
-          "lon": 10.6249
-        }
-      }
-    },
-    {
-      "id": "smgpoi9f4e3e140ed82227c44c41261f1c603c",
-      "ref": null,
-      "name": "Schöntauf II",
-      "type": "other",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": 2820,
-      "top_m": 3250,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": {
-        "bottom": {
-          "lat": 46.497002,
-          "lon": 10.6142
-        },
-        "top": {
-          "lat": 46.502701,
-          "lon": 10.6233
-        }
-      }
-    },
-    {
-      "id": "smgpoibb4697563d3397a08640050a06c82851",
-      "ref": null,
-      "name": "Seilbahn Sekt. I",
-      "type": "cable_car",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": 1900,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2608,
+      "map_top_m": 2895,
       "stations": null
     },
     {
-      "id": "smgpoi4c567b3dde5e77fd074262c680a7a84c",
+      "id": "L_33644",
       "ref": null,
-      "name": "Seilbahn Sekt. II",
-      "type": "cable_car",
+      "name": "Funivia Sez. II",
+      "type": "gondola",
       "status": "open",
-      "length_m": null,
+      "length_m": 1441,
       "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
+      "capacity_per_hour": 1300,
+      "bottom_m": 2200,
       "top_m": 2610,
       "map_bottom_m": null,
       "map_top_m": null,
       "stations": null
     },
     {
-      "id": "smgpoi88e4b829a0c38289751a6e4fe84707e0",
+      "id": "L_33645",
       "ref": null,
-      "name": "Sessellift Langenstein",
+      "name": "Funivia Sez. I",
+      "type": "gondola",
+      "status": "open",
+      "length_m": 1441,
+      "map_length_m": null,
+      "capacity_per_hour": 1300,
+      "bottom_m": 1900,
+      "top_m": 2200,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "L_33648",
+      "ref": null,
+      "name": "Beltovo I",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": 1000,
+      "map_length_m": 870,
+      "capacity_per_hour": 1600,
+      "bottom_m": 2850,
+      "top_m": 3150,
+      "map_bottom_m": 2820,
+      "map_top_m": 3111,
+      "stations": null
+    },
+    {
+      "id": "L_33649",
+      "ref": null,
+      "name": "Beltovo II",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": 1150,
+      "map_length_m": 1060,
+      "capacity_per_hour": 2200,
+      "bottom_m": 2820,
+      "top_m": 3250,
+      "map_bottom_m": 2820,
+      "map_top_m": 3212,
+      "stations": null
+    },
+    {
+      "id": "L_33650",
+      "ref": null,
+      "name": "Chairlift Langenstein-Orso",
       "type": "chairlift",
       "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
+      "length_m": 1138,
+      "map_length_m": 1130,
+      "capacity_per_hour": 1028,
+      "bottom_m": 1860,
+      "top_m": 2350,
+      "map_bottom_m": 1843,
+      "map_top_m": 2332,
+      "stations": null
+    },
+    {
+      "id": "L_33653",
+      "ref": null,
+      "name": "Des Alpes",
+      "type": "chairlift",
+      "status": "closed",
+      "length_m": 800,
+      "map_length_m": 700,
+      "capacity_per_hour": 1784,
+      "bottom_m": 2300,
+      "top_m": 2550,
+      "map_bottom_m": 2285,
+      "map_top_m": 2485,
+      "stations": null
+    },
+    {
+      "id": "L_33657",
+      "ref": null,
+      "name": "Cevedale",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": 222,
+      "map_length_m": 180,
       "capacity_per_hour": null,
-      "bottom_m": 1900,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1896,
+      "map_top_m": 1917,
+      "stations": null
+    },
+    {
+      "id": "L_33660",
+      "ref": null,
+      "name": "Gondola Rosim",
+      "type": "gondola",
+      "status": "open",
+      "length_m": 1450,
+      "map_length_m": 1510,
+      "capacity_per_hour": 1600,
+      "bottom_m": 1950,
+      "top_m": 2450,
+      "map_bottom_m": 1900,
+      "map_top_m": 2416,
+      "stations": null
+    },
+    {
+      "id": "L_33665",
+      "ref": null,
+      "name": "Sole",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": 225,
+      "map_length_m": 230,
+      "capacity_per_hour": 645,
+      "bottom_m": 1877,
+      "top_m": 1920,
+      "map_bottom_m": 1864,
+      "map_top_m": 1906,
+      "stations": null
+    },
+    {
+      "id": "L_33670",
+      "ref": null,
+      "name": "Kanzel cable car",
+      "type": "gondola",
+      "status": "open",
+      "length_m": 1328,
+      "map_length_m": null,
+      "capacity_per_hour": 1500,
+      "bottom_m": 1850,
       "top_m": 2350,
       "map_bottom_m": null,
       "map_top_m": null,
-      "stations": {
-        "bottom": {
-          "lat": 46.5261,
-          "lon": 10.5858
-        },
-        "top": {
-          "lat": 46.519501,
-          "lon": 10.5772
-        }
-      }
-    },
-    {
-      "id": "smgpoi24590daaa42727b0a95eb38216297cf8",
-      "ref": null,
-      "name": "Sonnenlift",
-      "type": "other",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": 1900,
-      "top_m": 1943,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": {
-        "bottom": {
-          "lat": 46.526199,
-          "lon": 10.5914
-        },
-        "top": {
-          "lat": 46.527599,
-          "lon": 10.5928
-        }
-      }
+      "stations": null
     }
   ],
-  "slopes": [],
+  "slopes": [
+    {
+      "id": "R_33638",
+      "ref": null,
+      "name": "1a Madriccio",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 2000,
+      "map_length_m": 1550,
+      "map_bottom_m": 2696,
+      "map_top_m": 2934
+    },
+    {
+      "id": "R_33639",
+      "ref": null,
+      "name": "9 Pista coppa del mondo",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": 800,
+      "map_length_m": 360,
+      "map_bottom_m": 2999,
+      "map_top_m": 3111
+    },
+    {
+      "id": "R_33640",
+      "ref": null,
+      "name": "8 Gran Zebru 2",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 1000,
+      "map_length_m": 680,
+      "map_bottom_m": 3038,
+      "map_top_m": 3212
+    },
+    {
+      "id": "R_33641",
+      "ref": null,
+      "name": "4 Beltovo",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 1500,
+      "map_length_m": 1230,
+      "map_bottom_m": 2820,
+      "map_top_m": 3111
+    },
+    {
+      "id": "R_33643",
+      "ref": null,
+      "name": "1 Madriccio",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 4600,
+      "map_length_m": 3690,
+      "map_bottom_m": 2608,
+      "map_top_m": 3212
+    },
+    {
+      "id": "R_33646",
+      "ref": null,
+      "name": "2 Madriccio",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 2100,
+      "map_length_m": 1080,
+      "map_bottom_m": 2794,
+      "map_top_m": 2895
+    },
+    {
+      "id": "R_33647",
+      "ref": null,
+      "name": "3 Beltovo",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 1800,
+      "map_length_m": 1180,
+      "map_bottom_m": 2820,
+      "map_top_m": 3110
+    },
+    {
+      "id": "R_33652",
+      "ref": null,
+      "name": "1c Kanonenrohr",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "closed",
+      "length_m": 2500,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "R_33654",
+      "ref": null,
+      "name": "1b Discesa a valle",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 3900,
+      "map_length_m": 3560,
+      "map_bottom_m": 2195,
+      "map_top_m": 2696
+    },
+    {
+      "id": "R_33655",
+      "ref": null,
+      "name": "15 Ortler",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1300,
+      "map_length_m": 760,
+      "map_bottom_m": 2283,
+      "map_top_m": 2485
+    },
+    {
+      "id": "R_33656",
+      "ref": null,
+      "name": "12a Pendio classico",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 700,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "R_33658",
+      "ref": null,
+      "name": "16 Rosim",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": 2700,
+      "map_length_m": 1860,
+      "map_bottom_m": 1934,
+      "map_top_m": 2416
+    },
+    {
+      "id": "R_33659",
+      "ref": null,
+      "name": "14a Des Alpes 2",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1400,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "R_33661",
+      "ref": null,
+      "name": "12 Pulpito/Kanzel",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 2800,
+      "map_length_m": 3020,
+      "map_bottom_m": 1847,
+      "map_top_m": 2349
+    },
+    {
+      "id": "R_33662",
+      "ref": null,
+      "name": "12b Collegamento",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 2000,
+      "map_length_m": 1180,
+      "map_bottom_m": 1898,
+      "map_top_m": 2014
+    },
+    {
+      "id": "R_33663",
+      "ref": null,
+      "name": "13 Discesa di Zay",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 3200,
+      "map_length_m": 1250,
+      "map_bottom_m": 2183,
+      "map_top_m": 2416
+    },
+    {
+      "id": "R_33664",
+      "ref": null,
+      "name": "7 Gran Zebru 1",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1800,
+      "map_length_m": 970,
+      "map_bottom_m": 2908,
+      "map_top_m": 3195
+    },
+    {
+      "id": "R_33666",
+      "ref": null,
+      "name": "10 Langenstein/Orso",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": 2700,
+      "map_length_m": 1700,
+      "map_bottom_m": 1843,
+      "map_top_m": 2283
+    },
+    {
+      "id": "R_33667",
+      "ref": null,
+      "name": "14 Des Alpes 1",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1400,
+      "map_length_m": 780,
+      "map_bottom_m": 2285,
+      "map_top_m": 2485
+    },
+    {
+      "id": "R_34208",
+      "ref": "5",
+      "name": "Hochleiten",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "unknown",
+      "length_m": 3000,
+      "map_length_m": 1240,
+      "map_bottom_m": 2323,
+      "map_top_m": 2806
+    },
+    {
+      "id": "R_34209",
+      "ref": "6",
+      "name": "Schaubachweg",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "unknown",
+      "length_m": 2500,
+      "map_length_m": 2210,
+      "map_bottom_m": 2195,
+      "map_top_m": 2610
+    },
+    {
+      "id": "R_34210",
+      "ref": "11",
+      "name": "Marlet",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "unknown",
+      "length_m": 2800,
+      "map_length_m": 4060,
+      "map_bottom_m": 1808,
+      "map_top_m": 2264
+    }
+  ],
   "bottom": {
     "lat": 46.52608,
     "lon": 10.58559,

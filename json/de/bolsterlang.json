@@ -14,8 +14,8 @@
   },
   "website": "https://www.hoernerbahn.de",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.422376+01:00",
-  "status_from": "2026-12-19T08:21:40.280240+01:00",
+  "fetched_at": "2026-12-19T13:41:56.845368+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -106,6 +106,10 @@
   },
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://www.lawinenwarndienst.bayern.de/",
         "attribution_required": null

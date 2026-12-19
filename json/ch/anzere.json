@@ -14,7 +14,7 @@
   },
   "website": "https://www.anzere.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.256704+01:00",
+  "fetched_at": "2026-12-19T13:41:56.834490+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 125,
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 12
   },
   "slopes": {
-    "open": 15,
+    "open": 18,
     "total": 35,
-    "open_km": 24.7,
+    "open_km": 30.8,
     "total_km": 58,
     "open_km_estimated": true
   },
@@ -61,7 +61,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 3
     },
     "drag_lift": {
@@ -82,7 +82,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 9,
       "total": 13,
       "open_km": null,
       "total_km": null,
@@ -110,7 +110,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:04:00+01:00",
+  "lifts_updated_at": "2026-12-19T13:13:00+01:00",
   "details": "json/ch/anzere.details.json",
   "lift_history": "history/ch/anzere.lifts.json",
   "season": {

@@ -15,7 +15,7 @@
   "website": "https://www.radstadt-altenmarkt.at",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:43.423071+01:00",
+  "fetched_at": "2026-12-19T13:42:00.559606+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -31,21 +31,62 @@
     "total": 7
   },
   "slopes": {
-    "open": null,
-    "total": null,
+    "open": 7,
+    "total": 8,
     "open_km": null,
     "total_km": 13,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T22:00:00+01:00",
+  "lifts_by_type": {
+    "chairlift": {
+      "open": 2,
+      "total": 2
+    },
+    "drag_lift": {
+      "open": 2,
+      "total": 2
+    },
+    "gondola": {
+      "open": 3,
+      "total": 3
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 4,
+      "total": 4,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 3,
+      "total": 3,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 1,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": null,
+  "details": "json/at/radstadt-altenmarkt.details.json",
+  "lift_history": "history/at/radstadt-altenmarkt.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.salzburgerland.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.skiamade.com/",
         "attribution_required": null
       }
     ],

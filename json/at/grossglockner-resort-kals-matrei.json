@@ -15,7 +15,7 @@
   },
   "website": "https://www.gg-resort.at",
   "status": "open",
-  "fetched_at": "2026-12-19T09:43:43.541847+01:00",
+  "fetched_at": "2026-12-19T13:43:41.813288+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -28,18 +28,65 @@
   },
   "lifts": {
     "open": 13,
-    "total": 17
+    "total": 18
   },
   "slopes": {
     "open": 27,
     "total": 34,
-    "open_km": 0.0,
+    "open_km": 39.7,
     "total_km": 48,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-19T08:20:00+01:00",
+  "lifts_by_type": {
+    "carpet": {
+      "open": 2,
+      "total": 4
+    },
+    "chairlift": {
+      "open": 5,
+      "total": 6
+    },
+    "drag_lift": {
+      "open": 3,
+      "total": 5
+    },
+    "gondola": {
+      "open": 3,
+      "total": 3
+    }
+  },
+  "slopes_by_difficulty": {
+    "ski_route": {
+      "open": 0,
+      "total": 2,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "easy": {
+      "open": 8,
+      "total": 9,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 12,
+      "total": 15,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 7,
+      "total": 8,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-19T08:21:04+01:00",
+  "details": "json/at/grossglockner-resort-kals-matrei.details.json",
   "lift_history": "history/at/grossglockner-resort-kals-matrei.lifts.json",
   "season": null,
   "avalanche": {
@@ -76,6 +123,10 @@
         "attribution_required": null
       },
       {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
         "url": "https://avalanche.report/",
         "attribution_required": null
       }
@@ -83,6 +134,10 @@
     "resort_info": [
       {
         "url": "https://www.gg-resort.at/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

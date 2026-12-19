@@ -14,7 +14,7 @@
   "website": "https://www.regiondentsdumidi.ch",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.407756+01:00",
+  "fetched_at": "2026-12-19T13:41:56.835178+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 73,
@@ -45,7 +45,7 @@
     ]
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 17
   },
   "slopes": {
@@ -57,7 +57,7 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
@@ -96,7 +96,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T09:22:00+01:00",
+  "lifts_updated_at": "2026-12-19T12:46:00+01:00",
   "details": "json/ch/morgins.details.json",
   "lift_history": "history/ch/morgins.lifts.json",
   "season": null,

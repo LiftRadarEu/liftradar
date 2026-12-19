@@ -14,8 +14,8 @@
     "lon": 10.1244
   },
   "website": "https://www.skimore.no/drammen",
-  "status": "closed",
-  "fetched_at": "2026-12-19T09:41:06.426214+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:41:56.848090+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,34 +27,34 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 1,
     "total": 3
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 4,
-    "open_km": 0.0,
+    "open_km": 1.6,
     "total_km": 4,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -74,6 +74,10 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

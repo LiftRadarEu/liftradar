@@ -16,7 +16,7 @@
   "website": "https://www.sahnehang.de",
   "ski_region": "skiliftkarussell-winterberg",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.705306+01:00",
+  "fetched_at": "2026-12-19T13:41:56.845297+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,15 +32,33 @@
     "total": 3
   },
   "slopes": {
-    "open": null,
-    "total": null,
-    "open_km": null,
+    "open": 0,
+    "total": 1,
+    "open_km": 0.0,
     "total_km": 1,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 2
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 0,
+      "total": 1,
+      "open_km": 0.0,
+      "total_km": 1,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-19T10:05:17+01:00",
+  "details": "json/de/sahnehang.details.json",
   "lift_history": "history/de/sahnehang.lifts.json",
   "season": null,
   "avalanche": null,
@@ -49,6 +67,10 @@
       {
         "url": "https://www.wintersport-arena.de/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
       }
     ],
     "resort_info": [

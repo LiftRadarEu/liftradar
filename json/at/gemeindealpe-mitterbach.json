@@ -14,8 +14,8 @@
   },
   "website": "https://www.gemeindealpe.at",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.405433+01:00",
-  "status_from": "2026-12-19T08:21:40.255041+01:00",
+  "fetched_at": "2026-12-19T13:41:56.833562+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -30,8 +30,8 @@
     "total": 3
   },
   "slopes": {
-    "open": 6,
-    "total": 8,
+    "open": 8,
+    "total": 10,
     "open_km": null,
     "total_km": 16,
     "open_km_estimated": false
@@ -48,15 +48,15 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
-      "total": 3,
+      "open": 3,
+      "total": 4,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
-      "total": 4,
+      "open": 5,
+      "total": 5,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
@@ -69,13 +69,18 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:14:27+01:00",
+  "lifts_updated_at": "2026-12-19T10:40:42+01:00",
   "details": "json/at/gemeindealpe-mitterbach.details.json",
   "lift_history": "history/at/gemeindealpe-mitterbach.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.gemeindealpe.at/",

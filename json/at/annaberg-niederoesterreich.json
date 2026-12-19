@@ -11,8 +11,8 @@
   },
   "website": "https://www.annaberg.info",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.405416+01:00",
-  "status_from": "2026-12-19T08:21:40.255021+01:00",
+  "fetched_at": "2026-12-19T13:41:56.833548+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -76,7 +76,12 @@
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.mostviertel.at/",
@@ -88,6 +93,10 @@
       },
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

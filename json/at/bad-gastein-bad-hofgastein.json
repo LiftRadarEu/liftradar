@@ -15,7 +15,7 @@
   "website": "https://www.skigastein.com",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:44.304862+01:00",
+  "fetched_at": "2026-12-19T13:42:00.558939+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -27,19 +27,66 @@
     "stations": []
   },
   "lifts": {
-    "open": 12,
-    "total": 18
+    "open": 11,
+    "total": 17
   },
   "slopes": {
-    "open": null,
-    "total": null,
-    "open_km": null,
-    "total_km": 88,
+    "open": 20,
+    "total": 30,
+    "open_km": 58.1,
+    "total_km": 78,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-19T08:44:00+01:00",
+  "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 4,
+      "total": 6
+    },
+    "drag_lift": {
+      "open": 2,
+      "total": 3
+    },
+    "gondola": {
+      "open": 4,
+      "total": 7
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 8,
+      "total": 11,
+      "open_km": 24.4,
+      "total_km": 33,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 11,
+      "total": 15,
+      "open_km": 31.5,
+      "total_km": 41,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 1,
+      "total": 3,
+      "open_km": 2.2,
+      "total_km": 4,
+      "open_km_estimated": false
+    },
+    "ski_route": {
+      "open": 0,
+      "total": 1,
+      "open_km": 0.0,
+      "total_km": 2,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": null,
+  "details": "json/at/bad-gastein-bad-hofgastein.details.json",
   "lift_history": "history/at/bad-gastein-bad-hofgastein.lifts.json",
   "season": null,
   "avalanche": null,
@@ -47,6 +94,14 @@
     "conditions": [
       {
         "url": "https://www.salzburgerland.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
+        "url": "https://www.skigastein.com/",
         "attribution_required": null
       }
     ],

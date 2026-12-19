@@ -15,7 +15,7 @@
   },
   "website": "https://www.madesimo.eu",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.697108+01:00",
+  "fetched_at": "2026-12-19T13:41:56.836723+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 7,
     "total": 13
   },
   "slopes": {
     "open": 14,
-    "total": 40,
-    "open_km": null,
+    "total": 42,
+    "open_km": 17.0,
     "total_km": 40,
     "open_km_estimated": false
   },
@@ -43,12 +43,12 @@
       "total": 1
     },
     "carpet": {
-      "open": 0,
-      "total": 1
+      "open": 1,
+      "total": 2
     },
     "chairlift": {
       "open": 4,
-      "total": 9
+      "total": 8
     },
     "funicular": {
       "open": 1,
@@ -62,7 +62,7 @@
   "slopes_by_difficulty": {
     "easy": {
       "open": 8,
-      "total": 20,
+      "total": 22,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
@@ -115,6 +115,10 @@
   },
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://www.skiareavalchiavenna.it/",
         "attribution_required": null

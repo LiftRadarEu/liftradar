@@ -14,16 +14,16 @@
     "lon": 6.4428
   },
   "website": "https://www.ski-pelvoux.com",
-  "status": "closed",
-  "fetched_at": "2026-12-19T09:41:06.417867+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:41:56.842323+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 80,
+    "valley_cm": 40,
+    "fresh_cm": 10,
     "last_snowfall": "2026-12-18",
-    "condition": null,
-    "condition_type": null,
+    "condition": "hard",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "bas station",
@@ -46,50 +46,50 @@
     ]
   },
   "lifts": {
-    "open": 0,
-    "total": 8
+    "open": 5,
+    "total": 7
   },
   "slopes": {
-    "open": 0,
-    "total": 19,
-    "open_km": 0.0,
+    "open": 11,
+    "total": 20,
+    "open_km": null,
     "total_km": 16,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 3
     },
     "drag_lift": {
-      "open": 0,
-      "total": 5
+      "open": 3,
+      "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
-      "total": 12,
-      "open_km": 0.0,
+      "open": 8,
+      "total": 13,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T09:23:28.845000+01:00",
+  "lifts_updated_at": "2026-12-19T13:30:01.292000+01:00",
   "details": "json/fr/pelvoux-vallouise.details.json",
   "lift_history": "history/fr/pelvoux-vallouise.lifts.json",
   "season": null,

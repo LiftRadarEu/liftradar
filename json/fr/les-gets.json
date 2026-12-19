@@ -14,8 +14,8 @@
   },
   "website": "https://www.lesgets.com",
   "linked_area": "portes-du-soleil",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T09:41:06.415608+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:41:56.840664+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,19 +27,55 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
-    "total": 31
+    "open": 17,
+    "total": 20
   },
   "slopes": {
-    "open": null,
-    "total": null,
-    "open_km": null,
+    "open": 17,
+    "total": 32,
+    "open_km": 36.8,
     "total_km": 63,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_by_type": {
+    "chairlift": {
+      "open": 12,
+      "total": 12
+    },
+    "drag_lift": {
+      "open": 3,
+      "total": 6
+    },
+    "gondola": {
+      "open": 2,
+      "total": 2
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 11,
+      "total": 17,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 5,
+      "total": 7,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 1,
+      "total": 8,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-19T13:40:40+01:00",
+  "details": "json/fr/les-gets.details.json",
   "lift_history": "history/fr/les-gets.lifts.json",
   "season": {
     "opens": {
@@ -92,6 +128,10 @@
         "attribution_required": true
       },
       {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
@@ -99,6 +139,10 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

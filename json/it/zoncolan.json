@@ -16,8 +16,8 @@
   },
   "website": "https://www.turismofvg.it/it/montagna365/ski-area-zoncolan",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.409813+01:00",
-  "status_from": "2026-12-19T08:21:40.262780+01:00",
+  "fetched_at": "2026-12-19T13:41:56.836655+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -79,7 +79,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T16:16:33+01:00",
+  "lifts_updated_at": "2026-12-19T10:41:56+01:00",
   "details": "json/it/zoncolan.details.json",
   "lift_history": "history/it/zoncolan.lifts.json",
   "season": null,
@@ -112,6 +112,10 @@
   },
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://bollettini.aineva.it/",
         "attribution_required": null

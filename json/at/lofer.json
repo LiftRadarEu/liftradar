@@ -13,12 +13,12 @@
     "lon": 12.6934
   },
   "website": "https://www.skialm-lofer.com",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:44.305320+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:42:00.559394+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 100,
+    "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": "2026-12-12",
     "condition": null,
@@ -26,19 +26,67 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
-    "total": 10
+    "open": 9,
+    "total": 11
   },
   "slopes": {
-    "open": 0,
+    "open": 13,
     "total": 15,
     "open_km": null,
     "total_km": 46,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T17:00:00+01:00",
+  "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 3,
+      "total": 3
+    },
+    "drag_lift": {
+      "open": 3,
+      "total": 5
+    },
+    "gondola": {
+      "open": 2,
+      "total": 2
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 4,
+      "total": 4,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 7,
+      "total": 8,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 1,
+      "total": 2,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "other": {
+      "open": 1,
+      "total": 1,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": null,
+  "details": "json/at/lofer.details.json",
+  "lift_history": "history/at/lofer.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-18",
@@ -57,13 +105,12 @@
       {
         "url": "https://www.salzburgerland.com/",
         "attribution_required": null
-      }
-    ],
-    "resort_info": [
+      },
       {
         "url": "https://www.skialm-lofer.com/",
         "attribution_required": null
       }
-    ]
+    ],
+    "resort_info": []
   }
 }

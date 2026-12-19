@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "aletsch-arena",
   "country": "ch",
-  "fetched_at": "2026-12-19T09:41:06.408494+01:00",
-  "updated_at": "2026-12-19T09:40:00+01:00",
+  "fetched_at": "2026-12-19T13:41:56.835687+01:00",
+  "updated_at": "2026-12-19T13:40:00+01:00",
   "source": "https://www.aletscharena.ch/",
   "lifts": [
     {
@@ -521,7 +521,7 @@
       "ref": null,
       "name": "Talegga Fiescheralp",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1220,
       "capacity_per_hour": null,

@@ -16,8 +16,8 @@
   },
   "website": "https://www.semmering.com",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.405466+01:00",
-  "status_from": "2026-12-18T08:51:37.671905+01:00",
+  "fetched_at": "2026-12-19T13:41:56.833590+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -75,16 +75,25 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T07:40:10+01:00",
+  "lifts_updated_at": "2026-12-19T11:47:13+01:00",
   "details": "json/at/semmering-hirschenkogel.details.json",
   "lift_history": "history/at/semmering-hirschenkogel.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.semmering.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

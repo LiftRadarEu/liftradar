@@ -14,7 +14,7 @@
   },
   "website": "https://www.fornidisopra.it",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.409833+01:00",
+  "fetched_at": "2026-12-19T13:41:56.836667+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,46 +26,54 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
-    "total": 14
+    "open": 6,
+    "total": 8
   },
   "slopes": {
-    "open": 10,
-    "total": 26,
-    "open_km": 8.5,
+    "open": 5,
+    "total": 14,
+    "open_km": 3.1,
     "total_km": 13,
     "open_km_estimated": false
   },
   "lifts_by_type": {
-    "other": {
-      "open": 5,
-      "total": 14
+    "carpet": {
+      "open": 3,
+      "total": 3
+    },
+    "chairlift": {
+      "open": 2,
+      "total": 4
+    },
+    "drag_lift": {
+      "open": 1,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
-      "total": 11,
-      "open_km": 3.2,
-      "total_km": 8,
+      "open": 3,
+      "total": 4,
+      "open_km": 0.7,
+      "total_km": 1,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 2,
-      "total": 5,
-      "open_km": 3.1,
-      "total_km": 8,
+      "total": 9,
+      "open_km": 2.4,
+      "total_km": 11,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
-      "total": 10,
-      "open_km": 2.2,
-      "total_km": 9,
+      "open": 0,
+      "total": 1,
+      "open_km": 0.0,
+      "total_km": 1,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": null,
+  "lifts_updated_at": "2026-12-19T08:49:40+01:00",
   "details": "json/it/forni-di-sopra.details.json",
   "lift_history": "history/it/forni-di-sopra.lifts.json",
   "season": null,
@@ -101,6 +109,10 @@
       {
         "url": "https://www.turismofvg.it/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
       },
       {
         "url": "https://bollettini.aineva.it/",

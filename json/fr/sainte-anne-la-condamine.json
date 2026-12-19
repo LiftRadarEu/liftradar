@@ -13,8 +13,8 @@
     "lon": 6.7215
   },
   "website": "https://www.ubaye.com/ski/sainte-anne/",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.702385+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:41:56.842176+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,19 +26,52 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
-    "total": 5
+    "open": 3,
+    "total": 7
   },
   "slopes": {
-    "open": 0,
+    "open": 5,
     "total": 13,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 35,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_by_type": {
+    "chairlift": {
+      "open": 2,
+      "total": 2
+    },
+    "drag_lift": {
+      "open": 1,
+      "total": 5
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 5,
+      "total": 10,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 2,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 1,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-19T10:14:00+01:00",
+  "details": "json/fr/sainte-anne-la-condamine.details.json",
+  "lift_history": "history/fr/sainte-anne-la-condamine.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-21",

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hinterstoder",
   "country": "at",
-  "fetched_at": "2026-12-19T08:21:40.254931+01:00",
-  "updated_at": "2026-12-19T08:01:48+01:00",
+  "fetched_at": "2026-12-19T13:41:56.833500+01:00",
+  "updated_at": "2026-12-19T09:17:11+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -146,7 +146,7 @@
       "ref": null,
       "name": "L Panoramalift",
       "type": "drag_lift",
-      "status": "preparation",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 350,
       "capacity_per_hour": 1040,

@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-molina",
   "country": "es",
-  "fetched_at": "2026-12-19T09:41:06.428373+01:00",
+  "fetched_at": "2026-12-19T13:41:56.849461+01:00",
   "updated_at": null,
   "source": "https://pirineu365.cat/",
   "lifts": [
-    {
-      "id": "lift-tsc-fontcanaleta",
-      "ref": null,
-      "name": "TSC Fontcanaleta",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 950,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1662,
-      "map_top_m": 1864,
-      "stations": null
-    },
     {
       "id": "lift-tsc-pista-llarga",
       "ref": null,
@@ -97,18 +82,18 @@
       "stations": null
     },
     {
-      "id": "lift-ct-comabella",
+      "id": "lift-tsc-fontcanaleta",
       "ref": null,
-      "name": "CT Comabella",
-      "type": "carpet",
+      "name": "TSC Fontcanaleta",
+      "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 60,
+      "map_length_m": 950,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2024,
-      "map_top_m": 2033,
+      "map_bottom_m": 1662,
+      "map_top_m": 1864,
       "stations": null
     },
     {
@@ -154,6 +139,21 @@
       "top_m": null,
       "map_bottom_m": 1686,
       "map_top_m": 1706,
+      "stations": null
+    },
+    {
+      "id": "lift-ct-comabella",
+      "ref": null,
+      "name": "CT Comabella",
+      "type": "carpet",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 60,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2024,
+      "map_top_m": 2033,
       "stations": null
     },
     {

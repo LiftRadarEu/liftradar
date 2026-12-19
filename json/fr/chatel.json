@@ -13,8 +13,8 @@
   },
   "website": "https://www.chatel.com",
   "linked_area": "portes-du-soleil",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T09:41:06.415625+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:41:56.840677+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,19 +26,59 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
-    "total": 56
+    "open": 27,
+    "total": 30
   },
   "slopes": {
-    "open": null,
-    "total": 69,
-    "open_km": null,
+    "open": 10,
+    "total": 17,
+    "open_km": 65.9,
     "total_km": 120,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 13,
+      "total": 13
+    },
+    "drag_lift": {
+      "open": 12,
+      "total": 15
+    },
+    "gondola": {
+      "open": 1,
+      "total": 1
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 5,
+      "total": 8,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 5,
+      "total": 6,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 3,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-19T13:40:40+01:00",
+  "details": "json/fr/chatel.details.json",
   "lift_history": "history/fr/chatel.lifts.json",
   "season": {
     "opens": {
@@ -91,6 +131,10 @@
         "attribution_required": true
       },
       {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
@@ -98,6 +142,10 @@
     "resort_info": [
       {
         "url": "https://www.chatel.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

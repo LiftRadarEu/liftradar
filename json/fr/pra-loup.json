@@ -15,71 +15,92 @@
   },
   "website": "https://www.praloup.com",
   "linked_area": "espace-lumiere",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701193+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:41:56.841454+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 70,
+    "valley_cm": 30,
+    "fresh_cm": 10,
+    "last_snowfall": "2026-12-18",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "Bas station",
+        "elevation_m": 1600,
+        "depth_cm": 30,
+        "fresh_cm": 10,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Haut station",
+        "elevation_m": 2500,
+        "depth_cm": 70,
+        "fresh_cm": 10,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
-    "open": 0,
-    "total": 20
+    "open": 17,
+    "total": 19
   },
   "slopes": {
-    "open": 0,
-    "total": 57,
-    "open_km": 0.0,
+    "open": 35,
+    "total": 59,
+    "open_km": null,
     "total_km": 100,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
-      "total": 4
+      "open": 3,
+      "total": 3
     },
     "chairlift": {
-      "open": 0,
+      "open": 5,
       "total": 5
     },
     "drag_lift": {
-      "open": 0,
+      "open": 7,
       "total": 9
     },
     "gondola": {
-      "open": 0,
+      "open": 2,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 22,
       "total": 28,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
-      "total": 25,
-      "open_km": 0.0,
+      "open": 13,
+      "total": 27,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": null,
+  "lifts_updated_at": "2026-12-19T12:07:08.624000+01:00",
+  "details": "json/fr/pra-loup.details.json",
+  "lift_history": "history/fr/pra-loup.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-12",
@@ -115,19 +136,14 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
+        "url": "https://www.praloup.com/",
+        "attribution_required": null
       },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
     ],
-    "resort_info": [
-      {
-        "url": "https://www.praloup.com/",
-        "attribution_required": null
-      }
-    ]
+    "resort_info": []
   }
 }

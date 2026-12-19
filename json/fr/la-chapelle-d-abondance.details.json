@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-chapelle-d-abondance",
   "country": "fr",
-  "fetched_at": "2026-12-19T09:41:06.420232+01:00",
-  "updated_at": "2026-12-19T09:00:02.525000+01:00",
+  "fetched_at": "2026-12-19T13:41:56.843900+01:00",
+  "updated_at": "2026-12-19T10:59:13.020000+01:00",
   "source": "https://www.haute-savoie-tourisme.org/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "TK LE DAHU",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -161,7 +161,7 @@
       "name": "Dahu",
       "difficulty": "easy",
       "colour": "green",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

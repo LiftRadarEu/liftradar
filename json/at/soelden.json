@@ -17,10 +17,10 @@
   "website": "https://www.soelden.com",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.401036+01:00",
-  "status_from": "2026-12-19T08:21:40.250580+01:00",
+  "fetched_at": "2026-12-19T13:41:56.830530+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": 120,
+    "mountain_cm": 118,
     "valley_cm": 20,
     "fresh_cm": 0,
     "last_snowfall": "2026-12-14",
@@ -30,9 +30,9 @@
       {
         "name": "Glacier",
         "elevation_m": 3000,
-        "depth_cm": 120,
+        "depth_cm": 118,
         "fresh_cm": 0,
-        "temperature_c": -7.2,
+        "temperature_c": -7.1,
         "condition": "Powder - grippy",
         "condition_type": "powder"
       },
@@ -41,16 +41,16 @@
         "elevation_m": 2525,
         "depth_cm": 62,
         "fresh_cm": 0,
-        "temperature_c": -5.2,
+        "temperature_c": -4.4,
         "condition": "Powder - grippy",
         "condition_type": "powder"
       },
       {
         "name": "Gaislachkogl",
         "elevation_m": 2110,
-        "depth_cm": 46,
+        "depth_cm": 47,
         "fresh_cm": 0,
-        "temperature_c": -1.0,
+        "temperature_c": -0.3,
         "condition": "Powder - grippy",
         "condition_type": "powder"
       },
@@ -59,7 +59,7 @@
         "elevation_m": 1363,
         "depth_cm": 20,
         "fresh_cm": 0,
-        "temperature_c": 6.4,
+        "temperature_c": 7.0,
         "condition": "Powder - grippy",
         "condition_type": "powder"
       }
@@ -128,7 +128,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T07:30:18+01:00",
+  "lifts_updated_at": "2026-12-19T10:01:57+01:00",
   "details": "json/at/soelden.details.json",
   "lift_history": "history/at/soelden.lifts.json",
   "season": null,
@@ -164,6 +164,10 @@
       {
         "url": "https://www.soelden.com/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

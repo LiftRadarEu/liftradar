@@ -17,8 +17,8 @@
   "website": "https://www.schoeneben.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.409897+01:00",
-  "status_from": "2026-12-19T08:21:40.262932+01:00",
+  "fetched_at": "2026-12-19T13:41:56.836708+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -114,6 +114,10 @@
   "source_details": {
     "conditions": [
       {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
         "url": "https://avalanche.report/",
         "attribution_required": null
       }
@@ -121,6 +125,10 @@
     "resort_info": [
       {
         "url": "https://www.schoeneben.it/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

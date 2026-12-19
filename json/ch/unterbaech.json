@@ -14,7 +14,7 @@
   },
   "website": "https://www.unterbaech.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.408124+01:00",
+  "fetched_at": "2026-12-19T13:41:56.835449+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 101,
@@ -36,13 +36,13 @@
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 7,
     "total": 7
   },
   "slopes": {
-    "open": 2,
+    "open": 4,
     "total": 12,
-    "open_km": 7.0,
+    "open_km": 10.0,
     "total_km": 20,
     "open_km_estimated": false
   },
@@ -52,7 +52,7 @@
       "total": 1
     },
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
@@ -66,9 +66,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 3,
       "total": 6,
-      "open_km": 4.0,
+      "open_km": 7.0,
       "total_km": 11,
       "open_km_estimated": false
     },
@@ -94,7 +94,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T09:34:00+01:00",
+  "lifts_updated_at": "2026-12-19T12:42:00+01:00",
   "details": "json/ch/unterbaech.details.json",
   "lift_history": "history/ch/unterbaech.lifts.json",
   "season": null,

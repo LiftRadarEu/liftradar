@@ -14,7 +14,7 @@
   },
   "website": "https://www.stubaier-gletscher.com",
   "status": "closed",
-  "fetched_at": "2026-12-19T09:44:18.381787+01:00",
+  "fetched_at": "2026-12-19T13:44:05.259912+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
   },
   "lifts": {
     "open": 0,
-    "total": 26
+    "total": 25
   },
   "slopes": {
     "open": 0,
@@ -36,9 +36,56 @@
     "total_km": 108,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-19T08:05:00+01:00",
+  "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 3
+    },
+    "chairlift": {
+      "open": 0,
+      "total": 7
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 10
+    },
+    "gondola": {
+      "open": 0,
+      "total": 5
+    }
+  },
+  "slopes_by_difficulty": {
+    "ski_route": {
+      "open": 0,
+      "total": 7,
+      "open_km": 0.0,
+      "total_km": 31,
+      "open_km_estimated": false
+    },
+    "easy": {
+      "open": 0,
+      "total": 17,
+      "open_km": 0.0,
+      "total_km": 39,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 11,
+      "open_km": 0.0,
+      "total_km": 24,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 1,
+      "open_km": 0.0,
+      "total_km": 3,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-19T08:05:53+01:00",
+  "details": "json/at/stubaier-gletscher.details.json",
   "lift_history": "history/at/stubaier-gletscher.lifts.json",
   "season": null,
   "avalanche": {
@@ -73,6 +120,10 @@
       {
         "url": "https://www.snowcard.tirol.at/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

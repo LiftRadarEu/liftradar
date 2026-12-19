@@ -13,8 +13,8 @@
   },
   "website": "https://www.sybelles.ski",
   "linked_area": "les-sybelles",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.700658+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:41:56.840378+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 4,
     "total": 7
   },
   "slopes": {
-    "open": 0,
+    "open": 5,
     "total": 18,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 11,
     "open_km_estimated": false
   },
@@ -42,38 +42,40 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 3,
       "total": 13,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/saint-colomban-des-villards.details.json",
+  "lift_history": "history/fr/saint-colomban-des-villards.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-09",

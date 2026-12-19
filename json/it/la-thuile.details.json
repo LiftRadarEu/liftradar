@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-thuile",
   "country": "it",
-  "fetched_at": "2026-12-19T08:21:40.261043+01:00",
+  "fetched_at": "2026-12-19T13:41:56.836043+01:00",
   "updated_at": null,
   "source": "https://www.lathuile.it/",
   "lifts": [
@@ -550,18 +550,6 @@
       "map_length_m": 320,
       "map_bottom_m": 2493,
       "map_top_m": 2574
-    },
-    {
-      "id": "slope-9b-petit-lac",
-      "ref": null,
-      "name": "9b - Petit Lac",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "closed",
-      "length_m": 350,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "slope-19-fourclaz",

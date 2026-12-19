@@ -15,7 +15,7 @@
   "website": "https://www.galtuer.com",
   "ski_region": "silvretta-skipass",
   "status": "open",
-  "fetched_at": "2026-12-19T09:43:39.045058+01:00",
+  "fetched_at": "2026-12-19T13:43:35.656956+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 85,
@@ -31,15 +31,58 @@
     "total": 9
   },
   "slopes": {
-    "open": 15,
-    "total": 25,
+    "open": 16,
+    "total": 26,
     "open_km": 25.9,
     "total_km": 42,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-19T08:27:00+01:00",
+  "lifts_by_type": {
+    "chairlift": {
+      "open": 3,
+      "total": 3
+    },
+    "drag_lift": {
+      "open": 3,
+      "total": 4
+    },
+    "gondola": {
+      "open": 2,
+      "total": 2
+    }
+  },
+  "slopes_by_difficulty": {
+    "ski_route": {
+      "open": 0,
+      "total": 4,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "easy": {
+      "open": 4,
+      "total": 4,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 11,
+      "total": 13,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 1,
+      "total": 5,
+      "open_km": 2.0,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-19T12:00:05+01:00",
+  "details": "json/at/galtuer.details.json",
   "lift_history": "history/at/galtuer.lifts.json",
   "season": null,
   "avalanche": {
@@ -74,6 +117,10 @@
       {
         "url": "https://www.snowcard.tirol.at/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

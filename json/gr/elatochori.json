@@ -15,9 +15,9 @@
     "lon": 22.2067
   },
   "website": "http://www.elatohori-ski.gr",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T08:57:40.710497+01:00",
-  "status_from": "2026-12-13T08:21:27.976789+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:41:56.850552+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -28,19 +28,45 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 4,
     "total": 5
   },
   "slopes": {
-    "open": null,
-    "total": 9,
-    "open_km": null,
+    "open": 5,
+    "total": 13,
+    "open_km": 5.5,
     "total_km": 13,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "chairlift": {
+      "open": 1,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 3,
+      "total": 4
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 5,
+      "total": 9,
+      "open_km": 5.5,
+      "total_km": 10,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 4,
+      "open_km": 0.0,
+      "total_km": 5,
+      "open_km_estimated": false
+    }
+  },
   "lifts_updated_at": null,
+  "details": "json/gr/elatochori.details.json",
+  "lift_history": "history/gr/elatochori.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {

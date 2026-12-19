@@ -1,0 +1,142 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "eben-monte-popolo",
+  "country": "at",
+  "fetched_at": "2026-12-19T13:42:00.559065+01:00",
+  "updated_at": "2026-12-19T11:30:48+01:00",
+  "source": "https://www.intermaps.com/",
+  "lifts": [
+    {
+      "id": "L_54169",
+      "ref": null,
+      "name": "EUB Popolo 1",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": 939,
+      "bottom_m": 858,
+      "top_m": 1285,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "L_54170",
+      "ref": null,
+      "name": "Popolo 2",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1490,
+      "capacity_per_hour": 1925,
+      "bottom_m": 1222,
+      "top_m": 1605,
+      "map_bottom_m": 1218,
+      "map_top_m": 1601,
+      "stations": null
+    },
+    {
+      "id": "L_54171",
+      "ref": null,
+      "name": "ÜL Topolino 1",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 220,
+      "capacity_per_hour": 642,
+      "bottom_m": 857,
+      "top_m": 883,
+      "map_bottom_m": 858,
+      "map_top_m": 897,
+      "stations": null
+    },
+    {
+      "id": "L_54172",
+      "ref": null,
+      "name": "ÜL Topolino 2",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 290,
+      "capacity_per_hour": 650,
+      "bottom_m": 1225,
+      "top_m": 1296,
+      "map_bottom_m": 1222,
+      "map_top_m": 1291,
+      "stations": null
+    }
+  ],
+  "slopes": [
+    {
+      "id": "R_54158",
+      "ref": null,
+      "name": "Popolo II a",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1610,
+      "map_bottom_m": 1218,
+      "map_top_m": 1602
+    },
+    {
+      "id": "R_54159",
+      "ref": null,
+      "name": "Popolo II b",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1890,
+      "map_bottom_m": 855,
+      "map_top_m": 1223
+    },
+    {
+      "id": "R_54160",
+      "ref": null,
+      "name": "Topolino I",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 360,
+      "map_bottom_m": 1218,
+      "map_top_m": 1278
+    },
+    {
+      "id": "R_54161",
+      "ref": null,
+      "name": "Topolino II",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "R_54173",
+      "ref": null,
+      "name": "Popolo I",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1970,
+      "map_bottom_m": 1217,
+      "map_top_m": 1601
+    }
+  ],
+  "bottom": {
+    "lat": 47.40145,
+    "lon": 13.412,
+    "elevation_m": 1218
+  },
+  "top": {
+    "lat": 47.40731,
+    "lon": 13.42897,
+    "elevation_m": 1601
+  }
+}

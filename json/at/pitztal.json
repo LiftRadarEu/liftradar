@@ -16,8 +16,8 @@
   },
   "website": "https://www.pitztaler-gletscher.at",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.401136+01:00",
-  "status_from": "2026-12-19T08:21:40.250688+01:00",
+  "fetched_at": "2026-12-19T13:41:56.830604+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": 170,
     "valley_cm": 80,
@@ -74,13 +74,13 @@
     ]
   },
   "lifts": {
-    "open": 9,
+    "open": 11,
     "total": 13
   },
   "slopes": {
-    "open": 13,
+    "open": 17,
     "total": 28,
-    "open_km": 34.0,
+    "open_km": 43.0,
     "total_km": 67,
     "open_km_estimated": false
   },
@@ -90,7 +90,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 2,
+      "open": 4,
       "total": 4
     },
     "drag_lift": {
@@ -108,28 +108,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 9,
       "total": 9,
-      "open_km": 12.6,
+      "open_km": 17.5,
       "total_km": 18,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 4,
       "total": 11,
-      "open_km": 19.4,
+      "open_km": 22.8,
       "total_km": 45,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 4,
       "total": 8,
-      "open_km": 2.0,
+      "open_km": 2.8,
       "total_km": 9,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:28:17+01:00",
+  "lifts_updated_at": "2026-12-19T10:44:19+01:00",
   "details": "json/at/pitztal.details.json",
   "lift_history": "history/at/pitztal.lifts.json",
   "season": null,
@@ -165,6 +165,10 @@
       {
         "url": "https://www.pitztaler-gletscher.at/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

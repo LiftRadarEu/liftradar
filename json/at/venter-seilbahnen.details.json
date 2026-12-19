@@ -1,0 +1,154 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "venter-seilbahnen",
+  "country": "at",
+  "fetched_at": "2026-12-19T13:44:06.764206+01:00",
+  "updated_at": "2026-12-19T10:05:09+01:00",
+  "source": "https://www.intermaps.com/",
+  "lifts": [
+    {
+      "id": "L_98422",
+      "ref": null,
+      "name": "DSL Wildspitze",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": 1040,
+      "map_length_m": 1040,
+      "capacity_per_hour": 570,
+      "bottom_m": 1900,
+      "top_m": 2354,
+      "map_bottom_m": 1883,
+      "map_top_m": 2356,
+      "stations": null
+    },
+    {
+      "id": "L_98423",
+      "ref": null,
+      "name": "Schlepplift Gampen",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": 190,
+      "map_length_m": 210,
+      "capacity_per_hour": 727,
+      "bottom_m": 1900,
+      "top_m": 1936,
+      "map_bottom_m": 1892,
+      "map_top_m": 1942,
+      "stations": null
+    },
+    {
+      "id": "L_98424",
+      "ref": null,
+      "name": "Schlepplift Ochsenkopf",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": 440,
+      "map_length_m": 440,
+      "capacity_per_hour": 448,
+      "bottom_m": 1910,
+      "top_m": 2019,
+      "map_bottom_m": 1904,
+      "map_top_m": 2027,
+      "stations": null
+    },
+    {
+      "id": "L_98425",
+      "ref": null,
+      "name": "Sesselbahn Wildes Mannle",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": 920,
+      "map_length_m": 940,
+      "capacity_per_hour": 1565,
+      "bottom_m": 2354,
+      "top_m": 2664,
+      "map_bottom_m": 2352,
+      "map_top_m": 2644,
+      "stations": null
+    }
+  ],
+  "slopes": [
+    {
+      "id": "R_98426",
+      "ref": null,
+      "name": "Piste Nr. 1",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 2000,
+      "map_length_m": 2370,
+      "map_bottom_m": 1883,
+      "map_top_m": 2356
+    },
+    {
+      "id": "R_98428",
+      "ref": null,
+      "name": "Piste Nr. 2",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 2000,
+      "map_length_m": 1110,
+      "map_bottom_m": 2354,
+      "map_top_m": 2644
+    },
+    {
+      "id": "R_98430",
+      "ref": null,
+      "name": "Piste Nr. 3a",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 2000,
+      "map_length_m": 1950,
+      "map_bottom_m": 2361,
+      "map_top_m": 2644
+    },
+    {
+      "id": "R_98431",
+      "ref": null,
+      "name": "Piste Nr. 4",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 2000,
+      "map_length_m": 580,
+      "map_bottom_m": 1892,
+      "map_top_m": 1930
+    },
+    {
+      "id": "R_98432",
+      "ref": null,
+      "name": "Piste Nr. 5a",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 2000,
+      "map_length_m": 420,
+      "map_bottom_m": 1904,
+      "map_top_m": 2014
+    },
+    {
+      "id": "R_98433",
+      "ref": null,
+      "name": "Piste Nr. 5b",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1000,
+      "map_length_m": 800,
+      "map_bottom_m": 1908,
+      "map_top_m": 2014
+    }
+  ],
+  "bottom": {
+    "lat": 46.8602,
+    "lon": 10.915,
+    "elevation_m": 1883
+  },
+  "top": {
+    "lat": 46.86677,
+    "lon": 10.89282,
+    "elevation_m": 2644
+  }
+}

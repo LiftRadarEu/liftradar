@@ -17,7 +17,7 @@
   "website": "https://www.meran2000.com",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.409398+01:00",
+  "fetched_at": "2026-12-19T13:41:56.836366+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 36,
@@ -57,12 +57,12 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 4,
     "total": 7
   },
   "slopes": {
-    "open": 9,
-    "total": 13,
+    "open": 6,
+    "total": 11,
     "open_km": null,
     "total_km": 40,
     "open_km_estimated": false
@@ -73,7 +73,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 2,
+      "open": 1,
       "total": 4
     },
     "gondola": {
@@ -81,7 +81,29 @@
       "total": 2
     }
   },
-  "slopes_by_difficulty": null,
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 2,
+      "total": 4,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 3,
+      "total": 5,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 1,
+      "total": 2,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
   "lifts_updated_at": null,
   "details": "json/it/meran-2000.details.json",
   "lift_history": "history/it/meran-2000.lifts.json",
@@ -118,6 +140,10 @@
       {
         "url": "https://opendatahub.com/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

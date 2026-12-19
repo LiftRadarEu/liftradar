@@ -15,7 +15,7 @@
   },
   "website": "https://www.serfaus-fiss-ladis.at",
   "status": "open",
-  "fetched_at": "2026-12-19T09:44:12.537721+01:00",
+  "fetched_at": "2026-12-19T13:44:00.559845+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 31,
+    "open": 32,
     "total": 38
   },
   "slopes": {
     "open": 50,
     "total": 104,
-    "open_km": 88.8,
+    "open_km": 86.3,
     "total_km": 214,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 12,
+      "open": 13,
       "total": 16
     },
     "drag_lift": {
@@ -57,7 +57,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 18,
       "total": 20,
       "open_km": null,
       "total_km": null,
@@ -71,7 +71,7 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 6,
+      "open": 5,
       "total": 19,
       "open_km": null,
       "total_km": null,

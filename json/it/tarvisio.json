@@ -15,8 +15,8 @@
   },
   "website": "https://www.turismofvg.it/en/mountain365/ski-area-tarvisio",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.409771+01:00",
-  "status_from": "2026-12-19T08:21:40.262702+01:00",
+  "fetched_at": "2026-12-19T13:41:56.836625+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -27,23 +27,23 @@
     "stations": []
   },
   "lifts": {
-    "open": 9,
+    "open": 5,
     "total": 13
   },
   "slopes": {
-    "open": 10,
+    "open": 5,
     "total": 26,
-    "open_km": 10.0,
+    "open_km": 8.3,
     "total_km": 24,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 0,
       "total": 3
     },
     "chairlift": {
-      "open": 6,
+      "open": 4,
       "total": 8
     },
     "drag_lift": {
@@ -57,9 +57,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 1,
       "total": 11,
-      "open_km": 3.2,
+      "open_km": 1.4,
       "total_km": 8,
       "open_km_estimated": false
     },
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T15:50:28+01:00",
+  "lifts_updated_at": "2026-12-19T12:00:13+01:00",
   "details": "json/it/tarvisio.details.json",
   "lift_history": "history/it/tarvisio.lifts.json",
   "season": null,
@@ -113,6 +113,10 @@
   "source_details": {
     "conditions": [
       {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
         "url": "https://bollettini.aineva.it/",
         "attribution_required": null
       }
@@ -120,6 +124,10 @@
     "resort_info": [
       {
         "url": "https://www.turismofvg.it/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

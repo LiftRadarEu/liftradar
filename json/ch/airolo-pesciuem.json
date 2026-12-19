@@ -13,16 +13,16 @@
     "lon": 8.6067
   },
   "website": "https://www.airolo.ch",
-  "status": "closed",
-  "fetched_at": "2026-12-19T09:41:06.406693+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:41:56.834470+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 80,
+    "valley_cm": 25,
+    "fresh_cm": 34,
     "last_snowfall": "2026-12-19",
-    "condition": null,
-    "condition_type": null,
+    "condition": "powder",
+    "condition_type": "powder",
     "stations": [
       {
         "name": "In the ski area below",
@@ -54,23 +54,23 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 9
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 21,
-    "open_km": 0.0,
+    "open_km": 1.8,
     "total_km": 30,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
@@ -78,34 +78,34 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 1,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": 1.0,
       "total_km": 1,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 14,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T09:31:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:58:00+01:00",
   "details": "json/ch/airolo-pesciuem.details.json",
   "lift_history": "history/ch/airolo-pesciuem.lifts.json",
   "season": null,

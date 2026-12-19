@@ -14,7 +14,7 @@
   },
   "website": "https://www.vicheres.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.695806+01:00",
+  "fetched_at": "2026-12-19T13:41:56.835511+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -45,7 +45,7 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 4,
     "total": 5
   },
   "slopes": {
@@ -61,7 +61,7 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 4,
+      "open": 3,
       "total": 4
     }
   },
@@ -88,7 +88,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:57:00+01:00",
+  "lifts_updated_at": "2026-12-19T10:56:00+01:00",
   "details": "json/ch/vicheres-liddes.details.json",
   "lift_history": "history/ch/vicheres-liddes.lifts.json",
   "season": null,

@@ -14,19 +14,19 @@
   },
   "website": "https://www.almbahn.at",
   "status": "open",
-  "fetched_at": "2026-12-19T09:43:42.785191+01:00",
-  "status_from": "2026-12-19T08:22:57.517068+01:00",
+  "fetched_at": "2026-12-19T13:43:31.716386+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 90,
+    "valley_cm": 55,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-11",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 7,
     "total": 8
   },
   "slopes": {
@@ -38,7 +38,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T17:03:00+01:00",
+  "lifts_updated_at": "2026-12-19T10:25:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-03",
@@ -63,6 +63,10 @@
   },
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.snowcard.tirol.at/",
+        "attribution_required": null
+      },
       {
         "url": "https://avalanche.report/",
         "attribution_required": null

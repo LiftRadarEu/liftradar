@@ -14,7 +14,7 @@
   },
   "website": "https://www.sauze.com",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.415931+01:00",
+  "fetched_at": "2026-12-19T13:41:56.840895+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,42 +26,42 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 7,
     "total": 20
   },
   "slopes": {
-    "open": 6,
+    "open": 9,
     "total": 35,
-    "open_km": 8.0,
+    "open_km": 10.6,
     "total_km": 39,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
-      "open": 1,
+      "open": 3,
       "total": 16
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 6,
       "total": 14,
-      "open_km": 6.2,
+      "open_km": 7.4,
       "total_km": 17,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 3,
       "total": 17,
-      "open_km": 1.8,
+      "open_km": 3.2,
       "total_km": 19,
       "open_km_estimated": false
     },

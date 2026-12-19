@@ -15,7 +15,7 @@
   },
   "website": "https://www.feuerkogel.info",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:43.423824+01:00",
+  "fetched_at": "2026-12-19T13:42:00.560007+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -31,37 +31,56 @@
     "total": 8
   },
   "slopes": {
-    "open": null,
+    "open": 8,
     "total": 15,
     "open_km": null,
     "total_km": 11,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 1,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 2,
+      "total": 4
+    },
+    "gondola": {
+      "open": 2,
+      "total": 2
+    }
+  },
   "slopes_by_difficulty": {
     "easy": {
-      "open": null,
+      "open": 5,
       "total": 9,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": null,
+      "open": 2,
       "total": 4,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": null,
+      "open": 1,
       "total": 2,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T17:00:00+01:00",
+  "lifts_updated_at": null,
+  "details": "json/at/feuerkogel.details.json",
+  "lift_history": "history/at/feuerkogel.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-12",
@@ -80,13 +99,12 @@
       {
         "url": "https://www.salzburgerland.com/",
         "attribution_required": null
-      }
-    ],
-    "resort_info": [
+      },
       {
         "url": "https://www.feuerkogel.info/",
         "attribution_required": null
       }
-    ]
+    ],
+    "resort_info": []
   }
 }

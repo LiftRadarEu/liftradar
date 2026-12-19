@@ -19,7 +19,7 @@
   "website": "https://www.planai.at",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.406359+01:00",
+  "fetched_at": "2026-12-19T13:41:56.834251+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,13 +31,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 42,
+    "open": 43,
     "total": 49
   },
   "slopes": {
-    "open": 76,
+    "open": 78,
     "total": 87,
-    "open_km": 110.1,
+    "open_km": 112.9,
     "total_km": 123,
     "open_km_estimated": true
   },
@@ -47,7 +47,7 @@
       "total": 6
     },
     "chairlift": {
-      "open": 15,
+      "open": 16,
       "total": 19
     },
     "drag_lift": {
@@ -72,7 +72,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 39,
+      "open": 40,
       "total": 44,
       "open_km": null,
       "total_km": null,
@@ -86,7 +86,7 @@
       "open_km_estimated": false
     },
     "ski_route": {
-      "open": 0,
+      "open": 1,
       "total": 3,
       "open_km": null,
       "total_km": null,

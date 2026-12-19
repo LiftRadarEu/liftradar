@@ -15,7 +15,7 @@
   "linked_area": "la-clusaz-manigod",
   "ski_region": "aravis",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.271852+01:00",
+  "fetched_at": "2026-12-19T13:41:56.840499+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,7 @@
   "slopes": {
     "open": 29,
     "total": 35,
-    "open_km": 21.9,
+    "open_km": 22.0,
     "total_km": 25,
     "open_km_estimated": true
   },
@@ -50,16 +50,16 @@
   "slopes_by_difficulty": {
     "easy": {
       "open": 17,
-      "total": 17,
-      "open_km": 11.7,
-      "total_km": 12,
+      "total": 18,
+      "open_km": null,
+      "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 11,
-      "total": 15,
-      "open_km": null,
-      "total_km": null,
+      "total": 14,
+      "open_km": 7.8,
+      "total_km": 9,
       "open_km_estimated": false
     },
     "difficult": {

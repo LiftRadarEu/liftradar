@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "manigod",
   "country": "fr",
-  "fetched_at": "2026-12-19T08:21:40.271852+01:00",
+  "fetched_at": "2026-12-19T13:41:56.840499+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -489,6 +489,18 @@
       "map_top_m": 1598
     },
     {
+      "id": "73404",
+      "ref": null,
+      "name": "Ephémère",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "774",
       "ref": null,
       "name": "Framboises",
@@ -592,18 +604,6 @@
       "colour": "red",
       "status": "closed",
       "length_m": 130,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
-      "id": "73404",
-      "ref": null,
-      "name": "Ephémère",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null

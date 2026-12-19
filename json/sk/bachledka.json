@@ -16,12 +16,12 @@
     "lon": 20.3072
   },
   "website": "https://www.bachledka.sk",
-  "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.420384+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-19T13:41:56.844015+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 70,
-    "valley_cm": 40,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -29,53 +29,53 @@
     "stations": []
   },
   "lifts": {
-    "open": 11,
+    "open": 0,
     "total": 11
   },
   "slopes": {
-    "open": 10,
+    "open": 0,
     "total": 12,
-    "open_km": 9.6,
+    "open_km": 0.0,
     "total_km": 13,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 4,
+      "open": 0,
       "total": 4
     },
     "chairlift": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "drag_lift": {
-      "open": 4,
+      "open": 0,
       "total": 4
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 0,
       "total": 5,
-      "open_km": 3.0,
+      "open_km": 0.0,
       "total_km": 6,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 0,
       "total": 5,
-      "open_km": 4.7,
+      "open_km": 0.0,
       "total_km": 7,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 0,
       "total": 2,
-      "open_km": 1.9,
+      "open_km": 0.0,
       "total_km": 2,
       "open_km_estimated": false
     }

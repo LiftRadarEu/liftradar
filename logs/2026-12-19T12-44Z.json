@@ -1,0 +1,85 @@
+{
+  "time": "2026-12-19T13:44:53+01:00",
+  "resorts": [
+    {
+      "id": "tarvisio",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "sella-nevea",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "zoncolan",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "roccaraso",
+      "country": "it",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: HTTPStatusError: Client error '401 Unauthorized' for url 'https://roccaraso.net/impianti-e-piste/index.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+      ]
+    },
+    {
+      "id": "valmalenco",
+      "country": "it",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: ValueError: no lift or slope placeholders on Valmalenco's page (layout changed?)"
+      ]
+    },
+    {
+      "id": "campo-imperatore",
+      "country": "it",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: HTTPStatusError: Server error '500 Internal Server Error' for url 'https://www.ilgransasso.it/piste-e-impianti/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+      ]
+    },
+    {
+      "id": "szwajcaria-baltowska",
+      "country": "pl",
+      "status": "open",
+      "status_from": "2026-12-19T09:41:06.414208+01:00",
+      "errors": [
+        "status: ConnectTimeout: szwajcariabaltowska.pl"
+      ]
+    },
+    {
+      "id": "salla",
+      "country": "fi",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://ski.salla.fi/aukioloajat-talvi/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      ]
+    }
+  ],
+  "warnings": [
+    "kitzsteinhorn: no OpenStreetMap length for open slopes 40; open km undercounts",
+    "hochzillertal-hochfuegen: open km 83.7 below the map's 84.7: the map's kept",
+    "neukirchen-bramberg-wildkogel: open km 69.2 take in a slope of 63500 m: left out",
+    "neukirchen-bramberg-wildkogel: open km not estimated: the details' open slopes aren't the report's 28",
+    "katschberg-aineck: open km not estimated: the details' open slopes aren't the report's 28",
+    "skicircus-saalbach: open km not estimated: the details' open slopes aren't the report's 106"
+  ]
+}

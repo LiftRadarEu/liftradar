@@ -15,13 +15,13 @@
   },
   "website": "https://bergwelt-hahnenkamm.at",
   "status": "closed",
-  "fetched_at": "2026-12-19T09:43:02.323312+01:00",
-  "status_from": "2026-12-19T08:58:51.946507+01:00",
+  "fetched_at": "2026-12-19T13:43:10.113050+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-02-16",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -71,6 +71,10 @@
   },
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.snowcard.tirol.at/",
+        "attribution_required": null
+      },
       {
         "url": "https://avalanche.report/",
         "attribution_required": null

@@ -14,8 +14,8 @@
   },
   "website": "https://www.morzine-avoriaz.com",
   "linked_area": "portes-du-soleil",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T09:41:06.415643+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T13:41:56.840698+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,19 +27,59 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
-    "total": 19
+    "open": 7,
+    "total": 15
   },
   "slopes": {
-    "open": null,
-    "total": null,
-    "open_km": null,
+    "open": 6,
+    "total": 10,
+    "open_km": 19.9,
     "total_km": 33,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 5,
+      "total": 9
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 3
+    },
+    "gondola": {
+      "open": 2,
+      "total": 2
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 5,
+      "total": 7,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 1,
+      "total": 1,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 2,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-19T13:40:40+01:00",
+  "details": "json/fr/morzine.details.json",
   "lift_history": "history/fr/morzine.lifts.json",
   "season": {
     "opens": {
@@ -92,6 +132,10 @@
         "attribution_required": true
       },
       {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
@@ -99,6 +143,10 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

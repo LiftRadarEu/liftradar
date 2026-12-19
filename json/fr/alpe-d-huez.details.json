@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alpe-d-huez",
   "country": "fr",
-  "fetched_at": "2026-12-19T09:41:06.416478+01:00",
+  "fetched_at": "2026-12-19T13:41:56.841301+01:00",
   "updated_at": null,
   "source": "https://live.aten-altitude.com/",
   "lifts": [
@@ -727,6 +727,21 @@
       "stations": null
     },
     {
+      "id": "lift-romains",
+      "ref": null,
+      "name": "Romains",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1640,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1811,
+      "map_top_m": 2144,
+      "stations": null
+    },
+    {
       "id": "lift-signal",
       "ref": null,
       "name": "Signal",
@@ -784,6 +799,21 @@
       "top_m": null,
       "map_bottom_m": 1781,
       "map_top_m": 1861,
+      "stations": null
+    },
+    {
+      "id": "lift-vallonets",
+      "ref": null,
+      "name": "Vallonets",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -877,21 +907,6 @@
       "stations": null
     },
     {
-      "id": "lift-romains",
-      "ref": null,
-      "name": "Romains",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1640,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1811,
-      "map_top_m": 2144,
-      "stations": null
-    },
-    {
       "id": "lift-sagnes",
       "ref": null,
       "name": "Sagnes",
@@ -904,21 +919,6 @@
       "top_m": null,
       "map_bottom_m": 1874,
       "map_top_m": 1887,
-      "stations": null
-    },
-    {
-      "id": "lift-vallonets",
-      "ref": null,
-      "name": "Vallonets",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
       "stations": null
     }
   ],
@@ -1476,6 +1476,18 @@
       "map_top_m": 3062
     },
     {
+      "id": "slope-edelweiss",
+      "ref": null,
+      "name": "Edelweiss",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-eteaux",
       "ref": null,
       "name": "Eteaux",
@@ -1690,18 +1702,6 @@
       "map_length_m": 1180,
       "map_bottom_m": 1366,
       "map_top_m": 1598
-    },
-    {
-      "id": "slope-edelweiss",
-      "ref": null,
-      "name": "Edelweiss",
-      "difficulty": "easy",
-      "colour": "blue",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
     },
     {
       "id": "slope-eterlous",
@@ -2052,6 +2052,18 @@
       "map_top_m": 2767
     },
     {
+      "id": "slope-col-de-cluy",
+      "ref": null,
+      "name": "Col de Cluy",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-glacier",
       "ref": null,
       "name": "Glacier",
@@ -2100,16 +2112,16 @@
       "map_top_m": 3160
     },
     {
-      "id": "slope-col-de-cluy",
+      "id": "slope-cristaux",
       "ref": null,
-      "name": "Col de Cluy",
+      "name": "Cristaux",
       "difficulty": "difficult",
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1750,
+      "map_bottom_m": 2665,
+      "map_top_m": 3018
     },
     {
       "id": "slope-tunnel",
@@ -2158,18 +2170,6 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
-    },
-    {
-      "id": "slope-cristaux",
-      "ref": null,
-      "name": "Cristaux",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1750,
-      "map_bottom_m": 2665,
-      "map_top_m": 3018
     },
     {
       "id": "slope-foret",

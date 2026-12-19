@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ancelle",
   "country": "fr",
-  "fetched_at": "2026-12-19T09:41:06.417564+01:00",
-  "updated_at": "2026-12-19T09:10:01.298000+01:00",
+  "fetched_at": "2026-12-19T13:41:56.842119+01:00",
+  "updated_at": "2026-12-19T13:14:36.376000+01:00",
   "source": "https://www.champsaur-valgaudemar.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "TK Château 2",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "TK Serre de l'Homme",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "brauneck",
   "country": "de",
-  "fetched_at": "2026-12-19T08:21:40.280321+01:00",
-  "updated_at": "2026-12-19T07:49:57+01:00",
+  "fetched_at": "2026-12-19T13:41:56.845400+01:00",
+  "updated_at": "2026-12-19T09:53:44+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -299,7 +299,7 @@
       "name": "9 Jaudenhang",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1100,
       "map_length_m": 730,
       "map_bottom_m": 725,

@@ -18,7 +18,7 @@
   "website": "https://www.mayrhofen.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-19T09:43:33.588187+01:00",
+  "fetched_at": "2026-12-19T13:43:29.951924+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 65,
@@ -30,19 +30,66 @@
     "stations": []
   },
   "lifts": {
-    "open": 40,
-    "total": 47
+    "open": 55,
+    "total": 61
   },
   "slopes": {
     "open": 47,
     "total": 62,
-    "open_km": null,
+    "open_km": 109.3,
     "total_km": 142,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-19T08:24:00+01:00",
+  "lifts_by_type": {
+    "carpet": {
+      "open": 14,
+      "total": 16
+    },
+    "chairlift": {
+      "open": 16,
+      "total": 18
+    },
+    "drag_lift": {
+      "open": 16,
+      "total": 18
+    },
+    "gondola": {
+      "open": 9,
+      "total": 9
+    }
+  },
+  "slopes_by_difficulty": {
+    "ski_route": {
+      "open": 1,
+      "total": 3,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "easy": {
+      "open": 22,
+      "total": 24,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 19,
+      "total": 27,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 5,
+      "total": 8,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-19T09:36:52+01:00",
+  "details": "json/at/mayrhofen.details.json",
   "lift_history": "history/at/mayrhofen.lifts.json",
   "season": null,
   "avalanche": {
@@ -79,6 +126,10 @@
         "attribution_required": null
       },
       {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
         "url": "https://avalanche.report/",
         "attribution_required": null
       }
@@ -86,6 +137,10 @@
     "resort_info": [
       {
         "url": "https://www.mayrhofen.at/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

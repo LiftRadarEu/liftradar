@@ -16,13 +16,13 @@
   "website": "https://www.oetztal.com/en/regions-villages/oetz-region",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-19T09:43:55.761572+01:00",
+  "fetched_at": "2026-12-19T13:43:43.265514+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 50,
+    "valley_cm": 5,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-13",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -119,6 +119,10 @@
   },
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.snowcard.tirol.at/",
+        "attribution_required": null
+      },
       {
         "url": "https://www.oetztal.com/",
         "attribution_required": null

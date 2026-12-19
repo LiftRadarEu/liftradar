@@ -19,7 +19,7 @@
   "website": "https://www.saalbach.com/de/winter",
   "ski_region": "ski-alpin-card",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:44.305686+01:00",
+  "fetched_at": "2026-12-19T13:42:00.559764+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -31,19 +31,62 @@
     "stations": []
   },
   "lifts": {
-    "open": 64,
-    "total": 71
+    "open": 67,
+    "total": 70
   },
   "slopes": {
-    "open": null,
-    "total": null,
+    "open": 106,
+    "total": 157,
     "open_km": null,
     "total_km": 270,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-19T08:47:00+01:00",
+  "lifts_by_type": {
+    "chairlift": {
+      "open": 22,
+      "total": 22
+    },
+    "drag_lift": {
+      "open": 15,
+      "total": 18
+    },
+    "gondola": {
+      "open": 30,
+      "total": 30
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 65,
+      "total": 78,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 33,
+      "total": 49,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 7,
+      "total": 11,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "ski_route": {
+      "open": 1,
+      "total": 19,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": null,
+  "details": "json/at/skicircus-saalbach.details.json",
   "lift_history": "history/at/skicircus-saalbach.lifts.json",
   "season": {
     "opens": {
@@ -63,13 +106,16 @@
       {
         "url": "https://www.salzburgerland.com/",
         "attribution_required": null
-      }
-    ],
-    "resort_info": [
+      },
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://www.saalbach.com/",
         "attribution_required": null
       }
-    ]
+    ],
+    "resort_info": []
   }
 }
