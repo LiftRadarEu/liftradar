@@ -18,7 +18,7 @@
   },
   "website": "https://www.grandvalira.com/",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.892494+01:00",
+  "fetched_at": "2026-12-19T08:21:40.288348+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -30,13 +30,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 30,
+    "open": 35,
     "total": 73
   },
   "slopes": {
-    "open": 26,
+    "open": 29,
     "total": 140,
-    "open_km": 59.2,
+    "open_km": 63.8,
     "total_km": 215,
     "open_km_estimated": true
   },
@@ -46,28 +46,28 @@
       "total": 8
     },
     "chairlift": {
-      "open": 12,
+      "open": 14,
       "total": 29
     },
     "drag_lift": {
-      "open": 11,
+      "open": 13,
       "total": 31
     },
     "gondola": {
-      "open": 3,
+      "open": 4,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 19,
+      "open": 21,
       "total": 76,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 6,
       "total": 44,
       "open_km": null,
       "total_km": null,
@@ -81,7 +81,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T11:05:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:21:00+01:00",
   "details": "json/ad/grandvalira.details.json",
   "lift_history": "history/ad/grandvalira.lifts.json",
   "season": {
@@ -95,20 +95,20 @@
   "avalanche": {
     "region_id": "AD-01",
     "region": "North Zone",
-    "danger_level": null,
-    "danger": null,
+    "danger_level": 1,
+    "danger": "low",
     "ratings": [
       {
-        "level": "no_snow",
+        "level": "low",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T00:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T15:59:59+01:00"
+    "published_at": "2026-12-18T00:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T15:59:59+01:00"
   },
   "sources": [],
   "source_details": {

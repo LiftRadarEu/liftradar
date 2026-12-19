@@ -15,35 +15,16 @@
   },
   "website": "https://luz-ardiden.com",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.884277+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-19T08:21:40.272669+01:00",
+  "status_from": "2026-12-18T13:41:36.884277+01:00",
   "snow": {
-    "mountain_cm": 18,
-    "valley_cm": 10,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-27",
-    "condition": "Dégradée",
-    "condition_type": "variable",
-    "stations": [
-      {
-        "name": "Pied de piste",
-        "elevation_m": 1730,
-        "depth_cm": 10,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      },
-      {
-        "name": "Sommet",
-        "elevation_m": 2500,
-        "depth_cm": 18,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Dégradée",
-        "condition_type": "variable"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 2,
@@ -117,17 +98,13 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -136,10 +113,6 @@
     "resort_info": [
       {
         "url": "https://www.n-py.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

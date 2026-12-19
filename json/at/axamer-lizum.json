@@ -14,7 +14,7 @@
   },
   "website": "https://www.axamer-lizum.at",
   "status": "open",
-  "fetched_at": "2026-12-18T13:42:37.066151+01:00",
+  "fetched_at": "2026-12-19T08:22:31.175922+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -26,7 +26,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 4,
     "total": 10
   },
   "slopes": {
@@ -38,7 +38,7 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 3
     },
     "drag_lift": {
@@ -46,7 +46,7 @@
       "total": 4
     },
     "funicular": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "gondola": {
@@ -84,7 +84,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:25:58+01:00",
+  "lifts_updated_at": "2026-12-19T08:21:02+01:00",
   "details": "json/at/axamer-lizum.details.json",
   "lift_history": "history/at/axamer-lizum.lifts.json",
   "season": null,
@@ -109,11 +109,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "gliding_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

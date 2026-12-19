@@ -14,7 +14,7 @@
   },
   "website": "https://graechen.ch",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.878646+01:00",
+  "fetched_at": "2026-12-19T08:21:40.257697+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 4,
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:15:00+01:00",
   "details": "json/ch/graechen.details.json",
   "lift_history": "history/ch/graechen.lifts.json",
   "season": null,
@@ -123,12 +123,11 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

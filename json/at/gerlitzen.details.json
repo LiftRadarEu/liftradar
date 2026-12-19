@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gerlitzen",
   "country": "at",
-  "fetched_at": "2026-12-18T13:42:20.070004+01:00",
-  "updated_at": "2026-12-18T08:16:24+01:00",
+  "fetched_at": "2026-12-19T08:22:17.015648+01:00",
+  "updated_at": "2026-12-19T00:01:10+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": "F",
       "name": "Pöllingerbahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 650,
       "map_length_m": 610,
       "capacity_per_hour": null,
@@ -131,7 +131,7 @@
       "ref": "K",
       "name": "Pacheinerlift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1000,
       "map_length_m": 880,
       "capacity_per_hour": null,

@@ -13,16 +13,16 @@
     "lon": 7.7806
   },
   "website": "https://www.eischoll.ch",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.878532+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.257400+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 50,
+    "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "hard",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "Eischoll",
@@ -45,27 +45,27 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 4
   },
   "slopes": {
-    "open": 0,
+    "open": 1,
     "total": 13,
-    "open_km": 0.0,
+    "open_km": 1.0,
     "total_km": 15,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     }
   },
@@ -73,14 +73,14 @@
     "easy": {
       "open": 0,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
@@ -92,7 +92,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T06:27:00+01:00",
+  "lifts_updated_at": "2026-12-19T04:03:00+01:00",
   "details": "json/ch/eischoll.details.json",
   "lift_history": "history/ch/eischoll.lifts.json",
   "season": {
@@ -121,12 +121,11 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -143,6 +142,10 @@
     "resort_info": [
       {
         "url": "https://www.eischoll.ch/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

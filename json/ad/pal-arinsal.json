@@ -16,7 +16,7 @@
   },
   "website": "https://www.palarinsal.com/",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.892528+01:00",
+  "fetched_at": "2026-12-19T08:21:40.288406+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -79,7 +79,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:38:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:07:00+01:00",
   "details": "json/ad/pal-arinsal.details.json",
   "lift_history": "history/ad/pal-arinsal.lifts.json",
   "season": {
@@ -93,20 +93,20 @@
   "avalanche": {
     "region_id": "AD-02",
     "region": "Center Area",
-    "danger_level": null,
-    "danger": null,
+    "danger_level": 1,
+    "danger": "low",
     "ratings": [
       {
-        "level": "no_snow",
+        "level": "low",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T00:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T15:59:59+01:00"
+    "published_at": "2026-12-18T00:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T15:59:59+01:00"
   },
   "sources": [],
   "source_details": {

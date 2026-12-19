@@ -16,21 +16,30 @@
   "website": "https://www.seiseralm.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879604+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260466+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 40,
-    "valley_cm": 80,
-    "fresh_cm": 10,
-    "last_snowfall": "2026-11-26",
+    "mountain_cm": 90,
+    "valley_cm": 50,
+    "fresh_cm": 20,
+    "last_snowfall": "2026-12-18",
     "condition": null,
     "condition_type": null,
     "stations": [
       {
+        "name": "Mountain station",
+        "elevation_m": null,
+        "depth_cm": 90,
+        "fresh_cm": 20,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
         "name": "Valley station",
         "elevation_m": null,
-        "depth_cm": 40,
-        "fresh_cm": 7,
+        "depth_cm": 50,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,8 +47,17 @@
       {
         "name": "Mountain station",
         "elevation_m": null,
-        "depth_cm": 80,
-        "fresh_cm": 10,
+        "depth_cm": 90,
+        "fresh_cm": 20,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Valley station",
+        "elevation_m": null,
+        "depth_cm": 50,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -118,28 +136,23 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "low",
-        "lower_bound": null,
         "upper_bound": "treeline",
-        "period": "later"
+        "period": "all_day"
       },
       {
         "level": "moderate",
         "lower_bound": "treeline",
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [
+      "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

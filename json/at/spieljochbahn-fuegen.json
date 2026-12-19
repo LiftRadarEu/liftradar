@@ -16,7 +16,7 @@
   "website": "https://www.spieljochbahn.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-18T13:43:33.899231+01:00",
+  "fetched_at": "2026-12-19T08:23:27.569147+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
+    "open": 9,
     "total": 10
   },
   "slopes": {
-    "open": 9,
+    "open": 10,
     "total": 13,
-    "open_km": 16.3,
+    "open_km": 17.8,
     "total_km": 23,
     "open_km_estimated": false
   },
@@ -44,7 +44,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
@@ -72,9 +72,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 6,
       "total": 7,
-      "open_km": 12.0,
+      "open_km": 13.5,
       "total_km": null,
       "open_km_estimated": false
     },
@@ -93,7 +93,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T11:02:46+01:00",
+  "lifts_updated_at": "2026-12-19T07:34:57+01:00",
   "details": "json/at/spieljochbahn-fuegen.details.json",
   "lift_history": "history/at/spieljochbahn-fuegen.lifts.json",
   "season": {
@@ -125,11 +125,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "gliding_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

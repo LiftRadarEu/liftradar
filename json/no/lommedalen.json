@@ -14,15 +14,15 @@
   },
   "website": "https://www.lommedalenskisenter.no",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.890274+01:00",
+  "fetched_at": "2026-12-19T08:21:40.284237+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
     "valley_cm": null,
-    "fresh_cm": 5,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Faste og fine forhold",
-    "condition_type": "packed",
+    "condition": "Variable forhold",
+    "condition_type": "variable",
     "stations": []
   },
   "lifts": {
@@ -30,7 +30,7 @@
     "total": 2
   },
   "slopes": {
-    "open": 2,
+    "open": 3,
     "total": 5,
     "open_km": null,
     "total_km": 1,
@@ -44,7 +44,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 2,
       "total": 2,
       "open_km": null,
       "total_km": null,
@@ -58,7 +58,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-15T16:00:35+01:00",
+  "lifts_updated_at": "2026-12-18T17:03:44+01:00",
   "details": "json/no/lommedalen.details.json",
   "lift_history": "history/no/lommedalen.lifts.json",
   "season": {

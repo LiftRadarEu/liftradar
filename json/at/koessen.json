@@ -14,12 +14,12 @@
     "lon": 12.4362
   },
   "website": "https://skisport.com/hochkoessen/de/",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:43:20.361281+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:23:11.531930+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 40,
+    "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": "2026-12-12",
     "condition": null,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 11
   },
   "slopes": {
@@ -43,15 +43,15 @@
       "total": 2
     },
     "chairlift": {
-      "open": 0,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 5
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
@@ -78,36 +78,35 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T11:08:19+01:00",
+  "lifts_updated_at": "2026-12-19T08:15:04+01:00",
   "details": "json/at/koessen.details.json",
   "lift_history": "history/at/koessen.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-06",
     "region": "Kaiser Mountains - Waidring Alps",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
         "upper_bound": 1800,
         "period": "all_day"
       },
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "gliding_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

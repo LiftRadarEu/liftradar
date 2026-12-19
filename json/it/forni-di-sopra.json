@@ -14,8 +14,8 @@
   },
   "website": "https://www.fornidisopra.it",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.880390+01:00",
-  "status_from": "2026-12-18T09:41:07.699250+01:00",
+  "fetched_at": "2026-12-19T08:21:40.262812+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -30,9 +30,9 @@
     "total": 8
   },
   "slopes": {
-    "open": 6,
+    "open": 7,
     "total": 14,
-    "open_km": 4.8,
+    "open_km": 5.4,
     "total_km": 13,
     "open_km_estimated": false
   },
@@ -59,9 +59,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 4,
       "total": 9,
-      "open_km": 4.1,
+      "open_km": 4.7,
       "total_km": 11,
       "open_km_estimated": false
     },
@@ -73,15 +73,15 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T15:59:06+01:00",
+  "lifts_updated_at": "2026-12-18T16:56:17+01:00",
   "details": "json/it/forni-di-sopra.details.json",
   "lift_history": "history/it/forni-di-sopra.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-36-UD-01",
     "region": "ALPI CARNICHE OCCIDENTALI",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "low",
@@ -90,7 +90,7 @@
         "period": "all_day"
       },
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
@@ -100,9 +100,9 @@
       "new_snow",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T08:56:38+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-19T00:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-20T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

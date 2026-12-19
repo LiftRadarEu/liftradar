@@ -15,38 +15,19 @@
   "website": "https://www.saintfrancoislongchamp.com",
   "linked_area": "grand-domaine",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.883631+01:00",
+  "fetched_at": "2026-12-19T08:21:40.271567+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 70,
-    "valley_cm": 23,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-12",
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": [
-      {
-        "name": "Station",
-        "elevation_m": 1650,
-        "depth_cm": 23,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Altitude",
-        "elevation_m": 2550,
-        "depth_cm": 70,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      }
-    ]
+    "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 15,
     "total": 15
   },
   "slopes": {
@@ -62,11 +43,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 5,
+      "open": 7,
       "total": 7
     },
     "drag_lift": {
-      "open": 1,
+      "open": 7,
       "total": 7
     }
   },
@@ -100,20 +81,38 @@
   "avalanche": {
     "region_id": "FR-10",
     "region": "Vanoise",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

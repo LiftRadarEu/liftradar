@@ -13,47 +13,47 @@
     "lon": 9.0266
   },
   "website": "https://www.visitbo.no/lifjell",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.890283+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.284252+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 50,
     "valley_cm": null,
-    "fresh_cm": null,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": null,
+    "condition": "Kjempebra forhold!",
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 1,
     "total": 2
   },
   "slopes": {
-    "open": 0,
+    "open": 1,
     "total": 5,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 5,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 1,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }

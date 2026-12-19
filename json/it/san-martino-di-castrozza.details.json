@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "san-martino-di-castrozza",
   "country": "it",
-  "fetched_at": "2026-12-18T13:41:36.879699+01:00",
-  "updated_at": "2026-12-18T11:00:06.770468+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260776+01:00",
+  "updated_at": "2026-12-18T17:20:17.116684+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -920,7 +920,7 @@
       "name": "Sole",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 935,
       "map_length_m": 1190,
       "map_bottom_m": 1889,

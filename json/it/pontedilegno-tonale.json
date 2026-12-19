@@ -18,25 +18,25 @@
   "website": "https://www.pontedilegnotonale.com",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879963+01:00",
+  "fetched_at": "2026-12-19T08:21:40.261417+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
-    "valley_cm": 80,
+    "mountain_cm": 50,
+    "valley_cm": 100,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-26",
+    "last_snowfall": "2026-12-18",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 26,
+    "open": 27,
     "total": 29
   },
   "slopes": {
-    "open": 27,
+    "open": 28,
     "total": 46,
-    "open_km": 37.6,
+    "open_km": 40.1,
     "total_km": 68,
     "open_km_estimated": false
   },
@@ -46,7 +46,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 16,
+      "open": 17,
       "total": 17
     },
     "drag_lift": {
@@ -67,9 +67,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 14,
+      "open": 15,
       "total": 25,
-      "open_km": 20.3,
+      "open_km": 22.8,
       "total_km": 41,
       "open_km_estimated": false
     },
@@ -108,9 +108,9 @@
       "wind_slab",
       "new_snow"
     ],
-    "published_at": "2026-12-18T08:56:38+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-19T00:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-20T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

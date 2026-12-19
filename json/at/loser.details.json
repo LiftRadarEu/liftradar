@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "loser",
   "country": "at",
-  "fetched_at": "2026-12-18T13:41:36.877344+01:00",
-  "updated_at": "2026-12-18T09:19:10+01:00",
+  "fetched_at": "2026-12-19T08:21:40.254829+01:00",
+  "updated_at": "2026-12-19T07:15:37+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "L7 Ramsau",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": 720,
@@ -248,7 +248,7 @@
       "name": "2 Ramsau",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 500,
       "map_length_m": null,
       "map_bottom_m": null,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "lommedalen",
   "country": "no",
-  "fetched_at": "2026-12-18T13:41:36.890274+01:00",
-  "updated_at": "2026-12-15T16:00:35+01:00",
+  "fetched_at": "2026-12-19T08:21:40.284237+01:00",
+  "updated_at": "2026-12-18T17:03:44+01:00",
   "source": "https://fnugg.no/lommedalen/",
   "lifts": [
     {
@@ -68,7 +68,7 @@
       "name": "Publikums trasé",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

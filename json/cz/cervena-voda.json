@@ -14,51 +14,51 @@
     "lon": 16.7429
   },
   "website": "https://www.skibukovka.cz",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.882299+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.268270+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 100,
+    "valley_cm": 60,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "technický",
+    "condition_type": "artificial",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 2
   },
   "slopes": {
-    "open": 0,
+    "open": 4,
     "total": 6,
-    "open_km": 0.0,
+    "open_km": 3.0,
     "total_km": 6,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 3,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": 0.9,
       "total_km": 1,
       "open_km_estimated": false
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": 2.1,
       "total_km": 5,
       "open_km_estimated": false
     }

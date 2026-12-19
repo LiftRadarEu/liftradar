@@ -14,7 +14,7 @@
   },
   "website": "https://riservabianca.it/",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.880459+01:00",
+  "fetched_at": "2026-12-19T08:21:40.263002+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,27 +26,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 10,
     "total": 17
   },
   "slopes": {
-    "open": 8,
+    "open": 11,
     "total": 45,
-    "open_km": 11.8,
+    "open_km": 12.2,
     "total_km": 80,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 3,
       "total": 3
     },
     "chairlift": {
-      "open": 4,
+      "open": 5,
       "total": 11
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "gondola": {
@@ -56,9 +56,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 4,
       "total": 6,
-      "open_km": 0.5,
+      "open_km": 0.8,
       "total_km": 7,
       "open_km_estimated": false
     },
@@ -84,8 +84,8 @@
   "avalanche": {
     "region_id": "IT-21-CN-02",
     "region": "Alpi Marittime Occidentali",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
@@ -96,17 +96,23 @@
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "later"
       }
     ],
     "problems": [
-      "new_snow",
-      "wind_slab"
+      "wind_slab",
+      "new_snow"
     ],
-    "published_at": "2026-12-18T08:56:38+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-19T00:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-20T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

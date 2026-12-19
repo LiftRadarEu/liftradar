@@ -18,16 +18,25 @@
   "website": "https://www.gitschberg-jochtal.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879726+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260848+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 10,
+    "mountain_cm": 0,
     "valley_cm": 40,
-    "fresh_cm": 15,
+    "fresh_cm": 20,
     "last_snowfall": "2026-12-18",
     "condition": null,
     "condition_type": null,
     "stations": [
+      {
+        "name": "Mountain station",
+        "elevation_m": null,
+        "depth_cm": 0,
+        "fresh_cm": 20,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
       {
         "name": "Station in the valley Vals/Valles",
         "elevation_m": null,
@@ -67,23 +76,23 @@
     ]
   },
   "lifts": {
-    "open": 11,
+    "open": 13,
     "total": 14
   },
   "slopes": {
-    "open": 19,
+    "open": 24,
     "total": 31,
-    "open_km": 41.5,
+    "open_km": 49.2,
     "total_km": 55,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 5
     },
     "gondola": {
@@ -93,28 +102,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 10,
+      "open": 12,
       "total": 15,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 8,
+      "open": 10,
       "total": 13,
-      "open_km": 24.6,
+      "open_km": 27.1,
       "total_km": 29,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 3,
-      "open_km": 3.2,
+      "open_km": 6.1,
       "total_km": 8,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T11:20:15.878342+01:00",
+  "lifts_updated_at": "2026-12-19T07:20:18.704654+01:00",
   "details": "json/it/gitschberg-jochtal.details.json",
   "lift_history": "history/it/gitschberg-jochtal.lifts.json",
   "season": {
@@ -149,12 +158,12 @@
       }
     ],
     "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "wind_slab"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

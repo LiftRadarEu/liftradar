@@ -13,12 +13,12 @@
     "lon": 7.186
   },
   "website": "https://www.vicheres.ch",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.879276+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.259497+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 10,
+    "valley_cm": 70,
     "fresh_cm": null,
     "last_snowfall": "2026-12-16",
     "condition": null,
@@ -45,50 +45,50 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 5
   },
   "slopes": {
-    "open": 0,
+    "open": 11,
     "total": 13,
-    "open_km": 0.0,
+    "open_km": 14.1,
     "total_km": 16,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 4,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 5,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": 7.8,
       "total_km": 9,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 5,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": 5.1,
       "total_km": 6,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": 1.2,
       "total_km": 3,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T17:08:00+01:00",
+  "lifts_updated_at": "2026-12-19T07:00:00+01:00",
   "details": "json/ch/vicheres-liddes.details.json",
   "lift_history": "history/ch/vicheres-liddes.lifts.json",
   "season": null,
@@ -106,13 +106,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

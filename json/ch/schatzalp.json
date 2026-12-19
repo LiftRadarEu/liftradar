@@ -14,13 +14,13 @@
     "lon": 9.8108
   },
   "website": "https://www.schatzalp.ch",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.879531+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.260234+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 91,
+    "valley_cm": 99,
+    "fresh_cm": 2,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,7 +28,7 @@
       {
         "name": "Weissfluhjoch (SLF)",
         "elevation_m": 2536,
-        "depth_cm": 93,
+        "depth_cm": 91,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -37,8 +37,8 @@
       {
         "name": "Weissfluhjoch (SLF)",
         "elevation_m": 2536,
-        "depth_cm": 98,
-        "fresh_cm": 0,
+        "depth_cm": 99,
+        "fresh_cm": 2,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,46 +46,46 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 4,
     "total": 4
   },
   "slopes": {
-    "open": 0,
+    "open": 4,
     "total": 5,
-    "open_km": 0.0,
+    "open_km": 4.8,
     "total_km": 8,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": 3.2,
       "total_km": 7,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": 1.6,
       "total_km": 2,
       "open_km_estimated": false
     }
@@ -111,9 +111,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

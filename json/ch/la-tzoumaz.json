@@ -16,7 +16,7 @@
   "website": "https://www.latzoumaz.ch",
   "linked_area": "4-vallees",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.878781+01:00",
+  "fetched_at": "2026-12-19T08:21:40.258062+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 64,
@@ -47,7 +47,7 @@
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 7,
     "total": 8
   },
   "slopes": {
@@ -63,7 +63,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 4,
+      "open": 5,
       "total": 5
     },
     "drag_lift": {
@@ -91,7 +91,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T07:53:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:00:00+01:00",
   "details": "json/ch/la-tzoumaz.details.json",
   "lift_history": "history/ch/la-tzoumaz.lifts.json",
   "season": null,
@@ -112,9 +112,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

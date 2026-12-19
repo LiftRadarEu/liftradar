@@ -13,8 +13,8 @@
     "lon": 14.7244
   },
   "website": "https://www.petzen.net",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.877530+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.255145+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,27 +26,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 6
   },
   "slopes": {
-    "open": 0,
+    "open": 10,
     "total": 21,
-    "open_km": 0.0,
+    "open_km": 3.4,
     "total_km": 11,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 4
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
@@ -59,28 +59,28 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 0,
+      "open": 3,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": 2.4,
       "total_km": 13,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 5,
       "total": 11,
-      "open_km": 0.0,
+      "open_km": 4.3,
       "total_km": 10,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 2,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-15T15:15:24+01:00",
+  "lifts_updated_at": "2026-12-19T08:14:38+01:00",
   "details": "json/at/petzen.details.json",
   "lift_history": "history/at/petzen.lifts.json",
   "season": null,

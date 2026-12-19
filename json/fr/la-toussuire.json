@@ -14,44 +14,16 @@
   "website": "https://www.la-toussuire.com",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.883655+01:00",
+  "fetched_at": "2026-12-19T08:21:40.271619+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 80,
-    "valley_cm": 0,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-12",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
-    "stations": [
-      {
-        "name": "LA TOUSSUIRE",
-        "elevation_m": 1750,
-        "depth_cm": 20,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "SYBELLES 2400",
-        "elevation_m": 2400,
-        "depth_cm": 80,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "LES BOTTIERES",
-        "elevation_m": 1160,
-        "depth_cm": 0,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 18,
@@ -119,20 +91,38 @@
   "avalanche": {
     "region_id": "FR-09",
     "region": "Maurienne",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

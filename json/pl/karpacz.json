@@ -15,7 +15,7 @@
   },
   "website": "https://karpaczskiarena.pl",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.882897+01:00",
+  "fetched_at": "2026-12-19T08:21:40.270113+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 3,
     "total": 9
   },
   "slopes": {
-    "open": 1,
+    "open": 2,
     "total": 7,
-    "open_km": 0.9,
+    "open_km": 1.6,
     "total_km": 6,
     "open_km_estimated": false
   },
@@ -43,24 +43,24 @@
       "total": 3
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 1,
+      "open": 2,
       "total": 7,
-      "open_km": 0.9,
+      "open_km": 1.6,
       "total_km": 6,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T00:00:00+01:00",
+  "lifts_updated_at": "2026-12-19T00:00:00+01:00",
   "details": "json/pl/karpacz.details.json",
   "lift_history": "history/pl/karpacz.lifts.json",
   "season": {

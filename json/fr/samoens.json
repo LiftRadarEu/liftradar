@@ -15,35 +15,16 @@
   "website": "https://www.grand-massif.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.883915+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-19T08:21:40.272036+01:00",
+  "status_from": "2026-12-18T13:41:36.883915+01:00",
   "snow": {
-    "mountain_cm": 105,
-    "valley_cm": 36,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-14",
-    "condition": "Dure",
-    "condition_type": "hard",
-    "stations": [
-      {
-        "name": "TETE DES SAIX",
-        "elevation_m": 2120,
-        "depth_cm": 105,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
-      },
-      {
-        "name": "PLATEAU DES SAIX",
-        "elevation_m": 1600,
-        "depth_cm": 36,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
     "open": 5,
@@ -111,34 +92,53 @@
   "avalanche": {
     "region_id": "FR-01",
     "region": "Chablais",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
-      {
         "url": "https://meteofrance.com/",
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://openskimap.org/",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

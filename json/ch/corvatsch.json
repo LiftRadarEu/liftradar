@@ -16,7 +16,7 @@
   "website": "https://www.corvatsch-diavolezza.ch",
   "ski_region": "engadin-st-moritz",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.878479+01:00",
+  "fetched_at": "2026-12-19T08:21:40.257211+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -56,19 +56,19 @@
     ]
   },
   "lifts": {
-    "open": 7,
+    "open": 12,
     "total": 14
   },
   "slopes": {
-    "open": 11,
+    "open": 17,
     "total": 26,
-    "open_km": 51.7,
+    "open_km": 76.0,
     "total_km": 121,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 2,
+      "open": 3,
       "total": 3
     },
     "chairlift": {
@@ -76,22 +76,22 @@
       "total": 6
     },
     "drag_lift": {
-      "open": 1,
+      "open": 5,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 2,
       "total": 3,
-      "open_km": 6.7,
+      "open_km": 11.7,
       "total_km": 20,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 15,
       "total": 20,
-      "open_km": 45.0,
+      "open_km": 64.3,
       "total_km": 83,
       "open_km_estimated": false
     },
@@ -103,7 +103,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:15:00+01:00",
   "details": "json/ch/corvatsch.details.json",
   "lift_history": "history/ch/corvatsch.lifts.json",
   "season": {
@@ -135,9 +135,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

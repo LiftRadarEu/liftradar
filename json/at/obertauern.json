@@ -13,7 +13,7 @@
   },
   "website": "https://www.obertauern.com",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:40.158501+01:00",
+  "fetched_at": "2026-12-19T08:21:43.422942+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 105,
@@ -25,8 +25,8 @@
     "stations": []
   },
   "lifts": {
-    "open": 19,
-    "total": 24
+    "open": 25,
+    "total": 26
   },
   "slopes": {
     "open": 69,
@@ -41,8 +41,8 @@
       "total": 1
     },
     "chairlift": {
-      "open": 12,
-      "total": 17
+      "open": 18,
+      "total": 19
     },
     "drag_lift": {
       "open": 5,
@@ -90,7 +90,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:34:58+01:00",
+  "lifts_updated_at": "2026-12-18T17:39:08+01:00",
   "details": "json/at/obertauern.details.json",
   "lift_history": "history/at/obertauern.lifts.json",
   "season": null,

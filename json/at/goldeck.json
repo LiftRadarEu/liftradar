@@ -14,7 +14,7 @@
   },
   "website": "https://www.sportberg-goldeck.com",
   "status": "open",
-  "fetched_at": "2026-12-18T13:42:46.189108+01:00",
+  "fetched_at": "2026-12-19T08:22:40.239625+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 35,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 5,
     "total": 6
   },
   "slopes": {
-    "open": 10,
+    "open": 5,
     "total": 21,
-    "open_km": 8.3,
+    "open_km": 4.3,
     "total_km": 27,
     "open_km_estimated": false
   },
@@ -42,7 +42,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "drag_lift": {
@@ -63,16 +63,16 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 5,
+      "open": 4,
       "total": 9,
-      "open_km": 3.2,
+      "open_km": 2.9,
       "total_km": 11,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 1,
       "total": 7,
-      "open_km": 5.0,
+      "open_km": 1.4,
       "total_km": 7,
       "open_km_estimated": false
     },
@@ -84,7 +84,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:55:38+01:00",
+  "lifts_updated_at": "2026-12-19T08:04:54+01:00",
   "details": "json/at/goldeck.details.json",
   "lift_history": "history/at/goldeck.lifts.json",
   "season": null,

@@ -15,7 +15,7 @@
   },
   "website": "https://www.herlikovice.cz",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.882167+01:00",
+  "fetched_at": "2026-12-19T08:21:40.267914+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -27,35 +27,35 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 6,
     "total": 7
   },
   "slopes": {
-    "open": 4,
+    "open": 8,
     "total": 10,
-    "open_km": 3.3,
+    "open_km": 8.0,
     "total_km": 11,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 4,
       "total": 5,
-      "open_km": 0.5,
+      "open_km": 3.9,
       "total_km": 5,
       "open_km_estimated": false
     },
@@ -67,9 +67,9 @@
       "open_km_estimated": false
     },
     "other": {
-      "open": 1,
+      "open": 2,
       "total": 3,
-      "open_km": 0.7,
+      "open_km": 1.9,
       "total_km": 4,
       "open_km_estimated": false
     }
@@ -94,9 +94,9 @@
     "problems": [
       "wet_snow"
     ],
-    "published_at": "2026-12-18T07:32:00+01:00",
-    "valid_from": "2026-12-18T07:32:00+01:00",
-    "valid_until": "2026-12-19T07:32:00+01:00"
+    "published_at": "2026-12-19T07:17:00+01:00",
+    "valid_from": "2026-12-19T07:17:00+01:00",
+    "valid_until": "2026-12-20T07:17:00+01:00"
   },
   "sources": [],
   "source_details": {

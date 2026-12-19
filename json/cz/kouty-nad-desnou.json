@@ -15,7 +15,7 @@
   },
   "website": "https://www.kouty.cz",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.882353+01:00",
+  "fetched_at": "2026-12-19T08:21:40.268496+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 150,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 4,
     "total": 5
   },
   "slopes": {
-    "open": 4,
+    "open": 5,
     "total": 7,
-    "open_km": 4.7,
+    "open_km": 7.1,
     "total_km": 10,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
@@ -47,7 +47,7 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 3
     }
   },
@@ -67,9 +67,9 @@
       "open_km_estimated": false
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": 2.5,
       "total_km": 5,
       "open_km_estimated": false
     }

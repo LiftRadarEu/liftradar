@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "spieljochbahn-fuegen",
   "country": "at",
-  "fetched_at": "2026-12-18T13:43:33.899231+01:00",
-  "updated_at": "2026-12-18T11:02:46+01:00",
+  "fetched_at": "2026-12-19T08:23:27.569147+01:00",
+  "updated_at": "2026-12-19T07:34:57+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "Onkeljochbahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1720,
       "map_length_m": 1730,
       "capacity_per_hour": 1500,
@@ -308,7 +308,7 @@
       "name": "1c Trainingspiste",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1500,
       "map_length_m": null,
       "map_bottom_m": null,

@@ -16,11 +16,11 @@
   },
   "website": "https://www.aletscharena.ch",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879468+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260048+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 71,
-    "valley_cm": 58,
+    "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -34,24 +34,15 @@
         "temperature_c": null,
         "condition": null,
         "condition_type": null
-      },
-      {
-        "name": "Kühboden (SLF)",
-        "elevation_m": 2210,
-        "depth_cm": 58,
-        "fresh_cm": 0,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 20,
+    "open": 29,
     "total": 35
   },
   "slopes": {
-    "open": 53,
+    "open": 25,
     "total": 118,
     "open_km": null,
     "total_km": 104,
@@ -59,7 +50,7 @@
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 4,
       "total": 5
     },
     "carpet": {
@@ -67,11 +58,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 5,
+      "open": 7,
       "total": 8
     },
     "drag_lift": {
-      "open": 5,
+      "open": 11,
       "total": 15
     },
     "funicular": {
@@ -85,21 +76,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 34,
+      "open": 17,
       "total": 55,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 18,
+      "open": 8,
       "total": 48,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 4,
       "open_km": null,
       "total_km": null,
@@ -120,18 +111,18 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:20:00+01:00",
   "details": "json/ch/aletsch-arena.details.json",
   "lift_history": "history/ch/aletsch-arena.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-4214",
     "region": "Riederalp",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -141,9 +132,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

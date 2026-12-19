@@ -15,7 +15,7 @@
   },
   "website": "https://www.gerlitzen.com",
   "status": "open",
-  "fetched_at": "2026-12-18T13:42:20.070004+01:00",
+  "fetched_at": "2026-12-19T08:22:17.015648+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 19,
+    "open": 21,
     "total": 21
   },
   "slopes": {
@@ -43,11 +43,11 @@
       "total": 6
     },
     "chairlift": {
-      "open": 6,
+      "open": 7,
       "total": 7
     },
     "drag_lift": {
-      "open": 5,
+      "open": 6,
       "total": 6
     },
     "gondola": {
@@ -85,7 +85,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:16:24+01:00",
+  "lifts_updated_at": "2026-12-19T00:01:10+01:00",
   "details": "json/at/gerlitzen.details.json",
   "lift_history": "history/at/gerlitzen.lifts.json",
   "season": null,

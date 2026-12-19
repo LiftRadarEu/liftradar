@@ -13,12 +13,12 @@
     "lon": 24.4865
   },
   "website": "https://www.sappee.fi",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.887744+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.279619+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": null,
+    "valley_cm": 7,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -36,29 +36,29 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 9
   },
   "slopes": {
-    "open": 0,
+    "open": 5,
     "total": 12,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 3,
     "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": null,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": null,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }

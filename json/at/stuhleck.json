@@ -14,7 +14,7 @@
   },
   "website": "https://www.stuhleck.at",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.877329+01:00",
+  "fetched_at": "2026-12-19T08:21:40.254808+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 7,
     "total": 12
   },
   "slopes": {
-    "open": 11,
+    "open": 15,
     "total": 21,
-    "open_km": 14.4,
+    "open_km": 22.1,
     "total_km": 26,
     "open_km_estimated": false
   },
@@ -46,15 +46,15 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 8,
+      "open": 12,
       "total": 17,
-      "open_km": 9.2,
+      "open_km": 16.8,
       "total_km": null,
       "open_km_estimated": false
     },
@@ -66,7 +66,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T10:51:00+01:00",
+  "lifts_updated_at": "2026-12-19T06:41:51+01:00",
   "details": "json/at/stuhleck.details.json",
   "lift_history": "history/at/stuhleck.lifts.json",
   "season": null,

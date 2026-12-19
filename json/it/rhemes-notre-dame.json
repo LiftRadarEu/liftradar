@@ -16,7 +16,7 @@
   "website": "https://www.skilife.ski",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879868+01:00",
+  "fetched_at": "2026-12-19T08:21:40.261160+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -78,22 +78,41 @@
   "avalanche": {
     "region_id": "IT-23-AO-21",
     "region": "C - VAL DI RHEMES",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": 2300,
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2300,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2300,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2300,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "new_snow"
     ],
-    "published_at": "2026-12-18T08:56:38+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-19T00:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-20T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

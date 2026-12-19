@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochoetz-oetz",
   "country": "at",
-  "fetched_at": "2026-12-18T13:43:13.249506+01:00",
+  "fetched_at": "2026-12-19T08:23:04.042901+01:00",
   "updated_at": null,
   "source": "https://www.oetztal.com/",
   "lifts": [
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "DSB Balbach",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 950,
       "capacity_per_hour": null,

@@ -16,7 +16,7 @@
   },
   "website": "https://www.turismofvg.it/it/montagna365/ski-area-zoncolan",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.880374+01:00",
+  "fetched_at": "2026-12-19T08:21:40.262780+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,7 +28,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 8,
     "total": 11
   },
   "slopes": {
@@ -44,11 +44,11 @@
       "total": 4
     },
     "chairlift": {
-      "open": 2,
+      "open": 4,
       "total": 5
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "gondola": {
@@ -79,15 +79,15 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T12:06:14+01:00",
+  "lifts_updated_at": "2026-12-18T16:16:33+01:00",
   "details": "json/it/zoncolan.details.json",
   "lift_history": "history/it/zoncolan.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-36-UD-02",
     "region": "ALPI CARNICHE ORIENTALI",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "low",
@@ -96,7 +96,7 @@
         "period": "all_day"
       },
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
@@ -106,9 +106,9 @@
       "new_snow",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T08:56:38+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-19T00:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-20T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

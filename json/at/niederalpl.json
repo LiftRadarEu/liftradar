@@ -13,8 +13,8 @@
     "lon": 15.3778
   },
   "website": "https://www.niederalpl.at/",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.878023+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.255921+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 6,
     "total": 6
   },
   "slopes": {
-    "open": 0,
+    "open": 12,
     "total": 12,
-    "open_km": 0.0,
+    "open_km": 12.0,
     "total_km": 12,
     "open_km_estimated": false
   },

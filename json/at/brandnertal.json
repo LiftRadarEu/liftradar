@@ -14,7 +14,7 @@
   },
   "website": "https://www.brandnertal.at",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.877206+01:00",
+  "fetched_at": "2026-12-19T08:21:40.254587+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,23 +26,23 @@
     "stations": []
   },
   "lifts": {
-    "open": 11,
+    "open": 10,
     "total": 15
   },
   "slopes": {
-    "open": 13,
+    "open": 16,
     "total": 33,
-    "open_km": 33.0,
+    "open_km": 39.2,
     "total_km": 64,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
@@ -50,7 +50,7 @@
       "total": 4
     },
     "gondola": {
-      "open": 4,
+      "open": 3,
       "total": 5
     }
   },
@@ -63,16 +63,16 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 7,
+      "open": 9,
       "total": 13,
-      "open_km": 17.6,
+      "open_km": 21.1,
       "total_km": 28,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 5,
       "total": 11,
-      "open_km": 11.4,
+      "open_km": 14.0,
       "total_km": null,
       "open_km_estimated": false
     },
@@ -84,7 +84,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T07:43:19+01:00",
+  "lifts_updated_at": "2026-12-19T08:17:34+01:00",
   "details": "json/at/brandnertal.details.json",
   "lift_history": "history/at/brandnertal.lifts.json",
   "season": null,

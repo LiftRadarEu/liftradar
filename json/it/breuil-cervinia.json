@@ -18,7 +18,7 @@
   "linked_area": "matterhorn-ski-paradise",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879763+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260961+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -30,19 +30,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 22,
+    "open": 23,
     "total": 23
   },
   "slopes": {
-    "open": 51,
+    "open": 52,
     "total": 52,
-    "open_km": 150.2,
+    "open_km": 157.0,
     "total_km": 157,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "carpet": {
@@ -71,7 +71,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 30,
+      "open": 31,
       "total": 31,
       "open_km": null,
       "total_km": null,
@@ -85,35 +85,48 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T11:28:00+01:00",
+  "lifts_updated_at": "2026-12-19T07:55:00+01:00",
   "details": "json/it/breuil-cervinia.details.json",
   "lift_history": "history/it/breuil-cervinia.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-23-AO-20",
     "region": "D - CERVINIA E ALTA VALPELLINE",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
+        "upper_bound": 2300,
+        "period": "earlier"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": 2300,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2300,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2300,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "new_snow"
     ],
-    "published_at": "2026-12-18T08:56:38+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-19T00:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-20T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

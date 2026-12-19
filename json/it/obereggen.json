@@ -17,53 +17,16 @@
   "website": "https://www.obereggen.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879677+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260713+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 50,
-    "valley_cm": 30,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": [
-      {
-        "name": "Mountain station",
-        "elevation_m": null,
-        "depth_cm": 50,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Valley station",
-        "elevation_m": null,
-        "depth_cm": 40,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Mountain station",
-        "elevation_m": null,
-        "depth_cm": 50,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Valley station",
-        "elevation_m": null,
-        "depth_cm": 30,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      }
-    ]
+    "stations": []
   },
   "lifts": {
     "open": 9,
@@ -106,7 +69,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-15T09:20:22.679071+01:00",
+  "lifts_updated_at": "2026-12-18T17:00:15.071984+01:00",
   "details": "json/it/obereggen.details.json",
   "lift_history": "history/it/obereggen.lifts.json",
   "season": {
@@ -130,28 +93,23 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "low",
-        "lower_bound": null,
         "upper_bound": "treeline",
-        "period": "later"
+        "period": "all_day"
       },
       {
         "level": "moderate",
         "lower_bound": "treeline",
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [
+      "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

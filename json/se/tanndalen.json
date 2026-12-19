@@ -15,7 +15,7 @@
   },
   "website": "https://www.tanndalen.com/",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.890992+01:00",
+  "fetched_at": "2026-12-19T08:21:40.285521+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 55,
@@ -36,17 +36,34 @@
       }
     ]
   },
-  "lifts": null,
+  "lifts": {
+    "open": 13,
+    "total": 18
+  },
   "slopes": {
-    "open": 4,
+    "open": 23,
     "total": 57,
     "open_km": null,
     "total_km": null,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 3,
+      "total": 3
+    },
+    "chairlift": {
+      "open": 2,
+      "total": 2
+    },
+    "drag_lift": {
+      "open": 8,
+      "total": 13
+    }
+  },
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
+  "details": "json/se/tanndalen.details.json",
   "lift_history": "history/se/tanndalen.lifts.json",
   "season": null,
   "avalanche": null,

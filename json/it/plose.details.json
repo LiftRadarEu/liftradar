@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "plose",
   "country": "it",
-  "fetched_at": "2026-12-18T13:41:36.879713+01:00",
-  "updated_at": "2026-12-17T09:20:16.728675+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260811+01:00",
+  "updated_at": "2026-12-19T07:20:18.569868+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -269,7 +269,7 @@
       "name": "Palmschoss",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2400,
       "map_length_m": 1620,
       "map_bottom_m": 1698,

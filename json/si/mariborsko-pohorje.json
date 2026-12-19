@@ -15,7 +15,7 @@
   },
   "website": "https://www.visitpohorje.si",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.892256+01:00",
+  "fetched_at": "2026-12-19T08:21:40.287913+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,27 +27,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
+    "open": 4,
     "total": 16
   },
   "slopes": {
-    "open": 7,
+    "open": 2,
     "total": 25,
-    "open_km": 11.6,
+    "open_km": 4.0,
     "total_km": 35,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 3,
+      "open": 2,
       "total": 3
     },
     "chairlift": {
-      "open": 3,
+      "open": 1,
       "total": 6
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 6
     },
     "gondola": {
@@ -57,7 +57,7 @@
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 7,
+      "open": 2,
       "total": 25,
       "open_km": null,
       "total_km": null,

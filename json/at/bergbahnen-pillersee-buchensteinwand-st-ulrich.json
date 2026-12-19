@@ -16,7 +16,7 @@
   },
   "website": "https://www.bergbahn-pillersee.com",
   "status": "open",
-  "fetched_at": "2026-12-18T13:42:42.127469+01:00",
+  "fetched_at": "2026-12-19T08:22:34.394066+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 8,
     "total": 8
   },
   "slopes": {
     "open": 8,
     "total": 11,
-    "open_km": 15.7,
+    "open_km": 14.2,
     "total_km": 18,
     "open_km_estimated": false
   },
@@ -48,29 +48,29 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 2,
+      "open": 5,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 3,
       "total": 3,
-      "open_km": 6.1,
+      "open_km": 7.5,
       "total_km": 8,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 4,
       "total": 6,
-      "open_km": 6.8,
+      "open_km": 4.1,
       "total_km": 10,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 1,
       "total": 2,
-      "open_km": 2.9,
+      "open_km": 2.6,
       "total_km": 3,
       "open_km_estimated": false
     }
@@ -89,29 +89,28 @@
   "avalanche": {
     "region_id": "AT-07-06",
     "region": "Kaiser Mountains - Waidring Alps",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
         "upper_bound": 1800,
         "period": "all_day"
       },
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "gliding_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -16,7 +16,7 @@
   "website": "https://www.ramsau.com",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.878168+01:00",
+  "fetched_at": "2026-12-19T08:21:40.256313+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,11 +28,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 6,
     "total": 8
   },
   "slopes": {
-    "open": 5,
+    "open": 9,
     "total": 11,
     "open_km": null,
     "total_km": 21,
@@ -40,7 +40,7 @@
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 1,
+      "open": 5,
       "total": 7
     },
     "gondola": {
@@ -50,14 +50,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 5,
       "total": 7,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 3,
       "total": 3,
       "open_km": null,
       "total_km": null,

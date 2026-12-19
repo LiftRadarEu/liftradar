@@ -13,28 +13,28 @@
     "lon": 8.5412
   },
   "website": "https://www.aalski.no/",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.889481+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.282962+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 40,
     "valley_cm": null,
-    "fresh_cm": null,
+    "fresh_cm": 2,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "Variable forhold",
+    "condition_type": "variable",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 7
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 19,
-    "open_km": 0.0,
+    "open_km": 1.0,
     "total_km": 13,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -42,40 +42,40 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 4
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 11,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -98,11 +98,11 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "new_snow"
     ],
-    "published_at": "2026-12-17T15:29:26+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-18T23:59:59+01:00"
+    "published_at": "2026-12-18T15:24:38+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-19T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {
@@ -123,6 +123,10 @@
       },
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

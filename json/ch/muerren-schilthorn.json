@@ -16,11 +16,11 @@
   "website": "https://www.schilthorn.ch",
   "ski_region": "jungfrau-ski-region",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879451+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260008+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 96,
-    "valley_cm": 29,
+    "mountain_cm": 94,
+    "valley_cm": 28,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "Schilthorn",
         "elevation_m": 2970,
-        "depth_cm": 96,
+        "depth_cm": 94,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -38,7 +38,7 @@
       {
         "name": "Mürren",
         "elevation_m": 1638,
-        "depth_cm": 29,
+        "depth_cm": 28,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T07:20:10+01:00",
+  "lifts_updated_at": "2026-12-19T07:25:07+01:00",
   "details": "json/ch/muerren-schilthorn.details.json",
   "lift_history": "history/ch/muerren-schilthorn.lifts.json",
   "season": null,
@@ -126,9 +126,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

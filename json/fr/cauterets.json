@@ -12,16 +12,16 @@
     "lon": -0.1145
   },
   "website": "https://www.cauterets.com",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.884604+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.273229+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 10,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-11-26",
-    "condition": null,
-    "condition_type": null,
+    "condition": "hard",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "Cauterets Lys",
@@ -35,27 +35,27 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 4,
     "total": 11
   },
   "slopes": {
-    "open": 0,
+    "open": 7,
     "total": 23,
-    "open_km": 0.0,
+    "open_km": 14.3,
     "total_km": 36,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 2,
       "total": 3
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 4
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 3
     },
     "gondola": {
@@ -65,28 +65,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 7,
       "total": 13,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 8,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T12:00:01.308000+01:00",
+  "lifts_updated_at": "2026-12-19T08:19:50.323000+01:00",
   "details": "json/fr/cauterets.details.json",
   "lift_history": "history/fr/cauterets.lifts.json",
   "season": null,
@@ -110,9 +110,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -126,7 +126,12 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   },
   "errors": []
 }

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "tauplitz",
   "country": "at",
-  "fetched_at": "2026-12-18T13:41:36.877317+01:00",
-  "updated_at": "2026-12-17T07:05:21+01:00",
+  "fetched_at": "2026-12-19T08:21:40.254787+01:00",
+  "updated_at": "2026-12-18T23:44:44+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -206,7 +206,7 @@
       "ref": null,
       "name": "Spechtenseelift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -509,7 +509,7 @@
       "name": "Spechtenseelift",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1400,
       "map_length_m": null,
       "map_bottom_m": null,

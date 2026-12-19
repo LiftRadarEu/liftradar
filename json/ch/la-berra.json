@@ -13,21 +13,21 @@
     "lon": 7.155
   },
   "website": "https://www.laberra.ch",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.878759+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.257978+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 91,
     "valley_cm": null,
-    "fresh_cm": null,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "powder",
+    "condition_type": "powder",
     "stations": [
       {
         "name": "Fochsen (SLF)",
         "elevation_m": 1707,
-        "depth_cm": 92,
+        "depth_cm": 91,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -36,13 +36,13 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 6
   },
   "slopes": {
-    "open": 0,
+    "open": 1,
     "total": 10,
-    "open_km": 0.0,
+    "open_km": 0.5,
     "total_km": 20,
     "open_km_estimated": false
   },
@@ -52,19 +52,19 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 1,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": 0.5,
       "total_km": 9,
       "open_km_estimated": false
     },
@@ -76,7 +76,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T04:02:00+01:00",
+  "lifts_updated_at": "2026-12-19T04:03:00+01:00",
   "details": "json/ch/la-berra.details.json",
   "lift_history": "history/ch/la-berra.lifts.json",
   "season": {
@@ -98,9 +98,9 @@
     "danger": null,
     "ratings": [],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

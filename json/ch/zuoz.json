@@ -14,22 +14,22 @@
   },
   "website": "https://www.zuozski.ch",
   "ski_region": "engadin-st-moritz",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.879366+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.259747+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 72,
+    "valley_cm": 21,
+    "fresh_cm": 15,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "mainly: powder / partially: hard",
+    "condition_type": "powder",
     "stations": [
       {
         "name": "Porta d'Es-cha (SLF)",
         "elevation_m": 2727,
-        "depth_cm": 64,
-        "fresh_cm": 2,
+        "depth_cm": 72,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,8 +37,8 @@
       {
         "name": "Zuoz (SLF)",
         "elevation_m": 1710,
-        "depth_cm": 18,
-        "fresh_cm": 0,
+        "depth_cm": 21,
+        "fresh_cm": 4,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,54 +46,54 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 6,
     "total": 6
   },
   "slopes": {
-    "open": 0,
+    "open": 5,
     "total": 12,
-    "open_km": 0.0,
+    "open_km": 6.2,
     "total_km": 14,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 4,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": 6.0,
       "total_km": 8,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": 3.0,
       "total_km": 5,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:07:00+01:00",
+  "lifts_updated_at": "2026-12-19T06:27:00+01:00",
   "details": "json/ch/zuoz.details.json",
   "lift_history": "history/ch/zuoz.lifts.json",
   "season": null,
@@ -114,9 +114,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -137,6 +137,10 @@
       },
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

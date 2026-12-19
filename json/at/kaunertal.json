@@ -14,13 +14,13 @@
     "lon": 10.71
   },
   "website": "https://www.kaunertaler-gletscher.at",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.874380+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.250660+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 180,
+    "valley_cm": 130,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -29,7 +29,7 @@
         "name": "Bergstation Karlesjoch",
         "elevation_m": null,
         "depth_cm": 180,
-        "fresh_cm": 15,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,7 +38,7 @@
         "name": "Gletscherparkplatz",
         "elevation_m": null,
         "depth_cm": 180,
-        "fresh_cm": 15,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -47,7 +47,7 @@
         "name": "Talstation Ochsenalmbahn",
         "elevation_m": null,
         "depth_cm": 130,
-        "fresh_cm": 15,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -55,53 +55,53 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 7,
     "total": 10
   },
   "slopes": {
-    "open": 0,
+    "open": 13,
     "total": 21,
-    "open_km": 0.0,
+    "open_km": 20.6,
     "total_km": 55,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 4
     },
     "gondola": {
-      "open": 0,
+      "open": 3,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 5,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": 6.9,
       "total_km": 11,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 7,
       "total": 7,
-      "open_km": 0.0,
+      "open_km": 10.8,
       "total_km": 11,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": 2.9,
       "total_km": 6,
       "open_km_estimated": false
     }
@@ -131,11 +131,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "gliding_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -14,8 +14,8 @@
     "lon": 19.343
   },
   "website": "https://pilsko.org",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.882973+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.270243+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 5
   },
   "slopes": {
-    "open": 0,
+    "open": 3,
     "total": 7,
-    "open_km": 0.0,
+    "open_km": 4.0,
     "total_km": 13,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
@@ -49,9 +49,9 @@
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 0,
+      "open": 3,
       "total": 7,
-      "open_km": 0.0,
+      "open_km": 4.0,
       "total_km": 13,
       "open_km_estimated": false
     }

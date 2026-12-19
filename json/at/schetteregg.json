@@ -13,8 +13,8 @@
     "lon": 9.9827
   },
   "website": "https://www.schetteregg.at/",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.877832+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.255593+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 7
   },
   "slopes": null,
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
@@ -40,7 +40,7 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 2,
       "total": 5
     }
   },

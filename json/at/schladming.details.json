@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "schladming",
   "country": "at",
-  "fetched_at": "2026-12-18T13:41:36.878118+01:00",
+  "fetched_at": "2026-12-19T08:21:40.256189+01:00",
   "updated_at": null,
   "source": "https://www.schladming-dachstein.at/",
   "lifts": [
@@ -157,6 +157,21 @@
       "stations": null
     },
     {
+      "id": "lift-burgstallalmbahn",
+      "ref": null,
+      "name": "Burgstallalmbahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1040,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1568,
+      "map_top_m": 1900,
+      "stations": null
+    },
+    {
       "id": "lift-fritz-blitz",
       "ref": null,
       "name": "Fritz-Blitz",
@@ -169,21 +184,6 @@
       "top_m": null,
       "map_bottom_m": 1696,
       "map_top_m": 1710,
-      "stations": null
-    },
-    {
-      "id": "lift-burgstallalmbahn",
-      "ref": null,
-      "name": "Burgstallalmbahn",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1040,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1568,
-      "map_top_m": 1900,
       "stations": null
     },
     {
@@ -948,6 +948,18 @@
       "map_top_m": 1757
     },
     {
+      "id": "slope-burgstallalmabfahrt",
+      "ref": null,
+      "name": "Burgstallalmabfahrt",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1060,
+      "map_bottom_m": 1567,
+      "map_top_m": 1865
+    },
+    {
       "id": "slope-burgstallalm-ostabfahrt",
       "ref": null,
       "name": "Burgstallalm Ostabfahrt",
@@ -958,30 +970,6 @@
       "map_length_m": 280,
       "map_bottom_m": 1639,
       "map_top_m": 1735
-    },
-    {
-      "id": "slope-skiroute-burgstallalm",
-      "ref": null,
-      "name": "Skiroute Burgstallalm",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1550,
-      "map_bottom_m": 1598,
-      "map_top_m": 1902
-    },
-    {
-      "id": "slope-burgstallalmabfahrt",
-      "ref": null,
-      "name": "Burgstallalmabfahrt",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1060,
-      "map_bottom_m": 1567,
-      "map_top_m": 1865
     },
     {
       "id": "slope-mitterhausabfahrt",
@@ -1006,6 +994,18 @@
       "map_length_m": 2110,
       "map_bottom_m": 1332,
       "map_top_m": 1595
+    },
+    {
+      "id": "slope-skiroute-burgstallalm",
+      "ref": null,
+      "name": "Skiroute Burgstallalm",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1550,
+      "map_bottom_m": 1598,
+      "map_top_m": 1902
     },
     {
       "id": "slope-skiroute-mitterhaus",
@@ -1236,6 +1236,18 @@
       "map_top_m": null
     },
     {
+      "id": "slope-1a-fis-talabfahrt",
+      "ref": null,
+      "name": "1A FIS-Talabfahrt",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1870,
+      "map_bottom_m": 744,
+      "map_top_m": 1269
+    },
+    {
       "id": "slope-1b-skiweg-markt-haus",
       "ref": null,
       "name": "1B Skiweg Markt Haus",
@@ -1383,13 +1395,25 @@
       "id": "slope-6-die-schonste",
       "ref": null,
       "name": "6 Die Schönste",
-      "difficulty": "easy",
+      "difficulty": "difficult",
       "colour": null,
       "status": "open",
       "length_m": null,
       "map_length_m": 3730,
       "map_bottom_m": 1332,
       "map_top_m": 1722
+    },
+    {
+      "id": "slope-6-die-schonste-2",
+      "ref": null,
+      "name": "6 Die Schönste",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2080,
+      "map_bottom_m": 920,
+      "map_top_m": 1382
     },
     {
       "id": "slope-6a-skiweg-kaiblingalm",
@@ -1452,18 +1476,6 @@
       "map_top_m": null
     },
     {
-      "id": "slope-1a-fis-talabfahrt",
-      "ref": null,
-      "name": "1A FIS-Talabfahrt",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1870,
-      "map_bottom_m": 744,
-      "map_top_m": 1269
-    },
-    {
       "id": "slope-3c-skiweg-prenner-talabfahrt",
       "ref": null,
       "name": "3C Skiweg Prenner-Talabfahrt",
@@ -1474,18 +1486,6 @@
       "map_length_m": 900,
       "map_bottom_m": 1265,
       "map_top_m": 1306
-    },
-    {
-      "id": "slope-6-die-schonste-2",
-      "ref": null,
-      "name": "6 Die Schönste",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 2080,
-      "map_bottom_m": 920,
-      "map_top_m": 1382
     },
     {
       "id": "slope-1-gasselhohe-abfahrt-weltcupstrecke",

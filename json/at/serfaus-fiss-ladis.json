@@ -15,7 +15,7 @@
   },
   "website": "https://www.serfaus-fiss-ladis.at",
   "status": "open",
-  "fetched_at": "2026-12-18T13:43:29.880996+01:00",
+  "fetched_at": "2026-12-19T08:23:21.071100+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,27 +27,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 18,
+    "open": 31,
     "total": 38
   },
   "slopes": {
-    "open": 25,
+    "open": 51,
     "total": 104,
-    "open_km": 41.1,
+    "open_km": 129.8,
     "total_km": 214,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 4,
+      "open": 12,
       "total": 16
     },
     "drag_lift": {
-      "open": 6,
+      "open": 9,
       "total": 10
     },
     "gondola": {
-      "open": 7,
+      "open": 9,
       "total": 11
     },
     "metro": {
@@ -57,28 +57,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 14,
+      "open": 17,
       "total": 20,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 25,
       "total": 53,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 7,
       "total": 19,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "ski_route": {
-      "open": 1,
+      "open": 2,
       "total": 12,
       "open_km": null,
       "total_km": null,
@@ -110,11 +110,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "gliding_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

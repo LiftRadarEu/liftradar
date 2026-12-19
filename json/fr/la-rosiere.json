@@ -16,7 +16,7 @@
   "website": "https://www.larosiere.net",
   "linked_area": "espace-san-bernardo",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.884642+01:00",
+  "fetched_at": "2026-12-19T08:21:40.273318+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,9 +32,9 @@
     "total": 20
   },
   "slopes": {
-    "open": 32,
+    "open": 10,
     "total": 40,
-    "open_km": 51.5,
+    "open_km": 22.8,
     "total_km": 64,
     "open_km_estimated": true
   },
@@ -54,14 +54,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 19,
+      "open": 5,
       "total": 21,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 13,
+      "open": 5,
       "total": 15,
       "open_km": null,
       "total_km": null,
@@ -89,20 +89,38 @@
   "avalanche": {
     "region_id": "FR-06",
     "region": "Haute-Tarentaise",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

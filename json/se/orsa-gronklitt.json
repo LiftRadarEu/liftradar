@@ -12,69 +12,69 @@
     "lon": 14.5401
   },
   "website": "https://www.orsagronklitt.se/",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.890940+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.285418+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 82,
     "valley_cm": null,
-    "fresh_cm": null,
+    "fresh_cm": 4,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 11,
     "total": 15
   },
   "slopes": {
-    "open": 0,
+    "open": 9,
     "total": 24,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": null,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 9,
       "total": 13
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 7,
       "total": 14,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "ski_route": {
       "open": 0,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }

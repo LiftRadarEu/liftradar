@@ -14,11 +14,11 @@
   "website": "https://arosalenzerheide.swiss",
   "linked_area": "arosa-lenzerheide",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.878854+01:00",
+  "fetched_at": "2026-12-19T08:21:40.258213+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 40,
-    "valley_cm": 28,
+    "mountain_cm": 38,
+    "valley_cm": 26,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
     "condition": null,
@@ -27,7 +27,7 @@
       {
         "name": "In the ski area below",
         "elevation_m": null,
-        "depth_cm": 40,
+        "depth_cm": 38,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -36,7 +36,7 @@
       {
         "name": "In the ski area above",
         "elevation_m": null,
-        "depth_cm": 61,
+        "depth_cm": 60,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -45,7 +45,7 @@
       {
         "name": "in place",
         "elevation_m": null,
-        "depth_cm": 28,
+        "depth_cm": 26,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -54,44 +54,44 @@
     ]
   },
   "lifts": {
-    "open": 14,
+    "open": 23,
     "total": 29
   },
   "slopes": {
-    "open": 31,
+    "open": 40,
     "total": 90,
-    "open_km": 52.5,
+    "open_km": 68.2,
     "total_km": 163,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 7,
+      "open": 10,
       "total": 13
     },
     "drag_lift": {
-      "open": 6,
+      "open": 10,
       "total": 13
     },
     "gondola": {
-      "open": 1,
+      "open": 2,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 23,
+      "open": 27,
       "total": 48,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 8,
+      "open": 13,
       "total": 32,
       "open_km": null,
       "total_km": null,
@@ -119,7 +119,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:20:00+01:00",
   "details": "json/ch/lenzerheide.details.json",
   "lift_history": "history/ch/lenzerheide.lifts.json",
   "season": null,
@@ -140,9 +140,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochkar",
   "country": "at",
-  "fetched_at": "2026-12-18T13:41:36.877432+01:00",
-  "updated_at": "2026-12-18T13:26:15+01:00",
+  "fetched_at": "2026-12-19T08:21:40.254980+01:00",
+  "updated_at": "2026-12-19T07:38:46+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "IV Leckerplan",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1000,
       "capacity_per_hour": null,
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "III Großes Kar",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1370,
       "capacity_per_hour": null,

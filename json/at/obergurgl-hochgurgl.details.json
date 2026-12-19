@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obergurgl-hochgurgl",
   "country": "at",
-  "fetched_at": "2026-12-18T13:43:25.870032+01:00",
-  "updated_at": "2026-12-18T10:20:32+01:00",
+  "fetched_at": "2026-12-19T08:23:17.551299+01:00",
+  "updated_at": "2026-12-19T08:06:40+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "SL Krumpwasserlift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 470,
       "map_length_m": 530,
       "capacity_per_hour": 700,
@@ -341,7 +341,7 @@
       "ref": null,
       "name": "8EUB Hochgurgl I",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": 910,
       "map_length_m": 950,
       "capacity_per_hour": 2015,

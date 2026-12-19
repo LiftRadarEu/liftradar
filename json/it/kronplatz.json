@@ -18,7 +18,7 @@
   "website": "https://www.kronplatz.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879563+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260355+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 45,
@@ -49,13 +49,13 @@
     ]
   },
   "lifts": {
-    "open": 30,
+    "open": 32,
     "total": 32
   },
   "slopes": {
-    "open": 49,
+    "open": 59,
     "total": 59,
-    "open_km": 111.5,
+    "open_km": 125.0,
     "total_km": 125,
     "open_km_estimated": true
   },
@@ -65,7 +65,7 @@
       "total": 5
     },
     "drag_lift": {
-      "open": 4,
+      "open": 6,
       "total": 6
     },
     "gondola": {
@@ -75,7 +75,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 26,
+      "open": 36,
       "total": 36,
       "open_km": null,
       "total_km": null,
@@ -96,7 +96,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T17:23:11.430390+01:00",
+  "lifts_updated_at": "2026-12-18T17:20:16.319655+01:00",
   "details": "json/it/kronplatz.details.json",
   "lift_history": "history/it/kronplatz.lifts.json",
   "season": {
@@ -120,28 +120,23 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "low",
-        "lower_bound": null,
         "upper_bound": "treeline",
-        "period": "later"
+        "period": "all_day"
       },
       {
         "level": "moderate",
         "lower_bound": "treeline",
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [
+      "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

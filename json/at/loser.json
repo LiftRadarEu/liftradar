@@ -15,7 +15,7 @@
   },
   "website": "https://www.loser.at",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.877344+01:00",
+  "fetched_at": "2026-12-19T08:21:40.254829+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 10
   },
   "slopes": {
-    "open": 12,
+    "open": 13,
     "total": 20,
-    "open_km": 28.3,
+    "open_km": 28.8,
     "total_km": 34,
     "open_km_estimated": true
   },
@@ -47,7 +47,7 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 5
     },
     "gondola": {
@@ -57,7 +57,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 8,
       "total": 13,
       "open_km": null,
       "total_km": null,
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:19:10+01:00",
+  "lifts_updated_at": "2026-12-19T07:15:37+01:00",
   "details": "json/at/loser.details.json",
   "lift_history": "history/at/loser.lifts.json",
   "season": null,

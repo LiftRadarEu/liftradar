@@ -14,13 +14,13 @@
   },
   "website": "https://www.jungfrau.ch/de-ch/jungfrau-ski-region/",
   "ski_region": "jungfrau-ski-region",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.879437+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.259970+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 88,
+    "valley_cm": 0,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -46,19 +46,19 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 4,
     "total": 7
   },
   "slopes": {
-    "open": 0,
+    "open": 6,
     "total": 29,
-    "open_km": 0.0,
+    "open_km": 13.0,
     "total_km": 56,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
@@ -66,22 +66,22 @@
       "total": 3
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 4,
       "total": 13,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 8,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
@@ -95,12 +95,12 @@
     "other": {
       "open": 0,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:50:10+01:00",
+  "lifts_updated_at": "2026-12-18T17:25:06+01:00",
   "details": "json/ch/grindelwald-first.details.json",
   "lift_history": "history/ch/grindelwald-first.lifts.json",
   "season": null,
@@ -121,9 +121,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -144,6 +144,10 @@
       },
       {
         "url": "https://jungfrauregion.swiss/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

@@ -15,7 +15,7 @@
   "website": "https://www.villars-diablerets.ch",
   "linked_area": "villars-gryon-les-diablerets",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879309+01:00",
+  "fetched_at": "2026-12-19T08:21:40.259544+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 3,
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 13,
-    "total": 15
+    "open": 16,
+    "total": 16
   },
   "slopes": {
-    "open": 16,
+    "open": 17,
     "total": 27,
-    "open_km": 27.1,
+    "open_km": 27.5,
     "total_km": 49,
     "open_km_estimated": false
   },
@@ -66,8 +66,8 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 4,
-      "total": 6
+      "open": 7,
+      "total": 7
     },
     "gondola": {
       "open": 1,
@@ -101,14 +101,14 @@
       "open_km_estimated": false
     },
     "ski_route": {
-      "open": 1,
+      "open": 2,
       "total": 7,
-      "open_km": 1.7,
+      "open_km": 2.1,
       "total_km": 15,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:37:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:15:00+01:00",
   "details": "json/ch/villars.details.json",
   "lift_history": "history/ch/villars.lifts.json",
   "season": null,
@@ -129,9 +129,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -14,7 +14,7 @@
   "website": "https://www.lesmenuires.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.883482+01:00",
+  "fetched_at": "2026-12-19T08:21:40.271313+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 20,
+    "open": 27,
     "total": 31
   },
   "slopes": {
-    "open": 58,
+    "open": 60,
     "total": 87,
-    "open_km": 115.7,
+    "open_km": 119.1,
     "total_km": 160,
     "open_km_estimated": true
   },
@@ -42,25 +42,25 @@
       "total": 1
     },
     "carpet": {
-      "open": 6,
+      "open": 7,
       "total": 8
     },
     "chairlift": {
-      "open": 6,
+      "open": 10,
       "total": 11
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 5
     },
     "gondola": {
-      "open": 5,
+      "open": 6,
       "total": 6
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 39,
+      "open": 40,
       "total": 53,
       "open_km": null,
       "total_km": null,
@@ -74,7 +74,7 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 4,
       "total": 9,
       "open_km": null,
       "total_km": null,
@@ -95,20 +95,38 @@
   "avalanche": {
     "region_id": "FR-10",
     "region": "Vanoise",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

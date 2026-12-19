@@ -14,9 +14,9 @@
     "lon": 11.6885
   },
   "website": "https://www.skilagorai.it",
-  "status": "no_report",
-  "fetched_at": "2026-12-18T13:41:36.880535+01:00",
-  "status_from": "2026-12-11T08:21:35.929699+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.263204+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -27,11 +27,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 4
   },
   "slopes": {
-    "open": null,
+    "open": 6,
     "total": 12,
     "open_km": null,
     "total_km": 10,
@@ -64,13 +64,17 @@
       "wind_slab",
       "new_snow"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.skilagorai.it/",
+        "attribution_required": null
+      },
       {
         "url": "https://avalanche.report/",
         "attribution_required": null

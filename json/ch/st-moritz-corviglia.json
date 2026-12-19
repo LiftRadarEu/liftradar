@@ -15,12 +15,12 @@
   "website": "https://www.mountains.ch",
   "ski_region": "engadin-st-moritz",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879159+01:00",
+  "fetched_at": "2026-12-19T08:21:40.259074+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 23,
-    "valley_cm": 12,
-    "fresh_cm": 2,
+    "mountain_cm": 31,
+    "valley_cm": 22,
+    "fresh_cm": 12,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,8 +28,8 @@
       {
         "name": "Valetta (SLF)",
         "elevation_m": 2512,
-        "depth_cm": 23,
-        "fresh_cm": 0,
+        "depth_cm": 31,
+        "fresh_cm": 12,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,8 +37,8 @@
       {
         "name": "St.Moritz (SLF)",
         "elevation_m": 1850,
-        "depth_cm": 12,
-        "fresh_cm": 2,
+        "depth_cm": 22,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,19 +46,19 @@
     ]
   },
   "lifts": {
-    "open": 19,
+    "open": 20,
     "total": 23
   },
   "slopes": {
-    "open": 20,
+    "open": 17,
     "total": 34,
-    "open_km": 96.4,
+    "open_km": 83.6,
     "total_km": 164,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "carpet": {
@@ -84,23 +84,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 6,
       "total": 8,
-      "open_km": 37.4,
+      "open_km": 32.6,
       "total_km": 45,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 9,
       "total": 18,
-      "open_km": 45.4,
+      "open_km": 42.2,
       "total_km": 84,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 2,
       "total": 7,
-      "open_km": 13.6,
+      "open_km": 8.8,
       "total_km": 32,
       "open_km_estimated": false
     },
@@ -112,7 +112,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T06:03:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:17:00+01:00",
   "details": "json/ch/st-moritz-corviglia.details.json",
   "lift_history": "history/ch/st-moritz-corviglia.lifts.json",
   "season": null,
@@ -130,12 +130,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "wind_slab"
+      "wind_slab",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

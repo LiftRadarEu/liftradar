@@ -16,42 +16,23 @@
   "website": "https://www.valdallos.com",
   "linked_area": "espace-lumiere",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.884187+01:00",
+  "fetched_at": "2026-12-19T08:21:40.272513+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 80,
-    "valley_cm": 38,
-    "fresh_cm": 15,
-    "last_snowfall": "2026-12-18",
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": [
-      {
-        "name": "La Foux d'Allos",
-        "elevation_m": 1800,
-        "depth_cm": 38,
-        "fresh_cm": 15,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "La Foux d'Allos",
-        "elevation_m": 2600,
-        "depth_cm": 80,
-        "fresh_cm": 15,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      }
-    ]
+    "stations": []
   },
   "lifts": {
-    "open": 8,
+    "open": 12,
     "total": 17
   },
   "slopes": {
-    "open": 12,
+    "open": 17,
     "total": 42,
     "open_km": null,
     "total_km": null,
@@ -63,24 +44,24 @@
       "total": 2
     },
     "chairlift": {
-      "open": 4,
+      "open": 6,
       "total": 8
     },
     "drag_lift": {
-      "open": 2,
+      "open": 4,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 11,
+      "open": 12,
       "total": 25,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 4,
       "total": 14,
       "open_km": null,
       "total_km": null,
@@ -125,9 +106,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

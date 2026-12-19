@@ -15,7 +15,7 @@
   },
   "website": "https://www.turismofvg.it/en/mountain365/ski-area-sella-nevea",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.880361+01:00",
+  "fetched_at": "2026-12-19T08:21:40.262741+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,9 +31,9 @@
     "total": 4
   },
   "slopes": {
-    "open": 8,
+    "open": 5,
     "total": 12,
-    "open_km": 6.5,
+    "open_km": 2.3,
     "total_km": 11,
     "open_km_estimated": false
   },
@@ -64,50 +64,51 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 0,
       "total": 4,
-      "open_km": 3.8,
+      "open_km": 0.0,
       "total_km": 6,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 3,
-      "open_km": 0.5,
+      "open_km": 0.0,
       "total_km": 2,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-11T04:22:53+01:00",
+  "lifts_updated_at": "2026-12-18T15:41:26+01:00",
   "details": "json/it/sella-nevea.details.json",
   "lift_history": "history/it/sella-nevea.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-36-UD-04",
     "region": "CANIN",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": "treeline",
+        "upper_bound": 1800,
         "period": "all_day"
       },
       {
-        "level": "considerable",
-        "lower_bound": "treeline",
+        "level": "high",
+        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
       "new_snow",
-      "wind_slab"
+      "wind_slab",
+      "wet_snow"
     ],
-    "published_at": "2026-12-18T08:56:38+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-19T00:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-20T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

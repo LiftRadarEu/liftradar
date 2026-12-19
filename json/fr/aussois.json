@@ -12,78 +12,50 @@
   "website": "https://www.aussois.com",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.883752+01:00",
+  "fetched_at": "2026-12-19T08:21:40.271769+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
-    "valley_cm": 10,
-    "fresh_cm": 60,
-    "last_snowfall": "2026-12-17",
-    "condition": "Douce",
-    "condition_type": "packed",
-    "stations": [
-      {
-        "name": "Fournache",
-        "elevation_m": 2700,
-        "depth_cm": 60,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Aussois",
-        "elevation_m": 1530,
-        "depth_cm": 10,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
-      },
-      {
-        "name": "Sommet Grand Jeu",
-        "elevation_m": 2190,
-        "depth_cm": 40,
-        "fresh_cm": 60,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      }
-    ]
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 6,
     "total": 7
   },
   "slopes": {
-    "open": 9,
+    "open": 11,
     "total": 21,
-    "open_km": 25.6,
+    "open_km": 29.1,
     "total_km": 55,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 3,
+      "open": 4,
       "total": 4
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 8,
       "total": 11,
-      "open_km": 18.7,
+      "open_km": 19.4,
       "total_km": 27,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 3,
       "total": 7,
-      "open_km": 6.9,
+      "open_km": 9.7,
       "total_km": 20,
       "open_km_estimated": false
     },
@@ -109,20 +81,38 @@
   "avalanche": {
     "region_id": "FR-11",
     "region": "Haute-Maurienne",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2000,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2000,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

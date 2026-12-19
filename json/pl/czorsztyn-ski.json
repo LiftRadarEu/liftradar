@@ -15,7 +15,7 @@
   },
   "website": "https://www.czorsztyn-ski.com.pl",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.882840+01:00",
+  "fetched_at": "2026-12-19T08:21:40.270020+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 5,
     "total": 7
   },
   "slopes": {
-    "open": 2,
+    "open": 4,
     "total": 9,
-    "open_km": 1.6,
+    "open_km": 2.1,
     "total_km": 5,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "chairlift": {
@@ -47,15 +47,15 @@
       "total": 3
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 4,
       "total": 7,
-      "open_km": 1.6,
+      "open_km": 2.1,
       "total_km": 4,
       "open_km_estimated": false
     },

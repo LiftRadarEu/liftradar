@@ -14,7 +14,7 @@
   },
   "website": "https://www.les2alpes.com",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.884032+01:00",
+  "fetched_at": "2026-12-19T08:21:40.272234+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 30,
+    "open": 37,
     "total": 44
   },
   "slopes": {
-    "open": 48,
+    "open": 70,
     "total": 112,
-    "open_km": 85.3,
+    "open_km": 135.9,
     "total_km": 220,
     "open_km_estimated": true
   },
@@ -46,39 +46,39 @@
       "total": 4
     },
     "chairlift": {
-      "open": 14,
+      "open": 15,
       "total": 16
     },
     "drag_lift": {
-      "open": 8,
+      "open": 11,
       "total": 17
     },
     "funicular": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "gondola": {
-      "open": 2,
+      "open": 3,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 37,
+      "open": 50,
       "total": 72,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 15,
       "total": 23,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 4,
       "total": 14,
       "open_km": null,
       "total_km": null,
@@ -99,26 +99,26 @@
   "avalanche": {
     "region_id": "FR-15",
     "region": "Oisans",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2000,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
-        "level": "moderate",
-        "lower_bound": 2000,
+        "level": "considerable",
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -15,8 +15,8 @@
     "lon": 13.692
   },
   "website": "https://www.dachstein-salzkammergut.com/de",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.877774+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.255529+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,19 +28,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 8
   },
   "slopes": {
-    "open": 0,
+    "open": 4,
     "total": 4,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": null,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 2,
       "total": 3
     },
     "carpet": {
@@ -48,7 +48,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
@@ -58,21 +58,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-11-01T16:11:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:04:00+01:00",
+  "details": "json/at/krippenstein.details.json",
+  "lift_history": "history/at/krippenstein.lifts.json",
   "season": null,
   "avalanche": null,
   "sources": [],

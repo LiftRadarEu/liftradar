@@ -14,12 +14,12 @@
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879496+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260135+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 49,
-    "valley_cm": 54,
-    "fresh_cm": 0,
+    "mountain_cm": 48,
+    "valley_cm": 49,
+    "fresh_cm": 2,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -27,8 +27,8 @@
       {
         "name": "Luksch Alp (SLF)",
         "elevation_m": 2290,
-        "depth_cm": 49,
-        "fresh_cm": 0,
+        "depth_cm": 48,
+        "fresh_cm": 2,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,7 +36,7 @@
       {
         "name": "Davos Flüelastr. (SLF)",
         "elevation_m": 1560,
-        "depth_cm": 54,
+        "depth_cm": 49,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 9,
+    "open": 10,
     "total": 10
   },
   "slopes": {
-    "open": 11,
+    "open": 12,
     "total": 17,
-    "open_km": 36.2,
+    "open_km": 40.0,
     "total_km": 53,
     "open_km_estimated": false
   },
@@ -61,7 +61,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 5,
+      "open": 6,
       "total": 6
     },
     "drag_lift": {
@@ -85,9 +85,9 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 4,
       "total": 4,
-      "open_km": 3.9,
+      "open_km": 7.7,
       "total_km": 8,
       "open_km_estimated": false
     },
@@ -120,9 +120,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

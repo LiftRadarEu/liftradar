@@ -14,44 +14,44 @@
     "lon": 13.7735
   },
   "website": "https://www.bydalsfjallen.se/",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.890955+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.285442+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 70,
     "valley_cm": null,
-    "fresh_cm": null,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 10,
     "total": 16
   },
   "slopes": {
-    "open": 0,
+    "open": 20,
     "total": 53,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": null,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 7,
       "total": 11
     },
     "other": {
-      "open": 0,
+      "open": 3,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 0,
+      "open": 20,
       "total": 53,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }

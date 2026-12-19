@@ -12,44 +12,25 @@
   "website": "https://www.lessaisies.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.883566+01:00",
+  "fetched_at": "2026-12-19T08:21:40.271462+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 92,
-    "valley_cm": 61,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-14",
-    "condition": "Douce",
-    "condition_type": "packed",
-    "stations": [
-      {
-        "name": "Sommet de Brichou",
-        "elevation_m": 1900,
-        "depth_cm": 92,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Col des Saisies",
-        "elevation_m": 1650,
-        "depth_cm": 61,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
-    "open": 17,
+    "open": 29,
     "total": 30
   },
   "slopes": {
-    "open": 69,
+    "open": 78,
     "total": 90,
-    "open_km": 65.8,
+    "open_km": 73.3,
     "total_km": 84,
     "open_km_estimated": true
   },
@@ -59,11 +40,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 10,
+      "open": 15,
       "total": 15
     },
     "drag_lift": {
-      "open": 4,
+      "open": 11,
       "total": 12
     },
     "gondola": {
@@ -73,21 +54,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 55,
+      "open": 62,
       "total": 65,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 14,
       "total": 20,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 2,
       "total": 5,
       "open_km": null,
       "total_km": null,
@@ -101,20 +82,38 @@
   "avalanche": {
     "region_id": "FR-05",
     "region": "Beaufortain",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

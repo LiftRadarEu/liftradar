@@ -13,13 +13,13 @@
     "lon": 8.1955
   },
   "website": "https://www.meiringen-hasliberg.ch",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.878949+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.258493+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 58,
+    "valley_cm": 123,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -27,7 +27,7 @@
       {
         "name": "Hasliberg (SLF)",
         "elevation_m": 1825,
-        "depth_cm": 60,
+        "depth_cm": 58,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -36,7 +36,7 @@
       {
         "name": "Schönbüel (SLF)",
         "elevation_m": 1777,
-        "depth_cm": 125,
+        "depth_cm": 123,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -45,58 +45,58 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 9,
     "total": 16
   },
   "slopes": {
-    "open": 0,
+    "open": 8,
     "total": 23,
-    "open_km": 0.0,
+    "open_km": 19.0,
     "total_km": 61,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 4
     },
     "drag_lift": {
-      "open": 0,
+      "open": 3,
       "total": 7
     },
     "gondola": {
-      "open": 0,
+      "open": 3,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 4,
       "total": 8,
-      "open_km": 0.0,
+      "open_km": 8.7,
       "total_km": 18,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 3,
       "total": 12,
-      "open_km": 0.0,
+      "open_km": 6.8,
       "total_km": 32,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": 3.5,
       "total_km": 11,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:15:00+01:00",
   "details": "json/ch/meiringen-hasliberg.details.json",
   "lift_history": "history/ch/meiringen-hasliberg.lifts.json",
   "season": null,
@@ -117,9 +117,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

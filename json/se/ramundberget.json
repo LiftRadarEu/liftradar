@@ -12,11 +12,11 @@
     "lon": 12.3759
   },
   "website": "https://www.ramundberget.se/",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.891034+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:40.285592+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 23,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
@@ -35,13 +35,13 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 8,
     "total": 10
   },
   "slopes": {
-    "open": 0,
+    "open": 11,
     "total": 50,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": null,
     "open_km_estimated": false
   },

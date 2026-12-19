@@ -15,11 +15,11 @@
   },
   "website": "https://www.titlis.ch",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879410+01:00",
+  "fetched_at": "2026-12-19T08:21:40.259883+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 78,
-    "valley_cm": 5,
+    "mountain_cm": 76,
+    "valley_cm": 4,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -28,7 +28,7 @@
       {
         "name": "Titlisboden (SLF)",
         "elevation_m": 2149,
-        "depth_cm": 78,
+        "depth_cm": 76,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -37,7 +37,7 @@
       {
         "name": "Engelberg (SLF)",
         "elevation_m": 1023,
-        "depth_cm": 5,
+        "depth_cm": 4,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -50,9 +50,9 @@
     "total": 20
   },
   "slopes": {
-    "open": 11,
+    "open": 4,
     "total": 26,
-    "open_km": 31.6,
+    "open_km": 19.4,
     "total_km": 82,
     "open_km_estimated": true
   },
@@ -62,11 +62,11 @@
       "total": 5
     },
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 3,
+      "open": 2,
       "total": 6
     },
     "drag_lift": {
@@ -91,21 +91,21 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 9,
+      "open": 2,
       "total": 14,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 0,
       "total": 5,
-      "open_km": 4.0,
+      "open_km": 0.0,
       "total_km": 10,
       "open_km_estimated": false
     },
     "other": {
-      "open": 0,
+      "open": 2,
       "total": 3,
       "open_km": null,
       "total_km": null,
@@ -119,11 +119,11 @@
   "avalanche": {
     "region_id": "CH-2122",
     "region": "Engelberg",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -133,9 +133,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

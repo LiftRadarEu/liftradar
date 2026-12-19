@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "klippitztoerl",
   "country": "at",
-  "fetched_at": "2026-12-18T13:41:36.877519+01:00",
-  "updated_at": "2026-12-17T11:50:04+01:00",
+  "fetched_at": "2026-12-19T08:21:40.255122+01:00",
+  "updated_at": "2026-12-19T08:11:20+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "Kuhgraben I",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1190,
       "capacity_per_hour": 1006,
@@ -140,7 +140,7 @@
       "name": "3 Familienabfahrt",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1880,
       "map_length_m": 1230,
       "map_bottom_m": 1470,

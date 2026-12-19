@@ -16,7 +16,7 @@
   },
   "website": "https://www.hoernerdoerfer.de/skigebiet-berg-naturerlebnis-grasgehren-allgaeu",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.888396+01:00",
+  "fetched_at": "2026-12-19T08:21:40.280783+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -82,18 +82,25 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
+        "upper_bound": 1400,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 1400,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "gliding_snow"
+      "gliding_snow",
+      "wet_snow"
     ],
-    "published_at": "2026-12-17T17:00:00+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

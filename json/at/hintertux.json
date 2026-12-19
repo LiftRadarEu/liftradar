@@ -17,7 +17,7 @@
   "website": "https://www.hintertuxergletscher.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.874018+01:00",
+  "fetched_at": "2026-12-19T08:21:40.250253+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -32,7 +32,7 @@
         "elevation_m": 3250,
         "depth_cm": 100,
         "fresh_cm": null,
-        "temperature_c": -7.1,
+        "temperature_c": -7.6,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
@@ -41,7 +41,7 @@
         "elevation_m": 2660,
         "depth_cm": 80,
         "fresh_cm": null,
-        "temperature_c": -3.5,
+        "temperature_c": -4.7,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
@@ -50,20 +50,20 @@
         "elevation_m": 2100,
         "depth_cm": 65,
         "fresh_cm": null,
-        "temperature_c": 2.2,
+        "temperature_c": 0.9,
         "condition": "grippy",
         "condition_type": "packed"
       }
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 9,
     "total": 22
   },
   "slopes": {
-    "open": 0,
+    "open": 7,
     "total": 32,
-    "open_km": 0.0,
+    "open_km": 58.0,
     "total_km": 64,
     "open_km_estimated": false
   },
@@ -73,15 +73,15 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 6
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 9
     },
     "gondola": {
-      "open": 0,
+      "open": 4,
       "total": 6
     }
   },
@@ -94,16 +94,16 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 0,
+      "open": 3,
       "total": 11,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 3,
       "total": 12,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
@@ -115,14 +115,14 @@
       "open_km_estimated": false
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:19:23+01:00",
+  "lifts_updated_at": "2026-12-19T07:32:34+01:00",
   "details": "json/at/hintertux.details.json",
   "lift_history": "history/at/hintertux.lifts.json",
   "season": null,
@@ -149,9 +149,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

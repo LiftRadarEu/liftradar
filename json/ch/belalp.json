@@ -14,10 +14,10 @@
   },
   "website": "https://www.belalp.ch",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.878367+01:00",
+  "fetched_at": "2026-12-19T08:21:40.256830+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 90,
+    "mountain_cm": 89,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-18",
@@ -27,7 +27,7 @@
       {
         "name": "Belalp",
         "elevation_m": 2554,
-        "depth_cm": 90,
+        "depth_cm": 89,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -36,13 +36,13 @@
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 9,
     "total": 10
   },
   "slopes": {
-    "open": 11,
+    "open": 12,
     "total": 33,
-    "open_km": 13.0,
+    "open_km": 13.7,
     "total_km": 45,
     "open_km_estimated": false
   },
@@ -60,7 +60,7 @@
       "total": 3
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "gondola": {
@@ -70,9 +70,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 6,
       "total": 9,
-      "open_km": 6.4,
+      "open_km": 7.1,
       "total_km": 16,
       "open_km_estimated": false
     },
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:15:00+01:00",
   "details": "json/ch/belalp.details.json",
   "lift_history": "history/ch/belalp.lifts.json",
   "season": {
@@ -123,11 +123,11 @@
   "avalanche": {
     "region_id": "CH-4214",
     "region": "Riederalp",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -137,9 +137,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

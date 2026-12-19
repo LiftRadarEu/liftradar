@@ -14,7 +14,7 @@
   },
   "website": "https://rtc-krvavec.si",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.892215+01:00",
+  "fetched_at": "2026-12-19T08:21:40.287843+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 37,
@@ -84,42 +84,31 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T07:34:00+01:00",
+  "lifts_updated_at": "2026-12-19T07:18:00+01:00",
   "details": "json/si/krvavec.details.json",
   "lift_history": "history/si/krvavec.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "SI-3",
     "region": "Kamnik Alps",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "later"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": 1800,
-        "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [
+      "wind_slab",
       "new_snow",
-      "wind_slab"
+      "wet_snow"
     ],
-    "published_at": "2026-12-17T17:00:00+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -14,60 +14,60 @@
   },
   "website": "https://www.montepopolo.at",
   "ski_region": "ski-amade",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:40.158073+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:21:43.422126+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 80,
+    "valley_cm": 60,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-15",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 4,
     "total": 4
   },
   "slopes": {
-    "open": 0,
+    "open": 4,
     "total": 5,
-    "open_km": 0.0,
+    "open_km": 4.3,
     "total_km": 6,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 3,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T12:59:45+01:00",
+  "lifts_updated_at": "2026-12-19T08:10:56+01:00",
   "details": "json/at/eben-monte-popolo.details.json",
   "lift_history": "history/at/eben-monte-popolo.lifts.json",
   "season": {
@@ -98,6 +98,10 @@
     "resort_info": [
       {
         "url": "https://www.montepopolo.at/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

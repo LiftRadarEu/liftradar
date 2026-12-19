@@ -15,7 +15,7 @@
   "website": "https://www.skiresort.cz",
   "ski_region": "skiresort-cerna-hora-pec",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.882202+01:00",
+  "fetched_at": "2026-12-19T08:21:40.267994+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 9,
     "total": 13
   },
   "slopes": {
-    "open": 10,
+    "open": 12,
     "total": 18,
-    "open_km": 9.6,
+    "open_km": 12.4,
     "total_km": 18,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
@@ -47,7 +47,7 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 8
     },
     "gondola": {
@@ -57,9 +57,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 6,
       "total": 10,
-      "open_km": 1.2,
+      "open_km": 4.0,
       "total_km": 6,
       "open_km_estimated": false
     },
@@ -98,9 +98,9 @@
     "problems": [
       "wet_snow"
     ],
-    "published_at": "2026-12-18T07:32:00+01:00",
-    "valid_from": "2026-12-18T07:32:00+01:00",
-    "valid_until": "2026-12-19T07:32:00+01:00"
+    "published_at": "2026-12-19T07:17:00+01:00",
+    "valid_from": "2026-12-19T07:17:00+01:00",
+    "valid_until": "2026-12-20T07:17:00+01:00"
   },
   "sources": [],
   "source_details": {

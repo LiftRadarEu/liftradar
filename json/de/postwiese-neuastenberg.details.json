@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "postwiese-neuastenberg",
   "country": "de",
-  "fetched_at": "2026-12-18T13:41:36.888015+01:00",
-  "updated_at": "2026-12-17T08:35:47+01:00",
+  "fetched_at": "2026-12-19T08:21:40.280070+01:00",
+  "updated_at": "2026-12-19T08:15:42+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -56,7 +56,7 @@
       "ref": "34",
       "name": "34 Obere Postwiese",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 420,
       "capacity_per_hour": null,
@@ -131,7 +131,7 @@
       "ref": "39",
       "name": "39 Förderband Tenne",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

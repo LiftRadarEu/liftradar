@@ -15,7 +15,7 @@
   "website": "https://www.kappl.com",
   "ski_region": "silvretta-skipass",
   "status": "open",
-  "fetched_at": "2026-12-18T13:43:17.628553+01:00",
+  "fetched_at": "2026-12-19T08:23:08.012275+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -39,23 +39,17 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T10:42:00+01:00",
+  "lifts_updated_at": "2026-12-18T17:03:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-11",
     "region": "Verwall Mountains East",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -64,9 +58,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

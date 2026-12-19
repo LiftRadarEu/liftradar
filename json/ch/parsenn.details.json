@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "parsenn",
   "country": "ch",
-  "fetched_at": "2026-12-18T13:41:36.879481+01:00",
+  "fetched_at": "2026-12-19T08:21:40.260090+01:00",
   "updated_at": null,
   "source": "https://www.davos.ch/",
   "lifts": [
@@ -97,6 +97,36 @@
       "stations": null
     },
     {
+      "id": "109",
+      "ref": null,
+      "name": "Totalp | 4er Sesselbahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2320,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2200,
+      "map_top_m": 2673,
+      "stations": null
+    },
+    {
+      "id": "117",
+      "ref": null,
+      "name": "Meierhoftälli | 4er Sesselbahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1620,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2230,
+      "map_top_m": 2584,
+      "stations": null
+    },
+    {
       "id": "113",
       "ref": null,
       "name": "Kreuzweg | Skilift",
@@ -139,36 +169,6 @@
       "top_m": null,
       "map_bottom_m": 1564,
       "map_top_m": 2010,
-      "stations": null
-    },
-    {
-      "id": "109",
-      "ref": null,
-      "name": "Totalp | 4er Sesselbahn",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 2320,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2200,
-      "map_top_m": 2673,
-      "stations": null
-    },
-    {
-      "id": "117",
-      "ref": null,
-      "name": "Meierhoftälli | 4er Sesselbahn",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1620,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2230,
-      "map_top_m": 2584,
       "stations": null
     },
     {
@@ -327,6 +327,18 @@
       "map_top_m": 2481
     },
     {
+      "id": "125",
+      "ref": null,
+      "name": "Meierhofertäli",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": 2000,
+      "map_length_m": 1840,
+      "map_bottom_m": 2230,
+      "map_top_m": 2541
+    },
+    {
       "id": "129",
       "ref": null,
       "name": "Totalp Weissfluhjoch-Parsennhütte",
@@ -399,30 +411,6 @@
       "map_top_m": 2337
     },
     {
-      "id": "145",
-      "ref": null,
-      "name": "Obersäss - Schifer",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "open",
-      "length_m": 3200,
-      "map_length_m": 2460,
-      "map_bottom_m": 1563,
-      "map_top_m": 2086
-    },
-    {
-      "id": "149",
-      "ref": null,
-      "name": "Casanna Alp - Schifer",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "open",
-      "length_m": 1200,
-      "map_length_m": 1150,
-      "map_bottom_m": 1649,
-      "map_top_m": 1770
-    },
-    {
       "id": "123",
       "ref": null,
       "name": "Gipfel Nord - Kreuzweg",
@@ -483,18 +471,6 @@
       "map_top_m": null
     },
     {
-      "id": "125",
-      "ref": null,
-      "name": "Meierhofertäli",
-      "difficulty": "easy",
-      "colour": "blue",
-      "status": "closed",
-      "length_m": 2000,
-      "map_length_m": 1840,
-      "map_bottom_m": 2230,
-      "map_top_m": 2541
-    },
-    {
       "id": "201",
       "ref": null,
       "name": "Meierhof (Abfahrt - Freeride) | 0.5km",
@@ -531,6 +507,18 @@
       "map_top_m": 2417
     },
     {
+      "id": "145",
+      "ref": null,
+      "name": "Obersäss - Schifer",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": 3200,
+      "map_length_m": 2460,
+      "map_bottom_m": 1563,
+      "map_top_m": 2086
+    },
+    {
       "id": "147",
       "ref": null,
       "name": "Verbindungspiste 22/21 Klosters",
@@ -541,6 +529,18 @@
       "map_length_m": 40,
       "map_bottom_m": 2337,
       "map_top_m": 2345
+    },
+    {
+      "id": "149",
+      "ref": null,
+      "name": "Casanna Alp - Schifer",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": 1200,
+      "map_length_m": 1150,
+      "map_bottom_m": 1649,
+      "map_top_m": 1770
     },
     {
       "id": "151",

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "nauders",
   "country": "at",
-  "fetched_at": "2026-12-18T13:43:22.855430+01:00",
-  "updated_at": "2026-12-18T09:09:58+01:00",
+  "fetched_at": "2026-12-19T08:23:14.020991+01:00",
+  "updated_at": "2026-12-18T17:19:23+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -551,7 +551,7 @@
       "name": "17 Tscheyeckabfahrt *",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 2770,
       "map_bottom_m": 1883,

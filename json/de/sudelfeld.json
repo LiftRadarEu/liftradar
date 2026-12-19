@@ -14,7 +14,7 @@
   },
   "website": "https://www.sudelfeld.de",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.888179+01:00",
+  "fetched_at": "2026-12-19T08:21:40.280376+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,14 +26,14 @@
     "stations": []
   },
   "lifts": {
-    "open": 10,
+    "open": 11,
     "total": 13
   },
   "slopes": {
-    "open": 20,
-    "total": 27,
-    "open_km": 21.9,
-    "total_km": 32,
+    "open": 19,
+    "total": 26,
+    "open_km": 20.4,
+    "total_km": 31,
     "open_km_estimated": false
   },
   "lifts_by_type": {
@@ -42,7 +42,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 4,
+      "open": 5,
       "total": 5
     },
     "drag_lift": {
@@ -66,10 +66,10 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
-      "total": 13,
-      "open_km": 14.1,
-      "total_km": 17,
+      "open": 10,
+      "total": 12,
+      "open_km": 12.7,
+      "total_km": 16,
       "open_km_estimated": false
     },
     "difficult": {
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T06:18:38+01:00",
+  "lifts_updated_at": "2026-12-18T22:09:33+01:00",
   "details": "json/de/sudelfeld.details.json",
   "lift_history": "history/de/sudelfeld.lifts.json",
   "season": null,
@@ -91,18 +91,25 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
+        "upper_bound": 1400,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 1400,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "gliding_snow"
+      "gliding_snow",
+      "wet_snow"
     ],
-    "published_at": "2026-12-17T17:00:00+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

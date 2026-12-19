@@ -16,38 +16,19 @@
   "website": "https://www.risoul.com",
   "linked_area": "foret-blanche",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.884122+01:00",
+  "fetched_at": "2026-12-19T08:21:40.272410+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 45,
-    "valley_cm": 30,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-25",
-    "condition": "Neige damée",
-    "condition_type": "packed",
-    "stations": [
-      {
-        "name": "Station",
-        "elevation_m": 1850,
-        "depth_cm": 30,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Neige damée",
-        "condition_type": "packed"
-      },
-      {
-        "name": "Altitude",
-        "elevation_m": 2570,
-        "depth_cm": 45,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Neige damée",
-        "condition_type": "packed"
-      }
-    ]
+    "last_snowfall": null,
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
-    "open": 12,
+    "open": 13,
     "total": 16
   },
   "slopes": {
@@ -59,7 +40,7 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 7,
+      "open": 8,
       "total": 8
     },
     "drag_lift": {
@@ -101,20 +82,38 @@
   "avalanche": {
     "region_id": "FR-20",
     "region": "Embrunais-Parpaillon",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2000,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2000,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "annaberg-niederoesterreich",
   "country": "at",
-  "fetched_at": "2026-12-18T13:41:36.877456+01:00",
-  "updated_at": "2026-12-18T09:18:33+01:00",
+  "fetched_at": "2026-12-19T08:21:40.255021+01:00",
+  "updated_at": "2026-12-19T07:47:00+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "C Almboden",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 460,
       "capacity_per_hour": null,
@@ -176,7 +176,7 @@
       "name": "5 Almboden",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 460,
       "map_bottom_m": 1164,

@@ -14,7 +14,7 @@
   },
   "website": "https://www.diedamskopf.at",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.877233+01:00",
+  "fetched_at": "2026-12-19T08:21:40.254635+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,27 +26,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 8,
     "total": 9
   },
   "slopes": {
-    "open": 14,
+    "open": 19,
     "total": 30,
-    "open_km": 14.9,
+    "open_km": 21.1,
     "total_km": 40,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 1,
+      "open": 3,
       "total": 4
     },
     "gondola": {
@@ -63,28 +63,28 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 9,
+      "open": 12,
       "total": 14,
-      "open_km": 8.5,
+      "open_km": 12.6,
       "total_km": 15,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 4,
       "total": 5,
-      "open_km": 3.1,
+      "open_km": 4.4,
       "total_km": 6,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 7,
-      "open_km": 3.3,
+      "open_km": 4.1,
       "total_km": 7,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T16:57:08+01:00",
+  "lifts_updated_at": "2026-12-18T22:21:00+01:00",
   "details": "json/at/diedamskopf.details.json",
   "lift_history": "history/at/diedamskopf.lifts.json",
   "season": null,

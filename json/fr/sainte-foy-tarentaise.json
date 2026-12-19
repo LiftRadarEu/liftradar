@@ -14,7 +14,7 @@
   },
   "website": "https://www.saintefoy-tarentaise.com",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.883552+01:00",
+  "fetched_at": "2026-12-19T08:21:40.271438+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,9 +30,9 @@
     "total": 6
   },
   "slopes": {
-    "open": 14,
+    "open": 18,
     "total": 25,
-    "open_km": 17.2,
+    "open_km": 21.3,
     "total_km": 27,
     "open_km_estimated": true
   },
@@ -55,16 +55,16 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 11,
       "total": 12,
-      "open_km": 7.2,
+      "open_km": 12.8,
       "total_km": 14,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 4,
-      "open_km": 0.9,
+      "open_km": 0.0,
       "total_km": 4,
       "open_km_estimated": false
     }
@@ -76,20 +76,38 @@
   "avalanche": {
     "region_id": "FR-06",
     "region": "Haute-Tarentaise",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
