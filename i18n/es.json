@@ -1063,7 +1063,8 @@
     "text": "Desde un servidor o una app, envía un <code>User-Agent</code> que lo identifique y diga cómo contactarte (<code>MyApp/1.0 (+https://example.com)</code>, o con un correo): así podremos avisarte antes de que cambie nada, o si tus lecturas causan problemas, en lugar de bloquearlas.",
     "en": "cf02d6da"
   },
-  "<code>sources</code> and <code>errors</code> are deprecated: always empty, and removed on 19 December 2026.": "<code>sources</code> y <code>errors</code> están obsoletos: siempre vacíos, y se eliminarán el 19 de diciembre de 2026.",
+  "The list's <code>sources</code> is deprecated: read <code>source_details</code>.": "<code>sources</code> de la lista está obsoleto: lea <code>source_details</code>.",
+  "<strong>19 December 2026</strong>: <code>sources</code> and <code>errors</code> are removed from the reports.": "<strong>19 de diciembre de 2026</strong>: <code>sources</code> y <code>errors</code> se eliminan de los partes.",
   "<strong>5 December 2026</strong>: <code>sources</code> and <code>errors</code> are published empty, and will be removed on 19 December 2026.": "<strong>5 de diciembre de 2026</strong>: <code>sources</code> y <code>errors</code> se publican vacíos y se eliminarán el 19 de diciembre de 2026.",
   "My region": "Mi región",
   "Set as my region": "Fijar como mi región",

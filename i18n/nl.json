@@ -1063,7 +1063,8 @@
     "text": "Stuur vanaf een server of een app een <code>User-Agent</code> die hem noemt en zegt hoe we je bereiken (<code>MyApp/1.0 (+https://example.com)</code>, of met een e-mailadres): dan kunnen we het je laten weten voordat er iets verandert, of als je verzoeken problemen geven, in plaats van ze te blokkeren.",
     "en": "cf02d6da"
   },
-  "<code>sources</code> and <code>errors</code> are deprecated: always empty, and removed on 19 December 2026.": "<code>sources</code> en <code>errors</code> zijn verouderd: altijd leeg, en verwijderd op 19 december 2026.",
+  "The list's <code>sources</code> is deprecated: read <code>source_details</code>.": "<code>sources</code> in de lijst is verouderd: lees <code>source_details</code>.",
+  "<strong>19 December 2026</strong>: <code>sources</code> and <code>errors</code> are removed from the reports.": "<strong>19 december 2026</strong>: <code>sources</code> en <code>errors</code> zijn uit de berichten verwijderd.",
   "<strong>5 December 2026</strong>: <code>sources</code> and <code>errors</code> are published empty, and will be removed on 19 December 2026.": "<strong>5 december 2026</strong>: <code>sources</code> en <code>errors</code> worden leeg gepubliceerd, en worden verwijderd op 19 december 2026.",
   "My region": "Mijn regio",
   "Set as my region": "Instellen als mijn regio",

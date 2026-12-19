@@ -197,7 +197,7 @@
     <li data-i18n="api-source-details">Each report lists its sources in <code>source_details</code>: <code>conditions</code> for the
       current values, <code>resort_info</code> for what stays the same. Where <code>attribution_required</code> is
       <code>true</code> (or <code>null</code>: not checked yet), the source asks for a credit: link to its <code>url</code>.</li>
-    <li data-i18n><code>sources</code> and <code>errors</code> are deprecated: always empty, and removed on 19 December 2026.</li>
+    <li data-i18n>The list's <code>sources</code> is deprecated: read <code>source_details</code>.</li>
   </ul>
   <h3 data-i18n>Groups and names</h3>
   <ul>
@@ -518,6 +518,7 @@ curl -s -o /dev/null -w '%{http_code}\n' -H 'If-None-Match: "&lt;etag&gt;"' http
     anything on this page, we write to everyone who has told us they use the API, so tell us: miron [at] liftradar.eu.
     Every change is listed here.</p>
   <ul>
+    <li data-i18n><strong>19 December 2026</strong>: <code>sources</code> and <code>errors</code> are removed from the reports.</li>
     <li data-i18n><strong>5 December 2026</strong>: <code>sources</code> and <code>errors</code> are published empty, and will
       be removed on 19 December 2026.</li>
     <li data-i18n><strong>5 December 2026</strong>: the data is under a <a href="#licence">licence</a>, CC BY 4.0.</li>

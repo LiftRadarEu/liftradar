@@ -99,10 +99,6 @@ export type Problems = string[]
 export type PublishedAt = string
 export type ValidFrom = string
 export type ValidUntil = string
-/**
- * Deprecated, always empty, removed on 19 December 2026: use `source_details`, which says which pages give current conditions and which only the resort's fixed information, and whether each asks for attribution.
- */
-export type Sources = string[]
 export type Url = string
 /**
  * Whether the source asks for attribution: true if it does, false if it's known not to, null if not checked yet (treat it as true).
@@ -116,10 +112,6 @@ export type Conditions = SourceRef[]
  * Pages with the resort's fixed information only: the size of its ski area, slope lengths.
  */
 export type ResortInfo = SourceRef[]
-/**
- * Deprecated, always empty, removed on 19 December 2026: what failed is in the run logs in logs/ on the data branch.
- */
-export type Errors = string[]
 
 export interface SnowConditionsForOneResort {
 $schema: $Schema
@@ -148,9 +140,7 @@ lift_history?: LiftHistory
  */
 season: (Season | null)
 avalanche: (Avalanche | null)
-sources: Sources
 source_details: SourceDetails
-errors?: Errors
 }
 /**
  * A point in the ski area (or its main village), for maps.
