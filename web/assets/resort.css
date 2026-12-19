@@ -1474,7 +1474,17 @@ a.external::after {
 .change.up {
   background: color-mix(in srgb, var(--open) 12%, transparent);
 }
-/* Where the depth was measured, after the tile's name. */
+/* Where the depth was measured, after the tile's name, on its line ("Mountain · 2223 m"): the label as large as the
+   tile's width (cqi) allows, down to a small size; narrower still, it ends in "…". */
+.tile:has(.label .elev) {
+  container-type: inline-size;
+}
+.tile .label:has(.elev) {
+  overflow: hidden;
+  font-size: clamp(0.62rem, 7.5cqi, 0.75rem);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 .tile .label .elev {
   font-weight: 500;
   letter-spacing: 0;

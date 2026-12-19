@@ -88,16 +88,23 @@ function header(code, resorts, index) {
   );
 }
 
-// How much is open: resorts and km of slopes, larger, then lifts and the regions with a resort open; lifts instead of
-// km when under 55% of the open resorts give their km open.
+// How much is open: resorts and km of slopes, larger, then lifts and where the snow is: the most fresh snow at an open
+// resort, or else the most snow on the mountain at one; lifts instead of km when under 55% of the open resorts give
+// their km open.
 /** @param {IndexResort[]} resorts */
 function tiles(resorts) {
   const s = openTotals(resorts);
   const km = s.kmFull ? s.km : null;
   const share = (/** @type {number} */ open, /** @type {number | null} */ total) =>
     total ? t("{share}% open", { share: Math.round((100 * open) / total) }) : null;
-  const regions = byRegion(resorts).filter(([name]) => name);
-  const regionsOpen = regions.filter(([, members]) => members.some(isOpen)).length;
+  const fresh = highest(resorts, (r) => r.snow.fresh_cm, true);
+  const deep = fresh ? null : highest(resorts, (r) => r.snow.mountain_cm, true);
+  const snowTile = (/** @type {string} */ title, /** @type {{ v: number, r: IndexResort }} */ best) =>
+    tile(
+      title,
+      [String(best.v), el("small", {}, "\u00a0cm")],
+      el("div", { class: "note" }, el("a", { href: resortPage(best.r) }, best.r.name)),
+    );
   return el(
     "div",
     { class: "summary" },
@@ -123,9 +130,7 @@ function tiles(resorts) {
       "div",
       { class: "tiles" },
       km ? tile(t("Lifts"), pair(s.liftsOpen, s.lifts), meter(s.liftsOpen, s.lifts)) : "",
-      regions.length > 1
-        ? tile(t("Regions with a resort open"), pair(regionsOpen, regions.length), meter(regionsOpen, regions.length))
-        : "",
+      fresh ? snowTile(t("Most fresh snow"), fresh) : deep ? snowTile(t("Most snow"), deep) : "",
     ),
   );
 }
@@ -249,7 +254,8 @@ function median(values) {
 }
 
 // The country in numbers, from the resorts we follow: their slopes and lifts in all, the typical resort (the
-// median), its top station, and how many reach about that height or have under 10 km of slopes.
+// median), its top station and how many reach about that height, and the snow on the mountain at the resorts open
+// (its median too).
 /** @param {IndexResort[]} resorts @param {Map<string, [number, number]>} elevations */
 function numbers(resorts, elevations) {
   const s = openTotals(resorts);
@@ -260,7 +266,8 @@ function numbers(resorts, elevations) {
   // The height counted against: the typical top station to the nearest 500 m, so that about half the resorts
   // reach it, in Finland (500 m) as in Switzerland (2,500 m).
   const reach = Math.max(500, Math.round((top ?? 0) / 500) * 500);
-  const sized = resorts.filter((r) => r.slopes?.total_km);
+  const snow = resorts.filter(isOpen).map((r) => r.snow.mountain_cm);
+  const depth = median(snow);
   /** @type {[string, string | null, string | null][]} */
   const rows = [
     [t("Slopes in all"), s.km ? `${number.format(s.km)} km` : null, null],
@@ -277,9 +284,9 @@ function numbers(resorts, elevations) {
       top ? t("of {n}", { n: tops.filter(present).length }) : null,
     ],
     [
-      t("Resorts under 10 km of slopes"),
-      sized.length ? String(sized.filter((r) => (r.slopes?.total_km ?? 0) < 10).length) : null,
-      sized.length ? t("of {n}", { n: sized.length }) : null,
+      t("Typical snow at open resorts"),
+      depth ? `${number.format(depth)} cm` : null,
+      depth ? t("{n} resorts", { n: snow.filter((v) => present(v) && v > 0).length }) : null,
     ],
   ];
   const items = rows

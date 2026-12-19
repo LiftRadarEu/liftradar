@@ -332,6 +332,8 @@ section {
   border-radius: var(--radius);
   background: var(--bg);
   box-shadow: var(--shadow);
+  /* The value's size follows the tile's width (cqi), so "≈1,234 km" fits five tiles to a row. */
+  container-type: inline-size;
 }
 .tile .label {
   color: var(--muted);
@@ -340,12 +342,20 @@ section {
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
+/* The number on one line; the change since yesterday next to it, or under it where the tile is too narrow. */
 .tile .value {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 6px;
   margin-top: 2px;
-  font-size: 1.7rem;
+  font-size: clamp(1.15rem, 14cqi, 1.7rem);
   font-weight: 800;
   line-height: 1.2;
   white-space: nowrap;
+}
+.tile .value .delta {
+  margin-left: 0;
 }
 .tile .note {
   color: var(--muted);
@@ -877,7 +887,7 @@ section {
     padding: 10px 14px;
   }
   .tile .value {
-    font-size: 1.35rem;
+    font-size: clamp(1.1rem, 14cqi, 1.35rem);
   }
   .tile .note {
     font-size: 0.78rem;
