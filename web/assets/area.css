@@ -111,9 +111,13 @@
     order: 1;
   }
 }
-/* The key numbers carry their unit ("46/470 km"): smaller on a phone, so it stays on their line. */
+/* The key numbers carry their unit ("≈1,234/3,456 km"): their size follows the tile's width (cqi), so they stay on
+   their line in a narrow tile, on a phone or beside the map. */
+.tiles.key .tile {
+  container-type: inline-size;
+}
 .tiles.key .value {
-  font-size: clamp(1.7rem, 7vw, 2.8rem);
+  font-size: clamp(1.3rem, 10.5cqi, 2.8rem);
   white-space: nowrap;
 }
 
