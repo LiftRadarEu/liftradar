@@ -103,6 +103,54 @@ td:first-child code {
   font-size: 0.9rem;
   margin: 0 0 16px;
 }
+/* The API page's intro: the lead, the other ways in (MCP, OpenAPI, telling us) as cards, and the sponsoring in its
+   own box. */
+.api-intro {
+  margin-bottom: 12px;
+}
+.api-intro .lead {
+  margin: 8px 0 18px;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+.api-ways {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+.api-ways li {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 0.9rem;
+}
+.api-ways svg {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--accent);
+}
+.api-ways p,
+.api-support p {
+  margin: 0;
+}
+.api-support {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  font-size: 0.9rem;
+}
+.api-support svg {
+  flex: none;
+  color: var(--accent);
+}
 /* The 404 page: the lost skier (inline SVG), the resorts the address may have meant, and the search. */
 .lost svg {
   display: block;
