@@ -13,9 +13,9 @@
     "lon": 5.5885
   },
   "website": "https://www.lansenvercors.com",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701109+01:00",
-  "status_from": "2026-12-18T13:41:36.884095+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.415786+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -30,50 +30,15 @@
     "total": 12
   },
   "slopes": {
-    "open": 0,
-    "total": 33,
-    "open_km": 0.0,
+    "open": null,
+    "total": null,
+    "open_km": null,
     "total_km": 23,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "drag_lift": {
-      "open": 0,
-      "total": 12
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 23,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 7,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 1,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "other": {
-      "open": 0,
-      "total": 2,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/fr/lans-en-vercors.details.json",
   "lift_history": "history/fr/lans-en-vercors.lifts.json",
   "season": {
     "opens": {
@@ -107,9 +72,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -121,6 +89,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

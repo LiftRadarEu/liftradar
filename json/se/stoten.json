@@ -13,7 +13,7 @@
   },
   "website": "https://www.stoten.se/",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.708446+01:00",
+  "fetched_at": "2026-12-19T09:41:06.426865+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -25,7 +25,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 8,
     "total": 24
   },
   "slopes": {
@@ -37,15 +37,15 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 3
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 3
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 17
     },
     "other": {
@@ -81,7 +81,6 @@
   "lift_history": "history/se/stoten.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -90,6 +89,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

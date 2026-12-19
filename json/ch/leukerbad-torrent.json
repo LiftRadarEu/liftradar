@@ -15,7 +15,7 @@
   },
   "website": "https://www.leukerbad.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.695403+01:00",
+  "fetched_at": "2026-12-19T09:41:06.407649+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -55,13 +55,13 @@
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 6,
     "total": 7
   },
   "slopes": {
-    "open": 6,
+    "open": 9,
     "total": 19,
-    "open_km": 12.8,
+    "open_km": 19.0,
     "total_km": 50,
     "open_km_estimated": false
   },
@@ -75,11 +75,11 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 3,
       "total": 3
     },
     "gondola": {
-      "open": 0,
+      "open": 2,
       "total": 2
     }
   },
@@ -92,16 +92,16 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 5,
       "total": 9,
-      "open_km": 9.3,
+      "open_km": 12.9,
       "total_km": 25,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 2,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": 2.6,
       "total_km": 13,
       "open_km_estimated": false
     },
@@ -113,7 +113,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:47:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:30:00+01:00",
   "details": "json/ch/leukerbad-torrent.details.json",
   "lift_history": "history/ch/leukerbad-torrent.lifts.json",
   "season": {
@@ -149,7 +149,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -162,6 +161,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

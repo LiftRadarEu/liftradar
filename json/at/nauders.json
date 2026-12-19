@@ -16,7 +16,7 @@
   "website": "https://www.nauders.com",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-19T08:59:33.798077+01:00",
+  "fetched_at": "2026-12-19T09:44:04.148057+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -28,11 +28,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 13,
+    "open": 12,
     "total": 15
   },
   "slopes": {
-    "open": 18,
+    "open": 17,
     "total": 26,
     "open_km": null,
     "total_km": 75,
@@ -44,7 +44,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 7,
+      "open": 6,
       "total": 7
     },
     "drag_lift": {
@@ -65,7 +65,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 9,
       "total": 13,
       "open_km": null,
       "total_km": null,
@@ -110,7 +110,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -127,6 +126,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

@@ -16,7 +16,7 @@
   },
   "website": "https://salenfjallen.se/",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.285048+01:00",
+  "fetched_at": "2026-12-19T09:41:06.426574+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 93,
@@ -28,8 +28,8 @@
     "stations": []
   },
   "lifts": {
-    "open": 36,
-    "total": 59
+    "open": 37,
+    "total": 58
   },
   "slopes": {
     "open": 27,
@@ -44,8 +44,8 @@
       "total": 7
     },
     "chairlift": {
-      "open": 1,
-      "total": 5
+      "open": 2,
+      "total": 4
     },
     "drag_lift": {
       "open": 29,
@@ -80,7 +80,6 @@
   "lift_history": "history/se/lindvallen-hogfjallet.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -89,6 +88,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

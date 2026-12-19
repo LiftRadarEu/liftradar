@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "schladming",
   "country": "at",
-  "fetched_at": "2026-12-19T08:57:40.694489+01:00",
+  "fetched_at": "2026-12-19T09:41:06.406359+01:00",
   "updated_at": null,
   "source": "https://www.schladming-dachstein.at/",
   "lifts": [
@@ -397,36 +397,6 @@
       "stations": null
     },
     {
-      "id": "lift-alm-6er",
-      "ref": null,
-      "name": "Alm 6er",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1520,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1606,
-      "map_top_m": 1944,
-      "stations": null
-    },
-    {
-      "id": "lift-senderbahn-hauser-kaibling",
-      "ref": null,
-      "name": "Senderbahn Hauser Kaibling",
-      "type": "gondola",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1630,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1331,
-      "map_top_m": 1857,
-      "stations": null
-    },
-    {
       "id": "lift-hofi-express-i",
       "ref": null,
       "name": "Höfi-Express I",
@@ -529,6 +499,36 @@
       "top_m": null,
       "map_bottom_m": 1823,
       "map_top_m": 2004,
+      "stations": null
+    },
+    {
+      "id": "lift-alm-6er",
+      "ref": null,
+      "name": "Alm 6er",
+      "type": "chairlift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1520,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1606,
+      "map_top_m": 1944,
+      "stations": null
+    },
+    {
+      "id": "lift-senderbahn-hauser-kaibling",
+      "ref": null,
+      "name": "Senderbahn Hauser Kaibling",
+      "type": "gondola",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1630,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1331,
+      "map_top_m": 1857,
       "stations": null
     },
     {

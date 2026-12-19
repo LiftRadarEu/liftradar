@@ -14,7 +14,7 @@
   },
   "website": "https://starivrh.si",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.709948+01:00",
+  "fetched_at": "2026-12-19T09:41:06.429106+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -73,11 +73,10 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T07:44:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:02:00+01:00",
   "lift_history": "history/si/stari-vrh.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -86,6 +85,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

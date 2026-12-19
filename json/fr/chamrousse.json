@@ -15,16 +15,16 @@
     "lon": 5.8748
   },
   "website": "https://www.chamrousse.com",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701921+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.416909+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 85,
+    "valley_cm": 35,
+    "fresh_cm": 5,
     "last_snowfall": "2026-12-19",
-    "condition": null,
-    "condition_type": null,
+    "condition": "hard",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "Bas de station",
@@ -47,27 +47,27 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 9,
     "total": 14
   },
   "slopes": {
-    "open": 0,
+    "open": 15,
     "total": 45,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 90,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 3,
       "total": 7
     },
     "drag_lift": {
-      "open": 0,
+      "open": 5,
       "total": 5
     },
     "gondola": {
@@ -77,28 +77,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 11,
       "total": 23,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 4,
       "total": 13,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:58:31.810000+01:00",
+  "lifts_updated_at": "2026-12-19T09:38:23.688000+01:00",
   "details": "json/fr/chamrousse.details.json",
   "lift_history": "history/fr/chamrousse.lifts.json",
   "season": {
@@ -145,7 +145,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -158,6 +157,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

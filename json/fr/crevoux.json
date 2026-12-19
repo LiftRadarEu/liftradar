@@ -13,16 +13,16 @@
     "lon": 6.6289
   },
   "website": "https://www.serreponcon.com/crevoux/",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701772+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.416664+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 50,
+    "valley_cm": 5,
     "fresh_cm": null,
     "last_snowfall": "2026-11-25",
-    "condition": null,
-    "condition_type": null,
+    "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "Bas station",
@@ -45,46 +45,46 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 5
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 18,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 22,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 2,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 11,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T14:28:23.034000+01:00",
+  "lifts_updated_at": "2026-12-19T09:18:44.592000+01:00",
   "details": "json/fr/crevoux.details.json",
   "lift_history": "history/fr/crevoux.lifts.json",
   "season": null,
@@ -112,7 +112,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -125,6 +124,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

@@ -15,7 +15,7 @@
   "website": "https://monterosaski.eu",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.696431+01:00",
+  "fetched_at": "2026-12-19T09:41:06.409023+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T05:00:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:00:00+01:00",
   "details": "json/it/champorcher.details.json",
   "lift_history": "history/it/champorcher.lifts.json",
   "season": null,
@@ -108,7 +108,6 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-20T00:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -126,6 +125,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

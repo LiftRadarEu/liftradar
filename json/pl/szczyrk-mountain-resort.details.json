@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "szczyrk-mountain-resort",
   "country": "pl",
-  "fetched_at": "2026-12-19T08:57:40.699607+01:00",
+  "fetched_at": "2026-12-19T09:41:06.413653+01:00",
   "updated_at": null,
   "source": "https://www.szczyrkowski.pl/",
   "lifts": [
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "COS Jaworzyna - Skrzyczne",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

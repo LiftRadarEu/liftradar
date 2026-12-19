@@ -14,7 +14,7 @@
   },
   "website": "https://www.les2alpes.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.701035+01:00",
+  "fetched_at": "2026-12-19T09:41:06.415695+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,9 +30,9 @@
     "total": 44
   },
   "slopes": {
-    "open": 70,
+    "open": 69,
     "total": 112,
-    "open_km": 135.9,
+    "open_km": 135.0,
     "total_km": 220,
     "open_km_estimated": true
   },
@@ -71,7 +71,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 15,
+      "open": 14,
       "total": 23,
       "open_km": null,
       "total_km": null,
@@ -120,7 +120,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -142,6 +141,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

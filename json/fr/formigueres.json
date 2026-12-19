@@ -13,9 +13,9 @@
     "lon": 2.1029
   },
   "website": "https://formigueres.fr",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701396+01:00",
-  "status_from": "2026-12-18T13:41:36.884350+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.416148+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -27,52 +27,17 @@
   },
   "lifts": {
     "open": 0,
-    "total": 6
+    "total": 7
   },
   "slopes": {
-    "open": 0,
-    "total": 20,
-    "open_km": 0.0,
+    "open": null,
+    "total": 19,
+    "open_km": null,
     "total_km": 25,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 0,
-      "total": 1
-    },
-    "chairlift": {
-      "open": 0,
-      "total": 2
-    },
-    "drag_lift": {
-      "open": 0,
-      "total": 3
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 10,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 9,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 1,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
   "avalanche": {
@@ -99,9 +64,12 @@
     "valid_from": "2026-12-18T15:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -113,6 +81,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

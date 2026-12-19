@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "valloire",
   "country": "fr",
-  "fetched_at": "2026-12-19T08:57:40.700673+01:00",
+  "fetched_at": "2026-12-19T09:41:06.415212+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -311,7 +311,7 @@
       "name": "SELLES",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": 6760,
       "map_length_m": 6590,
       "map_bottom_m": 1740,

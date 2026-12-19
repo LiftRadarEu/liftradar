@@ -13,7 +13,7 @@
   },
   "website": "https://www.valberg.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.272585+01:00",
+  "fetched_at": "2026-12-19T09:41:06.415966+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,7 +25,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 2,
     "total": 21
   },
   "slopes": {
@@ -41,7 +41,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 3,
+      "open": 1,
       "total": 7
     },
     "drag_lift": {
@@ -100,7 +100,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -118,6 +117,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

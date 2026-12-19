@@ -15,7 +15,7 @@
   },
   "website": "https://www.wurmberg-seilbahn.de",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.705651+01:00",
+  "fetched_at": "2026-12-19T09:41:06.422751+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -90,7 +90,6 @@
   "lift_history": "history/de/wurmberg-braunlage.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -99,6 +98,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

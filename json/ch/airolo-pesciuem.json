@@ -14,7 +14,7 @@
   },
   "website": "https://www.airolo.ch",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.694690+01:00",
+  "fetched_at": "2026-12-19T09:41:06.406693+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:12:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:31:00+01:00",
   "details": "json/ch/airolo-pesciuem.details.json",
   "lift_history": "history/ch/airolo-pesciuem.lifts.json",
   "season": null,
@@ -130,7 +130,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -148,6 +147,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "kreischberg",
   "country": "at",
-  "fetched_at": "2026-12-19T08:21:40.254704+01:00",
-  "updated_at": "2026-12-15T15:15:51+01:00",
+  "fetched_at": "2026-12-19T09:41:06.405161+01:00",
+  "updated_at": "2026-12-19T08:19:53+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "C Vierersesselbahn Schopfart",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 670,
       "capacity_per_hour": null,
@@ -521,7 +521,7 @@
       "name": "Piste 1b",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 750,
       "map_length_m": 870,
       "map_bottom_m": 868,

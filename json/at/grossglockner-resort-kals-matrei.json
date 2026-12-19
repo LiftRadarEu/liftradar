@@ -15,7 +15,7 @@
   },
   "website": "https://www.gg-resort.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:59:22.266663+01:00",
+  "fetched_at": "2026-12-19T09:43:43.541847+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -27,11 +27,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
+    "open": 13,
     "total": 17
   },
   "slopes": {
-    "open": 22,
+    "open": 27,
     "total": 34,
     "open_km": 0.0,
     "total_km": 48,
@@ -39,7 +39,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T17:03:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:20:00+01:00",
   "lift_history": "history/at/grossglockner-resort-kals-matrei.lifts.json",
   "season": null,
   "avalanche": {
@@ -69,7 +69,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -87,6 +86,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

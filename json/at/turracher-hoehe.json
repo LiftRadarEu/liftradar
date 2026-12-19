@@ -13,7 +13,7 @@
   },
   "website": "https://www.turracherhoehe.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:58:42.778322+01:00",
+  "fetched_at": "2026-12-19T09:42:31.166064+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -25,7 +25,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 14,
+    "open": 13,
     "total": 16
   },
   "slopes": {
@@ -37,11 +37,10 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-19T07:48:28+01:00",
+  "lifts_updated_at": "2026-12-19T09:20:58+01:00",
   "lift_history": "history/at/turracher-hoehe.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -55,6 +54,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

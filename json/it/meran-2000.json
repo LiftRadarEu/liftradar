@@ -17,7 +17,7 @@
   "website": "https://www.meran2000.com",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.696716+01:00",
+  "fetched_at": "2026-12-19T09:41:06.409398+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 36,
@@ -57,11 +57,11 @@
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 5,
     "total": 7
   },
   "slopes": {
-    "open": 10,
+    "open": 9,
     "total": 13,
     "open_km": null,
     "total_km": 40,
@@ -73,7 +73,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 3,
+      "open": 2,
       "total": 4
     },
     "gondola": {
@@ -113,7 +113,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -131,6 +130,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

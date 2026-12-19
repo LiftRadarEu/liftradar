@@ -14,7 +14,7 @@
   },
   "website": "https://www.leysin.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.695423+01:00",
+  "fetched_at": "2026-12-19T09:41:06.407668+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -91,7 +91,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:45:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:30:00+01:00",
   "details": "json/ch/leysin.details.json",
   "lift_history": "history/ch/leysin.lifts.json",
   "season": {
@@ -127,7 +127,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -140,6 +139,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

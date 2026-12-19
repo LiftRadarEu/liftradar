@@ -15,7 +15,7 @@
   },
   "website": "https://skisaariselka.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.279396+01:00",
+  "fetched_at": "2026-12-19T09:41:06.421667+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -41,7 +41,7 @@
     "total": 5
   },
   "slopes": {
-    "open": 6,
+    "open": 7,
     "total": 23,
     "open_km": null,
     "total_km": 18,
@@ -74,7 +74,6 @@
   "lifts_updated_at": null,
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -92,6 +91,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

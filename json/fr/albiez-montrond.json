@@ -14,9 +14,9 @@
     "lon": 6.3345
   },
   "website": "https://www.albiez-montrond.fr",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.700742+01:00",
-  "status_from": "2026-12-18T13:41:36.883765+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.415303+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -77,9 +77,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -91,6 +94,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

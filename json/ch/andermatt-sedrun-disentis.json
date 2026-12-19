@@ -16,7 +16,7 @@
   },
   "website": "https://www.andermatt-sedrun-disentis.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.695913+01:00",
+  "fetched_at": "2026-12-19T09:41:06.408358+01:00",
   "status_from": "2026-12-19T08:21:40.259837+01:00",
   "snow": {
     "mountain_cm": 64,
@@ -123,7 +123,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -137,6 +136,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

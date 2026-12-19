@@ -13,9 +13,9 @@
     "lon": 5.758
   },
   "website": "https://www.lesstationsdeladrome.fr/stations/lus-la-jarjatte/",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701548+01:00",
-  "status_from": "2026-12-18T13:41:36.884490+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.416346+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -30,27 +30,14 @@
     "total": 4
   },
   "slopes": {
-    "open": 0,
-    "total": 4,
-    "open_km": 0.0,
+    "open": null,
+    "total": 5,
+    "open_km": null,
     "total_km": 7,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "drag_lift": {
-      "open": 0,
-      "total": 4
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 4,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
   "avalanche": {
@@ -89,9 +76,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -107,6 +97,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

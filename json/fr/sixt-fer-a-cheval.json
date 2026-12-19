@@ -14,9 +14,9 @@
   },
   "website": "https://www.haut-giffre.fr",
   "linked_area": "grand-massif",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.700942+01:00",
-  "status_from": "2026-12-18T13:41:36.883955+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.415586+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -28,39 +28,18 @@
   },
   "lifts": {
     "open": 0,
-    "total": 4
+    "total": 6
   },
   "slopes": {
-    "open": 0,
-    "total": 6,
-    "open_km": 0.0,
+    "open": null,
+    "total": null,
+    "open_km": null,
     "total_km": 4,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "drag_lift": {
-      "open": 0,
-      "total": 4
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 5,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 1,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/fr/sixt-fer-a-cheval.details.json",
   "lift_history": "history/fr/sixt-fer-a-cheval.lifts.json",
   "season": null,
   "avalanche": {
@@ -99,9 +78,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -117,6 +99,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

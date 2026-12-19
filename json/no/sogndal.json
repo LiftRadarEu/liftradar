@@ -14,56 +14,57 @@
     "lon": 6.9685
   },
   "website": "https://www.sogndalskisenter.no/",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.707039+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.424900+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 25,
     "valley_cm": null,
-    "fresh_cm": null,
+    "fresh_cm": 1,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "Nysnø og nypreparert",
+    "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 5
   },
   "slopes": {
-    "open": 0,
+    "open": 4,
     "total": 6,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 13,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 2,
       "total": 4
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 3,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-11-30T13:01:53+01:00",
+  "lifts_updated_at": "2026-12-19T09:37:34+01:00",
+  "details": "json/no/sogndal.details.json",
   "lift_history": "history/no/sogndal.lifts.json",
   "season": {
     "opens": {
@@ -98,7 +99,6 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-19T23:59:59+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -120,6 +120,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

@@ -16,7 +16,7 @@
   "linked_area": "adelboden-lenk",
   "ski_region": "skiregion-adelboden-lenk",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.695320+01:00",
+  "fetched_at": "2026-12-19T09:41:06.407517+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 65,
@@ -47,7 +47,7 @@
     ]
   },
   "lifts": {
-    "open": 7,
+    "open": 9,
     "total": 18
   },
   "slopes": {
@@ -63,7 +63,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 4
     },
     "drag_lift": {
@@ -71,7 +71,7 @@
       "total": 7
     },
     "gondola": {
-      "open": 1,
+      "open": 2,
       "total": 4
     }
   },
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:45:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:30:00+01:00",
   "details": "json/ch/lenk.details.json",
   "lift_history": "history/ch/lenk.lifts.json",
   "season": {
@@ -141,7 +141,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -154,6 +153,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

@@ -14,9 +14,9 @@
     "lon": 2.8469
   },
   "website": "https://www.aubrac-laguiole.com/fr/loisirs-et-activites/en-hiver/la-station-de-ski-de-laguiole",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701621+01:00",
-  "status_from": "2026-12-18T13:41:36.884553+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.416437+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -31,7 +31,7 @@
     "total": 10
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 15,
     "open_km": null,
     "total_km": 9,
@@ -42,9 +42,13 @@
   "lifts_updated_at": null,
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.tourisme-en-aubrac.com/",
@@ -55,6 +59,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

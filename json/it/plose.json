@@ -17,13 +17,13 @@
   "website": "https://www.plose.org",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.260811+01:00",
+  "fetched_at": "2026-12-19T09:41:06.408857+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
     "valley_cm": null,
     "fresh_cm": 20,
-    "last_snowfall": "2026-12-18",
+    "last_snowfall": "2026-12-19",
     "condition": null,
     "condition_type": null,
     "stations": [
@@ -121,7 +121,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -138,6 +137,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

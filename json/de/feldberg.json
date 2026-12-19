@@ -14,7 +14,7 @@
   },
   "website": "https://www.feldberg-erlebnis.de",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.705506+01:00",
+  "fetched_at": "2026-12-19T09:41:06.422550+01:00",
   "status_from": "2026-12-18T13:41:36.888234+01:00",
   "snow": {
     "mountain_cm": null,
@@ -85,7 +85,6 @@
   "lift_history": "history/de/feldberg.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [],
     "resort_info": [
@@ -94,6 +93,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

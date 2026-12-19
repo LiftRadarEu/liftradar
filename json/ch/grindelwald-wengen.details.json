@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grindelwald-wengen",
   "country": "ch",
-  "fetched_at": "2026-12-19T08:21:40.259925+01:00",
-  "updated_at": "2026-12-19T08:10:06+01:00",
+  "fetched_at": "2026-12-19T09:41:06.408425+01:00",
+  "updated_at": "2026-12-19T09:40:06+01:00",
   "source": "https://www.jungfrau.ch/",
   "lifts": [
     {
@@ -206,7 +206,7 @@
       "ref": null,
       "name": "Honegg",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1750,
       "capacity_per_hour": null,

@@ -15,10 +15,10 @@
   },
   "website": "https://www.rofanseilbahn.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:59:37.855286+01:00",
+  "fetched_at": "2026-12-19T09:44:10.778393+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
+    "mountain_cm": 55,
     "valley_cm": 15,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
@@ -75,7 +75,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -93,6 +92,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

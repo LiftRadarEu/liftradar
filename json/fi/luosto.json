@@ -15,11 +15,11 @@
   },
   "website": "https://www.luosto.fi",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.279753+01:00",
+  "fetched_at": "2026-12-19T09:41:06.421954+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": 27,
+    "valley_cm": 26,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -28,7 +28,7 @@
       {
         "name": "Sodankylä Tähtelä (FMI)",
         "elevation_m": null,
-        "depth_cm": 27,
+        "depth_cm": 26,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -83,7 +83,6 @@
   "lifts_updated_at": "2026-12-19T08:59:00+01:00",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -105,6 +104,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

@@ -13,9 +13,9 @@
   },
   "website": "https://www.la-norma.fr",
   "ski_region": "haute-maurienne-vanoise",
-  "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.700713+01:00",
-  "status_from": "2026-12-18T13:41:36.883738+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.415267+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -25,60 +25,17 @@
     "condition_type": null,
     "stations": []
   },
-  "lifts": {
-    "open": 12,
-    "total": 13
-  },
+  "lifts": null,
   "slopes": {
-    "open": 23,
-    "total": 30,
-    "open_km": 50.8,
+    "open": null,
+    "total": null,
+    "open_km": null,
     "total_km": 65,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 1,
-      "total": 1
-    },
-    "chairlift": {
-      "open": 4,
-      "total": 5
-    },
-    "drag_lift": {
-      "open": 6,
-      "total": 6
-    },
-    "gondola": {
-      "open": 1,
-      "total": 1
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 15,
-      "total": 15,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 7,
-      "total": 13,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 1,
-      "total": 2,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/fr/la-norma.details.json",
   "lift_history": "history/fr/la-norma.lifts.json",
   "season": null,
   "avalanche": {
@@ -117,9 +74,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -131,6 +91,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

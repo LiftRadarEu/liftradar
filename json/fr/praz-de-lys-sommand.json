@@ -16,7 +16,7 @@
   },
   "website": "https://www.prazdelys-sommand.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.272211+01:00",
+  "fetched_at": "2026-12-19T09:41:06.415679+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 17,
+    "open": 18,
     "total": 23
   },
   "slopes": {
-    "open": 37,
+    "open": 36,
     "total": 59,
-    "open_km": 43.8,
+    "open_km": 40.5,
     "total_km": 72,
     "open_km_estimated": true
   },
@@ -48,7 +48,7 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 9,
+      "open": 10,
       "total": 14
     }
   },
@@ -61,9 +61,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 5,
       "total": 12,
-      "open_km": 7.9,
+      "open_km": 4.7,
       "total_km": 17,
       "open_km_estimated": false
     },
@@ -122,7 +122,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -140,6 +139,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

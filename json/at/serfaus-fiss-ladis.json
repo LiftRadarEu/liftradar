@@ -15,7 +15,7 @@
   },
   "website": "https://www.serfaus-fiss-ladis.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:23:21.071100+01:00",
+  "fetched_at": "2026-12-19T09:44:12.537721+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,9 +31,9 @@
     "total": 38
   },
   "slopes": {
-    "open": 51,
+    "open": 50,
     "total": 104,
-    "open_km": 129.8,
+    "open_km": 88.8,
     "total_km": 214,
     "open_km_estimated": false
   },
@@ -71,7 +71,7 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 7,
+      "open": 6,
       "total": 19,
       "open_km": null,
       "total_km": null,
@@ -116,7 +116,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -133,6 +132,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

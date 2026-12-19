@@ -16,7 +16,7 @@
   "website": "https://www.vars.com",
   "linked_area": "foret-blanche",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.272386+01:00",
+  "fetched_at": "2026-12-19T09:41:06.415803+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,9 +32,9 @@
     "total": 18
   },
   "slopes": {
-    "open": 38,
+    "open": 35,
     "total": 66,
-    "open_km": 42.4,
+    "open_km": 40.0,
     "total_km": 77,
     "open_km_estimated": true
   },
@@ -54,7 +54,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 30,
+      "open": 27,
       "total": 39,
       "open_km": null,
       "total_km": null,
@@ -122,7 +122,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -144,6 +143,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

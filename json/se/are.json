@@ -18,7 +18,7 @@
   },
   "website": "https://aresweden.com/",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.708231+01:00",
+  "fetched_at": "2026-12-19T09:41:06.426461+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 109,
@@ -31,7 +31,7 @@
   },
   "lifts": {
     "open": 34,
-    "total": 50
+    "total": 51
   },
   "slopes": {
     "open": 42,
@@ -63,7 +63,7 @@
     },
     "gondola": {
       "open": 0,
-      "total": 1
+      "total": 2
     }
   },
   "slopes_by_difficulty": {
@@ -94,7 +94,6 @@
   "lift_history": "history/se/are.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -103,6 +102,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

@@ -17,13 +17,13 @@
   },
   "website": "https://www.kitzski.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:59:29.773468+01:00",
+  "fetched_at": "2026-12-19T09:44:08.467344+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-04-03",
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -121,13 +121,8 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.snowcard.tirol.at/",
-        "attribution_required": null
-      },
       {
         "url": "https://sgm.kitzski.at/",
         "attribution_required": null
@@ -147,6 +142,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

@@ -14,7 +14,7 @@
   },
   "website": "https://www.oravasnow.sk",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.704159+01:00",
+  "fetched_at": "2026-12-19T09:41:06.420561+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -78,7 +78,6 @@
   "lift_history": "history/sk/orava-snow.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -87,6 +86,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

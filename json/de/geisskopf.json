@@ -14,7 +14,7 @@
   },
   "website": "https://geisskopf.de",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.705600+01:00",
+  "fetched_at": "2026-12-19T09:41:06.422679+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -97,7 +97,6 @@
   "lift_history": "history/de/geisskopf.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -115,6 +114,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

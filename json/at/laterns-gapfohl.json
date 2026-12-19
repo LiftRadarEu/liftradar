@@ -15,8 +15,8 @@
   },
   "website": "https://www.laterns.net",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.693602+01:00",
-  "status_from": "2026-12-18T08:51:37.671683+01:00",
+  "fetched_at": "2026-12-19T09:41:06.405143+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -77,20 +77,27 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:42:05+01:00",
+  "lifts_updated_at": "2026-12-19T08:24:41+01:00",
   "details": "json/at/laterns-gapfohl.details.json",
   "lift_history": "history/at/laterns-gapfohl.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.laterns.net/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

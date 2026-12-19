@@ -13,16 +13,16 @@
     "lon": 6.3564
   },
   "website": "https://www.reallon-ski.com/",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.702597+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.418000+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": "2026-11-25",
-    "condition": null,
-    "condition_type": null,
+    "mountain_cm": 20,
+    "valley_cm": 5,
+    "fresh_cm": 10,
+    "last_snowfall": "2026-12-19",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "Bas station",
@@ -46,7 +46,7 @@
         "name": "Intermédiaire station",
         "elevation_m": 1750,
         "depth_cm": 5,
-        "fresh_cm": null,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -54,19 +54,19 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 1,
     "total": 7
   },
   "slopes": {
-    "open": 0,
+    "open": 1,
     "total": 24,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 40,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
@@ -80,35 +80,35 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 1,
       "total": 10,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 7,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T14:35:55.786000+01:00",
+  "lifts_updated_at": "2026-12-19T09:38:51.529000+01:00",
   "details": "json/fr/reallon.details.json",
   "lift_history": "history/fr/reallon.lifts.json",
   "season": null,
@@ -148,7 +148,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -166,6 +165,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

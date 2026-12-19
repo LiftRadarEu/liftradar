@@ -13,12 +13,12 @@
     "lon": 7.0972
   },
   "website": "https://www.lesmosses.ch",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.695373+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.407601+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 20,
+    "valley_cm": 50,
     "fresh_cm": null,
     "last_snowfall": "2026-11-21",
     "condition": null,
@@ -54,50 +54,50 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 8,
     "total": 14
   },
   "slopes": {
-    "open": 0,
+    "open": 5,
     "total": 24,
-    "open_km": 0.0,
+    "open_km": 3.8,
     "total_km": 26,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 7,
       "total": 13
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 5,
       "total": 14,
-      "open_km": 0.0,
+      "open_km": 6.1,
       "total_km": 22,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 7,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:48:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:40:00+01:00",
   "details": "json/ch/les-mosses.details.json",
   "lift_history": "history/ch/les-mosses.lifts.json",
   "season": null,
@@ -122,7 +122,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -138,8 +137,11 @@
       {
         "url": "https://openskimap.org/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

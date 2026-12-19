@@ -15,7 +15,7 @@
   },
   "website": "https://paltinisarena.ro",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.710771+01:00",
+  "fetched_at": "2026-12-19T09:41:06.430340+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -69,7 +69,6 @@
   "lift_history": "history/ro/paltinis-arena.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -78,6 +77,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

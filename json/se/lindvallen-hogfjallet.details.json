@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "lindvallen-hogfjallet",
   "country": "se",
-  "fetched_at": "2026-12-19T08:21:40.285048+01:00",
+  "fetched_at": "2026-12-19T09:41:06.426574+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
-    {
-      "id": "l-140",
-      "ref": null,
-      "name": "L3 Experium Express",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1270,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 574,
-      "map_top_m": 842,
-      "stations": null
-    },
     {
       "id": "l-410",
       "ref": null,
@@ -37,18 +22,18 @@
       "stations": null
     },
     {
-      "id": "l-140-2",
+      "id": "l-140",
       "ref": null,
       "name": "L3 Experium Express",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1270,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 574,
+      "map_top_m": 842,
       "stations": null
     },
     {

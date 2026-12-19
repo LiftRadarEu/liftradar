@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "nauders",
   "country": "at",
-  "fetched_at": "2026-12-19T08:59:33.798077+01:00",
+  "fetched_at": "2026-12-19T09:44:04.148057+01:00",
   "updated_at": null,
   "source": "https://www.nauders.com/",
   "lifts": [
@@ -157,21 +157,6 @@
       "stations": null
     },
     {
-      "id": "lift-tscheyeckbahn",
-      "ref": null,
-      "name": "Tscheyeckbahn",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": null
-    },
-    {
       "id": "lift-bergkastelseilbahn",
       "ref": null,
       "name": "Bergkastelseilbahn",
@@ -192,6 +177,21 @@
       "name": "Mutzkopflift (Sonntag und Mittwoch) ab Mittwoch 23.12.2026 geöffnet",
       "type": "chairlift",
       "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-tscheyeckbahn",
+      "ref": null,
+      "name": "Tscheyeckbahn",
+      "type": "chairlift",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -390,18 +390,6 @@
       "map_top_m": null
     },
     {
-      "id": "slope-tscheyeckabfahrt",
-      "ref": null,
-      "name": "Tscheyeckabfahrt",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "slope-stieralmabfahrt-i",
       "ref": null,
       "name": "Stieralmabfahrt I",
@@ -477,6 +465,18 @@
       "id": "slope-gampenabfahrt",
       "ref": null,
       "name": "Gampenabfahrt",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-tscheyeckabfahrt",
+      "ref": null,
+      "name": "Tscheyeckabfahrt",
       "difficulty": "intermediate",
       "colour": null,
       "status": "closed",

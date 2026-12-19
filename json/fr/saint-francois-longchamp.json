@@ -15,7 +15,7 @@
   "website": "https://www.saintfrancoislongchamp.com",
   "linked_area": "grand-domaine",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.271567+01:00",
+  "fetched_at": "2026-12-19T09:41:06.415119+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 15,
+    "open": 11,
     "total": 15
   },
   "slopes": {
@@ -43,11 +43,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 7,
+      "open": 6,
       "total": 7
     },
     "drag_lift": {
-      "open": 7,
+      "open": 4,
       "total": 7
     }
   },
@@ -114,7 +114,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -136,6 +135,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

@@ -13,9 +13,9 @@
     "lon": 6.6753
   },
   "website": "https://www.bernex.fr",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701578+01:00",
-  "status_from": "2026-12-18T13:41:36.884514+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.416384+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -76,9 +76,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -90,6 +93,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

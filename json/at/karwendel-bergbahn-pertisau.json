@@ -14,12 +14,12 @@
     "lon": 11.6959
   },
   "website": "https://www.karwendel-bergbahn.at",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:59:27.756367+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:43:57.967285+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 50,
+    "valley_cm": 25,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
     "condition": null,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 5
   },
   "slopes": {
-    "open": 0,
-    "total": 7,
-    "open_km": 0.0,
+    "open": 1,
+    "total": 10,
+    "open_km": 0.2,
     "total_km": 12,
     "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T22:52:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:33:00+01:00",
   "season": {
     "opens": {
       "date": "2026-12-19",
@@ -78,7 +78,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -91,6 +90,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

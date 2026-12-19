@@ -16,7 +16,7 @@
   "website": "https://www.visitmonterosa.com",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.696406+01:00",
+  "fetched_at": "2026-12-19T09:41:06.408991+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -28,7 +28,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 23,
+    "open": 22,
     "total": 28
   },
   "slopes": {
@@ -48,7 +48,7 @@
       "total": 7
     },
     "chairlift": {
-      "open": 9,
+      "open": 8,
       "total": 11
     },
     "drag_lift": {
@@ -87,7 +87,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T05:00:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:00:00+01:00",
   "details": "json/it/monterosa-ski.details.json",
   "lift_history": "history/it/monterosa-ski.lifts.json",
   "season": null,
@@ -117,7 +117,6 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-20T00:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -139,6 +138,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

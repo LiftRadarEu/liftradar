@@ -14,7 +14,7 @@
   "website": "https://www.saas-fee.ch",
   "ski_region": "saastal",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.695558+01:00",
+  "fetched_at": "2026-12-19T09:41:06.407858+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -98,7 +98,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:45:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:30:00+01:00",
   "details": "json/ch/saas-fee.details.json",
   "lift_history": "history/ch/saas-fee.lifts.json",
   "season": null,
@@ -122,7 +122,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -135,6 +134,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

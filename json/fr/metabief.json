@@ -15,7 +15,7 @@
   },
   "website": "https://www.station-metabief.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.272882+01:00",
+  "fetched_at": "2026-12-19T09:41:06.416222+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 2,
     "total": 13
   },
   "slopes": {
@@ -39,7 +39,7 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 4
     },
     "drag_lift": {
@@ -75,7 +75,6 @@
   "lift_history": "history/fr/metabief.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -84,6 +83,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

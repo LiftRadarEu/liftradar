@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grandvalira",
   "country": "ad",
-  "fetched_at": "2026-12-19T08:57:40.710162+01:00",
-  "updated_at": "2026-12-19T08:50:00+01:00",
+  "fetched_at": "2026-12-19T09:41:06.429415+01:00",
+  "updated_at": "2026-12-19T09:15:00+01:00",
   "source": "https://www.grandvalira.com/",
   "lifts": [
     {
@@ -2657,7 +2657,7 @@
       "name": "Pioners",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 330,
       "map_bottom_m": 2145,
@@ -2681,7 +2681,7 @@
       "name": "Tubs",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 650,
       "map_bottom_m": 2114,

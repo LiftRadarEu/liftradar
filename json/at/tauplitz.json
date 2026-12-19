@@ -16,7 +16,7 @@
   },
   "website": "https://www.dietauplitz.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.693669+01:00",
+  "fetched_at": "2026-12-19T09:41:06.405229+01:00",
   "status_from": "2026-12-19T08:21:40.254787+01:00",
   "snow": {
     "mountain_cm": null,
@@ -84,7 +84,6 @@
   "lift_history": "history/at/tauplitz.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [],
     "resort_info": [
@@ -93,6 +92,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

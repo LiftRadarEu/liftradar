@@ -17,7 +17,7 @@
   "website": "https://www.jungfrau.ch/de-ch/jungfrau-ski-region/",
   "ski_region": "jungfrau-ski-region",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.259925+01:00",
+  "fetched_at": "2026-12-19T09:41:06.408425+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 45,
@@ -48,7 +48,7 @@
     ]
   },
   "lifts": {
-    "open": 16,
+    "open": 15,
     "total": 21
   },
   "slopes": {
@@ -64,7 +64,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 8,
+      "open": 7,
       "total": 9
     },
     "drag_lift": {
@@ -110,7 +110,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:10:06+01:00",
+  "lifts_updated_at": "2026-12-19T09:40:06+01:00",
   "details": "json/ch/grindelwald-wengen.details.json",
   "lift_history": "history/ch/grindelwald-wengen.lifts.json",
   "season": null,
@@ -135,7 +135,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -157,6 +156,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

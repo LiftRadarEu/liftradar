@@ -12,7 +12,7 @@
   "website": "https://www.notredamedebellecombe.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.271511+01:00",
+  "fetched_at": "2026-12-19T09:41:06.415057+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -24,11 +24,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 9,
+    "open": 7,
     "total": 18
   },
   "slopes": {
-    "open": 25,
+    "open": 24,
     "total": 33,
     "open_km": null,
     "total_km": null,
@@ -36,7 +36,7 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 4,
+      "open": 2,
       "total": 5
     },
     "drag_lift": {
@@ -53,7 +53,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 9,
       "total": 11,
       "open_km": null,
       "total_km": null,
@@ -114,7 +114,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -127,6 +126,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

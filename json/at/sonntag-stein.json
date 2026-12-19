@@ -14,8 +14,8 @@
     "lon": 9.8959
   },
   "website": "https://seilbahnen-sonntag.at/de",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.694245+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.406041+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,17 +27,17 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 2
   },
   "slopes": null,
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
@@ -47,7 +47,6 @@
   "lift_history": "history/at/sonntag-stein.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -56,6 +55,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

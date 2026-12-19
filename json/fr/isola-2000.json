@@ -12,9 +12,9 @@
     "lon": 7.1454
   },
   "website": "https://isola2000.com",
-  "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.701238+01:00",
-  "status_from": "2026-12-18T13:41:36.884211+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.415948+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -25,59 +25,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
-    "total": 18
+    "open": 0,
+    "total": 20
   },
   "slopes": {
-    "open": 20,
+    "open": null,
     "total": 45,
-    "open_km": 59.7,
+    "open_km": null,
     "total_km": 120,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 1,
-      "total": 1
-    },
-    "chairlift": {
-      "open": 3,
-      "total": 7
-    },
-    "drag_lift": {
-      "open": 3,
-      "total": 8
-    },
-    "gondola": {
-      "open": 1,
-      "total": 2
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 17,
-      "total": 29,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 3,
-      "total": 13,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 3,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/fr/isola-2000.details.json",
   "lift_history": "history/fr/isola-2000.lifts.json",
   "season": {
     "opens": {
@@ -111,9 +71,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -125,6 +88,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

@@ -14,7 +14,7 @@
   },
   "website": "https://www.hochkar.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.693787+01:00",
+  "fetched_at": "2026-12-19T09:41:06.405383+01:00",
   "status_from": "2026-12-19T08:21:40.254980+01:00",
   "snow": {
     "mountain_cm": null,
@@ -81,7 +81,6 @@
   "lift_history": "history/at/hochkar.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [],
     "resort_info": [
@@ -90,6 +89,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

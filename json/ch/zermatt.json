@@ -15,7 +15,7 @@
   "website": "https://www.matterhornparadise.ch",
   "linked_area": "matterhorn-ski-paradise",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.695865+01:00",
+  "fetched_at": "2026-12-19T09:41:06.408285+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 62,
@@ -37,23 +37,23 @@
     ]
   },
   "lifts": {
-    "open": 22,
+    "open": 19,
     "total": 36
   },
   "slopes": {
-    "open": 23,
+    "open": 17,
     "total": 88,
-    "open_km": 68.3,
+    "open_km": 51.1,
     "total_km": 200,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 2,
+      "open": 3,
       "total": 6
     },
     "chairlift": {
-      "open": 7,
+      "open": 6,
       "total": 10
     },
     "drag_lift": {
@@ -65,7 +65,7 @@
       "total": 2
     },
     "gondola": {
-      "open": 7,
+      "open": 4,
       "total": 9
     },
     "railway": {
@@ -75,23 +75,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 5,
       "total": 13,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 19,
+      "open": 12,
       "total": 51,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 8,
-      "open_km": 0.9,
+      "open_km": 0.0,
       "total_km": 9,
       "open_km_estimated": false
     },
@@ -103,7 +103,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:59:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:41:00+01:00",
   "details": "json/ch/zermatt.details.json",
   "lift_history": "history/ch/zermatt.lifts.json",
   "season": null,
@@ -127,7 +127,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -149,6 +148,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

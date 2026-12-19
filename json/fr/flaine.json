@@ -13,9 +13,9 @@
   },
   "website": "https://www.flaine.com",
   "linked_area": "grand-massif",
-  "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.700886+01:00",
-  "status_from": "2026-12-18T13:41:36.883903+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.415510+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -26,59 +26,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 13,
-    "total": 23
+    "open": 0,
+    "total": 24
   },
   "slopes": {
-    "open": 28,
-    "total": 60,
-    "open_km": 39.5,
+    "open": null,
+    "total": 64,
+    "open_km": null,
     "total_km": 92,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 3,
-      "total": 3
-    },
-    "chairlift": {
-      "open": 5,
-      "total": 9
-    },
-    "drag_lift": {
-      "open": 3,
-      "total": 8
-    },
-    "gondola": {
-      "open": 2,
-      "total": 3
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 24,
-      "total": 33,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 4,
-      "total": 22,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 5,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/fr/flaine.details.json",
   "lift_history": "history/fr/flaine.lifts.json",
   "season": {
     "opens": {
@@ -124,9 +84,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -142,6 +105,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

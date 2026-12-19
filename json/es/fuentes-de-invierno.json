@@ -15,7 +15,7 @@
   },
   "website": "https://www.fuentesdeinvierno.com",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.709605+01:00",
+  "fetched_at": "2026-12-19T09:41:06.428639+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -79,7 +79,6 @@
   "lift_history": "history/es/fuentes-de-invierno.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -88,6 +87,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

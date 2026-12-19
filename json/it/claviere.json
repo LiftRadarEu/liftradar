@@ -14,8 +14,8 @@
   },
   "website": "https://www.vialattea.it/",
   "linked_area": "via-lattea",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.696964+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.409735+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,45 +27,45 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 8
   },
   "slopes": {
-    "open": 0,
+    "open": 36,
     "total": 55,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": null,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 4,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 12,
       "total": 18,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 23,
       "total": 35,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -101,7 +101,6 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-20T00:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -114,6 +113,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

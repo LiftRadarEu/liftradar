@@ -14,9 +14,9 @@
     "lon": 5.3218
   },
   "website": "https://www.lesstationsdeladrome.fr/stations/font-durle/",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701535+01:00",
-  "status_from": "2026-12-18T13:41:36.884474+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.416329+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -26,52 +26,17 @@
     "condition_type": null,
     "stations": []
   },
-  "lifts": {
-    "open": 0,
-    "total": 11
-  },
+  "lifts": null,
   "slopes": {
-    "open": 0,
-    "total": 27,
-    "open_km": 0.0,
+    "open": null,
+    "total": null,
+    "open_km": null,
     "total_km": 16,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 0,
-      "total": 2
-    },
-    "drag_lift": {
-      "open": 0,
-      "total": 9
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 22,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 4,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 1,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/fr/font-d-urle.details.json",
   "lift_history": "history/fr/font-d-urle.lifts.json",
   "season": {
     "opens": {
@@ -105,9 +70,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -119,6 +87,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

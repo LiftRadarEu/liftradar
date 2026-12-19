@@ -14,11 +14,11 @@
     "lon": 6.6549
   },
   "website": "https://www.rocdenfer.com",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.702082+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.417134+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 100,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2025-12-01",
@@ -37,54 +37,54 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 6,
     "total": 15
   },
   "slopes": {
-    "open": 0,
+    "open": 5,
     "total": 32,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 51,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
-      "open": 0,
+      "open": 2,
       "total": 10
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 3,
       "total": 16,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 14,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:11:08.996000+01:00",
+  "lifts_updated_at": "2026-12-19T09:30:01.320000+01:00",
   "details": "json/fr/roc-d-enfer.details.json",
   "lift_history": "history/fr/roc-d-enfer.lifts.json",
   "season": {
@@ -131,7 +131,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -144,6 +143,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zauchensee-flachauwinkl",
   "country": "at",
-  "fetched_at": "2026-12-19T08:57:44.305884+01:00",
+  "fetched_at": "2026-12-19T09:41:10.943348+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -202,6 +202,21 @@
       "stations": null
     },
     {
+      "id": "lift-weltcupexpress",
+      "ref": null,
+      "name": "Weltcupexpress",
+      "type": "funicular",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 120,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2110,
+      "map_top_m": 2178,
+      "stations": null
+    },
+    {
       "id": "lift-ubungslift-see",
       "ref": null,
       "name": "Übungslift See",
@@ -229,21 +244,6 @@
       "top_m": null,
       "map_bottom_m": 1746,
       "map_top_m": 1920,
-      "stations": null
-    },
-    {
-      "id": "lift-weltcupexpress",
-      "ref": null,
-      "name": "Weltcupexpress",
-      "type": "funicular",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 120,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2110,
-      "map_top_m": 2178,
       "stations": null
     }
   ],

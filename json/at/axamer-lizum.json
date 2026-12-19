@@ -14,7 +14,7 @@
   },
   "website": "https://www.axamer-lizum.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:58:41.022708+01:00",
+  "fetched_at": "2026-12-19T09:42:30.282894+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -26,7 +26,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 2,
     "total": 9
   },
   "slopes": {
@@ -38,7 +38,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-19T07:34:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:57:00+01:00",
   "lift_history": "history/at/axamer-lizum.lifts.json",
   "season": null,
   "avalanche": {
@@ -68,7 +68,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -81,6 +80,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

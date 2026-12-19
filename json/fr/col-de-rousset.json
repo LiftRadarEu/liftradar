@@ -13,9 +13,9 @@
     "lon": 5.4192
   },
   "website": "https://www.lesstationsdeladrome.fr/stations/col-du-rousset/",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701522+01:00",
-  "status_from": "2026-12-18T13:41:36.884464+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.416312+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -25,54 +25,16 @@
     "condition_type": null,
     "stations": []
   },
-  "lifts": {
-    "open": 0,
-    "total": 11
-  },
+  "lifts": null,
   "slopes": {
-    "open": 0,
-    "total": 30,
-    "open_km": 0.0,
+    "open": null,
+    "total": 26,
+    "open_km": null,
     "total_km": 18,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 0,
-      "total": 1
-    },
-    "chairlift": {
-      "open": 0,
-      "total": 1
-    },
-    "drag_lift": {
-      "open": 0,
-      "total": 9
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 24,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 4,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 2,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": {
     "opens": {
@@ -106,9 +68,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -124,6 +89,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

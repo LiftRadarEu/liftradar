@@ -15,16 +15,16 @@
   },
   "website": "https://www.tvgd.ch",
   "linked_area": "villars-gryon-les-diablerets",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.695346+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.407563+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 10,
+    "valley_cm": 71,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
-    "condition": null,
-    "condition_type": null,
+    "condition": "mainly: hard / partially: powder",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "in place",
@@ -56,23 +56,23 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 8
   },
   "slopes": {
-    "open": 0,
+    "open": 4,
     "total": 11,
-    "open_km": 0.0,
+    "open_km": 10.7,
     "total_km": 25,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
@@ -80,22 +80,22 @@
       "total": 3
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 7,
-      "open_km": 0.0,
+      "open_km": 6.3,
       "total_km": 17,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": 4.4,
       "total_km": 8,
       "open_km_estimated": false
     },
@@ -107,7 +107,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:53:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:10:00+01:00",
   "details": "json/ch/les-diablerets.details.json",
   "lift_history": "history/ch/les-diablerets.lifts.json",
   "season": null,
@@ -132,7 +132,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -145,6 +144,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

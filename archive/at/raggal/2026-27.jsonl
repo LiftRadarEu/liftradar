@@ -4,3 +4,4 @@
 {"time":"2026-12-18T13:44:49+01:00"}
 {"time":"2026-12-19T08:24:35+01:00"}
 {"time":"2026-12-19T09:01:16+01:00"}
+{"time":"2026-12-19T09:45:21+01:00","report":{"id":"raggal","country":"at","name":"Raggal","aliases":["Skilifte Raggal","Großes Walsertal"],"region":"Vorarlberg","location":{"lat":47.1953,"lon":9.8919},"website":"http://www.skilifte-raggal.com/","status":"open","fetched_at":"2026-12-19T09:41:06.406018+01:00","status_from":null,"snow":{"mountain_cm":null,"valley_cm":null,"fresh_cm":null,"last_snowfall":null,"condition":null,"condition_type":null,"stations":[]},"lifts":{"open":1,"total":3},"slopes":null,"lifts_by_type":{"drag_lift":{"open":1,"total":3}},"slopes_by_difficulty":null,"lifts_updated_at":null,"details":"json/at/raggal.details.json","lift_history":"history/at/raggal.lifts.json","season":null,"avalanche":null,"source_details":{"conditions":[{"url":"https://www.walsertal.at/","attribution_required":null}],"resort_info":[]}}}

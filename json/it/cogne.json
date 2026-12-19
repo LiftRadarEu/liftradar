@@ -15,67 +15,67 @@
   },
   "website": "https://www.visitcogne.it",
   "ski_region": "valle-d-aosta",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.696491+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.409102+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 48,
+    "valley_cm": 15,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "compatta",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 4
   },
   "slopes": {
-    "open": 0,
+    "open": 3,
     "total": 8,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 9,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-15T08:20:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:20:00+01:00",
   "details": "json/it/cogne.details.json",
   "lift_history": "history/it/cogne.lifts.json",
   "season": null,
@@ -105,7 +105,6 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-20T00:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -123,6 +122,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

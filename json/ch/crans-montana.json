@@ -15,7 +15,7 @@
   },
   "website": "https://www.crans-montana.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.694893+01:00",
+  "fetched_at": "2026-12-19T09:41:06.406991+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 7,
+    "open": 15,
     "total": 24
   },
   "slopes": {
-    "open": 6,
+    "open": 25,
     "total": 73,
-    "open_km": 10.8,
+    "open_km": 57.2,
     "total_km": 140,
     "open_km_estimated": true
   },
@@ -62,37 +62,37 @@
       "total": 4
     },
     "chairlift": {
-      "open": 3,
+      "open": 6,
       "total": 7
     },
     "drag_lift": {
-      "open": 0,
+      "open": 4,
       "total": 9
     },
     "gondola": {
-      "open": 3,
+      "open": 4,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 10,
       "total": 16,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 13,
       "total": 36,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 2,
       "total": 10,
-      "open_km": 0.0,
+      "open_km": 7.8,
       "total_km": 29,
       "open_km_estimated": false
     },
@@ -111,7 +111,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:51:00+01:00",
+  "lifts_updated_at": "2026-12-19T09:39:00+01:00",
   "details": "json/ch/crans-montana.details.json",
   "lift_history": "history/ch/crans-montana.lifts.json",
   "season": {
@@ -147,7 +147,6 @@
     "valid_from": "2026-12-19T08:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -169,6 +168,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

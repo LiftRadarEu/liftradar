@@ -19,7 +19,7 @@
   },
   "website": "https://www.skiwelt.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:22:53.784894+01:00",
+  "fetched_at": "2026-12-19T09:43:28.916733+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -37,9 +37,9 @@
   "slopes": {
     "open": 173,
     "total": 224,
-    "open_km": 144.6,
+    "open_km": 211.0,
     "total_km": 275,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -119,13 +119,8 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.snowcard.tirol.at/",
-        "attribution_required": null
-      },
       {
         "url": "https://skimap.skiwelt.at/",
         "attribution_required": null
@@ -139,8 +134,11 @@
       {
         "url": "https://media.skiwelt.at/",
         "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

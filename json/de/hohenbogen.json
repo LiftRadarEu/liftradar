@@ -14,7 +14,7 @@
   },
   "website": "https://hohenbogen.de",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.705491+01:00",
+  "fetched_at": "2026-12-19T09:41:06.422527+01:00",
   "status_from": "2026-12-18T08:51:37.681231+01:00",
   "snow": {
     "mountain_cm": null,
@@ -81,7 +81,6 @@
   "lift_history": "history/de/hohenbogen.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [],
     "resort_info": [
@@ -90,6 +89,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

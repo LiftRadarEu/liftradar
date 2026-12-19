@@ -14,15 +14,15 @@
   },
   "website": "https://www.nesfjellet.no",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.283028+01:00",
+  "fetched_at": "2026-12-19T09:41:06.424719+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
     "valley_cm": 60,
-    "fresh_cm": 0,
+    "fresh_cm": 5,
     "last_snowfall": null,
-    "condition": "Deilig vårsnø",
-    "condition_type": "spring",
+    "condition": "Nysnø og nypreparert",
+    "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T12:49:29+01:00",
+  "lifts_updated_at": "2026-12-19T09:14:38+01:00",
   "details": "json/no/nesfjellet.details.json",
   "lift_history": "history/no/nesfjellet.lifts.json",
   "season": {
@@ -96,7 +96,6 @@
     }
   },
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -114,6 +113,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

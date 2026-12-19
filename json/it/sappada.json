@@ -15,8 +15,8 @@
   },
   "website": "https://www.sappadaski.it",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.697061+01:00",
-  "status_from": "2026-12-19T08:21:40.262859+01:00",
+  "fetched_at": "2026-12-19T09:41:06.409855+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -27,24 +27,20 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
-    "total": 8
+    "open": 5,
+    "total": 14
   },
   "slopes": {
     "open": 8,
-    "total": 16,
+    "total": 13,
     "open_km": 6.6,
     "total_km": 15,
     "open_km_estimated": false
   },
   "lifts_by_type": {
-    "chairlift": {
-      "open": 3,
-      "total": 5
-    },
-    "drag_lift": {
-      "open": 1,
-      "total": 3
+    "other": {
+      "open": 5,
+      "total": 14
     }
   },
   "slopes_by_difficulty": {
@@ -52,25 +48,25 @@
       "open": 4,
       "total": 6,
       "open_km": 3.4,
-      "total_km": 4,
+      "total_km": 5,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 4,
-      "total": 8,
+      "total": 6,
       "open_km": 3.2,
-      "total_km": 10,
+      "total_km": 5,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
-      "total": 2,
+      "total": 1,
       "open_km": 0.0,
-      "total_km": 2,
+      "total_km": 1,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T16:40:53+01:00",
+  "lifts_updated_at": null,
   "details": "json/it/sappada.details.json",
   "lift_history": "history/it/sappada.lifts.json",
   "season": null,
@@ -101,20 +97,17 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-20T00:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.turismofvg.it/",
+        "attribution_required": null
+      },
       {
         "url": "https://bollettini.aineva.it/",
         "attribution_required": null
       }
     ],
-    "resort_info": [
-      {
-        "url": "https://www.turismofvg.it/",
-        "attribution_required": null
-      }
-    ]
-  },
-  "errors": []
+    "resort_info": []
+  }
 }

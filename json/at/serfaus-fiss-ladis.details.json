@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "serfaus-fiss-ladis",
   "country": "at",
-  "fetched_at": "2026-12-19T08:23:21.071100+01:00",
+  "fetched_at": "2026-12-19T09:44:12.537721+01:00",
   "updated_at": null,
   "source": "https://www.serfaus-fiss-ladis.at/",
   "lifts": [
@@ -975,18 +975,6 @@
       "map_top_m": 2426
     },
     {
-      "id": "slope-126-tscheinabfahrt",
-      "ref": null,
-      "name": "126 Tscheinabfahrt",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1180,
-      "map_bottom_m": 1950,
-      "map_top_m": 2327
-    },
-    {
       "id": "slope-130-gampleabfahrt",
       "ref": null,
       "name": "130 Gampleabfahrt",
@@ -1693,6 +1681,18 @@
       "map_length_m": 1350,
       "map_bottom_m": 1966,
       "map_top_m": 2346
+    },
+    {
+      "id": "slope-126-tscheinabfahrt",
+      "ref": null,
+      "name": "126 Tscheinabfahrt",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 1180,
+      "map_bottom_m": 1950,
+      "map_top_m": 2327
     },
     {
       "id": "slope-127-lazid-x-dream",

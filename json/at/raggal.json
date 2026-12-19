@@ -13,8 +13,8 @@
     "lon": 9.8919
   },
   "website": "http://www.skilifte-raggal.com/",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.694231+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.406018+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 1,
     "total": 3
   },
   "slopes": null,
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 3
     }
   },
@@ -42,7 +42,6 @@
   "lift_history": "history/at/raggal.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -51,6 +50,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

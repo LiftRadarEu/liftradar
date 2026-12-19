@@ -14,7 +14,7 @@
   },
   "website": "https://www.lesorres.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.701902+01:00",
+  "fetched_at": "2026-12-19T09:41:06.416876+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,7 +30,7 @@
     "total": 16
   },
   "slopes": {
-    "open": 16,
+    "open": 17,
     "total": 37,
     "open_km": null,
     "total_km": 100,
@@ -52,7 +52,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 10,
+      "open": 11,
       "total": 15,
       "open_km": null,
       "total_km": null,
@@ -120,7 +120,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -133,6 +132,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

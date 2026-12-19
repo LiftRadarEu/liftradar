@@ -17,7 +17,7 @@
   "website": "https://www.schwemmalm.com",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.262192+01:00",
+  "fetched_at": "2026-12-19T09:41:06.409475+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,7 +29,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 8
   },
   "slopes": {
@@ -45,7 +45,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
@@ -111,7 +111,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -133,6 +132,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

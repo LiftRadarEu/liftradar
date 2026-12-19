@@ -14,8 +14,8 @@
   },
   "website": "https://www.fornidisopra.it",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.697048+01:00",
-  "status_from": "2026-12-19T08:21:40.262812+01:00",
+  "fetched_at": "2026-12-19T09:41:06.409833+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -26,54 +26,46 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
-    "total": 8
+    "open": 5,
+    "total": 14
   },
   "slopes": {
-    "open": 7,
-    "total": 14,
-    "open_km": 5.4,
+    "open": 10,
+    "total": 26,
+    "open_km": 8.5,
     "total_km": 13,
     "open_km_estimated": false
   },
   "lifts_by_type": {
-    "carpet": {
-      "open": 3,
-      "total": 3
-    },
-    "chairlift": {
-      "open": 3,
-      "total": 4
-    },
-    "drag_lift": {
-      "open": 1,
-      "total": 1
+    "other": {
+      "open": 5,
+      "total": 14
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
-      "total": 4,
-      "open_km": 0.7,
-      "total_km": 1,
+      "open": 6,
+      "total": 11,
+      "open_km": 3.2,
+      "total_km": 8,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
-      "total": 9,
-      "open_km": 4.7,
-      "total_km": 11,
+      "open": 2,
+      "total": 5,
+      "open_km": 3.1,
+      "total_km": 8,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
-      "total": 1,
-      "open_km": 0.0,
-      "total_km": 1,
+      "open": 2,
+      "total": 10,
+      "open_km": 2.2,
+      "total_km": 9,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T16:56:17+01:00",
+  "lifts_updated_at": null,
   "details": "json/it/forni-di-sopra.details.json",
   "lift_history": "history/it/forni-di-sopra.lifts.json",
   "season": null,
@@ -104,20 +96,17 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-20T00:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.turismofvg.it/",
+        "attribution_required": null
+      },
       {
         "url": "https://bollettini.aineva.it/",
         "attribution_required": null
       }
     ],
-    "resort_info": [
-      {
-        "url": "https://www.turismofvg.it/",
-        "attribution_required": null
-      }
-    ]
-  },
-  "errors": []
+    "resort_info": []
+  }
 }

@@ -16,13 +16,13 @@
   },
   "website": "https://www.bergbahn-pillersee.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:22:34.394066+01:00",
+  "fetched_at": "2026-12-19T09:42:49.477960+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-03-17",
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -112,13 +112,8 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.snowcard.tirol.at/",
-        "attribution_required": null
-      },
       {
         "url": "https://www.bergbahn-pillersee.com/",
         "attribution_required": null
@@ -134,6 +129,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

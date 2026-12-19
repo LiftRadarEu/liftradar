@@ -16,19 +16,19 @@
   },
   "website": "https://www.stjakob-ski.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:23:24.569808+01:00",
+  "fetched_at": "2026-12-19T09:44:16.038704+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
     "valley_cm": 40,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-11",
+    "last_snowfall": "2026-12-18",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 4,
     "total": 7
   },
   "slopes": {
@@ -40,7 +40,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T17:03:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:15:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-27",
@@ -69,7 +69,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -87,6 +86,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

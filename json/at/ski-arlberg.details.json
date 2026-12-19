@@ -2,10 +2,25 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ski-arlberg",
   "country": "at",
-  "fetched_at": "2026-12-19T08:57:40.694435+01:00",
+  "fetched_at": "2026-12-19T09:41:06.406306+01:00",
   "updated_at": null,
   "source": "https://www.skiarlberg.at/",
   "lifts": [
+    {
+      "id": "lift-albonabahn-i",
+      "ref": null,
+      "name": "Albonabahn I",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1140,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1403,
+      "map_top_m": 1844,
+      "stations": null
+    },
     {
       "id": "lift-albonabahn-ii",
       "ref": null,
@@ -79,6 +94,21 @@
       "top_m": null,
       "map_bottom_m": 1306,
       "map_top_m": 2079,
+      "stations": null
+    },
+    {
+      "id": "lift-gampbergbahn",
+      "ref": null,
+      "name": "Gampbergbahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1140,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2001,
+      "map_top_m": 2395,
       "stations": null
     },
     {
@@ -292,6 +322,21 @@
       "stations": null
     },
     {
+      "id": "lift-riffelbahn-ii",
+      "ref": null,
+      "name": "Riffelbahn II",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 840,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2289,
+      "map_top_m": 2641,
+      "stations": null
+    },
+    {
       "id": "lift-salzbodenlift",
       "ref": null,
       "name": "Salzbödenlift",
@@ -502,21 +547,6 @@
       "stations": null
     },
     {
-      "id": "lift-albonabahn-i",
-      "ref": null,
-      "name": "Albonabahn I",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1140,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1403,
-      "map_top_m": 1844,
-      "stations": null
-    },
-    {
       "id": "lift-albonagratbahn",
       "ref": null,
       "name": "Albonagratbahn",
@@ -532,21 +562,6 @@
       "stations": null
     },
     {
-      "id": "lift-gampbergbahn",
-      "ref": null,
-      "name": "Gampbergbahn",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1140,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2001,
-      "map_top_m": 2395,
-      "stations": null
-    },
-    {
       "id": "lift-nasserein-kinderpark-ubungslift",
       "ref": null,
       "name": "Nasserein-Kinderpark (Übungslift)",
@@ -559,21 +574,6 @@
       "top_m": null,
       "map_bottom_m": 1302,
       "map_top_m": 1312,
-      "stations": null
-    },
-    {
-      "id": "lift-riffelbahn-ii",
-      "ref": null,
-      "name": "Riffelbahn II",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 840,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2289,
-      "map_top_m": 2641,
       "stations": null
     },
     {
@@ -1296,6 +1296,66 @@
       "map_top_m": 2026
     },
     {
+      "id": "slope-3-wannele",
+      "ref": null,
+      "name": "3 Wannele",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1400,
+      "map_bottom_m": 1837,
+      "map_top_m": 2389
+    },
+    {
+      "id": "slope-5-gampberg-direkte",
+      "ref": null,
+      "name": "5 Gampberg Direkte",
+      "difficulty": "difficult",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 740,
+      "map_bottom_m": 2111,
+      "map_top_m": 2395
+    },
+    {
+      "id": "slope-6-gampberg",
+      "ref": null,
+      "name": "6 Gampberg",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1980,
+      "map_bottom_m": 2004,
+      "map_top_m": 2395
+    },
+    {
+      "id": "slope-7-restauranthang",
+      "ref": null,
+      "name": "7 Restauranthang",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 430,
+      "map_bottom_m": 2047,
+      "map_top_m": 2201
+    },
+    {
+      "id": "slope-8-gampbergloch",
+      "ref": null,
+      "name": "8 Gampbergloch",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-9-ubungswiese",
       "ref": null,
       "name": "9 Übungswiese",
@@ -1366,6 +1426,18 @@
       "map_length_m": 1030,
       "map_bottom_m": 2214,
       "map_top_m": 2421
+    },
+    {
+      "id": "slope-16-riffelscharte",
+      "ref": null,
+      "name": "16 Riffelscharte",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 650,
+      "map_bottom_m": 2424,
+      "map_top_m": 2641
     },
     {
       "id": "slope-25-hinterer-stock",
@@ -1534,6 +1606,18 @@
       "map_length_m": 950,
       "map_bottom_m": 1972,
       "map_top_m": 2083
+    },
+    {
+      "id": "slope-54-oberloch",
+      "ref": null,
+      "name": "54 Oberloch",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 650,
+      "map_bottom_m": 1882,
+      "map_top_m": 2026
     },
     {
       "id": "slope-55-steissbachtal",
@@ -1776,6 +1860,18 @@
       "map_top_m": 2245
     },
     {
+      "id": "slope-90-mattunjoch",
+      "ref": null,
+      "name": "90 Mattunjoch",
+      "difficulty": "ski_route",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2370,
+      "map_bottom_m": 1810,
+      "map_top_m": 2579
+    },
+    {
       "id": "slope-92-vallugagrat",
       "ref": null,
       "name": "92 Vallugagrat",
@@ -1932,18 +2028,6 @@
       "map_top_m": 2111
     },
     {
-      "id": "slope-3-wannele",
-      "ref": null,
-      "name": "3 Wannele",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1400,
-      "map_bottom_m": 1837,
-      "map_top_m": 2389
-    },
-    {
       "id": "slope-4-tobelroute",
       "ref": null,
       "name": "4 Tobelroute",
@@ -1956,54 +2040,6 @@
       "map_top_m": 2111
     },
     {
-      "id": "slope-5-gampberg-direkte",
-      "ref": null,
-      "name": "5 Gampberg Direkte",
-      "difficulty": "difficult",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 740,
-      "map_bottom_m": 2111,
-      "map_top_m": 2395
-    },
-    {
-      "id": "slope-6-gampberg",
-      "ref": null,
-      "name": "6 Gampberg",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1980,
-      "map_bottom_m": 2004,
-      "map_top_m": 2395
-    },
-    {
-      "id": "slope-7-restauranthang",
-      "ref": null,
-      "name": "7 Restauranthang",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 430,
-      "map_bottom_m": 2047,
-      "map_top_m": 2201
-    },
-    {
-      "id": "slope-8-gampbergloch",
-      "ref": null,
-      "name": "8 Gampbergloch",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "slope-12-stanton-speed",
       "ref": null,
       "name": "12 Stanton Speed",
@@ -2014,18 +2050,6 @@
       "map_length_m": 290,
       "map_bottom_m": 1913,
       "map_top_m": 1980
-    },
-    {
-      "id": "slope-16-riffelscharte",
-      "ref": null,
-      "name": "16 Riffelscharte",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 650,
-      "map_bottom_m": 2424,
-      "map_top_m": 2641
     },
     {
       "id": "slope-30-platti-standard",
@@ -2088,18 +2112,6 @@
       "map_top_m": 2313
     },
     {
-      "id": "slope-54-oberloch",
-      "ref": null,
-      "name": "54 Oberloch",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 650,
-      "map_bottom_m": 1882,
-      "map_top_m": 2026
-    },
-    {
       "id": "slope-62-tanzboden-direkte",
       "ref": null,
       "name": "62 Tanzböden Direkte",
@@ -2122,18 +2134,6 @@
       "map_length_m": 1250,
       "map_bottom_m": 1932,
       "map_top_m": 2249
-    },
-    {
-      "id": "slope-90-mattunjoch",
-      "ref": null,
-      "name": "90 Mattunjoch",
-      "difficulty": "ski_route",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 2370,
-      "map_bottom_m": 1810,
-      "map_top_m": 2579
     },
     {
       "id": "slope-91-knoppenkar",

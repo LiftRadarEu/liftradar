@@ -15,7 +15,7 @@
   },
   "website": "https://www.ski-pelvoux.com",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.702518+01:00",
+  "fetched_at": "2026-12-19T09:41:06.417867+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -89,7 +89,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:47:01.254000+01:00",
+  "lifts_updated_at": "2026-12-19T09:23:28.845000+01:00",
   "details": "json/fr/pelvoux-vallouise.details.json",
   "lift_history": "history/fr/pelvoux-vallouise.lifts.json",
   "season": null,
@@ -129,7 +129,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -147,6 +146,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

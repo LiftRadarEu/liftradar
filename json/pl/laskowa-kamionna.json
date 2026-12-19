@@ -15,7 +15,7 @@
   },
   "website": "https://www.laskowa-ski.pl",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.699916+01:00",
+  "fetched_at": "2026-12-19T09:41:06.414080+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -79,7 +79,6 @@
   "lift_history": "history/pl/laskowa-kamionna.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -88,6 +87,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

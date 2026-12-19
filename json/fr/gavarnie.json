@@ -14,9 +14,9 @@
     "lon": -0.0094
   },
   "website": "https://www.ski-gavarnie.com",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701352+01:00",
-  "status_from": "2026-12-18T13:41:36.884313+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.416095+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -31,47 +31,15 @@
     "total": 8
   },
   "slopes": {
-    "open": 0,
-    "total": 26,
-    "open_km": 0.0,
+    "open": null,
+    "total": 27,
+    "open_km": null,
     "total_km": 33,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "chairlift": {
-      "open": 0,
-      "total": 2
-    },
-    "drag_lift": {
-      "open": 0,
-      "total": 6
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 14,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 7,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 5,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/fr/gavarnie.details.json",
   "lift_history": "history/fr/gavarnie.lifts.json",
   "season": null,
   "avalanche": {
@@ -98,9 +66,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -112,6 +83,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

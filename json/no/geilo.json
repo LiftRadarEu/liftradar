@@ -13,7 +13,7 @@
   },
   "website": "https://www.skigeilo.no",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.706629+01:00",
+  "fetched_at": "2026-12-19T09:41:06.424363+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
@@ -29,7 +29,7 @@
     "total": 20
   },
   "slopes": {
-    "open": 14,
+    "open": 15,
     "total": 46,
     "open_km": null,
     "total_km": 34,
@@ -62,7 +62,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 14,
       "open_km": null,
       "total_km": null,
@@ -111,7 +111,6 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-19T23:59:59+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -129,6 +128,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

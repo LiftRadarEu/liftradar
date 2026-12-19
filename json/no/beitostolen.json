@@ -14,12 +14,12 @@
   },
   "website": "https://www.beitostolen.com/",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.282924+01:00",
+  "fetched_at": "2026-12-19T09:41:06.424625+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 15,
+    "mountain_cm": 31,
     "valley_cm": null,
-    "fresh_cm": 0,
+    "fresh_cm": 16,
     "last_snowfall": null,
     "condition": "Faste og fine forhold",
     "condition_type": "packed",
@@ -73,7 +73,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:13:08+01:00",
+  "lifts_updated_at": "2026-12-19T09:12:23+01:00",
   "details": "json/no/beitostolen.details.json",
   "lift_history": "history/no/beitostolen.lifts.json",
   "season": {
@@ -109,7 +109,6 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-19T23:59:59+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -131,6 +130,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

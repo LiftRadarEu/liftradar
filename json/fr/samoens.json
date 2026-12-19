@@ -14,9 +14,9 @@
   },
   "website": "https://www.grand-massif.com",
   "linked_area": "grand-massif",
-  "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.700902+01:00",
-  "status_from": "2026-12-18T13:41:36.883915+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.415533+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -27,59 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
-    "total": 12
+    "open": 0,
+    "total": 15
   },
-  "slopes": {
-    "open": 17,
-    "total": 33,
-    "open_km": null,
-    "total_km": null,
-    "open_km_estimated": false
-  },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 1,
-      "total": 1
-    },
-    "chairlift": {
-      "open": 2,
-      "total": 4
-    },
-    "drag_lift": {
-      "open": 1,
-      "total": 5
-    },
-    "gondola": {
-      "open": 1,
-      "total": 2
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 10,
-      "total": 18,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 5,
-      "total": 10,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 2,
-      "total": 5,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "slopes": null,
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/fr/samoens.details.json",
   "lift_history": "history/fr/samoens.lifts.json",
   "season": {
     "opens": {
@@ -125,9 +79,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -139,6 +96,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

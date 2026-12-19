@@ -17,7 +17,7 @@
   "website": "https://www.hintertuxergletscher.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.690123+01:00",
+  "fetched_at": "2026-12-19T09:41:06.400694+01:00",
   "status_from": "2026-12-19T08:21:40.250253+01:00",
   "snow": {
     "mountain_cm": 100,
@@ -32,7 +32,7 @@
         "elevation_m": 3250,
         "depth_cm": 100,
         "fresh_cm": null,
-        "temperature_c": -7.5,
+        "temperature_c": -7.4,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
@@ -41,7 +41,7 @@
         "elevation_m": 2660,
         "depth_cm": 80,
         "fresh_cm": null,
-        "temperature_c": -4.4,
+        "temperature_c": -4.8,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
@@ -50,7 +50,7 @@
         "elevation_m": 2100,
         "depth_cm": 65,
         "fresh_cm": null,
-        "temperature_c": 0.2,
+        "temperature_c": -0.1,
         "condition": "grippy",
         "condition_type": "packed"
       }
@@ -153,7 +153,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -166,6 +165,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

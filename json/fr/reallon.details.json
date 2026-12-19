@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "reallon",
   "country": "fr",
-  "fetched_at": "2026-12-19T08:57:40.702597+01:00",
-  "updated_at": "2026-12-16T14:35:55.786000+01:00",
+  "fetched_at": "2026-12-19T09:41:06.418000+01:00",
+  "updated_at": "2026-12-19T09:38:51.529000+01:00",
   "source": "https://www.reallon-ski.com/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "Tapis débutant du Jas d’Estive",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -275,7 +275,7 @@
       "name": "Jas d'Estive",
       "difficulty": "easy",
       "colour": "green",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

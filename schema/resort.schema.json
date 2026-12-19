@@ -888,26 +888,8 @@
       ],
       "default": null
     },
-    "sources": {
-      "deprecated": true,
-      "description": "Deprecated, always empty, removed on 19 December 2026: use `source_details`, which says which pages give current conditions and which only the resort's fixed information, and whether each asks for attribution.",
-      "items": {
-        "type": "string"
-      },
-      "title": "Sources",
-      "type": "array"
-    },
     "source_details": {
       "$ref": "#/$defs/SourceDetails"
-    },
-    "errors": {
-      "deprecated": true,
-      "description": "Deprecated, always empty, removed on 19 December 2026: what failed is in the run logs in logs/ on the data branch.",
-      "items": {
-        "type": "string"
-      },
-      "title": "Errors",
-      "type": "array"
     }
   },
   "required": [
@@ -930,7 +912,6 @@
     "lifts_updated_at",
     "season",
     "avalanche",
-    "sources",
     "source_details"
   ],
   "title": "Snow conditions for one resort",

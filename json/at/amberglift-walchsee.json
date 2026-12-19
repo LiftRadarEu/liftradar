@@ -14,8 +14,8 @@
   },
   "website": "https://www.amberglift.at",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:58:38.320482+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-19T09:42:31.694912+01:00",
+  "status_from": "2026-12-19T08:58:38.320482+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -77,13 +77,8 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.snowcard.tirol.at/",
-        "attribution_required": null
-      },
       {
         "url": "https://avalanche.report/",
         "attribution_required": null
@@ -95,6 +90,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

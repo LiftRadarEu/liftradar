@@ -14,11 +14,11 @@
   },
   "website": "https://www.kasurila.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.279834+01:00",
+  "fetched_at": "2026-12-19T09:41:06.422021+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": 9,
+    "valley_cm": 10,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -27,7 +27,7 @@
       {
         "name": "Kuopio Savilahti (FMI)",
         "elevation_m": null,
-        "depth_cm": 9,
+        "depth_cm": 10,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -51,7 +51,6 @@
   "lifts_updated_at": null,
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -68,6 +67,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

@@ -14,9 +14,9 @@
   },
   "website": "https://www.lesgets.com",
   "linked_area": "portes-du-soleil",
-  "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.700961+01:00",
-  "status_from": "2026-12-18T13:41:36.883966+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.415608+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -27,55 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
-    "total": 20
+    "open": 0,
+    "total": 31
   },
   "slopes": {
-    "open": 3,
-    "total": 32,
-    "open_km": 11.5,
+    "open": null,
+    "total": null,
+    "open_km": null,
     "total_km": 63,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "chairlift": {
-      "open": 1,
-      "total": 12
-    },
-    "drag_lift": {
-      "open": 0,
-      "total": 6
-    },
-    "gondola": {
-      "open": 1,
-      "total": 2
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 3,
-      "total": 17,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 7,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 8,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-18T13:40:02+01:00",
-  "details": "json/fr/les-gets.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": null,
   "lift_history": "history/fr/les-gets.lifts.json",
   "season": {
     "opens": {
@@ -121,9 +85,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -135,6 +102,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

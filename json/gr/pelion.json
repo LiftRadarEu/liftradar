@@ -18,7 +18,7 @@
   },
   "website": "https://pelionskicentre.gr",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.710482+01:00",
+  "fetched_at": "2026-12-19T09:41:06.429910+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -64,7 +64,6 @@
   "lift_history": "history/gr/pelion.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -78,6 +77,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

@@ -14,11 +14,11 @@
   },
   "website": "https://www.levi.fi",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.704792+01:00",
+  "fetched_at": "2026-12-19T09:41:06.421600+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": 24,
+    "valley_cm": 23,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -27,7 +27,7 @@
       {
         "name": "Kittilä Pakatti (FMI)",
         "elevation_m": null,
-        "depth_cm": 24,
+        "depth_cm": 23,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -73,7 +73,6 @@
   "lifts_updated_at": null,
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -91,6 +90,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

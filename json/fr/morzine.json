@@ -14,9 +14,9 @@
   },
   "website": "https://www.morzine-avoriaz.com",
   "linked_area": "portes-du-soleil",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.700987+01:00",
-  "status_from": "2026-12-18T13:41:36.883993+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T09:41:06.415643+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -28,58 +28,18 @@
   },
   "lifts": {
     "open": 0,
-    "total": 15
+    "total": 19
   },
   "slopes": {
-    "open": 0,
-    "total": 10,
-    "open_km": 0.0,
+    "open": null,
+    "total": null,
+    "open_km": null,
     "total_km": 33,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 0,
-      "total": 1
-    },
-    "chairlift": {
-      "open": 0,
-      "total": 9
-    },
-    "drag_lift": {
-      "open": 0,
-      "total": 3
-    },
-    "gondola": {
-      "open": 0,
-      "total": 2
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 7,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 1,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 2,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-18T13:40:02+01:00",
-  "details": "json/fr/morzine.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": null,
   "lift_history": "history/fr/morzine.lifts.json",
   "season": {
     "opens": {
@@ -125,9 +85,12 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
+      {
+        "url": "https://www.lumiplan.com/",
+        "attribution_required": true
+      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null
@@ -139,6 +102,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

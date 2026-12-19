@@ -14,7 +14,7 @@
   },
   "website": "https://pirineu365.cat/lamolina/inici/",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.709439+01:00",
+  "fetched_at": "2026-12-19T09:41:06.428373+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -99,7 +99,6 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-19T23:59:59.999999+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -117,6 +116,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

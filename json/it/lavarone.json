@@ -16,13 +16,13 @@
   "website": "https://www.alpecimbra.it",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.261596+01:00",
+  "fetched_at": "2026-12-19T09:41:06.409250+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
+    "mountain_cm": 40,
     "valley_cm": 20,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-26",
+    "last_snowfall": "2026-12-18",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -104,7 +104,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -122,6 +121,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

@@ -12,7 +12,7 @@
   "website": "https://www.prazsurarly.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.271530+01:00",
+  "fetched_at": "2026-12-19T09:41:06.415079+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,7 +28,7 @@
     "total": 11
   },
   "slopes": {
-    "open": 13,
+    "open": 12,
     "total": 26,
     "open_km": null,
     "total_km": 34,
@@ -46,7 +46,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 5,
       "total": 16,
       "open_km": null,
       "total_km": null,
@@ -102,7 +102,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -120,6 +119,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

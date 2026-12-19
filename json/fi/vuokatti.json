@@ -14,11 +14,11 @@
   },
   "website": "https://vuokatti.fi",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.704954+01:00",
+  "fetched_at": "2026-12-19T09:41:06.421815+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": 12,
+    "valley_cm": 13,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -27,7 +27,7 @@
       {
         "name": "Sotkamo Kuolaniemi (FMI)",
         "elevation_m": null,
-        "depth_cm": 12,
+        "depth_cm": 13,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -36,13 +36,13 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 8,
     "total": 10
   },
   "slopes": {
-    "open": 5,
+    "open": 7,
     "total": 17,
-    "open_km": 1.6,
+    "open_km": 3.0,
     "total_km": 11,
     "open_km_estimated": false
   },
@@ -52,11 +52,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "drag_lift": {
-      "open": 2,
+      "open": 4,
       "total": 5
     },
     "other": {
@@ -68,7 +68,6 @@
   "lifts_updated_at": null,
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -85,6 +84,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

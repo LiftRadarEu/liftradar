@@ -13,8 +13,8 @@
     "lon": 6.6817
   },
   "website": "https://www.sauze.com",
-  "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.701225+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T09:41:06.415931+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 20
   },
   "slopes": {
-    "open": 0,
+    "open": 6,
     "total": 35,
-    "open_km": 0.0,
+    "open_km": 8.0,
     "total_km": 39,
     "open_km_estimated": false
   },
@@ -42,26 +42,26 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 3
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 16
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 4,
       "total": 14,
-      "open_km": 0.0,
+      "open_km": 6.2,
       "total_km": 17,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 17,
-      "open_km": 0.0,
+      "open_km": 1.8,
       "total_km": 19,
       "open_km_estimated": false
     },
@@ -108,7 +108,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -121,6 +120,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

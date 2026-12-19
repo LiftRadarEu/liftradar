@@ -18,13 +18,13 @@
   },
   "website": "https://www.skijuwel.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:22:13.898034+01:00",
+  "fetched_at": "2026-12-19T09:41:58.088516+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 100,
-    "valley_cm": 45,
+    "mountain_cm": 85,
+    "valley_cm": 20,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-15",
+    "last_snowfall": "2026-12-14",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -36,7 +36,7 @@
   "slopes": {
     "open": 57,
     "total": 74,
-    "open_km": 87.3,
+    "open_km": 82.3,
     "total_km": 114,
     "open_km_estimated": false
   },
@@ -119,7 +119,6 @@
     "valid_from": "2026-12-18T17:00:00+01:00",
     "valid_until": "2026-12-19T17:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -136,6 +135,5 @@
       }
     ],
     "resort_info": []
-  },
-  "errors": []
+  }
 }

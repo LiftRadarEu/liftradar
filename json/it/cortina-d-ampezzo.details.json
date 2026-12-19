@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "cortina-d-ampezzo",
   "country": "it",
-  "fetched_at": "2026-12-19T08:21:40.260277+01:00",
-  "updated_at": "2026-12-18T17:20:15.540089+01:00",
+  "fetched_at": "2026-12-19T09:41:06.408615+01:00",
+  "updated_at": "2026-12-19T09:20:12.487353+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -644,7 +644,7 @@
       "ref": null,
       "name": "Skyline Cortina",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 4498,
       "map_length_m": 2480,
       "capacity_per_hour": 1800,
@@ -1034,7 +1034,7 @@
       "name": "Col Drusciè B",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1428,
       "map_length_m": 1570,
       "map_bottom_m": 1431,

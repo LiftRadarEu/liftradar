@@ -14,7 +14,7 @@
   },
   "website": "https://matese.ski/",
   "status": "closed",
-  "fetched_at": "2026-12-19T08:57:40.697842+01:00",
+  "fetched_at": "2026-12-19T09:41:06.410956+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -64,7 +64,6 @@
   "lift_history": "history/it/campitello-matese.lifts.json",
   "season": null,
   "avalanche": null,
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -78,6 +77,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

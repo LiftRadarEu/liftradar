@@ -16,7 +16,7 @@
   },
   "website": "https://www.alpedhuez.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:57:40.701648+01:00",
+  "fetched_at": "2026-12-19T09:41:06.416478+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 190,
@@ -92,31 +92,31 @@
     ]
   },
   "lifts": {
-    "open": 26,
+    "open": 55,
     "total": 61
   },
   "slopes": {
-    "open": 41,
+    "open": 71,
     "total": 108,
-    "open_km": 95.7,
+    "open_km": 170.5,
     "total_km": 250,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 3,
       "total": 3
     },
     "carpet": {
-      "open": 6,
+      "open": 10,
       "total": 10
     },
     "chairlift": {
-      "open": 5,
+      "open": 16,
       "total": 19
     },
     "drag_lift": {
-      "open": 3,
+      "open": 12,
       "total": 15
     },
     "funicular": {
@@ -124,27 +124,27 @@
       "total": 1
     },
     "gondola": {
-      "open": 10,
+      "open": 13,
       "total": 13
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 27,
+      "open": 50,
       "total": 67,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 13,
+      "open": 17,
       "total": 25,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 4,
       "total": 16,
       "open_km": null,
       "total_km": null,
@@ -198,7 +198,6 @@
     "valid_from": "2026-12-18T16:00:00+01:00",
     "valid_until": "2026-12-19T18:00:00+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -224,6 +223,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }

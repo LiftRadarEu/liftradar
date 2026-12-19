@@ -13,7 +13,7 @@
   },
   "website": "https://www.alpinco.com/no/oppdal",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.282714+01:00",
+  "fetched_at": "2026-12-19T09:41:06.424415+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -25,13 +25,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 6,
     "total": 15
   },
   "slopes": {
-    "open": 2,
+    "open": 6,
     "total": 34,
-    "open_km": 2.2,
+    "open_km": 5.4,
     "total_km": 41,
     "open_km_estimated": true
   },
@@ -45,24 +45,24 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 0,
+      "open": 4,
       "total": 9
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 3,
       "total": 25,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 3,
       "total": 5,
       "open_km": null,
       "total_km": null,
@@ -111,7 +111,6 @@
     "valid_from": "2026-12-19T00:00:00+01:00",
     "valid_until": "2026-12-19T23:59:59+01:00"
   },
-  "sources": [],
   "source_details": {
     "conditions": [
       {
@@ -133,6 +132,5 @@
         "attribution_required": null
       }
     ]
-  },
-  "errors": []
+  }
 }
