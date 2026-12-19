@@ -14,10 +14,10 @@
   "website": "https://www.regiondentsdumidi.ch",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.878989+01:00",
+  "fetched_at": "2026-12-19T08:57:40.695486+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 74,
+    "mountain_cm": 73,
     "valley_cm": 5,
     "fresh_cm": 0,
     "last_snowfall": null,
@@ -27,7 +27,7 @@
       {
         "name": "Les Collines (SLF)",
         "elevation_m": 2022,
-        "depth_cm": 74,
+        "depth_cm": 73,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -45,27 +45,27 @@
     ]
   },
   "lifts": {
-    "open": 10,
+    "open": 4,
     "total": 17
   },
   "slopes": {
-    "open": 19,
+    "open": 11,
     "total": 31,
-    "open_km": 27.1,
+    "open_km": 15.6,
     "total_km": 46,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
-      "open": 4,
+      "open": 1,
       "total": 5
     },
     "drag_lift": {
-      "open": 4,
+      "open": 2,
       "total": 10
     },
     "gondola": {
@@ -75,14 +75,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 9,
+      "open": 6,
       "total": 18,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 5,
       "total": 10,
       "open_km": null,
       "total_km": null,
@@ -96,7 +96,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T09:42:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:48:00+01:00",
   "details": "json/ch/morgins.details.json",
   "lift_history": "history/ch/morgins.lifts.json",
   "season": null,
@@ -117,9 +117,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

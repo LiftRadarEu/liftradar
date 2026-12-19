@@ -16,8 +16,8 @@
   },
   "website": "https://www.pitztaler-gletscher.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.250688+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-19T08:57:40.690521+01:00",
+  "status_from": "2026-12-19T08:21:40.250688+01:00",
   "snow": {
     "mountain_cm": 170,
     "valley_cm": 80,
@@ -166,10 +166,6 @@
       {
         "url": "https://www.pitztaler-gletscher.at/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

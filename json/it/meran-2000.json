@@ -17,7 +17,7 @@
   "website": "https://www.meran2000.com",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.261966+01:00",
+  "fetched_at": "2026-12-19T08:57:40.696716+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 36,
@@ -61,8 +61,8 @@
     "total": 7
   },
   "slopes": {
-    "open": 7,
-    "total": 11,
+    "open": 10,
+    "total": 13,
     "open_km": null,
     "total_km": 40,
     "open_km_estimated": false
@@ -119,10 +119,6 @@
       {
         "url": "https://opendatahub.com/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

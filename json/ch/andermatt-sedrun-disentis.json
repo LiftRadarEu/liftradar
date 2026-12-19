@@ -16,8 +16,8 @@
   },
   "website": "https://www.andermatt-sedrun-disentis.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.259837+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-19T08:57:40.695913+01:00",
+  "status_from": "2026-12-19T08:21:40.259837+01:00",
   "snow": {
     "mountain_cm": 64,
     "valley_cm": 35,
@@ -127,10 +127,6 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
-      },
-      {
         "url": "https://www.slf.ch/en/services-and-products/slf-data-service",
         "attribution_required": null
       }
@@ -138,10 +134,6 @@
     "resort_info": [
       {
         "url": "https://andermatt-sedrun-disentis.ch/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

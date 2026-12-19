@@ -15,7 +15,7 @@
   },
   "website": "https://www.kaunertaler-gletscher.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.250660+01:00",
+  "fetched_at": "2026-12-19T08:57:40.690501+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 180,
@@ -55,13 +55,13 @@
     ]
   },
   "lifts": {
-    "open": 7,
+    "open": 5,
     "total": 10
   },
   "slopes": {
-    "open": 13,
+    "open": 9,
     "total": 21,
-    "open_km": 20.6,
+    "open_km": 14.9,
     "total_km": 55,
     "open_km_estimated": false
   },
@@ -79,22 +79,22 @@
       "total": 4
     },
     "gondola": {
-      "open": 3,
+      "open": 1,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 4,
       "total": 9,
-      "open_km": 6.9,
+      "open_km": 5.9,
       "total_km": 11,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 7,
+      "open": 4,
       "total": 7,
-      "open_km": 10.8,
+      "open_km": 6.2,
       "total_km": 11,
       "open_km_estimated": false
     },

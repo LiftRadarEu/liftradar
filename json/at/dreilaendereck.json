@@ -16,7 +16,7 @@
   },
   "website": "https://www.3laendereck.at",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:42:21.459409+01:00",
+  "fetched_at": "2026-12-19T08:59:00.102765+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,50 +29,18 @@
   },
   "lifts": {
     "open": 0,
-    "total": 6
+    "total": 7
   },
   "slopes": {
-    "open": 0,
-    "total": 9,
+    "open": null,
+    "total": null,
     "open_km": 0.0,
     "total_km": 15,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "chairlift": {
-      "open": 0,
-      "total": 1
-    },
-    "drag_lift": {
-      "open": 0,
-      "total": 5
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 6,
-      "open_km": 0.0,
-      "total_km": 5,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 2,
-      "open_km": 0.0,
-      "total_km": 6,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 1,
-      "open_km": 0.0,
-      "total_km": 1,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-15T15:15:50+01:00",
-  "details": "json/at/dreilaendereck.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": "2026-12-19T08:27:35+01:00",
   "lift_history": "history/at/dreilaendereck.lifts.json",
   "season": null,
   "avalanche": null,
@@ -82,10 +50,6 @@
       {
         "url": "https://www.kaernten.at/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       }
     ],
     "resort_info": [

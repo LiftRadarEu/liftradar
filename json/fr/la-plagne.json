@@ -16,8 +16,8 @@
   },
   "website": "https://www.la-plagne.com",
   "linked_area": "paradiski",
-  "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.883497+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-19T08:57:40.700456+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,57 +29,57 @@
     "stations": []
   },
   "lifts": {
-    "open": 70,
+    "open": 0,
     "total": 77
   },
   "slopes": {
-    "open": 107,
+    "open": 0,
     "total": 139,
-    "open_km": 171.3,
+    "open_km": 0.0,
     "total_km": 225,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 0,
       "total": 3
     },
     "carpet": {
-      "open": 5,
+      "open": 0,
       "total": 5
     },
     "chairlift": {
-      "open": 29,
+      "open": 0,
       "total": 29
     },
     "drag_lift": {
-      "open": 20,
+      "open": 0,
       "total": 27
     },
     "gondola": {
-      "open": 13,
+      "open": 0,
       "total": 13
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 83,
+      "open": 0,
       "total": 87,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 19,
+      "open": 0,
       "total": 33,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 5,
+      "open": 0,
       "total": 19,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -91,20 +91,38 @@
   "avalanche": {
     "region_id": "FR-10",
     "region": "Vanoise",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -121,10 +139,6 @@
     "resort_info": [
       {
         "url": "https://www.la-plagne.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

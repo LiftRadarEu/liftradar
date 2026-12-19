@@ -14,7 +14,7 @@
   },
   "website": "https://www.mottarone.it/ski-park/",
   "status": "no_report",
-  "fetched_at": "2026-12-18T09:41:07.701177+01:00",
+  "fetched_at": "2026-12-19T08:57:40.698058+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -43,30 +43,30 @@
   "avalanche": {
     "region_id": "IT-21-VC-01",
     "region": "Alpi Pennine",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": 2200,
         "period": "earlier"
       },
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": 2200,
         "upper_bound": null,
         "period": "earlier"
       },
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
-        "upper_bound": 2000,
+        "upper_bound": 2600,
         "period": "later"
       },
       {
-        "level": "considerable",
-        "lower_bound": 2000,
+        "level": "high",
+        "lower_bound": 2600,
         "upper_bound": null,
         "period": "later"
       }
@@ -75,9 +75,9 @@
       "wind_slab",
       "new_snow"
     ],
-    "published_at": "2026-12-18T08:56:38+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-19T00:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-20T00:00:00+01:00"
   },
   "sources": [],
   "source_details": {

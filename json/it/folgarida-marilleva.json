@@ -18,7 +18,7 @@
   "linked_area": "campiglio-dolomiti-di-brenta",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.261380+01:00",
+  "fetched_at": "2026-12-19T08:57:40.696547+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 35,
@@ -34,9 +34,9 @@
     "total": 23
   },
   "slopes": {
-    "open": 31,
+    "open": 30,
     "total": 37,
-    "open_km": 51.4,
+    "open_km": 50.4,
     "total_km": 62,
     "open_km_estimated": false
   },
@@ -56,9 +56,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 16,
+      "open": 15,
       "total": 18,
-      "open_km": 21.3,
+      "open_km": 20.3,
       "total_km": 23,
       "open_km_estimated": false
     },

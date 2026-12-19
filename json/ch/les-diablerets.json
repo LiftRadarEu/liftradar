@@ -15,16 +15,16 @@
   },
   "website": "https://www.tvgd.ch",
   "linked_area": "villars-gryon-les-diablerets",
-  "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.673063+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-19T08:57:40.695346+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 10,
-    "valley_cm": 71,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-14",
-    "condition": "mainly: hard / partially: powder",
-    "condition_type": "hard",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "in place",
@@ -56,23 +56,23 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 0,
     "total": 8
   },
   "slopes": {
-    "open": 4,
+    "open": 0,
     "total": 11,
-    "open_km": 10.7,
+    "open_km": 0.0,
     "total_km": 25,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
-      "open": 3,
+      "open": 0,
       "total": 3
     },
     "drag_lift": {
@@ -80,22 +80,22 @@
       "total": 3
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 0,
       "total": 7,
-      "open_km": 6.3,
+      "open_km": 0.0,
       "total_km": 17,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 0,
       "total": 3,
-      "open_km": 4.4,
+      "open_km": 0.0,
       "total_km": 8,
       "open_km_estimated": false
     },
@@ -107,7 +107,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T07:29:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:53:00+01:00",
   "details": "json/ch/les-diablerets.details.json",
   "lift_history": "history/ch/les-diablerets.lifts.json",
   "season": null,
@@ -128,9 +128,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

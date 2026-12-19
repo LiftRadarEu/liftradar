@@ -14,77 +14,58 @@
   },
   "website": "https://www.valmeinier.com",
   "linked_area": "galibier-thabor",
-  "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.883709+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-19T08:57:40.700690+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 89,
-    "valley_cm": 33,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Fraîche",
-    "condition_type": "fresh",
-    "stations": [
-      {
-        "name": "VALMEINIER",
-        "elevation_m": 1800,
-        "depth_cm": 33,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "SANDONIERE",
-        "elevation_m": 2750,
-        "depth_cm": 89,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      }
-    ]
+    "condition": null,
+    "condition_type": null,
+    "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 0,
     "total": 15
   },
   "slopes": {
-    "open": 19,
+    "open": 0,
     "total": 44,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": null,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 6,
+      "open": 0,
       "total": 10
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 13,
+      "open": 0,
       "total": 28,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 0,
       "total": 13,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 3,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -103,20 +84,38 @@
   "avalanche": {
     "region_id": "FR-09",
     "region": "Maurienne",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

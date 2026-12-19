@@ -16,7 +16,7 @@
   "website": "https://www.skigastein.com",
   "ski_region": "ski-amade",
   "status": "closed",
-  "fetched_at": "2026-12-18T13:41:40.158735+01:00",
+  "fetched_at": "2026-12-19T08:57:44.305712+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,54 +32,15 @@
     "total": 3
   },
   "slopes": {
-    "open": 0,
-    "total": 13,
+    "open": null,
+    "total": null,
     "open_km": 0.0,
     "total_km": 24,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "drag_lift": {
-      "open": 0,
-      "total": 1
-    },
-    "gondola": {
-      "open": 0,
-      "total": 2
-    }
-  },
-  "slopes_by_difficulty": {
-    "ski_route": {
-      "open": 0,
-      "total": 3,
-      "open_km": 0.0,
-      "total_km": 8,
-      "open_km_estimated": false
-    },
-    "easy": {
-      "open": 0,
-      "total": 2,
-      "open_km": 0.0,
-      "total_km": 4,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 6,
-      "open_km": 0.0,
-      "total_km": 14,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 2,
-      "open_km": 0.0,
-      "total_km": 2,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-18T13:28:25+01:00",
-  "details": "json/at/sportgastein.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": "2026-12-19T08:05:00+01:00",
   "lift_history": "history/at/sportgastein.lifts.json",
   "season": {
     "opens": {
@@ -96,10 +57,6 @@
       {
         "url": "https://www.salzburgerland.com/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       }
     ],
     "resort_info": [

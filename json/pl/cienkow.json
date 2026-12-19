@@ -13,11 +13,11 @@
     "lat": 49.6289,
     "lon": 18.933
   },
-  "website": "http://www.cienkownarty.pl",
+  "website": "https://rodzinnycienkow.pl",
   "ski_region": "wispass",
-  "status": "no_report",
-  "fetched_at": "2026-12-18T09:41:07.704986+01:00",
-  "status_from": "2026-12-16T08:21:32.601900+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-19T08:57:40.699941+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -32,23 +32,44 @@
     "total": 6
   },
   "slopes": {
-    "open": null,
-    "total": 5,
-    "open_km": null,
+    "open": 0,
+    "total": 8,
+    "open_km": 0.0,
     "total_km": 6,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 0,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 4
+    }
+  },
   "slopes_by_difficulty": {
-    "other": {
-      "open": null,
-      "total": 5,
-      "open_km": null,
-      "total_km": null,
+    "easy": {
+      "open": 0,
+      "total": 6,
+      "open_km": 0.0,
+      "total_km": 4,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 2,
+      "open_km": 0.0,
+      "total_km": 2,
       "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
+  "details": "json/pl/cienkow.details.json",
   "lift_history": "history/pl/cienkow.lifts.json",
   "season": null,
   "avalanche": null,
@@ -56,7 +77,7 @@
   "source_details": {
     "conditions": [
       {
-        "url": "http://www.cienkownarty.pl/",
+        "url": "https://rodzinnycienkow.pl/",
         "attribution_required": null
       }
     ],

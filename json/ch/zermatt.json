@@ -15,12 +15,12 @@
   "website": "https://www.matterhornparadise.ch",
   "linked_area": "matterhorn-ski-paradise",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.879347+01:00",
+  "fetched_at": "2026-12-19T08:57:40.695865+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 56,
-    "valley_cm": 8,
-    "fresh_cm": 4,
+    "mountain_cm": 62,
+    "valley_cm": null,
+    "fresh_cm": 2,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,17 +28,8 @@
       {
         "name": "Triftchumme (SLF)",
         "elevation_m": 2752,
-        "depth_cm": 56,
-        "fresh_cm": 4,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Zermatt (SLF)",
-        "elevation_m": 1600,
-        "depth_cm": 8,
-        "fresh_cm": 0,
+        "depth_cm": 62,
+        "fresh_cm": 2,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,23 +37,23 @@
     ]
   },
   "lifts": {
-    "open": 18,
+    "open": 22,
     "total": 36
   },
   "slopes": {
-    "open": 16,
+    "open": 23,
     "total": 88,
-    "open_km": 47.8,
+    "open_km": 68.3,
     "total_km": 200,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 2,
       "total": 6
     },
     "chairlift": {
-      "open": 6,
+      "open": 7,
       "total": 10
     },
     "drag_lift": {
@@ -74,7 +65,7 @@
       "total": 2
     },
     "gondola": {
-      "open": 3,
+      "open": 7,
       "total": 9
     },
     "railway": {
@@ -84,23 +75,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 3,
       "total": 13,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 19,
       "total": 51,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 8,
-      "open_km": 0.0,
+      "open_km": 0.9,
       "total_km": 9,
       "open_km_estimated": false
     },
@@ -112,7 +103,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:40:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:59:00+01:00",
   "details": "json/ch/zermatt.details.json",
   "lift_history": "history/ch/zermatt.lifts.json",
   "season": null,
@@ -130,12 +121,11 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

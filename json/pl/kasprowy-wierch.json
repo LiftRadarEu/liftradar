@@ -15,7 +15,7 @@
   },
   "website": "https://www.pkl.pl",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.704249+01:00",
+  "fetched_at": "2026-12-19T08:57:40.699517+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -75,24 +75,24 @@
     "ratings": [
       {
         "level": "moderate",
-        "lower_bound": 1700,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       },
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 1700,
+        "upper_bound": "treeline",
         "period": "all_day"
       }
     ],
     "problems": [
       "persistent_weak_layers",
-      "no_distinct_avalanche_problem"
+      "wet_snow"
     ],
-    "published_at": "2026-12-17T17:44:00+01:00",
-    "valid_from": "2026-12-17T17:44:00+01:00",
-    "valid_until": "2026-12-18T20:00:00+01:00"
+    "published_at": "2026-12-18T18:14:00+01:00",
+    "valid_from": "2026-12-18T18:14:00+01:00",
+    "valid_until": "2026-12-19T20:00:00+01:00"
   },
   "sources": [],
   "source_details": {

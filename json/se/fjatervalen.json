@@ -10,8 +10,8 @@
     "lon": 12.956
   },
   "website": "https://www.fjatervalen.se/",
-  "status": "closed",
-  "fetched_at": "2026-12-18T08:51:37.684129+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T08:57:40.709182+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -24,9 +24,9 @@
   },
   "lifts": null,
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 18,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": null,
     "open_km_estimated": false
   },

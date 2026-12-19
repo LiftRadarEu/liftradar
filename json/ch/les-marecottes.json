@@ -14,11 +14,11 @@
   },
   "website": "https://www.verticalp-lesmarecottes.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.258293+01:00",
+  "fetched_at": "2026-12-19T08:57:40.695360+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 130,
-    "valley_cm": 75,
+    "valley_cm": 56,
     "fresh_cm": null,
     "last_snowfall": "2026-12-13",
     "condition": "hard",
@@ -27,7 +27,7 @@
       {
         "name": "La Creusaz 1777m",
         "elevation_m": 1777,
-        "depth_cm": 75,
+        "depth_cm": 56,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -96,7 +96,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:55:00+01:00",
   "details": "json/ch/les-marecottes.details.json",
   "lift_history": "history/ch/les-marecottes.lifts.json",
   "season": {

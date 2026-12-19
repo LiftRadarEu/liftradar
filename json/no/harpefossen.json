@@ -13,70 +13,70 @@
     "lon": 5.9303
   },
   "website": "https://www.harpefossen.no",
-  "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.719032+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:57:40.706897+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
+    "mountain_cm": 25,
+    "valley_cm": 25,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "Våt snø",
+    "condition_type": "wet",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 6
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 14,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 10,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 3
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 8,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "other": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T11:07:24+01:00",
+  "lifts_updated_at": "2026-12-19T08:53:13+01:00",
   "details": "json/no/harpefossen.details.json",
   "lift_history": "history/no/harpefossen.lifts.json",
   "season": {
@@ -107,9 +107,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-17T15:29:25+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-18T23:59:59+01:00"
+    "published_at": "2026-12-18T15:24:37+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-19T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

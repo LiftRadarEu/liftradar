@@ -15,7 +15,7 @@
   "website": "https://www.oetztal.com/en/regions-villages/vent",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-19T08:23:29.069000+01:00",
+  "fetched_at": "2026-12-19T08:59:47.368762+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -37,34 +37,9 @@
     "total_km": 15,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "chairlift": {
-      "open": 2,
-      "total": 2
-    },
-    "drag_lift": {
-      "open": 1,
-      "total": 2
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 3,
-      "total": 5,
-      "open_km": 6.0,
-      "total_km": 9,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 3,
-      "total": 3,
-      "open_km": 6.0,
-      "total_km": 6,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-19T08:05:25+01:00",
-  "details": "json/at/venter-seilbahnen.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": "2026-12-19T07:46:00+01:00",
   "lift_history": "history/at/venter-seilbahnen.lifts.json",
   "season": null,
   "avalanche": {
@@ -100,10 +75,6 @@
       {
         "url": "https://www.snowcard.tirol.at/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

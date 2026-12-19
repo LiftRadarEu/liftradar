@@ -14,7 +14,7 @@
   "website": "https://engstligenalp.ch",
   "ski_region": "skiregion-adelboden-lenk",
   "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.878575+01:00",
+  "fetched_at": "2026-12-19T08:57:40.694991+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -50,9 +50,9 @@
   },
   "slopes": {
     "open": 0,
-    "total": 11,
+    "total": 13,
     "open_km": 0.0,
-    "total_km": 18,
+    "total_km": 19,
     "open_km_estimated": false
   },
   "lifts_by_type": {
@@ -87,6 +87,13 @@
       "total_km": 5,
       "open_km_estimated": false
     },
+    "ski_route": {
+      "open": 0,
+      "total": 2,
+      "open_km": 0.0,
+      "total_km": 2,
+      "open_km_estimated": false
+    },
     "other": {
       "open": 0,
       "total": 2,
@@ -95,7 +102,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:45:00+01:00",
   "details": "json/ch/engstligenalp.details.json",
   "lift_history": "history/ch/engstligenalp.lifts.json",
   "season": {
@@ -127,9 +134,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

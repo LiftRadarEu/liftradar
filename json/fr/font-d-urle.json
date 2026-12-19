@@ -15,35 +15,16 @@
   },
   "website": "https://www.lesstationsdeladrome.fr/stations/font-durle/",
   "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.884474+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-19T08:57:40.701535+01:00",
+  "status_from": "2026-12-18T13:41:36.884474+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-03-14",
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": [
-      {
-        "name": "Font d Urle - bas de station",
-        "elevation_m": 1400,
-        "depth_cm": 5,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      },
-      {
-        "name": "Font d'Urle - Sommet",
-        "elevation_m": 1650,
-        "depth_cm": 10,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
-      }
-    ]
+    "stations": []
   },
   "lifts": {
     "open": 0,
@@ -103,28 +84,30 @@
   "avalanche": {
     "region_id": "FR-14",
     "region": "Vercors",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {
     "conditions": [
-      {
-        "url": "https://www.lumiplan.com/",
-        "attribution_required": true
-      },
       {
         "url": "https://meteofrance.com/",
         "attribution_required": null

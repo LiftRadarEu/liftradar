@@ -17,7 +17,7 @@
   "website": "https://www.zillertalarena.com",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-19T08:23:02.057131+01:00",
+  "fetched_at": "2026-12-19T08:59:21.255440+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 125,
@@ -29,66 +29,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 42,
+    "open": 46,
     "total": 52
   },
   "slopes": {
     "open": 63,
-    "total": 85,
-    "open_km": 116.9,
+    "total": 88,
+    "open_km": 115.3,
     "total_km": 150,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 3,
-      "total": 3
-    },
-    "chairlift": {
-      "open": 14,
-      "total": 19
-    },
-    "drag_lift": {
-      "open": 13,
-      "total": 15
-    },
-    "gondola": {
-      "open": 12,
-      "total": 15
-    }
-  },
-  "slopes_by_difficulty": {
-    "ski_route": {
-      "open": 1,
-      "total": 2,
-      "open_km": 3.4,
-      "total_km": 6,
-      "open_km_estimated": false
-    },
-    "easy": {
-      "open": 20,
-      "total": 24,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 34,
-      "total": 47,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 8,
-      "total": 12,
-      "open_km": 5.6,
-      "total_km": 12,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-19T08:18:54+01:00",
-  "details": "json/at/zillertal-arena.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": "2026-12-18T22:00:00+01:00",
   "lift_history": "history/at/zillertal-arena.lifts.json",
   "season": null,
   "avalanche": {
@@ -124,10 +77,6 @@
       {
         "url": "https://www.snowcard.tirol.at/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

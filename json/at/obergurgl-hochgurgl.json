@@ -17,7 +17,7 @@
   "website": "https://www.gurgl.com",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-19T08:23:17.551299+01:00",
+  "fetched_at": "2026-12-19T08:59:36.333432+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
@@ -29,66 +29,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 6,
     "total": 26
   },
   "slopes": {
     "open": 33,
-    "total": 50,
+    "total": 51,
     "open_km": 92.0,
     "total_km": 112,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 0,
-      "total": 3
-    },
-    "chairlift": {
-      "open": 2,
-      "total": 6
-    },
-    "drag_lift": {
-      "open": 1,
-      "total": 6
-    },
-    "gondola": {
-      "open": 1,
-      "total": 11
-    }
-  },
-  "slopes_by_difficulty": {
-    "ski_route": {
-      "open": 0,
-      "total": 4,
-      "open_km": 0.0,
-      "total_km": 5,
-      "open_km_estimated": false
-    },
-    "easy": {
-      "open": 19,
-      "total": 24,
-      "open_km": 56.3,
-      "total_km": 61,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 10,
-      "total": 12,
-      "open_km": 29.4,
-      "total_km": 33,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 4,
-      "total": 10,
-      "open_km": 6.3,
-      "total_km": 15,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-19T08:06:40+01:00",
-  "details": "json/at/obergurgl-hochgurgl.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": "2026-12-18T17:03:00+01:00",
   "lift_history": "history/at/obergurgl-hochgurgl.lifts.json",
   "season": null,
   "avalanche": {
@@ -124,10 +77,6 @@
       {
         "url": "https://www.snowcard.tirol.at/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

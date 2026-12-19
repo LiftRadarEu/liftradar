@@ -14,7 +14,7 @@
   },
   "website": "https://www.val-muestair.ch",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.697122+01:00",
+  "fetched_at": "2026-12-19T08:57:40.695760+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,8 +27,8 @@
       {
         "name": "Murtaröl (SLF)",
         "elevation_m": 2359,
-        "depth_cm": 35,
-        "fresh_cm": 2,
+        "depth_cm": 50,
+        "fresh_cm": 22,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,8 +36,8 @@
       {
         "name": "Sta.Maria (SLF)",
         "elevation_m": 1387,
-        "depth_cm": 6,
-        "fresh_cm": 2,
+        "depth_cm": 25,
+        "fresh_cm": 19,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -109,12 +109,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "wind_slab"
+      "wind_slab",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

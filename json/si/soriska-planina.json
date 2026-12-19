@@ -15,7 +15,7 @@
   },
   "website": "https://www.soriska-planina.si",
   "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.892313+01:00",
+  "fetched_at": "2026-12-19T08:57:40.709979+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -63,7 +63,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T10:00:16+01:00",
+  "lifts_updated_at": "2026-12-19T05:00:14+01:00",
   "details": "json/si/soriska-planina.details.json",
   "lift_history": "history/si/soriska-planina.lifts.json",
   "season": null,
@@ -74,31 +74,20 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "later"
-      },
-      {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": null,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [
+      "wind_slab",
       "new_snow",
-      "wind_slab"
+      "wet_snow"
     ],
-    "published_at": "2026-12-17T17:00:00+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

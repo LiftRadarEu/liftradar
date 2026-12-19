@@ -15,22 +15,22 @@
     "lon": 5.8748
   },
   "website": "https://www.chamrousse.com",
-  "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.884840+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-19T08:57:40.701921+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 85,
-    "valley_cm": 35,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-13",
-    "condition": "hard",
-    "condition_type": "hard",
+    "last_snowfall": "2026-12-19",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Bas de station",
         "elevation_m": 1650,
         "depth_cm": 35,
-        "fresh_cm": null,
+        "fresh_cm": 3,
         "temperature_c": null,
         "condition": "hard",
         "condition_type": "hard"
@@ -39,7 +39,7 @@
         "name": "Sommets",
         "elevation_m": 2250,
         "depth_cm": 85,
-        "fresh_cm": null,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": "hard",
         "condition_type": "hard"
@@ -47,27 +47,27 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 0,
     "total": 14
   },
   "slopes": {
-    "open": 21,
+    "open": 0,
     "total": 45,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 90,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
-      "open": 3,
+      "open": 0,
       "total": 7
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 5
     },
     "gondola": {
@@ -77,28 +77,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 16,
+      "open": 0,
       "total": 23,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 0,
       "total": 13,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 9,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T10:42:43.569000+01:00",
+  "lifts_updated_at": "2026-12-19T08:58:31.810000+01:00",
   "details": "json/fr/chamrousse.details.json",
   "lift_history": "history/fr/chamrousse.lifts.json",
   "season": {
@@ -112,26 +112,38 @@
   "avalanche": {
     "region_id": "FR-08",
     "region": "Belledonne",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
+        "upper_bound": 2300,
+        "period": "later"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": 2300,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2300,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2300,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

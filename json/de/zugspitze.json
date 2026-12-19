@@ -14,8 +14,8 @@
   },
   "website": "https://zugspitze.de",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.280425+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-19T08:57:40.705479+01:00",
+  "status_from": "2026-12-19T08:21:40.280425+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -105,10 +105,6 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
-      },
-      {
         "url": "https://www.lawinenwarndienst.bayern.de/",
         "attribution_required": null
       }
@@ -116,10 +112,6 @@
     "resort_info": [
       {
         "url": "https://zugspitze.de/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

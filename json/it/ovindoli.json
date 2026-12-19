@@ -14,9 +14,9 @@
     "lon": 13.5161
   },
   "website": "https://www.ovindolimagnola.it/",
-  "status": "no_report",
-  "fetched_at": "2026-12-18T08:51:37.674526+01:00",
-  "status_from": "2026-12-10T08:21:27.960765+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-19T08:57:40.697191+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -28,12 +28,12 @@
   },
   "lifts": {
     "open": 0,
-    "total": 12
+    "total": 11
   },
   "slopes": {
-    "open": null,
+    "open": 0,
     "total": 24,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 19,
     "open_km_estimated": false
   },
@@ -44,12 +44,13 @@
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [],
-    "resort_info": [
+    "conditions": [
       {
         "url": "https://ovindolimagnola.it/",
         "attribution_required": null
-      },
+      }
+    ],
+    "resort_info": [
       {
         "url": "https://openskimap.org/",
         "attribution_required": null

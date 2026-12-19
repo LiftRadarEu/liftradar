@@ -16,7 +16,7 @@
   },
   "website": "https://www.aletscharena.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.260048+01:00",
+  "fetched_at": "2026-12-19T08:57:40.696025+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 71,
@@ -38,11 +38,11 @@
     ]
   },
   "lifts": {
-    "open": 29,
+    "open": 33,
     "total": 35
   },
   "slopes": {
-    "open": 25,
+    "open": 31,
     "total": 118,
     "open_km": null,
     "total_km": 104,
@@ -50,7 +50,7 @@
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 4,
+      "open": 5,
       "total": 5
     },
     "carpet": {
@@ -58,11 +58,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 7,
+      "open": 8,
       "total": 8
     },
     "drag_lift": {
-      "open": 11,
+      "open": 13,
       "total": 15
     },
     "funicular": {
@@ -76,14 +76,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 20,
       "total": 55,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 8,
+      "open": 11,
       "total": 48,
       "open_km": null,
       "total_km": null,
@@ -111,7 +111,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:20:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:56:00+01:00",
   "details": "json/ch/aletsch-arena.details.json",
   "lift_history": "history/ch/aletsch-arena.lifts.json",
   "season": null,

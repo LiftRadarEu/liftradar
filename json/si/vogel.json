@@ -15,7 +15,7 @@
   },
   "website": "https://vogel.si",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.724267+01:00",
+  "fetched_at": "2026-12-19T08:57:40.709901+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -65,26 +65,20 @@
   "avalanche": {
     "region_id": "SI-10",
     "region": "Southern Julian Alps",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": 1800,
-        "period": "later"
+        "period": "all_day"
       },
       {
-        "level": "considerable",
+        "level": "high",
         "lower_bound": 1800,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [
@@ -92,9 +86,9 @@
       "new_snow",
       "wet_snow"
     ],
-    "published_at": "2026-12-17T17:00:00+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

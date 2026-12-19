@@ -16,7 +16,7 @@
   },
   "website": "https://www.steinplatte.tirol",
   "status": "open",
-  "fetched_at": "2026-12-19T08:23:25.570433+01:00",
+  "fetched_at": "2026-12-19T08:59:45.363209+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 10,
+    "open": 11,
     "total": 14
   },
   "slopes": {
-    "open": 18,
+    "open": 19,
     "total": 23,
-    "open_km": 39.1,
+    "open_km": 40.5,
     "total_km": 42,
     "open_km_estimated": false
   },
@@ -44,7 +44,7 @@
       "total": 9
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 3
     },
     "gondola": {
@@ -54,9 +54,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 9,
+      "open": 10,
       "total": 11,
-      "open_km": 22.9,
+      "open_km": 24.3,
       "total_km": 26,
       "open_km_estimated": false
     },

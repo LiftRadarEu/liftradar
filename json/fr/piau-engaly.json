@@ -13,16 +13,16 @@
     "lon": 0.1585
   },
   "website": "https://www.piau-engaly.com",
-  "status": "closed",
-  "fetched_at": "2026-12-18T13:41:36.884670+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-19T08:57:40.701745+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 15,
+    "valley_cm": 5,
     "fresh_cm": null,
     "last_snowfall": "2026-11-27",
-    "condition": null,
-    "condition_type": null,
+    "condition": "hard",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "Pied de Pistes",
@@ -45,19 +45,19 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 1,
     "total": 9
   },
   "slopes": {
-    "open": 0,
+    "open": 4,
     "total": 41,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 33,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
@@ -71,28 +71,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 3,
       "total": 25,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 7,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T12:36:48.792000+01:00",
+  "lifts_updated_at": "2026-12-19T08:57:57.852000+01:00",
   "details": "json/fr/piau-engaly.details.json",
   "lift_history": "history/fr/piau-engaly.lifts.json",
   "season": null,
@@ -116,9 +116,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

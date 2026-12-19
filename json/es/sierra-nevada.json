@@ -14,12 +14,12 @@
     "lon": -3.3991
   },
   "website": "https://sierranevada.es",
-  "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.891918+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-19T08:57:40.709531+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 40,
-    "valley_cm": 20,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -27,23 +27,23 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
+    "open": 0,
     "total": 23
   },
   "slopes": {
-    "open": 9,
+    "open": 0,
     "total": 142,
-    "open_km": 7.5,
+    "open_km": 0.0,
     "total_km": 112,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 3,
+      "open": 0,
       "total": 4
     },
     "chairlift": {
-      "open": 4,
+      "open": 0,
       "total": 14
     },
     "drag_lift": {
@@ -51,34 +51,34 @@
       "total": 3
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 9,
+      "open": 0,
       "total": 80,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 55,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 7,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T12:39:57+01:00",
+  "lifts_updated_at": "2026-12-18T16:42:46+01:00",
   "details": "json/es/sierra-nevada.details.json",
   "lift_history": "history/es/sierra-nevada.lifts.json",
   "season": {
@@ -102,10 +102,6 @@
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
-        "attribution_required": null
       }
     ]
   },

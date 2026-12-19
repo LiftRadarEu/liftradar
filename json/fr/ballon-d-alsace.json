@@ -15,8 +15,8 @@
     "lon": 6.8452
   },
   "website": "https://www.ballondalsace.fr/",
-  "status": "closed",
-  "fetched_at": "2026-12-18T08:51:37.679178+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T08:57:40.702989+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,9 +32,9 @@
     "total": 11
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 11,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 9,
     "open_km_estimated": false
   },

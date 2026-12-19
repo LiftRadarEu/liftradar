@@ -14,7 +14,7 @@
   },
   "website": "https://www.dombasskiheiser.no/",
   "status": "closed",
-  "fetched_at": "2026-12-18T08:51:37.683066+01:00",
+  "fetched_at": "2026-12-19T08:57:40.707819+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -52,7 +52,20 @@
     }
   },
   "lifts_updated_at": "2026-01-18T00:11:20+01:00",
-  "season": null,
+  "details": "json/no/dombas.details.json",
+  "lift_history": "history/no/dombas.lifts.json",
+  "season": {
+    "opens": {
+      "date": "2026-12-14",
+      "source": null,
+      "checked": null
+    },
+    "closes": {
+      "date": "2027-05-01",
+      "source": null,
+      "checked": null
+    }
+  },
   "avalanche": null,
   "sources": [],
   "source_details": {

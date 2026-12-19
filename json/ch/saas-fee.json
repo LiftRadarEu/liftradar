@@ -14,7 +14,7 @@
   "website": "https://www.saas-fee.ch",
   "ski_region": "saastal",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.258784+01:00",
+  "fetched_at": "2026-12-19T08:57:40.695558+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -36,65 +36,69 @@
     ]
   },
   "lifts": {
-    "open": 17,
-    "total": 23
+    "open": 16,
+    "total": 22
   },
   "slopes": {
     "open": 18,
     "total": 35,
-    "open_km": 63.3,
+    "open_km": null,
     "total_km": null,
     "open_km_estimated": false
   },
   "lifts_by_type": {
+    "cable_car": {
+      "open": 2,
+      "total": 2
+    },
     "chairlift": {
       "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 6,
-      "total": 12
+      "open": 5,
+      "total": 11
     },
     "funicular": {
       "open": 1,
       "total": 1
     },
     "gondola": {
-      "open": 8,
-      "total": 8
+      "open": 6,
+      "total": 6
     }
   },
   "slopes_by_difficulty": {
-    "ski_route": {
-      "open": 0,
-      "total": 8,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
     "easy": {
       "open": 6,
       "total": 10,
-      "open_km": 24.0,
-      "total_km": 32,
+      "open_km": 25.0,
+      "total_km": 33,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 11,
-      "total": 15,
+      "total": 17,
       "open_km": 36.8,
-      "total_km": 53,
+      "total_km": 56,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 1,
-      "total": 2,
+      "total": 3,
       "open_km": 2.5,
       "total_km": 5,
       "open_km_estimated": false
+    },
+    "ski_route": {
+      "open": 0,
+      "total": 5,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:15:26+01:00",
+  "lifts_updated_at": "2026-12-19T08:45:00+01:00",
   "details": "json/ch/saas-fee.details.json",
   "lift_history": "history/ch/saas-fee.lifts.json",
   "season": null,
@@ -123,10 +127,6 @@
     "conditions": [
       {
         "url": "https://infosnow.ch/",
-        "attribution_required": true
-      },
-      {
-        "url": "https://www.intermaps.com/",
         "attribution_required": true
       },
       {

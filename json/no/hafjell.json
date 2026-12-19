@@ -15,23 +15,23 @@
   },
   "website": "https://www.alpinco.com/no/hafjell",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.282675+01:00",
+  "fetched_at": "2026-12-19T08:57:40.706644+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
     "valley_cm": 50,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Nysnø og nypreparert",
-    "condition_type": "fresh",
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
-    "open": 10,
+    "open": 11,
     "total": 18
   },
   "slopes": {
-    "open": 22,
+    "open": 27,
     "total": 68,
     "open_km": null,
     "total_km": 50,
@@ -47,7 +47,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 10
     },
     "gondola": {
@@ -57,28 +57,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 20,
+      "open": 21,
       "total": 49,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 4,
       "total": 15,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 2,
       "total": 4,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-17T08:25:15+01:00",
+  "lifts_updated_at": "2026-12-19T08:35:25+01:00",
   "details": "json/no/hafjell.details.json",
   "lift_history": "history/no/hafjell.lifts.json",
   "season": null,

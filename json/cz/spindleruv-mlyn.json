@@ -15,7 +15,7 @@
   },
   "website": "https://www.skiareal.cz",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.267871+01:00",
+  "fetched_at": "2026-12-19T08:57:40.698997+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 8,
     "total": 17
   },
   "slopes": {
-    "open": 10,
+    "open": 12,
     "total": 22,
-    "open_km": 16.9,
+    "open_km": 20.1,
     "total_km": 31,
     "open_km_estimated": false
   },
@@ -43,15 +43,15 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 1,
+      "open": 3,
       "total": 10
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 6,
       "total": 8,
-      "open_km": 6.1,
+      "open_km": 9.3,
       "total_km": 10,
       "open_km_estimated": false
     },

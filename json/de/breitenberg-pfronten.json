@@ -15,7 +15,7 @@
   },
   "website": "https://www.breitenbergbahn.de",
   "status": "no_report",
-  "fetched_at": "2026-12-18T09:41:07.716939+01:00",
+  "fetched_at": "2026-12-19T08:57:40.705877+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -38,34 +38,10 @@
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
-  "avalanche": {
-    "region_id": "DE-BY-11",
-    "region": "Allgäu Prealps",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "gliding_snow"
-    ],
-    "published_at": "2026-12-17T17:00:00+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
-  },
+  "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://www.lawinenwarndienst.bayern.de/",
-        "attribution_required": null
-      }
-    ],
+    "conditions": [],
     "resort_info": [
       {
         "url": "https://openskimap.org/",

@@ -15,7 +15,7 @@
   },
   "website": "https://www.karwendel-bergbahn.at",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:42:41.722254+01:00",
+  "fetched_at": "2026-12-19T08:59:27.756367+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -39,7 +39,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-17T17:33:00+01:00",
+  "lifts_updated_at": "2026-12-18T22:52:00+01:00",
   "season": {
     "opens": {
       "date": "2026-12-19",
@@ -55,29 +55,28 @@
   "avalanche": {
     "region_id": "AT-07-04-02",
     "region": "Karwendel Mountains East",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
         "upper_bound": 1800,
         "period": "all_day"
       },
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "gliding_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

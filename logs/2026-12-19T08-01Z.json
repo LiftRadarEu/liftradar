@@ -1,0 +1,1723 @@
+{
+  "time": "2026-12-19T09:01:16+01:00",
+  "resorts": [
+    {
+      "id": "hintertux",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.250253+01:00",
+      "errors": [
+        "status: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "soelden",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.250580+01:00",
+      "errors": [
+        "status: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "kitzsteinhorn",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.250626+01:00",
+      "errors": [
+        "status: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "pitztal",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.250688+01:00",
+      "errors": [
+        "status: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "axamer-lizum",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "berwang",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "mayrhofen",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "ehrwalder-wettersteinbahnen",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "galtuer",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "zillertal-arena",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "glungezer",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "grossglockner-resort-kals-matrei",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "hochzeiger-pitztal",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "hochzillertal-hochfuegen",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "ischgl-silvretta-arena",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "koessen",
+      "country": "at",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "lienz-zettersfeld-hochstein",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "nauders",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "neukirchen-bramberg-wildkogel",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "obergurgl-hochgurgl",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "rofanseilbahn-maurach",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "serlesbahnen-mieders",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "spieljochbahn-fuegen",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "stubaier-gletscher",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "venter-seilbahnen",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "dachstein-west",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "bad-gastein-bad-hofgastein",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "eben-monte-popolo",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "katschberg-aineck",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "obertauern",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "rauris",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "schmittenhoehe",
+      "country": "at",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "skicircus-saalbach",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "sportgastein",
+      "country": "at",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "uttendorf-weisssee",
+      "country": "at",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "bad-kleinkirchheim",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "gerlitzen",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "nassfeld",
+      "country": "at",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "turracher-hoehe",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "goldeck",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "moelltaler-gletscher",
+      "country": "at",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "dreilaendereck",
+      "country": "at",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "silvretta-montafon",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254481+01:00",
+      "errors": [
+        "map: ReadTimeout: winter.intermaps.com"
+      ]
+    },
+    {
+      "id": "golm",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254529+01:00",
+      "errors": [
+        "map: ReadTimeout: winter.intermaps.com"
+      ]
+    },
+    {
+      "id": "gargellen",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254561+01:00",
+      "errors": [
+        "map: ReadTimeout: winter.intermaps.com"
+      ]
+    },
+    {
+      "id": "brandnertal",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254587+01:00",
+      "errors": [
+        "map: ReadTimeout: winter.intermaps.com"
+      ]
+    },
+    {
+      "id": "sonnenkopf",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.671648+01:00",
+      "errors": [
+        "map: ReadTimeout: winter.intermaps.com"
+      ]
+    },
+    {
+      "id": "diedamskopf",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254635+01:00",
+      "errors": [
+        "map: ReadTimeout: winter.intermaps.com"
+      ]
+    },
+    {
+      "id": "damuels-mellau-faschina",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254658+01:00",
+      "errors": [
+        "map: ReadTimeout: winter.intermaps.com"
+      ]
+    },
+    {
+      "id": "laterns-gapfohl",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.671683+01:00",
+      "errors": [
+        "map: ReadTimeout: winter.intermaps.com"
+      ]
+    },
+    {
+      "id": "kreischberg",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.671693+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "lachtal",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254725+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "riesneralm",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.671713+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "planneralm",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254766+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "tauplitz",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254787+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "stuhleck",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254808+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "loser",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254829+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "grebenzen",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.877358+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "mariazeller-buergeralpe",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254871+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "hochficht",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.671805+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "kasberg",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254911+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "hinterstoder",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254931+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "wurzeralm",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254958+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "hochkar",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.254980+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "oetscher",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.877445+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "annaberg-niederoesterreich",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.255021+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "gemeindealpe-mitterbach",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.255041+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "moenichkirchen-mariensee",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.877480+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "semmering-hirschenkogel",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.671905+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "heiligenblut",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.255101+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "klippitztoerl",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.255122+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "petzen",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.255145+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "simonhoehe",
+      "country": "at",
+      "status": "closed",
+      "status_from": "2026-12-18T09:41:07.693758+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "weissensee",
+      "country": "at",
+      "status": "closed",
+      "status_from": "2026-12-18T09:41:07.693784+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "hochrindl",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.255210+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "heidialm-falkert",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.255233+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "flattnitz",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.671991+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "weissbriach-gitschtal",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.672001+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "weinebene",
+      "country": "at",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.672012+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "embergeralm",
+      "country": "at",
+      "status": "no_report",
+      "status_from": "2026-12-18T09:41:07.693925+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "bosco-gurin",
+      "country": "ch",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "cari",
+      "country": "ch",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "saas-fee",
+      "country": "ch",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "andermatt-sedrun-disentis",
+      "country": "ch",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.259837+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "sulden",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "meran-2000",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "ratschings-jaufen",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "tarvisio",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.262702+01:00",
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.turismofvg.it/montagna/infoneve'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "sella-nevea",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.262741+01:00",
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.turismofvg.it/montagna/infoneve'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "zoncolan",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.262780+01:00",
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.turismofvg.it/montagna/infoneve'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "forni-di-sopra",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.262812+01:00",
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.turismofvg.it/montagna/infoneve'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "sappada",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.262859+01:00",
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.turismofvg.it/montagna/infoneve'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "piancavallo",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.262894+01:00",
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.turismofvg.it/montagna/infoneve'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "schoeneben-haideralm",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.262932+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "madesimo",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "roccaraso",
+      "country": "it",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: HTTPStatusError: Client error '401 Unauthorized' for url 'https://roccaraso.net/impianti-e-piste/index.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+      ]
+    },
+    {
+      "id": "val-d-isere",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.883539+01:00",
+      "errors": [
+        "status: ConnectTimeout: bulletinv3.lumiplan.pro"
+      ]
+    },
+    {
+      "id": "valfrejus",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.883728+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "la-norma",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.883738+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "albiez-montrond",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.883765+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "bonneval-sur-arc",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.883777+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "chamonix",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.883890+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "flaine",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.883903+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "samoens",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.883915+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "les-carroz",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.883929+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "morillon",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.883941+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "sixt-fer-a-cheval",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.883955+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "les-gets",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.883966+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "chatel",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.883980+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "morzine",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.883993+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again",
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "abondance",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884007+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "villard-de-lans",
+      "country": "fr",
+      "status": "no_report",
+      "status_from": "2026-12-18T13:41:36.884073+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "autrans-meaudre",
+      "country": "fr",
+      "status": "no_report",
+      "status_from": "2026-12-18T13:41:36.884083+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "lans-en-vercors",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884095+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "puy-saint-vincent",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.884134+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "isola-2000",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.884211+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "grand-tourmalet",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884237+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "peyragudes",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884249+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "gourette",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884263+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "luz-ardiden",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.884277+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "la-pierre-saint-martin",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884289+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "val-louron",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884301+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "gavarnie",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884313+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "porte-puymorens",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.884340+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "formigueres",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884350+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "le-lioran",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884395+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "gerardmer",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884454+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "col-de-rousset",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884464+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "font-d-urle",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884474+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "lus-la-jarjatte",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884490+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "thollon-les-memises",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884501+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "bernex",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884514+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "chastreix-sancy",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884528+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "hautacam",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884539+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "laguiole",
+      "country": "fr",
+      "status": "closed",
+      "status_from": "2026-12-18T13:41:36.884553+01:00",
+      "errors": [
+        "status: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "avoriaz",
+      "country": "fr",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.884629+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "salla",
+      "country": "fi",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://ski.salla.fi/aukioloajat-talvi/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      ]
+    },
+    {
+      "id": "altastenberg",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "postwiese-neuastenberg",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "sahnehang",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "winterberg",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "bolsterlang",
+      "country": "de",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.280240+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "ofterschwang-gunzesried",
+      "country": "de",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.280272+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "brauneck",
+      "country": "de",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.280321+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "spitzingsee",
+      "country": "de",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.280352+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "sudelfeld",
+      "country": "de",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.280376+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "fichtelberg-oberwiesenthal",
+      "country": "de",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.681209+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "zugspitze",
+      "country": "de",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.280425+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "hohenbogen",
+      "country": "de",
+      "status": "closed",
+      "status_from": "2026-12-18T08:51:37.681231+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "feldberg",
+      "country": "de",
+      "status": "open",
+      "status_from": "2026-12-18T13:41:36.888234+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "garmisch-classic",
+      "country": "de",
+      "status": "open",
+      "status_from": "2026-12-19T08:21:40.280501+01:00",
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "fellhorn-kanzelwand",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "nebelhorn",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "soellereck",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "balderschwang",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "arber",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "oberjoch",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "kranzberg-mittenwald",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "grasgehren",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "alpspitze-nesselwang",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "kranzegg",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "breitenberg-pfronten",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "wertach",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "huendle-thalkirchdorf",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "steibis",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "unterjoch",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "hoernle-bad-kohlgrub",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "wendelstein",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "obersalzberg",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "goetschen",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "rossfeld",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "la-molina",
+      "country": "es",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "vall-de-nuria",
+      "country": "es",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "vallter",
+      "country": "es",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "espot",
+      "country": "es",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "port-aine",
+      "country": "es",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "boi-taull",
+      "country": "es",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "masella",
+      "country": "es",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "formigal-panticosa",
+      "country": "es",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "map: HostDown: winter.intermaps.com kept timing out in this run: not asked again"
+      ]
+    },
+    {
+      "id": "tavascan",
+      "country": "es",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "kalavryta",
+      "country": "gr",
+      "status": "open",
+      "status_from": "2026-12-18T08:51:37.685177+01:00",
+      "errors": [
+        "status: ValueError: unknown state ['status', '2'] of 'Αχιλλέας' (layout changed?)"
+      ]
+    },
+    {
+      "id": "elatochori",
+      "country": "gr",
+      "status": "no_report",
+      "status_from": "2026-12-13T08:21:27.976789+01:00",
+      "errors": [
+        "status: ValueError: unknown state of 'Ερμής': 'σε αναμονή λειτουργίας' (layout changed?)"
+      ]
+    },
+    {
+      "id": "poiana-brasov",
+      "country": "ro",
+      "status": "closed",
+      "status_from": "2026-12-18T09:41:07.725820+01:00",
+      "errors": [
+        "status: ValueError: unknown state 'Deschis doar in weekend' of 'Capra Neagră Telecabină' (layout changed?)"
+      ]
+    }
+  ],
+  "warnings": [
+    "lumiplan bulletin courchevel: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "lumiplan bulletin meribel: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "bulletinv3.lumiplan.pro: timed out 3 times in a row: asked again in 60 s",
+    "lumiplan bulletin val-thorens: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "strbske-pleso: area size not used: 1 validation error for SlopeCounts\n  Value error, open_km (8.2) exceeds total_km (8) [type=value_error, input_value={'open': 11, 'total': 12,...en_km_estimated': False}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+    "lumiplan bulletin les-menuires: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "winter.intermaps.com: timed out 3 times in a row: asked again in 60 s",
+    "static.avalanche.report: timed out 3 times in a row: asked again in 60 s",
+    "lumiplan bulletin la-plagne: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "lumiplan bulletin les-arcs: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "bulletinv3.lumiplan.pro: timed out 3 times again after a pause: not asked again in this run",
+    "lumiplan bulletin tignes: ConnectTimeout: bulletinv3.lumiplan.pro; no snow",
+    "lumiplan bulletin les-saisies: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin crest-voland: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin val-d-arly: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin val-d-arly: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin saint-francois-longchamp: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin le-corbier: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin la-toussuire: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin saint-sorlin: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin saint-colomban: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin valloire: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin valmeinier: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin aussois: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin la-clusaz: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin manigod: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin grandbornand: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin megeve: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin saint-gervais: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin portes-du-mont-blanc: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin praz-lys-sommand: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin vars: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin risoul: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin super-devoluy: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin queyras-alpin: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin praloup: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin val-d-allos: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin sauze: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin valberg: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin les-angles: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin super-besse: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin mont-dore: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin metabief: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin monts-jura: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin les-rousses: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "lumiplan bulletin bresse: HostDown: bulletinv3.lumiplan.pro kept timing out in this run: not asked again; no snow",
+    "winter.intermaps.com: timed out 3 times again after a pause: not asked again in this run",
+    "skiarlberg: no slope lengths from the map: HostDown: winter.intermaps.com kept timing out in this run: not asked again",
+    "ski-arlberg: open km not estimated: the details' open slopes aren't the report's 134"
+  ]
+}

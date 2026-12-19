@@ -14,7 +14,7 @@
   },
   "website": "https://www.tschiertschen.ch",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.697068+01:00",
+  "fetched_at": "2026-12-19T08:57:40.695735+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
       {
         "name": "Plang Bi (SLF)",
         "elevation_m": 2495,
-        "depth_cm": 61,
+        "depth_cm": 60,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -36,7 +36,7 @@
       {
         "name": "Arosa (SLF)",
         "elevation_m": 1845,
-        "depth_cm": 50,
+        "depth_cm": 49,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -118,9 +118,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-19T08:00:00+01:00",
+    "valid_from": "2026-12-19T08:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

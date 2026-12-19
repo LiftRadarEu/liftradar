@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "soerenberg",
   "country": "ch",
-  "fetched_at": "2026-12-19T08:21:40.258974+01:00",
-  "updated_at": "2026-12-19T08:15:00+01:00",
+  "fetched_at": "2026-12-19T08:57:40.695635+01:00",
+  "updated_at": "2026-12-19T08:45:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -218,7 +218,7 @@
       "name": "3 • Talabfahrt Rothorn",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": 4000,
       "map_length_m": 4260,
       "map_bottom_m": 1243,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "lenzerheide",
   "country": "ch",
-  "fetched_at": "2026-12-19T08:21:40.258213+01:00",
-  "updated_at": "2026-12-19T08:20:00+01:00",
+  "fetched_at": "2026-12-19T08:57:40.695334+01:00",
+  "updated_at": "2026-12-19T08:58:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -296,7 +296,7 @@
       "ref": null,
       "name": "R • Rothorn 2. Sektion",
       "type": "cable_car",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2070,
       "capacity_per_hour": null,
@@ -386,7 +386,7 @@
       "ref": null,
       "name": "Y • Urdenfürggli",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 930,
       "capacity_per_hour": null,

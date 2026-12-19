@@ -14,7 +14,7 @@
   },
   "website": "https://www.elm.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.257433+01:00",
+  "fetched_at": "2026-12-19T08:57:40.694952+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -54,7 +54,7 @@
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 4,
     "total": 6
   },
   "slopes": {
@@ -70,7 +70,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "drag_lift": {
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:21:00+01:00",
+  "lifts_updated_at": "2026-12-19T08:56:00+01:00",
   "details": "json/ch/elm.details.json",
   "lift_history": "history/ch/elm.lifts.json",
   "season": {

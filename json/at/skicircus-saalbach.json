@@ -19,78 +19,31 @@
   "website": "https://www.saalbach.com/de/winter",
   "ski_region": "ski-alpin-card",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:43.423370+01:00",
+  "fetched_at": "2026-12-19T08:57:44.305686+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
     "valley_cm": 60,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-13",
+    "last_snowfall": "2026-12-15",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 68,
-    "total": 73
+    "open": 64,
+    "total": 71
   },
   "slopes": {
-    "open": 106,
-    "total": 156,
-    "open_km": 188.2,
+    "open": null,
+    "total": null,
+    "open_km": null,
     "total_km": 270,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 2,
-      "total": 2
-    },
-    "chairlift": {
-      "open": 21,
-      "total": 22
-    },
-    "drag_lift": {
-      "open": 14,
-      "total": 17
-    },
-    "gondola": {
-      "open": 31,
-      "total": 32
-    }
-  },
-  "slopes_by_difficulty": {
-    "ski_route": {
-      "open": 0,
-      "total": 18,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "easy": {
-      "open": 66,
-      "total": 79,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 33,
-      "total": 49,
-      "open_km": 45.0,
-      "total_km": 63,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 7,
-      "total": 10,
-      "open_km": 7.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-19T07:58:49+01:00",
-  "details": "json/at/skicircus-saalbach.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": "2026-12-19T08:47:00+01:00",
   "lift_history": "history/at/skicircus-saalbach.lifts.json",
   "season": {
     "opens": {
@@ -111,19 +64,11 @@
       {
         "url": "https://www.salzburgerland.com/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       }
     ],
     "resort_info": [
       {
         "url": "https://www.saalbach.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

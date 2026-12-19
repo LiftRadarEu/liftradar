@@ -17,7 +17,7 @@
   },
   "website": "https://www.kitzski.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:23:10.046605+01:00",
+  "fetched_at": "2026-12-19T08:59:29.773468+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,9 +33,9 @@
     "total": 58
   },
   "slopes": {
-    "open": 66,
+    "open": 65,
     "total": 104,
-    "open_km": 132.9,
+    "open_km": 134.1,
     "total_km": 233,
     "open_km_estimated": true
   },
@@ -63,23 +63,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 33,
+      "open": 34,
       "total": 45,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 23,
+      "open": 22,
       "total": 31,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 9,
+      "open": 8,
       "total": 15,
-      "open_km": 10.3,
+      "open_km": 9.3,
       "total_km": 20,
       "open_km_estimated": false
     },

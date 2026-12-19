@@ -15,7 +15,7 @@
   },
   "website": "https://www.serlesbahnen.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:23:22.078485+01:00",
+  "fetched_at": "2026-12-19T08:59:41.358050+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -37,34 +37,9 @@
     "total_km": 6,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "drag_lift": {
-      "open": 4,
-      "total": 4
-    },
-    "gondola": {
-      "open": 1,
-      "total": 1
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 5,
-      "total": 5,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 2,
-      "total": 2,
-      "open_km": 2.9,
-      "total_km": 3,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-17T12:45:34+01:00",
-  "details": "json/at/serlesbahnen-mieders.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": "2026-12-18T17:03:00+01:00",
   "lift_history": "history/at/serlesbahnen-mieders.lifts.json",
   "season": {
     "opens": {
@@ -107,10 +82,6 @@
       {
         "url": "https://www.snowcard.tirol.at/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

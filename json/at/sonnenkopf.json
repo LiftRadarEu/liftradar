@@ -14,8 +14,8 @@
   },
   "website": "https://www.sonnenkopf.com",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.254612+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-19T08:57:40.693559+01:00",
+  "status_from": "2026-12-18T08:51:37.671648+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -91,12 +91,7 @@
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
-      }
-    ],
+    "conditions": [],
     "resort_info": [
       {
         "url": "https://klostertal.at/",

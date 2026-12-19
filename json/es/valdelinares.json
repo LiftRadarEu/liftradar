@@ -13,8 +13,9 @@
     "lon": -0.6059
   },
   "website": "https://www.aramon.com/valdelinares",
+  "ski_region": "aramon",
   "status": "closed",
-  "fetched_at": "2026-12-18T08:51:37.684573+01:00",
+  "fetched_at": "2026-12-19T08:57:40.709735+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,7 +33,7 @@
   "slopes": {
     "open": 0,
     "total": 14,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 17,
     "open_km_estimated": false
   },
@@ -45,7 +46,7 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.aramon.com/",
+        "url": "https://www.aramon.com/valdelinares",
         "attribution_required": null
       }
     ],

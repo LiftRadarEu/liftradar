@@ -15,7 +15,7 @@
   "website": "https://www.ski-altastenberg.de",
   "ski_region": "skiliftkarussell-winterberg",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.715725+01:00",
+  "fetched_at": "2026-12-19T08:57:40.705199+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,46 +32,14 @@
   },
   "slopes": {
     "open": 0,
-    "total": 11,
-    "open_km": 0.0,
+    "total": 12,
+    "open_km": null,
     "total_km": 8,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "chairlift": {
-      "open": 0,
-      "total": 1
-    },
-    "drag_lift": {
-      "open": 0,
-      "total": 5
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 4,
-      "open_km": 0.0,
-      "total_km": 4,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 5,
-      "open_km": 0.0,
-      "total_km": 3,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 2,
-      "open_km": 0.0,
-      "total_km": 2,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-17T08:35:47+01:00",
-  "details": "json/de/altastenberg.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": null,
   "lift_history": "history/de/altastenberg.lifts.json",
   "season": null,
   "avalanche": null,
@@ -81,10 +49,6 @@
       {
         "url": "https://www.wintersport-arena.de/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       }
     ],
     "resort_info": [

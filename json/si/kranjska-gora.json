@@ -13,11 +13,11 @@
     "lon": 13.8434
   },
   "website": "https://www.ski-kranjska-gora.com",
-  "status": "open",
-  "fetched_at": "2026-12-18T08:51:37.684686+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-19T08:57:40.709888+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
+    "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 0,
     "total": 13
   },
   "slopes": {
-    "open": 6,
+    "open": 0,
     "total": 18,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 20,
     "open_km_estimated": false
   },
@@ -43,35 +43,30 @@
   "avalanche": {
     "region_id": "SI-7",
     "region": "Central Julian Alps",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": 1800,
-        "period": "later"
+        "period": "all_day"
       },
       {
-        "level": "considerable",
+        "level": "high",
         "lower_bound": 1800,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [
+      "wind_slab",
       "new_snow",
-      "wind_slab"
+      "wet_snow"
     ],
-    "published_at": "2026-12-17T17:00:00+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

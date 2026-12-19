@@ -14,7 +14,7 @@
   },
   "website": "https://www.ski-camurac.com/",
   "status": "no_report",
-  "fetched_at": "2026-12-18T09:41:07.711725+01:00",
+  "fetched_at": "2026-12-19T08:57:40.703248+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -49,20 +49,20 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2300,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2300,
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T15:00:00+01:00",
+    "valid_from": "2026-12-18T15:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

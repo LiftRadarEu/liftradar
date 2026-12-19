@@ -15,8 +15,8 @@
   "website": "https://skisport.com/wurzeralm/de",
   "ski_region": "hinterstoder-wurzeralm",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.254958+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-19T08:57:40.693775+01:00",
+  "status_from": "2026-12-19T08:21:40.254958+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -85,19 +85,10 @@
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
-      }
-    ],
+    "conditions": [],
     "resort_info": [
       {
         "url": "https://skisport.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

@@ -14,8 +14,8 @@
   },
   "website": "https://www.stuhleck.at",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.254808+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-19T08:57:40.693682+01:00",
+  "status_from": "2026-12-19T08:21:40.254808+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -73,12 +73,7 @@
   "avalanche": null,
   "sources": [],
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
-      }
-    ],
+    "conditions": [],
     "resort_info": [
       {
         "url": "https://www.stuhleck.at/",

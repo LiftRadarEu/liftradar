@@ -14,7 +14,7 @@
   },
   "website": "https://www.stubaier-gletscher.com",
   "status": "open",
-  "fetched_at": "2026-12-18T13:43:35.395778+01:00",
+  "fetched_at": "2026-12-19T08:59:46.154272+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
@@ -26,66 +26,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 5,
-    "total": 25
+    "open": 16,
+    "total": 26
   },
   "slopes": {
-    "open": 9,
+    "open": 21,
     "total": 36,
-    "open_km": 23.5,
+    "open_km": 46.7,
     "total_km": 108,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 2,
-      "total": 3
-    },
-    "chairlift": {
-      "open": 1,
-      "total": 7
-    },
-    "drag_lift": {
-      "open": 0,
-      "total": 10
-    },
-    "gondola": {
-      "open": 2,
-      "total": 5
-    }
-  },
-  "slopes_by_difficulty": {
-    "ski_route": {
-      "open": 1,
-      "total": 7,
-      "open_km": 5.6,
-      "total_km": 31,
-      "open_km_estimated": false
-    },
-    "easy": {
-      "open": 5,
-      "total": 17,
-      "open_km": 11.8,
-      "total_km": 39,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 3,
-      "total": 11,
-      "open_km": 6.2,
-      "total_km": 24,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 1,
-      "open_km": 0.0,
-      "total_km": 3,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-18T11:25:29+01:00",
-  "details": "json/at/stubaier-gletscher.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": "2026-12-19T07:40:00+01:00",
   "lift_history": "history/at/stubaier-gletscher.lifts.json",
   "season": null,
   "avalanche": {
@@ -111,9 +64,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {
@@ -121,10 +74,6 @@
       {
         "url": "https://www.snowcard.tirol.at/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

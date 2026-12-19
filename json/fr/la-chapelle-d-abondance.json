@@ -16,7 +16,7 @@
   "website": "https://www.haute-savoie-tourisme.org/loisirs/lieux-sportifs/stations-ski/4826027-domaine-skiable-la-chapelle-liberte-espace-liberte",
   "linked_area": "portes-du-soleil",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.713265+01:00",
+  "fetched_at": "2026-12-19T08:57:40.703913+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -68,27 +68,45 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T07:00:17.453000+01:00",
+  "lifts_updated_at": "2026-12-19T08:50:31.838000+01:00",
   "details": "json/fr/la-chapelle-d-abondance.details.json",
   "lift_history": "history/fr/la-chapelle-d-abondance.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-01",
     "region": "Chablais",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

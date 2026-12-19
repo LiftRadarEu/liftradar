@@ -16,15 +16,15 @@
   },
   "website": "https://www.ax.ski/",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.708782+01:00",
+  "fetched_at": "2026-12-19T08:57:40.701933+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
-    "valley_cm": 0,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-11",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Bonascre - 1 400",
@@ -98,7 +98,9 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T14:25:52.654000+01:00",
+  "lifts_updated_at": "2026-12-19T08:48:51.998000+01:00",
+  "details": "json/fr/ax-3-domaines.details.json",
+  "lift_history": "history/fr/ax-3-domaines.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-19",
@@ -127,9 +129,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-17T16:00:00+01:00",
-    "valid_from": "2026-12-17T16:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T15:00:00+01:00",
+    "valid_from": "2026-12-18T15:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

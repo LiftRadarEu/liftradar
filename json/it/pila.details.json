@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pila",
   "country": "it",
-  "fetched_at": "2026-12-19T08:21:40.261068+01:00",
-  "updated_at": "2026-12-18T08:30:00+01:00",
+  "fetched_at": "2026-12-19T08:57:40.696393+01:00",
+  "updated_at": "2026-12-19T08:30:00+01:00",
   "source": "https://pila.it/",
   "lifts": [
     {
@@ -359,7 +359,7 @@
       "name": "Tsa Creuisa",
       "difficulty": "other",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -599,7 +599,7 @@
       "name": "Platta de Grevon",
       "difficulty": "other",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

@@ -16,7 +16,7 @@
   "website": "https://www.postwiese.de",
   "ski_region": "skiliftkarussell-winterberg",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.280070+01:00",
+  "fetched_at": "2026-12-19T08:57:40.705275+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,51 +32,15 @@
     "total": 9
   },
   "slopes": {
-    "open": 2,
-    "total": 13,
-    "open_km": 0.9,
+    "open": null,
+    "total": 16,
+    "open_km": null,
     "total_km": 10,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 1,
-      "total": 1
-    },
-    "chairlift": {
-      "open": 1,
-      "total": 1
-    },
-    "drag_lift": {
-      "open": 2,
-      "total": 7
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 2,
-      "total": 4,
-      "open_km": 0.9,
-      "total_km": 2,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 6,
-      "open_km": 0.0,
-      "total_km": 4,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 3,
-      "open_km": 0.0,
-      "total_km": 1,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-19T08:15:42+01:00",
-  "details": "json/de/postwiese-neuastenberg.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": null,
   "lift_history": "history/de/postwiese-neuastenberg.lifts.json",
   "season": null,
   "avalanche": null,
@@ -86,10 +50,6 @@
       {
         "url": "https://www.wintersport-arena.de/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       }
     ],
     "resort_info": [

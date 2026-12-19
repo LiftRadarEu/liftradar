@@ -13,7 +13,7 @@
   },
   "website": "https://www.karellis.com",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.708835+01:00",
+  "fetched_at": "2026-12-19T08:57:40.701964+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -91,7 +91,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:59:28.515000+01:00",
+  "lifts_updated_at": "2026-12-19T08:52:42.451000+01:00",
   "details": "json/fr/les-karellis.details.json",
   "lift_history": "history/fr/les-karellis.lifts.json",
   "season": {
@@ -105,20 +105,38 @@
   "avalanche": {
     "region_id": "FR-09",
     "region": "Maurienne",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T08:00:00+01:00",
-    "valid_from": "2026-12-18T08:00:00+01:00",
-    "valid_until": "2026-12-18T18:00:00+01:00"
+    "published_at": "2026-12-18T16:00:00+01:00",
+    "valid_from": "2026-12-18T16:00:00+01:00",
+    "valid_until": "2026-12-19T18:00:00+01:00"
   },
   "sources": [],
   "source_details": {

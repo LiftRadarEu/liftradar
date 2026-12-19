@@ -12,8 +12,8 @@
     "lon": 12.7712
   },
   "website": "https://www.idrehimmelfjall.se/",
-  "status": "closed",
-  "fetched_at": "2026-12-18T08:51:37.683547+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-19T08:57:40.708431+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,9 +29,9 @@
     "total": 12
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 31,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": null,
     "open_km_estimated": false
   },
@@ -51,23 +51,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": null,
       "total": 25,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": null,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": null,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }

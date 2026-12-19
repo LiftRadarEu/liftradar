@@ -14,23 +14,23 @@
   },
   "website": "https://www.bjorli.no/",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.283113+01:00",
+  "fetched_at": "2026-12-19T08:57:40.706944+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 95,
     "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Nysnø og nypreparert",
-    "condition_type": "fresh",
+    "condition": "Kjempebra forhold!",
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 4,
     "total": 6
   },
   "slopes": {
-    "open": 3,
+    "open": 5,
     "total": 11,
     "open_km": null,
     "total_km": 20,
@@ -38,7 +38,7 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
@@ -46,13 +46,13 @@
       "total": 3
     },
     "other": {
-      "open": 0,
+      "open": 2,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 2,
       "total": 5,
       "open_km": null,
       "total_km": null,
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T08:43:56+01:00",
+  "lifts_updated_at": "2026-12-19T08:29:02+01:00",
   "details": "json/no/bjorli.details.json",
   "lift_history": "history/no/bjorli.lifts.json",
   "season": {

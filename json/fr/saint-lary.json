@@ -12,8 +12,8 @@
     "lon": 0.322
   },
   "website": "https://www.saintlary.com",
-  "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.273505+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-19T08:57:40.701832+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,19 +25,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 0,
     "total": 24
   },
   "slopes": {
-    "open": 3,
+    "open": 0,
     "total": 59,
-    "open_km": 5.4,
+    "open_km": 0.0,
     "total_km": 100,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "carpet": {
@@ -45,37 +45,37 @@
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 0,
       "total": 10
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 9
     },
     "gondola": {
-      "open": 2,
+      "open": 0,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 0,
       "total": 33,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 15,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 11,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -130,10 +130,6 @@
     "resort_info": [
       {
         "url": "https://www.saintlary.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

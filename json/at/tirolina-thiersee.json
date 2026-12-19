@@ -15,7 +15,7 @@
   },
   "website": "https://www.tirolina.at",
   "status": "no_report",
-  "fetched_at": "2026-12-18T09:43:01.925240+01:00",
+  "fetched_at": "2026-12-19T08:59:46.868231+01:00",
   "status_from": "2026-12-03T19:58:13.630719+01:00",
   "snow": {
     "mountain_cm": null,
@@ -44,29 +44,28 @@
   "avalanche": {
     "region_id": "AT-07-05",
     "region": "Brandenberg Alps",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
         "upper_bound": 1800,
         "period": "all_day"
       },
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "gliding_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-17T17:30:34+01:00",
-    "valid_from": "2026-12-17T17:00:00+01:00",
-    "valid_until": "2026-12-18T17:00:00+01:00"
+    "published_at": "2026-12-18T17:00:00+01:00",
+    "valid_from": "2026-12-18T17:00:00+01:00",
+    "valid_until": "2026-12-19T17:00:00+01:00"
   },
   "sources": [],
   "source_details": {

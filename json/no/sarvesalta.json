@@ -14,7 +14,7 @@
   },
   "website": "https://www.sarvesalta.no",
   "status": "closed",
-  "fetched_at": "2026-12-18T09:41:07.720662+01:00",
+  "fetched_at": "2026-12-19T08:57:40.707951+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -80,10 +80,12 @@
         "period": "all_day"
       }
     ],
-    "problems": [],
-    "published_at": "2026-12-17T15:29:24+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-18T23:59:59+01:00"
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-18T15:24:36+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-19T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

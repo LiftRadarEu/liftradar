@@ -15,15 +15,15 @@
   },
   "website": "https://www.eikedalen.no",
   "status": "open",
-  "fetched_at": "2026-12-18T13:41:36.889428+01:00",
+  "fetched_at": "2026-12-19T08:57:40.706790+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 45,
     "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Faste og fine forhold",
-    "condition_type": "packed",
+    "condition": "Våt snø",
+    "condition_type": "wet",
     "stations": []
   },
   "lifts": {
@@ -59,7 +59,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T12:22:20+01:00",
+  "lifts_updated_at": "2026-12-19T08:50:02+01:00",
   "details": "json/no/eikedalen.details.json",
   "lift_history": "history/no/eikedalen.lifts.json",
   "season": {
@@ -90,9 +90,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-17T15:29:26+01:00",
-    "valid_from": "2026-12-18T00:00:00+01:00",
-    "valid_until": "2026-12-18T23:59:59+01:00"
+    "published_at": "2026-12-18T15:24:38+01:00",
+    "valid_from": "2026-12-19T00:00:00+01:00",
+    "valid_until": "2026-12-19T23:59:59+01:00"
   },
   "sources": [],
   "source_details": {

@@ -16,7 +16,7 @@
   "website": "https://www.seilbahnensulden.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-19T08:21:40.261924+01:00",
+  "fetched_at": "2026-12-19T08:57:40.696701+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -42,10 +42,10 @@
     "total": 11
   },
   "slopes": {
-    "open": 12,
+    "open": 8,
     "total": 19,
-    "open_km": 25.9,
-    "total_km": 41,
+    "open_km": null,
+    "total_km": null,
     "open_km_estimated": false
   },
   "lifts_by_type": {
@@ -104,10 +104,6 @@
       {
         "url": "https://opendatahub.com/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",
