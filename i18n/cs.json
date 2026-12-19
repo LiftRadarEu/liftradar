@@ -1100,7 +1100,8 @@
     "text": "Ze serveru nebo aplikace posílejte <code>User-Agent</code>, který ji pojmenuje a řekne, jak vás zastihnout (<code>MyApp/1.0 (+https://example.com)</code> nebo s e-mailem): pak vás můžeme upozornit před změnami nebo vám napsat, když vaše čtení dělá potíže, místo abychom ho blokovali.",
     "en": "cf02d6da"
   },
-  "<code>sources</code> and <code>errors</code> are deprecated: always empty, and removed on 19 December 2026.": "<code>sources</code> a <code>errors</code> jsou zastaralé: vždy prázdné, odstraněny 19. prosince 2026.",
+  "The list's <code>sources</code> is deprecated: read <code>source_details</code>.": "<code>sources</code> v seznamu je zastaralé: čtěte <code>source_details</code>.",
+  "<strong>19 December 2026</strong>: <code>sources</code> and <code>errors</code> are removed from the reports.": "<strong>19. prosince 2026</strong>: <code>sources</code> a <code>errors</code> jsou z hlášení odstraněny.",
   "<strong>5 December 2026</strong>: <code>sources</code> and <code>errors</code> are published empty, and will be removed on 19 December 2026.": "<strong>5. prosince 2026</strong>: <code>sources</code> a <code>errors</code> se zveřejňují prázdné a 19. prosince 2026 budou odstraněny.",
   "My region": "Můj region",
   "Set as my region": "Nastavit jako můj region",
