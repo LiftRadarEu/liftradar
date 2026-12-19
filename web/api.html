@@ -85,12 +85,28 @@
     </nav>
   </header>
   <h1 data-i18n>API</h1>
-  <p data-i18n="api-intro">All the data is free to read as JSON, with no key and no sign-up: plain files on <code>https://liftradar.eu</code>,
+  <div class="api-intro">
+  <p class="lead" data-i18n="api-intro">All the data is free to read as JSON, with no key and no sign-up: plain files on <code>https://liftradar.eu</code>,
     readable from any site (CORS allows any origin). The format is defined by the JSON Schema of each file.</p>
-  <p data-i18n>AI assistants can read the same data through the <a href="#mcp">MCP server</a>, also with no key.</p>
-  <p data-i18n>For code generators and API tools, every file is described in <a href="/openapi.json">OpenAPI 3.1</a>.</p>
-  <p data-i18n>Using the data? Tell us at miron [at] liftradar.eu, and we'll let you know before anything changes.</p>
-  <p data-i18n>LiftRadar is free, and it stays free. If it saves you work, you can help keep it running by <a href="https://github.com/sponsors/mironiasty">sponsoring it on GitHub</a>.</p>
+  <ul class="api-ways">
+    <li>
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      <p data-i18n>Using the data? Tell us at miron [at] liftradar.eu, and we'll let you know before anything changes.</p>
+    </li>
+    <li>
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg>
+      <p data-i18n>AI assistants can read the same data through the <a href="#mcp">MCP server</a>, also with no key.</p>
+    </li>
+    <li>
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5c-2 0-3 1-3 3v2l-2 2 2 2v2c0 2 1 3 3 3M16 5c2 0 3 1 3 3v2l2 2-2 2v2c0 2-1 3-3 3"/></svg>
+      <p data-i18n>For code generators and API tools, every file is described in <a href="/openapi.json">OpenAPI 3.1</a>.</p>
+    </li>
+  </ul>
+  <aside class="api-support">
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+    <p data-i18n>LiftRadar is free, and it stays free. If it saves you work, you can help keep it running by <a href="https://github.com/sponsors/mironiasty">sponsoring it on GitHub</a>.</p>
+  </aside>
+  </div>
   <div class="doc">
   <nav class="side-nav" aria-label="On this page">
     <ul>
