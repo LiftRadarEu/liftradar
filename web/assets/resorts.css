@@ -858,6 +858,9 @@ tr:hover a.name {
 .empty p {
   margin: 0 0 12px;
 }
+.empty.below {
+  padding: 16px 0 4px;
+}
 
 .notes {
   margin-top: 8px;

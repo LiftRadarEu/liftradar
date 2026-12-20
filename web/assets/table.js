@@ -39,7 +39,10 @@ const count = document.getElementById("count");
 // The map with the same filters (but the search and the order, which it hasn't).
 const onMap = /** @type {HTMLAnchorElement} */ (document.getElementById("on-map"));
 const onMapText = /** @type {HTMLElement} */ (document.getElementById("on-map-text"));
-const empty = document.getElementById("empty");
+// Under the rows: "No resorts match." with a way back to every resort, or the search's matches the filters leave out.
+const empty = /** @type {HTMLElement} */ (document.getElementById("empty"));
+const emptyText = /** @type {HTMLElement} */ (document.getElementById("empty-text"));
+const reset = /** @type {HTMLElement} */ (document.getElementById("reset"));
 const favoritesSection = document.getElementById("favorites");
 const favoriteCards = document.getElementById("fav-cards");
 const compareFavorites = /** @type {HTMLAnchorElement} */ (document.getElementById("compare-favs"));
@@ -75,10 +78,11 @@ outside.hidden = true;
 count.after(outside);
 let showAllPlaces = () => {};
 outside.addEventListener("click", () => showAllPlaces());
-// A search's matches in the place that the status chips or "More filters" leave out, as a button that clears those.
-const hiddenByFilters = el("button", { type: "button", class: "chip outside" });
+// A search's matches in the place that the status chips or "More filters" leave out, as a button under the rows that
+// clears those filters (in place of "Show all results" when none are shown).
+const hiddenByFilters = el("button", { type: "button", class: "pill" });
 hiddenByFilters.hidden = true;
-outside.after(hiddenByFilters);
+reset.after(hiddenByFilters);
 let clearFilters = () => {};
 hiddenByFilters.addEventListener("click", () => clearFilters());
 // Statuses chosen with the chips; none chosen shows every resort.
@@ -417,7 +421,10 @@ function filter() {
   const n = rows.length;
   count.textContent = filtered ? t("{shown} of {n} resorts", { shown, n }) : t("{n} resorts", { n });
   showResults.textContent = t("Show {n} resorts", { n: shown });
-  empty.hidden = shown > 0;
+  empty.hidden = shown > 0 && !filteredOut;
+  empty.classList.toggle("below", shown > 0);
+  emptyText.hidden = shown > 0;
+  reset.hidden = Boolean(filteredOut);
   outside.hidden = !outsideShown;
   // Only with a place chosen: countryName() throws for none.
   if (outsideShown)
@@ -439,9 +446,9 @@ function showCredits(credited) {
   const links = [...credited]
     .sort(([a, n], [b, m]) => m - n || a.localeCompare(b))
     .map(([home]) => el("a", { href: home }, new URL(home).hostname.replace(/^www\./, "")));
-  const [before, after = ""] = t("Data from, among others, {sources}. Each resort's page lists all its sources.").split(
-    "{sources}",
-  );
+  const [before, after = ""] = t("Data from, among others, {sources}. Each resort's page lists all its sources.", {
+    sources: "{sources}",
+  }).split("{sources}");
   creditLine.replaceChildren(before, ...links.flatMap((link, i) => (i ? [", ", link] : [link])), after);
 }
 
@@ -535,7 +542,7 @@ function fillFilters(resorts) {
     for (const chip of statusGroup.children) chip.setAttribute("aria-pressed", "false");
     clearAdvanced();
   };
-  document.getElementById("reset").addEventListener("click", () => {
+  reset.addEventListener("click", () => {
     search.value = "";
     regionSelect.value = "";
     otherPlaces = null;
