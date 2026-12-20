@@ -25,7 +25,7 @@ import { fileURLToPath } from "node:url";
 import { runInNewContext } from "node:vm";
 import { Validator } from "@cfworker/json-schema";
 import { bundled } from "./bundle.mjs";
-import { checkFailed, drawer, reader } from "./prerender.mjs";
+import { absoluteLinks, checkFailed, drawer, reader } from "./prerender.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const CHANGES_DIR = "experimental/changes";
@@ -481,7 +481,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     };
     mkdirSync(join(folder, "changes"), { recursive: true });
     for (const day of days) {
-      const page = await drawn(dayPage(html, language, day, languages), `${prefix}/changes/${day}`, day);
+      const page = absoluteLinks(
+        await drawn(dayPage(html, language, day, languages), `${prefix}/changes/${day}`, day),
+        language,
+      );
       writeFileSync(join(folder, "changes", `${day}.html`), page);
     }
     const latest = days.at(-1);

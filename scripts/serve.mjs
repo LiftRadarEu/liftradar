@@ -21,7 +21,7 @@ import { areaPageFor } from "./areas.mjs";
 import { CHANGES_DIR, changesFile, dayPage, dayPageAddress, feedFile } from "./changes.mjs";
 import { countryPageFor, countryPaths } from "./countries.mjs";
 import { homePage } from "./home.mjs";
-import { reader } from "./prerender.mjs";
+import { absoluteLinks, reader } from "./prerender.mjs";
 import { resortPageFor } from "./resorts.mjs";
 import { FETCHER_SOURCES_PAGE, SOURCES_PAGE } from "./sources-page.mjs";
 import { languages, PAGES, translatePage } from "./translate.mjs";
@@ -95,7 +95,7 @@ async function find(path) {
         ? readFileSync(join(web, "today.html"), "utf8")
         : translatePage("today.html", language, strings);
     const all = ["en", ...languages().map((l) => l.language)];
-    return { body: dayPage(html, language, date, all), type: TYPES[".html"] };
+    return { body: absoluteLinks(dayPage(html, language, date, all), language), type: TYPES[".html"] };
   }
   // The home page (/, /pl/), drawn from the data as the build does (home.mjs); as it is when that fails.
   const home = path.match(/^(?:\/([a-z]{2}))?\/(?:index(?:\.html)?)?$/);

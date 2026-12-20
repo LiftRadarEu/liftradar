@@ -124,6 +124,16 @@ export function checkFailed(kind, failed, total) {
 export const imagePath = (r, language = "en") =>
   `${language === "en" ? "" : `/${language}`}/og/${r.country}/${r.id}.png`;
 
+// A page served one folder or more down (/resort/at/soelden, /area/…, /changes/<day>) with its links as from the
+// language's folder, absolute: its <base> says so to browsers, but some crawlers (Bing's) read href="map" there as
+// /resort/at/map. Links with a scheme, from the root or to a fragment are left as they are.
+/** @param {string} html @param {string} language */
+export const absoluteLinks = (html, language) =>
+  html.replace(
+    /(\shref=")(?![a-z][a-z0-9+.-]*:|\/|#|")(?:\.\/)?([^"]*)"/g,
+    (_, start, link) => `${start}${language === "en" ? "" : `/${language}`}/${link}"`,
+  );
+
 // Data for <script type="application/json">: no "</script>" inside.
 export const embedded = (value) => JSON.stringify(value).replaceAll("<", "\\u003c");
 
