@@ -14,7 +14,7 @@
   },
   "website": "https://www.kolsassberglift.at",
   "status": "closed",
-  "fetched_at": "2026-12-19T13:43:50.024796+01:00",
+  "fetched_at": "2026-12-20T09:42:55.477093+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -38,7 +38,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T17:03:00+01:00",
+  "lifts_updated_at": "2026-12-20T08:04:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-15",
@@ -49,12 +49,12 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -63,9 +63,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

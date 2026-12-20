@@ -13,8 +13,8 @@
     "lon": 5.4192
   },
   "website": "https://www.lesstationsdeladrome.fr/stations/col-du-rousset/",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T09:41:06.416312+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-20T09:40:57.542137+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,16 +25,54 @@
     "condition_type": null,
     "stations": []
   },
-  "lifts": null,
+  "lifts": {
+    "open": 0,
+    "total": 11
+  },
   "slopes": {
-    "open": null,
-    "total": 26,
-    "open_km": null,
+    "open": 0,
+    "total": 30,
+    "open_km": 0.0,
     "total_km": 18,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 0,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 9
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 0,
+      "total": 24,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 4,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 2,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
   "lifts_updated_at": null,
   "season": {
     "opens": {
@@ -51,22 +89,16 @@
     "danger": "moderate",
     "ratings": [
       {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
         "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T16:00:00+01:00",
-    "valid_from": "2026-12-18T16:00:00+01:00",
-    "valid_until": "2026-12-19T18:00:00+01:00"
+    "published_at": "2026-12-19T16:00:00+01:00",
+    "valid_from": "2026-12-19T16:00:00+01:00",
+    "valid_until": "2026-12-20T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

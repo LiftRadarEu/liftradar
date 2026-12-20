@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "crevoux",
   "country": "fr",
-  "fetched_at": "2026-12-19T13:41:56.841423+01:00",
-  "updated_at": "2026-12-19T13:29:07.822000+01:00",
+  "fetched_at": "2026-12-20T09:40:57.542446+01:00",
+  "updated_at": "2026-12-20T09:07:22.476000+01:00",
   "source": "https://www.serreponcon.com/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1410,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1622,
+      "map_top_m": 2007,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1180,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1973,
+      "map_top_m": 2383,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 330,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1615,
+      "map_top_m": 1687,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1010,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2202,
+      "map_top_m": 2537,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 240,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1616,
+      "map_top_m": 1666,
       "stations": null
     }
   ],
@@ -91,9 +91,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 430,
+      "map_bottom_m": 1616,
+      "map_top_m": 1674
     },
     {
       "id": "LES-CROCUS",
@@ -103,9 +103,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 370,
+      "map_bottom_m": 1615,
+      "map_top_m": 1687
     },
     {
       "id": "LA-VEYRE",
@@ -115,9 +115,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 280,
+      "map_bottom_m": 1616,
+      "map_top_m": 1674
     },
     {
       "id": "L-ANCOLIE",
@@ -127,9 +127,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 400,
+      "map_bottom_m": 2161,
+      "map_top_m": 2202
     },
     {
       "id": "LES-BROUES",
@@ -139,9 +139,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 360,
+      "map_bottom_m": 1615,
+      "map_top_m": 1687
     },
     {
       "id": "LE-CEZIER",
@@ -151,9 +151,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1410,
+      "map_bottom_m": 2201,
+      "map_top_m": 2537
     },
     {
       "id": "LES-GENTIANES",
@@ -163,9 +163,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 460,
+      "map_bottom_m": 2095,
+      "map_top_m": 2202
     },
     {
       "id": "LE-MEALE",
@@ -175,9 +175,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1560,
+      "map_bottom_m": 1698,
+      "map_top_m": 2007
     },
     {
       "id": "LA-RAMIAS",
@@ -187,9 +187,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 440,
+      "map_bottom_m": 1674,
+      "map_top_m": 1735
     },
     {
       "id": "LES-TROLLS",
@@ -199,9 +199,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1040,
+      "map_bottom_m": 2201,
+      "map_top_m": 2383
     },
     {
       "id": "LA-CENTAUREE",
@@ -211,9 +211,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1370,
+      "map_bottom_m": 1968,
+      "map_top_m": 2377
     },
     {
       "id": "LES-CIMBROS",
@@ -223,9 +223,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1290,
+      "map_bottom_m": 1686,
+      "map_top_m": 2007
     },
     {
       "id": "L-EDELWEISS",
@@ -235,9 +235,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1010,
+      "map_bottom_m": 2222,
+      "map_top_m": 2537
     },
     {
       "id": "LES-7-MELEZES",
@@ -247,9 +247,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 570,
+      "map_bottom_m": 2072,
+      "map_top_m": 2130
     },
     {
       "id": "LA-RATELLE",
@@ -271,9 +271,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1110,
+      "map_bottom_m": 2007,
+      "map_top_m": 2383
     },
     {
       "id": "LARATELLESTADE",
@@ -283,9 +283,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1340,
+      "map_bottom_m": 1647,
+      "map_top_m": 2008
     },
     {
       "id": "L-ANCOLIEBAS",
@@ -295,9 +295,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3220,
+      "map_bottom_m": 1622,
+      "map_top_m": 2320
     }
   ],
   "bottom": {

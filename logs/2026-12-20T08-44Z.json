@@ -1,0 +1,1018 @@
+{
+  "time": "2026-12-20T09:44:35+01:00",
+  "resorts": [
+    {
+      "id": "tarvisio",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "sella-nevea",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=sella&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "zoncolan",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T13:41:56.836655+01:00",
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=zoncolan&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "forni-di-sopra",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=forni&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "sappada",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T13:41:56.836681+01:00",
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=sappada&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "piancavallo",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T13:41:56.836693+01:00",
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=piancavallo&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "roccaraso",
+      "country": "it",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: HTTPStatusError: Client error '401 Unauthorized' for url 'https://roccaraso.net/impianti-e-piste/index.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+      ]
+    },
+    {
+      "id": "campo-imperatore",
+      "country": "it",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: HTTPStatusError: Server error '500 Internal Server Error' for url 'https://www.ilgransasso.it/piste-e-impianti/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+      ]
+    },
+    {
+      "id": "salla",
+      "country": "fi",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://ski.salla.fi/aukioloajat-talvi/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      ]
+    },
+    {
+      "id": "bolsterlang",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "ofterschwang-gunzesried",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "brauneck",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "spitzingsee",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "sudelfeld",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "zugspitze",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "garmisch-classic",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "fellhorn-kanzelwand",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "nebelhorn",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "soellereck",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "balderschwang",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "oberjoch",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "kranzberg-mittenwald",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "grasgehren",
+      "country": "de",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "steibis",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "huendle-thalkirchdorf",
+      "country": "de",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "alpspitze-nesselwang",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "kranzegg",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "breitenberg-pfronten",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "wertach",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "unterjoch",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "hoernle-bad-kohlgrub",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "wendelstein",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "obersalzberg",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "goetschen",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "rossfeld",
+      "country": "de",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "hemsedal",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "geilo",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "oppdal",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "gausta",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "rauland",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "myrkdalen",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "voss",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "sirdal",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "hovden",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "eikedalen",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "beitostolen",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "strandafjellet",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "aal",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "narvikfjellet",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "roldal",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "harpefossen",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "bortelid",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "haukelifjell",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "sauda",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "tyin-filefjell",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "sunnmorsalpane",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "sogndal",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "orsta",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "tromso-alpinpark",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "sogn-skisenter",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "stavtjorn",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "tusten",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "malselv",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "stryn-vinterski",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "arena-overoye",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "adneram",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "storefjell",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "ljosland",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "hallingskarvet",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "solheisen",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "kjemsasen",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "orskogfjell",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "jolster",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "lemonsjoen",
+      "country": "no",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "glomfjord",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "furedalen",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "sollifjellet",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "fidjeland",
+      "country": "no",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "nerskogen",
+      "country": "no",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "breimsbygda",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "gol",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "bualie-golsfjellet",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "sulitjelma",
+      "country": "no",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "hornindal",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "volda",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "dagali-fjellpark",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "skarslia",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "vestvatn",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "steilia",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "bjornestad",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "stordalen",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "ankenes",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "skarmoen",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "knaben",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "fjellhaugen",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "anstadblaheia",
+      "country": "no",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "sarvesalta",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "surnadal",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "rauma",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "gilja",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "juvass",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "stryn-sommerski",
+      "country": "no",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "blomlia",
+      "country": "no",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "la-molina",
+      "country": "es",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "vall-de-nuria",
+      "country": "es",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "vallter",
+      "country": "es",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "espot",
+      "country": "es",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "port-aine",
+      "country": "es",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "boi-taull",
+      "country": "es",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "masella",
+      "country": "es",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "tavascan",
+      "country": "es",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    }
+  ],
+  "warnings": [
+    "at/koralpe: snow condition 'Nassschnee' has no type: add it to data/snow_conditions.json",
+    "lumiplan bulletin les-menuires: HTTPStatusError: Server error '522 <none>' for url 'https://www.lumiplan.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522; no snow",
+    "lumiplan bulletin la-plagne: HTTPStatusError: Server error '522 <none>' for url 'https://www.lumiplan.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522; no snow",
+    "kitzsteinhorn: no OpenStreetMap length for open slopes 40; open km undercounts",
+    "static.avalanche.report: timed out 3 times in a row: asked again in 60 s",
+    "lumiplan bulletin les-arcs: HTTPStatusError: Server error '522 <none>' for url 'https://www.lumiplan.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522; no snow",
+    "zillertal-arena: open km 124.7 below the map's 125.0: the map's kept",
+    "neukirchen-bramberg-wildkogel: open km 69.2 take in a slope of 63500 m: left out",
+    "lumiplan bulletin val-d-isere: HTTPStatusError: Server error '522 <none>' for url 'https://www.lumiplan.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522; no snow",
+    "lumiplan bulletin les-saisies: HTTPStatusError: Server error '522 <none>' for url 'https://www.lumiplan.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522; no snow",
+    "gerardmer: its report lists nothing since its opening day (2026-12-19): no_report",
+    "katschberg-aineck: open km not estimated: the details have 25 slopes open, the report 28"
+  ]
+}

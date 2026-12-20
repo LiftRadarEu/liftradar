@@ -13,16 +13,16 @@
     "lon": 8.6067
   },
   "website": "https://www.airolo.ch",
-  "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.834470+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-20T09:40:57.535896+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 80,
-    "valley_cm": 25,
-    "fresh_cm": 34,
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-19",
-    "condition": "powder",
-    "condition_type": "powder",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "In the ski area below",
@@ -54,23 +54,23 @@
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 0,
     "total": 9
   },
   "slopes": {
-    "open": 2,
+    "open": 0,
     "total": 21,
-    "open_km": 1.8,
+    "open_km": 0.0,
     "total_km": 30,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 0,
       "total": 2
     },
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
@@ -78,57 +78,58 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 0,
       "total": 1,
-      "open_km": 1.0,
+      "open_km": 0.0,
       "total_km": 1,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 6,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 14,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T09:58:00+01:00",
+  "lifts_updated_at": "2026-12-19T17:54:00+01:00",
   "details": "json/ch/airolo-pesciuem.details.json",
   "lift_history": "history/ch/airolo-pesciuem.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-6111",
     "region": "Val Bedretto",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "high",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
+      "persistent_weak_layers",
       "new_snow",
-      "persistent_weak_layers"
+      "wet_snow"
     ],
-    "published_at": "2026-12-19T08:00:00+01:00",
-    "valid_from": "2026-12-19T08:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-20T08:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

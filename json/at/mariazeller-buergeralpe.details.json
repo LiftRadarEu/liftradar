@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "mariazeller-buergeralpe",
   "country": "at",
-  "fetched_at": "2026-12-20T08:21:45.801896+01:00",
-  "updated_at": "2026-12-19T07:07:37+01:00",
+  "fetched_at": "2026-12-20T09:40:57.534918+01:00",
+  "updated_at": "2026-12-20T09:08:55+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "4 SL-Hofstatt",
       "type": "chairlift",
-      "status": "open",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 1080,
       "capacity_per_hour": null,

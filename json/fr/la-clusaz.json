@@ -15,15 +15,15 @@
   "linked_area": "la-clusaz-manigod",
   "ski_region": "aravis",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.814291+01:00",
+  "fetched_at": "2026-12-20T09:40:57.541490+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 170,
-    "valley_cm": 50,
-    "fresh_cm": null,
-    "last_snowfall": "2026-12-18",
-    "condition": "Dure",
-    "condition_type": "hard",
+    "valley_cm": 45,
+    "fresh_cm": 20,
+    "last_snowfall": "2026-12-20",
+    "condition": "Neige damée",
+    "condition_type": "packed",
     "stations": [
       {
         "name": "Col Balme",
@@ -31,14 +31,14 @@
         "depth_cm": 170,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Dure",
-        "condition_type": "hard"
+        "condition": "Neige damée",
+        "condition_type": "packed"
       },
       {
         "name": "Bergerie",
         "elevation_m": 1800,
         "depth_cm": 80,
-        "fresh_cm": null,
+        "fresh_cm": 20,
         "temperature_c": null,
         "condition": "Neige damée",
         "condition_type": "packed"
@@ -46,7 +46,7 @@
       {
         "name": "La Clusaz",
         "elevation_m": 1040,
-        "depth_cm": 50,
+        "depth_cm": 45,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "De culture",
@@ -55,13 +55,13 @@
     ]
   },
   "lifts": {
-    "open": 26,
+    "open": 25,
     "total": 33
   },
   "slopes": {
     "open": 33,
     "total": 55,
-    "open_km": 79.4,
+    "open_km": 74.2,
     "total_km": 125,
     "open_km_estimated": true
   },
@@ -79,7 +79,7 @@
       "total": 11
     },
     "drag_lift": {
-      "open": 10,
+      "open": 9,
       "total": 16
     },
     "gondola": {
@@ -89,16 +89,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 19,
+      "open": 18,
       "total": 31,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 11,
       "total": 16,
-      "open_km": 19.6,
+      "open_km": 20.9,
       "total_km": 29,
       "open_km_estimated": false
     },

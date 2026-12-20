@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "krvavec",
   "country": "si",
-  "fetched_at": "2026-12-20T08:21:45.831590+01:00",
-  "updated_at": "2026-12-20T07:24:00+01:00",
+  "fetched_at": "2026-12-20T09:40:57.550494+01:00",
+  "updated_at": "2026-12-20T08:53:00+01:00",
   "source": "https://rtc-krvavec.si/",
   "lifts": [
     {
@@ -281,7 +281,7 @@
       "name": "Otroška",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 820,
       "map_bottom_m": 1480,

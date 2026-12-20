@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "serre-chevalier",
   "country": "fr",
-  "fetched_at": "2026-12-19T13:41:56.841386+01:00",
-  "updated_at": "2026-12-19T13:39:26.446000+01:00",
+  "fetched_at": "2026-12-20T09:40:57.542408+01:00",
+  "updated_at": "2026-12-20T09:21:53.931000+01:00",
   "source": "https://www.serre-chevalier.com/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2410,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1622,
+      "map_top_m": 2352,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 390,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2268,
+      "map_top_m": 2374,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 780,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2268,
+      "map_top_m": 2400,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1250,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1204,
+      "map_top_m": 1622,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1210,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1650,
+      "map_top_m": 2033,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 150,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1606,
+      "map_top_m": 1653,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 130,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1607,
+      "map_top_m": 1630,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1280,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2013,
+      "map_top_m": 2405,
       "stations": null
     },
     {
@@ -148,12 +148,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1500,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1740,
+      "map_top_m": 2232,
       "stations": null
     },
     {
@@ -163,12 +163,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1270,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2015,
+      "map_top_m": 2403,
       "stations": null
     },
     {
@@ -176,14 +176,14 @@
       "ref": null,
       "name": "Téléski BOIS DES COQS 2",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1280,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2015,
+      "map_top_m": 2402,
       "stations": null
     },
     {
@@ -193,12 +193,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1010,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2190,
+      "map_top_m": 2474,
       "stations": null
     },
     {
@@ -206,14 +206,14 @@
       "ref": null,
       "name": "Téléski GRAND ALPE",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 450,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2179,
+      "map_top_m": 2264,
       "stations": null
     },
     {
@@ -223,12 +223,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 600,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2179,
+      "map_top_m": 2288,
       "stations": null
     },
     {
@@ -238,12 +238,12 @@
       "type": "cable_car",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2320,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1893,
+      "map_top_m": 2475,
       "stations": null
     },
     {
@@ -253,12 +253,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1650,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1354,
+      "map_top_m": 1886,
       "stations": null
     },
     {
@@ -266,14 +266,14 @@
       "ref": null,
       "name": "Télésiège BLETONET",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1620,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1352,
+      "map_top_m": 1891,
       "stations": null
     },
     {
@@ -283,12 +283,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2070,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1873,
+      "map_top_m": 2373,
       "stations": null
     },
     {
@@ -298,12 +298,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1420,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1892,
+      "map_top_m": 2293,
       "stations": null
     },
     {
@@ -313,12 +313,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1030,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1752,
+      "map_top_m": 2005,
       "stations": null
     },
     {
@@ -358,12 +358,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 80,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1885,
+      "map_top_m": 1890,
       "stations": null
     },
     {
@@ -371,14 +371,14 @@
       "ref": null,
       "name": "Télésiège EYCHAUDA",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1460,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2156,
+      "map_top_m": 2435,
       "stations": null
     },
     {
@@ -386,14 +386,14 @@
       "ref": null,
       "name": "Télésiège CIBOUIT",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 900,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2146,
+      "map_top_m": 2469,
       "stations": null
     },
     {
@@ -401,14 +401,14 @@
       "ref": null,
       "name": "Télésiège CUCUMELLE",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 360,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2352,
+      "map_top_m": 2508,
       "stations": null
     },
     {
@@ -418,12 +418,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1730,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2151,
+      "map_top_m": 2764,
       "stations": null
     },
     {
@@ -433,12 +433,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2070,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1395,
+      "map_top_m": 1970,
       "stations": null
     },
     {
@@ -446,14 +446,14 @@
       "ref": null,
       "name": "Télésiège CASSE DU BOEUF",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2770,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1401,
+      "map_top_m": 2259,
       "stations": null
     },
     {
@@ -463,12 +463,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2150,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1870,
+      "map_top_m": 2392,
       "stations": null
     },
     {
@@ -476,14 +476,14 @@
       "ref": null,
       "name": "Télésiège FORET",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1510,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1971,
+      "map_top_m": 2392,
       "stations": null
     },
     {
@@ -493,12 +493,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 170,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1399,
+      "map_top_m": 1416,
       "stations": null
     },
     {
@@ -508,12 +508,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 530,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2192,
+      "map_top_m": 2317,
       "stations": null
     },
     {
@@ -521,14 +521,14 @@
       "ref": null,
       "name": "Téléski BEZ",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 170,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1387,
+      "map_top_m": 1399,
       "stations": null
     },
     {
@@ -538,12 +538,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 240,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1400,
+      "map_top_m": 1432,
       "stations": null
     },
     {
@@ -553,12 +553,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 320,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1398,
+      "map_top_m": 1451,
       "stations": null
     },
     {
@@ -568,12 +568,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 50,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1983,
+      "map_top_m": 1986,
       "stations": null
     },
     {
@@ -583,12 +583,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 60,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1980,
+      "map_top_m": 1986,
       "stations": null
     },
     {
@@ -613,12 +613,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 3640,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1387,
+      "map_top_m": 2248,
       "stations": null
     },
     {
@@ -628,12 +628,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1240,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2094,
+      "map_top_m": 2487,
       "stations": null
     },
     {
@@ -641,14 +641,14 @@
       "ref": null,
       "name": "Télésiège VALLONS",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2210,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1912,
+      "map_top_m": 2501,
       "stations": null
     },
     {
@@ -656,14 +656,14 @@
       "ref": null,
       "name": "Téléski BARRES",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1130,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2044,
+      "map_top_m": 2275,
       "stations": null
     },
     {
@@ -671,14 +671,14 @@
       "ref": null,
       "name": "Téléski CLOT",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 740,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2251,
+      "map_top_m": 2386,
       "stations": null
     },
     {
@@ -688,12 +688,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 640,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2407,
+      "map_top_m": 2645,
       "stations": null
     },
     {
@@ -733,12 +733,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 460,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2250,
+      "map_top_m": 2344,
       "stations": null
     },
     {
@@ -748,12 +748,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2510,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1465,
+      "map_top_m": 2168,
       "stations": null
     },
     {
@@ -763,12 +763,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1430,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1465,
+      "map_top_m": 1831,
       "stations": null
     },
     {
@@ -778,12 +778,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1280,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1802,
+      "map_top_m": 2184,
       "stations": null
     },
     {
@@ -793,12 +793,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 200,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1468,
+      "map_top_m": 1486,
       "stations": null
     },
     {
@@ -808,12 +808,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 140,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2054,
+      "map_top_m": 2079,
       "stations": null
     },
     {
@@ -838,12 +838,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 310,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1471,
+      "map_top_m": 1500,
       "stations": null
     },
     {
@@ -853,12 +853,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 80,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1463,
+      "map_top_m": 1470,
       "stations": null
     }
   ],
@@ -871,9 +871,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 980,
+      "map_bottom_m": 2281,
+      "map_top_m": 2406
     },
     {
       "id": "pelvoux",
@@ -883,9 +883,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 780,
+      "map_bottom_m": 2264,
+      "map_top_m": 2375
     },
     {
       "id": "chauvet",
@@ -895,9 +895,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 890,
+      "map_bottom_m": 2274,
+      "map_top_m": 2403
     },
     {
       "id": "chemin",
@@ -907,9 +907,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 4300,
+      "map_bottom_m": 1624,
+      "map_top_m": 2266
     },
     {
       "id": "condamine",
@@ -931,9 +931,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 610,
+      "map_bottom_m": 2112,
+      "map_top_m": 2332
     },
     {
       "id": "yeti",
@@ -943,9 +943,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1030,
+      "map_bottom_m": 1852,
+      "map_top_m": 2033
     },
     {
       "id": "chemin-de-ronde",
@@ -955,9 +955,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 960,
+      "map_bottom_m": 1969,
+      "map_top_m": 2183
     },
     {
       "id": "crocus",
@@ -967,9 +967,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 800,
+      "map_bottom_m": 1952,
+      "map_top_m": 2148
     },
     {
       "id": "croix-michel",
@@ -979,9 +979,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 350,
+      "map_bottom_m": 1770,
+      "map_top_m": 1816
     },
     {
       "id": "grande-gargouille",
@@ -991,9 +991,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2560,
+      "map_bottom_m": 1606,
+      "map_top_m": 2354
     },
     {
       "id": "remparts",
@@ -1003,9 +1003,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1460,
+      "map_bottom_m": 1671,
+      "map_top_m": 2063
     },
     {
       "id": "vauban",
@@ -1015,9 +1015,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1930,
+      "map_bottom_m": 1219,
+      "map_top_m": 1624
     },
     {
       "id": "celvan",
@@ -1027,9 +1027,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 4770,
+      "map_bottom_m": 1658,
+      "map_top_m": 2010
     },
     {
       "id": "myrtilles",
@@ -1039,9 +1039,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1760,
+      "map_bottom_m": 2015,
+      "map_top_m": 2404
     },
     {
       "id": "aiguillette",
@@ -1051,9 +1051,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1680,
+      "map_bottom_m": 1742,
+      "map_top_m": 2238
     },
     {
       "id": "bois-des-coqs",
@@ -1063,9 +1063,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1480,
+      "map_bottom_m": 2013,
+      "map_top_m": 2402
     },
     {
       "id": "eduits",
@@ -1075,9 +1075,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2620,
+      "map_bottom_m": 1737,
+      "map_top_m": 2238
     },
     {
       "id": "petit-alpe",
@@ -1087,9 +1087,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1560,
+      "map_bottom_m": 2015,
+      "map_top_m": 2403
     },
     {
       "id": "saludes",
@@ -1099,9 +1099,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1710,
+      "map_bottom_m": 2007,
+      "map_top_m": 2404
     },
     {
       "id": "arthur-bauchet",
@@ -1111,9 +1111,9 @@
       "colour": "black",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 440,
+      "map_bottom_m": 2276,
+      "map_top_m": 2406
     },
     {
       "id": "grand-alpe",
@@ -1123,9 +1123,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 670,
+      "map_bottom_m": 2176,
+      "map_top_m": 2289
     },
     {
       "id": "grand-serre",
@@ -1135,9 +1135,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 700,
+      "map_bottom_m": 2177,
+      "map_top_m": 2288
     },
     {
       "id": "combes",
@@ -1147,9 +1147,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1030,
+      "map_bottom_m": 2187,
+      "map_top_m": 2374
     },
     {
       "id": "eftanis",
@@ -1159,9 +1159,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1920,
+      "map_bottom_m": 2118,
+      "map_top_m": 2478
     },
     {
       "id": "vallons",
@@ -1171,9 +1171,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 4430,
+      "map_bottom_m": 1871,
+      "map_top_m": 2480
     },
     {
       "id": "mur-chevalier",
@@ -1183,9 +1183,9 @@
       "colour": "black",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 420,
+      "map_bottom_m": 2304,
+      "map_top_m": 2474
     },
     {
       "id": "briance",
@@ -1195,9 +1195,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 5590,
+      "map_bottom_m": 1350,
+      "map_top_m": 1894
     },
     {
       "id": "chene",
@@ -1207,9 +1207,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 550,
+      "map_bottom_m": 1837,
+      "map_top_m": 1904
     },
     {
       "id": "lievre-blanc",
@@ -1219,9 +1219,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 810,
+      "map_bottom_m": 1894,
+      "map_top_m": 1971
     },
     {
       "id": "trois-croix",
@@ -1231,9 +1231,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2610,
+      "map_bottom_m": 2010,
+      "map_top_m": 2294
     },
     {
       "id": "melezes",
@@ -1243,9 +1243,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 510,
+      "map_bottom_m": 1943,
+      "map_top_m": 2060
     },
     {
       "id": "draye",
@@ -1255,9 +1255,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2170,
+      "map_bottom_m": 1897,
+      "map_top_m": 2431
     },
     {
       "id": "luc-alphand",
@@ -1267,9 +1267,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1950,
+      "map_bottom_m": 1350,
+      "map_top_m": 1891
     },
     {
       "id": "pylones",
@@ -1279,9 +1279,9 @@
       "colour": "black",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1360,
+      "map_bottom_m": 1857,
+      "map_top_m": 2258
     },
     {
       "id": "combe-rateau",
@@ -1291,9 +1291,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1090,
+      "map_bottom_m": 2123,
+      "map_top_m": 2336
     },
     {
       "id": "eychauda",
@@ -1301,11 +1301,11 @@
       "name": "EYCHAUDA",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2450,
+      "map_bottom_m": 2158,
+      "map_top_m": 2508
     },
     {
       "id": "pas-de-lane",
@@ -1313,11 +1313,11 @@
       "name": "PAS DE L ANE",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1670,
+      "map_bottom_m": 2150,
+      "map_top_m": 2469
     },
     {
       "id": "tetras",
@@ -1325,11 +1325,11 @@
       "name": "TETRAS",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 700,
+      "map_bottom_m": 2153,
+      "map_top_m": 2287
     },
     {
       "id": "rouge-cibouit",
@@ -1337,7 +1337,7 @@
       "name": "ROUGE CIBOUIT",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -1349,11 +1349,11 @@
       "name": "ROUGE YRET",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1560,
+      "map_bottom_m": 2379,
+      "map_top_m": 2764
     },
     {
       "id": "col-du-vent",
@@ -1363,9 +1363,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 110,
+      "map_bottom_m": 2751,
+      "map_top_m": 2763
     },
     {
       "id": "noire-cibouit",
@@ -1375,9 +1375,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2100,
+      "map_bottom_m": 2175,
+      "map_top_m": 2468
     },
     {
       "id": "tabuc",
@@ -1387,9 +1387,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3390,
+      "map_bottom_m": 1512,
+      "map_top_m": 2150
     },
     {
       "id": "route-aravet",
@@ -1399,9 +1399,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 5890,
+      "map_bottom_m": 1395,
+      "map_top_m": 1976
     },
     {
       "id": "alpage",
@@ -1411,9 +1411,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 320,
+      "map_bottom_m": 2232,
+      "map_top_m": 2304
     },
     {
       "id": "fangeas",
@@ -1423,9 +1423,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1550,
+      "map_bottom_m": 2093,
+      "map_top_m": 2391
     },
     {
       "id": "foret",
@@ -1435,9 +1435,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1070,
+      "map_bottom_m": 2169,
+      "map_top_m": 2331
     },
     {
       "id": "genepi",
@@ -1447,9 +1447,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 470,
+      "map_bottom_m": 2325,
+      "map_top_m": 2370
     },
     {
       "id": "marteau",
@@ -1459,9 +1459,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 4900,
+      "map_bottom_m": 1451,
+      "map_top_m": 2265
     },
     {
       "id": "echaillon",
@@ -1471,9 +1471,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1170,
+      "map_bottom_m": 2105,
+      "map_top_m": 2396
     },
     {
       "id": "rocher-de-lenfer",
@@ -1483,9 +1483,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1310,
+      "map_bottom_m": 2110,
+      "map_top_m": 2376
     },
     {
       "id": "trafleche",
@@ -1495,9 +1495,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 160,
+      "map_bottom_m": 1961,
+      "map_top_m": 2019
     },
     {
       "id": "casse-du-boeuf",
@@ -1507,9 +1507,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3020,
+      "map_bottom_m": 1405,
+      "map_top_m": 2265
     },
     {
       "id": "barres",
@@ -1519,9 +1519,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1660,
+      "map_bottom_m": 2044,
+      "map_top_m": 2277
     },
     {
       "id": "chameant",
@@ -1531,9 +1531,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1280,
+      "map_bottom_m": 2262,
+      "map_top_m": 2476
     },
     {
       "id": "route-frejus",
@@ -1543,9 +1543,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 6480,
+      "map_bottom_m": 1399,
+      "map_top_m": 2052
     },
     {
       "id": "la-verte",
@@ -1555,9 +1555,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 340,
+      "map_bottom_m": 1386,
+      "map_top_m": 1404
     },
     {
       "id": "cabane",
@@ -1567,9 +1567,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1490,
+      "map_bottom_m": 2083,
+      "map_top_m": 2334
     },
     {
       "id": "goulet",
@@ -1579,9 +1579,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 670,
+      "map_bottom_m": 2249,
+      "map_top_m": 2394
     },
     {
       "id": "lacets",
@@ -1591,9 +1591,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1330,
+      "map_bottom_m": 1861,
+      "map_top_m": 2058
     },
     {
       "id": "pre-de-jeanne",
@@ -1603,9 +1603,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1070,
+      "map_bottom_m": 2249,
+      "map_top_m": 2476
     },
     {
       "id": "sellettes",
@@ -1615,9 +1615,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2220,
+      "map_bottom_m": 2093,
+      "map_top_m": 2487
     },
     {
       "id": "traverse",
@@ -1627,9 +1627,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1050,
+      "map_bottom_m": 1989,
+      "map_top_m": 2093
     },
     {
       "id": "bez",
@@ -1639,9 +1639,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1680,
+      "map_bottom_m": 1489,
+      "map_top_m": 1871
     },
     {
       "id": "clot-gauthier",
@@ -1651,9 +1651,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2510,
+      "map_bottom_m": 2098,
+      "map_top_m": 2487
     },
     {
       "id": "cucumelle",
@@ -1663,9 +1663,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3020,
+      "map_bottom_m": 1918,
+      "map_top_m": 2508
     },
     {
       "id": "prairies",
@@ -1675,9 +1675,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 280,
+      "map_bottom_m": 1775,
+      "map_top_m": 1877
     },
     {
       "id": "ailefroide",
@@ -1687,9 +1687,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 640,
+      "map_bottom_m": 2407,
+      "map_top_m": 2626
     },
     {
       "id": "creux-du-loup",
@@ -1699,9 +1699,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1090,
+      "map_bottom_m": 2402,
+      "map_top_m": 2646
     },
     {
       "id": "isolee",
@@ -1711,9 +1711,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1720,
+      "map_bottom_m": 2177,
+      "map_top_m": 2644
     },
     {
       "id": "super-draye",
@@ -1723,9 +1723,9 @@
       "colour": "black",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 680,
+      "map_bottom_m": 2238,
+      "map_top_m": 2434
     },
     {
       "id": "lac",
@@ -1735,9 +1735,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 570,
+      "map_bottom_m": 2249,
+      "map_top_m": 2351
     },
     {
       "id": "glaize",
@@ -1747,9 +1747,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 500,
+      "map_bottom_m": 2249,
+      "map_top_m": 2344
     },
     {
       "id": "rochamout",
@@ -1759,9 +1759,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3550,
+      "map_bottom_m": 1465,
+      "map_top_m": 2173
     },
     {
       "id": "route-des-espagnols",
@@ -1771,9 +1771,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1880,
+      "map_bottom_m": 1467,
+      "map_top_m": 1583
     },
     {
       "id": "aya",
@@ -1783,9 +1783,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1160,
+      "map_bottom_m": 1582,
+      "map_top_m": 1920
     },
     {
       "id": "bretelle-corvaria",
@@ -1795,9 +1795,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 510,
+      "map_bottom_m": 1676,
+      "map_top_m": 1795
     },
     {
       "id": "chaume",
@@ -1807,9 +1807,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1380,
+      "map_bottom_m": 1799,
+      "map_top_m": 2071
     },
     {
       "id": "clot-gaillard",
@@ -1831,9 +1831,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2020,
+      "map_bottom_m": 1556,
+      "map_top_m": 2173
     },
     {
       "id": "jardin",
@@ -1843,9 +1843,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 490,
+      "map_bottom_m": 1719,
+      "map_top_m": 1833
     }
   ],
   "bottom": {

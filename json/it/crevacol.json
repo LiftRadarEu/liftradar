@@ -15,15 +15,15 @@
   "website": "https://www.crevacol.it",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.806570+01:00",
+  "fetched_at": "2026-12-20T09:40:57.537456+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 85,
-    "valley_cm": 25,
+    "valley_cm": 40,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "compatta",
-    "condition_type": "packed",
+    "condition": "farinosa",
+    "condition_type": "powder",
     "stations": []
   },
   "lifts": {
@@ -31,9 +31,9 @@
     "total": 3
   },
   "slopes": {
-    "open": 8,
+    "open": 9,
     "total": 12,
-    "open_km": 12.6,
+    "open_km": 15.4,
     "total_km": 20,
     "open_km_estimated": true
   },
@@ -49,7 +49,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 4,
       "total": 4,
       "open_km": null,
       "total_km": null,
@@ -70,7 +70,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:30:00+01:00",
+  "lifts_updated_at": "2026-12-20T08:30:00+01:00",
   "details": "json/it/crevacol.details.json",
   "lift_history": "history/it/crevacol.lifts.json",
   "season": null,

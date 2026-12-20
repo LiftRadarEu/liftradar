@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "airolo-pesciuem",
   "country": "ch",
-  "fetched_at": "2026-12-19T13:41:56.834470+01:00",
-  "updated_at": "2026-12-19T09:58:00+01:00",
+  "fetched_at": "2026-12-20T09:40:57.535896+01:00",
+  "updated_at": "2026-12-19T17:54:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -11,14 +11,14 @@
       "ref": null,
       "name": "A • Airolo-Pesciüm",
       "type": "cable_car",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1290,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1179,
+      "map_top_m": 1737,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "cable_car",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 810,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1737,
+      "map_top_m": 2062,
       "stations": null
     },
     {
@@ -41,14 +41,14 @@
       "ref": null,
       "name": "C • Pesciüm",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 370,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1744,
+      "map_top_m": 1800,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1500,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1722,
+      "map_top_m": 2088,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 770,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1757,
+      "map_top_m": 1974,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1390,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1757,
+      "map_top_m": 2253,
       "stations": null
     },
     {
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "H • Magic Carpet",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -133,12 +133,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 120,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1747,
+      "map_top_m": 1759,
       "stations": null
     }
   ],
@@ -151,9 +151,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 6000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3640,
+      "map_bottom_m": 1178,
+      "map_top_m": 1758
     },
     {
       "id": "slope-2-2-cassinello",
@@ -163,9 +163,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 2000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 710,
+      "map_bottom_m": 1816,
+      "map_top_m": 1972
     },
     {
       "id": "slope-3-3-cassinello",
@@ -175,9 +175,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 3000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 430,
+      "map_bottom_m": 1886,
+      "map_top_m": 1972
     },
     {
       "id": "slope-4-4-pista-la-doris",
@@ -187,9 +187,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 1800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1780,
+      "map_bottom_m": 1766,
+      "map_top_m": 2253
     },
     {
       "id": "slope-5-5-varozzei",
@@ -199,9 +199,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 3000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1390,
+      "map_bottom_m": 1954,
+      "map_top_m": 2253
     },
     {
       "id": "slope-5a-5a-varozzei",
@@ -211,9 +211,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 210,
+      "map_bottom_m": 2055,
+      "map_top_m": 2144
     },
     {
       "id": "slope-6-6-mottoni",
@@ -223,9 +223,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 3000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1160,
+      "map_bottom_m": 1994,
+      "map_top_m": 2253
     },
     {
       "id": "slope-6a-6a-mottoni",
@@ -235,9 +235,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 150,
+      "map_bottom_m": 1964,
+      "map_top_m": 2022
     },
     {
       "id": "slope-7-7-catino",
@@ -247,9 +247,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 460,
+      "map_bottom_m": 1976,
+      "map_top_m": 2169
     },
     {
       "id": "slope-8-8-sasso-della-boggia-ravina",
@@ -259,9 +259,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": 3000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1850,
+      "map_bottom_m": 1757,
+      "map_top_m": 2064
     },
     {
       "id": "slope-9-9-sasso-della-boggia-pescium",
@@ -271,9 +271,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 3000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1450,
+      "map_bottom_m": 1719,
+      "map_top_m": 2064
     },
     {
       "id": "slope-9a-9a-sasso-della-boggia-pescium",
@@ -283,9 +283,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 190,
+      "map_bottom_m": 1942,
+      "map_top_m": 1972
     },
     {
       "id": "slope-9b-9b-sasso-della-boggia-pescium",
@@ -295,9 +295,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 310,
+      "map_bottom_m": 1761,
+      "map_top_m": 1830
     },
     {
       "id": "slope-10-10-pescium-airolo",
@@ -307,9 +307,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 5000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1690,
+      "map_bottom_m": 1348,
+      "map_top_m": 1740
     },
     {
       "id": "slope-11-11-comasne",
@@ -317,11 +317,11 @@
       "name": "11 • (11) Comasnè",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": 2700,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1860,
+      "map_bottom_m": 1719,
+      "map_top_m": 2088
     },
     {
       "id": "slope-11a-11a-comasne",
@@ -331,9 +331,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 140,
+      "map_bottom_m": 1830,
+      "map_top_m": 1847
     },
     {
       "id": "slope-11b-11b-comasne",
@@ -343,9 +343,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 590,
+      "map_bottom_m": 1799,
+      "map_top_m": 1958
     },
     {
       "id": "slope-11c-11c-comasne",
@@ -355,9 +355,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 580,
+      "map_bottom_m": 1847,
+      "map_top_m": 1958
     },
     {
       "id": "slope-12-12-pescium",
@@ -365,11 +365,11 @@
       "name": "12 • (12) Pesciüm",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": 1000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 410,
+      "map_bottom_m": 1744,
+      "map_top_m": 1797
     },
     {
       "id": "slope-13-13-pista-la-michi",
@@ -391,9 +391,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1920,
+      "map_bottom_m": 1747,
+      "map_top_m": 2088
     }
   ],
   "bottom": {

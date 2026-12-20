@@ -14,7 +14,7 @@
   "website": "https://frabosaski.it/",
   "linked_area": "mondole-ski",
   "status": "closed",
-  "fetched_at": "2026-12-19T13:41:56.836851+01:00",
+  "fetched_at": "2026-12-20T09:40:57.538247+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -73,42 +73,36 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:31:00+01:00",
+  "lifts_updated_at": "2026-12-20T08:43:00+01:00",
   "details": "json/it/frabosa-soprana.details.json",
   "lift_history": "history/it/frabosa-soprana.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-21-CN-01",
     "region": "Alpi Cozie Sud di confine",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
+        "upper_bound": 2200,
+        "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 2000,
-        "period": "later"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2000,
+        "lower_bound": 2200,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [
       "wind_slab",
       "new_snow"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-19T00:00:00+01:00",
-    "valid_until": "2026-12-20T00:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-20T00:00:00+01:00",
+    "valid_until": "2026-12-21T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [

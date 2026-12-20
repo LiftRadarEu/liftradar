@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "trysil",
   "country": "no",
-  "fetched_at": "2026-12-20T08:21:45.825731+01:00",
-  "updated_at": "2026-12-19T09:06:47+01:00",
+  "fetched_at": "2026-12-20T09:40:57.547137+01:00",
+  "updated_at": "2026-12-20T08:30:09+01:00",
   "source": "https://fnugg.no/trysil/",
   "lifts": [
     {
@@ -221,7 +221,7 @@
       "ref": null,
       "name": "S1 Skihytta Ekspress",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1380,
       "capacity_per_hour": null,
@@ -386,7 +386,7 @@
       "ref": null,
       "name": "F2 Toppekspressen",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1660,
       "capacity_per_hour": null,

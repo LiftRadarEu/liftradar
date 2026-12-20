@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-chapelle-d-abondance",
   "country": "fr",
-  "fetched_at": "2026-12-19T13:41:56.843900+01:00",
-  "updated_at": "2026-12-19T10:59:13.020000+01:00",
+  "fetched_at": "2026-12-20T09:40:57.544551+01:00",
+  "updated_at": "2026-12-20T09:25:31.238000+01:00",
   "source": "https://www.haute-savoie-tourisme.org/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1190,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 994,
+      "map_top_m": 1346,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 830,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1294,
+      "map_top_m": 1527,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1340,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1305,
+      "map_top_m": 1571,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 260,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1302,
+      "map_top_m": 1350,
       "stations": null
     },
     {
@@ -71,14 +71,14 @@
       "ref": null,
       "name": "TK LE DAHU",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 180,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 993,
+      "map_top_m": 1023,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 440,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1300,
+      "map_top_m": 1375,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 380,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1301,
+      "map_top_m": 1364,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "gondola",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1570,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1009,
+      "map_top_m": 1471,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1450,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1389,
+      "map_top_m": 1797,
       "stations": null
     }
   ],
@@ -161,7 +161,7 @@
       "name": "Dahu",
       "difficulty": "easy",
       "colour": "green",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -175,9 +175,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3520,
+      "map_bottom_m": 994,
+      "map_top_m": 1300
     },
     {
       "id": "Pingouin",
@@ -187,9 +187,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 430,
+      "map_bottom_m": 1300,
+      "map_top_m": 1375
     },
     {
       "id": "Biche-Bas",
@@ -199,9 +199,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 750,
+      "map_bottom_m": 1042,
+      "map_top_m": 1230
     },
     {
       "id": "Biche-Haut",
@@ -223,9 +223,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1980,
+      "map_bottom_m": 1302,
+      "map_top_m": 1571
     },
     {
       "id": "Huski-1",
@@ -235,9 +235,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1810,
+      "map_bottom_m": 1300,
+      "map_top_m": 1571
     },
     {
       "id": "Huski-2",
@@ -271,9 +271,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1750,
+      "map_bottom_m": 1302,
+      "map_top_m": 1527
     },
     {
       "id": "Stade-Slalom-du-Renard",
@@ -295,9 +295,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 290,
+      "map_bottom_m": 1178,
+      "map_top_m": 1266
     },
     {
       "id": "Cerf-Haut",
@@ -307,9 +307,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 890,
+      "map_bottom_m": 1257,
+      "map_top_m": 1346
     },
     {
       "id": "Loup",
@@ -343,9 +343,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2470,
+      "map_bottom_m": 996,
+      "map_top_m": 1527
     },
     {
       "id": "Marmotte",
@@ -355,9 +355,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2600,
+      "map_bottom_m": 1562,
+      "map_top_m": 1797
     },
     {
       "id": "Accès-Braitaz",
@@ -367,9 +367,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 890,
+      "map_bottom_m": 1388,
+      "map_top_m": 1475
     },
     {
       "id": "Belette",
@@ -379,9 +379,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1710,
+      "map_bottom_m": 1389,
+      "map_top_m": 1797
     },
     {
       "id": "Blanchot",
@@ -427,9 +427,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1000,
+      "map_bottom_m": 1410,
+      "map_top_m": 1730
     },
     {
       "id": "Blanchotbas",

@@ -13,31 +13,72 @@
     "lon": 2.7341
   },
   "website": "https://www.sancy.com",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T09:41:06.416404+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-20T09:40:57.542208+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 5,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "last_snowfall": "2026-12-11",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "Sommet",
+        "elevation_m": 1700,
+        "depth_cm": 5,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
     "open": 0,
-    "total": 7
+    "total": 8
   },
   "slopes": {
-    "open": null,
-    "total": null,
-    "open_km": null,
+    "open": 0,
+    "total": 18,
+    "open_km": 0.0,
     "total_km": 13,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 7
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 0,
+      "total": 11,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 5,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 2,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
   "lifts_updated_at": null,
   "lift_history": "history/fr/chastreix-sancy.lifts.json",
   "season": null,

@@ -17,7 +17,7 @@
   },
   "website": "https://www.alpenbahnen-spitzingsee.de",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.823175+01:00",
+  "fetched_at": "2026-12-20T09:40:57.546004+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -34,9 +34,9 @@
   },
   "slopes": {
     "open": 5,
-    "total": 8,
+    "total": 7,
     "open_km": 7.9,
-    "total_km": 14,
+    "total_km": 13,
     "open_km_estimated": false
   },
   "lifts_by_type": {
@@ -59,9 +59,9 @@
     },
     "intermediate": {
       "open": 4,
-      "total": 5,
+      "total": 4,
       "open_km": 7.1,
-      "total_km": 9,
+      "total_km": 8,
       "open_km_estimated": false
     },
     "difficult": {
@@ -72,7 +72,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T16:45:31+01:00",
+  "lifts_updated_at": "2026-12-20T09:35:42+01:00",
   "details": "json/de/spitzingsee.details.json",
   "lift_history": "history/de/spitzingsee.lifts.json",
   "season": null,

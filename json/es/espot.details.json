@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "espot",
   "country": "es",
-  "fetched_at": "2026-12-20T08:21:45.830793+01:00",
+  "fetched_at": "2026-12-20T09:40:57.550107+01:00",
   "updated_at": null,
   "source": "https://pirineu365.cat/",
   "lifts": [
-    {
-      "id": "lift-debutants-i",
-      "ref": null,
-      "name": "Debutants I",
-      "type": "carpet",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 160,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1884,
-      "map_top_m": 1911,
-      "stations": null
-    },
     {
       "id": "lift-debutants-ii",
       "ref": null,
@@ -34,6 +19,21 @@
       "top_m": null,
       "map_bottom_m": 1910,
       "map_top_m": 1930,
+      "stations": null
+    },
+    {
+      "id": "lift-debutants-i",
+      "ref": null,
+      "name": "Debutants I",
+      "type": "carpet",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 160,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1884,
+      "map_top_m": 1911,
       "stations": null
     },
     {
@@ -70,7 +70,7 @@
       "id": "lift-tk-la-font",
       "ref": null,
       "name": "TK La Font",
-      "type": "drag_lift",
+      "type": "other",
       "status": "closed",
       "length_m": null,
       "map_length_m": null,

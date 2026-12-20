@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "goldeck",
   "country": "at",
-  "fetched_at": "2026-12-20T08:22:57.398018+01:00",
-  "updated_at": "2026-12-20T07:56:13+01:00",
+  "fetched_at": "2026-12-20T09:42:06.486604+01:00",
+  "updated_at": "2026-12-20T08:33:01+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "3 6er-SL Bärnbissbahn",
       "type": "chairlift",
-      "status": "preparation",
+      "status": "closed",
       "length_m": 1425,
       "map_length_m": 1370,
       "capacity_per_hour": 3000,
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "4 6er-Gipfelbahn Skyliner",
       "type": "chairlift",
-      "status": "preparation",
+      "status": "closed",
       "length_m": 1048,
       "map_length_m": 1110,
       "capacity_per_hour": null,

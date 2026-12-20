@@ -16,12 +16,12 @@
   "website": "https://www.praloup.com",
   "linked_area": "espace-lumiere",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.841454+01:00",
+  "fetched_at": "2026-12-20T09:40:57.542466+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
     "valley_cm": 30,
-    "fresh_cm": 10,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-18",
     "condition": "Fraîche",
     "condition_type": "fresh",
@@ -30,7 +30,7 @@
         "name": "Bas station",
         "elevation_m": 1600,
         "depth_cm": 30,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -39,7 +39,7 @@
         "name": "Haut station",
         "elevation_m": 2500,
         "depth_cm": 70,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -47,15 +47,15 @@
     ]
   },
   "lifts": {
-    "open": 17,
+    "open": 13,
     "total": 19
   },
   "slopes": {
-    "open": 35,
+    "open": 19,
     "total": 59,
-    "open_km": null,
+    "open_km": 22.9,
     "total_km": 100,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -63,11 +63,11 @@
       "total": 3
     },
     "chairlift": {
-      "open": 5,
+      "open": 3,
       "total": 5
     },
     "drag_lift": {
-      "open": 7,
+      "open": 5,
       "total": 9
     },
     "gondola": {
@@ -77,14 +77,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 22,
+      "open": 15,
       "total": 28,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 13,
+      "open": 4,
       "total": 27,
       "open_km": null,
       "total_km": null,
@@ -98,7 +98,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T12:07:08.624000+01:00",
+  "lifts_updated_at": "2026-12-20T09:40:01.448000+01:00",
   "details": "json/fr/pra-loup.details.json",
   "lift_history": "history/fr/pra-loup.lifts.json",
   "season": {
@@ -129,9 +129,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T16:00:00+01:00",
-    "valid_from": "2026-12-18T16:00:00+01:00",
-    "valid_until": "2026-12-19T18:00:00+01:00"
+    "published_at": "2026-12-19T16:00:00+01:00",
+    "valid_from": "2026-12-19T16:00:00+01:00",
+    "valid_until": "2026-12-20T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [
@@ -144,6 +144,11 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   }
 }

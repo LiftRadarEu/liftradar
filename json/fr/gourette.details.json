@@ -1,0 +1,94 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "gourette",
+  "country": "fr",
+  "fetched_at": "2026-12-20T09:40:57.541931+01:00",
+  "updated_at": null,
+  "source": "https://www.lumiplan.com/",
+  "lifts": [
+    {
+      "id": "lift-ley",
+      "ref": null,
+      "name": "Ley",
+      "type": "gondola",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-cotch",
+      "ref": null,
+      "name": "Cotch",
+      "type": "gondola",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-bezou",
+      "ref": null,
+      "name": "Bezou",
+      "type": "gondola",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-lievre",
+      "ref": null,
+      "name": "Lievre",
+      "type": "carpet",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    }
+  ],
+  "slopes": [
+    {
+      "id": "slope-les-iris",
+      "ref": null,
+      "name": "Les Iris",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    }
+  ],
+  "bottom": {
+    "lat": 42.9616,
+    "lon": -0.33842,
+    "elevation_m": 1177
+  },
+  "top": {
+    "lat": 42.928,
+    "lon": -0.33779,
+    "elevation_m": 2453
+  }
+}

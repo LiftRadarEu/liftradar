@@ -18,7 +18,7 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.814460+01:00",
+  "fetched_at": "2026-12-20T09:40:57.541592+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 300,
@@ -32,10 +32,10 @@
         "name": "Chamonix",
         "elevation_m": 1035,
         "depth_cm": 5,
-        "fresh_cm": null,
+        "fresh_cm": 5,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "Aiguille du Midi",
@@ -50,37 +50,37 @@
         "name": "Montenvers",
         "elevation_m": 1913,
         "depth_cm": 80,
-        "fresh_cm": null,
+        "fresh_cm": 30,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "Brévent",
         "elevation_m": 2525,
         "depth_cm": 155,
-        "fresh_cm": null,
+        "fresh_cm": 30,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "Flégère",
         "elevation_m": 2385,
         "depth_cm": 182,
-        "fresh_cm": null,
+        "fresh_cm": 27,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "Balme Tour-Vallorcine",
         "elevation_m": 2270,
         "depth_cm": 100,
-        "fresh_cm": null,
+        "fresh_cm": 5,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "Les Houches",
@@ -88,8 +88,8 @@
         "depth_cm": 32,
         "fresh_cm": 15,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "Grands Montets",
@@ -103,11 +103,11 @@
     ]
   },
   "lifts": {
-    "open": 26,
+    "open": 34,
     "total": 65
   },
   "slopes": {
-    "open": 26,
+    "open": 50,
     "total": 124,
     "open_km": null,
     "total_km": 139,
@@ -115,7 +115,7 @@
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "carpet": {
@@ -123,7 +123,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 5,
+      "open": 11,
       "total": 21
     },
     "drag_lift": {
@@ -135,7 +135,7 @@
       "total": 1
     },
     "gondola": {
-      "open": 4,
+      "open": 5,
       "total": 9
     },
     "railway": {
@@ -145,21 +145,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 18,
+      "open": 34,
       "total": 58,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 7,
+      "open": 14,
       "total": 48,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 18,
       "open_km": null,
       "total_km": null,

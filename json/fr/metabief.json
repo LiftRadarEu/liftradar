@@ -15,16 +15,44 @@
   },
   "website": "https://www.station-metabief.com",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.416222+01:00",
+  "fetched_at": "2026-12-20T09:40:57.542071+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 0,
+    "valley_cm": 0,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Métabief Station",
+        "elevation_m": 1020,
+        "depth_cm": 0,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Métabief sommet Morond",
+        "elevation_m": 1370,
+        "depth_cm": 0,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Super Longevilles Bas station",
+        "elevation_m": 1200,
+        "depth_cm": 0,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 2,

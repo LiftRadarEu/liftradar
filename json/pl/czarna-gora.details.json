@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "czarna-gora",
   "country": "pl",
-  "fetched_at": "2026-12-20T08:21:45.812626+01:00",
-  "updated_at": "2026-12-16T08:15:00+01:00",
+  "fetched_at": "2026-12-20T09:40:57.540610+01:00",
+  "updated_at": "2026-12-20T09:02:00+01:00",
   "source": "https://czarnagora.pl/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "Luxtorpeda",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1320,
       "capacity_per_hour": null,
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "Bartuś",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 310,
       "capacity_per_hour": null,

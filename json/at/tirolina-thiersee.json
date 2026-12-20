@@ -15,7 +15,7 @@
   },
   "website": "https://www.tirolina.at",
   "status": "no_report",
-  "fetched_at": "2026-12-19T13:44:06.118568+01:00",
+  "fetched_at": "2026-12-20T09:43:11.555904+01:00",
   "status_from": "2026-12-03T19:58:13.630719+01:00",
   "snow": {
     "mountain_cm": null,
@@ -50,12 +50,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -63,9 +63,9 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

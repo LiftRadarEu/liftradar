@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "seiser-alm",
   "country": "it",
-  "fetched_at": "2026-12-20T08:21:45.806133+01:00",
-  "updated_at": "2026-12-20T07:20:12.822055+01:00",
+  "fetched_at": "2026-12-20T09:40:57.537214+01:00",
+  "updated_at": "2026-12-20T09:00:15.042152+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "Florian",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 1957,
       "map_length_m": 2030,
       "capacity_per_hour": 2400,
@@ -275,7 +275,7 @@
       "ref": null,
       "name": "Marinzen",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 1554,
       "map_length_m": 1650,
       "capacity_per_hour": 2400,

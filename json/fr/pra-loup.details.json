@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pra-loup",
   "country": "fr",
-  "fetched_at": "2026-12-19T13:41:56.841454+01:00",
-  "updated_at": "2026-12-19T12:07:08.624000+01:00",
+  "fetched_at": "2026-12-20T09:40:57.542466+01:00",
+  "updated_at": "2026-12-20T09:40:01.448000+01:00",
   "source": "https://www.praloup.com/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1600,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1632,
+      "map_top_m": 2093,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1050,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1960,
+      "map_top_m": 2315,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 120,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1635,
+      "map_top_m": 1649,
       "stations": null
     },
     {
@@ -56,14 +56,14 @@
       "ref": null,
       "name": "TS AGNELIERS",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1430,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1721,
+      "map_top_m": 2009,
       "stations": null
     },
     {
@@ -71,14 +71,14 @@
       "ref": null,
       "name": "TS QUARTIERS",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1650,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1851,
+      "map_top_m": 2488,
       "stations": null
     },
     {
@@ -86,14 +86,14 @@
       "ref": null,
       "name": "TK LAC 1",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1530,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2144,
+      "map_top_m": 2496,
       "stations": null
     },
     {
@@ -101,14 +101,14 @@
       "ref": null,
       "name": "TK LAC 2",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1540,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2144,
+      "map_top_m": 2497,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1310,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1628,
+      "map_top_m": 2005,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 200,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2052,
+      "map_top_m": 2091,
       "stations": null
     },
     {
@@ -148,12 +148,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 240,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1960,
+      "map_top_m": 2012,
       "stations": null
     },
     {
@@ -163,12 +163,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 680,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1949,
+      "map_top_m": 2135,
       "stations": null
     },
     {
@@ -178,12 +178,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 710,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1949,
+      "map_top_m": 2141,
       "stations": null
     },
     {
@@ -193,12 +193,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 460,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1982,
+      "map_top_m": 2089,
       "stations": null
     },
     {
@@ -208,12 +208,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 910,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1495,
+      "map_top_m": 1817,
       "stations": null
     },
     {
@@ -223,12 +223,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1480,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1971,
+      "map_top_m": 2399,
       "stations": null
     },
     {
@@ -238,12 +238,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2430,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1815,
+      "map_top_m": 2410,
       "stations": null
     },
     {
@@ -253,12 +253,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 100,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1621,
+      "map_top_m": 1630,
       "stations": null
     },
     {
@@ -268,12 +268,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 70,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1806,
+      "map_top_m": 1808,
       "stations": null
     },
     {
@@ -301,9 +301,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 140,
+      "map_bottom_m": 1635,
+      "map_top_m": 1649
     },
     {
       "id": "bergers",
@@ -311,11 +311,11 @@
       "name": "BERGERS",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 420,
+      "map_bottom_m": 2028,
+      "map_top_m": 2090
     },
     {
       "id": "chemin-du-bull",
@@ -325,9 +325,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2030,
+      "map_bottom_m": 1631,
+      "map_top_m": 1968
     },
     {
       "id": "chemin-inferieur",
@@ -337,9 +337,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 240,
+      "map_bottom_m": 2079,
+      "map_top_m": 2096
     },
     {
       "id": "marmottes-bas",
@@ -361,9 +361,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 610,
+      "map_bottom_m": 2111,
+      "map_top_m": 2306
     },
     {
       "id": "gimette",
@@ -373,9 +373,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1210,
+      "map_bottom_m": 1960,
+      "map_top_m": 2312
     },
     {
       "id": "langail",
@@ -385,9 +385,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 290,
+      "map_bottom_m": 1994,
+      "map_top_m": 2083
     },
     {
       "id": "serre-de-l-homme-haut",
@@ -397,9 +397,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 430,
+      "map_bottom_m": 2244,
+      "map_top_m": 2277
     },
     {
       "id": "serre-de-l-homme-bas",
@@ -409,9 +409,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1490,
+      "map_bottom_m": 1970,
+      "map_top_m": 2313
     },
     {
       "id": "surf",
@@ -421,9 +421,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1060,
+      "map_bottom_m": 1963,
+      "map_top_m": 2313
     },
     {
       "id": "cabane-du-berger-haut",
@@ -431,7 +431,7 @@
       "name": "CABANE DU BERGER HAUT",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -455,11 +455,11 @@
       "name": "CABANE DU BERGER BAS",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1960,
+      "map_bottom_m": 2191,
+      "map_top_m": 2402
     },
     {
       "id": "chemin-agneliers",
@@ -469,9 +469,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2740,
+      "map_bottom_m": 1700,
+      "map_top_m": 1856
     },
     {
       "id": "dome-combe",
@@ -481,9 +481,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 400,
+      "map_bottom_m": 2229,
+      "map_top_m": 2348
     },
     {
       "id": "grande-rouge",
@@ -491,11 +491,11 @@
       "name": "GRANDE ROUGE",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1640,
+      "map_bottom_m": 2144,
+      "map_top_m": 2497
     },
     {
       "id": "la-directe",
@@ -505,9 +505,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 460,
+      "map_bottom_m": 2039,
+      "map_top_m": 2195
     },
     {
       "id": "lac",
@@ -515,11 +515,11 @@
       "name": "LAC",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1510,
+      "map_bottom_m": 2142,
+      "map_top_m": 2456
     },
     {
       "id": "quartiers",
@@ -527,11 +527,11 @@
       "name": "QUARTIERS",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2700,
+      "map_bottom_m": 1852,
+      "map_top_m": 2490
     },
     {
       "id": "bosse-a-jugy",
@@ -539,11 +539,11 @@
       "name": "BOSSE A JUGY",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 470,
+      "map_bottom_m": 2351,
+      "map_top_m": 2481
     },
     {
       "id": "paravalanche",
@@ -553,9 +553,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 640,
+      "map_bottom_m": 1975,
+      "map_top_m": 2144
     },
     {
       "id": "seolane",
@@ -565,9 +565,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1950,
+      "map_bottom_m": 1890,
+      "map_top_m": 2463
     },
     {
       "id": "chemin-superieur",
@@ -577,9 +577,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 440,
+      "map_bottom_m": 2094,
+      "map_top_m": 2128
     },
     {
       "id": "marmottes-milieu",
@@ -589,9 +589,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2770,
+      "map_bottom_m": 1968,
+      "map_top_m": 2496
     },
     {
       "id": "coq",
@@ -599,11 +599,11 @@
       "name": "COQS",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 100,
+      "map_bottom_m": 2079,
+      "map_top_m": 2106
     },
     {
       "id": "espace-debutant-baby-costebelle",
@@ -613,9 +613,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 390,
+      "map_bottom_m": 2052,
+      "map_top_m": 2092
     },
     {
       "id": "sestriere",
@@ -625,9 +625,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2280,
+      "map_bottom_m": 1908,
+      "map_top_m": 2099
     },
     {
       "id": "liaison-costebelle",
@@ -637,9 +637,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 360,
+      "map_bottom_m": 2100,
+      "map_top_m": 2142
     },
     {
       "id": "liaison-peguieou",
@@ -649,9 +649,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 980,
+      "map_bottom_m": 1842,
+      "map_top_m": 1962
     },
     {
       "id": "bleue-sestriere-skiline",
@@ -673,9 +673,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 720,
+      "map_bottom_m": 1773,
+      "map_top_m": 1994
     },
     {
       "id": "loups",
@@ -685,9 +685,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 570,
+      "map_bottom_m": 1939,
+      "map_top_m": 2051
     },
     {
       "id": "stade-c-pascal",
@@ -697,9 +697,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 510,
+      "map_bottom_m": 1631,
+      "map_top_m": 1781
     },
     {
       "id": "honore-bonnet-bas",
@@ -721,9 +721,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 490,
+      "map_bottom_m": 1763,
+      "map_top_m": 1895
     },
     {
       "id": "honore-bonnet-milieu",
@@ -731,7 +731,7 @@
       "name": "HONORE BONNET MILIEU",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -745,9 +745,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 900,
+      "map_bottom_m": 1741,
+      "map_top_m": 2024
     },
     {
       "id": "beliere-a-gauche",
@@ -757,9 +757,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 270,
+      "map_bottom_m": 1959,
+      "map_top_m": 2008
     },
     {
       "id": "beliere-b-droite",
@@ -769,9 +769,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 260,
+      "map_bottom_m": 1960,
+      "map_top_m": 2008
     },
     {
       "id": "espace-debutants-clos-du-serre",
@@ -781,9 +781,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 250,
+      "map_bottom_m": 1805,
+      "map_top_m": 1818
     },
     {
       "id": "espace-debutants-des-petits-loups",
@@ -815,11 +815,11 @@
       "name": "BERGERIES HAUT",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 360,
+      "map_bottom_m": 2128,
+      "map_top_m": 2191
     },
     {
       "id": "clappe",
@@ -829,9 +829,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1760,
+      "map_bottom_m": 1629,
+      "map_top_m": 2002
     },
     {
       "id": "clots",
@@ -841,9 +841,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 900,
+      "map_bottom_m": 1817,
+      "map_top_m": 2008
     },
     {
       "id": "garcine",
@@ -853,9 +853,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1550,
+      "map_bottom_m": 1686,
+      "map_top_m": 1969
     },
     {
       "id": "le-captage",
@@ -863,11 +863,11 @@
       "name": "LE CAPTAGE",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 250,
+      "map_bottom_m": 1995,
+      "map_top_m": 2027
     },
     {
       "id": "peguieou",
@@ -875,11 +875,11 @@
       "name": "PEGUIEOU",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2050,
+      "map_bottom_m": 1961,
+      "map_top_m": 2414
     },
     {
       "id": "bergerie-bas",
@@ -887,11 +887,11 @@
       "name": "BERGERIES BAS",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1760,
+      "map_bottom_m": 1968,
+      "map_top_m": 2380
     },
     {
       "id": "bois",
@@ -899,11 +899,11 @@
       "name": "BOIS",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1140,
+      "map_bottom_m": 2063,
+      "map_top_m": 2378
     },
     {
       "id": "bretelle",
@@ -911,11 +911,11 @@
       "name": "BRETELLE",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1160,
+      "map_bottom_m": 2001,
+      "map_top_m": 2296
     },
     {
       "id": "combe-d-air-france",
@@ -925,9 +925,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 750,
+      "map_bottom_m": 1949,
+      "map_top_m": 2141
     },
     {
       "id": "fau",
@@ -937,9 +937,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1260,
+      "map_bottom_m": 2141,
+      "map_top_m": 2414
     },
     {
       "id": "fraises",
@@ -949,9 +949,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 720,
+      "map_bottom_m": 1834,
+      "map_top_m": 1970
     },
     {
       "id": "honore-bonnet-haut",
@@ -959,11 +959,11 @@
       "name": "HONORE BONNET HAUT",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3120,
+      "map_bottom_m": 1634,
+      "map_top_m": 2401
     },
     {
       "id": "la-dalle",
@@ -973,9 +973,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 320,
+      "map_bottom_m": 2002,
+      "map_top_m": 2091
     },
     {
       "id": "double-bosse",
@@ -985,9 +985,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 680,
+      "map_bottom_m": 1949,
+      "map_top_m": 2114
     },
     {
       "id": "espace-debutant-des-clapiers",

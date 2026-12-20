@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ordino-arcalis",
   "country": "ad",
-  "fetched_at": "2026-12-20T08:21:45.832551+01:00",
-  "updated_at": "2026-12-20T08:12:00+01:00",
+  "fetched_at": "2026-12-20T09:40:57.550787+01:00",
+  "updated_at": "2026-12-20T09:06:00+01:00",
   "source": "https://www.ordinoarcalis.com/",
   "lifts": [
     {
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "La Basera",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1970,
       "capacity_per_hour": null,
@@ -434,7 +434,7 @@
       "name": "El Clot",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

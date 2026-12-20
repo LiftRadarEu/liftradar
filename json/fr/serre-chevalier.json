@@ -17,7 +17,7 @@
   },
   "website": "https://www.serre-chevalier.com",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.841386+01:00",
+  "fetched_at": "2026-12-20T09:40:57.542408+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 180,
@@ -57,15 +57,15 @@
     ]
   },
   "lifts": {
-    "open": 40,
+    "open": 28,
     "total": 57
   },
   "slopes": {
-    "open": 47,
+    "open": 42,
     "total": 82,
-    "open_km": null,
+    "open_km": 110.4,
     "total_km": 250,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
@@ -77,11 +77,11 @@
       "total": 5
     },
     "chairlift": {
-      "open": 16,
+      "open": 9,
       "total": 20
     },
     "drag_lift": {
-      "open": 13,
+      "open": 8,
       "total": 26
     },
     "gondola": {
@@ -91,14 +91,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 30,
+      "open": 27,
       "total": 41,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 13,
+      "open": 11,
       "total": 28,
       "open_km": null,
       "total_km": null,
@@ -112,7 +112,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T13:39:26.446000+01:00",
+  "lifts_updated_at": "2026-12-20T09:21:53.931000+01:00",
   "details": "json/fr/serre-chevalier.details.json",
   "lift_history": "history/fr/serre-chevalier.lifts.json",
   "season": {
@@ -132,20 +132,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
+        "upper_bound": 1800,
+        "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": null,
+        "lower_bound": 1800,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T16:00:00+01:00",
-    "valid_from": "2026-12-18T16:00:00+01:00",
-    "valid_until": "2026-12-19T18:00:00+01:00"
+    "published_at": "2026-12-19T16:00:00+01:00",
+    "valid_from": "2026-12-19T16:00:00+01:00",
+    "valid_until": "2026-12-20T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [
@@ -161,6 +161,10 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

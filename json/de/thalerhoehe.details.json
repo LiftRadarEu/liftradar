@@ -1,0 +1,20 @@
+{
+  "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
+  "id": "thalerhoehe",
+  "country": "de",
+  "fetched_at": "2026-12-20T09:40:57.546426+01:00",
+  "updated_at": null,
+  "source": null,
+  "lifts": null,
+  "slopes": null,
+  "bottom": {
+    "lat": 47.58742,
+    "lon": 10.10871,
+    "elevation_m": 923
+  },
+  "top": {
+    "lat": 47.57682,
+    "lon": 10.11759,
+    "elevation_m": 1163
+  }
+}

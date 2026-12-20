@@ -16,25 +16,44 @@
   "website": "https://www.tignes.net",
   "linked_area": "tignes-val-d-isere",
   "status": "open",
-  "fetched_at": "2026-12-19T09:41:06.414961+01:00",
+  "fetched_at": "2026-12-20T09:40:57.541224+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 180,
+    "valley_cm": 82,
+    "fresh_cm": 15,
+    "last_snowfall": "2026-12-20",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "Grande Motte",
+        "elevation_m": 3032,
+        "depth_cm": 180,
+        "fresh_cm": 15,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Tignes Lac",
+        "elevation_m": 2100,
+        "depth_cm": 82,
+        "fresh_cm": 10,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
     "open": 33,
     "total": 37
   },
   "slopes": {
-    "open": 68,
+    "open": 71,
     "total": 82,
-    "open_km": 77.7,
+    "open_km": 79.6,
     "total_km": 96,
     "open_km_estimated": true
   },
@@ -80,9 +99,9 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 8,
+      "open": 11,
       "total": 18,
-      "open_km": 6.9,
+      "open_km": 8.6,
       "total_km": 19,
       "open_km_estimated": false
     }
@@ -100,32 +119,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "later"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": 2200,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "later"
+        "upper_bound": 1900,
+        "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2200,
+        "lower_bound": 1900,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T16:00:00+01:00",
-    "valid_from": "2026-12-18T16:00:00+01:00",
-    "valid_until": "2026-12-19T18:00:00+01:00"
+    "published_at": "2026-12-19T16:00:00+01:00",
+    "valid_from": "2026-12-19T16:00:00+01:00",
+    "valid_until": "2026-12-20T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

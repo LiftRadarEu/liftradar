@@ -17,16 +17,25 @@
   "website": "https://www.skiworldahrntal.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.806925+01:00",
+  "fetched_at": "2026-12-20T09:40:57.537691+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 25,
-    "valley_cm": 110,
+    "mountain_cm": 125,
+    "valley_cm": 105,
     "fresh_cm": 15,
     "last_snowfall": "2026-12-19",
     "condition": null,
     "condition_type": null,
     "stations": [
+      {
+        "name": "Sonnklar | 2.400 m",
+        "elevation_m": 2400,
+        "depth_cm": 125,
+        "fresh_cm": 15,
+        "temperature_c": -5.0,
+        "condition": null,
+        "condition_type": null
+      },
       {
         "name": "Valley station Speikboden | 950 m",
         "elevation_m": null,
@@ -44,24 +53,15 @@
         "temperature_c": -5.0,
         "condition": null,
         "condition_type": null
-      },
-      {
-        "name": "Sonnklar | 2.400 m",
-        "elevation_m": 2400,
-        "depth_cm": 110,
-        "fresh_cm": 15,
-        "temperature_c": -5.0,
-        "condition": null,
-        "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 7,
     "total": 8
   },
   "slopes": {
-    "open": 17,
+    "open": 15,
     "total": 19,
     "open_km": null,
     "total_km": 44,
@@ -73,7 +73,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 3,
+      "open": 2,
       "total": 3
     },
     "gondola": {
