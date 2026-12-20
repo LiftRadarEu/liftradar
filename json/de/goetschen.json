@@ -14,7 +14,7 @@
   },
   "website": "https://www.goetschen.com",
   "status": "no_report",
-  "fetched_at": "2026-12-20T09:40:57.546681+01:00",
+  "fetched_at": "2026-12-20T13:41:41.857614+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -40,9 +40,40 @@
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "DE-BY-60",
+    "region": "Berchtesgaden Alps",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": 1400,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 1400,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "gliding_snow",
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-19T17:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
+  },
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.lawinenwarndienst.bayern.de/",
+        "attribution_required": null
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.bischofswiesen.de/",

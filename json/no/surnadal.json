@@ -14,7 +14,7 @@
   },
   "website": "https://surnadal-alpinsenter.no/",
   "status": "closed",
-  "fetched_at": "2026-12-20T09:40:57.548477+01:00",
+  "fetched_at": "2026-12-20T13:41:41.859752+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -71,12 +71,35 @@
       "checked": null
     }
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3022",
+    "region": "Trollheimen",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-19T16:54:41+01:00",
+    "valid_from": "2026-12-20T00:00:00+01:00",
+    "valid_until": "2026-12-20T23:59:59+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/surnadal/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

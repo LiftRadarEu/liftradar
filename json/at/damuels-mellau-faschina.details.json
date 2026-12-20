@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "damuels-mellau-faschina",
   "country": "at",
-  "fetched_at": "2026-12-20T08:21:45.801662+01:00",
-  "updated_at": "2026-12-20T08:10:50+01:00",
+  "fetched_at": "2026-12-20T13:41:41.842931+01:00",
+  "updated_at": "2026-12-20T10:40:17+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -221,7 +221,7 @@
       "ref": null,
       "name": "6er Sesselbahn Hohes Licht",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1200,
       "map_length_m": 1380,
       "capacity_per_hour": 1440,
@@ -386,7 +386,7 @@
       "ref": null,
       "name": "Kinderwelt Bunny 2",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 120,
       "map_length_m": null,
       "capacity_per_hour": 700,

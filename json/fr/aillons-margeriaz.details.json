@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "aillons-margeriaz",
   "country": "fr",
-  "fetched_at": "2026-12-20T09:40:57.543022+01:00",
-  "updated_at": "2026-12-20T09:15:00+01:00",
+  "fetched_at": "2026-12-20T13:41:41.853053+01:00",
+  "updated_at": "2026-12-20T10:26:00+01:00",
   "source": "https://reservation.chamberymontagnes.com/",
   "lifts": [
     {
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2190,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1393,
+      "map_top_m": 1776,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1650,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1461,
+      "map_top_m": 1827,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1790,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1461,
+      "map_top_m": 1830,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1170,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1453,
+      "map_top_m": 1822,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 880,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1386,
+      "map_top_m": 1522,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1110,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1487,
+      "map_top_m": 1675,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 830,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1569,
+      "map_top_m": 1734,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 340,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1394,
+      "map_top_m": 1467,
       "stations": null
     },
     {
@@ -148,12 +148,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 190,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1386,
+      "map_top_m": 1410,
       "stations": null
     }
   ],
@@ -190,9 +190,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 200,
+      "map_bottom_m": 1387,
+      "map_top_m": 1410
     },
     {
       "id": "slope-les-marmottes",
@@ -202,9 +202,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 210,
+      "map_bottom_m": 1392,
+      "map_top_m": 1410
     },
     {
       "id": "slope-le-p-tit-lynx",
@@ -214,9 +214,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 390,
+      "map_bottom_m": 1590,
+      "map_top_m": 1671
     },
     {
       "id": "slope-les-gelinottes-haut",
@@ -226,9 +226,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2590,
+      "map_bottom_m": 1393,
+      "map_top_m": 1777
     },
     {
       "id": "slope-le-chamois-bas",
@@ -262,9 +262,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 40,
+      "map_bottom_m": 1385,
+      "map_top_m": 1387
     },
     {
       "id": "slope-les-coqs-haut",
@@ -274,9 +274,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1950,
+      "map_bottom_m": 1385,
+      "map_top_m": 1675
     },
     {
       "id": "slope-le-chamois-haut",
@@ -286,9 +286,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 860,
+      "map_bottom_m": 1569,
+      "map_top_m": 1734
     },
     {
       "id": "slope-le-grand-glacier-bas",
@@ -310,9 +310,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1290,
+      "map_bottom_m": 1393,
+      "map_top_m": 1573
     },
     {
       "id": "slope-la-foret",
@@ -322,9 +322,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 460,
+      "map_bottom_m": 1411,
+      "map_top_m": 1453
     },
     {
       "id": "slope-la-musaraigne",
@@ -334,9 +334,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 280,
+      "map_bottom_m": 1486,
+      "map_top_m": 1522
     },
     {
       "id": "slope-le-chemin-du-berger",
@@ -358,9 +358,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 690,
+      "map_bottom_m": 1573,
+      "map_top_m": 1713
     },
     {
       "id": "slope-le-mur-du-goupil",
@@ -370,9 +370,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 330,
+      "map_bottom_m": 1507,
+      "map_top_m": 1564
     },
     {
       "id": "slope-les-choucas-bas",
@@ -382,9 +382,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1630,
+      "map_bottom_m": 1461,
+      "map_top_m": 1743
     },
     {
       "id": "slope-les-gentianes",
@@ -394,9 +394,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 440,
+      "map_bottom_m": 1396,
+      "map_top_m": 1466
     },
     {
       "id": "slope-le-tasson",
@@ -404,11 +404,11 @@
       "name": "Le Tasson",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 710,
+      "map_bottom_m": 1572,
+      "map_top_m": 1675
     },
     {
       "id": "slope-l-ourson",
@@ -418,9 +418,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 490,
+      "map_bottom_m": 1386,
+      "map_top_m": 1457
     },
     {
       "id": "slope-l-aigle",
@@ -428,11 +428,11 @@
       "name": "L'Aigle",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1630,
+      "map_bottom_m": 1461,
+      "map_top_m": 1825
     },
     {
       "id": "slope-le-grand-tetras-bas",
@@ -440,7 +440,7 @@
       "name": "Le Grand Tétras (bas)",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -452,11 +452,11 @@
       "name": "Le Grand Tétras (haut)",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1370,
+      "map_bottom_m": 1452,
+      "map_top_m": 1786
     },
     {
       "id": "slope-le-mur-du-golet",
@@ -466,9 +466,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 420,
+      "map_bottom_m": 1734,
+      "map_top_m": 1830
     },
     {
       "id": "slope-la-paco-rassat",
@@ -476,11 +476,11 @@
       "name": "La Paco Rassat",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1160,
+      "map_bottom_m": 1452,
+      "map_top_m": 1776
     },
     {
       "id": "slope-le-mur-des-biolles",
@@ -488,11 +488,11 @@
       "name": "Le Mur des Biolles",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 420,
+      "map_bottom_m": 1679,
+      "map_top_m": 1822
     },
     {
       "id": "slope-karst-et-le-monde-souterrain",
@@ -502,9 +502,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 270,
+      "map_bottom_m": 1385,
+      "map_top_m": 1410
     }
   ],
   "bottom": {

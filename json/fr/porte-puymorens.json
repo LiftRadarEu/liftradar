@@ -14,7 +14,7 @@
   },
   "website": "https://www.porte-puymorens.eu",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.815194+01:00",
+  "fetched_at": "2026-12-20T13:41:41.851816+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
@@ -51,9 +51,9 @@
   "slopes": {
     "open": 2,
     "total": 30,
-    "open_km": null,
+    "open_km": 2.3,
     "total_km": 27,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
@@ -134,6 +134,10 @@
       },
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

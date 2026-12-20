@@ -14,7 +14,7 @@
   },
   "website": "https://www.saudaskisenter.no",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.826307+01:00",
+  "fetched_at": "2026-12-20T13:41:41.858565+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -84,12 +84,35 @@
       "checked": null
     }
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3034",
+    "region": "Hardanger",
+    "danger_level": 1,
+    "danger": "low",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "new_snow"
+    ],
+    "published_at": "2026-12-19T15:28:22+01:00",
+    "valid_from": "2026-12-20T00:00:00+01:00",
+    "valid_until": "2026-12-20T23:59:59+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/sauda/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

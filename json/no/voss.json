@@ -15,7 +15,7 @@
   },
   "website": "https://www.vossresort.no/",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.825958+01:00",
+  "fetched_at": "2026-12-20T13:41:41.858329+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 5,
     "total": 10
   },
   "slopes": {
@@ -39,7 +39,7 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
@@ -104,12 +104,35 @@
       "checked": null
     }
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3031",
+    "region": "Voss",
+    "danger_level": 1,
+    "danger": "low",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "new_snow"
+    ],
+    "published_at": "2026-12-19T15:28:22+01:00",
+    "valid_from": "2026-12-20T00:00:00+01:00",
+    "valid_until": "2026-12-20T23:59:59+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/voss/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

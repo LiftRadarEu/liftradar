@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "valfrejus",
   "country": "fr",
-  "fetched_at": "2026-12-20T09:40:57.541426+01:00",
+  "fetched_at": "2026-12-20T13:41:41.851097+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 2170,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1554,
+      "map_top_m": 2223,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 710,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1552,
+      "map_top_m": 1713,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 780,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2029,
+      "map_top_m": 2310,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 330,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2216,
+      "map_top_m": 2250,
       "stations": null
     },
     {
@@ -71,14 +71,14 @@
       "ref": null,
       "name": "TK Challe",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 330,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2199,
+      "map_top_m": 2274,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 290,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2180,
+      "map_top_m": 2220,
       "stations": null
     },
     {
@@ -118,12 +118,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1420,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2216,
+      "map_top_m": 2724,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 610,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2337,
+      "map_top_m": 2517,
       "stations": null
     }
   ],
@@ -151,9 +151,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 320,
+      "map_bottom_m": 2216,
+      "map_top_m": 2245
     },
     {
       "id": "slope-pigniers",
@@ -163,9 +163,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 320,
+      "map_bottom_m": 2180,
+      "map_top_m": 2220
     },
     {
       "id": "slope-plateau-1",
@@ -175,9 +175,9 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 130,
+      "map_bottom_m": 2216,
+      "map_top_m": 2221
     },
     {
       "id": "slope-plateau-2",
@@ -199,9 +199,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1640,
+      "map_bottom_m": 2029,
+      "map_top_m": 2236
     },
     {
       "id": "slope-challe",
@@ -211,9 +211,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1190,
+      "map_bottom_m": 2179,
+      "map_top_m": 2310
     },
     {
       "id": "slope-chardon-bleu",
@@ -223,9 +223,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 410,
+      "map_bottom_m": 2199,
+      "map_top_m": 2274
     },
     {
       "id": "slope-charmasson",
@@ -235,9 +235,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 920,
+      "map_bottom_m": 1552,
+      "map_top_m": 1711
     },
     {
       "id": "slope-chome",
@@ -247,9 +247,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 320,
+      "map_bottom_m": 2204,
+      "map_top_m": 2259
     },
     {
       "id": "slope-escargot",
@@ -259,9 +259,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1540,
+      "map_bottom_m": 1623,
+      "map_top_m": 1713
     },
     {
       "id": "slope-gentiane",
@@ -271,9 +271,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 620,
+      "map_bottom_m": 2199,
+      "map_top_m": 2302
     },
     {
       "id": "slope-lagopede",
@@ -295,9 +295,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 670,
+      "map_bottom_m": 2046,
+      "map_top_m": 2188
     },
     {
       "id": "slope-bovenieres",
@@ -307,9 +307,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2130,
+      "map_bottom_m": 1712,
+      "map_top_m": 2046
     },
     {
       "id": "slope-seuil",
@@ -319,9 +319,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 590,
+      "map_bottom_m": 2179,
+      "map_top_m": 2310
     },
     {
       "id": "slope-genepi",
@@ -331,9 +331,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 390,
+      "map_bottom_m": 2186,
+      "map_top_m": 2302
     },
     {
       "id": "slope-souches",
@@ -343,9 +343,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1480,
+      "map_bottom_m": 1584,
+      "map_top_m": 1910
     },
     {
       "id": "slope-col",
@@ -355,9 +355,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1430,
+      "map_bottom_m": 2222,
+      "map_top_m": 2514
     },
     {
       "id": "slope-combe",
@@ -367,9 +367,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2640,
+      "map_bottom_m": 2341,
+      "map_top_m": 2726
     },
     {
       "id": "slope-crete",
@@ -379,9 +379,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1000,
+      "map_bottom_m": 2511,
+      "map_top_m": 2726
     },
     {
       "id": "slope-dolce-vita",
@@ -391,9 +391,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 900,
+      "map_bottom_m": 2337,
+      "map_top_m": 2514
     },
     {
       "id": "slope-jeu",
@@ -403,9 +403,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 8080,
+      "map_bottom_m": 1554,
+      "map_top_m": 2337
     },
     {
       "id": "slope-argentier",
@@ -413,11 +413,11 @@
       "name": "Argentier",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 600,
+      "map_bottom_m": 2348,
+      "map_top_m": 2514
     },
     {
       "id": "slope-banked-slalom",
@@ -427,9 +427,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1070,
+      "map_bottom_m": 2241,
+      "map_top_m": 2517
     },
     {
       "id": "slope-fontaine-froide",
@@ -439,9 +439,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 860,
+      "map_bottom_m": 2063,
+      "map_top_m": 2243
     },
     {
       "id": "slope-lac",
@@ -451,9 +451,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1610,
+      "map_bottom_m": 2350,
+      "map_top_m": 2684
     },
     {
       "id": "slope-modanaise",
@@ -461,11 +461,11 @@
       "name": "Modanaise",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1050,
+      "map_bottom_m": 2325,
+      "map_top_m": 2518
     },
     {
       "id": "slope-pas-du-roc",
@@ -475,9 +475,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 920,
+      "map_bottom_m": 2511,
+      "map_top_m": 2718
     },
     {
       "id": "slope-stade-du-col",
@@ -499,9 +499,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1190,
+      "map_bottom_m": 2233,
+      "map_top_m": 2624
     },
     {
       "id": "slope-punta-bagna",
@@ -511,9 +511,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1760,
+      "map_bottom_m": 2225,
+      "map_top_m": 2702
     }
   ],
   "bottom": {

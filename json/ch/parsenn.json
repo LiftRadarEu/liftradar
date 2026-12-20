@@ -16,12 +16,12 @@
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
   "status": "open",
-  "fetched_at": "2026-12-20T09:40:57.537072+01:00",
+  "fetched_at": "2026-12-20T13:41:41.845730+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 93,
+    "mountain_cm": 94,
     "valley_cm": null,
-    "fresh_cm": 3,
+    "fresh_cm": 5,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -29,8 +29,8 @@
       {
         "name": "Weissfluhjoch",
         "elevation_m": 2536,
-        "depth_cm": 93,
-        "fresh_cm": 3,
+        "depth_cm": 94,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -44,7 +44,7 @@
   "slopes": {
     "open": 21,
     "total": 37,
-    "open_km": 57.2,
+    "open_km": 62.6,
     "total_km": 97,
     "open_km_estimated": false
   },
@@ -72,16 +72,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 4,
       "total": 7,
-      "open_km": 11.9,
+      "open_km": 9.9,
       "total_km": 17,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 12,
       "total": 17,
-      "open_km": 30.9,
+      "open_km": 38.3,
       "total_km": 48,
       "open_km_estimated": false
     },

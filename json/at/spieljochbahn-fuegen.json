@@ -16,7 +16,7 @@
   "website": "https://www.spieljochbahn.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-20T08:24:00.157182+01:00",
+  "fetched_at": "2026-12-20T13:44:04.308447+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 10,
+    "open": 9,
     "total": 10
   },
   "slopes": {
-    "open": 11,
+    "open": 9,
     "total": 13,
-    "open_km": 20.5,
+    "open_km": 12.2,
     "total_km": 23,
     "open_km_estimated": false
   },
@@ -52,7 +52,7 @@
       "total": 2
     },
     "gondola": {
-      "open": 3,
+      "open": 2,
       "total": 3
     }
   },
@@ -72,16 +72,16 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 5,
       "total": 7,
-      "open_km": 13.5,
+      "open_km": 7.9,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 1,
-      "open_km": 2.8,
+      "open_km": 0.0,
       "total_km": 3,
       "open_km_estimated": false
     },
@@ -93,7 +93,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T07:37:05+01:00",
+  "lifts_updated_at": "2026-12-20T10:04:03+01:00",
   "details": "json/at/spieljochbahn-fuegen.details.json",
   "lift_history": "history/at/spieljochbahn-fuegen.lifts.json",
   "season": {

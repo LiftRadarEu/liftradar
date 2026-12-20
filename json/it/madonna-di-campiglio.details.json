@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "madonna-di-campiglio",
   "country": "it",
-  "fetched_at": "2026-12-20T09:40:57.537522+01:00",
+  "fetched_at": "2026-12-20T13:41:41.846299+01:00",
   "updated_at": null,
   "source": "https://www.ski.it/",
   "lifts": [
-    {
-      "id": "lift-groste-1",
-      "ref": null,
-      "name": "Groste' 1",
-      "type": "gondola",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 3360,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1641,
-      "map_top_m": 2078,
-      "stations": null
-    },
     {
       "id": "lift-spinale",
       "ref": null,
@@ -112,6 +97,21 @@
       "stations": null
     },
     {
+      "id": "lift-zeledria",
+      "ref": null,
+      "name": "Zeledria",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 890,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1942,
+      "map_top_m": 2095,
+      "stations": null
+    },
+    {
       "id": "lift-genziana",
       "ref": null,
       "name": "Genziana",
@@ -187,6 +187,21 @@
       "stations": null
     },
     {
+      "id": "lift-groste-1",
+      "ref": null,
+      "name": "Groste' 1",
+      "type": "gondola",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 3360,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1641,
+      "map_top_m": 2078,
+      "stations": null
+    },
+    {
       "id": "lift-groste-2",
       "ref": null,
       "name": "Groste' 2",
@@ -229,21 +244,6 @@
       "top_m": null,
       "map_bottom_m": 1891,
       "map_top_m": 2275,
-      "stations": null
-    },
-    {
-      "id": "lift-zeledria",
-      "ref": null,
-      "name": "Zeledria",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 890,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1942,
-      "map_top_m": 2095,
       "stations": null
     },
     {

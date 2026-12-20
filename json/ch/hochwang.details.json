@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochwang",
   "country": "ch",
-  "fetched_at": "2026-12-20T08:21:45.804456+01:00",
-  "updated_at": "2026-12-20T04:02:00+01:00",
+  "fetched_at": "2026-12-20T13:41:41.844756+01:00",
+  "updated_at": "2026-12-20T12:33:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -49,21 +49,6 @@
       "top_m": null,
       "map_bottom_m": 1854,
       "map_top_m": 1874,
-      "stations": null
-    },
-    {
-      "id": "lift-d-kinderlift",
-      "ref": null,
-      "name": "D • Kinderlift",
-      "type": "drag_lift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 80,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1861,
-      "map_top_m": 1869,
       "stations": null
     }
   ],

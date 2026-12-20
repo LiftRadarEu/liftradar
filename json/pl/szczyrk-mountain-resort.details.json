@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "szczyrk-mountain-resort",
   "country": "pl",
-  "fetched_at": "2026-12-20T08:21:45.812313+01:00",
+  "fetched_at": "2026-12-20T13:41:41.849868+01:00",
   "updated_at": null,
   "source": "https://www.szczyrkowski.pl/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "gondola",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1520,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 590,
+      "map_top_m": 1001,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1630,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 650,
+      "map_top_m": 999,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1410,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 650,
+      "map_top_m": 991,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1710,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 997,
+      "map_top_m": 1203,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1220,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1006,
+      "map_top_m": 1207,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1600,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 539,
+      "map_top_m": 945,
       "stations": null
     },
     {
@@ -116,14 +116,14 @@
       "ref": "B4",
       "name": "COS Jaworzyna - Skrzyczne",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1180,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 949,
+      "map_top_m": 1244,
       "stations": null
     },
     {
@@ -133,12 +133,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1170,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 885,
+      "map_top_m": 1240,
       "stations": null
     }
   ],
@@ -367,9 +367,9 @@
       "colour": null,
       "status": "open",
       "length_m": 2800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2830,
+      "map_bottom_m": 597,
+      "map_top_m": 1241
     },
     {
       "id": "slope-widokowa-cos",

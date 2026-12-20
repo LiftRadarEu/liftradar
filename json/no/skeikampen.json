@@ -13,23 +13,23 @@
   },
   "website": "https://www.skeikampen.no/",
   "status": "open",
-  "fetched_at": "2026-12-20T09:40:57.547270+01:00",
+  "fetched_at": "2026-12-20T13:41:41.858317+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
     "valley_cm": 70,
-    "fresh_cm": 15,
+    "fresh_cm": 3,
     "last_snowfall": null,
     "condition": "Nysnø og nypreparert",
     "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 11
   },
   "slopes": {
-    "open": 4,
+    "open": 6,
     "total": 21,
     "open_km": null,
     "total_km": 22,
@@ -41,7 +41,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
@@ -58,21 +58,21 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 2,
       "total": 7,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 3,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T10:40:44+01:00",
+  "lifts_updated_at": "2026-12-20T10:56:02+01:00",
   "details": "json/no/skeikampen.details.json",
   "lift_history": "history/no/skeikampen.lifts.json",
   "season": {

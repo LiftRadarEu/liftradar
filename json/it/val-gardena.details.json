@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-gardena",
   "country": "it",
-  "fetched_at": "2026-12-20T09:40:57.537195+01:00",
-  "updated_at": "2026-12-20T09:00:14.369867+01:00",
+  "fetched_at": "2026-12-20T13:41:41.845872+01:00",
+  "updated_at": "2026-12-20T13:00:06.923504+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -425,7 +425,7 @@
       "ref": null,
       "name": "Furnes - Seceda",
       "type": "cable_car",
-      "status": "open",
+      "status": "closed",
       "length_m": 1913,
       "map_length_m": 2050,
       "capacity_per_hour": 800,
@@ -1563,18 +1563,6 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:4_216112",
-      "ref": null,
-      "name": "Dantercepies",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 3000,
-      "map_length_m": 710,
-      "map_bottom_m": 1939,
-      "map_top_m": 2120
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:4_216114",
       "ref": null,
       "name": "Dantercepies",
@@ -1585,6 +1573,18 @@
       "map_length_m": 710,
       "map_bottom_m": 2138,
       "map_top_m": 2289
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:4_216112",
+      "ref": null,
+      "name": "Dantercepies",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 3000,
+      "map_length_m": 710,
+      "map_bottom_m": 1939,
+      "map_top_m": 2120
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_216113",

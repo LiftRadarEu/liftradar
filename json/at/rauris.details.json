@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "rauris",
   "country": "at",
-  "fetched_at": "2026-12-20T09:41:00.600664+01:00",
-  "updated_at": "2026-12-20T08:53:24+01:00",
+  "fetched_at": "2026-12-20T13:41:45.522168+01:00",
+  "updated_at": "2026-12-20T10:39:37+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "E Gratlift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1000,
       "map_length_m": 1030,
       "capacity_per_hour": 766,

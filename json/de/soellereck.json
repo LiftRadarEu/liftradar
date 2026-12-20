@@ -14,7 +14,7 @@
   "website": "https://www.ok-bergbahnen.com",
   "ski_region": "oberstdorf-kleinwalsertal",
   "status": "closed",
-  "fetched_at": "2026-12-20T09:40:57.546129+01:00",
+  "fetched_at": "2026-12-20T13:41:41.856909+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -38,11 +38,41 @@
   "lifts_updated_at": null,
   "lift_history": "history/de/soellereck.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "DE-BY-12",
+    "region": "Allgäu Alps Central",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": 1400,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 1400,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "gliding_snow",
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-19T17:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://www.ok-bergbahnen.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.lawinenwarndienst.bayern.de/",
         "attribution_required": null
       }
     ],

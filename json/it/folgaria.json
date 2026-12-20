@@ -14,12 +14,12 @@
   },
   "website": "https://www.alpecimbra.it",
   "ski_region": "skirama",
-  "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.806802+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-20T13:41:41.846393+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
-    "valley_cm": 10,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-18",
     "condition": null,
@@ -27,51 +27,51 @@
     "stations": []
   },
   "lifts": {
-    "open": 26,
+    "open": 0,
     "total": 29
   },
   "slopes": {
-    "open": null,
+    "open": 0,
     "total": 74,
-    "open_km": 57.0,
+    "open_km": 0.0,
     "total_km": 74,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 16,
+      "open": 0,
       "total": 17
     },
     "drag_lift": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "carpet": {
-      "open": 7,
+      "open": 0,
       "total": 9
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": null,
+      "open": 0,
       "total": 37,
-      "open_km": 30.0,
+      "open_km": 0.0,
       "total_km": 37,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": null,
+      "open": 0,
       "total": 33,
-      "open_km": 27.0,
+      "open_km": 0.0,
       "total_km": 33,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": null,
+      "open": 0,
       "total": 4,
       "open_km": 0.0,
       "total_km": 4,

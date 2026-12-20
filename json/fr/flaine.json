@@ -14,30 +14,30 @@
   "website": "https://www.flaine.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.814482+01:00",
+  "fetched_at": "2026-12-20T13:41:41.851313+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 195,
-    "valley_cm": 42,
-    "fresh_cm": 2,
-    "last_snowfall": "2026-12-19",
+    "mountain_cm": 220,
+    "valley_cm": 60,
+    "fresh_cm": 25,
+    "last_snowfall": "2026-12-20",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
       {
         "name": "FORUM",
         "elevation_m": 1600,
-        "depth_cm": 42,
-        "fresh_cm": 1,
+        "depth_cm": 60,
+        "fresh_cm": 20,
         "temperature_c": null,
-        "condition": "Soufflée",
-        "condition_type": "windblown"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "GRANDES PLATIERES",
         "elevation_m": 2500,
-        "depth_cm": 195,
-        "fresh_cm": 2,
+        "depth_cm": 220,
+        "fresh_cm": 25,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -45,15 +45,15 @@
     ]
   },
   "lifts": {
-    "open": 17,
+    "open": 16,
     "total": 23
   },
   "slopes": {
-    "open": 34,
+    "open": 36,
     "total": 60,
-    "open_km": null,
+    "open_km": 49.8,
     "total_km": 92,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -69,13 +69,13 @@
       "total": 8
     },
     "gondola": {
-      "open": 2,
+      "open": 1,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 28,
+      "open": 29,
       "total": 33,
       "open_km": null,
       "total_km": null,
@@ -89,7 +89,7 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 5,
       "open_km": null,
       "total_km": null,
@@ -149,6 +149,10 @@
       },
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

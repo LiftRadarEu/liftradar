@@ -15,7 +15,7 @@
   },
   "website": "https://sierranevada.es",
   "status": "open",
-  "fetched_at": "2026-12-20T11:43:46.525489+01:00",
+  "fetched_at": "2026-12-20T13:41:41.861517+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 23
   },
   "slopes": {
@@ -43,7 +43,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 14
     },
     "drag_lift": {
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T11:01:58+01:00",
+  "lifts_updated_at": "2026-12-20T13:19:40+01:00",
   "details": "json/es/sierra-nevada.details.json",
   "lift_history": "history/es/sierra-nevada.lifts.json",
   "season": {

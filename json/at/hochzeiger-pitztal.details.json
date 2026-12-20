@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hochzeiger-pitztal",
   "country": "at",
-  "fetched_at": "2026-12-20T08:23:39.339224+01:00",
-  "updated_at": "2026-12-20T08:18:56+01:00",
+  "fetched_at": "2026-12-20T13:43:42.395577+01:00",
+  "updated_at": "2026-12-20T10:29:48+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "Zollberglift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 637,
       "map_length_m": 720,
       "capacity_per_hour": 1126,
@@ -305,7 +305,7 @@
       "name": "12 Zirbenfall-Abfahrt",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1500,
       "map_length_m": 1340,
       "map_bottom_m": 1959,

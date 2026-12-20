@@ -15,15 +15,15 @@
   },
   "website": "https://www.vasetskiheiser.no",
   "status": "open",
-  "fetched_at": "2026-12-20T09:40:57.547677+01:00",
+  "fetched_at": "2026-12-20T13:41:41.858789+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
+    "mountain_cm": 40,
     "valley_cm": null,
-    "fresh_cm": 0,
+    "fresh_cm": 14,
     "last_snowfall": null,
-    "condition": "Faste og fine forhold",
-    "condition_type": "packed",
+    "condition": "Nysnø og nypreparert",
+    "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
@@ -59,7 +59,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-08T21:52:13+01:00",
+  "lifts_updated_at": "2026-12-20T11:28:25+01:00",
   "details": "json/no/vaset.details.json",
   "lift_history": "history/no/vaset.lifts.json",
   "season": {

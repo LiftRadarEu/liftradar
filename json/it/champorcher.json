@@ -15,11 +15,11 @@
   "website": "https://monterosaski.eu",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-20T09:40:57.537440+01:00",
+  "fetched_at": "2026-12-20T13:41:41.846198+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
-    "valley_cm": 0,
+    "valley_cm": 15,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": "farinosa",
@@ -33,9 +33,9 @@
   "slopes": {
     "open": 5,
     "total": 15,
-    "open_km": null,
+    "open_km": 1.2,
     "total_km": 12,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -119,6 +119,11 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   }
 }

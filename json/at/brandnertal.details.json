@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "brandnertal",
   "country": "at",
-  "fetched_at": "2026-12-20T08:21:45.801592+01:00",
-  "updated_at": "2026-12-20T08:12:38+01:00",
+  "fetched_at": "2026-12-20T13:41:41.842865+01:00",
+  "updated_at": "2026-12-20T12:22:09+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "Schedlerhoflift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 285,
       "map_length_m": 310,
       "capacity_per_hour": 888,

@@ -15,7 +15,7 @@
   },
   "website": "https://www.turismofvg.it/en/mountain365/ski-area-sella-nevea",
   "status": "open",
-  "fetched_at": "2026-12-20T09:40:57.538024+01:00",
+  "fetched_at": "2026-12-20T13:41:41.846864+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 3,
     "total": 4
   },
   "slopes": {
-    "open": 1,
+    "open": 5,
     "total": 12,
-    "open_km": 0.4,
+    "open_km": 2.3,
     "total_km": 11,
     "open_km_estimated": false
   },
@@ -47,7 +47,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "gondola": {
@@ -57,9 +57,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 5,
       "total": 5,
-      "open_km": 0.4,
+      "open_km": 2.3,
       "total_km": 3,
       "open_km_estimated": false
     },
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T09:03:54+01:00",
+  "lifts_updated_at": "2026-12-20T13:30:45+01:00",
   "details": "json/it/sella-nevea.details.json",
   "lift_history": "history/it/sella-nevea.lifts.json",
   "season": null,

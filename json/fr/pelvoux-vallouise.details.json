@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pelvoux-vallouise",
   "country": "fr",
-  "fetched_at": "2026-12-20T09:40:57.543175+01:00",
-  "updated_at": "2026-12-20T09:35:25.810000+01:00",
+  "fetched_at": "2026-12-20T13:41:41.853226+01:00",
+  "updated_at": "2026-12-20T13:30:01.420000+01:00",
   "source": "https://www.ski-pelvoux.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "TS CRETE",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1010,
       "capacity_per_hour": null,
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "TK ALP",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 200,
       "capacity_per_hour": null,

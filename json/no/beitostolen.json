@@ -14,7 +14,7 @@
   },
   "website": "https://www.beitostolen.com/",
   "status": "open",
-  "fetched_at": "2026-12-20T09:40:57.547357+01:00",
+  "fetched_at": "2026-12-20T13:41:41.858416+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 33,
@@ -88,12 +88,36 @@
       "checked": null
     }
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3028",
+    "region": "Jotunheimen",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-19T15:28:22+01:00",
+    "valid_from": "2026-12-20T00:00:00+01:00",
+    "valid_until": "2026-12-20T23:59:59+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/beitostolen/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

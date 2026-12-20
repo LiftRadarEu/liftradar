@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "martinky",
   "country": "sk",
-  "fetched_at": "2026-12-20T11:43:46.525445+01:00",
+  "fetched_at": "2026-12-20T13:41:41.855506+01:00",
   "updated_at": null,
   "source": "https://www.martinky.com/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 831,
-      "map_length_m": null,
+      "map_length_m": 850,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1242,
+      "map_top_m": 1444,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 851,
-      "map_length_m": null,
+      "map_length_m": 850,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1258,
+      "map_top_m": 1443,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 717,
-      "map_length_m": null,
+      "map_length_m": 770,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1210,
+      "map_top_m": 1433,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": 1100,
-      "map_length_m": null,
+      "map_length_m": 1110,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1149,
+      "map_top_m": 1378,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 421,
-      "map_length_m": null,
+      "map_length_m": 410,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1364,
+      "map_top_m": 1452,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": 100,
-      "map_length_m": null,
+      "map_length_m": 100,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1232,
+      "map_top_m": 1247,
       "stations": null
     }
   ],
@@ -106,9 +106,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 900,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1200,
+      "map_bottom_m": 1186,
+      "map_top_m": 1444
     },
     {
       "id": "slope-2-rekreacna",
@@ -118,9 +118,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 900,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 840,
+      "map_bottom_m": 1258,
+      "map_top_m": 1442
     },
     {
       "id": "slope-3-flochova",
@@ -130,9 +130,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1560,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1270,
+      "map_bottom_m": 1149,
+      "map_top_m": 1378
     },
     {
       "id": "slope-4-cecko",
@@ -142,9 +142,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 850,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 840,
+      "map_bottom_m": 1211,
+      "map_top_m": 1433
     },
     {
       "id": "slope-5-javorina",
@@ -154,9 +154,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 480,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 460,
+      "map_bottom_m": 1362,
+      "map_top_m": 1452
     },
     {
       "id": "slope-6-novy-floch",
@@ -166,9 +166,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1180,
+      "map_bottom_m": 1149,
+      "map_top_m": 1374
     },
     {
       "id": "slope-7-detska-skolka",
@@ -178,9 +178,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 110,
+      "map_bottom_m": 1232,
+      "map_top_m": 1247
     },
     {
       "id": "slope-8-ratracka",
@@ -190,9 +190,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1200,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1300,
+      "map_bottom_m": 1284,
+      "map_top_m": 1442
     },
     {
       "id": "slope-9-poza-magistral",
@@ -202,9 +202,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 700,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 290,
+      "map_bottom_m": 1199,
+      "map_top_m": 1246
     },
     {
       "id": "slope-20-odjazdova",

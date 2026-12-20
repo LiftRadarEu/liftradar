@@ -16,7 +16,7 @@
   },
   "website": "https://kalavritaski.gr",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.833179+01:00",
+  "fetched_at": "2026-12-20T13:41:41.862614+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,19 +28,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 3,
     "total": 7
   },
   "slopes": {
-    "open": 3,
+    "open": 2,
     "total": 14,
-    "open_km": 6.2,
+    "open_km": 1.0,
     "total_km": 25,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
@@ -61,7 +61,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 5,
       "open_km": null,
       "total_km": null,

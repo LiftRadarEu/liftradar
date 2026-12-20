@@ -14,11 +14,11 @@
   "website": "https://www.valfrejus.com",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-20T09:40:57.541426+01:00",
+  "fetched_at": "2026-12-20T13:41:41.851097+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 90,
-    "valley_cm": 15,
+    "mountain_cm": 120,
+    "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": "2025-04-02",
     "condition": "Fraîche",
@@ -27,7 +27,7 @@
       {
         "name": "Valfréjus Village",
         "elevation_m": 1550,
-        "depth_cm": 15,
+        "depth_cm": 30,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -36,7 +36,7 @@
       {
         "name": "Punta Bagna",
         "elevation_m": 2737,
-        "depth_cm": 90,
+        "depth_cm": 120,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -45,15 +45,15 @@
     ]
   },
   "lifts": {
-    "open": 9,
+    "open": 8,
     "total": 9
   },
   "slopes": {
-    "open": 22,
+    "open": 20,
     "total": 31,
-    "open_km": null,
+    "open_km": 36.8,
     "total_km": 70,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -65,7 +65,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 3,
+      "open": 2,
       "total": 3
     },
     "gondola": {
@@ -82,7 +82,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 7,
+      "open": 5,
       "total": 10,
       "open_km": null,
       "total_km": null,
@@ -145,6 +145,10 @@
     "resort_info": [
       {
         "url": "https://www.valfrejus.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

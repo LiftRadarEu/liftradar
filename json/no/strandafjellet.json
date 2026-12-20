@@ -14,11 +14,11 @@
   },
   "website": "https://www.strandafjellet.no",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.826116+01:00",
+  "fetched_at": "2026-12-20T13:41:41.858428+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 94,
-    "valley_cm": 94,
+    "mountain_cm": 84,
+    "valley_cm": 84,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": "Faste og fine forhold",
@@ -73,7 +73,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-13T08:58:03+01:00",
+  "lifts_updated_at": "2026-12-20T10:02:25+01:00",
   "details": "json/no/strandafjellet.details.json",
   "lift_history": "history/no/strandafjellet.lifts.json",
   "season": {
@@ -88,12 +88,35 @@
       "checked": null
     }
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3024",
+    "region": "Sunnmøre",
+    "danger_level": 1,
+    "danger": "low",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-19T15:28:22+01:00",
+    "valid_from": "2026-12-20T00:00:00+01:00",
+    "valid_until": "2026-12-20T23:59:59+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/stranda/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

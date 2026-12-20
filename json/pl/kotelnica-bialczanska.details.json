@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "kotelnica-bialczanska",
   "country": "pl",
-  "fetched_at": "2026-12-20T08:21:45.812403+01:00",
+  "fetched_at": "2026-12-20T13:41:41.849941+01:00",
   "updated_at": null,
   "source": "https://bialkatatrzanska.pl/",
   "lifts": [
@@ -464,7 +464,7 @@
       "name": "Trasa zjazdowa 7",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": 1900,
       "map_length_m": 1160,
       "map_bottom_m": 842,

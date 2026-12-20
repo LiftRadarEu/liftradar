@@ -15,11 +15,11 @@
   },
   "website": "https://www.lelioran.com",
   "status": "open",
-  "fetched_at": "2026-12-20T09:40:57.542358+01:00",
+  "fetched_at": "2026-12-20T13:41:41.852244+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 0,
-    "valley_cm": 0,
+    "mountain_cm": 8,
+    "valley_cm": 20,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -28,7 +28,7 @@
       {
         "name": "Station",
         "elevation_m": null,
-        "depth_cm": 0,
+        "depth_cm": 8,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -37,7 +37,7 @@
       {
         "name": "Altitude",
         "elevation_m": null,
-        "depth_cm": 0,
+        "depth_cm": 20,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,

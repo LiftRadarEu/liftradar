@@ -18,7 +18,7 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-20T09:40:57.541592+01:00",
+  "fetched_at": "2026-12-20T13:41:41.851299+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 300,
@@ -103,19 +103,19 @@
     ]
   },
   "lifts": {
-    "open": 34,
+    "open": 52,
     "total": 65
   },
   "slopes": {
-    "open": 50,
+    "open": 83,
     "total": 124,
-    "open_km": null,
+    "open_km": 92.8,
     "total_km": 139,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 4,
       "total": 4
     },
     "carpet": {
@@ -123,11 +123,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 11,
+      "open": 18,
       "total": 21
     },
     "drag_lift": {
-      "open": 12,
+      "open": 17,
       "total": 27
     },
     "funicular": {
@@ -135,31 +135,31 @@
       "total": 1
     },
     "gondola": {
-      "open": 5,
+      "open": 9,
       "total": 9
     },
     "railway": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 34,
+      "open": 48,
       "total": 58,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 14,
+      "open": 27,
       "total": 48,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 8,
       "total": 18,
       "open_km": null,
       "total_km": null,
@@ -208,6 +208,10 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

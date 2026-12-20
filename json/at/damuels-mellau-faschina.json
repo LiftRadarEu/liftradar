@@ -17,7 +17,7 @@
   },
   "website": "https://www.damuels-mellau.at",
   "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.801662+01:00",
+  "fetched_at": "2026-12-20T13:41:41.842931+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,7 +29,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 23,
+    "open": 25,
     "total": 28
   },
   "slopes": {
@@ -41,11 +41,11 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 12,
+      "open": 13,
       "total": 15
     },
     "drag_lift": {
-      "open": 9,
+      "open": 10,
       "total": 11
     },
     "gondola": {
@@ -90,7 +90,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T08:10:50+01:00",
+  "lifts_updated_at": "2026-12-20T10:40:17+01:00",
   "details": "json/at/damuels-mellau-faschina.details.json",
   "lift_history": "history/at/damuels-mellau-faschina.lifts.json",
   "season": null,

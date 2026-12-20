@@ -2,10 +2,25 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "lindvallen-hogfjallet",
   "country": "se",
-  "fetched_at": "2026-12-20T09:40:57.548762+01:00",
+  "fetched_at": "2026-12-20T13:41:41.860079+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
+    {
+      "id": "l-485",
+      "ref": null,
+      "name": "LR6 Rullband Korpen",
+      "type": "other",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
     {
       "id": "l-410",
       "ref": null,
@@ -622,11 +637,11 @@
       "stations": null
     },
     {
-      "id": "l-485",
+      "id": "l-485-2",
       "ref": null,
       "name": "LR6 Rullband Korpen",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

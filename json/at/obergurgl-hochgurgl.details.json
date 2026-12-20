@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obergurgl-hochgurgl",
   "country": "at",
-  "fetched_at": "2026-12-20T09:43:01.712386+01:00",
-  "updated_at": "2026-12-20T09:36:37+01:00",
+  "fetched_at": "2026-12-20T13:43:55.327318+01:00",
+  "updated_at": "2026-12-20T10:30:29+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -191,7 +191,7 @@
       "ref": null,
       "name": "SL Mahdstuhllift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 370,
       "map_length_m": 200,
       "capacity_per_hour": 659,

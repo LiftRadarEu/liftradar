@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "lenk",
   "country": "ch",
-  "fetched_at": "2026-12-20T09:40:57.536426+01:00",
-  "updated_at": "2026-12-20T09:31:00+01:00",
+  "fetched_at": "2026-12-20T13:41:41.844901+01:00",
+  "updated_at": "2026-12-20T13:31:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -266,7 +266,7 @@
       "ref": null,
       "name": "B07 • Magic carpet Bühlberg",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -488,7 +488,7 @@
       "name": "17 • Hasler Racetrack",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": 900,
       "map_length_m": 780,
       "map_bottom_m": 1770,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "courmayeur",
   "country": "it",
-  "fetched_at": "2026-12-20T09:40:57.537386+01:00",
-  "updated_at": "2026-12-20T09:34:00+01:00",
+  "fetched_at": "2026-12-20T13:41:41.846122+01:00",
+  "updated_at": "2026-12-20T10:49:00+01:00",
   "source": "https://www.courmayeur-montblanc.com/",
   "lifts": [
     {
@@ -566,7 +566,7 @@
       "name": "19 - Comba Moretta",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1880,
       "map_bottom_m": 2028,
@@ -578,7 +578,7 @@
       "name": "19 –> 20 - Raccordo",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
