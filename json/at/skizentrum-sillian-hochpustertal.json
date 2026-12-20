@@ -16,7 +16,7 @@
   },
   "website": "https://www.hochpustertal-ski.at",
   "status": "open",
-  "fetched_at": "2026-12-19T13:44:02.731830+01:00",
+  "fetched_at": "2026-12-20T08:23:59.104884+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 45,
@@ -40,22 +40,22 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T17:03:00+01:00",
+  "lifts_updated_at": "2026-12-19T17:04:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-27",
     "region": "Deferegger Alps East",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
-        "level": "low",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "moderate",
+        "level": "high",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
@@ -63,11 +63,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "wind_slab"
+      "new_snow"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

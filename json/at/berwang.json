@@ -16,7 +16,7 @@
   },
   "website": "https://www.berwang.tirol",
   "status": "open",
-  "fetched_at": "2026-12-19T13:43:11.821598+01:00",
+  "fetched_at": "2026-12-20T08:22:59.756339+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 10,
+    "open": 11,
     "total": 13
   },
   "slopes": {
-    "open": 15,
+    "open": 17,
     "total": 32,
-    "open_km": 19.7,
+    "open_km": 20.9,
     "total_km": 36,
     "open_km_estimated": false
   },
@@ -48,7 +48,7 @@
       "total": 5
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 5
     },
     "gondola": {
@@ -65,9 +65,9 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 11,
+      "open": 12,
       "total": 18,
-      "open_km": 10.0,
+      "open_km": 10.5,
       "total_km": 15,
       "open_km_estimated": false
     },
@@ -79,14 +79,14 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": 0.7,
       "total_km": 2,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T15:51:01+01:00",
+  "lifts_updated_at": "2026-12-20T00:01:18+01:00",
   "details": "json/at/berwang.details.json",
   "lift_history": "history/at/berwang.lifts.json",
   "season": {
@@ -118,9 +118,9 @@
       "persistent_weak_layers",
       "gliding_snow"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

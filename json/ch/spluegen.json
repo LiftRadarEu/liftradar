@@ -14,13 +14,13 @@
   },
   "website": "https://www.spluegen.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.835347+01:00",
+  "fetched_at": "2026-12-20T08:21:45.805270+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 34,
     "valley_cm": 32,
-    "fresh_cm": 15,
-    "last_snowfall": "2026-12-19",
+    "fresh_cm": 18,
+    "last_snowfall": "2026-12-20",
     "condition": "mainly: powder / partially: wet",
     "condition_type": "powder",
     "stations": [
@@ -28,7 +28,7 @@
         "name": "In the ski area below",
         "elevation_m": null,
         "depth_cm": 34,
-        "fresh_cm": 12,
+        "fresh_cm": 8,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,7 +37,7 @@
         "name": "In the ski area above",
         "elevation_m": null,
         "depth_cm": 32,
-        "fresh_cm": 15,
+        "fresh_cm": 18,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 5,
     "total": 7
   },
   "slopes": {
-    "open": 4,
+    "open": 3,
     "total": 16,
-    "open_km": 7.7,
+    "open_km": 5.9,
     "total_km": 28,
     "open_km_estimated": false
   },
@@ -61,7 +61,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 2
     },
     "drag_lift": {
@@ -75,9 +75,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 2,
       "total": 8,
-      "open_km": 5.8,
+      "open_km": 4.0,
       "total_km": 14,
       "open_km_estimated": false
     },
@@ -103,7 +103,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T10:22:00+01:00",
+  "lifts_updated_at": "2026-12-20T08:02:00+01:00",
   "details": "json/ch/spluegen.details.json",
   "lift_history": "history/ch/spluegen.lifts.json",
   "season": {
@@ -121,23 +121,23 @@
   "avalanche": {
     "region_id": "CH-5223",
     "region": "Rheinwald",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "high",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "persistent_weak_layers",
+      "new_snow"
     ],
-    "published_at": "2026-12-19T08:00:00+01:00",
-    "valid_from": "2026-12-19T08:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-20T08:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

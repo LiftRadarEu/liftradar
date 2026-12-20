@@ -14,57 +14,112 @@
     "lon": -0.0588
   },
   "website": "https://luz-ardiden.com",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T13:41:56.840987+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-20T08:21:45.815082+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 20,
+    "valley_cm": 20,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-11-27",
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Pied de piste",
+        "elevation_m": 1730,
+        "depth_cm": 20,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Sommet",
+        "elevation_m": 2500,
+        "depth_cm": 20,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 9
   },
   "slopes": {
-    "open": null,
-    "total": 37,
+    "open": 5,
+    "total": 29,
     "open_km": null,
     "total_km": 60,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 2,
+      "total": 2
+    },
+    "chairlift": {
+      "open": 3,
+      "total": 6
+    },
+    "drag_lift": {
+      "open": 0,
+      "total": 1
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 4,
+      "total": 11,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 1,
+      "total": 15,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 3,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
   "lifts_updated_at": null,
+  "details": "json/fr/luz-ardiden.details.json",
   "lift_history": "history/fr/luz-ardiden.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "FR-66",
     "region": "Haute-Bigorre",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
+        "upper_bound": null,
+        "period": "earlier"
       },
       {
-        "level": "moderate",
-        "lower_bound": 2200,
+        "level": "considerable",
+        "lower_bound": null,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T16:00:00+01:00",
-    "valid_from": "2026-12-18T16:00:00+01:00",
-    "valid_until": "2026-12-19T18:00:00+01:00"
+    "published_at": "2026-12-19T16:00:00+01:00",
+    "valid_from": "2026-12-19T16:00:00+01:00",
+    "valid_until": "2026-12-20T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

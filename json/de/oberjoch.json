@@ -15,7 +15,7 @@
   },
   "website": "https://www.badhindelang.de",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.845593+01:00",
+  "fetched_at": "2026-12-20T08:21:45.823581+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -67,41 +67,11 @@
     },
     "closes": null
   },
-  "avalanche": {
-    "region_id": "DE-BY-12",
-    "region": "Allgäu Alps Central",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": 1400,
-        "period": "all_day"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": 1400,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "gliding_snow",
-      "persistent_weak_layers"
-    ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.bergbahnen-hindelang-oberjoch.de/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.lawinenwarndienst.bayern.de/",
         "attribution_required": null
       }
     ],

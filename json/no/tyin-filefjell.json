@@ -16,7 +16,7 @@
   },
   "website": "https://www.tyinfilefjell.no",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.847093+01:00",
+  "fetched_at": "2026-12-20T08:21:45.826380+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 48,
@@ -90,36 +90,12 @@
       "checked": null
     }
   },
-  "avalanche": {
-    "region_id": "NO-3028",
-    "region": "Jotunheimen",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wind_slab",
-      "persistent_weak_layers"
-    ],
-    "published_at": "2026-12-18T15:24:38+01:00",
-    "valid_from": "2026-12-19T00:00:00+01:00",
-    "valid_until": "2026-12-19T23:59:59+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/tyin/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.varsom.no/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

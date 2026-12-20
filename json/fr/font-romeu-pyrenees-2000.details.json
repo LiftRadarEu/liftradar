@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "font-romeu-pyrenees-2000",
   "country": "fr",
-  "fetched_at": "2026-12-19T13:41:56.841736+01:00",
+  "fetched_at": "2026-12-20T08:21:45.816466+01:00",
   "updated_at": null,
   "source": "https://www.altiservice.com/",
   "lifts": [
@@ -238,12 +238,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1200,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1929,
+      "map_top_m": 2215,
       "stations": null
     },
     {
@@ -710,7 +710,7 @@
       "name": "Pradeilles",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1480,
       "map_bottom_m": 1929,

@@ -16,7 +16,7 @@
   "website": "https://www.schmitten.at",
   "ski_region": "ski-alpin-card",
   "status": "open",
-  "fetched_at": "2026-12-19T13:42:00.559709+01:00",
+  "fetched_at": "2026-12-20T08:21:49.056958+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 23,
+    "open": 25,
     "total": 27
   },
   "slopes": {
-    "open": 37,
+    "open": 39,
     "total": 52,
-    "open_km": 58.6,
+    "open_km": 58.8,
     "total_km": 73,
     "open_km_estimated": true
   },
@@ -44,15 +44,15 @@
       "total": 2
     },
     "carpet": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
-      "open": 9,
+      "open": 8,
       "total": 9
     },
     "drag_lift": {
-      "open": 4,
+      "open": 6,
       "total": 6
     },
     "gondola": {
@@ -62,7 +62,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 15,
+      "open": 17,
       "total": 19,
       "open_km": null,
       "total_km": null,

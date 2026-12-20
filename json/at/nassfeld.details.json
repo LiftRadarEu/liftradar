@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "nassfeld",
   "country": "at",
-  "fetched_at": "2026-12-19T13:43:00.174823+01:00",
-  "updated_at": "2026-12-16T11:48:20+01:00",
+  "fetched_at": "2026-12-20T08:22:47.503847+01:00",
+  "updated_at": "2026-12-19T17:46:01+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -281,7 +281,7 @@
       "ref": null,
       "name": "3. Watschiger-Alm-Lift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 650,
       "capacity_per_hour": null,
@@ -793,7 +793,7 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": 360,
+      "map_length_m": 510,
       "map_bottom_m": 1390,
       "map_top_m": 1425
     },

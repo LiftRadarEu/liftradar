@@ -14,21 +14,21 @@
   },
   "website": "https://www.verticalp-lesmarecottes.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.835067+01:00",
+  "fetched_at": "2026-12-20T08:21:45.804749+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 130,
-    "valley_cm": 56,
-    "fresh_cm": null,
-    "last_snowfall": "2026-12-13",
-    "condition": "hard",
-    "condition_type": "hard",
+    "mountain_cm": 140,
+    "valley_cm": 87,
+    "fresh_cm": 45,
+    "last_snowfall": "2026-12-20",
+    "condition": "powder",
+    "condition_type": "powder",
     "stations": [
       {
         "name": "La Creusaz 1777m",
         "elevation_m": 1777,
-        "depth_cm": 56,
-        "fresh_cm": null,
+        "depth_cm": 87,
+        "fresh_cm": 30,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,8 +36,8 @@
       {
         "name": "Golettaz 2220m",
         "elevation_m": 2220,
-        "depth_cm": 130,
-        "fresh_cm": null,
+        "depth_cm": 140,
+        "fresh_cm": 45,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 4,
+    "open": 3,
     "total": 4
   },
   "slopes": {
-    "open": 7,
+    "open": 3,
     "total": 10,
-    "open_km": 9.6,
+    "open_km": 1.3,
     "total_km": 15,
     "open_km_estimated": true
   },
@@ -61,7 +61,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
@@ -75,14 +75,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 2,
       "total": 4,
-      "open_km": 7.5,
+      "open_km": 1.5,
       "total_km": 14,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 1,
       "total": 5,
       "open_km": null,
       "total_km": null,
@@ -96,7 +96,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-20T08:19:00+01:00",
   "details": "json/ch/les-marecottes.details.json",
   "lift_history": "history/ch/les-marecottes.lifts.json",
   "season": {
@@ -114,23 +114,22 @@
   "avalanche": {
     "region_id": "CH-4111",
     "region": "Emosson",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab",
-      "gliding_snow"
+      "new_snow"
     ],
-    "published_at": "2026-12-19T08:00:00+01:00",
-    "valid_from": "2026-12-19T08:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-20T08:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

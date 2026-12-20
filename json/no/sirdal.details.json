@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "sirdal",
   "country": "no",
-  "fetched_at": "2026-12-19T13:41:56.846859+01:00",
-  "updated_at": "2026-12-19T08:07:50+01:00",
+  "fetched_at": "2026-12-20T08:21:45.825998+01:00",
+  "updated_at": "2026-12-20T08:04:32+01:00",
   "source": "https://fnugg.no/sirdal/",
   "lifts": [
     {
@@ -130,15 +130,15 @@
       "id": "lift-9-hulderheimen",
       "ref": null,
       "name": "9 - Hulderheimen",
-      "type": "other",
+      "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 350,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 596,
+      "map_top_m": 678,
       "stations": null
     },
     {

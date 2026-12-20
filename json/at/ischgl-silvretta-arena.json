@@ -16,7 +16,7 @@
   "website": "https://www.ischgl.com",
   "ski_region": "silvretta-skipass",
   "status": "open",
-  "fetched_at": "2026-12-19T13:43:46.261991+01:00",
+  "fetched_at": "2026-12-20T08:23:42.022982+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -28,66 +28,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 43,
+    "open": 44,
     "total": 46
   },
   "slopes": {
-    "open": 67,
-    "total": 89,
-    "open_km": 199.0,
+    "open": 69,
+    "total": 88,
+    "open_km": 206.0,
     "total_km": 239,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 5,
-      "total": 5
-    },
-    "chairlift": {
-      "open": 24,
-      "total": 25
-    },
-    "drag_lift": {
-      "open": 8,
-      "total": 9
-    },
-    "gondola": {
-      "open": 6,
-      "total": 7
-    }
-  },
-  "slopes_by_difficulty": {
-    "ski_route": {
-      "open": 0,
-      "total": 11,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "easy": {
-      "open": 20,
-      "total": 20,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 34,
-      "total": 41,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 13,
-      "total": 17,
-      "open_km": null,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
-  "lifts_updated_at": "2026-12-19T13:40:11+01:00",
-  "details": "json/at/ischgl-silvretta-arena.details.json",
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
+  "lifts_updated_at": "2026-12-19T17:03:00+01:00",
   "lift_history": "history/at/ischgl-silvretta-arena.lifts.json",
   "season": null,
   "avalanche": {
@@ -99,12 +52,12 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -113,19 +66,15 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [
       {
         "url": "https://www.snowcard.tirol.at/",
         "attribution_required": null
-      },
-      {
-        "url": "https://www.intermaps.com/",
-        "attribution_required": true
       },
       {
         "url": "https://avalanche.report/",

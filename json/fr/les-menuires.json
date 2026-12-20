@@ -14,7 +14,7 @@
   "website": "https://www.lesmenuires.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.840173+01:00",
+  "fetched_at": "2026-12-20T08:21:45.813726+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,7 +32,7 @@
   "slopes": {
     "open": 60,
     "total": 87,
-    "open_km": 119.1,
+    "open_km": 120.4,
     "total_km": 160,
     "open_km_estimated": true
   },
@@ -60,14 +60,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 40,
+      "open": 39,
       "total": 53,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 16,
+      "open": 17,
       "total": 25,
       "open_km": null,
       "total_km": null,
@@ -101,32 +101,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "later"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": 2200,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "later"
+        "upper_bound": 1900,
+        "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2200,
+        "lower_bound": 1900,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T16:00:00+01:00",
-    "valid_from": "2026-12-18T16:00:00+01:00",
-    "valid_until": "2026-12-19T18:00:00+01:00"
+    "published_at": "2026-12-19T16:00:00+01:00",
+    "valid_from": "2026-12-19T16:00:00+01:00",
+    "valid_until": "2026-12-20T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

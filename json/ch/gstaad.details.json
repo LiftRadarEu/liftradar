@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gstaad",
   "country": "ch",
-  "fetched_at": "2026-12-19T13:41:56.834859+01:00",
-  "updated_at": "2026-12-19T13:05:00+01:00",
+  "fetched_at": "2026-12-20T08:21:45.804401+01:00",
+  "updated_at": "2026-12-20T08:09:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "C12 • Oeschseite - Chübeli",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2150,
       "capacity_per_hour": null,
@@ -803,7 +803,7 @@
       "name": "31 • Horneggli-Saanenwald",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": 1500,
       "map_length_m": null,
       "map_bottom_m": null,

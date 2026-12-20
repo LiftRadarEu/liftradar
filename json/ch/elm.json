@@ -14,20 +14,20 @@
   },
   "website": "https://www.elm.ch",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.834721+01:00",
+  "fetched_at": "2026-12-20T08:21:45.804063+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
-    "valley_cm": 10,
+    "valley_cm": 5,
     "fresh_cm": null,
     "last_snowfall": "2026-12-11",
-    "condition": "powder",
+    "condition": "mainly: powder / partially: wet",
     "condition_type": "powder",
     "stations": [
       {
         "name": "Elm",
         "elevation_m": 1020,
-        "depth_cm": 10,
+        "depth_cm": 5,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -54,7 +54,7 @@
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 6,
     "total": 6
   },
   "slopes": {
@@ -70,11 +70,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "gondola": {
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T11:59:00+01:00",
+  "lifts_updated_at": "2026-12-20T07:18:00+01:00",
   "details": "json/ch/elm.details.json",
   "lift_history": "history/ch/elm.lifts.json",
   "season": {
@@ -123,23 +123,22 @@
   "avalanche": {
     "region_id": "CH-3113",
     "region": "Southern Glarus-Sernftal",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab",
-      "gliding_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-19T08:00:00+01:00",
-    "valid_from": "2026-12-19T08:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-20T08:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

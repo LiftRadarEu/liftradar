@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "skicircus-saalbach",
   "country": "at",
-  "fetched_at": "2026-12-19T13:42:00.559764+01:00",
-  "updated_at": "2026-12-19T13:41:00+01:00",
+  "fetched_at": "2026-12-20T08:21:49.057051+01:00",
+  "updated_at": "2026-12-20T08:22:15+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -296,7 +296,7 @@
       "ref": "20",
       "name": "H6 Übungslift Kreuzkapelle",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 112,
       "map_length_m": 110,
       "capacity_per_hour": 400,
@@ -506,7 +506,7 @@
       "ref": "51",
       "name": "A4 Westgipfelbahn II",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": 1456,
       "map_length_m": 1460,
       "capacity_per_hour": 2449,

@@ -14,12 +14,12 @@
   "website": "https://www.saas-fee.ch",
   "ski_region": "saastal",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.835250+01:00",
+  "fetched_at": "2026-12-20T08:21:45.805088+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
-    "valley_cm": null,
-    "fresh_cm": 10,
+    "valley_cm": 29,
+    "fresh_cm": 5,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,7 +28,16 @@
         "name": "Gibidum (SLF)",
         "elevation_m": 2680,
         "depth_cm": 40,
-        "fresh_cm": 10,
+        "fresh_cm": 3,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Saas Fee (SLF)",
+        "elevation_m": 1790,
+        "depth_cm": 29,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,31 +45,31 @@
     ]
   },
   "lifts": {
-    "open": 16,
+    "open": 9,
     "total": 23
   },
   "slopes": {
-    "open": 18,
+    "open": 10,
     "total": 35,
-    "open_km": 63.3,
+    "open_km": 33.5,
     "total_km": null,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "drag_lift": {
-      "open": 5,
+      "open": 4,
       "total": 12
     },
     "funicular": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "gondola": {
-      "open": 8,
+      "open": 4,
       "total": 8
     }
   },
@@ -73,28 +82,28 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 6,
+      "open": 5,
       "total": 10,
-      "open_km": 24.0,
+      "open_km": 19.0,
       "total_km": 32,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 5,
       "total": 15,
-      "open_km": 36.8,
+      "open_km": 14.5,
       "total_km": 53,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 2,
-      "open_km": 2.5,
+      "open_km": 0.0,
       "total_km": 5,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T12:43:25+01:00",
+  "lifts_updated_at": "2026-12-20T08:05:42+01:00",
   "details": "json/ch/saas-fee.details.json",
   "lift_history": "history/ch/saas-fee.lifts.json",
   "season": null,
@@ -112,11 +121,12 @@
       }
     ],
     "problems": [
+      "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-19T08:00:00+01:00",
-    "valid_from": "2026-12-19T08:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-20T08:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

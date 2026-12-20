@@ -13,32 +13,91 @@
   },
   "website": "https://www.valfrejus.com",
   "ski_region": "haute-maurienne-vanoise",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T13:41:56.840418+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-20T08:21:45.814156+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 90,
+    "valley_cm": 15,
     "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "last_snowfall": "2025-04-02",
+    "condition": "De culture",
+    "condition_type": "artificial",
+    "stations": [
+      {
+        "name": "Valfréjus Village",
+        "elevation_m": 1550,
+        "depth_cm": 15,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": "De culture",
+        "condition_type": "artificial"
+      },
+      {
+        "name": "Punta Bagna",
+        "elevation_m": 2737,
+        "depth_cm": 90,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
-    "open": 0,
-    "total": 10
+    "open": 9,
+    "total": 9
   },
   "slopes": {
-    "open": null,
-    "total": 23,
+    "open": 29,
+    "total": 31,
     "open_km": null,
     "total_km": 70,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 4,
+      "total": 4
+    },
+    "drag_lift": {
+      "open": 3,
+      "total": 3
+    },
+    "gondola": {
+      "open": 1,
+      "total": 1
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 16,
+      "total": 17,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 9,
+      "total": 10,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 4,
+      "total": 4,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
   "lifts_updated_at": null,
+  "details": "json/fr/valfrejus.details.json",
   "lift_history": "history/fr/valfrejus.lifts.json",
   "season": {
     "opens": {
@@ -55,34 +114,22 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 2000,
-        "period": "later"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": 2000,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 2000,
-        "period": "later"
-      },
-      {
         "level": "considerable",
-        "lower_bound": 2000,
+        "lower_bound": null,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T16:00:00+01:00",
-    "valid_from": "2026-12-18T16:00:00+01:00",
-    "valid_until": "2026-12-19T18:00:00+01:00"
+    "published_at": "2026-12-19T16:00:00+01:00",
+    "valid_from": "2026-12-19T16:00:00+01:00",
+    "valid_until": "2026-12-20T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

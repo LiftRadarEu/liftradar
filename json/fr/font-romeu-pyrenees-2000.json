@@ -15,7 +15,7 @@
   },
   "website": "https://font-romeu.fr",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.841736+01:00",
+  "fetched_at": "2026-12-20T08:21:45.816466+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,9 +31,9 @@
     "total": 24
   },
   "slopes": {
-    "open": 18,
+    "open": 17,
     "total": 41,
-    "open_km": 22.4,
+    "open_km": 20.4,
     "total_km": 46,
     "open_km_estimated": true
   },
@@ -64,7 +64,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 3,
       "total": 7,
       "open_km": null,
       "total_km": null,
@@ -91,20 +91,20 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2300,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2300,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T15:00:00+01:00",
-    "valid_from": "2026-12-18T15:00:00+01:00",
-    "valid_until": "2026-12-19T18:00:00+01:00"
+    "published_at": "2026-12-19T17:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

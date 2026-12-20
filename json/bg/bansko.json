@@ -16,11 +16,11 @@
   },
   "website": "https://www.banskoski.com",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.850260+01:00",
+  "fetched_at": "2026-12-20T08:21:45.832662+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
-    "valley_cm": 40,
+    "mountain_cm": 40,
+    "valley_cm": 50,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "Тодорка",
         "elevation_m": null,
-        "depth_cm": 60,
+        "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -47,7 +47,7 @@
       {
         "name": "Банско",
         "elevation_m": null,
-        "depth_cm": 40,
+        "depth_cm": 50,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "silvretta-montafon",
   "country": "at",
-  "fetched_at": "2026-12-19T13:41:56.833202+01:00",
-  "updated_at": "2026-12-19T13:32:26+01:00",
+  "fetched_at": "2026-12-20T08:21:45.801476+01:00",
+  "updated_at": "2026-12-20T08:08:21+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -161,7 +161,7 @@
       "ref": null,
       "name": "Hochjoch Bahn I",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 1454,
       "map_length_m": 1620,
       "capacity_per_hour": null,
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "Hochjoch Bahn II",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 1524,
       "map_length_m": 1620,
       "capacity_per_hour": null,
@@ -640,7 +640,7 @@
       "colour": null,
       "status": "open",
       "length_m": 3505,
-      "map_length_m": 1760,
+      "map_length_m": 2360,
       "map_bottom_m": 1678,
       "map_top_m": 2214
     },
@@ -748,7 +748,7 @@
       "colour": null,
       "status": "open",
       "length_m": 2934,
-      "map_length_m": 2710,
+      "map_length_m": 3310,
       "map_bottom_m": 1816,
       "map_top_m": 2215
     },
@@ -772,9 +772,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1478,
-      "map_length_m": 1170,
-      "map_bottom_m": 1961,
-      "map_top_m": 2144
+      "map_length_m": 1720,
+      "map_bottom_m": 1935,
+      "map_top_m": 2169
     },
     {
       "id": "R_17463",
@@ -964,7 +964,7 @@
       "colour": null,
       "status": "open",
       "length_m": 3085,
-      "map_length_m": 4000,
+      "map_length_m": 3820,
       "map_bottom_m": 1847,
       "map_top_m": 2319
     },
@@ -976,9 +976,9 @@
       "colour": null,
       "status": "open",
       "length_m": 994,
-      "map_length_m": 710,
+      "map_length_m": 1640,
       "map_bottom_m": 1805,
-      "map_top_m": 1916
+      "map_top_m": 2023
     },
     {
       "id": "R_17496",
@@ -1036,8 +1036,8 @@
       "colour": null,
       "status": "open",
       "length_m": 1095,
-      "map_length_m": 830,
-      "map_bottom_m": 1784,
+      "map_length_m": 1000,
+      "map_bottom_m": 1733,
       "map_top_m": 2036
     },
     {
@@ -1048,8 +1048,8 @@
       "colour": null,
       "status": "open",
       "length_m": 2855,
-      "map_length_m": 1590,
-      "map_bottom_m": 1730,
+      "map_length_m": 1690,
+      "map_bottom_m": 1725,
       "map_top_m": 1915
     },
     {
@@ -1120,9 +1120,9 @@
       "colour": null,
       "status": "open",
       "length_m": 844,
-      "map_length_m": 840,
-      "map_bottom_m": 1923,
-      "map_top_m": 2146
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "R_17509",
@@ -1132,9 +1132,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1217,
-      "map_length_m": 1070,
-      "map_bottom_m": 1912,
-      "map_top_m": 2143
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "R_17513",
@@ -1144,7 +1144,7 @@
       "colour": null,
       "status": "open",
       "length_m": 479,
-      "map_length_m": 460,
+      "map_length_m": 560,
       "map_bottom_m": 1701,
       "map_top_m": 1891
     },
@@ -1228,9 +1228,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1305,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2800,
+      "map_bottom_m": 1475,
+      "map_top_m": 2005
     },
     {
       "id": "R_17566",
@@ -1252,8 +1252,8 @@
       "colour": null,
       "status": "closed",
       "length_m": 594,
-      "map_length_m": 740,
-      "map_bottom_m": 1699,
+      "map_length_m": 460,
+      "map_bottom_m": 1827,
       "map_top_m": 1942
     },
     {
@@ -1372,7 +1372,7 @@
       "colour": null,
       "status": "closed",
       "length_m": 1140,
-      "map_length_m": 750,
+      "map_length_m": 760,
       "map_bottom_m": 1886,
       "map_top_m": 2109
     },
@@ -1384,9 +1384,9 @@
       "colour": null,
       "status": "open",
       "length_m": 681,
-      "map_length_m": 580,
-      "map_bottom_m": 2208,
-      "map_top_m": 2343
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "R_17581",
@@ -1432,9 +1432,9 @@
       "colour": null,
       "status": "open",
       "length_m": 983,
-      "map_length_m": 680,
+      "map_length_m": 720,
       "map_bottom_m": 1702,
-      "map_top_m": 1996
+      "map_top_m": 2007
     },
     {
       "id": "R_17617",
@@ -1564,9 +1564,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1533,
-      "map_length_m": 2280,
-      "map_bottom_m": 968,
-      "map_top_m": 1329
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "R_17686",
@@ -1600,9 +1600,9 @@
       "colour": null,
       "status": "open",
       "length_m": 4593,
-      "map_length_m": 550,
-      "map_bottom_m": 1383,
-      "map_top_m": 1521
+      "map_length_m": 2920,
+      "map_bottom_m": 968,
+      "map_top_m": 1479
     },
     {
       "id": "R_17691",
@@ -1612,9 +1612,9 @@
       "colour": null,
       "status": "open",
       "length_m": 180,
-      "map_length_m": 380,
-      "map_bottom_m": 2110,
-      "map_top_m": 2169
+      "map_length_m": 170,
+      "map_bottom_m": 1935,
+      "map_top_m": 1961
     },
     {
       "id": "R_17726",
@@ -1708,9 +1708,9 @@
       "colour": null,
       "status": "open",
       "length_m": 470,
-      "map_length_m": 640,
-      "map_bottom_m": 1329,
-      "map_top_m": 1479
+      "map_length_m": 250,
+      "map_bottom_m": 1598,
+      "map_top_m": 1693
     },
     {
       "id": "R_32980",
@@ -1744,9 +1744,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1850,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 140,
+      "map_bottom_m": 1910,
+      "map_top_m": 1945
     },
     {
       "id": "R_32995",
@@ -1816,9 +1816,9 @@
       "colour": null,
       "status": "open",
       "length_m": 980,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 870,
+      "map_bottom_m": 1910,
+      "map_top_m": 2045
     },
     {
       "id": "R_143606",
@@ -1828,9 +1828,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1210,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1360,
+      "map_bottom_m": 1973,
+      "map_top_m": 2161
     },
     {
       "id": "R_143608",

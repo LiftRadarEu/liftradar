@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fassa",
   "country": "it",
-  "fetched_at": "2026-12-19T13:41:56.835846+01:00",
-  "updated_at": "2026-12-19T07:20:19.170061+01:00",
+  "fetched_at": "2026-12-20T08:21:45.806152+01:00",
+  "updated_at": "2026-12-20T07:00:06.019487+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -233,7 +233,7 @@
       "ref": null,
       "name": "Col de Lin",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 272,
       "map_length_m": 280,
       "capacity_per_hour": 720,

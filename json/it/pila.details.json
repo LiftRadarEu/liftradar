@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pila",
   "country": "it",
-  "fetched_at": "2026-12-19T13:41:56.836054+01:00",
+  "fetched_at": "2026-12-20T08:21:45.806497+01:00",
   "updated_at": "2026-12-19T08:30:00+01:00",
   "source": "https://pila.it/",
   "lifts": [
@@ -241,9 +241,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2580,
+      "map_bottom_m": 1744,
+      "map_top_m": 2310
     },
     {
       "id": "slope-du-bois-renato-rosa",
@@ -253,9 +253,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2180,
+      "map_bottom_m": 1765,
+      "map_top_m": 2310
     },
     {
       "id": "slope-raccordo-n-2-3",
@@ -265,9 +265,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 310,
+      "map_bottom_m": 2174,
+      "map_top_m": 2230
     },
     {
       "id": "slope-raccordo-n-2-3-4-5",
@@ -277,9 +277,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 480,
+      "map_bottom_m": 2080,
+      "map_top_m": 2156
     },
     {
       "id": "slope-gorraz",
@@ -289,9 +289,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2020,
+      "map_bottom_m": 1843,
+      "map_top_m": 2300
     },
     {
       "id": "slope-plan-perdu",
@@ -301,9 +301,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1070,
+      "map_bottom_m": 2018,
+      "map_top_m": 2237
     },
     {
       "id": "slope-la-chatelaine",
@@ -313,9 +313,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1650,
+      "map_bottom_m": 1954,
+      "map_top_m": 2256
     },
     {
       "id": "slope-la-nouva",
@@ -325,9 +325,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1040,
+      "map_bottom_m": 1998,
+      "map_top_m": 2209
     },
     {
       "id": "slope-raccordo-n-6-27-9-7",
@@ -337,9 +337,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 720,
+      "map_bottom_m": 1910,
+      "map_top_m": 1996
     },
     {
       "id": "slope-plan-de-l-eve",
@@ -349,9 +349,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 860,
+      "map_bottom_m": 2017,
+      "map_top_m": 2161
     },
     {
       "id": "slope-tsa-creuisa",
@@ -361,9 +361,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 840,
+      "map_bottom_m": 2300,
+      "map_top_m": 2529
     },
     {
       "id": "slope-couis-1",
@@ -373,9 +373,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3320,
+      "map_bottom_m": 2161,
+      "map_top_m": 2702
     },
     {
       "id": "slope-bellevue",
@@ -385,9 +385,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1300,
+      "map_bottom_m": 2336,
+      "map_top_m": 2605
     },
     {
       "id": "slope-resselin",
@@ -397,9 +397,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1120,
+      "map_bottom_m": 2316,
+      "map_top_m": 2583
     },
     {
       "id": "slope-du-lac-luciano-poli",
@@ -409,9 +409,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1160,
+      "map_bottom_m": 2097,
+      "map_top_m": 2353
     },
     {
       "id": "slope-leisse",
@@ -421,9 +421,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1280,
+      "map_bottom_m": 2004,
+      "map_top_m": 2286
     },
     {
       "id": "slope-pre-noir",
@@ -433,9 +433,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2320,
+      "map_bottom_m": 1870,
+      "map_top_m": 2256
     },
     {
       "id": "slope-grimod",
@@ -445,9 +445,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 6090,
+      "map_bottom_m": 1768,
+      "map_top_m": 2361
     },
     {
       "id": "slope-raccordo-15-14",
@@ -457,9 +457,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1090,
+      "map_bottom_m": 2262,
+      "map_top_m": 2647
     },
     {
       "id": "slope-couis-2",
@@ -469,9 +469,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2380,
+      "map_bottom_m": 2216,
+      "map_top_m": 2604
     },
     {
       "id": "slope-grimondet",
@@ -481,9 +481,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1570,
+      "map_bottom_m": 1975,
+      "map_top_m": 2308
     },
     {
       "id": "slope-variante-grimondet",
@@ -493,9 +493,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1970,
+      "map_bottom_m": 1987,
+      "map_top_m": 2345
     },
     {
       "id": "slope-lo-goil",
@@ -505,9 +505,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 310,
+      "map_bottom_m": 2249,
+      "map_top_m": 2323
     },
     {
       "id": "slope-variante-lo-goil",
@@ -517,9 +517,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1810,
+      "map_bottom_m": 2150,
+      "map_top_m": 2515
     },
     {
       "id": "slope-baby-pila",
@@ -529,9 +529,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 220,
+      "map_bottom_m": 1766,
+      "map_top_m": 1790
     },
     {
       "id": "slope-alpage",
@@ -541,9 +541,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 730,
+      "map_bottom_m": 2030,
+      "map_top_m": 2196
     },
     {
       "id": "slope-pista-gare-basso",
@@ -553,9 +553,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 520,
+      "map_bottom_m": 1965,
+      "map_top_m": 2100
     },
     {
       "id": "slope-pista-gare-alto",
@@ -565,9 +565,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1070,
+      "map_bottom_m": 1970,
+      "map_top_m": 2223
     },
     {
       "id": "slope-snowpark",
@@ -577,9 +577,9 @@
       "colour": null,
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 620,
+      "map_bottom_m": 2109,
+      "map_top_m": 2229
     },
     {
       "id": "slope-plan-praz",
@@ -589,9 +589,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1210,
+      "map_bottom_m": 1533,
+      "map_top_m": 1793
     },
     {
       "id": "slope-platta-de-grevon",
@@ -601,9 +601,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 3050,
+      "map_bottom_m": 2191,
+      "map_top_m": 2730
     },
     {
       "id": "slope-fun-park-chacard",
@@ -625,9 +625,9 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 380,
+      "map_bottom_m": 1829,
+      "map_top_m": 1862
     },
     {
       "id": "slope-fun-slope",

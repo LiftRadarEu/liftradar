@@ -19,7 +19,7 @@
   },
   "website": "https://www.skiwelt.at",
   "status": "open",
-  "fetched_at": "2026-12-19T13:43:24.648881+01:00",
+  "fetched_at": "2026-12-20T08:23:16.141585+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -31,11 +31,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 76,
+    "open": 77,
     "total": 83
   },
   "slopes": {
-    "open": 173,
+    "open": 174,
     "total": 224,
     "open_km": 144.6,
     "total_km": 275,
@@ -51,7 +51,7 @@
       "total": 33
     },
     "drag_lift": {
-      "open": 18,
+      "open": 19,
       "total": 22
     },
     "gondola": {
@@ -68,7 +68,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 67,
+      "open": 68,
       "total": 84,
       "open_km": null,
       "total_km": null,
@@ -102,12 +102,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -115,9 +115,9 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

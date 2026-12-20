@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "prali",
   "country": "it",
-  "fetched_at": "2026-12-19T13:41:56.837541+01:00",
-  "updated_at": "2026-12-19T09:15:01.602000+01:00",
+  "fetched_at": "2026-12-20T08:21:45.809061+01:00",
+  "updated_at": "2026-12-19T16:00:01.485000+01:00",
   "source": "https://www.nuova13laghi.com/",
   "lifts": [
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1930,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1477,
+      "map_top_m": 2234,
       "stations": null
     },
     {
@@ -43,12 +43,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 940,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 2077,
+      "map_top_m": 2391,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 170,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1453,
+      "map_top_m": 1493,
       "stations": null
     },
     {
@@ -127,9 +127,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 770,
+      "map_bottom_m": 2237,
+      "map_top_m": 2469
     },
     {
       "id": "bric-rond",
@@ -151,9 +151,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1010,
+      "map_bottom_m": 1730,
+      "map_top_m": 2100
     },
     {
       "id": "oro",
@@ -163,9 +163,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 840,
+      "map_bottom_m": 1808,
+      "map_top_m": 2076
     },
     {
       "id": "verde-miandette",
@@ -187,9 +187,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1430,
+      "map_bottom_m": 1477,
+      "map_top_m": 1834
     },
     {
       "id": "baby-ghigo",
@@ -259,9 +259,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1320,
+      "map_bottom_m": 2170,
+      "map_top_m": 2488
     },
     {
       "id": "bric-rond-rouge",
@@ -271,9 +271,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 920,
+      "map_bottom_m": 2234,
+      "map_top_m": 2488
     }
   ],
   "bottom": {

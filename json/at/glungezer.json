@@ -14,7 +14,7 @@
   },
   "website": "https://www.hall-wattens.at",
   "status": "open",
-  "fetched_at": "2026-12-19T13:43:41.142947+01:00",
+  "fetched_at": "2026-12-20T08:23:37.001969+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,7 +26,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 5,
     "total": 6
   },
   "slopes": {
@@ -42,7 +42,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "drag_lift": {
@@ -77,7 +77,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T13:30:02+01:00",
+  "lifts_updated_at": "2026-12-20T08:06:34+01:00",
   "details": "json/at/glungezer.details.json",
   "lift_history": "history/at/glungezer.lifts.json",
   "season": null,
@@ -90,12 +90,12 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -104,9 +104,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

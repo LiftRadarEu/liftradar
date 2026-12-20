@@ -16,7 +16,7 @@
   },
   "website": "https://www.bergbahn-pillersee.com",
   "status": "open",
-  "fetched_at": "2026-12-19T13:43:03.518665+01:00",
+  "fetched_at": "2026-12-20T08:22:52.617833+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -95,12 +95,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -108,9 +108,9 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

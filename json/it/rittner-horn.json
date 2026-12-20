@@ -18,13 +18,13 @@
   "website": "https://www.rittnerhorn.com/",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.836462+01:00",
+  "fetched_at": "2026-12-20T08:21:45.807167+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
     "valley_cm": 25,
-    "fresh_cm": 5,
-    "last_snowfall": "2026-12-19",
+    "fresh_cm": 10,
+    "last_snowfall": "2026-12-20",
     "condition": null,
     "condition_type": null,
     "stations": [
@@ -33,7 +33,7 @@
         "elevation_m": null,
         "depth_cm": 20,
         "fresh_cm": 5,
-        "temperature_c": -2.1,
+        "temperature_c": -1.1,
         "condition": null,
         "condition_type": null
       },
@@ -41,8 +41,8 @@
         "name": "Station in the mountain Rittner Horn",
         "elevation_m": null,
         "depth_cm": 25,
-        "fresh_cm": 5,
-        "temperature_c": -3.5,
+        "fresh_cm": 10,
+        "temperature_c": -1.4,
         "condition": null,
         "condition_type": null
       }
@@ -77,12 +77,18 @@
   "avalanche": {
     "region_id": "IT-32-BZ-08-03",
     "region": "Sarntal Alps South",
-    "danger_level": 1,
-    "danger": "low",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -90,9 +96,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "saint-colomban-des-villards",
   "country": "fr",
-  "fetched_at": "2026-12-19T13:41:56.840378+01:00",
+  "fetched_at": "2026-12-20T08:21:45.814089+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -13,12 +13,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1210,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1092,
+      "map_top_m": 1458,
       "stations": null
     },
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1080,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1313,
+      "map_top_m": 1808,
       "stations": null
     },
     {
@@ -58,12 +58,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 220,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1086,
+      "map_top_m": 1129,
       "stations": null
     },
     {
@@ -73,12 +73,12 @@
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 480,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1093,
+      "map_top_m": 1232,
       "stations": null
     },
     {
@@ -88,12 +88,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1290,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1717,
+      "map_top_m": 2064,
       "stations": null
     },
     {
@@ -103,12 +103,12 @@
       "type": "carpet",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 70,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1083,
+      "map_top_m": 1092,
       "stations": null
     }
   ],
@@ -121,9 +121,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 670,
+      "map_bottom_m": 1085,
+      "map_top_m": 1206
     },
     {
       "id": "8888",
@@ -133,9 +133,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 100,
+      "map_bottom_m": 1083,
+      "map_top_m": 1092
     },
     {
       "id": "8890",
@@ -143,11 +143,11 @@
       "name": "BOUYANS",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 2920,
+      "map_bottom_m": 1403,
+      "map_top_m": 1789
     },
     {
       "id": "8891",
@@ -169,9 +169,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1100,
+      "map_bottom_m": 1716,
+      "map_top_m": 1808
     },
     {
       "id": "8893",
@@ -181,9 +181,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 530,
+      "map_bottom_m": 1093,
+      "map_top_m": 1232
     },
     {
       "id": "8894",
@@ -193,9 +193,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 630,
+      "map_bottom_m": 2018,
+      "map_top_m": 2064
     },
     {
       "id": "25055",
@@ -217,9 +217,9 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1040,
+      "map_bottom_m": 1927,
+      "map_top_m": 2018
     },
     {
       "id": "8897",
@@ -229,9 +229,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1050,
+      "map_bottom_m": 1091,
+      "map_top_m": 1347
     },
     {
       "id": "8898",
@@ -253,9 +253,9 @@
       "colour": "blue",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 520,
+      "map_bottom_m": 1313,
+      "map_top_m": 1403
     },
     {
       "id": "8900",
@@ -263,11 +263,11 @@
       "name": "TECHETTE",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1520,
+      "map_bottom_m": 1727,
+      "map_top_m": 2064
     },
     {
       "id": "8902",
@@ -277,9 +277,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1030,
+      "map_bottom_m": 2017,
+      "map_top_m": 2232
     },
     {
       "id": "25056",
@@ -301,9 +301,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 600,
+      "map_bottom_m": 1920,
+      "map_top_m": 2064
     },
     {
       "id": "8904",
@@ -313,9 +313,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 460,
+      "map_bottom_m": 1643,
+      "map_top_m": 1804
     },
     {
       "id": "8907",
@@ -325,9 +325,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 350,
+      "map_bottom_m": 1331,
+      "map_top_m": 1456
     }
   ],
   "bottom": {

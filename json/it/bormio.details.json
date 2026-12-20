@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bormio",
   "country": "it",
-  "fetched_at": "2026-12-19T13:41:56.836505+01:00",
-  "updated_at": "2026-12-19T13:40:00+01:00",
+  "fetched_at": "2026-12-20T08:21:45.807250+01:00",
+  "updated_at": "2026-12-20T08:15:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -886,7 +886,7 @@
       "colour": "blue",
       "status": "open",
       "length_m": null,
-      "map_length_m": 570,
+      "map_length_m": 560,
       "map_bottom_m": 1941,
       "map_top_m": 2010
     },

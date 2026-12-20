@@ -17,7 +17,7 @@
   "website": "https://www.jasna.sk",
   "ski_region": "tatry-mountain-resorts",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.843917+01:00",
+  "fetched_at": "2026-12-20T08:21:45.820502+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -29,23 +29,23 @@
     "stations": []
   },
   "lifts": {
-    "open": 10,
+    "open": 9,
     "total": 21
   },
   "slopes": {
-    "open": 23,
+    "open": 24,
     "total": 40,
-    "open_km": 32.1,
+    "open_km": 34.1,
     "total_km": 51,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 6,
+      "open": 5,
       "total": 8
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 7
     },
     "funicular": {
@@ -53,7 +53,7 @@
       "total": 1
     },
     "gondola": {
-      "open": 4,
+      "open": 3,
       "total": 5
     }
   },
@@ -66,9 +66,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 7,
+      "open": 8,
       "total": 14,
-      "open_km": 8.9,
+      "open_km": 10.9,
       "total_km": 18,
       "open_km_estimated": false
     },
@@ -98,13 +98,13 @@
       }
     ],
     "problems": [
-      "wind_slab",
       "wet_snow",
-      "gliding_snow"
+      "gliding_snow",
+      "wind_slab"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-19T00:00:00+01:00",
-    "valid_until": "2026-12-20T00:00:00+01:00"
+    "published_at": "2026-12-19T17:00:00+01:00",
+    "valid_from": "2026-12-20T00:00:00+01:00",
+    "valid_until": "2026-12-21T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -2,13 +2,13 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "muttereralm",
   "country": "at",
-  "fetched_at": "2026-12-19T13:43:52.580867+01:00",
+  "fetched_at": "2026-12-20T08:23:48.589999+01:00",
   "updated_at": null,
   "source": "https://www.muttereralm.at/",
   "lifts": [
     {
       "id": "lift-muttereralmbahn",
-      "ref": null,
+      "ref": "A",
       "name": "Muttereralmbahn",
       "type": "gondola",
       "status": "open",
@@ -23,7 +23,7 @@
     },
     {
       "id": "lift-nockspitzbahn",
-      "ref": null,
+      "ref": "B",
       "name": "Nockspitzbahn",
       "type": "gondola",
       "status": "closed",
@@ -38,7 +38,7 @@
     },
     {
       "id": "lift-pfriemeskopfl",
-      "ref": null,
+      "ref": "C",
       "name": "Pfriemesköpfl",
       "type": "chairlift",
       "status": "open",
@@ -53,7 +53,7 @@
     },
     {
       "id": "lift-almbodenlift",
-      "ref": null,
+      "ref": "D",
       "name": "Almbodenlift",
       "type": "drag_lift",
       "status": "open",
@@ -85,7 +85,7 @@
   "slopes": [
     {
       "id": "slope-familienabfahrt",
-      "ref": null,
+      "ref": "1",
       "name": "Familienabfahrt",
       "difficulty": "easy",
       "colour": null,
@@ -97,7 +97,7 @@
     },
     {
       "id": "slope-familienabfahrt-tal",
-      "ref": null,
+      "ref": "1a",
       "name": "Familienabfahrt (Tal)",
       "difficulty": "easy",
       "colour": null,
@@ -109,7 +109,7 @@
     },
     {
       "id": "slope-fis-skiroute",
-      "ref": null,
+      "ref": "2",
       "name": "FIS - Skiroute",
       "difficulty": "intermediate",
       "colour": null,
@@ -121,7 +121,7 @@
     },
     {
       "id": "slope-pfriemesabfahrt",
-      "ref": null,
+      "ref": "3",
       "name": "Pfriemesabfahrt",
       "difficulty": "intermediate",
       "colour": null,
@@ -133,7 +133,7 @@
     },
     {
       "id": "slope-umfahrung-primeskopfl",
-      "ref": null,
+      "ref": "3a",
       "name": "Umfahrung Primesköpfl",
       "difficulty": "easy",
       "colour": null,
@@ -145,7 +145,7 @@
     },
     {
       "id": "slope-rennstrecke",
-      "ref": null,
+      "ref": "4",
       "name": "Rennstrecke",
       "difficulty": "difficult",
       "colour": null,
@@ -157,7 +157,7 @@
     },
     {
       "id": "slope-gotznerabfahrt",
-      "ref": null,
+      "ref": "5",
       "name": "Götznerabfahrt",
       "difficulty": "intermediate",
       "colour": null,
@@ -169,7 +169,7 @@
     },
     {
       "id": "slope-gotznerabfahrt-tal",
-      "ref": null,
+      "ref": "5a",
       "name": "Götznerabfahrt (Tal)",
       "difficulty": "intermediate",
       "colour": null,
@@ -181,7 +181,7 @@
     },
     {
       "id": "slope-almbodenabfahrt",
-      "ref": null,
+      "ref": "6",
       "name": "Almbodenabfahrt",
       "difficulty": "easy",
       "colour": null,
@@ -193,7 +193,7 @@
     },
     {
       "id": "slope-skiweg-axamer-lizum",
-      "ref": null,
+      "ref": "11",
       "name": "Skiweg Axamer Lizum",
       "difficulty": "easy",
       "colour": null,

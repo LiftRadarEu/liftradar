@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "plose",
   "country": "it",
-  "fetched_at": "2026-12-19T13:41:56.835949+01:00",
-  "updated_at": "2026-12-19T07:20:18.569868+01:00",
+  "fetched_at": "2026-12-20T08:21:45.806340+01:00",
+  "updated_at": "2026-12-20T07:00:05.419769+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "Palmschoss",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 990,
       "map_length_m": 1000,
       "capacity_per_hour": 600,

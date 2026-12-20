@@ -14,7 +14,7 @@
   },
   "website": "https://www.kasberg.at",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.833487+01:00",
+  "fetched_at": "2026-12-20T08:21:45.801938+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,9 +30,9 @@
     "total": 10
   },
   "slopes": {
-    "open": 12,
+    "open": 11,
     "total": 20,
-    "open_km": 12.8,
+    "open_km": 12.3,
     "total_km": 23,
     "open_km_estimated": false
   },
@@ -60,9 +60,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 6,
       "total": 9,
-      "open_km": 8.3,
+      "open_km": 7.9,
       "total_km": 13,
       "open_km_estimated": false
     },
@@ -81,7 +81,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T07:44:56+01:00",
+  "lifts_updated_at": "2026-12-20T07:34:25+01:00",
   "details": "json/at/kasberg.details.json",
   "lift_history": "history/at/kasberg.lifts.json",
   "season": null,

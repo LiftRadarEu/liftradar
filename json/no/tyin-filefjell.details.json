@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "tyin-filefjell",
   "country": "no",
-  "fetched_at": "2026-12-19T13:41:56.847093+01:00",
+  "fetched_at": "2026-12-20T08:21:45.826380+01:00",
   "updated_at": "2026-12-19T08:33:11+01:00",
   "source": "https://fnugg.no/tyin/",
   "lifts": [
@@ -73,12 +73,12 @@
       "type": "carpet",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 160,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 973,
+      "map_top_m": 995,
       "stations": null
     }
   ],

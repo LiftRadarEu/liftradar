@@ -17,7 +17,7 @@
   "website": "https://www.hintertuxergletscher.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.830263+01:00",
+  "fetched_at": "2026-12-20T08:21:45.796750+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -32,7 +32,7 @@
         "elevation_m": 3250,
         "depth_cm": 100,
         "fresh_cm": null,
-        "temperature_c": -6.8,
+        "temperature_c": -4.7,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
@@ -41,7 +41,7 @@
         "elevation_m": 2660,
         "depth_cm": 80,
         "fresh_cm": null,
-        "temperature_c": -2.1,
+        "temperature_c": -2.0,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
@@ -50,7 +50,7 @@
         "elevation_m": 2100,
         "depth_cm": 65,
         "fresh_cm": null,
-        "temperature_c": 0.4,
+        "temperature_c": -0.5,
         "condition": "grippy",
         "condition_type": "packed"
       }
@@ -122,7 +122,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T11:37:59+01:00",
+  "lifts_updated_at": "2026-12-20T07:18:14+01:00",
   "details": "json/at/hintertux.details.json",
   "lift_history": "history/at/hintertux.lifts.json",
   "season": null,
@@ -135,12 +135,12 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -149,9 +149,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

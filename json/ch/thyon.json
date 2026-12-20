@@ -17,20 +17,20 @@
   "website": "https://www.thyon.ch",
   "linked_area": "4-vallees",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.835395+01:00",
+  "fetched_at": "2026-12-20T08:21:45.805353+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
-    "valley_cm": 100,
+    "mountain_cm": 50,
+    "valley_cm": 120,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-19",
+    "last_snowfall": "2026-12-20",
     "condition": "hard",
     "condition_type": "hard",
     "stations": [
       {
         "name": "in place",
         "elevation_m": null,
-        "depth_cm": 30,
+        "depth_cm": 50,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -39,7 +39,7 @@
       {
         "name": "In the ski area below",
         "elevation_m": null,
-        "depth_cm": 80,
+        "depth_cm": 100,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -48,7 +48,7 @@
       {
         "name": "In the ski area above",
         "elevation_m": null,
-        "depth_cm": 100,
+        "depth_cm": 120,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -104,30 +104,29 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-20T08:16:00+01:00",
   "details": "json/ch/thyon.details.json",
   "lift_history": "history/ch/thyon.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-4115",
     "region": "Martigny - Verbier",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab",
-      "gliding_snow"
+      "new_snow"
     ],
-    "published_at": "2026-12-19T08:00:00+01:00",
-    "valid_from": "2026-12-19T08:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-20T08:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

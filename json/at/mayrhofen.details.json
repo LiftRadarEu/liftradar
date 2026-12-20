@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "mayrhofen",
   "country": "at",
-  "fetched_at": "2026-12-19T13:43:29.951924+01:00",
-  "updated_at": "2026-12-19T09:36:52+01:00",
+  "fetched_at": "2026-12-20T08:23:24.806789+01:00",
+  "updated_at": "2026-12-20T08:17:54+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -371,7 +371,7 @@
       "ref": null,
       "name": "Filzenalmlift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 390,
       "map_length_m": 440,
       "capacity_per_hour": 660,
@@ -386,7 +386,7 @@
       "ref": null,
       "name": "Übungslift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": 181,
       "map_length_m": null,
       "capacity_per_hour": 710,

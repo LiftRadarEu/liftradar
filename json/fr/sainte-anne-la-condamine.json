@@ -14,7 +14,7 @@
   },
   "website": "https://www.ubaye.com/ski/sainte-anne/",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.842176+01:00",
+  "fetched_at": "2026-12-20T08:21:45.817175+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,9 +32,9 @@
   "slopes": {
     "open": 5,
     "total": 13,
-    "open_km": null,
+    "open_km": 14.5,
     "total_km": 35,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
@@ -93,9 +93,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T16:00:00+01:00",
-    "valid_from": "2026-12-18T16:00:00+01:00",
-    "valid_until": "2026-12-19T18:00:00+01:00"
+    "published_at": "2026-12-19T16:00:00+01:00",
+    "valid_from": "2026-12-19T16:00:00+01:00",
+    "valid_until": "2026-12-20T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [
@@ -111,6 +111,10 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

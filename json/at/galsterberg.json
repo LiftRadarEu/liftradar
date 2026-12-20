@@ -16,7 +16,7 @@
   "website": "https://www.schladming-dachstein.at/de/schladming-dachstein-entdecken/winterberge/galsterberg",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.834282+01:00",
+  "fetched_at": "2026-12-20T08:21:45.803204+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,11 +28,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 3,
     "total": 4
   },
   "slopes": {
-    "open": 11,
+    "open": 7,
     "total": 13,
     "open_km": null,
     "total_km": 15,
@@ -40,7 +40,7 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
@@ -54,14 +54,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 3,
       "total": 5,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 4,
       "total": 7,
       "open_km": null,
       "total_km": null,

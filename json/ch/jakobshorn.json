@@ -14,12 +14,12 @@
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.835718+01:00",
+  "fetched_at": "2026-12-20T08:21:45.805939+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 48,
-    "valley_cm": 49,
-    "fresh_cm": 2,
+    "valley_cm": 58,
+    "fresh_cm": 4,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,7 +28,7 @@
         "name": "Luksch Alp (SLF)",
         "elevation_m": 2290,
         "depth_cm": 48,
-        "fresh_cm": 2,
+        "fresh_cm": 4,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,8 +36,8 @@
       {
         "name": "Davos Flüelastr. (SLF)",
         "elevation_m": 1560,
-        "depth_cm": 49,
-        "fresh_cm": 0,
+        "depth_cm": 58,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -45,7 +45,7 @@
     ]
   },
   "lifts": {
-    "open": 10,
+    "open": 1,
     "total": 10
   },
   "slopes": {
@@ -57,15 +57,15 @@
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 1,
       "total": 3
     },
     "chairlift": {
-      "open": 6,
+      "open": 0,
       "total": 6
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
@@ -117,12 +117,12 @@
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "wind_slab"
+      "wind_slab",
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-19T08:00:00+01:00",
-    "valid_from": "2026-12-19T08:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-20T08:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

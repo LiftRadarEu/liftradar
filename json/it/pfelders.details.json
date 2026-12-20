@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pfelders",
   "country": "it",
-  "fetched_at": "2026-12-19T13:41:56.836406+01:00",
+  "fetched_at": "2026-12-20T08:21:45.807074+01:00",
   "updated_at": null,
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -83,7 +83,7 @@
       "ref": null,
       "name": "Zeppichl",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 340,
       "capacity_per_hour": null,

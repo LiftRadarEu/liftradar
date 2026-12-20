@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gryon",
   "country": "ch",
-  "fetched_at": "2026-12-19T13:41:56.834846+01:00",
-  "updated_at": "2026-12-19T12:46:00+01:00",
+  "fetched_at": "2026-12-20T08:21:45.804373+01:00",
+  "updated_at": "2026-12-19T16:29:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "S • Barboleuse-Les Chaux",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 2570,
       "capacity_per_hour": null,
@@ -118,7 +118,7 @@
       "colour": "blue",
       "status": "closed",
       "length_m": 1500,
-      "map_length_m": 810,
+      "map_length_m": 820,
       "map_bottom_m": 1530,
       "map_top_m": 1762
     },

@@ -17,7 +17,7 @@
   "website": "https://www.paganella.net",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.836231+01:00",
+  "fetched_at": "2026-12-20T08:21:45.806783+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -29,13 +29,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 19,
+    "open": 20,
     "total": 20
   },
   "slopes": {
-    "open": 29,
+    "open": 28,
     "total": 31,
-    "open_km": 35.0,
+    "open_km": 31.5,
     "total_km": 37,
     "open_km_estimated": false
   },
@@ -45,7 +45,7 @@
       "total": 5
     },
     "chairlift": {
-      "open": 10,
+      "open": 11,
       "total": 11
     },
     "gondola": {
@@ -62,9 +62,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 17,
+      "open": 16,
       "total": 18,
-      "open_km": 24.2,
+      "open_km": 20.7,
       "total_km": 25,
       "open_km_estimated": false
     },
@@ -103,9 +103,9 @@
       "wind_slab",
       "new_snow"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

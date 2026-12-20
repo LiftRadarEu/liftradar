@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alta-badia",
   "country": "it",
-  "fetched_at": "2026-12-19T13:41:56.835805+01:00",
+  "fetched_at": "2026-12-20T08:21:45.806083+01:00",
   "updated_at": "2026-12-19T07:20:18.848339+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -2197,9 +2197,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1290,
-      "map_length_m": 1410,
-      "map_bottom_m": 1711,
-      "map_top_m": 1948
+      "map_length_m": 730,
+      "map_bottom_m": 1761,
+      "map_top_m": 1897
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:3_64461768",
@@ -2209,9 +2209,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 1290,
-      "map_length_m": 730,
-      "map_bottom_m": 1761,
-      "map_top_m": 1897
+      "map_length_m": 1410,
+      "map_bottom_m": 1711,
+      "map_top_m": 1948
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:3_215748",

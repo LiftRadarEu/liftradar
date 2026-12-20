@@ -15,7 +15,7 @@
   },
   "website": "https://www.rofanseilbahn.at",
   "status": "open",
-  "fetched_at": "2026-12-19T13:43:57.579433+01:00",
+  "fetched_at": "2026-12-20T08:23:54.204120+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 55,
@@ -101,12 +101,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -114,9 +114,9 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

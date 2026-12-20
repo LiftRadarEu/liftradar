@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "sogndal",
   "country": "no",
-  "fetched_at": "2026-12-19T13:41:56.847137+01:00",
+  "fetched_at": "2026-12-20T08:21:45.826454+01:00",
   "updated_at": "2026-12-19T09:37:34+01:00",
   "source": "https://fnugg.no/sogndal/",
   "lifts": [
@@ -28,12 +28,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1220,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 599,
+      "map_top_m": 941,
       "stations": null
     },
     {

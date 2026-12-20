@@ -14,25 +14,25 @@
   },
   "website": "https://pirineu365.cat/lamolina/inici/",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.849461+01:00",
+  "fetched_at": "2026-12-20T08:21:45.830709+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
     "valley_cm": 20,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Dura-primavera",
+    "condition": "Dura",
     "condition_type": "hard",
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 3,
     "total": 16
   },
   "slopes": {
-    "open": 2,
+    "open": 6,
     "total": 67,
-    "open_km": 4.0,
+    "open_km": 10.4,
     "total_km": 71,
     "open_km_estimated": true
   },
@@ -42,7 +42,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 8
     },
     "drag_lift": {
@@ -56,14 +56,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 3,
       "total": 38,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 3,
       "total": 23,
       "open_km": null,
       "total_km": null,
@@ -84,20 +84,22 @@
   "avalanche": {
     "region_id": "ES-CT-VN",
     "region": "Vessant Nord Cadí - Moixeró",
-    "danger_level": null,
-    "danger": null,
+    "danger_level": 1,
+    "danger": "low",
     "ratings": [
       {
-        "level": "no_snow",
+        "level": "low",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
-    "problems": [],
-    "published_at": "2026-12-18T00:00:00+01:00",
-    "valid_from": "2026-12-19T00:00:00+01:00",
-    "valid_until": "2026-12-19T23:59:59.999999+01:00"
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-19T00:00:00+01:00",
+    "valid_from": "2026-12-20T00:00:00+01:00",
+    "valid_until": "2026-12-21T23:59:59.999999+01:00"
   },
   "source_details": {
     "conditions": [

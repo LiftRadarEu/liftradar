@@ -15,7 +15,7 @@
   "website": "https://pila.it",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.836054+01:00",
+  "fetched_at": "2026-12-20T08:21:45.806497+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -33,9 +33,9 @@
   "slopes": {
     "open": 21,
     "total": 37,
-    "open_km": null,
+    "open_km": 41.4,
     "total_km": 70,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
@@ -97,9 +97,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-19T00:00:00+01:00",
-    "valid_until": "2026-12-20T00:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-20T00:00:00+01:00",
+    "valid_until": "2026-12-21T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [
@@ -116,6 +116,11 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   }
 }

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "glungezer",
   "country": "at",
-  "fetched_at": "2026-12-19T13:43:41.142947+01:00",
-  "updated_at": "2026-12-19T13:30:02+01:00",
+  "fetched_at": "2026-12-20T08:23:37.001969+01:00",
+  "updated_at": "2026-12-20T08:06:34+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -28,12 +28,12 @@
       "type": "chairlift",
       "status": "closed",
       "length_m": 1342,
-      "map_length_m": 1810,
+      "map_length_m": 1830,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
       "map_bottom_m": 1756,
-      "map_top_m": 2306,
+      "map_top_m": 2302,
       "stations": null
     },
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "B Kombilift Glungezer Sektion 2",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -166,9 +166,9 @@
       "colour": null,
       "status": "closed",
       "length_m": 2000,
-      "map_length_m": 1160,
+      "map_length_m": 1130,
       "map_bottom_m": 2134,
-      "map_top_m": 2306
+      "map_top_m": 2302
     },
     {
       "id": "R_139236",
@@ -225,8 +225,8 @@
     "elevation_m": 940
   },
   "top": {
-    "lat": 47.21901,
-    "lon": 11.53621,
-    "elevation_m": 2306
+    "lat": 47.21866,
+    "lon": 11.53612,
+    "elevation_m": 2302
   }
 }

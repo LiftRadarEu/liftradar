@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-gardena",
   "country": "it",
-  "fetched_at": "2026-12-19T13:41:56.835818+01:00",
-  "updated_at": "2026-12-19T09:00:05.848348+01:00",
+  "fetched_at": "2026-12-20T08:21:45.806105+01:00",
+  "updated_at": "2026-12-19T21:23:39.579317+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1214,7 +1214,7 @@
       "ref": null,
       "name": "Val Setus",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": 379,
       "map_length_m": 400,
       "capacity_per_hour": 2200,
@@ -1606,9 +1606,9 @@
       "colour": null,
       "status": "open",
       "length_m": 20,
-      "map_length_m": 640,
-      "map_bottom_m": 1812,
-      "map_top_m": 1962
+      "map_length_m": 3660,
+      "map_bottom_m": 1561,
+      "map_top_m": 2294
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_71460569",
@@ -1618,9 +1618,9 @@
       "colour": null,
       "status": "open",
       "length_m": 20,
-      "map_length_m": 3660,
-      "map_bottom_m": 1561,
-      "map_top_m": 2294
+      "map_length_m": 640,
+      "map_bottom_m": 1812,
+      "map_top_m": 1962
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_216115",

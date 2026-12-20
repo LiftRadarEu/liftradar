@@ -15,7 +15,7 @@
   },
   "website": "https://sirdalfjellpark.no",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.846859+01:00",
+  "fetched_at": "2026-12-20T08:21:45.825998+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -48,11 +48,11 @@
     },
     "drag_lift": {
       "open": 0,
-      "total": 3
+      "total": 4
     },
     "other": {
       "open": 0,
-      "total": 5
+      "total": 4
     }
   },
   "slopes_by_difficulty": {
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T08:07:50+01:00",
+  "lifts_updated_at": "2026-12-20T08:04:32+01:00",
   "details": "json/no/sirdal.details.json",
   "lift_history": "history/no/sirdal.lifts.json",
   "season": {
@@ -93,35 +93,12 @@
       "checked": null
     }
   },
-  "avalanche": {
-    "region_id": "NO-3037",
-    "region": "Heiane",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "new_snow"
-    ],
-    "published_at": "2026-12-18T15:24:38+01:00",
-    "valid_from": "2026-12-19T00:00:00+01:00",
-    "valid_until": "2026-12-19T23:59:59+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/sirdal/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.varsom.no/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

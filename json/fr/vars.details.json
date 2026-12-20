@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "vars",
   "country": "fr",
-  "fetched_at": "2026-12-19T13:41:56.840816+01:00",
+  "fetched_at": "2026-12-20T08:21:45.814843+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -191,7 +191,7 @@
       "ref": null,
       "name": "TK CREVOUX 2",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1140,
       "capacity_per_hour": null,
@@ -346,9 +346,9 @@
       "colour": "green",
       "status": "open",
       "length_m": 195,
-      "map_length_m": 370,
-      "map_bottom_m": 1615,
-      "map_top_m": 1687
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "6217",

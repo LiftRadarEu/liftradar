@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "spieljochbahn-fuegen",
   "country": "at",
-  "fetched_at": "2026-12-19T13:44:03.230633+01:00",
-  "updated_at": "2026-12-19T13:19:24+01:00",
+  "fetched_at": "2026-12-20T08:24:00.157182+01:00",
+  "updated_at": "2026-12-20T07:37:05+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "Panoramabahn Geols",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 1992,
       "map_length_m": 2020,
       "capacity_per_hour": 2422,
@@ -212,7 +212,7 @@
       "name": "3 Geols",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2750,
       "map_length_m": 2450,
       "map_bottom_m": 1232,

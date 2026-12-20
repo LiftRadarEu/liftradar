@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fiemme",
   "country": "it",
-  "fetched_at": "2026-12-19T13:41:56.835901+01:00",
-  "updated_at": "2026-12-17T17:23:12.081994+01:00",
+  "fetched_at": "2026-12-20T08:21:45.806255+01:00",
+  "updated_at": "2026-12-20T07:00:06.187409+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -398,7 +398,7 @@
       "ref": null,
       "name": "Plateau",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 911,
       "map_length_m": 920,
       "capacity_per_hour": 720,
@@ -838,7 +838,7 @@
       "colour": null,
       "status": "open",
       "length_m": 2500,
-      "map_length_m": 2740,
+      "map_length_m": 3020,
       "map_bottom_m": 862,
       "map_top_m": 1284
     },

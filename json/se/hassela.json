@@ -13,8 +13,8 @@
   },
   "website": "https://hasselaski.se/",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.848520+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-20T08:21:45.828782+01:00",
+  "status_from": "2026-12-19T13:41:56.848520+01:00",
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -74,12 +74,7 @@
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [
-      {
-        "url": "https://hasselaski.se/",
-        "attribution_required": null
-      }
-    ],
+    "conditions": [],
     "resort_info": []
   }
 }

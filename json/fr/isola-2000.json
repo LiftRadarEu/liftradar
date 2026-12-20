@@ -12,32 +12,91 @@
     "lon": 7.1454
   },
   "website": "https://isola2000.com",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T13:41:56.840906+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-20T08:21:45.815011+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 89,
+    "valley_cm": 66,
+    "fresh_cm": 8,
+    "last_snowfall": "2026-12-20",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "STATION",
+        "elevation_m": 2000,
+        "depth_cm": 66,
+        "fresh_cm": 3,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "ALTITUDE",
+        "elevation_m": 2603,
+        "depth_cm": 89,
+        "fresh_cm": 8,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
-    "open": 0,
-    "total": 20
+    "open": 10,
+    "total": 18
   },
   "slopes": {
-    "open": null,
+    "open": 23,
     "total": 45,
     "open_km": null,
     "total_km": 120,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 4,
+      "total": 7
+    },
+    "drag_lift": {
+      "open": 4,
+      "total": 8
+    },
+    "gondola": {
+      "open": 1,
+      "total": 2
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 18,
+      "total": 29,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 5,
+      "total": 13,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 3,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
   "lifts_updated_at": null,
+  "details": "json/fr/isola-2000.details.json",
   "lift_history": "history/fr/isola-2000.lifts.json",
   "season": {
     "opens": {
@@ -67,9 +126,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-18T16:00:00+01:00",
-    "valid_from": "2026-12-18T16:00:00+01:00",
-    "valid_until": "2026-12-19T18:00:00+01:00"
+    "published_at": "2026-12-19T16:00:00+01:00",
+    "valid_from": "2026-12-19T16:00:00+01:00",
+    "valid_until": "2026-12-20T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

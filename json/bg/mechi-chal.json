@@ -14,8 +14,9 @@
     "lon": 24.6645
   },
   "website": "https://www.chepelare.com",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T13:41:56.850339+01:00",
+  "ski_region": "pamporovo-mechi-chal",
+  "status": "open",
+  "fetched_at": "2026-12-20T08:21:45.832766+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,28 +28,54 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
-    "total": 1
+    "open": 2,
+    "total": 2
   },
   "slopes": {
-    "open": null,
-    "total": null,
-    "open_km": null,
-    "total_km": 13,
+    "open": 4,
+    "total": 4,
+    "open_km": 6.2,
+    "total_km": 7,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "chairlift": {
+      "open": 1,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 1,
+      "total": 1
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 2,
+      "total": 2,
+      "open_km": 2.5,
+      "total_km": 3,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 2,
+      "total": 2,
+      "open_km": 3.7,
+      "total_km": 4,
+      "open_km_estimated": false
+    }
+  },
   "lifts_updated_at": null,
+  "details": "json/bg/mechi-chal.details.json",
+  "lift_history": "history/bg/mechi-chal.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [],
-    "resort_info": [
+    "conditions": [
       {
-        "url": "https://openskimap.org/",
+        "url": "https://pamporovo.me/",
         "attribution_required": null
       }
-    ]
+    ],
+    "resort_info": []
   }
 }

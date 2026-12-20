@@ -15,7 +15,7 @@
   "website": "https://www.reiteralm.at",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-19T13:42:00.559091+01:00",
+  "fetched_at": "2026-12-20T08:21:49.055919+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -33,9 +33,9 @@
   "slopes": {
     "open": 13,
     "total": 15,
-    "open_km": null,
+    "open_km": 13.1,
     "total_km": 17,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "drag_lift": {
@@ -86,6 +86,11 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   }
 }

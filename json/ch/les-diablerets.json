@@ -16,7 +16,7 @@
   "website": "https://www.tvgd.ch",
   "linked_area": "villars-gryon-les-diablerets",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.835055+01:00",
+  "fetched_at": "2026-12-20T08:21:45.804721+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -107,30 +107,29 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T09:10:00+01:00",
+  "lifts_updated_at": "2026-12-20T08:20:00+01:00",
   "details": "json/ch/les-diablerets.details.json",
   "lift_history": "history/ch/les-diablerets.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-1114",
     "region": "Bex - Villars",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab",
-      "gliding_snow"
+      "new_snow"
     ],
-    "published_at": "2026-12-19T08:00:00+01:00",
-    "valid_from": "2026-12-19T08:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-20T08:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

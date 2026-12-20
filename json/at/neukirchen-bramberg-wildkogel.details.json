@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "neukirchen-bramberg-wildkogel",
   "country": "at",
-  "fetched_at": "2026-12-19T13:43:54.443813+01:00",
-  "updated_at": "2026-12-19T12:35:32+01:00",
+  "fetched_at": "2026-12-20T08:23:50.282605+01:00",
+  "updated_at": "2026-12-19T17:30:23+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -266,7 +266,7 @@
       "ref": null,
       "name": "XVIII Wildkogelscharte II",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 110,
       "capacity_per_hour": null,

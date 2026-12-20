@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "tauplitz",
   "country": "at",
-  "fetched_at": "2026-12-19T13:41:56.833407+01:00",
-  "updated_at": "2026-12-18T23:44:44+01:00",
+  "fetched_at": "2026-12-20T08:21:45.801801+01:00",
+  "updated_at": "2026-12-20T08:17:15+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -379,9 +379,9 @@
       "colour": null,
       "status": "open",
       "length_m": 2500,
-      "map_length_m": 3540,
+      "map_length_m": 2150,
       "map_bottom_m": 1448,
-      "map_top_m": 1909
+      "map_top_m": 1666
     },
     {
       "id": "R_105285",
@@ -403,9 +403,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1900,
-      "map_length_m": 1810,
-      "map_bottom_m": 1390,
-      "map_top_m": 1903
+      "map_length_m": 1110,
+      "map_bottom_m": 1202,
+      "map_top_m": 1378
     },
     {
       "id": "R_105289",
@@ -415,9 +415,9 @@
       "colour": null,
       "status": "open",
       "length_m": 500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1160,
+      "map_bottom_m": 1743,
+      "map_top_m": 1909
     },
     {
       "id": "R_105299",
@@ -463,9 +463,9 @@
       "colour": null,
       "status": "open",
       "length_m": 2000,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1180,
+      "map_bottom_m": 1390,
+      "map_top_m": 1673
     },
     {
       "id": "R_105303",
@@ -475,9 +475,9 @@
       "colour": null,
       "status": "open",
       "length_m": 1500,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 1220,
+      "map_bottom_m": 1447,
+      "map_top_m": 1600
     },
     {
       "id": "R_105304",
@@ -499,9 +499,9 @@
       "colour": null,
       "status": "open",
       "length_m": 800,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 630,
+      "map_bottom_m": 1673,
+      "map_top_m": 1903
     },
     {
       "id": "R_105306",
@@ -631,9 +631,9 @@
       "colour": null,
       "status": "open",
       "length_m": 3000,
-      "map_length_m": 7480,
-      "map_bottom_m": 834,
-      "map_top_m": 1600
+      "map_length_m": 490,
+      "map_bottom_m": 1378,
+      "map_top_m": 1448
     },
     {
       "id": "R_108810",
@@ -665,7 +665,7 @@
       "name": "16 Schneiderkogel-Pisten",
       "difficulty": "difficult",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1300,
       "map_length_m": 530,
       "map_bottom_m": 1598,

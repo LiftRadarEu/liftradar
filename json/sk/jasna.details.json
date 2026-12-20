@@ -2,13 +2,13 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "jasna",
   "country": "sk",
-  "fetched_at": "2026-12-19T13:41:56.843917+01:00",
+  "fetched_at": "2026-12-20T08:21:45.820502+01:00",
   "updated_at": null,
   "source": "https://www.jasna.sk/",
   "lifts": [
     {
       "id": "lift-priehyba-chopok",
-      "ref": null,
+      "ref": "A1",
       "name": "Priehyba - Chopok",
       "type": "gondola",
       "status": "open",
@@ -23,7 +23,7 @@
     },
     {
       "id": "lift-kosodrevina-chopok",
-      "ref": null,
+      "ref": "A2",
       "name": "Kosodrevina - Chopok",
       "type": "gondola",
       "status": "closed",
@@ -38,10 +38,10 @@
     },
     {
       "id": "lift-grand-brhliska-t5g-superjet",
-      "ref": null,
+      "ref": "A3",
       "name": "Grand - Brhliská (T5G SUPERJET)",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 2000,
       "capacity_per_hour": null,
@@ -53,7 +53,7 @@
     },
     {
       "id": "lift-koliesko-priehyba",
-      "ref": null,
+      "ref": "A4",
       "name": "Koliesko - Priehyba",
       "type": "funicular",
       "status": "closed",
@@ -68,7 +68,7 @@
     },
     {
       "id": "lift-krupova-kosodrevina",
-      "ref": null,
+      "ref": "A5",
       "name": "Krupová - Kosodrevina",
       "type": "gondola",
       "status": "open",
@@ -83,7 +83,7 @@
     },
     {
       "id": "lift-biela-put-priehyba-visa",
-      "ref": null,
+      "ref": "A6",
       "name": "Biela Púť - Priehyba (VISA)",
       "type": "gondola",
       "status": "open",
@@ -98,7 +98,7 @@
     },
     {
       "id": "lift-zahradky-rovna-hola-northfinder-line",
-      "ref": null,
+      "ref": "B1",
       "name": "Záhradky - Rovná Hoľa (NORTHFINDER LINE)",
       "type": "chairlift",
       "status": "open",
@@ -113,7 +113,7 @@
     },
     {
       "id": "lift-zahradky-priehyba-kofolanovka",
-      "ref": null,
+      "ref": "B2",
       "name": "Záhradky - Priehyba (KOFOLANOVKA)",
       "type": "chairlift",
       "status": "open",
@@ -128,7 +128,7 @@
     },
     {
       "id": "lift-biela-put-koliesko",
-      "ref": null,
+      "ref": "B3",
       "name": "Biela Púť - Koliesko",
       "type": "chairlift",
       "status": "open",
@@ -143,7 +143,7 @@
     },
     {
       "id": "lift-koliesko-lukova",
-      "ref": null,
+      "ref": "B4",
       "name": "Koliesko - Luková",
       "type": "chairlift",
       "status": "closed",
@@ -158,10 +158,10 @@
     },
     {
       "id": "lift-otupne-lukova",
-      "ref": null,
+      "ref": "B5",
       "name": "Otupné - Luková",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1730,
       "capacity_per_hour": null,
@@ -173,7 +173,7 @@
     },
     {
       "id": "lift-srdiecko-kosodrevina",
-      "ref": null,
+      "ref": "B6",
       "name": "Srdiečko - Kosodrevina",
       "type": "chairlift",
       "status": "open",
@@ -188,7 +188,7 @@
     },
     {
       "id": "lift-rovna-hola-konsky-grun",
-      "ref": null,
+      "ref": "B7",
       "name": "Rovná Hoľa - Konský Grúň",
       "type": "chairlift",
       "status": "closed",
@@ -203,7 +203,7 @@
     },
     {
       "id": "lift-lucky-vyhliadka",
-      "ref": null,
+      "ref": "B8",
       "name": "Lúčky - Vyhliadka",
       "type": "chairlift",
       "status": "open",
@@ -218,10 +218,10 @@
     },
     {
       "id": "lift-koliesko-lukova-2",
-      "ref": null,
+      "ref": "C1",
       "name": "Koliesko - Luková",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 690,
       "capacity_per_hour": null,
@@ -233,7 +233,7 @@
     },
     {
       "id": "lift-otupne-zrkadlo",
-      "ref": null,
+      "ref": "C2",
       "name": "Otupné - Zrkadlo",
       "type": "drag_lift",
       "status": "closed",
@@ -248,7 +248,7 @@
     },
     {
       "id": "lift-brhliska",
-      "ref": null,
+      "ref": "C3",
       "name": "Brhliská",
       "type": "drag_lift",
       "status": "closed",
@@ -263,7 +263,7 @@
     },
     {
       "id": "lift-krupova-srdiecko",
-      "ref": null,
+      "ref": "C4",
       "name": "Krupová - Srdiečko",
       "type": "drag_lift",
       "status": "closed",
@@ -278,7 +278,7 @@
     },
     {
       "id": "lift-kosodrevina-lucka",
-      "ref": null,
+      "ref": "C5",
       "name": "Kosodrevina - Lúčka",
       "type": "drag_lift",
       "status": "closed",
@@ -293,7 +293,7 @@
     },
     {
       "id": "lift-zadne-derese",
-      "ref": null,
+      "ref": "C6",
       "name": "Zadné Dereše",
       "type": "drag_lift",
       "status": "closed",
@@ -308,7 +308,7 @@
     },
     {
       "id": "lift-krupova",
-      "ref": null,
+      "ref": "C7",
       "name": "Krupová",
       "type": "drag_lift",
       "status": "closed",
@@ -325,11 +325,11 @@
   "slopes": [
     {
       "id": "slope-petra-vlhova",
-      "ref": null,
+      "ref": "1",
       "name": "Petra Vlhová",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2070,
       "map_length_m": 1330,
       "map_bottom_m": 1239,
@@ -337,7 +337,7 @@
     },
     {
       "id": "slope-vrcholova-chopok-lukova",
-      "ref": null,
+      "ref": "1a",
       "name": "Vrcholová Chopok - Luková",
       "difficulty": "intermediate",
       "colour": null,
@@ -349,7 +349,7 @@
     },
     {
       "id": "slope-vrcholova-chopok-zapad-bez-upravy",
-      "ref": null,
+      "ref": "1b",
       "name": "Vrcholová Chopok - Západ - bez úpravy",
       "difficulty": "intermediate",
       "colour": null,
@@ -361,7 +361,7 @@
     },
     {
       "id": "slope-plostinska",
-      "ref": null,
+      "ref": "2",
       "name": "Ploštínska",
       "difficulty": "intermediate",
       "colour": null,
@@ -373,7 +373,7 @@
     },
     {
       "id": "slope-majova-rovna-hola-priehyba",
-      "ref": null,
+      "ref": "2a",
       "name": "Májová Rovná Hoľa - Priehyba",
       "difficulty": "easy",
       "colour": null,
@@ -385,7 +385,7 @@
     },
     {
       "id": "slope-majova-priehyba-koliesko",
-      "ref": null,
+      "ref": "2b",
       "name": "Májová Priehyba - Koliesko",
       "difficulty": "easy",
       "colour": null,
@@ -397,7 +397,7 @@
     },
     {
       "id": "slope-turisticka-rovna-hola-zahradky",
-      "ref": null,
+      "ref": "5",
       "name": "Turistická Rovná Hoľa - Záhradky",
       "difficulty": "easy",
       "colour": null,
@@ -409,7 +409,7 @@
     },
     {
       "id": "slope-turisticka-lukova-rovna-hola",
-      "ref": null,
+      "ref": "5a",
       "name": "Turistická Luková - Rovná Hoľa",
       "difficulty": "easy",
       "colour": null,
@@ -421,7 +421,7 @@
     },
     {
       "id": "slope-turisticka-konsky-grun-lukova",
-      "ref": null,
+      "ref": "5b",
       "name": "Turistická Konský Grúň - Luková",
       "difficulty": "easy",
       "colour": null,
@@ -433,7 +433,7 @@
     },
     {
       "id": "slope-slalomak",
-      "ref": null,
+      "ref": "6",
       "name": "Slalomák",
       "difficulty": "difficult",
       "colour": null,
@@ -445,7 +445,7 @@
     },
     {
       "id": "slope-majstrovska",
-      "ref": null,
+      "ref": "7",
       "name": "Majstrovská",
       "difficulty": "difficult",
       "colour": null,
@@ -457,7 +457,7 @@
     },
     {
       "id": "slope-otupne",
-      "ref": null,
+      "ref": "7a",
       "name": "Otupné",
       "difficulty": "easy",
       "colour": null,
@@ -469,7 +469,7 @@
     },
     {
       "id": "slope-lutonskeho",
-      "ref": null,
+      "ref": "7b",
       "name": "Lutonského",
       "difficulty": "easy",
       "colour": null,
@@ -481,7 +481,7 @@
     },
     {
       "id": "slope-von-roll",
-      "ref": null,
+      "ref": "8",
       "name": "Von Roll",
       "difficulty": "intermediate",
       "colour": null,
@@ -493,7 +493,7 @@
     },
     {
       "id": "slope-chaletova-vrchol-zabavy",
-      "ref": null,
+      "ref": "10",
       "name": "Chaletová (Vrchol zábavy)",
       "difficulty": "easy",
       "colour": null,
@@ -505,7 +505,7 @@
     },
     {
       "id": "slope-vrbicka",
-      "ref": null,
+      "ref": "10a",
       "name": "Vrbická",
       "difficulty": "easy",
       "colour": null,
@@ -517,7 +517,7 @@
     },
     {
       "id": "slope-padak",
-      "ref": null,
+      "ref": "10b",
       "name": "Padák",
       "difficulty": "intermediate",
       "colour": null,
@@ -529,7 +529,7 @@
     },
     {
       "id": "slope-fis-rovna-hola-zahradky",
-      "ref": null,
+      "ref": "11",
       "name": "FIS Rovná Hoľa - Záhradky",
       "difficulty": "intermediate",
       "colour": null,
@@ -541,7 +541,7 @@
     },
     {
       "id": "slope-fis-konsky-grun-rovna-hola",
-      "ref": null,
+      "ref": "11a",
       "name": "FIS Konský Grúň - Rovná Hoľa",
       "difficulty": "difficult",
       "colour": null,
@@ -553,7 +553,7 @@
     },
     {
       "id": "slope-habarka",
-      "ref": null,
+      "ref": "11b",
       "name": "Habarka",
       "difficulty": "easy",
       "colour": null,
@@ -565,7 +565,7 @@
     },
     {
       "id": "slope-jeleni-grun",
-      "ref": null,
+      "ref": "12",
       "name": "Jelení Grúň",
       "difficulty": "intermediate",
       "colour": null,
@@ -577,7 +577,7 @@
     },
     {
       "id": "slope-zalomena",
-      "ref": null,
+      "ref": "12a",
       "name": "Zalomená",
       "difficulty": "easy",
       "colour": null,
@@ -589,7 +589,7 @@
     },
     {
       "id": "slope-biela-put",
-      "ref": null,
+      "ref": "13",
       "name": "Biela Púť",
       "difficulty": "easy",
       "colour": null,
@@ -601,7 +601,7 @@
     },
     {
       "id": "slope-happy-end",
-      "ref": null,
+      "ref": "13a",
       "name": "Happy End",
       "difficulty": "easy",
       "colour": null,
@@ -613,7 +613,7 @@
     },
     {
       "id": "slope-lucky",
-      "ref": null,
+      "ref": "14",
       "name": "Lúčky",
       "difficulty": "easy",
       "colour": null,
@@ -625,7 +625,7 @@
     },
     {
       "id": "slope-rodinna",
-      "ref": null,
+      "ref": "15",
       "name": "Rodinná",
       "difficulty": "easy",
       "colour": null,
@@ -637,7 +637,7 @@
     },
     {
       "id": "slope-slnecna",
-      "ref": null,
+      "ref": "31",
       "name": "Slnečná",
       "difficulty": "intermediate",
       "colour": null,
@@ -649,7 +649,7 @@
     },
     {
       "id": "slope-treningova",
-      "ref": null,
+      "ref": "31a",
       "name": "Tréningová",
       "difficulty": "intermediate",
       "colour": null,
@@ -661,7 +661,7 @@
     },
     {
       "id": "slope-obzor",
-      "ref": null,
+      "ref": "31b",
       "name": "Obzor",
       "difficulty": "difficult",
       "colour": null,
@@ -673,7 +673,7 @@
     },
     {
       "id": "slope-vyhliadkova",
-      "ref": null,
+      "ref": "32",
       "name": "Vyhliadková",
       "difficulty": "difficult",
       "colour": null,
@@ -685,7 +685,7 @@
     },
     {
       "id": "slope-zjazdarska-predne-derese-krupova",
-      "ref": null,
+      "ref": "33",
       "name": "Zjazdárska Predné Dereše - Krupová",
       "difficulty": "intermediate",
       "colour": null,
@@ -697,7 +697,7 @@
     },
     {
       "id": "slope-zjazdarska-chopok-predne-derese",
-      "ref": null,
+      "ref": "33a",
       "name": "Zjazdárska Chopok - Predné Dereše",
       "difficulty": "difficult",
       "colour": null,
@@ -709,7 +709,7 @@
     },
     {
       "id": "slope-panorama-srdiecko-krupova",
-      "ref": null,
+      "ref": "34",
       "name": "Panoráma Srdiečko – Krupová",
       "difficulty": "easy",
       "colour": null,
@@ -721,7 +721,7 @@
     },
     {
       "id": "slope-panorama-kosodrevina-srdiecko",
-      "ref": null,
+      "ref": "34a",
       "name": "Panoráma Kosodrevina – Srdiečko",
       "difficulty": "easy",
       "colour": null,
@@ -733,7 +733,7 @@
     },
     {
       "id": "slope-panorama-predne-derese-kosodrevina",
-      "ref": null,
+      "ref": "34b",
       "name": "Panoráma Predné Dereše – Kosodrevina",
       "difficulty": "easy",
       "colour": null,
@@ -745,7 +745,7 @@
     },
     {
       "id": "slope-panorama-chopok-predne-derese",
-      "ref": null,
+      "ref": "34c",
       "name": "Panoráma Chopok – Predné Dereše",
       "difficulty": "easy",
       "colour": null,
@@ -757,7 +757,7 @@
     },
     {
       "id": "slope-deresska",
-      "ref": null,
+      "ref": "35",
       "name": "Derešská",
       "difficulty": "intermediate",
       "colour": null,
@@ -769,7 +769,7 @@
     },
     {
       "id": "slope-zadne-derese",
-      "ref": null,
+      "ref": "35a",
       "name": "Zadné Dereše",
       "difficulty": "intermediate",
       "colour": null,
@@ -781,7 +781,7 @@
     },
     {
       "id": "slope-krupova",
-      "ref": null,
+      "ref": "36",
       "name": "Krupová",
       "difficulty": "intermediate",
       "colour": null,
@@ -793,7 +793,7 @@
     },
     {
       "id": "slope-hotelova",
-      "ref": null,
+      "ref": "36a",
       "name": "Hotelová",
       "difficulty": "easy",
       "colour": null,

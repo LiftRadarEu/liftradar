@@ -15,7 +15,7 @@
   },
   "website": "https://pirineu365.cat/portaine/inici/",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.849520+01:00",
+  "fetched_at": "2026-12-20T08:21:45.830813+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -39,20 +39,20 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
-      "total": 2
+      "open": 1,
+      "total": 1
     },
     "chairlift": {
-      "open": 2,
-      "total": 2
+      "open": 1,
+      "total": 1
     },
     "drag_lift": {
       "open": 1,
       "total": 2
     },
     "other": {
-      "open": 1,
-      "total": 1
+      "open": 3,
+      "total": 3
     }
   },
   "slopes_by_difficulty": {
@@ -85,20 +85,28 @@
   "avalanche": {
     "region_id": "ES-CT-PA",
     "region": "Pallaresa",
-    "danger_level": null,
-    "danger": null,
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "no_snow",
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      },
+      {
+        "level": "low",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
-    "problems": [],
-    "published_at": "2026-12-18T00:00:00+01:00",
-    "valid_from": "2026-12-19T00:00:00+01:00",
-    "valid_until": "2026-12-19T23:59:59.999999+01:00"
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-19T00:00:00+01:00",
+    "valid_from": "2026-12-20T00:00:00+01:00",
+    "valid_until": "2026-12-21T23:59:59.999999+01:00"
   },
   "source_details": {
     "conditions": [

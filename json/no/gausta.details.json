@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gausta",
   "country": "no",
-  "fetched_at": "2026-12-19T13:41:56.846800+01:00",
-  "updated_at": "2026-12-19T10:09:16+01:00",
+  "fetched_at": "2026-12-20T08:21:45.825882+01:00",
+  "updated_at": "2026-12-20T07:42:00+01:00",
   "source": "https://fnugg.no/gausta/",
   "lifts": [
     {
@@ -211,9 +211,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": 570,
+      "map_length_m": 580,
       "map_bottom_m": 947,
-      "map_top_m": 1088
+      "map_top_m": 1089
     },
     {
       "id": "slope-2-pukkelen",
@@ -223,9 +223,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 570,
+      "map_length_m": 560,
       "map_bottom_m": 947,
-      "map_top_m": 1093
+      "map_top_m": 1089
     },
     {
       "id": "slope-3-kofferten",
@@ -283,7 +283,7 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1120,
+      "map_length_m": 1130,
       "map_bottom_m": 947,
       "map_top_m": 1058
     },
@@ -295,7 +295,7 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 210,
+      "map_length_m": 200,
       "map_bottom_m": 1002,
       "map_top_m": 1059
     },
@@ -319,7 +319,7 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 290,
+      "map_length_m": 300,
       "map_bottom_m": 993,
       "map_top_m": 1083
     },
@@ -331,7 +331,7 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 570,
+      "map_length_m": 590,
       "map_bottom_m": 990,
       "map_top_m": 1083
     },
@@ -367,7 +367,7 @@
       "colour": "green",
       "status": "open",
       "length_m": null,
-      "map_length_m": 2510,
+      "map_length_m": 3330,
       "map_bottom_m": 740,
       "map_top_m": 1090
     },
@@ -379,9 +379,9 @@
       "colour": "red",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1250,
+      "map_length_m": 1470,
       "map_bottom_m": 740,
-      "map_top_m": 994
+      "map_top_m": 1052
     },
     {
       "id": "slope-16-skogturen-upreppet-lype",
@@ -391,9 +391,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 360,
+      "map_length_m": 370,
       "map_bottom_m": 823,
-      "map_top_m": 903
+      "map_top_m": 904
     },
     {
       "id": "slope-17-tyttebret-upreppet-lype",
@@ -403,9 +403,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 490,
+      "map_bottom_m": 902,
+      "map_top_m": 1027
     },
     {
       "id": "slope-18-svart-n",
@@ -415,9 +415,9 @@
       "colour": "black",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1120,
+      "map_length_m": 1140,
       "map_bottom_m": 740,
-      "map_top_m": 1027
+      "map_top_m": 1057
     },
     {
       "id": "slope-19a-linken",
@@ -463,9 +463,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 630,
+      "map_length_m": 680,
       "map_bottom_m": 740,
-      "map_top_m": 908
+      "map_top_m": 917
     },
     {
       "id": "slope-21a-kvita",
@@ -667,9 +667,9 @@
       "colour": "red",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 710,
+      "map_length_m": 780,
       "map_bottom_m": 776,
-      "map_top_m": 924
+      "map_top_m": 948
     },
     {
       "id": "slope-34a-hovdestaullypa",
@@ -739,9 +739,9 @@
       "colour": "green",
       "status": "closed",
       "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
+      "map_length_m": 650,
+      "map_bottom_m": 937,
+      "map_top_m": 1057
     },
     {
       "id": "slope-39-transporten",

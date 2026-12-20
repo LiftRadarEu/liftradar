@@ -15,7 +15,7 @@
   },
   "website": "https://www.laerchenhof-tirol.at",
   "status": "open",
-  "fetched_at": "2026-12-19T13:44:02.604854+01:00",
+  "fetched_at": "2026-12-20T08:23:58.590658+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 45,
@@ -39,7 +39,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-18T17:03:00+01:00",
+  "lifts_updated_at": "2026-12-19T17:04:00+01:00",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-06",
@@ -50,12 +50,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -63,9 +63,9 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-18T17:00:00+01:00",
-    "valid_from": "2026-12-18T17:00:00+01:00",
-    "valid_until": "2026-12-19T17:00:00+01:00"
+    "published_at": "2026-12-20T08:00:00+01:00",
+    "valid_from": "2026-12-19T17:00:00+01:00",
+    "valid_until": "2026-12-20T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

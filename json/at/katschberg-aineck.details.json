@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "katschberg-aineck",
   "country": "at",
-  "fetched_at": "2026-12-19T13:42:00.559360+01:00",
-  "updated_at": "2026-12-19T13:32:13+01:00",
+  "fetched_at": "2026-12-20T08:21:49.056409+01:00",
+  "updated_at": "2026-12-20T07:52:43+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -116,7 +116,7 @@
       "ref": "11",
       "name": "11 Gipfelbahn",
       "type": "gondola",
-      "status": "closed",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 1740,
       "capacity_per_hour": null,
@@ -238,12 +238,12 @@
       "type": "drag_lift",
       "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 420,
       "capacity_per_hour": null,
       "bottom_m": 1518,
       "top_m": 1566,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 1522,
+      "map_top_m": 1564,
       "stations": null
     }
   ],

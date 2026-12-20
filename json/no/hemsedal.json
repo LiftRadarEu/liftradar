@@ -13,15 +13,15 @@
   },
   "website": "https://hemsedal.com/",
   "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.846731+01:00",
+  "fetched_at": "2026-12-20T08:21:45.825760+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
     "valley_cm": 70,
-    "fresh_cm": 6,
+    "fresh_cm": 1,
     "last_snowfall": null,
-    "condition": "Nysnø og nypreparert",
-    "condition_type": "fresh",
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -76,7 +76,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T09:30:59+01:00",
+  "lifts_updated_at": "2026-12-20T08:08:50+01:00",
   "details": "json/no/hemsedal.details.json",
   "lift_history": "history/no/hemsedal.lifts.json",
   "season": {
@@ -91,35 +91,12 @@
       "checked": null
     }
   },
-  "avalanche": {
-    "region_id": "NO-3032",
-    "region": "Hallingdal",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "new_snow"
-    ],
-    "published_at": "2026-12-18T15:24:38+01:00",
-    "valid_from": "2026-12-19T00:00:00+01:00",
-    "valid_until": "2026-12-19T23:59:59+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/hemsedal/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.varsom.no/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

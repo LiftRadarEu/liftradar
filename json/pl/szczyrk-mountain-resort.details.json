@@ -2,13 +2,13 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "szczyrk-mountain-resort",
   "country": "pl",
-  "fetched_at": "2026-12-19T13:41:56.839306+01:00",
+  "fetched_at": "2026-12-20T08:21:45.812313+01:00",
   "updated_at": null,
   "source": "https://www.szczyrkowski.pl/",
   "lifts": [
     {
       "id": "lift-szczyrk-gondola-hala-skrzyczenska",
-      "ref": null,
+      "ref": "A1",
       "name": "Szczyrk Gondola - Hala Skrzyczeńska",
       "type": "gondola",
       "status": "closed",
@@ -23,7 +23,7 @@
     },
     {
       "id": "lift-solisko-hala-skrzyczenska",
-      "ref": null,
+      "ref": "B1",
       "name": "Solisko - Hala Skrzyczeńska",
       "type": "chairlift",
       "status": "closed",
@@ -38,7 +38,7 @@
     },
     {
       "id": "lift-solisko-wierch-posredni",
-      "ref": null,
+      "ref": "B2",
       "name": "Solisko - Wierch Pośredni",
       "type": "chairlift",
       "status": "closed",
@@ -53,7 +53,7 @@
     },
     {
       "id": "lift-hala-skrzyczenska-zbojnicka-kopa",
-      "ref": null,
+      "ref": "B5",
       "name": "Hala Skrzyczeńska - Zbójnicka Kopa",
       "type": "chairlift",
       "status": "closed",
@@ -68,7 +68,7 @@
     },
     {
       "id": "lift-hala-skrzyczenska-mae-skrzyczne",
-      "ref": null,
+      "ref": "C3",
       "name": "Hala Skrzyczeńska - Małe Skrzyczne",
       "type": "drag_lift",
       "status": "closed",
@@ -83,7 +83,7 @@
     },
     {
       "id": "lift-maxiland-area-szkoa-narciarska",
-      "ref": null,
+      "ref": "M",
       "name": "Maxiland Area - Szkoła Narciarska",
       "type": "drag_lift",
       "status": "open",
@@ -98,7 +98,7 @@
     },
     {
       "id": "lift-cos-szczyrk-jaworzyna",
-      "ref": null,
+      "ref": "B3",
       "name": "COS Szczyrk - Jaworzyna",
       "type": "chairlift",
       "status": "open",
@@ -113,10 +113,10 @@
     },
     {
       "id": "lift-cos-jaworzyna-skrzyczne",
-      "ref": null,
+      "ref": "B4",
       "name": "COS Jaworzyna - Skrzyczne",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -128,7 +128,7 @@
     },
     {
       "id": "lift-cos-doliny-skrzyczne",
-      "ref": null,
+      "ref": "B6",
       "name": "COS DOLINY - Skrzyczne",
       "type": "chairlift",
       "status": "closed",
@@ -145,7 +145,7 @@
   "slopes": [
     {
       "id": "slope-sportowa",
-      "ref": null,
+      "ref": "1",
       "name": "Sportowa",
       "difficulty": "intermediate",
       "colour": null,
@@ -157,7 +157,7 @@
     },
     {
       "id": "slope-swierkowa",
-      "ref": null,
+      "ref": "2",
       "name": "Świerkowa",
       "difficulty": "easy",
       "colour": null,
@@ -169,7 +169,7 @@
     },
     {
       "id": "slope-szczyrkowska-ii",
-      "ref": null,
+      "ref": "3",
       "name": "Szczyrkowska II",
       "difficulty": "easy",
       "colour": null,
@@ -181,7 +181,7 @@
     },
     {
       "id": "slope-kopa",
-      "ref": null,
+      "ref": "3a",
       "name": "Kopa",
       "difficulty": "easy",
       "colour": null,
@@ -193,7 +193,7 @@
     },
     {
       "id": "slope-szczyrkowska-i",
-      "ref": null,
+      "ref": "3b",
       "name": "Szczyrkowska I",
       "difficulty": "easy",
       "colour": null,
@@ -205,7 +205,7 @@
     },
     {
       "id": "slope-zbojnicka",
-      "ref": null,
+      "ref": "3c",
       "name": "Zbójnicka",
       "difficulty": "easy",
       "colour": null,
@@ -217,7 +217,7 @@
     },
     {
       "id": "slope-szumarjanka",
-      "ref": null,
+      "ref": "4",
       "name": "Szumarjanka",
       "difficulty": "easy",
       "colour": null,
@@ -229,7 +229,7 @@
     },
     {
       "id": "slope-suche",
-      "ref": null,
+      "ref": "4a",
       "name": "Suche",
       "difficulty": "easy",
       "colour": null,
@@ -241,7 +241,7 @@
     },
     {
       "id": "slope-bienkula",
-      "ref": null,
+      "ref": "5",
       "name": "Bieńkula",
       "difficulty": "difficult",
       "colour": null,
@@ -253,7 +253,7 @@
     },
     {
       "id": "slope-malinowa",
-      "ref": null,
+      "ref": "7",
       "name": "Malinowa",
       "difficulty": "intermediate",
       "colour": null,
@@ -265,7 +265,7 @@
     },
     {
       "id": "slope-sielska",
-      "ref": null,
+      "ref": "8",
       "name": "Sielska",
       "difficulty": "easy",
       "colour": null,
@@ -277,7 +277,7 @@
     },
     {
       "id": "slope-juliany",
-      "ref": null,
+      "ref": "9",
       "name": "Juliany",
       "difficulty": "easy",
       "colour": null,
@@ -289,7 +289,7 @@
     },
     {
       "id": "slope-posrednia",
-      "ref": null,
+      "ref": "9a",
       "name": "Pośrednia",
       "difficulty": "intermediate",
       "colour": null,
@@ -301,7 +301,7 @@
     },
     {
       "id": "slope-salmopolska",
-      "ref": null,
+      "ref": "10",
       "name": "Salmopolska",
       "difficulty": "easy",
       "colour": null,
@@ -313,7 +313,7 @@
     },
     {
       "id": "slope-golgota",
-      "ref": null,
+      "ref": "11",
       "name": "Golgota",
       "difficulty": "intermediate",
       "colour": null,
@@ -325,7 +325,7 @@
     },
     {
       "id": "slope-ondraszek-cos",
-      "ref": null,
+      "ref": "21",
       "name": "Ondraszek COS",
       "difficulty": "easy",
       "colour": null,
@@ -337,7 +337,7 @@
     },
     {
       "id": "slope-kaskada-a-cos",
-      "ref": null,
+      "ref": "22a",
       "name": "Kaskada A COS",
       "difficulty": "intermediate",
       "colour": null,
@@ -349,7 +349,7 @@
     },
     {
       "id": "slope-kaskada-b-cos",
-      "ref": null,
+      "ref": "22b",
       "name": "Kaskada B COS",
       "difficulty": "intermediate",
       "colour": null,
@@ -361,7 +361,7 @@
     },
     {
       "id": "slope-fis-cos",
-      "ref": null,
+      "ref": "23",
       "name": "FIS COS",
       "difficulty": "difficult",
       "colour": null,
@@ -373,7 +373,7 @@
     },
     {
       "id": "slope-widokowa-cos",
-      "ref": null,
+      "ref": "25",
       "name": "Widokowa COS",
       "difficulty": "easy",
       "colour": null,
@@ -385,7 +385,7 @@
     },
     {
       "id": "slope-jaworzyna-cos",
-      "ref": null,
+      "ref": "26",
       "name": "Jaworzyna COS",
       "difficulty": "easy",
       "colour": null,

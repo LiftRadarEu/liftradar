@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "parsenn",
   "country": "ch",
-  "fetched_at": "2026-12-19T13:41:56.835703+01:00",
+  "fetched_at": "2026-12-20T08:21:45.805918+01:00",
   "updated_at": null,
   "source": "https://www.davos.ch/",
   "lifts": [
@@ -67,6 +67,36 @@
       "stations": null
     },
     {
+      "id": "105",
+      "ref": null,
+      "name": "Schifer – Obersäss | 1. Sektion Schiferbahn",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 3630,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2010,
+      "map_top_m": 2663,
+      "stations": null
+    },
+    {
+      "id": "107",
+      "ref": null,
+      "name": "Obersäss – Weissfluhjoch | 2. Sektion Schiferbahn",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1750,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1564,
+      "map_top_m": 2010,
+      "stations": null
+    },
+    {
       "id": "89",
       "ref": null,
       "name": "Furka-Zipper | 6er Sesselbahn",
@@ -79,21 +109,6 @@
       "top_m": null,
       "map_bottom_m": 2050,
       "map_top_m": 2436,
-      "stations": null
-    },
-    {
-      "id": "115",
-      "ref": null,
-      "name": "Rapid (Dorftäli) | 6er Sesselbahn",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1990,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2217,
-      "map_top_m": 2650,
       "stations": null
     },
     {
@@ -112,21 +127,6 @@
       "stations": null
     },
     {
-      "id": "117",
-      "ref": null,
-      "name": "Meierhoftälli | 4er Sesselbahn",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1620,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2230,
-      "map_top_m": 2584,
-      "stations": null
-    },
-    {
       "id": "113",
       "ref": null,
       "name": "Kreuzweg | Skilift",
@@ -142,33 +142,33 @@
       "stations": null
     },
     {
-      "id": "105",
+      "id": "115",
       "ref": null,
-      "name": "Schifer – Obersäss | 1. Sektion Schiferbahn",
-      "type": "gondola",
+      "name": "Rapid (Dorftäli) | 6er Sesselbahn",
+      "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 3630,
+      "map_length_m": 1990,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2010,
-      "map_top_m": 2663,
+      "map_bottom_m": 2217,
+      "map_top_m": 2650,
       "stations": null
     },
     {
-      "id": "107",
+      "id": "117",
       "ref": null,
-      "name": "Obersäss – Weissfluhjoch | 2. Sektion Schiferbahn",
-      "type": "gondola",
+      "name": "Meierhoftälli | 4er Sesselbahn",
+      "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1750,
+      "map_length_m": 1620,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1564,
-      "map_top_m": 2010,
+      "map_bottom_m": 2230,
+      "map_top_m": 2584,
       "stations": null
     },
     {
@@ -411,6 +411,42 @@
       "map_top_m": 2337
     },
     {
+      "id": "145",
+      "ref": null,
+      "name": "Obersäss - Schifer",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 3200,
+      "map_length_m": 2460,
+      "map_bottom_m": 1563,
+      "map_top_m": 2086
+    },
+    {
+      "id": "149",
+      "ref": null,
+      "name": "Casanna Alp - Schifer",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 1200,
+      "map_length_m": 1150,
+      "map_bottom_m": 1649,
+      "map_top_m": 1770
+    },
+    {
+      "id": "151",
+      "ref": null,
+      "name": "Kreuzweg - Gauder - Schifer",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": 7400,
+      "map_length_m": 5110,
+      "map_bottom_m": 1555,
+      "map_top_m": 2307
+    },
+    {
       "id": "123",
       "ref": null,
       "name": "Gipfel Nord - Kreuzweg",
@@ -507,18 +543,6 @@
       "map_top_m": 2417
     },
     {
-      "id": "145",
-      "ref": null,
-      "name": "Obersäss - Schifer",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 3200,
-      "map_length_m": 2460,
-      "map_bottom_m": 1563,
-      "map_top_m": 2086
-    },
-    {
       "id": "147",
       "ref": null,
       "name": "Verbindungspiste 22/21 Klosters",
@@ -529,30 +553,6 @@
       "map_length_m": 40,
       "map_bottom_m": 2337,
       "map_top_m": 2345
-    },
-    {
-      "id": "149",
-      "ref": null,
-      "name": "Casanna Alp - Schifer",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 1200,
-      "map_length_m": 1150,
-      "map_bottom_m": 1649,
-      "map_top_m": 1770
-    },
-    {
-      "id": "151",
-      "ref": null,
-      "name": "Kreuzweg - Gauder - Schifer",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 7400,
-      "map_length_m": 5110,
-      "map_bottom_m": 1555,
-      "map_top_m": 2307
     },
     {
       "id": "155",

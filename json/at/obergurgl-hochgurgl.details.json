@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obergurgl-hochgurgl",
   "country": "at",
-  "fetched_at": "2026-12-19T13:43:56.012282+01:00",
-  "updated_at": "2026-12-19T12:04:34+01:00",
+  "fetched_at": "2026-12-20T08:23:52.313907+01:00",
+  "updated_at": "2026-12-20T07:40:50+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -464,7 +464,7 @@
       "name": "Piste 8a Plattach",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 420,
       "map_length_m": 420,
       "map_bottom_m": 2416,
@@ -512,7 +512,7 @@
       "name": "Piste 10 Rosskar Mitte",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 880,
       "map_length_m": 700,
       "map_bottom_m": 2258,
