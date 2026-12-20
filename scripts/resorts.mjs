@@ -20,6 +20,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { countryPaths, escaped, prefix, translator } from "./countries.mjs";
 import {
+  absoluteLinks,
   checkFailed,
   drawer,
   embedded,
@@ -200,10 +201,11 @@ export async function resortPage(
       `href="${resortPagePath(l, r)}"$1`,
     );
   }
-  return html.replace(
+  html = html.replace(
     /<div id="page">[\s\S]*?<\/div>/,
     `<div id="page">${drawn}</div>\n  <script type="application/json" id="resort-data">${files}</script>`,
   );
+  return absoluteLinks(html, language);
 }
 
 // As present() in format.js: a value that was reported.

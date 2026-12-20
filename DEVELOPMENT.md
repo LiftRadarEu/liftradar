@@ -504,7 +504,9 @@ word `resort` isn't translated): `scripts/resorts.mjs` builds them on deploy, af
 `resort/<country>/<id>.html`, from `web/resort.html` (translated as the other pages) and the resort's files in
 `json/`. Each has its own head: the title and description (the resort, its region and country, its status and
 today's numbers, when it was checked), its canonical address, language alternates and `x-default`, a `<base>` (the
-page's relative links as from its language's folder), the language menu's links to the resort in each language, and
+page's relative links as from its language's folder, for its scripts; in the built HTML they're written absolute,
+`/pl/map`, by `absoluteLinks()` in `prerender.mjs`, as some crawlers, Bing's, ignore the `<base>` and asked for
+`/resort/ch/map`), the language menu's links to the resort in each language, and
 JSON-LD (`SkiResort`, with the resort's `aliases` as its `alternateName`, the `WebPage` with `dateModified`, and
 breadcrumbs), and a link to its JSON file (see [AI assistants](#ai-assistants)).
 
@@ -580,7 +582,7 @@ same page for each day of the season, with links to the day before and after and
   adding one. The country pages name it in their `<head>` and in "Latest changes"; `api.html` ("Feeds") lists it.
 - **The pages**: the same script writes `changes/<day>.html` in each language from the translated `today.html`,
   with the day's canonical address, alternates and language menu, and a `<base>` (its relative links as from the
-  language's folder); `today.js` reads the day from the address. Each is drawn at build time as the resort pages
+  language's folder; written absolute in the HTML as on the resort pages); `today.js` reads the day from the address. Each is drawn at build time as the resort pages
   are (`today.js`'s `prerender(day)`, run on a DOM by `prerender.mjs`): the day's news, its own title and a
   description with the day's numbers are in the HTML, `<main data-built>`, and in the browser `today.js` draws the
   same again over it, with the filters in the address. `/today` is the latest day's page, drawn the same. A page that

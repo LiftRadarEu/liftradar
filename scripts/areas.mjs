@@ -16,7 +16,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { escaped, prefix, translator } from "./countries.mjs";
-import { checkFailed, drawer, embedded, reader, SITE, sampleReader, tolerant } from "./prerender.mjs";
+import { absoluteLinks, checkFailed, drawer, embedded, reader, SITE, sampleReader, tolerant } from "./prerender.mjs";
 import { languages, translatePage } from "./translate.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -117,10 +117,11 @@ export async function areaPage(id, language, strings, { draw, seen = null }) {
       `href="${areaPagePath(l, id)}"$1`,
     );
   }
-  return html.replace(
+  html = html.replace(
     /<div id="page">[\s\S]*?<\/div>/,
     `<div id="page">${drawn.html}</div>\n  <script type="application/json" id="area-data">${embedded(drawn.data)}</script>`,
   );
+  return absoluteLinks(html, language);
 }
 
 // The page, translated, as the drawer and the pages start from it.
