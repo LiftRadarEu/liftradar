@@ -1,502 +1,178 @@
 {
   "$schema": "https://liftradar.eu/schema/index.schema.json",
-  "generated_at": "2026-12-20T11:43:59+01:00",
+  "generated_at": "2026-12-20T12:32:31+01:00",
   "resorts": [
     {
-      "id": "velka-raca",
-      "country": "sk",
-      "name": "Snowparadise Veľká Rača Oščadnica",
+      "id": "roccaraso",
+      "country": "it",
+      "name": "Roccaraso - Rivisondoli",
       "aliases": [
-        "Veľká Rača",
-        "Oščadnica",
-        "Dedovka",
-        "Marguška",
-        "Lalíky",
-        "Kysuce"
+        "Alto Sangro",
+        "Roccaraso",
+        "Rivisondoli",
+        "Aremogna",
+        "Pizzalto"
       ],
-      "region": "Žilinský kraj",
+      "region": "Abruzzo",
       "location": {
-        "lat": 49.4153,
-        "lon": 18.9206
+        "lat": 41.832,
+        "lon": 14.0661
       },
       "status": "open",
-      "checked_at": "2026-12-20T11:43:46.525114+01:00",
+      "checked_at": "2026-12-20T12:32:03.238198+01:00",
       "snow": {
         "mountain_cm": null,
         "valley_cm": null,
         "fresh_cm": null
       },
       "lifts": {
-        "open": 3,
-        "total": 8
-      },
-      "slopes": {
-        "open": 3,
-        "total": 16,
-        "open_km": 2.7,
-        "total_km": 13,
-        "open_km_estimated": false
-      },
-      "avalanche": null,
-      "sources": [
-        "https://www.snowparadise.sk/"
-      ],
-      "source_details": {
-        "conditions": [
-          {
-            "url": "https://www.snowparadise.sk/",
-            "attribution_required": null
-          }
-        ],
-        "resort_info": []
-      },
-      "details": "json/sk/velka-raca.details.json",
-      "lift_history": "history/sk/velka-raca.lifts.json"
-    },
-    {
-      "id": "valcianska-dolina",
-      "country": "sk",
-      "name": "Snowland - Valčianska dolina",
-      "aliases": [
-        "Valčianska dolina",
-        "Valča",
-        "Malá Fatra"
-      ],
-      "region": "Žilinský kraj",
-      "location": {
-        "lat": 49.0147,
-        "lon": 18.8083
-      },
-      "status": "open",
-      "checked_at": "2026-12-20T11:43:46.525374+01:00",
-      "snow": {
-        "mountain_cm": null,
-        "valley_cm": null,
-        "fresh_cm": null
-      },
-      "lifts": {
-        "open": 4,
-        "total": 7
-      },
-      "slopes": {
-        "open": 4,
-        "total": 8,
-        "open_km": 3.5,
-        "total_km": 6,
-        "open_km_estimated": false
-      },
-      "avalanche": null,
-      "sources": [
-        "https://snowland.sk/",
-        "https://slovakia.travel/"
-      ],
-      "source_details": {
-        "conditions": [
-          {
-            "url": "https://snowland.sk/",
-            "attribution_required": null
-          }
-        ],
-        "resort_info": [
-          {
-            "url": "https://slovakia.travel/",
-            "attribution_required": null
-          }
-        ]
-      },
-      "details": "json/sk/valcianska-dolina.details.json",
-      "lift_history": "history/sk/valcianska-dolina.lifts.json"
-    },
-    {
-      "id": "ski-certov",
-      "country": "sk",
-      "name": "Ski Čertov Javorníky",
-      "aliases": [
-        "Čertov",
-        "Lazy pod Makytou",
-        "Javorníky"
-      ],
-      "region": "Trenčiansky kraj",
-      "location": {
-        "lat": 49.2792,
-        "lon": 18.2225
-      },
-      "status": "open",
-      "checked_at": "2026-12-20T11:43:46.525406+01:00",
-      "snow": {
-        "mountain_cm": 50,
-        "valley_cm": 30,
-        "fresh_cm": null
-      },
-      "lifts": {
-        "open": 3,
-        "total": 8
-      },
-      "slopes": {
-        "open": 3,
-        "total": 8,
-        "open_km": 0.6,
-        "total_km": 5,
-        "open_km_estimated": false
-      },
-      "avalanche": null,
-      "sources": [
-        "https://skicertov.sk/",
-        "https://slovakia.travel/"
-      ],
-      "source_details": {
-        "conditions": [
-          {
-            "url": "https://skicertov.sk/",
-            "attribution_required": null
-          }
-        ],
-        "resort_info": [
-          {
-            "url": "https://slovakia.travel/",
-            "attribution_required": null
-          }
-        ]
-      },
-      "details": "json/sk/ski-certov.details.json",
-      "lift_history": "history/sk/ski-certov.lifts.json"
-    },
-    {
-      "id": "jasenska-dolina",
-      "country": "sk",
-      "name": "Jasenská dolina",
-      "aliases": [
-        "Belá-Dulice",
-        "Veľká Fatra"
-      ],
-      "region": "Žilinský kraj",
-      "location": {
-        "lat": 49.0125,
-        "lon": 19.0097
-      },
-      "status": "open",
-      "checked_at": "2026-12-20T11:43:46.525429+01:00",
-      "snow": {
-        "mountain_cm": 40,
-        "valley_cm": 40,
-        "fresh_cm": null
-      },
-      "lifts": {
-        "open": 4,
-        "total": 5
-      },
-      "slopes": {
-        "open": null,
-        "total": 5,
-        "open_km": null,
-        "total_km": 4,
-        "open_km_estimated": false
-      },
-      "avalanche": {
-        "danger_level": 2,
-        "danger": "moderate"
-      },
-      "sources": [
-        "https://www.jasenskadolina.sk/",
-        "https://slovakia.travel/",
-        "https://www.laviny.sk/"
-      ],
-      "source_details": {
-        "conditions": [
-          {
-            "url": "https://www.jasenskadolina.sk/",
-            "attribution_required": null
-          },
-          {
-            "url": "https://www.laviny.sk/",
-            "attribution_required": null
-          }
-        ],
-        "resort_info": [
-          {
-            "url": "https://slovakia.travel/",
-            "attribution_required": null
-          }
-        ]
-      },
-      "details": "json/sk/jasenska-dolina.details.json",
-      "lift_history": "history/sk/jasenska-dolina.lifts.json"
-    },
-    {
-      "id": "martinky",
-      "country": "sk",
-      "name": "Winter Park Martinky",
-      "aliases": [
-        "Martinské hole",
-        "Martin",
-        "Malá Fatra"
-      ],
-      "region": "Žilinský kraj",
-      "location": {
-        "lat": 49.0942,
-        "lon": 18.8331
-      },
-      "status": "closed",
-      "checked_at": "2026-12-20T11:43:46.525445+01:00",
-      "snow": {
-        "mountain_cm": null,
-        "valley_cm": null,
-        "fresh_cm": null
-      },
-      "lifts": {
-        "open": 0,
-        "total": 6
-      },
-      "slopes": {
-        "open": 0,
-        "total": 12,
-        "open_km": 0.0,
-        "total_km": 13,
-        "open_km_estimated": false
-      },
-      "avalanche": {
-        "danger_level": 2,
-        "danger": "moderate"
-      },
-      "sources": [
-        "https://www.martinky.com/",
-        "https://slovakia.travel/",
-        "https://www.laviny.sk/"
-      ],
-      "source_details": {
-        "conditions": [
-          {
-            "url": "https://www.martinky.com/",
-            "attribution_required": null
-          },
-          {
-            "url": "https://www.laviny.sk/",
-            "attribution_required": null
-          }
-        ],
-        "resort_info": [
-          {
-            "url": "https://slovakia.travel/",
-            "attribution_required": null
-          }
-        ]
-      },
-      "details": "json/sk/martinky.details.json",
-      "lift_history": "history/sk/martinky.lifts.json"
-    },
-    {
-      "id": "cicmany",
-      "country": "sk",
-      "name": "Javorinka Čičmany",
-      "aliases": [
-        "Čičmany",
-        "Strážovské vrchy"
-      ],
-      "region": "Žilinský kraj",
-      "location": {
-        "lat": 48.9517,
-        "lon": 18.5222
-      },
-      "status": "closed",
-      "checked_at": "2026-12-20T11:43:46.525461+01:00",
-      "snow": {
-        "mountain_cm": null,
-        "valley_cm": null,
-        "fresh_cm": null
-      },
-      "lifts": {
-        "open": 0,
-        "total": 5
-      },
-      "slopes": {
-        "open": 0,
-        "total": 4,
-        "open_km": 0.0,
-        "total_km": 5,
-        "open_km_estimated": false
-      },
-      "avalanche": null,
-      "sources": [
-        "https://www.cicmany-ski.sk/",
-        "https://slovakia.travel/"
-      ],
-      "source_details": {
-        "conditions": [
-          {
-            "url": "https://www.cicmany-ski.sk/",
-            "attribution_required": null
-          }
-        ],
-        "resort_info": [
-          {
-            "url": "https://slovakia.travel/",
-            "attribution_required": null
-          }
-        ]
-      },
-      "details": "json/sk/cicmany.details.json",
-      "lift_history": "history/sk/cicmany.lifts.json"
-    },
-    {
-      "id": "opalisko",
-      "country": "sk",
-      "name": "Skicentrum Opalisko - Závažná Poruba",
-      "aliases": [
-        "Opalisko",
-        "Závažná Poruba",
-        "Liptovský Mikuláš",
-        "Nízke Tatry"
-      ],
-      "region": "Žilinský kraj",
-      "location": {
-        "lat": 49.0439,
-        "lon": 19.6392
-      },
-      "status": "open",
-      "checked_at": "2026-12-20T11:43:46.525475+01:00",
-      "snow": {
-        "mountain_cm": 60,
-        "valley_cm": 60,
-        "fresh_cm": null
-      },
-      "lifts": {
-        "open": 2,
-        "total": 5
-      },
-      "slopes": {
-        "open": 2,
-        "total": 5,
-        "open_km": 1.2,
-        "total_km": 4,
-        "open_km_estimated": false
-      },
-      "avalanche": null,
-      "sources": [
-        "https://skiopalisko.sk/",
-        "https://slovakia.travel/"
-      ],
-      "source_details": {
-        "conditions": [
-          {
-            "url": "https://skiopalisko.sk/",
-            "attribution_required": null
-          }
-        ],
-        "resort_info": [
-          {
-            "url": "https://slovakia.travel/",
-            "attribution_required": null
-          }
-        ]
-      },
-      "details": "json/sk/opalisko.details.json",
-      "lift_history": "history/sk/opalisko.lifts.json"
-    },
-    {
-      "id": "sierra-nevada",
-      "country": "es",
-      "name": "Sierra Nevada",
-      "aliases": [
-        "Cetursa Sierra Nevada",
-        "Pradollano",
-        "Granada"
-      ],
-      "region": "Andalucía",
-      "location": {
-        "lat": 37.0943,
-        "lon": -3.3991
-      },
-      "status": "open",
-      "checked_at": "2026-12-20T11:43:46.525489+01:00",
-      "snow": {
-        "mountain_cm": 40,
-        "valley_cm": 20,
-        "fresh_cm": null
-      },
-      "lifts": {
-        "open": 7,
+        "open": 6,
         "total": 23
       },
       "slopes": {
         "open": 6,
-        "total": 142,
+        "total": 80,
         "open_km": 3.4,
-        "total_km": 112,
-        "open_km_estimated": true
+        "total_km": 67,
+        "open_km_estimated": false
       },
       "avalanche": null,
       "sources": [
-        "https://sierranevada.es/",
-        "https://www.intermaps.com/",
-        "https://www.openstreetmap.org/copyright"
+        "https://openskimap.org/",
+        "https://roccaraso.net/"
       ],
       "source_details": {
         "conditions": [
           {
-            "url": "https://sierranevada.es/",
+            "url": "https://roccaraso.net/",
             "attribution_required": null
           }
         ],
         "resort_info": [
           {
-            "url": "https://www.intermaps.com/",
-            "attribution_required": true
-          },
-          {
-            "url": "https://www.openstreetmap.org/copyright",
+            "url": "https://openskimap.org/",
             "attribution_required": null
           }
         ]
       },
-      "details": "json/es/sierra-nevada.details.json",
-      "lift_history": "history/es/sierra-nevada.lifts.json"
+      "details": "json/it/roccaraso.details.json",
+      "lift_history": "history/it/roccaraso.lifts.json"
     },
     {
-      "id": "san-isidro",
-      "country": "es",
-      "name": "San Isidro",
+      "id": "bardonecchia",
+      "country": "it",
+      "name": "Bardonecchia",
       "aliases": [
-        "Puebla de Lillo",
-        "León"
+        "Colomion",
+        "Melezet",
+        "Jafferau"
       ],
-      "region": "Castilla y León",
+      "region": "Piemonte",
       "location": {
-        "lat": 43.064,
-        "lon": -5.358
+        "lat": 45.0783,
+        "lon": 6.7032
       },
-      "status": "closed",
-      "checked_at": "2026-12-20T11:43:46.525505+01:00",
+      "status": "open",
+      "checked_at": "2026-12-20T12:32:03.238673+01:00",
       "snow": {
         "mountain_cm": null,
         "valley_cm": null,
         "fresh_cm": null
       },
       "lifts": {
-        "open": 0,
-        "total": 15
+        "open": 12,
+        "total": 23
       },
       "slopes": {
-        "open": 0,
-        "total": 32,
-        "open_km": 0.0,
-        "total_km": 34,
+        "open": null,
+        "total": null,
+        "open_km": null,
+        "total_km": 100,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
-        "https://www.nieveleonsanisidro.com/"
+        "https://www.bardonecchiaski.com/",
+        "https://bollettini.aineva.it/"
       ],
       "source_details": {
         "conditions": [
           {
-            "url": "https://www.nieveleonsanisidro.com/",
+            "url": "https://www.bardonecchiaski.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://bollettini.aineva.it/",
             "attribution_required": null
           }
         ],
         "resort_info": []
+      }
+    },
+    {
+      "id": "autrans-meaudre",
+      "country": "fr",
+      "name": "Autrans-Méaudre",
+      "aliases": [
+        "Autrans",
+        "Méaudre",
+        "Vercors"
+      ],
+      "region": "Isère",
+      "location": {
+        "lat": 45.176,
+        "lon": 5.5442
       },
-      "details": "json/es/san-isidro.details.json",
-      "lift_history": "history/es/san-isidro.lifts.json"
+      "status": "open",
+      "checked_at": "2026-12-20T12:32:03.238739+01:00",
+      "snow": {
+        "mountain_cm": 25,
+        "valley_cm": 20,
+        "fresh_cm": 10
+      },
+      "lifts": {
+        "open": 6,
+        "total": 14
+      },
+      "slopes": {
+        "open": null,
+        "total": 23,
+        "open_km": null,
+        "total_km": null,
+        "open_km_estimated": false
+      },
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
+      "sources": [
+        "https://www.lumiplan.com/",
+        "https://station.autrans-meaudre.fr/",
+        "https://meteofrance.com/"
+      ],
+      "source_details": {
+        "conditions": [
+          {
+            "url": "https://www.lumiplan.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
+        "resort_info": [
+          {
+            "url": "https://station.autrans-meaudre.fr/",
+            "attribution_required": null
+          }
+        ]
+      },
+      "details": "json/fr/autrans-meaudre.details.json",
+      "lift_history": "history/fr/autrans-meaudre.lifts.json"
     },
     {
       "id": "hintertux",
@@ -19687,53 +19363,6 @@
       "lift_history": "history/it/frabosa-soprana.lifts.json"
     },
     {
-      "id": "roccaraso",
-      "country": "it",
-      "name": "Roccaraso - Rivisondoli",
-      "aliases": [
-        "Alto Sangro",
-        "Roccaraso",
-        "Rivisondoli",
-        "Aremogna",
-        "Pizzalto"
-      ],
-      "region": "Abruzzo",
-      "location": {
-        "lat": 41.832,
-        "lon": 14.0661
-      },
-      "status": "no_report",
-      "checked_at": "2026-12-20T09:40:57.538260+01:00",
-      "snow": {
-        "mountain_cm": null,
-        "valley_cm": null,
-        "fresh_cm": null
-      },
-      "lifts": {
-        "open": 0,
-        "total": 30
-      },
-      "slopes": {
-        "open": null,
-        "total": null,
-        "open_km": null,
-        "total_km": 67,
-        "open_km_estimated": false
-      },
-      "avalanche": null,
-      "sources": [],
-      "source_details": {
-        "conditions": [],
-        "resort_info": [
-          {
-            "url": "https://openskimap.org/",
-            "attribution_required": null
-          }
-        ]
-      },
-      "lift_history": "history/it/roccaraso.lifts.json"
-    },
-    {
       "id": "artesina",
       "country": "it",
       "name": "Artesina",
@@ -19789,58 +19418,6 @@
       },
       "details": "json/it/artesina.details.json",
       "lift_history": "history/it/artesina.lifts.json"
-    },
-    {
-      "id": "bardonecchia",
-      "country": "it",
-      "name": "Bardonecchia",
-      "aliases": [
-        "Colomion",
-        "Melezet",
-        "Jafferau"
-      ],
-      "region": "Piemonte",
-      "location": {
-        "lat": 45.0783,
-        "lon": 6.7032
-      },
-      "status": "no_report",
-      "checked_at": "2026-12-20T09:40:57.538319+01:00",
-      "snow": {
-        "mountain_cm": null,
-        "valley_cm": null,
-        "fresh_cm": null
-      },
-      "lifts": {
-        "open": 0,
-        "total": 23
-      },
-      "slopes": {
-        "open": null,
-        "total": null,
-        "open_km": null,
-        "total_km": 100,
-        "open_km_estimated": false
-      },
-      "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
-      },
-      "sources": [],
-      "source_details": {
-        "conditions": [
-          {
-            "url": "https://bollettini.aineva.it/",
-            "attribution_required": null
-          }
-        ],
-        "resort_info": [
-          {
-            "url": "https://www.bardonecchiaski.com/",
-            "attribution_required": null
-          }
-        ]
-      }
     },
     {
       "id": "valmalenco",
@@ -29097,62 +28674,6 @@
       "lift_history": "history/fr/le-collet-d-allevard.lifts.json"
     },
     {
-      "id": "autrans-meaudre",
-      "country": "fr",
-      "name": "Autrans-Méaudre",
-      "aliases": [
-        "Autrans",
-        "Méaudre",
-        "Vercors"
-      ],
-      "region": "Isère",
-      "location": {
-        "lat": 45.176,
-        "lon": 5.5442
-      },
-      "status": "no_report",
-      "checked_at": "2026-12-20T09:40:57.541780+01:00",
-      "snow": {
-        "mountain_cm": 25,
-        "valley_cm": 20,
-        "fresh_cm": 10
-      },
-      "lifts": {
-        "open": 0,
-        "total": 20
-      },
-      "slopes": {
-        "open": null,
-        "total": null,
-        "open_km": null,
-        "total_km": 24,
-        "open_km_estimated": false
-      },
-      "avalanche": {
-        "danger_level": 2,
-        "danger": "moderate"
-      },
-      "sources": [],
-      "source_details": {
-        "conditions": [
-          {
-            "url": "https://www.lumiplan.com/",
-            "attribution_required": true
-          },
-          {
-            "url": "https://meteofrance.com/",
-            "attribution_required": null
-          }
-        ],
-        "resort_info": [
-          {
-            "url": "https://openskimap.org/",
-            "attribution_required": null
-          }
-        ]
-      }
-    },
-    {
       "id": "lans-en-vercors",
       "country": "fr",
       "name": "Lans-en-Vercors",
@@ -36346,6 +35867,55 @@
       "lift_history": "history/sk/kubinska-hola.lifts.json"
     },
     {
+      "id": "velka-raca",
+      "country": "sk",
+      "name": "Snowparadise Veľká Rača Oščadnica",
+      "aliases": [
+        "Veľká Rača",
+        "Oščadnica",
+        "Dedovka",
+        "Marguška",
+        "Lalíky",
+        "Kysuce"
+      ],
+      "region": "Žilinský kraj",
+      "location": {
+        "lat": 49.4153,
+        "lon": 18.9206
+      },
+      "status": "open",
+      "checked_at": "2026-12-20T11:43:46.525114+01:00",
+      "snow": {
+        "mountain_cm": null,
+        "valley_cm": null,
+        "fresh_cm": null
+      },
+      "lifts": {
+        "open": 3,
+        "total": 8
+      },
+      "slopes": {
+        "open": 3,
+        "total": 16,
+        "open_km": 2.7,
+        "total_km": 13,
+        "open_km_estimated": false
+      },
+      "avalanche": null,
+      "sources": [],
+      "source_details": {
+        "conditions": [
+          {
+            "url": "https://www.snowparadise.sk/",
+            "attribution_required": null
+          }
+        ],
+        "resort_info": []
+      },
+      "details": "json/sk/velka-raca.details.json",
+      "lift_history": "history/sk/velka-raca.lifts.json"
+    },
+    {
       "id": "malino-brdo",
       "country": "sk",
       "name": "Ružomberok - Malinô Brdo",
@@ -36550,6 +36120,325 @@
           }
         ]
       }
+    },
+    {
+      "id": "valcianska-dolina",
+      "country": "sk",
+      "name": "Snowland - Valčianska dolina",
+      "aliases": [
+        "Valčianska dolina",
+        "Valča",
+        "Malá Fatra"
+      ],
+      "region": "Žilinský kraj",
+      "location": {
+        "lat": 49.0147,
+        "lon": 18.8083
+      },
+      "status": "open",
+      "checked_at": "2026-12-20T11:43:46.525374+01:00",
+      "snow": {
+        "mountain_cm": null,
+        "valley_cm": null,
+        "fresh_cm": null
+      },
+      "lifts": {
+        "open": 4,
+        "total": 7
+      },
+      "slopes": {
+        "open": 4,
+        "total": 8,
+        "open_km": 3.5,
+        "total_km": 6,
+        "open_km_estimated": false
+      },
+      "avalanche": null,
+      "sources": [],
+      "source_details": {
+        "conditions": [
+          {
+            "url": "https://snowland.sk/",
+            "attribution_required": null
+          }
+        ],
+        "resort_info": [
+          {
+            "url": "https://slovakia.travel/",
+            "attribution_required": null
+          }
+        ]
+      },
+      "details": "json/sk/valcianska-dolina.details.json",
+      "lift_history": "history/sk/valcianska-dolina.lifts.json"
+    },
+    {
+      "id": "ski-certov",
+      "country": "sk",
+      "name": "Ski Čertov Javorníky",
+      "aliases": [
+        "Čertov",
+        "Lazy pod Makytou",
+        "Javorníky"
+      ],
+      "region": "Trenčiansky kraj",
+      "location": {
+        "lat": 49.2792,
+        "lon": 18.2225
+      },
+      "status": "open",
+      "checked_at": "2026-12-20T11:43:46.525406+01:00",
+      "snow": {
+        "mountain_cm": 50,
+        "valley_cm": 30,
+        "fresh_cm": null
+      },
+      "lifts": {
+        "open": 3,
+        "total": 8
+      },
+      "slopes": {
+        "open": 3,
+        "total": 8,
+        "open_km": 0.6,
+        "total_km": 5,
+        "open_km_estimated": false
+      },
+      "avalanche": null,
+      "sources": [],
+      "source_details": {
+        "conditions": [
+          {
+            "url": "https://skicertov.sk/",
+            "attribution_required": null
+          }
+        ],
+        "resort_info": [
+          {
+            "url": "https://slovakia.travel/",
+            "attribution_required": null
+          }
+        ]
+      },
+      "details": "json/sk/ski-certov.details.json",
+      "lift_history": "history/sk/ski-certov.lifts.json"
+    },
+    {
+      "id": "jasenska-dolina",
+      "country": "sk",
+      "name": "Jasenská dolina",
+      "aliases": [
+        "Belá-Dulice",
+        "Veľká Fatra"
+      ],
+      "region": "Žilinský kraj",
+      "location": {
+        "lat": 49.0125,
+        "lon": 19.0097
+      },
+      "status": "open",
+      "checked_at": "2026-12-20T11:43:46.525429+01:00",
+      "snow": {
+        "mountain_cm": 40,
+        "valley_cm": 40,
+        "fresh_cm": null
+      },
+      "lifts": {
+        "open": 4,
+        "total": 5
+      },
+      "slopes": {
+        "open": null,
+        "total": 5,
+        "open_km": null,
+        "total_km": 4,
+        "open_km_estimated": false
+      },
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
+      "sources": [],
+      "source_details": {
+        "conditions": [
+          {
+            "url": "https://www.jasenskadolina.sk/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.laviny.sk/",
+            "attribution_required": null
+          }
+        ],
+        "resort_info": [
+          {
+            "url": "https://slovakia.travel/",
+            "attribution_required": null
+          }
+        ]
+      },
+      "details": "json/sk/jasenska-dolina.details.json",
+      "lift_history": "history/sk/jasenska-dolina.lifts.json"
+    },
+    {
+      "id": "martinky",
+      "country": "sk",
+      "name": "Winter Park Martinky",
+      "aliases": [
+        "Martinské hole",
+        "Martin",
+        "Malá Fatra"
+      ],
+      "region": "Žilinský kraj",
+      "location": {
+        "lat": 49.0942,
+        "lon": 18.8331
+      },
+      "status": "closed",
+      "checked_at": "2026-12-20T11:43:46.525445+01:00",
+      "snow": {
+        "mountain_cm": null,
+        "valley_cm": null,
+        "fresh_cm": null
+      },
+      "lifts": {
+        "open": 0,
+        "total": 6
+      },
+      "slopes": {
+        "open": 0,
+        "total": 12,
+        "open_km": 0.0,
+        "total_km": 13,
+        "open_km_estimated": false
+      },
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
+      "sources": [],
+      "source_details": {
+        "conditions": [
+          {
+            "url": "https://www.martinky.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.laviny.sk/",
+            "attribution_required": null
+          }
+        ],
+        "resort_info": [
+          {
+            "url": "https://slovakia.travel/",
+            "attribution_required": null
+          }
+        ]
+      },
+      "details": "json/sk/martinky.details.json",
+      "lift_history": "history/sk/martinky.lifts.json"
+    },
+    {
+      "id": "cicmany",
+      "country": "sk",
+      "name": "Javorinka Čičmany",
+      "aliases": [
+        "Čičmany",
+        "Strážovské vrchy"
+      ],
+      "region": "Žilinský kraj",
+      "location": {
+        "lat": 48.9517,
+        "lon": 18.5222
+      },
+      "status": "closed",
+      "checked_at": "2026-12-20T11:43:46.525461+01:00",
+      "snow": {
+        "mountain_cm": null,
+        "valley_cm": null,
+        "fresh_cm": null
+      },
+      "lifts": {
+        "open": 0,
+        "total": 5
+      },
+      "slopes": {
+        "open": 0,
+        "total": 4,
+        "open_km": 0.0,
+        "total_km": 5,
+        "open_km_estimated": false
+      },
+      "avalanche": null,
+      "sources": [],
+      "source_details": {
+        "conditions": [
+          {
+            "url": "https://www.cicmany-ski.sk/",
+            "attribution_required": null
+          }
+        ],
+        "resort_info": [
+          {
+            "url": "https://slovakia.travel/",
+            "attribution_required": null
+          }
+        ]
+      },
+      "details": "json/sk/cicmany.details.json",
+      "lift_history": "history/sk/cicmany.lifts.json"
+    },
+    {
+      "id": "opalisko",
+      "country": "sk",
+      "name": "Skicentrum Opalisko - Závažná Poruba",
+      "aliases": [
+        "Opalisko",
+        "Závažná Poruba",
+        "Liptovský Mikuláš",
+        "Nízke Tatry"
+      ],
+      "region": "Žilinský kraj",
+      "location": {
+        "lat": 49.0439,
+        "lon": 19.6392
+      },
+      "status": "open",
+      "checked_at": "2026-12-20T11:43:46.525475+01:00",
+      "snow": {
+        "mountain_cm": 60,
+        "valley_cm": 60,
+        "fresh_cm": null
+      },
+      "lifts": {
+        "open": 2,
+        "total": 5
+      },
+      "slopes": {
+        "open": 2,
+        "total": 5,
+        "open_km": 1.2,
+        "total_km": 4,
+        "open_km_estimated": false
+      },
+      "avalanche": null,
+      "sources": [],
+      "source_details": {
+        "conditions": [
+          {
+            "url": "https://skiopalisko.sk/",
+            "attribution_required": null
+          }
+        ],
+        "resort_info": [
+          {
+            "url": "https://slovakia.travel/",
+            "attribution_required": null
+          }
+        ]
+      },
+      "details": "json/sk/opalisko.details.json",
+      "lift_history": "history/sk/opalisko.lifts.json"
     },
     {
       "id": "myto-ski-bike",
@@ -50329,6 +50218,61 @@
       "lift_history": "history/es/boi-taull.lifts.json"
     },
     {
+      "id": "sierra-nevada",
+      "country": "es",
+      "name": "Sierra Nevada",
+      "aliases": [
+        "Cetursa Sierra Nevada",
+        "Pradollano",
+        "Granada"
+      ],
+      "region": "Andalucía",
+      "location": {
+        "lat": 37.0943,
+        "lon": -3.3991
+      },
+      "status": "open",
+      "checked_at": "2026-12-20T11:43:46.525489+01:00",
+      "snow": {
+        "mountain_cm": 40,
+        "valley_cm": 20,
+        "fresh_cm": null
+      },
+      "lifts": {
+        "open": 7,
+        "total": 23
+      },
+      "slopes": {
+        "open": 6,
+        "total": 142,
+        "open_km": 3.4,
+        "total_km": 112,
+        "open_km_estimated": true
+      },
+      "avalanche": null,
+      "sources": [],
+      "source_details": {
+        "conditions": [
+          {
+            "url": "https://sierranevada.es/",
+            "attribution_required": null
+          }
+        ],
+        "resort_info": [
+          {
+            "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/copyright",
+            "attribution_required": null
+          }
+        ]
+      },
+      "details": "json/es/sierra-nevada.details.json",
+      "lift_history": "history/es/sierra-nevada.lifts.json"
+    },
+    {
       "id": "astun-candanchu",
       "country": "es",
       "name": "Astún-Candanchú",
@@ -50655,6 +50599,51 @@
         "resort_info": []
       },
       "lift_history": "history/es/alto-campoo.lifts.json"
+    },
+    {
+      "id": "san-isidro",
+      "country": "es",
+      "name": "San Isidro",
+      "aliases": [
+        "Puebla de Lillo",
+        "León"
+      ],
+      "region": "Castilla y León",
+      "location": {
+        "lat": 43.064,
+        "lon": -5.358
+      },
+      "status": "closed",
+      "checked_at": "2026-12-20T11:43:46.525505+01:00",
+      "snow": {
+        "mountain_cm": null,
+        "valley_cm": null,
+        "fresh_cm": null
+      },
+      "lifts": {
+        "open": 0,
+        "total": 15
+      },
+      "slopes": {
+        "open": 0,
+        "total": 32,
+        "open_km": 0.0,
+        "total_km": 34,
+        "open_km_estimated": false
+      },
+      "avalanche": null,
+      "sources": [],
+      "source_details": {
+        "conditions": [
+          {
+            "url": "https://www.nieveleonsanisidro.com/",
+            "attribution_required": null
+          }
+        ],
+        "resort_info": []
+      },
+      "details": "json/es/san-isidro.details.json",
+      "lift_history": "history/es/san-isidro.lifts.json"
     },
     {
       "id": "leitariegos",
