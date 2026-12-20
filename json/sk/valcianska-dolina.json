@@ -14,8 +14,8 @@
     "lon": 18.8083
   },
   "website": "https://www.snowland.sk",
-  "status": "no_report",
-  "fetched_at": "2026-12-20T09:40:57.545314+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-20T11:43:46.525374+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,23 +27,65 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 4,
     "total": 7
   },
   "slopes": {
-    "open": null,
+    "open": 4,
     "total": 8,
-    "open_km": null,
+    "open_km": 3.5,
     "total_km": 6,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 1,
+      "total": 1
+    },
+    "drag_lift": {
+      "open": 2,
+      "total": 5
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 2,
+      "total": 3,
+      "open_km": 1.1,
+      "total_km": 2,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 2,
+      "total": 4,
+      "open_km": 2.4,
+      "total_km": 4,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
+      "total": 1,
+      "open_km": 0.0,
+      "total_km": 1,
+      "open_km_estimated": false
+    }
+  },
   "lifts_updated_at": null,
+  "details": "json/sk/valcianska-dolina.details.json",
+  "lift_history": "history/sk/valcianska-dolina.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://snowland.sk/",
+        "attribution_required": null
+      }
+    ],
     "resort_info": [
       {
         "url": "https://slovakia.travel/",
