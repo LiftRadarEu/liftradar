@@ -279,6 +279,8 @@ def osm_refs(feature: dict) -> set[str]:
         refs |= {p for part in name.split(",") if re.fullmatch(r"[a-z]\d{1,2}", p := fold(part).strip())}
     if feature.get("name") and re.fullmatch(r"\s*\d{1,3}[a-z]?\s*", feature["name"]):
         refs.add(feature["name"].strip().lower())  # a slope named only by its number
+    if re.fullmatch(r"[a-z]{1,2}\d{1,3}[a-z]?", code := fold(name).strip()):
+        refs.add(code)  # a line named only by its code, without a ref (Szczyrk's lifts "B5" and "C3")
     return refs
 
 
