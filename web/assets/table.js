@@ -31,7 +31,8 @@ const search = document.getElementById("search");
 const searchClear = document.getElementById("search-clear");
 closeOnOutside(/** @type {HTMLDetailsElement} */ (document.querySelector(".updated-menu")));
 const countryMenuNode = /** @type {HTMLDetailsElement} */ (document.getElementById("country"));
-const fnuggCreditLine = document.getElementById("fnugg-credit");
+// Under the table: the sources whose terms ask for a credit (attribution_required) that the resorts shown use.
+const creditLine = /** @type {HTMLElement} */ (document.getElementById("credits"));
 const regionSelect = document.getElementById("region");
 const statusGroup = document.getElementById("status");
 const count = document.getElementById("count");
@@ -74,6 +75,12 @@ outside.hidden = true;
 count.after(outside);
 let showAllPlaces = () => {};
 outside.addEventListener("click", () => showAllPlaces());
+// A search's matches in the place that the status chips or "More filters" leave out, as a button that clears those.
+const hiddenByFilters = el("button", { type: "button", class: "chip outside" });
+hiddenByFilters.hidden = true;
+outside.after(hiddenByFilters);
+let clearFilters = () => {};
+hiddenByFilters.addEventListener("click", () => clearFilters());
 // Statuses chosen with the chips; none chosen shows every resort.
 const shownStatuses = new Set();
 // Each status chip's count element, by status.
@@ -364,6 +371,10 @@ function filter() {
   const region = regionSelect.value;
   let shown = 0;
   let outsideShown = 0;
+  let filteredOut = 0;
+  // Each credited website's home page, with how many of the resorts shown use it.
+  /** @type {Map<string, number>} */
+  const credited = new Map();
   // A chip counts the resorts the other filters leave, whichever statuses are chosen.
   const totals = {};
   for (const tr of rows) {
@@ -371,15 +382,25 @@ function filter() {
     const inPlace = otherPlaces
       ? otherPlaces.countries.has(v.country) || otherPlaces.regions.has(`${v.country}:${v.regionName ?? ""}`)
       : (!country || v.country === country) && (!region || v.regionName === region);
-    const others =
-      (searchText.get(tr) ?? "").includes(query) && matchesAdvanced(/** @type {IndexResort} */ (resortOf.get(tr)));
+    const r = /** @type {IndexResort} */ (resortOf.get(tr));
+    const found = (searchText.get(tr) ?? "").includes(query);
+    const advancedOk = matchesAdvanced(r);
+    const others = found && advancedOk;
+    const statusOk = !shownStatuses.size || shownStatuses.has(v.status);
     const matches = inPlace && others;
-    if (query && !inPlace && others && (!shownStatuses.size || shownStatuses.has(v.status))) outsideShown++;
+    if (query && !inPlace && others && statusOk) outsideShown++;
+    if (query && inPlace && found && !(advancedOk && statusOk)) filteredOut++;
     if (matches) totals[v.status] = (totals[v.status] ?? 0) + 1;
-    tr.hidden = !matches || (shownStatuses.size > 0 && !shownStatuses.has(v.status));
-    if (!tr.hidden) shown++;
+    tr.hidden = !matches || !statusOk;
+    if (!tr.hidden) {
+      shown++;
+      for (const ref of [...r.source_details.conditions, ...r.source_details.resort_info])
+        if (ref.attribution_required) {
+          const home = `${new URL(ref.url).origin}/`;
+          credited.set(home, (credited.get(home) ?? 0) + 1);
+        }
+    }
     const line = aliasLines.get(tr);
-    const r = resortOf.get(tr);
     const alias = !tr.hidden && r ? matchedAlias(r, query) : null;
     if (line) {
       line.hidden = !alias;
@@ -404,10 +425,24 @@ function filter() {
       n: outsideShown,
       place: otherPlaces ? otherPlaceNames().join(", ") : placeName({ country, region }),
     });
+  hiddenByFilters.hidden = !filteredOut;
+  if (filteredOut) hiddenByFilters.textContent = t("{n} more hidden by filters →", { n: filteredOut });
   pin.update();
-  // fnugg's credit, with its data: all countries, or Norway.
-  fnuggCreditLine.hidden = Boolean(country) && country !== "no";
+  showCredits(credited);
   saveState();
+}
+
+/** @param {Map<string, number>} credited */
+function showCredits(credited) {
+  creditLine.hidden = !credited.size;
+  if (!credited.size) return;
+  const links = [...credited]
+    .sort(([a, n], [b, m]) => m - n || a.localeCompare(b))
+    .map(([home]) => el("a", { href: home }, new URL(home).hostname.replace(/^www\./, "")));
+  const [before, after = ""] = t("Data from, among others, {sources}. Each resort's page lists all its sources.").split(
+    "{sources}",
+  );
+  creditLine.replaceChildren(before, ...links.flatMap((link, i) => (i ? [", ", link] : [link])), after);
 }
 
 function saveState() {
@@ -494,6 +529,12 @@ function fillFilters(resorts) {
     statusGroup.append(chip);
   }
 
+  // The status chips and "More filters", not the search or the place.
+  clearFilters = () => {
+    shownStatuses.clear();
+    for (const chip of statusGroup.children) chip.setAttribute("aria-pressed", "false");
+    clearAdvanced();
+  };
   document.getElementById("reset").addEventListener("click", () => {
     search.value = "";
     regionSelect.value = "";

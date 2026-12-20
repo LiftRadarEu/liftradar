@@ -17,9 +17,9 @@
   "total": "gesamt",
   "Slopes": "Pisten",
   "Avalanche danger": "Lawinengefahr",
-  "Norwegian snow and lift data provided by <a href=\"https://fnugg.no\">fnugg</a>.": "Schnee- und Liftdaten für Norwegen stammen von <a href=\"https://fnugg.no\">fnugg</a>.",
+  "Data from, among others, {sources}. Each resort's page lists all its sources.": "Daten unter anderem von {sources}. Alle Quellen stehen auf der Seite jedes Skigebiets.",
   "No resorts match.": "Keine passenden Skigebiete.",
-  "Show all": "Alle anzeigen",
+  "Show all results": "Alle Ergebnisse anzeigen",
   "How to read the numbers": "So liest du die Zahlen",
   "index-updated": {
     "text": "Dreimal täglich aktualisiert, gegen 08:20, 09:40 und 13:40 Uhr MEZ. „Geprüft“ auf der Karte und den Skigebietsseiten ist der Zeitpunkt, zu dem wir den gezeigten Bericht gelesen haben; die letzte Änderung durch das Skigebiet kann Tage älter sein, solange nichts öffnet oder schließt, und wird nach 7 Tagen hervorgehoben.",
@@ -1073,6 +1073,10 @@
   "{n} more outside {place} →": {
     "one": "{n} weiteres außerhalb von {place} →",
     "other": "{n} weitere außerhalb von {place} →"
+  },
+  "{n} more hidden by filters →": {
+    "one": "{n} weiteres durch Filter ausgeblendet →",
+    "other": "{n} weitere durch Filter ausgeblendet →"
   },
   "Your region today": "Deine Region heute",
   "Season": "Saison",
