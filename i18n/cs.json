@@ -17,9 +17,9 @@
   "total": "celkem",
   "Slopes": "Sjezdovky",
   "Avalanche danger": "Lavinové nebezpečí",
-  "Norwegian snow and lift data provided by <a href=\"https://fnugg.no\">fnugg</a>.": "Data o sněhu a vlecích v Norsku poskytuje <a href=\"https://fnugg.no\">fnugg</a>.",
+  "Data from, among others, {sources}. Each resort's page lists all its sources.": "Data mimo jiné z {sources}. Všechny zdroje najdete na stránce každého střediska.",
   "No resorts match.": "Žádné středisko neodpovídá.",
-  "Show all": "Zobrazit vše",
+  "Show all results": "Zobrazit všechny výsledky",
   "How to read the numbers": "Jak číst čísla",
   "index-updated": {
     "text": "Aktualizace třikrát denně, kolem 8:20, 9:40 a 13:40 SEČ. „Zkontrolováno“ na mapě a na stránkách středisek je čas, kdy jsme zobrazené hlášení načetli; poslední změna od střediska může být o několik dní starší, když se nic neotvírá ani nezavírá, a po 7 dnech je zvýrazněna.",
@@ -1118,6 +1118,12 @@
     "few": "Ještě {n} výsledky mimo „{place}“ →",
     "many": "Ještě {n} výsledku mimo „{place}“ →",
     "other": "Ještě {n} výsledků mimo „{place}“ →"
+  },
+  "{n} more hidden by filters →": {
+    "one": "Ještě {n} výsledek skrytý filtry →",
+    "few": "Ještě {n} výsledky skryté filtry →",
+    "many": "Ještě {n} výsledku skrytého filtry →",
+    "other": "Ještě {n} výsledků skrytých filtry →"
   },
   "Your region today": "Váš region dnes",
   "Season": "Sezóna",

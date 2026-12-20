@@ -20,9 +20,9 @@
   "total": "totaal",
   "Slopes": "Pistes",
   "Avalanche danger": "Lawinegevaar",
-  "Norwegian snow and lift data provided by <a href=\"https://fnugg.no\">fnugg</a>.": "Noorse sneeuw- en liftgegevens van <a href=\"https://fnugg.no\">fnugg</a>.",
+  "Data from, among others, {sources}. Each resort's page lists all its sources.": "Gegevens onder meer van {sources}. De pagina van elk skigebied noemt al zijn bronnen.",
   "No resorts match.": "Geen skigebieden gevonden.",
-  "Show all": "Alles tonen",
+  "Show all results": "Alle resultaten tonen",
   "How to read the numbers": "Zo lees je de cijfers",
   "index-updated": {
     "text": "Drie keer per dag bijgewerkt, rond 08:20, 09:40 en 13:40 CET. &ldquo;Gecontroleerd&rdquo; op de kaart en de pagina's van skigebieden is wanneer we het getoonde bericht lazen; de laatste wijziging van het skigebied kan dagen ouder zijn zolang er niets open- of dichtgaat, en wordt na 7 dagen gemarkeerd.",
@@ -1079,6 +1079,10 @@
   "{n} more outside {place} →": {
     "one": "Nog {n} buiten {place} →",
     "other": "Nog {n} buiten {place} →"
+  },
+  "{n} more hidden by filters →": {
+    "one": "Nog {n} verborgen door filters →",
+    "other": "Nog {n} verborgen door filters →"
   },
   "Your region today": "Je regio vandaag",
   "Season": "Seizoen",

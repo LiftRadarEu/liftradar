@@ -855,6 +855,9 @@ tr:hover a.name {
   text-align: center;
   color: var(--muted);
 }
+.empty p {
+  margin: 0 0 12px;
+}
 
 .notes {
   margin-top: 8px;

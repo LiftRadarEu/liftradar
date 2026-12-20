@@ -20,9 +20,9 @@
   "total": "total",
   "Slopes": "Pistas",
   "Avalanche danger": "Peligro de aludes",
-  "Norwegian snow and lift data provided by <a href=\"https://fnugg.no\">fnugg</a>.": "Datos de nieve y remontes de Noruega proporcionados por <a href=\"https://fnugg.no\">fnugg</a>.",
+  "Data from, among others, {sources}. Each resort's page lists all its sources.": "Datos de, entre otros, {sources}. La página de cada estación indica todas sus fuentes.",
   "No resorts match.": "Ninguna estación coincide.",
-  "Show all": "Mostrar todo",
+  "Show all results": "Mostrar todos los resultados",
   "How to read the numbers": "Cómo leer las cifras",
   "index-updated": {
     "text": "Actualizado tres veces al día, hacia las 08:20, 09:40 y 13:40 CET. &ldquo;Consultado&rdquo;, en el mapa y en las páginas de las estaciones, es cuándo leímos el parte que se muestra; el último cambio de la estación puede ser de hace días mientras nada abre ni cierra, y se resalta pasados 7 días.",
@@ -1079,6 +1079,10 @@
   "{n} more outside {place} →": {
     "one": "{n} más fuera de {place} →",
     "other": "{n} más fuera de {place} →"
+  },
+  "{n} more hidden by filters →": {
+    "one": "{n} más oculto por los filtros →",
+    "other": "{n} más ocultos por los filtros →"
   },
   "Your region today": "Tu región hoy",
   "Season": "Temporada",
