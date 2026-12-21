@@ -999,3 +999,7 @@ section {
     grid-column: 3;
   }
 }
+/* The language's holiday page (scripts/holidays.mjs), under the trip finder's link while its holidays are near. */
+.trip-finder.holidays-link {
+  margin-top: 10px;
+}

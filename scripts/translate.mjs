@@ -25,6 +25,7 @@ import { runInNewContext } from "node:vm";
 // Imported by it too: it only uses this module's functions once both are loaded.
 import { writeAreaPages } from "./areas.mjs";
 import { writeCountryPages } from "./countries.mjs";
+import { writeHolidayPages } from "./holidays.mjs";
 import { writeResortImages } from "./og.mjs";
 import { writeResortPages } from "./resorts.mjs";
 
@@ -223,7 +224,7 @@ function namedProblems(strings, english) {
   return { outdated, unmarked };
 }
 
-// Translates every page, the country pages' template and the resort pages into each language, collecting what --check reports.
+// Translates every page, the country and holiday pages' templates and the resort pages into each language, collecting what --check reports.
 async function collect(all) {
   const seen = Object.fromEntries(all.map(({ language }) => [language, newSeen()]));
   for (const { language, strings } of all) {
@@ -231,6 +232,8 @@ async function collect(all) {
   }
   // The country pages' strings too, from their template and made-up resorts (countries.mjs).
   await writeCountryPages(null, null, { sample: true, seen });
+  // The holiday pages' (holidays.mjs), in the languages that have one.
+  writeHolidayPages(null, null, { sample: true, seen });
   // And the resort and area pages' (resorts.mjs, areas.mjs).
   await writeResortPages(null, null, { sample: true, seen });
   await writeAreaPages(null, null, { sample: true, seen });

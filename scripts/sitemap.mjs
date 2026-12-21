@@ -6,14 +6,15 @@
 // Every page in every language, at the address Cloudflare serves (without .html): the pages themselves,
 // each resort's own page (/resort/at/soelden, resorts.mjs; not its 3D map, whose canonical address is that page),
 // each ski area's own page (/area/sella-ronda, areas.mjs, for the groups of json/groups.json), each day's page of the
-// Today page (/changes/2026-11-28, changes.mjs) and
-// each country's page; the resort and area pages only where the build wrote them, a resort's with the day its status or
+// Today page (/changes/2026-11-28, changes.mjs),
+// each country's page and each language's holiday page (holidays.mjs, those not kept from search engines); the resort and area pages only where the build wrote them, a resort's with the day its status or
 // numbers last changed (lastmod). A page version with noindex (a translation still partly in English) is left out. robots.txt points here.
 
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { countryPaths } from "./countries.mjs";
+import { holidayPaths } from "./holidays.mjs";
 
 const SITE = "https://liftradar.eu";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -91,6 +92,10 @@ for (const language of languages) {
 
 // The country pages built (countries.mjs): those of the countries with resorts.
 for (const { code, path } of countryPaths()) if (countries.includes(code)) urls.push({ url: `${SITE}${path}` });
+// The holiday pages (holidays.mjs) that search engines may index, with the day of their data.
+for (const { path, indexed } of holidayPaths()) {
+  if (indexed) urls.push({ url: `${SITE}${path}`, lastmod: index.generated_at.slice(0, 10) });
+}
 
 const entries = urls
   .map(({ url, lastmod }) => `  <url><loc>${url}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ""}</url>`)

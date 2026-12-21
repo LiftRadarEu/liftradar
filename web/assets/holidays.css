@@ -1,0 +1,154 @@
+/* The holiday pages' own styles (scripts/holiday.html, DEVELOPMENT.md "Holiday pages"), after style.css and resort.css,
+   whose heading and cards they share. */
+
+/* One column of cards at every width (resort.css lets .stack's cards flow into its layout on narrow screens). */
+.holidays .stack {
+  display: grid;
+  margin-top: 20px;
+}
+.holidays .intro {
+  max-width: 70ch;
+  margin: 6px 0 0;
+  font-size: 1.05rem;
+}
+.holidays h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 4px;
+}
+.holidays h3 {
+  margin: 18px 0 4px;
+  font-size: 1.05rem;
+}
+.holidays .card > p.meta {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.holidays .more {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.holidays .more:hover {
+  text-decoration: underline;
+}
+
+/* The tables: the dates, the resorts and the weeks; scrolled sideways on a narrow screen rather than squeezed. */
+.table-wrap {
+  overflow-x: auto;
+}
+.holidays table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.holidays th,
+.holidays td {
+  padding: 8px 12px 8px 0;
+  font-size: 0.95rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.holidays thead th {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+/* A row's heading (the dates, the resort, the week) as text, not as resort.css's column labels. */
+.holidays tbody th {
+  color: var(--fg);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.holidays tr:last-child th,
+.holidays tr:last-child td {
+  border-bottom: 0;
+}
+.holidays tbody th .meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+.holidays td a,
+.holidays tbody th a {
+  text-decoration: none;
+}
+.holidays td a:hover,
+.holidays tbody th a:hover {
+  text-decoration: underline;
+}
+.destination td {
+  white-space: nowrap;
+}
+
+/* A period's state: on now, next, or over. */
+.state {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--chip);
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.state.now {
+  background: var(--open-bg);
+  color: var(--open);
+}
+.state.next {
+  color: var(--accent);
+}
+
+/* The weeks: each country whose schools are off, the page's own country first in weight; this week marked. */
+.crowds ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.crowds li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.crowds li b {
+  color: var(--fg);
+}
+.crowds li.home b {
+  color: var(--accent);
+}
+.crowds tr.this-week th {
+  color: var(--accent);
+}
+.crowds th {
+  white-space: nowrap;
+}
+
+.faq p {
+  max-width: 70ch;
+  margin: 0 0 8px;
+}
+
+/* The dates on one line, the period's state under them. */
+.holiday-dates tbody th {
+  white-space: nowrap;
+}
+.holiday-dates .state {
+  display: table;
+  margin: 4px 0 0;
+}

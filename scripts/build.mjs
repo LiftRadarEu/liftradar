@@ -95,9 +95,13 @@ const versioned = (text, version) => text.replace(/(assets\/[a-z0-9-]+\.(js|css)
 const unversionedLeft = (text) => /assets\/[^"?]+\.(js|css)"/.test(versioned(text, "check"));
 
 // Both stop the build below, and a deploy after every data update with it: `npm run check` finds them first, in
-// the files as they are (the pages, their scripts, and the country pages' template).
+// the files as they are (the pages, their scripts, and the country and holiday pages' templates).
 if (values.check) {
-  const pages = [...files(web, (f) => f.endsWith(".html")), join(root, "scripts", "country.html")];
+  const pages = [
+    ...files(web, (f) => f.endsWith(".html")),
+    join(root, "scripts", "country.html"),
+    join(root, "scripts", "holiday.html"),
+  ];
   const sources = [...pages, ...files(join(web, "assets"), (f) => f.endsWith(".js"))];
   const problems = [
     ...sources
@@ -162,6 +166,8 @@ node("changes.mjs", out);
 node("home.mjs", out);
 // Each country's page in each language, from the data's index (DEVELOPMENT.md "Country pages").
 node("countries.mjs", out);
+// Each language's holiday page, where it has one (DEVELOPMENT.md "Holiday pages").
+node("holidays.mjs", out);
 // Each resort's page in each language, at /resort/<country>/<id> (DEVELOPMENT.md "Resort pages"), and each ski
 // area's, at /area/<id>. The site links to them: without them it doesn't go out.
 // Each resort's preview image (og.mjs), before its pages, which name it as their og:image when it's there: in their own
