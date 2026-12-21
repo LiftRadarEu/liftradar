@@ -15,7 +15,10 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { builtPage } from "./changes.mjs";
+import { dataDay, escaped } from "./countries.mjs";
+import { holidayLink } from "./holidays.mjs";
 import { drawer, reader } from "./prerender.mjs";
+import { languages } from "./translate.mjs";
 
 /**
  * The page drawn from html (index.html in the language), with the data read by read (reader() of a site or data
@@ -31,7 +34,25 @@ export async function homePage(html, language, read) {
   const dated = updated
     ? html.replace('"@type": "Dataset", ', `"@type": "Dataset", "dateModified": ${JSON.stringify(updated)}, `)
     : html;
-  return builtPage(dated, result);
+  return withHolidays(builtPage(dated, result), language, read("json/index.json"));
+}
+
+// The language's holiday page (holidays.mjs) under the trip finder's link, while its holidays are near.
+/** @param {string} html @param {string} language @param {any} index */
+function withHolidays(html, language, index) {
+  const strings = languages().find((l) => l.language === language)?.strings ?? {};
+  const link = holidayLink(language, dataDay(index), strings);
+  if (!link) return html;
+  const icon =
+    '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>';
+  const card = [
+    `<a class="trip-finder holidays-link" href="${link.href}">`,
+    `<span class="icon">${icon}</span>`,
+    `<span class="text"><b>${escaped(link.title)}</b><span class="muted">${escaped(link.text)}</span></span>`,
+    '<span class="go">→</span>',
+    "</a>",
+  ].join("");
+  return html.replace(/(<a class="trip-finder" href="[^"]*">[\s\S]*?<\/a>)/, `$1\n  ${card}`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

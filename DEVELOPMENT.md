@@ -40,6 +40,8 @@ and the short way to run it, is in the [README](README.md).
   `/area/<group>` (built the same way; `area.html?g=<group>` sends the visitor there: a linked ski area or a pass from `json/groups.json`: its totals, its
   resorts ranked and on the map, its lifts and slopes, and its season so far, summed from the members' files),
   each country's page (`/austria`, `/de/oesterreich`…, a country at a glance; see [Country pages](#country-pages)),
+  each language's holiday page where it has one (`/pl/ferie-zimowe`: its country's school winter holidays and where the
+  snow is for them; see [Holiday pages](#holiday-pages)),
   `/today` (`today.html`: what changed since the day before in every resort, and `/changes/<day>` for each earlier day;
   see [Today page](#today-page)),
   `compare.html?r=<country>/<resort>,…` (two to four resorts side by side, `assets/compare.js`, drawn in the browser
@@ -276,7 +278,8 @@ is installed or updated, and then opens those links in the app without asking. A
 
 `scripts/sitemap.mjs` writes `sitemap.xml` on deploy, from the site as it goes out: every page in every language,
 each resort's own page (`/resort/<country>/<id>`; not its 3D map, whose canonical address is the resort's page), and each group's
-own page (`/area/<id>`), each day's page of the Today page (`/changes/<day>`), at the addresses without `.html`, the
+own page (`/area/<id>`), each day's page of the Today page (`/changes/<day>`), the holiday pages that may be indexed
+(with the data's day as `lastmod`; see [Holiday pages](#holiday-pages)), at the addresses without `.html`, the
 resort and area pages only where the build wrote them. A resort's page has a `lastmod`: the day of the last run whose
 status or numbers (open lifts, slopes, km, snow) differ from the run before, from its `history/` file, not the time
 of every run, which would make it worthless to search engines.
@@ -496,6 +499,37 @@ and the table, the resort and area pages, the home page and the table's list of 
 (`#country-pages` in `resorts.html`) is every country in `assets/countries.js`, by its name in the page's language: drawn
 on deploy by `scripts/lists.mjs`, and by `assets/table.js` when the page wasn't built. A link to
 `/<English slug>` in a page goes to the country's page in the page's language once translated (`translate.mjs`).
+
+## Holiday pages
+
+A language can have a page about its country's school winter holidays (`/pl/ferie-zimowe`, Poland's ferie): when they
+are, region by region, and where the snow is for them now, in the countries its people go to ski, with every country's
+holidays week by week (when the slopes are busiest) and three questions answered. It's for the searches around the
+holidays ("ferie 2027 gdzie jest śnieg"), which a country page doesn't answer.
+
+`scripts/holiday-dates.mjs` holds what's set by hand: each country's holidays in the season (`HOLIDAYS`: the periods
+with their regions, named in the pages' languages, the source and the day it was checked; `partial` where only some
+regions are listed), and the pages (`HOLIDAY_PAGES`: by language, the address in its folder, the countries whose
+holidays it's about, the countries whose resorts it shows, in its sections' order, and `indexed`). A language without
+a line there has no page. Update the dates once a year, when the ministries publish them (September), and `SEASON`
+with them; the addresses stay, the year is only in the titles.
+
+`scripts/holidays.mjs` builds the pages on deploy, after the country pages, from `scripts/holiday.html` (the site's
+header and footer, translated as the other pages) and `json/index.json` (with the ski tiles' `elevations.json` for the
+top of each resort, left out without them): drawn in Node as plain HTML, with no script of its own. The text is in
+`t("…")` there, translated in `i18n/<language>.json` as the other pages'. Each page has its title and description (the
+day's numbers in a sentence), its canonical address, the other languages' holiday pages as alternates (each about its
+own country's holidays, for the same question), and `BreadcrumbList` and `WebPage` (with the data's time as
+`dateModified`) as JSON-LD. Its dates table marks the period on now or next, each with a link to the trip finder for
+its dates (up to 14 days) in the countries the page shows; each country shows its open resorts with the most km of
+slopes open (`SHOWN`).
+
+A new language's page goes in with `indexed: false` (`noindex`, out of the sitemap) until someone other than whoever
+wrote it has read its text through: search engines take machine-written translations no one has checked for spam.
+`holidayLink()` is the page's link that the home page (`home.mjs`, under the trip finder's) and the pages of the
+countries it shows (`countries.mjs`, above the other countries) carry from November until its holidays' last day.
+`npm run dev` builds a page as it's asked for; `npm run check` builds them from made-up resorts, to validate them and
+count their strings. The sitemap lists the indexed ones, with the data's day.
 
 ## Resort pages
 
