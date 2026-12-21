@@ -503,7 +503,9 @@ on deploy by `scripts/lists.mjs`, and by `assets/table.js` when the page wasn't 
 ## Holiday pages
 
 A language can have a page about its countries' school winter holidays (`/pl/ferie-zimowe`, Poland's ferie;
-`/de/winterferien`, Germany's, Austria's and Switzerland's; `/cs/jarni-prazdniny`, Czechia's): when they
+`/de/winterferien`, Germany's, Austria's and Switzerland's; `/cs/jarni-prazdniny`, Czechia's;
+`/nl/voorjaarsvakantie`, the Netherlands' and Belgium's; `/fr/vacances-d-hiver`, France's, Belgium's and
+Switzerland's; `/half-term-skiing`, the UK's half term, with dates as written there): when they
 are, region by region, and where the snow is for them now, in the countries its people go to ski, with every country's
 holidays week by week (when the slopes are busiest) and three questions answered. It's for the searches around the
 holidays ("ferie 2027 gdzie jest śnieg"), which a country page doesn't answer.
@@ -511,7 +513,8 @@ holidays ("ferie 2027 gdzie jest śnieg"), which a country page doesn't answer.
 `scripts/holiday-dates.mjs` holds what's set by hand: each country's holidays in the season (`HOLIDAYS`: the periods
 with their regions, named in the pages' languages, the source (or a list of them) and the day it was checked, for whoever updates them, not shown on the pages; `partial` where only some
 regions are listed), and the pages (`HOLIDAY_PAGES`: by language, the address in its folder, the countries whose
-holidays it's about, the countries whose resorts it shows, in its sections' order, and `indexed`). A language without
+holidays it's about, the countries whose resorts it shows, in its sections' order, `indexed`, and a `title` and
+`heading` of its own where the holidays have a name the translations can't give, as English's half term). A language without
 a line there has no page. Update the dates once a year, when the ministries publish them (September), and `SEASON`
 with them; the addresses stay, the year is only in the titles.
 

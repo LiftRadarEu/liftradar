@@ -67,7 +67,7 @@ export function holidayLink(language, today, strings, seen = null) {
   const t = translator(language, strings, seen);
   return {
     href: `${prefix(language)}/${page.slug}`,
-    title: t("School winter holidays {year}: where is the snow?", { year: SEASON }),
+    title: t(page.title ?? "School winter holidays {year}: where is the snow?", { year: SEASON }),
     text: t("The holidays' dates and the resorts with the most open slopes now, country by country."),
   };
 }
@@ -85,18 +85,20 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
   const resorts = index?.resorts ?? [];
   const updated = index?.generated_at ?? new Date().toISOString();
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: ZONE }).format(new Date(updated));
-  const regionName = new Intl.DisplayNames([language], { type: "region" });
+  // English dates and times as in the UK, whose half term the English page is about.
+  const locale = language === "en" ? "en-GB" : language;
+  const regionName = new Intl.DisplayNames([locale], { type: "region" });
   const countryName = (/** @type {string} */ code) => regionName.of(code.toUpperCase()) ?? code;
-  const dates = new Intl.DateTimeFormat(language, { day: "numeric", month: "long", timeZone: "UTC" });
+  const dates = new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", timeZone: "UTC" });
   const range = (/** @type {string} */ from, /** @type {string} */ to) => dates.formatRange(day(from), day(to));
-  const when = new Intl.DateTimeFormat(language, {
+  const when = new Intl.DateTimeFormat(locale, {
     day: "numeric",
     month: "long",
     hour: "2-digit",
     minute: "2-digit",
     timeZone: ZONE,
   }).format(new Date(updated));
-  const number = new Intl.NumberFormat(language);
+  const number = new Intl.NumberFormat(locale);
   const regions = (/** @type {Record<string, string>} */ names) => names[language] ?? names.en;
   const slugs = countrySlugs();
   // style.css has the flags of the countries with resorts and of those whose holidays the pages name.
@@ -111,7 +113,8 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
 
   const homes = page.home;
   const year = SEASON;
-  const title = t("School winter holidays {year}: where is the snow?", { year });
+  // A page can name its holidays in its own words (title, heading): English, which has nothing to translate them to.
+  const title = t(page.title ?? "School winter holidays {year}: where is the snow?", { year });
 
   // Each destination's resorts: how many are open, and the open ones with the most km of slopes open.
   const byCountry = page.destinations.map((code) => {
@@ -257,7 +260,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     [
       t("Will there be snow during the holidays?"),
       t(
-        "No one can tell weeks ahead. This page shows what the resorts report today, and each resort's page has the weather for the next 14 days. Higher resorts keep their snow longer: late in February, look at the top of the slopes.",
+        "No one can tell weeks ahead. This page shows what the resorts report today, and each resort's page has the weather for the next 14 days. Higher-altitude resorts keep their snow longer: in late February, look at the top of the slopes.",
       ),
     ],
     [
@@ -280,9 +283,11 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     '<div class="stack">',
     '<section class="card holiday-dates" id="dates" aria-labelledby="dates-title">',
     `<h2 id="dates-title">${escaped(
-      homes.length === 1
-        ? t("School winter holidays {year} in {country}", { year, country: countryName(homes[0]) })
-        : t("School winter holidays {year}", { year }),
+      page.heading
+        ? t(page.heading, { year })
+        : homes.length === 1
+          ? t("School winter holidays {year} in {country}", { year, country: countryName(homes[0]) })
+          : t("School winter holidays {year}", { year }),
     )}</h2>`,
     ...homeTables,
     "</section>",
@@ -292,13 +297,13 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     `<p class="meta">${escaped(t("Week by week, whose schools are off. The Alps are busiest when several countries' holidays meet."))}</p>`,
     `<div class="table-wrap"><table><thead><tr><th scope="col">${escaped(t("Week"))}</th><th scope="col">${escaped(t("Holidays"))}</th></tr></thead><tbody>${weeks.join("")}</tbody></table></div>`,
     partial.length
-      ? `<p class="meta">${escaped(t("{countries}: only some regions; the others have other dates or no winter holidays.", { countries: partial.join(", ") }))}</p>`
+      ? `<p class="meta">${escaped(t("{countries}: only some regions; the others have other dates or no break then.", { countries: partial.join(", ") }))}</p>`
       : "",
     "</section>",
     '<section class="card faq" id="faq" aria-labelledby="faq-title">',
     `<h2 id="faq-title">${escaped(t("Questions"))}</h2>`,
     ...faq.map(([q, a]) => `<h3>${escaped(q)}</h3>\n<p>${escaped(a)}</p>`),
-    `<p><a href="resorts.html?status=open">${escaped(t("Open resorts, all of them"))} →</a> · <a href="about.html">${escaped(t("About the data"))} →</a></p>`,
+    `<p><a href="resorts.html?status=open">${escaped(t("All open resorts"))} →</a> · <a href="about.html">${escaped(t("About the data"))} →</a></p>`,
     "</section>",
     "</div>",
   ].join("\n");
