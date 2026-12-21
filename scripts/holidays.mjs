@@ -61,7 +61,8 @@ const lastDay = (language) =>
  */
 export function holidayLink(language, today, strings, seen = null) {
   const page = HOLIDAY_PAGES[language];
-  const last = page && lastDay(language);
+  // Not before search engines may index it: until then, its text hasn't been read through.
+  const last = page?.indexed && lastDay(language);
   if (!last || today < `${SEASON - 1}-11-01` || today > last) return null;
   const t = translator(language, strings, seen);
   return {
@@ -152,10 +153,10 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
 
   // The home countries' holidays: a row a period, the one on now (or next) marked, each with the trip finder for it.
   const finderCountries = page.destinations.join(",");
-  let marked = false;
   const states = { over: t("over"), now: t("on now"), next: t("next") };
   const homeTables = homes.map((code) => {
     const holidays = HOLIDAYS[code];
+    let marked = false;
     const rows = holidays.periods.map((p) => {
       let state = "";
       if (p.to < today) state = `<span class="state over">${escaped(states.over)}</span>`;
@@ -184,7 +185,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     return [
       homes.length > 1 ? `<h3>${flag(code)}${escaped(countryName(code))}</h3>` : "",
       '<div class="table-wrap"><table>',
-      `<thead><tr><th scope="col">${escaped(t("Dates"))}</th><th scope="col">${escaped(t("Where"))}</th><th scope="col"><span class="sr-only">${escaped(t("Find a resort"))}</span></th></tr></thead>`,
+      `<thead><tr><th scope="col">${escaped(t("Dates|holiday periods"))}</th><th scope="col">${escaped(t("Where|holiday regions"))}</th><th scope="col"><span class="sr-only">${escaped(t("Find a resort"))}</span></th></tr></thead>`,
       `<tbody>${rows.join("")}</tbody>`,
       "</table></div>",
     ].join("\n");
@@ -193,6 +194,8 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
   // A section a destination: its open resorts with the most km of slopes open.
   const km = (/** @type {number | null | undefined} */ n) =>
     n === null || n === undefined ? "–" : glued(`${number.format(n)} km`);
+  // Asked for here, so that the check counts it even when its made-up resorts are all open.
+  const none = t("No resort there is open yet.");
   const sections = byCountry.map(({ code, here, open, ranked }) => {
     const name = countryName(code);
     const rows = ranked.map((r) =>
@@ -218,7 +221,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
             `<tbody>${rows.join("")}</tbody>`,
             "</table></div>",
           ].join("")
-        : `<p>${escaped(t("No resort there is open yet."))}</p>`,
+        : `<p>${escaped(none)}</p>`,
       all ? `<a class="more" href="${all}">${escaped(t("All ski resorts: {country}", { country: name }))} →</a>` : "",
       "</section>",
     ].join("\n");
@@ -321,7 +324,8 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
       dateModified: updated,
     },
   ];
-  const others = Object.keys(HOLIDAY_PAGES);
+  // The pages search engines may index, for each other's alternates: a page kept from them has none.
+  const others = page.indexed ? Object.keys(HOLIDAY_PAGES).filter((l) => HOLIDAY_PAGES[l].indexed) : [];
   const head = [
     ...(page.indexed ? [] : ['<meta name="robots" content="noindex">']),
     `<title>${escaped(`${title} – LiftRadar`)}</title>`,
@@ -332,7 +336,9 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     `<link rel="canonical" href="${url}">`,
     // Each language's page is about its own country's holidays, but answers the same question.
     ...others.map((l) => `<link rel="alternate" hreflang="${l}" href="${pageUrl(l)}">`),
-    ...(HOLIDAY_PAGES.en ? [`<link rel="alternate" hreflang="x-default" href="${pageUrl("en")}">`] : []),
+    ...(page.indexed && HOLIDAY_PAGES.en?.indexed
+      ? [`<link rel="alternate" hreflang="x-default" href="${pageUrl("en")}">`]
+      : []),
     ...ld.map(
       (value) => `<script type="application/ld+json">${JSON.stringify(value).replaceAll("<", "\\u003c")}</script>`,
     ),
