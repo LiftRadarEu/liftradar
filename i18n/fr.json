@@ -181,6 +181,7 @@
   "all elevations": "toutes altitudes",
   "Problems: {list}": "Problèmes : {list}",
   "Avalanche bulletin": "Bulletin d'avalanches",
+  "What the levels mean": "Ce que signifient les niveaux",
   "Valid {from} – {until}": "Valide du {from} au {until}",
   "JSON URL": "URL du JSON",
   "Copy": "Copier",
@@ -319,6 +320,15 @@
     "text": "Le niveau (1&ndash;5) est le plus élevé de la journée dans la région d'alerte de la station, d'après le service officiel d'avalanches indiqué sur <a href=\"sources.html\">Sources des données</a>. C'est un résumé pour un point par station : une station à cheval sur deux régions n'en affiche donc qu'une. Lisez le bulletin complet avant de partir hors-piste.",
     "en": "bd9804c7"
   },
+  "about-avalanche-scale": {
+    "text": "Les niveaux sont ceux de l'<a href=\"https://www.avalanches.org/wp-content/uploads/2022/09/Echelle_de_danger_davalanche-EAWS.pdf\">échelle européenne de danger d'avalanche</a> (EAWS) et décrivent le danger hors des pistes préparées et sécurisées. En bref :",
+    "en": "2944ea6d"
+  },
+  "Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain.": "Neige généralement stable. En règle générale, seule une forte surcharge déclenche une avalanche, en de rares endroits de terrains extrêmes très raides.",
+  "A heavy load, such as a group of skiers, can trigger an avalanche on some steep slopes. Very large natural avalanches are unlikely.": "Une forte surcharge, comme un groupe de skieurs, peut déclencher une avalanche sur certaines pentes raides. De très grandes avalanches spontanées sont peu probables.",
+  "A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large natural avalanches are possible.": "Un seul skieur peut déclencher une avalanche, surtout sur les pentes raides décrites dans le bulletin. Quelques grandes avalanches spontanées sont possibles.",
+  "A single skier is likely to trigger an avalanche on many steep slopes. Many large natural avalanches are possible.": "Un seul skieur déclenchera probablement une avalanche sur de nombreuses pentes raides. De nombreuses grandes avalanches spontanées sont possibles.",
+  "Many very large natural avalanches are expected, even on moderately steep terrain.": "De nombreuses très grandes avalanches spontanées sont à attendre, même en terrain modérément raide.",
   "about-avalanche-missing": {
     "text": "Il manque hors saison, quand aucun bulletin n'est valide, et là où nous n'en avons aucun à lire : l'Autriche hors du Tyrol, la Finlande, la Suède, la Bulgarie, la Grèce, la Roumanie, la Sicile, les Apennins et les massifs moins élevés ailleurs, comme les moyennes montagnes allemandes, les Vosges ou le Pohorje slovène.",
     "en": "51bbfc4e"

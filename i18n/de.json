@@ -180,6 +180,7 @@
   "all elevations": "alle Höhenlagen",
   "Problems: {list}": "Probleme: {list}",
   "Avalanche bulletin": "Lawinenbericht",
+  "What the levels mean": "Was die Stufen bedeuten",
   "Valid {from} – {until}": "Gültig {from} – {until}",
   "JSON URL": "JSON-URL",
   "Copy": "Kopieren",
@@ -318,6 +319,15 @@
     "text": "Die Stufe (1&ndash;5) ist die höchste des Tages in der Warnregion des Skigebiets, vom offiziellen Lawinendienst, der unter <a href=\"sources.html\">Datenquellen</a> aufgeführt ist. Sie ist eine Zusammenfassung für einen Punkt je Skigebiet, ein Skigebiet in zwei Regionen zeigt also nur eine. Lies vor Touren abseits der Piste den vollständigen Lawinenbericht.",
     "en": "bd9804c7"
   },
+  "about-avalanche-scale": {
+    "text": "Die Stufen sind die der <a href=\"https://www.avalanches.org/wp-content/uploads/2022/09/Europaische_Lawinengefahrenskala-EAWS.pdf\">Europäischen Lawinengefahrenskala</a> (EAWS) und beschreiben die Gefahr abseits der präparierten, gesicherten Pisten. Kurz gefasst:",
+    "en": "2944ea6d"
+  },
+  "Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain.": "Schnee allgemein stabil. In der Regel löst nur eine große Belastung eine Lawine aus, an vereinzelten Stellen in sehr steilem, extremem Gelände.",
+  "A heavy load, such as a group of skiers, can trigger an avalanche on some steep slopes. Very large natural avalanches are unlikely.": "Eine große Belastung, etwa eine Skigruppe, kann an manchen Steilhängen eine Lawine auslösen. Sehr große spontane Lawinen sind unwahrscheinlich.",
+  "A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large natural avalanches are possible.": "Schon ein einzelner Skifahrer kann eine Lawine auslösen, vor allem an den im Lawinenbericht beschriebenen Steilhängen. Einzelne große spontane Lawinen sind möglich.",
+  "A single skier is likely to trigger an avalanche on many steep slopes. Many large natural avalanches are possible.": "Schon ein einzelner Skifahrer löst an vielen Steilhängen wahrscheinlich eine Lawine aus. Viele große spontane Lawinen sind möglich.",
+  "Many very large natural avalanches are expected, even on moderately steep terrain.": "Viele sehr große spontane Lawinen sind zu erwarten, auch in mäßig steilem Gelände.",
   "about-avalanche-missing": {
     "text": "Sie fehlt außerhalb der Saison, wenn kein Bericht gilt, und dort, wo wir keinen lesen können: in Österreich außerhalb Tirols, in Finnland, in Schweden, in Bulgarien, in Griechenland, in Rumänien, auf Sizilien, im Apennin und in niedrigeren Gebirgen anderswo, etwa den deutschen Mittelgebirgen, den Vogesen oder dem slowenischen Pohorje.",
     "en": "51bbfc4e"

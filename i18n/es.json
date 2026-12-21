@@ -183,6 +183,7 @@
   "all elevations": "todas las altitudes",
   "Problems: {list}": "Problemas: {list}",
   "Avalanche bulletin": "Boletín de aludes",
+  "What the levels mean": "Qué significan los niveles",
   "Valid {from} – {until}": "Válido {from} – {until}",
   "JSON URL": "URL del JSON",
   "Copy": "Copiar",
@@ -324,6 +325,15 @@
     "text": "El nivel (1&ndash;5) es el más alto del día en la región de aviso de la estación, según el servicio oficial de aludes indicado en <a href=\"sources.html\">Fuentes de datos</a>. Es un resumen para un solo punto por estación, así que una estación que abarca dos regiones muestra solo una. Lee el boletín completo antes de salir fuera de pista.",
     "en": "bd9804c7"
   },
+  "about-avalanche-scale": {
+    "text": "Los niveles son los de la <a href=\"https://www.avalanches.org/wp-content/uploads/2022/09/Escala_europea_peligro_aludes_EAWS.pdf\">escala europea de peligro de aludes</a> (EAWS) y describen el peligro fuera de las pistas preparadas y aseguradas. En resumen:",
+    "en": "2944ea6d"
+  },
+  "Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain.": "Nieve en general estable. Por lo común, solo una sobrecarga fuerte desencadena un alud, en puntos aislados de terreno extremo muy inclinado.",
+  "A heavy load, such as a group of skiers, can trigger an avalanche on some steep slopes. Very large natural avalanches are unlikely.": "Una sobrecarga fuerte, como un grupo de esquiadores, puede desencadenar un alud en algunas laderas inclinadas. Los aludes espontáneos muy grandes son improbables.",
+  "A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large natural avalanches are possible.": "Un solo esquiador puede desencadenar un alud, sobre todo en las laderas inclinadas que describe el boletín. Son posibles algunos aludes espontáneos grandes.",
+  "A single skier is likely to trigger an avalanche on many steep slopes. Many large natural avalanches are possible.": "Es probable que un solo esquiador desencadene un alud en muchas laderas inclinadas. Son posibles muchos aludes espontáneos grandes.",
+  "Many very large natural avalanches are expected, even on moderately steep terrain.": "Se esperan muchos aludes espontáneos muy grandes, incluso en terreno moderadamente inclinado.",
   "about-avalanche-missing": {
     "text": "Falta fuera de temporada, cuando no hay ningún boletín vigente, y donde no tenemos ninguno que leer: Austria fuera del Tirol, Finlandia, Suecia, Bulgaria, Grecia, Rumanía, Sicilia, los Apeninos y sierras más bajas de otros lugares, como las montañas medias de Alemania, los Vosgos o el Pohorje esloveno.",
     "en": "51bbfc4e"

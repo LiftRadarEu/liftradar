@@ -453,7 +453,8 @@ is in the source's language). What can be translated:
 Always edit the English; never the generated pages. Each marked block's English text is its key in the
 dictionary, so a changed block shows in English until it's translated, and can't show an outdated translation.
 `npm run check` lists what's missing and what's no longer used (the old text's entry, to replace), and fails
-if a translation loses a `{name}` or a tag.
+if a translation loses a `{name}` or a tag. A link to another site may have a different address on that site in a
+translation (the avalanche danger scale's PDF in each language, in `about.html`).
 
 A block over 200 characters (the long paragraphs of the text pages) has a name instead, `data-i18n="about-sources"`
 (the page and what the block is about), so a small edit doesn't mean pasting the whole paragraph again in each

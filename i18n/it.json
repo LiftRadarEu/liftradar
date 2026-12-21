@@ -181,6 +181,7 @@
   "all elevations": "tutte le quote",
   "Problems: {list}": "Problemi: {list}",
   "Avalanche bulletin": "Bollettino valanghe",
+  "What the levels mean": "Che cosa significano i gradi",
   "Valid {from} – {until}": "Valido {from} – {until}",
   "JSON URL": "URL del JSON",
   "Copy": "Copia",
@@ -319,6 +320,15 @@
     "text": "Il grado (1&ndash;5) è il più alto del giorno nella regione di allerta della stazione, dal servizio valanghe ufficiale indicato in <a href=\"sources.html\">Fonti dei dati</a>. È un riepilogo per un punto per stazione, quindi una stazione a cavallo di due regioni ne mostra solo una. Leggi il bollettino completo prima di andare fuori pista.",
     "en": "bd9804c7"
   },
+  "about-avalanche-scale": {
+    "text": "I gradi sono quelli della <a href=\"https://www.avalanches.org/wp-content/uploads/2022/09/Scala_del_pericolo_valanghe-EAWS.pdf\">scala europea del pericolo valanghe</a> (EAWS) e descrivono il pericolo fuori dalle piste preparate e messe in sicurezza. In breve:",
+    "en": "2944ea6d"
+  },
+  "Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain.": "Neve in genere stabile. Di norma solo un forte sovraccarico provoca una valanga, in punti isolati su terreno estremo molto ripido.",
+  "A heavy load, such as a group of skiers, can trigger an avalanche on some steep slopes. Very large natural avalanches are unlikely.": "Un forte sovraccarico, come un gruppo di sciatori, può provocare una valanga su alcuni pendii ripidi. Valanghe spontanee molto grandi sono improbabili.",
+  "A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large natural avalanches are possible.": "Anche un solo sciatore può provocare una valanga, soprattutto sui pendii ripidi descritti nel bollettino. Sono possibili alcune grandi valanghe spontanee.",
+  "A single skier is likely to trigger an avalanche on many steep slopes. Many large natural avalanches are possible.": "Anche un solo sciatore provoca probabilmente una valanga su molti pendii ripidi. Sono possibili molte grandi valanghe spontanee.",
+  "Many very large natural avalanches are expected, even on moderately steep terrain.": "Sono da aspettarsi molte valanghe spontanee molto grandi, anche su terreno moderatamente ripido.",
   "about-avalanche-missing": {
     "text": "Manca fuori stagione, quando nessun bollettino è valido, e dove non ne abbiamo da leggere: l'Austria fuori dal Tirolo, la Finlandia, la Svezia, la Bulgaria, la Grecia, la Romania, la Sicilia, l'Appennino e le catene più basse altrove, come le montagne medie tedesche, i Vosgi o il Pohorje sloveno.",
     "en": "51bbfc4e"

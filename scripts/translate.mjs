@@ -182,9 +182,10 @@ export function translatePage(page, language, strings, seen = newSeen(), source 
   return html;
 }
 
+// A link to another site may lead to its page or file in the translation's language: only the site has to match.
 const tags = (text) =>
   [...text.matchAll(/<[^>]+>/g)]
-    .map((match) => match[0])
+    .map((match) => match[0].replace(/(href="https:\/\/(?!liftradar\.eu)[^/"]+)[^"]*/, "$1"))
     .sort()
     .join();
 const placeholders = (text) =>
