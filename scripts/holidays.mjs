@@ -90,7 +90,9 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
   const regionName = new Intl.DisplayNames([locale], { type: "region" });
   const countryName = (/** @type {string} */ code) => regionName.of(code.toUpperCase()) ?? code;
   const dates = new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", timeZone: "UTC" });
-  const range = (/** @type {string} */ from, /** @type {string} */ to) => dates.formatRange(day(from), day(to));
+  // Italian writes a range's days with two digits ("06–10 febbraio"): days are written without their zero.
+  const range = (/** @type {string} */ from, /** @type {string} */ to) =>
+    dates.formatRange(day(from), day(to)).replace(/\b0(\d)/g, "$1");
   const when = new Intl.DateTimeFormat(locale, {
     day: "numeric",
     month: "long",

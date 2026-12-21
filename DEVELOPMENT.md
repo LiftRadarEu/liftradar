@@ -505,7 +505,8 @@ on deploy by `scripts/lists.mjs`, and by `assets/table.js` when the page wasn't 
 A language can have a page about its countries' school winter holidays (`/pl/ferie-zimowe`, Poland's ferie;
 `/de/winterferien`, Germany's, Austria's and Switzerland's; `/cs/jarni-prazdniny`, Czechia's;
 `/nl/voorjaarsvakantie`, the Netherlands' and Belgium's; `/fr/vacances-d-hiver`, France's, Belgium's and
-Switzerland's; `/half-term-skiing`, the UK's half term, with dates as written there): when they
+Switzerland's; `/it/settimana-bianca`, Italy's Carnevale and Easter; `/es/semana-blanca`, Spain's semana blanca and
+Semana Santa; `/half-term-skiing`, the UK's half term, with dates as written there): when they
 are, region by region, and where the snow is for them now, in the countries its people go to ski, with every country's
 holidays week by week (when the slopes are busiest) and three questions answered. It's for the searches around the
 holidays ("ferie 2027 gdzie jest śnieg"), which a country page doesn't answer.
