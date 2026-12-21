@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "snow-space-salzburg",
   "country": "at",
-  "fetched_at": "2026-12-21T08:21:33.777964+01:00",
+  "fetched_at": "2026-12-21T09:41:10.786385+01:00",
   "updated_at": null,
   "source": "https://www.skiamade.com/",
   "lifts": [
@@ -412,6 +412,21 @@
       "stations": null
     },
     {
+      "id": "lift-20-g-link-wagrain-130-personen",
+      "ref": null,
+      "name": "20 G-LINK Wagrain (130 Personen)",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2350,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1188,
+      "map_top_m": 1226,
+      "stations": null
+    },
+    {
       "id": "lift-21-grafenbergbahn-1",
       "ref": null,
       "name": "21 Grafenbergbahn 1",
@@ -517,21 +532,6 @@
       "stations": null
     },
     {
-      "id": "lift-20-g-link-wagrain-130-personen",
-      "ref": null,
-      "name": "20 G-LINK Wagrain (130 Personen)",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 2350,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1188,
-      "map_top_m": 1226,
-      "stations": null
-    },
-    {
       "id": "lift-tubingbahn",
       "ref": null,
       "name": "Tubingbahn",
@@ -559,21 +559,6 @@
       "top_m": null,
       "map_bottom_m": 1545,
       "map_top_m": 1804,
-      "stations": null
-    },
-    {
-      "id": "lift-hirschkogelbahn",
-      "ref": null,
-      "name": "Hirschkogelbahn",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 860,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1540,
-      "map_top_m": 1754,
       "stations": null
     },
     {
@@ -694,6 +679,21 @@
       "top_m": null,
       "map_bottom_m": 1273,
       "map_top_m": 1296,
+      "stations": null
+    },
+    {
+      "id": "lift-hirschkogelbahn",
+      "ref": null,
+      "name": "Hirschkogelbahn",
+      "type": "chairlift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 860,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1540,
+      "map_top_m": 1754,
       "stations": null
     },
     {

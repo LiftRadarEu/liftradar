@@ -18,7 +18,7 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.512630+01:00",
+  "fetched_at": "2026-12-21T09:41:07.295003+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 300,
@@ -77,7 +77,7 @@
         "name": "Balme Tour-Vallorcine",
         "elevation_m": 2270,
         "depth_cm": 100,
-        "fresh_cm": 70,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -103,19 +103,19 @@
     ]
   },
   "lifts": {
-    "open": 46,
+    "open": 53,
     "total": 65
   },
   "slopes": {
-    "open": 66,
+    "open": 83,
     "total": 124,
-    "open_km": 71.3,
+    "open_km": 92.7,
     "total_km": 139,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 2,
+      "open": 4,
       "total": 4
     },
     "carpet": {
@@ -123,11 +123,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 16,
+      "open": 19,
       "total": 21
     },
     "drag_lift": {
-      "open": 15,
+      "open": 17,
       "total": 27
     },
     "funicular": {
@@ -145,21 +145,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 39,
+      "open": 48,
       "total": 58,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 20,
+      "open": 27,
       "total": 48,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 7,
+      "open": 8,
       "total": 18,
       "open_km": null,
       "total_km": null,

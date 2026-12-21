@@ -14,20 +14,20 @@
   "website": "https://www.legrandbornand.com",
   "ski_region": "aravis",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.512567+01:00",
+  "fetched_at": "2026-12-21T09:41:07.294875+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 110,
-    "valley_cm": 5,
-    "fresh_cm": 30,
+    "mountain_cm": 130,
+    "valley_cm": 10,
+    "fresh_cm": 20,
     "last_snowfall": "2026-12-21",
-    "condition": "Douce",
-    "condition_type": "packed",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "VILLAGE",
         "elevation_m": 1000,
-        "depth_cm": 5,
+        "depth_cm": 10,
         "fresh_cm": 5,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -36,8 +36,8 @@
       {
         "name": "CHINAILLON",
         "elevation_m": 1300,
-        "depth_cm": 40,
-        "fresh_cm": 12,
+        "depth_cm": 55,
+        "fresh_cm": 16,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -54,16 +54,16 @@
       {
         "name": "MONT-LACHAT",
         "elevation_m": 2100,
-        "depth_cm": 110,
-        "fresh_cm": 30,
+        "depth_cm": 130,
+        "fresh_cm": 20,
         "temperature_c": null,
-        "condition": "Douce",
-        "condition_type": "packed"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       }
     ]
   },
   "lifts": {
-    "open": 17,
+    "open": 16,
     "total": 25
   },
   "slopes": {
@@ -79,7 +79,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 9,
+      "open": 8,
       "total": 10
     },
     "drag_lift": {

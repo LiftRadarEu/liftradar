@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "livigno",
   "country": "it",
-  "fetched_at": "2026-12-21T08:21:30.508941+01:00",
+  "fetched_at": "2026-12-21T09:41:07.289591+01:00",
   "updated_at": null,
   "source": "https://www.livigno.eu/",
   "lifts": [
@@ -172,6 +172,21 @@
       "stations": null
     },
     {
+      "id": "lift-carosello-3000-i",
+      "ref": null,
+      "name": "CAROSELLO 3000 I",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1020,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1879,
+      "map_top_m": 2225,
+      "stations": null
+    },
+    {
       "id": "lift-valandrea",
       "ref": null,
       "name": "VALANDREA",
@@ -184,6 +199,21 @@
       "top_m": null,
       "map_bottom_m": 1815,
       "map_top_m": 1895,
+      "stations": null
+    },
+    {
+      "id": "lift-planon",
+      "ref": null,
+      "name": "PLANON",
+      "type": "drag_lift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 910,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2348,
+      "map_top_m": 2559,
       "stations": null
     },
     {
@@ -397,21 +427,6 @@
       "stations": null
     },
     {
-      "id": "lift-carosello-3000-i",
-      "ref": null,
-      "name": "CAROSELLO 3000 I",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1020,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1879,
-      "map_top_m": 2225,
-      "stations": null
-    },
-    {
       "id": "lift-carosello-3000-ii",
       "ref": null,
       "name": "CAROSELLO 3000 II",
@@ -439,21 +454,6 @@
       "top_m": null,
       "map_bottom_m": 2223,
       "map_top_m": 2705,
-      "stations": null
-    },
-    {
-      "id": "lift-planon",
-      "ref": null,
-      "name": "PLANON",
-      "type": "drag_lift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 910,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2348,
-      "map_top_m": 2559,
       "stations": null
     },
     {

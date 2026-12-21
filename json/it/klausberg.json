@@ -17,12 +17,12 @@
   "website": "https://www.skiworldahrntal.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.508703+01:00",
+  "fetched_at": "2026-12-21T09:41:07.289291+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 140,
-    "valley_cm": 68,
-    "fresh_cm": 13,
+    "mountain_cm": 181,
+    "valley_cm": 72,
+    "fresh_cm": 54,
     "last_snowfall": "2026-12-20",
     "condition": null,
     "condition_type": null,
@@ -30,8 +30,8 @@
       {
         "name": "Valley station",
         "elevation_m": 1050,
-        "depth_cm": 68,
-        "fresh_cm": 10,
+        "depth_cm": 72,
+        "fresh_cm": 14,
         "temperature_c": -2.0,
         "condition": null,
         "condition_type": null
@@ -39,8 +39,8 @@
       {
         "name": "Kristallalm",
         "elevation_m": 1600,
-        "depth_cm": 115,
-        "fresh_cm": 12,
+        "depth_cm": 149,
+        "fresh_cm": 46,
         "temperature_c": -4.0,
         "condition": null,
         "condition_type": null
@@ -48,8 +48,8 @@
       {
         "name": "Moutain station K2",
         "elevation_m": 2510,
-        "depth_cm": 140,
-        "fresh_cm": 13,
+        "depth_cm": 181,
+        "fresh_cm": 54,
         "temperature_c": -6.5,
         "condition": null,
         "condition_type": null

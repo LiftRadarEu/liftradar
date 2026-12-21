@@ -17,7 +17,7 @@
   "website": "https://www.skicivetta.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.508421+01:00",
+  "fetched_at": "2026-12-21T09:41:07.288895+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,23 +29,23 @@
     "stations": []
   },
   "lifts": {
-    "open": 11,
+    "open": 16,
     "total": 23
   },
   "slopes": {
-    "open": 20,
+    "open": 28,
     "total": 48,
-    "open_km": 27.3,
+    "open_km": 40.9,
     "total_km": 64,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 5,
+      "open": 9,
       "total": 10
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 10
     },
     "gondola": {
@@ -55,16 +55,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 12,
+      "open": 18,
       "total": 25,
-      "open_km": 11.5,
+      "open_km": 21.2,
       "total_km": 27,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 7,
+      "open": 9,
       "total": 19,
-      "open_km": 14.3,
+      "open_km": 18.2,
       "total_km": 33,
       "open_km_estimated": false
     },
@@ -76,7 +76,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:00:06.152396+01:00",
+  "lifts_updated_at": "2026-12-21T09:20:15.099878+01:00",
   "details": "json/it/civetta.details.json",
   "lift_history": "history/it/civetta.lifts.json",
   "season": {

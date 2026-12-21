@@ -14,7 +14,7 @@
   },
   "website": "https://www.bernex.fr",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.852043+01:00",
+  "fetched_at": "2026-12-21T09:41:07.296111+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,29 +26,43 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
-    "total": 3
+    "open": 2,
+    "total": 10
   },
   "slopes": {
     "open": 2,
-    "total": 2,
-    "open_km": 16.0,
+    "total": 17,
+    "open_km": 0.7,
     "total_km": 16,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
       "open": 1,
-      "total": 1
+      "total": 3
     },
     "drag_lift": {
-      "open": 2,
-      "total": 2
+      "open": 1,
+      "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
       "open": 2,
+      "total": 7,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 8,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 0,
       "total": 2,
       "open_km": null,
       "total_km": null,
@@ -79,9 +93,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

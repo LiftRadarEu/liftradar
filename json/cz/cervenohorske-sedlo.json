@@ -15,7 +15,7 @@
   },
   "website": "https://cervenohorskesedlo.eu",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.511192+01:00",
+  "fetched_at": "2026-12-21T09:41:07.292356+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 2,
     "total": 7
   },
   "slopes": {
@@ -47,7 +47,7 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 5
     }
   },
@@ -85,7 +85,7 @@
       }
     ],
     "problems": [
-      "no_distanc_avalanche_problem"
+      "wet_snow"
     ],
     "published_at": "2026-12-21T08:05:00+01:00",
     "valid_from": "2026-12-21T08:05:00+01:00",

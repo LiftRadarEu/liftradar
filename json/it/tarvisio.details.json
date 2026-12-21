@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "tarvisio",
   "country": "it",
-  "fetched_at": "2026-12-21T08:21:30.509017+01:00",
-  "updated_at": "2026-12-21T07:11:05+01:00",
+  "fetched_at": "2026-12-21T09:41:07.289697+01:00",
+  "updated_at": "2026-12-21T09:37:51+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -377,7 +377,7 @@
       "name": "11 Florianca",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "preparation",
+      "status": "open",
       "length_m": 1700,
       "map_length_m": 1750,
       "map_bottom_m": 1318,
@@ -509,7 +509,7 @@
       "name": "Misconca",
       "difficulty": "difficult",
       "colour": null,
-      "status": "preparation",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 770,
       "map_bottom_m": 1555,

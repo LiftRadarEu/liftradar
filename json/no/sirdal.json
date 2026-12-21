@@ -14,26 +14,26 @@
     "lon": 6.8361
   },
   "website": "https://sirdalfjellpark.no",
-  "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.858343+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-21T09:41:07.306258+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 100,
-    "valley_cm": 0,
-    "fresh_cm": 0,
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Våt snø",
-    "condition_type": "wet",
+    "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 0,
     "total": 10
   },
   "slopes": {
-    "open": 1,
+    "open": 0,
     "total": 21,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 15,
     "open_km_estimated": false
   },
@@ -43,7 +43,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
@@ -59,21 +59,21 @@
     "easy": {
       "open": 0,
       "total": 16,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 4,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -109,9 +109,9 @@
     "problems": [
       "new_snow"
     ],
-    "published_at": "2026-12-19T15:28:22+01:00",
-    "valid_from": "2026-12-20T00:00:00+01:00",
-    "valid_until": "2026-12-20T23:59:59+01:00"
+    "published_at": "2026-12-20T15:31:44+01:00",
+    "valid_from": "2026-12-21T00:00:00+01:00",
+    "valid_until": "2026-12-21T23:59:59+01:00"
   },
   "source_details": {
     "conditions": [

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "arber",
   "country": "de",
-  "fetched_at": "2026-12-21T08:21:30.517225+01:00",
-  "updated_at": "2026-12-18T21:49:29+01:00",
+  "fetched_at": "2026-12-21T09:41:07.304010+01:00",
+  "updated_at": "2026-12-21T08:31:11+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -200,7 +200,7 @@
       "name": "I Weltcupstrecke",
       "difficulty": "difficult",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1140,
       "map_length_m": 1080,
       "map_bottom_m": 1053,

@@ -14,7 +14,7 @@
   "website": "https://www.ok-bergbahnen.com",
   "ski_region": "oberstdorf-kleinwalsertal",
   "status": "closed",
-  "fetched_at": "2026-12-20T13:41:41.856896+01:00",
+  "fetched_at": "2026-12-21T09:41:07.303940+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -59,11 +59,11 @@
     ],
     "problems": [
       "gliding_snow",
-      "persistent_weak_layers"
+      "wind_slab"
     ],
-    "published_at": "2026-12-19T17:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T17:00:00+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

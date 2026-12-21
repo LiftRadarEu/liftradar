@@ -13,16 +13,16 @@
     "lon": 7.0524
   },
   "website": "https://www.nuova13laghi.com",
-  "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.509837+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-21T09:41:07.290716+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 250,
-    "valley_cm": 150,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-11-19",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Partenza seggiovia Malzat",
@@ -45,19 +45,19 @@
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 0,
     "total": 5
   },
   "slopes": {
-    "open": 1,
+    "open": 0,
     "total": 16,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 12,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
@@ -65,34 +65,34 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 0,
       "total": 2,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 9,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 5,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T16:00:01.434000+01:00",
+  "lifts_updated_at": "2026-12-21T09:15:01.348000+01:00",
   "details": "json/it/prali.details.json",
   "lift_history": "history/it/prali.lifts.json",
   "season": null,

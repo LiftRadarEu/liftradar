@@ -15,21 +15,21 @@
   },
   "website": "https://www.areches-beaufort.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.852341+01:00",
+  "fetched_at": "2026-12-21T09:41:07.296607+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 155,
-    "valley_cm": 30,
-    "fresh_cm": 25,
-    "last_snowfall": "2026-12-20",
+    "mountain_cm": 160,
+    "valley_cm": 35,
+    "fresh_cm": 20,
+    "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
       {
         "name": "1200m",
         "elevation_m": 1200,
-        "depth_cm": 30,
-        "fresh_cm": 10,
+        "depth_cm": 35,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -37,8 +37,8 @@
       {
         "name": "2050m",
         "elevation_m": 2050,
-        "depth_cm": 155,
-        "fresh_cm": 25,
+        "depth_cm": 160,
+        "fresh_cm": 20,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -50,9 +50,9 @@
     "total": 14
   },
   "slopes": {
-    "open": 26,
+    "open": 24,
     "total": 33,
-    "open_km": 38.4,
+    "open_km": 35.9,
     "total_km": 50,
     "open_km_estimated": true
   },
@@ -76,7 +76,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 15,
+      "open": 14,
       "total": 16,
       "open_km": null,
       "total_km": null,
@@ -90,14 +90,14 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 2,
       "total": 5,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T12:33:01.309000+01:00",
+  "lifts_updated_at": "2026-12-21T09:40:01.443000+01:00",
   "details": "json/fr/areches-beaufort.details.json",
   "lift_history": "history/fr/areches-beaufort.lifts.json",
   "season": {
@@ -128,9 +128,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

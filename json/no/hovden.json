@@ -14,19 +14,19 @@
   },
   "website": "https://hovden.com/",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.518391+01:00",
+  "fetched_at": "2026-12-21T09:41:07.306285+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 15,
     "valley_cm": 20,
-    "fresh_cm": 2,
+    "fresh_cm": 8,
     "last_snowfall": null,
     "condition": "Faste og fine forhold",
     "condition_type": "packed",
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 8
   },
   "slopes": {
@@ -46,7 +46,7 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 5
     }
   },
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T11:48:47+01:00",
+  "lifts_updated_at": "2026-12-21T08:43:27+01:00",
   "details": "json/no/hovden.details.json",
   "lift_history": "history/no/hovden.lifts.json",
   "season": {

@@ -14,7 +14,7 @@
   },
   "website": "https://rtc-krvavec.si",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.521211+01:00",
+  "fetched_at": "2026-12-21T09:41:07.312147+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 37,
@@ -84,15 +84,45 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T08:18:00+01:00",
+  "lifts_updated_at": "2026-12-21T09:09:00+01:00",
   "details": "json/si/krvavec.details.json",
   "lift_history": "history/si/krvavec.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "SI-3",
+    "region": "Kamnik Alps",
+    "danger_level": 4,
+    "danger": "high",
+    "ratings": [
+      {
+        "level": "considerable",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "all_day"
+      },
+      {
+        "level": "high",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wet_snow",
+      "wind_slab"
+    ],
+    "published_at": "2026-12-20T17:00:00+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://rtc-krvavec.si/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://meteo.arso.gov.si/",
         "attribution_required": null
       }
     ],

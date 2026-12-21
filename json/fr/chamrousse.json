@@ -16,10 +16,10 @@
   },
   "website": "https://www.chamrousse.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.852541+01:00",
+  "fetched_at": "2026-12-21T09:41:07.297000+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 102,
+    "mountain_cm": 110,
     "valley_cm": 50,
     "fresh_cm": 20,
     "last_snowfall": "2026-12-20",
@@ -38,7 +38,7 @@
       {
         "name": "Sommets",
         "elevation_m": 2250,
-        "depth_cm": 102,
+        "depth_cm": 110,
         "fresh_cm": 20,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -47,13 +47,13 @@
     ]
   },
   "lifts": {
-    "open": 13,
+    "open": 11,
     "total": 14
   },
   "slopes": {
-    "open": 39,
+    "open": 19,
     "total": 45,
-    "open_km": 82.2,
+    "open_km": 44.8,
     "total_km": 90,
     "open_km_estimated": true
   },
@@ -63,11 +63,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 6,
+      "open": 5,
       "total": 7
     },
     "drag_lift": {
-      "open": 5,
+      "open": 4,
       "total": 5
     },
     "gondola": {
@@ -77,28 +77,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 23,
+      "open": 10,
       "total": 23,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 6,
       "total": 13,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 6,
+      "open": 3,
       "total": 9,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:36:57.598000+01:00",
+  "lifts_updated_at": "2026-12-21T09:40:37.009000+01:00",
   "details": "json/fr/chamrousse.details.json",
   "lift_history": "history/fr/chamrousse.lifts.json",
   "season": {
@@ -118,20 +118,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

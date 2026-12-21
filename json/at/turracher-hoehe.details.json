@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "turracher-hoehe",
   "country": "at",
-  "fetched_at": "2026-12-21T08:22:31.891291+01:00",
-  "updated_at": "2026-12-20T15:32:36+01:00",
+  "fetched_at": "2026-12-21T09:42:26.085046+01:00",
+  "updated_at": "2026-12-21T08:43:27+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -191,7 +191,7 @@
       "ref": null,
       "name": "Schafalmbahn",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1290,
       "capacity_per_hour": null,

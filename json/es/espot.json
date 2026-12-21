@@ -14,36 +14,36 @@
     "lon": 1.0885
   },
   "website": "https://pirineu365.cat/espot/inici/",
-  "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.520861+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-21T09:41:07.311455+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
-    "valley_cm": 10,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Polvo",
-    "condition_type": "powder",
+    "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 0,
     "total": 5
   },
   "slopes": {
-    "open": 5,
+    "open": 0,
     "total": 22,
-    "open_km": 6.2,
+    "open_km": 0.0,
     "total_km": 25,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "other": {
@@ -53,23 +53,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 0,
       "total": 12,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 6,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 4,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -115,11 +115,6 @@
         "attribution_required": null
       }
     ],
-    "resort_info": [
-      {
-        "url": "https://www.openstreetmap.org/copyright",
-        "attribution_required": null
-      }
-    ]
+    "resort_info": []
   }
 }

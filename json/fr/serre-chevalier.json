@@ -17,7 +17,7 @@
   },
   "website": "https://www.serre-chevalier.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.852299+01:00",
+  "fetched_at": "2026-12-21T09:41:07.296529+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 180,
@@ -57,13 +57,13 @@
     ]
   },
   "lifts": {
-    "open": 39,
+    "open": 44,
     "total": 57
   },
   "slopes": {
-    "open": 46,
+    "open": 49,
     "total": 82,
-    "open_km": 122.0,
+    "open_km": 130.5,
     "total_km": 250,
     "open_km_estimated": true
   },
@@ -77,11 +77,11 @@
       "total": 5
     },
     "chairlift": {
-      "open": 14,
+      "open": 18,
       "total": 20
     },
     "drag_lift": {
-      "open": 14,
+      "open": 15,
       "total": 26
     },
     "gondola": {
@@ -98,7 +98,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 12,
+      "open": 15,
       "total": 28,
       "open_km": null,
       "total_km": null,
@@ -112,7 +112,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:09:06.436000+01:00",
+  "lifts_updated_at": "2026-12-21T09:20:01.378000+01:00",
   "details": "json/fr/serre-chevalier.details.json",
   "lift_history": "history/fr/serre-chevalier.lifts.json",
   "season": {
@@ -130,22 +130,16 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "all_day"
-      },
-      {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

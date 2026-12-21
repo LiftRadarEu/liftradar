@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "le-sauze",
   "country": "fr",
-  "fetched_at": "2026-12-20T13:41:41.851666+01:00",
+  "fetched_at": "2026-12-21T09:41:07.295536+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -296,7 +296,7 @@
       "ref": null,
       "name": "Tapis débutant Pré-L'Adroit",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 150,
       "capacity_per_hour": null,

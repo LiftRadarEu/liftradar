@@ -15,21 +15,21 @@
   },
   "website": "https://www.puysaintvincent.com",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.512858+01:00",
+  "fetched_at": "2026-12-21T09:41:07.295444+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 158,
-    "valley_cm": 20,
-    "fresh_cm": 30,
-    "last_snowfall": "2026-12-20",
+    "mountain_cm": 164,
+    "valley_cm": 22,
+    "fresh_cm": 35,
+    "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
       {
         "name": "Station 1400",
         "elevation_m": 1400,
-        "depth_cm": 20,
-        "fresh_cm": 5,
+        "depth_cm": 22,
+        "fresh_cm": 6,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -37,8 +37,8 @@
       {
         "name": "Sommet",
         "elevation_m": 2700,
-        "depth_cm": 158,
-        "fresh_cm": 30,
+        "depth_cm": 164,
+        "fresh_cm": 35,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -46,8 +46,8 @@
       {
         "name": "Station 1600",
         "elevation_m": 1600,
-        "depth_cm": 57,
-        "fresh_cm": 26,
+        "depth_cm": 61,
+        "fresh_cm": 28,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -55,13 +55,13 @@
     ]
   },
   "lifts": {
-    "open": 11,
+    "open": 10,
     "total": 11
   },
   "slopes": {
-    "open": 36,
+    "open": 22,
     "total": 36,
-    "open_km": 75.0,
+    "open_km": 46.3,
     "total_km": 75,
     "open_km_estimated": true
   },
@@ -75,27 +75,27 @@
       "total": 8
     },
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 22,
+      "open": 13,
       "total": 22,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 7,
       "total": 11,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 2,
       "total": 3,
       "open_km": null,
       "total_km": null,

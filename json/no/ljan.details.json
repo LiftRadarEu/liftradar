@@ -2,11 +2,67 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ljan",
   "country": "no",
-  "fetched_at": "2026-12-20T13:41:41.859667+01:00",
-  "updated_at": null,
-  "source": null,
-  "lifts": null,
-  "slopes": null,
+  "fetched_at": "2026-12-21T09:41:07.308379+01:00",
+  "updated_at": "2025-11-19T22:22:55+01:00",
+  "source": "https://fnugg.no/ljan/",
+  "lifts": [
+    {
+      "id": "lift-hovedheisen",
+      "ref": null,
+      "name": "Hovedheisen",
+      "type": "other",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
+      "id": "lift-eilifkneika",
+      "ref": null,
+      "name": "Eilifkneika",
+      "type": "other",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    }
+  ],
+  "slopes": [
+    {
+      "id": "slope-hovedbakken",
+      "ref": null,
+      "name": "Hovedbakken",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-eilifkneika",
+      "ref": null,
+      "name": "Eilifkneika",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    }
+  ],
   "bottom": {
     "lat": 59.84771,
     "lon": 10.79303,

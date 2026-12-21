@@ -15,7 +15,7 @@
   },
   "website": "https://www.wiriehorn.ch",
   "status": "closed",
-  "fetched_at": "2026-12-20T13:41:41.844503+01:00",
+  "fetched_at": "2026-12-21T09:41:07.287269+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,8 +28,8 @@
       {
         "name": "Vorderstocken (SLF)",
         "elevation_m": 1791,
-        "depth_cm": 84,
-        "fresh_cm": 15,
+        "depth_cm": 96,
+        "fresh_cm": 2,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,8 +37,8 @@
       {
         "name": "Stockhorn (SLF)",
         "elevation_m": 1646,
-        "depth_cm": 78,
-        "fresh_cm": 14,
+        "depth_cm": 79,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -96,7 +96,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T09:30:00+01:00",
   "details": "json/ch/diemtigtal-wiriehorn.details.json",
   "lift_history": "history/ch/diemtigtal-wiriehorn.lifts.json",
   "season": {
@@ -125,11 +125,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -21,7 +21,7 @@
   "linked_area": "sella-ronda",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.508266+01:00",
+  "fetched_at": "2026-12-21T09:41:07.288677+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -70,13 +70,13 @@
     ]
   },
   "lifts": {
-    "open": 47,
+    "open": 48,
     "total": 53
   },
   "slopes": {
-    "open": 117,
+    "open": 118,
     "total": 124,
-    "open_km": 118.3,
+    "open_km": 120.9,
     "total_km": 130,
     "open_km_estimated": false
   },
@@ -90,7 +90,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 18,
+      "open": 19,
       "total": 21
     },
     "drag_lift": {
@@ -122,14 +122,14 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 11,
+      "open": 12,
       "total": 13,
-      "open_km": 11.6,
+      "open_km": 14.2,
       "total_km": 18,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T15:00:08.119327+01:00",
+  "lifts_updated_at": "2026-12-21T09:20:15.402595+01:00",
   "details": "json/it/val-gardena.details.json",
   "lift_history": "history/it/val-gardena.lifts.json",
   "season": {

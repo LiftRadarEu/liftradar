@@ -17,21 +17,21 @@
   "website": "https://www.la-plagne.com",
   "linked_area": "paradiski",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.850793+01:00",
+  "fetched_at": "2026-12-21T09:41:07.294231+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 151,
-    "valley_cm": 10,
-    "fresh_cm": 21,
-    "last_snowfall": "2026-12-20",
+    "mountain_cm": 168,
+    "valley_cm": 15,
+    "fresh_cm": 16,
+    "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
       {
         "name": "Station",
         "elevation_m": 2000,
-        "depth_cm": 90,
-        "fresh_cm": 21,
+        "depth_cm": 98,
+        "fresh_cm": 16,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -39,8 +39,8 @@
       {
         "name": "Village",
         "elevation_m": 1250,
-        "depth_cm": 10,
-        "fresh_cm": 10,
+        "depth_cm": 15,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": "Humide",
         "condition_type": "wet"
@@ -48,8 +48,8 @@
       {
         "name": "LIVE 3000",
         "elevation_m": 3000,
-        "depth_cm": 151,
-        "fresh_cm": 21,
+        "depth_cm": 168,
+        "fresh_cm": 16,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -61,9 +61,9 @@
     "total": 77
   },
   "slopes": {
-    "open": 99,
+    "open": 101,
     "total": 139,
-    "open_km": 154.1,
+    "open_km": 158.6,
     "total_km": 225,
     "open_km_estimated": true
   },
@@ -77,15 +77,15 @@
       "total": 5
     },
     "chairlift": {
-      "open": 28,
+      "open": 26,
       "total": 29
     },
     "drag_lift": {
-      "open": 18,
+      "open": 19,
       "total": 27
     },
     "gondola": {
-      "open": 10,
+      "open": 11,
       "total": 13
     }
   },
@@ -98,7 +98,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 15,
+      "open": 17,
       "total": 33,
       "open_km": null,
       "total_km": null,
@@ -136,9 +136,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

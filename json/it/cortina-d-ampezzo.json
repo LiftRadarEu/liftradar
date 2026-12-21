@@ -17,7 +17,7 @@
   "website": "https://www.skipasscortina.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.508226+01:00",
+  "fetched_at": "2026-12-21T09:41:07.288621+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,13 +29,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 15,
+    "open": 16,
     "total": 34
   },
   "slopes": {
-    "open": 27,
+    "open": 28,
     "total": 89,
-    "open_km": 34.9,
+    "open_km": 35.6,
     "total_km": 120,
     "open_km_estimated": true
   },
@@ -45,7 +45,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 10,
+      "open": 11,
       "total": 22
     },
     "drag_lift": {
@@ -59,14 +59,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 15,
+      "open": 14,
       "total": 36,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 13,
       "total": 40,
       "open_km": null,
       "total_km": null,
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T09:00:13.024230+01:00",
+  "lifts_updated_at": "2026-12-21T09:20:15.256352+01:00",
   "details": "json/it/cortina-d-ampezzo.details.json",
   "lift_history": "history/it/cortina-d-ampezzo.lifts.json",
   "season": {

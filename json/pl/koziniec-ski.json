@@ -15,11 +15,11 @@
   },
   "website": "https://koziniec-ski.pl",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.511594+01:00",
+  "fetched_at": "2026-12-21T09:41:07.292963+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
-    "valley_cm": 0,
+    "valley_cm": 60,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 5,
     "total": 6
   },
   "slopes": {
-    "open": 9,
+    "open": 7,
     "total": 9,
-    "open_km": 3.3,
+    "open_km": 2.6,
     "total_km": 4,
     "open_km_estimated": false
   },
@@ -47,15 +47,15 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 3,
+      "open": 2,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 8,
+      "open": 6,
       "total": 8,
-      "open_km": 2.8,
+      "open_km": 2.1,
       "total_km": 3,
       "open_km_estimated": false
     },

@@ -14,7 +14,7 @@
   },
   "website": "https://www.cari.swiss",
   "status": "closed",
-  "fetched_at": "2026-12-20T09:40:57.536006+01:00",
+  "fetched_at": "2026-12-21T09:41:07.287123+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,7 +28,7 @@
         "name": "in place",
         "elevation_m": null,
         "depth_cm": 40,
-        "fresh_cm": 40,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,7 +37,7 @@
         "name": "In the ski area below",
         "elevation_m": null,
         "depth_cm": 50,
-        "fresh_cm": 50,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,7 +46,7 @@
         "name": "In the ski area above",
         "elevation_m": null,
         "depth_cm": 70,
-        "fresh_cm": 70,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -90,11 +90,11 @@
   "avalanche": {
     "region_id": "CH-6115",
     "region": "Lower Valle Leventina",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -103,11 +103,11 @@
     "problems": [
       "persistent_weak_layers",
       "new_snow",
-      "wet_snow"
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

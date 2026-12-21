@@ -19,25 +19,25 @@
   "linked_area": "sella-ronda",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.508291+01:00",
+  "fetched_at": "2026-12-21T09:41:07.288711+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 40,
-    "valley_cm": 40,
+    "mountain_cm": 80,
+    "valley_cm": 50,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-26",
+    "last_snowfall": "2026-12-21",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 29,
+    "open": 31,
     "total": 37
   },
   "slopes": {
-    "open": 30,
+    "open": 32,
     "total": 64,
-    "open_km": 42.5,
+    "open_km": 45.7,
     "total_km": 64,
     "open_km_estimated": true
   },
@@ -47,15 +47,15 @@
       "total": 5
     },
     "chairlift": {
-      "open": 15,
+      "open": 17,
       "total": 18
     },
     "drag_lift": {
-      "open": 4,
+      "open": 3,
       "total": 6
     },
     "gondola": {
-      "open": 6,
+      "open": 7,
       "total": 7
     },
     "other": {
@@ -72,7 +72,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 20,
+      "open": 22,
       "total": 40,
       "open_km": null,
       "total_km": null,
@@ -93,7 +93,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T07:00:05.443867+01:00",
+  "lifts_updated_at": "2026-12-21T09:20:15.728863+01:00",
   "details": "json/it/val-di-fassa.details.json",
   "lift_history": "history/it/val-di-fassa.lifts.json",
   "season": {

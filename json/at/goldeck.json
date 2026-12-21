@@ -14,7 +14,7 @@
   },
   "website": "https://www.sportberg-goldeck.com",
   "status": "open",
-  "fetched_at": "2026-12-21T08:22:38.512083+01:00",
+  "fetched_at": "2026-12-21T09:42:35.449002+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -30,9 +30,9 @@
     "total": 6
   },
   "slopes": {
-    "open": 11,
+    "open": 12,
     "total": 21,
-    "open_km": 9.5,
+    "open_km": 10.3,
     "total_km": 27,
     "open_km_estimated": false
   },
@@ -63,9 +63,9 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 6,
+      "open": 7,
       "total": 9,
-      "open_km": 4.4,
+      "open_km": 5.2,
       "total_km": 11,
       "open_km_estimated": false
     },
@@ -84,7 +84,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T08:09:01+01:00",
+  "lifts_updated_at": "2026-12-21T08:47:18+01:00",
   "details": "json/at/goldeck.details.json",
   "lift_history": "history/at/goldeck.lifts.json",
   "season": null,

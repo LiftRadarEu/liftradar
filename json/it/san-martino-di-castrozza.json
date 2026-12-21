@@ -15,7 +15,7 @@
   "website": "https://www.sanmartino.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.508373+01:00",
+  "fetched_at": "2026-12-21T09:41:07.288831+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 14,
     "total": 24
   },
   "slopes": {
-    "open": 3,
+    "open": 27,
     "total": 42,
-    "open_km": 3.3,
+    "open_km": 30.1,
     "total_km": 48,
     "open_km_estimated": false
   },
@@ -43,34 +43,34 @@
       "total": 1
     },
     "carpet": {
-      "open": 0,
+      "open": 3,
       "total": 4
     },
     "chairlift": {
-      "open": 0,
+      "open": 5,
       "total": 11
     },
     "drag_lift": {
-      "open": 0,
+      "open": 3,
       "total": 4
     },
     "gondola": {
-      "open": 2,
+      "open": 3,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 17,
       "total": 21,
-      "open_km": 3.3,
+      "open_km": 15.2,
       "total_km": 20,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 9,
       "total": 17,
-      "open_km": 0.0,
+      "open_km": 14.3,
       "total_km": 25,
       "open_km_estimated": false
     },
@@ -82,14 +82,14 @@
       "open_km_estimated": false
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": 0.7,
       "total_km": 3,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T15:20:12.423911+01:00",
+  "lifts_updated_at": "2026-12-21T09:20:17.022193+01:00",
   "details": "json/it/san-martino-di-castrozza.details.json",
   "lift_history": "history/it/san-martino-di-castrozza.lifts.json",
   "season": {

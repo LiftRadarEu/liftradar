@@ -14,10 +14,10 @@
   },
   "website": "https://moosalp.ch",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.507648+01:00",
+  "fetched_at": "2026-12-21T09:41:07.287854+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
+    "mountain_cm": 30,
     "valley_cm": 10,
     "fresh_cm": 7,
     "last_snowfall": "2026-12-20",
@@ -36,7 +36,7 @@
       {
         "name": "Moosalp",
         "elevation_m": 2048,
-        "depth_cm": 20,
+        "depth_cm": 30,
         "fresh_cm": 7,
         "temperature_c": null,
         "condition": null,
@@ -88,7 +88,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-21T09:30:00+01:00",
   "details": "json/ch/moosalp.details.json",
   "lift_history": "history/ch/moosalp.lifts.json",
   "season": {

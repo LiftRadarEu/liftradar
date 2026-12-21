@@ -16,7 +16,7 @@
   },
   "website": "https://www.ax.ski/",
   "status": "open",
-  "fetched_at": "2026-12-20T09:40:57.542610+01:00",
+  "fetched_at": "2026-12-21T09:41:07.297034+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -47,13 +47,13 @@
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 2,
     "total": 21
   },
   "slopes": {
-    "open": 1,
+    "open": 3,
     "total": 38,
-    "open_km": 0.6,
+    "open_km": 2.4,
     "total_km": 51,
     "open_km_estimated": true
   },
@@ -63,7 +63,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 7
     },
     "drag_lift": {
@@ -77,7 +77,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 3,
       "total": 23,
       "open_km": null,
       "total_km": null,
@@ -98,7 +98,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T09:32:30.116000+01:00",
+  "lifts_updated_at": "2026-12-21T09:18:56.104000+01:00",
   "details": "json/fr/ax-3-domaines.details.json",
   "lift_history": "history/fr/ax-3-domaines.lifts.json",
   "season": {
@@ -112,26 +112,26 @@
   "avalanche": {
     "region_id": "FR-70",
     "region": "Haute-Ariège",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "low",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": 2000,
         "period": "all_day"
       },
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T17:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

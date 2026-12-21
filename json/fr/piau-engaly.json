@@ -14,7 +14,7 @@
   },
   "website": "https://www.piau-engaly.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.852325+01:00",
+  "fetched_at": "2026-12-21T09:41:07.296582+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 4,
     "total": 9
   },
   "slopes": {
-    "open": 4,
+    "open": 6,
     "total": 41,
-    "open_km": 1.5,
+    "open_km": 4.4,
     "total_km": 33,
     "open_km_estimated": true
   },
@@ -61,17 +61,17 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 4
     },
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 6,
       "total": 25,
       "open_km": null,
       "total_km": null,
@@ -92,7 +92,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:29:01.297000+01:00",
+  "lifts_updated_at": "2026-12-21T09:27:01.298000+01:00",
   "details": "json/fr/piau-engaly.details.json",
   "lift_history": "history/fr/piau-engaly.lifts.json",
   "season": null,
@@ -103,22 +103,16 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
         "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

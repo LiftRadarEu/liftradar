@@ -13,55 +13,55 @@
     "lon": 15.5868
   },
   "website": "https://www.skivrchlabi-knezice.cz",
-  "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.510987+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-21T09:41:07.292079+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 80,
-    "valley_cm": 30,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "mokrý",
-    "condition_type": "wet",
+    "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 0,
     "total": 7
   },
   "slopes": {
-    "open": 6,
+    "open": 0,
     "total": 9,
-    "open_km": 3.7,
+    "open_km": 0.0,
     "total_km": 6,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "drag_lift": {
-      "open": 3,
+      "open": 0,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 0,
       "total": 6,
-      "open_km": 2.5,
+      "open_km": 0.0,
       "total_km": 4,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 3,
-      "open_km": 1.1,
+      "open_km": 0.0,
       "total_km": 3,
       "open_km_estimated": false
     }

@@ -14,11 +14,11 @@
   },
   "website": "https://www.pralognan.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.852879+01:00",
+  "fetched_at": "2026-12-21T09:41:07.297595+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
-    "valley_cm": 50,
+    "mountain_cm": 70,
+    "valley_cm": 60,
     "fresh_cm": null,
     "last_snowfall": "2026-12-20",
     "condition": null,
@@ -27,7 +27,7 @@
       {
         "name": "Sommet station",
         "elevation_m": null,
-        "depth_cm": 60,
+        "depth_cm": 70,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -36,7 +36,7 @@
       {
         "name": "Centre station",
         "elevation_m": null,
-        "depth_cm": 50,
+        "depth_cm": 60,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -49,9 +49,9 @@
     "total": 12
   },
   "slopes": {
-    "open": 14,
+    "open": 15,
     "total": 24,
-    "open_km": 17.0,
+    "open_km": 16.0,
     "total_km": 26,
     "open_km_estimated": true
   },
@@ -71,14 +71,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 11,
+      "open": 10,
       "total": 12,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 5,
       "total": 7,
       "open_km": null,
       "total_km": null,
@@ -123,9 +123,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -18,13 +18,13 @@
   "website": "https://www.gstaad.ch",
   "ski_region": "gstaad",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.507386+01:00",
+  "fetched_at": "2026-12-21T09:41:07.287487+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 3,
     "valley_cm": 65,
-    "fresh_cm": 10,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": 5,
+    "last_snowfall": "2026-12-21",
     "condition": "mainly: hard / partially: powder",
     "condition_type": "hard",
     "stations": [
@@ -41,7 +41,7 @@
         "name": "In the ski area below",
         "elevation_m": null,
         "depth_cm": 45,
-        "fresh_cm": 10,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -50,7 +50,7 @@
         "name": "In the ski area above",
         "elevation_m": null,
         "depth_cm": 65,
-        "fresh_cm": 10,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -109,7 +109,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-21T09:34:00+01:00",
   "details": "json/ch/gstaad.details.json",
   "lift_history": "history/ch/gstaad.lifts.json",
   "season": null,

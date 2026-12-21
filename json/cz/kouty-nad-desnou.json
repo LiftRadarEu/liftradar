@@ -15,11 +15,11 @@
   },
   "website": "https://www.kouty.cz",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.511147+01:00",
+  "fetched_at": "2026-12-21T09:41:07.292293+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 150,
-    "valley_cm": 80,
+    "mountain_cm": 100,
+    "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": "zmrzlý",
@@ -92,7 +92,7 @@
       }
     ],
     "problems": [
-      "no_distanc_avalanche_problem"
+      "wet_snow"
     ],
     "published_at": "2026-12-21T08:05:00+01:00",
     "valid_from": "2026-12-21T08:05:00+01:00",

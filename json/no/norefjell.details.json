@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "norefjell",
   "country": "no",
-  "fetched_at": "2026-12-21T08:21:30.518284+01:00",
-  "updated_at": "2026-12-20T08:09:08+01:00",
+  "fetched_at": "2026-12-21T09:41:07.306084+01:00",
+  "updated_at": "2026-12-21T09:01:29+01:00",
   "source": "https://fnugg.no/norefjell/",
   "lifts": [
     {
@@ -335,7 +335,7 @@
       "name": "9. OL nedre",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 940,
       "map_bottom_m": 233,

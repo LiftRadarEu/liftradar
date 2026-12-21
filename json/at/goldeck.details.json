@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "goldeck",
   "country": "at",
-  "fetched_at": "2026-12-21T08:22:38.512083+01:00",
-  "updated_at": "2026-12-21T08:09:01+01:00",
+  "fetched_at": "2026-12-21T09:42:35.449002+01:00",
+  "updated_at": "2026-12-21T08:47:18+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -284,7 +284,7 @@
       "name": "11a Green Run Goldeckbahn",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 800,
       "map_length_m": 870,
       "map_bottom_m": 1779,

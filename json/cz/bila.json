@@ -14,11 +14,11 @@
   },
   "website": "https://www.skibila.cz",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.511225+01:00",
+  "fetched_at": "2026-12-21T09:41:07.292389+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
-    "valley_cm": 35,
+    "mountain_cm": 50,
+    "valley_cm": 30,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": "vlhký",
@@ -30,9 +30,9 @@
     "total": 7
   },
   "slopes": {
-    "open": 7,
+    "open": 6,
     "total": 9,
-    "open_km": 4.9,
+    "open_km": 4.2,
     "total_km": 6,
     "open_km_estimated": false
   },
@@ -52,9 +52,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 3,
       "total": 6,
-      "open_km": 2.3,
+      "open_km": 1.6,
       "total_km": 4,
       "open_km_estimated": false
     },

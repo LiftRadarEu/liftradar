@@ -15,7 +15,7 @@
   },
   "website": "https://www.aillons-margeriaz.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.853053+01:00",
+  "fetched_at": "2026-12-21T09:41:07.297887+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 9,
     "total": 10
   },
   "slopes": {
-    "open": 22,
+    "open": 26,
     "total": 29,
-    "open_km": 20.0,
+    "open_km": 21.4,
     "total_km": 23,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
@@ -47,13 +47,13 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 5,
+      "open": 6,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 21,
       "total": 23,
       "open_km": null,
       "total_km": null,
@@ -74,7 +74,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T10:26:00+01:00",
+  "lifts_updated_at": "2026-12-21T09:39:00+01:00",
   "details": "json/fr/aillons-margeriaz.details.json",
   "lift_history": "history/fr/aillons-margeriaz.lifts.json",
   "season": null,
@@ -98,9 +98,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -12,11 +12,11 @@
     "lon": 12.7712
   },
   "website": "https://www.idrehimmelfjall.se/",
-  "status": "no_report",
-  "fetched_at": "2026-12-19T13:41:56.848456+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-21T09:41:07.309448+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 71,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
@@ -25,11 +25,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 10,
     "total": 12
   },
   "slopes": {
-    "open": null,
+    "open": 20,
     "total": 31,
     "open_km": null,
     "total_km": null,
@@ -37,42 +37,44 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "other": {
-      "open": 0,
+      "open": 6,
       "total": 8
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": null,
+      "open": 16,
       "total": 25,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": null,
+      "open": 3,
       "total": 4,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": null,
+      "open": 1,
       "total": 2,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-04-13T08:09:00+02:00",
+  "lifts_updated_at": "2026-12-21T08:09:00+01:00",
+  "details": "json/se/idre-himmelfjall.details.json",
+  "lift_history": "history/se/idre-himmelfjall.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {

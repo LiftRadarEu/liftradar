@@ -16,21 +16,21 @@
   "website": "https://www.courchevel.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.512190+01:00",
+  "fetched_at": "2026-12-21T09:41:07.294114+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 119,
-    "valley_cm": 69,
-    "fresh_cm": 26,
-    "last_snowfall": "2026-12-20",
+    "mountain_cm": 125,
+    "valley_cm": 72,
+    "fresh_cm": 7,
+    "last_snowfall": "2026-12-21",
     "condition": null,
     "condition_type": null,
     "stations": [
       {
         "name": "COURCHEVEL CROISETTE",
         "elevation_m": 1850,
-        "depth_cm": 69,
-        "fresh_cm": 18,
+        "depth_cm": 72,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,8 +38,8 @@
       {
         "name": "SAULIRE",
         "elevation_m": 2700,
-        "depth_cm": 119,
-        "fresh_cm": 26,
+        "depth_cm": 125,
+        "fresh_cm": 7,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -47,19 +47,19 @@
     ]
   },
   "lifts": {
-    "open": 49,
+    "open": 42,
     "total": 57
   },
   "slopes": {
-    "open": 94,
+    "open": 87,
     "total": 114,
-    "open_km": 127.8,
+    "open_km": 119.3,
     "total_km": 150,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "carpet": {
@@ -67,7 +67,7 @@
       "total": 11
     },
     "chairlift": {
-      "open": 15,
+      "open": 9,
       "total": 16
     },
     "drag_lift": {
@@ -81,21 +81,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 57,
+      "open": 56,
       "total": 62,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 30,
+      "open": 27,
       "total": 40,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 7,
+      "open": 4,
       "total": 12,
       "open_km": null,
       "total_km": null,

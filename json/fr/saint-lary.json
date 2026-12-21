@@ -12,8 +12,8 @@
     "lon": 0.322
   },
   "website": "https://www.saintlary.com",
-  "status": "closed",
-  "fetched_at": "2026-12-20T13:41:41.852410+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-21T09:41:07.296711+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,57 +25,57 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 10,
     "total": 24
   },
   "slopes": {
-    "open": 0,
+    "open": 14,
     "total": 59,
-    "open_km": 0.0,
+    "open_km": 25.0,
     "total_km": 100,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 2
     },
     "chairlift": {
-      "open": 0,
+      "open": 5,
       "total": 10
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 9
     },
     "gondola": {
-      "open": 0,
+      "open": 2,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 12,
       "total": 33,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 15,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 11,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -98,22 +98,16 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
         "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [
@@ -129,6 +123,10 @@
     "resort_info": [
       {
         "url": "https://www.saintlary.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

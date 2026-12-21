@@ -13,16 +13,16 @@
     "lon": 9.3605
   },
   "website": "https://www.skilifte-tschappina.ch",
-  "status": "open",
-  "fetched_at": "2026-12-20T08:21:45.805417+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-21T09:41:07.288162+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
-    "valley_cm": 10,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-08",
-    "condition": "mainly: wet / partially: hard",
-    "condition_type": "wet",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "Im Ort",
@@ -45,19 +45,19 @@
     ]
   },
   "lifts": {
-    "open": 1,
+    "open": 0,
     "total": 4
   },
   "slopes": {
-    "open": 1,
+    "open": 0,
     "total": 11,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 25,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 4
     }
   },
@@ -65,19 +65,19 @@
     "easy": {
       "open": 0,
       "total": 3,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 8,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T06:43:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:08:00+01:00",
   "details": "json/ch/tschappina.details.json",
   "lift_history": "history/ch/tschappina.lifts.json",
   "season": {
@@ -109,9 +109,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

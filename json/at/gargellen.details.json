@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gargellen",
   "country": "at",
-  "fetched_at": "2026-12-21T08:21:30.505876+01:00",
-  "updated_at": "2026-12-19T16:37:36+01:00",
+  "fetched_at": "2026-12-21T09:41:07.285447+01:00",
+  "updated_at": "2026-12-21T09:12:13+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -56,7 +56,7 @@
       "ref": null,
       "name": "E Madrisa",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 180,
       "map_length_m": 220,
       "capacity_per_hour": 850,

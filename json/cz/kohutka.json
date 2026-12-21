@@ -14,62 +14,62 @@
     "lon": 18.23
   },
   "website": "https://www.kohutka.cz",
-  "status": "open",
-  "fetched_at": "2026-12-19T13:41:56.839027+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-21T09:41:07.292409+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
-    "valley_cm": 40,
-    "fresh_cm": 0,
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "mokrý",
-    "condition_type": "wet",
+    "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 0,
     "total": 7
   },
   "slopes": {
-    "open": 6,
+    "open": 0,
     "total": 10,
-    "open_km": 3.1,
+    "open_km": 0.0,
     "total_km": 7,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
-      "open": 2,
+      "open": 0,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 0,
       "total": 5,
-      "open_km": 1.8,
+      "open_km": 0.0,
       "total_km": 3,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 0,
       "total": 4,
-      "open_km": 0.4,
+      "open_km": 0.0,
       "total_km": 4,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 1,
-      "open_km": 0.8,
+      "open_km": 0.0,
       "total_km": 1,
       "open_km_estimated": false
     }

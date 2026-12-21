@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "skiwelt",
   "country": "at",
-  "fetched_at": "2026-12-21T08:22:56.693810+01:00",
+  "fetched_at": "2026-12-21T09:42:56.272047+01:00",
   "updated_at": null,
   "source": "https://skimap.skiwelt.at/",
   "lifts": [
@@ -2639,7 +2639,7 @@
       "name": "Astbergbahn Talabfahrt Viehap",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 770,
       "map_length_m": 1450,
       "map_bottom_m": 803,

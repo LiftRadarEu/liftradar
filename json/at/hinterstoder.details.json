@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hinterstoder",
   "country": "at",
-  "fetched_at": "2026-12-21T08:21:30.506128+01:00",
-  "updated_at": "2026-12-21T07:20:12+01:00",
+  "fetched_at": "2026-12-21T09:41:07.285748+01:00",
+  "updated_at": "2026-12-21T09:10:09+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "K 2000er Lift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "unknown",
       "length_m": null,
       "map_length_m": 630,
       "capacity_per_hour": 1168,

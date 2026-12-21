@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "cortina-d-ampezzo",
   "country": "it",
-  "fetched_at": "2026-12-21T08:21:30.508226+01:00",
-  "updated_at": "2026-12-20T09:00:13.024230+01:00",
+  "fetched_at": "2026-12-21T09:41:07.288621+01:00",
+  "updated_at": "2026-12-21T09:20:15.256352+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -683,7 +683,7 @@
       "ref": null,
       "name": "Tambres",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 790,
       "map_length_m": 830,
       "capacity_per_hour": 1800,
@@ -1101,18 +1101,6 @@
       "map_top_m": 2167
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:1_215872",
-      "ref": null,
-      "name": "Donarié",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 601,
-      "map_length_m": 660,
-      "map_bottom_m": 1046,
-      "map_top_m": 1146
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:1_1703176754",
       "ref": null,
       "name": "Donarié",
@@ -1123,6 +1111,18 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:1_215872",
+      "ref": null,
+      "name": "Donarié",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 601,
+      "map_length_m": 660,
+      "map_bottom_m": 1046,
+      "map_top_m": 1146
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:1_215873",
@@ -1274,7 +1274,7 @@
       "name": "Monti",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 550,
       "map_length_m": 590,
       "map_bottom_m": 1920,
@@ -1586,7 +1586,7 @@
       "name": "Slittone",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 636,
       "map_length_m": 570,
       "map_bottom_m": 2091,

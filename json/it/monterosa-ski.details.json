@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "monterosa-ski",
   "country": "it",
-  "fetched_at": "2026-12-21T08:21:30.508479+01:00",
-  "updated_at": "2026-12-20T09:40:00+01:00",
+  "fetched_at": "2026-12-21T09:41:07.288980+01:00",
+  "updated_at": "2026-12-21T08:00:00+01:00",
   "source": "https://www.lovevda.it/",
   "lifts": [
     {
@@ -458,7 +458,7 @@
       "name": "C11 DEL MONTE",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1650,
       "map_bottom_m": 1976,
@@ -950,7 +950,7 @@
       "name": "Skialp COLLE BETTA",
       "difficulty": "easy",
       "colour": "green",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

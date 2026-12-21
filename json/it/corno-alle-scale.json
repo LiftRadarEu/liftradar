@@ -13,8 +13,8 @@
     "lon": 10.8302
   },
   "website": "https://www.cornoallescale.org/",
-  "status": "closed",
-  "fetched_at": "2026-12-19T09:41:06.412239+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-21T09:41:07.291594+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,58 +30,25 @@
     "total": 6
   },
   "slopes": {
-    "open": 0,
-    "total": 15,
-    "open_km": 0.0,
+    "open": null,
+    "total": 11,
+    "open_km": null,
     "total_km": 12,
     "open_km_estimated": false
   },
-  "lifts_by_type": {
-    "carpet": {
-      "open": 0,
-      "total": 2
-    },
-    "chairlift": {
-      "open": 0,
-      "total": 4
-    }
-  },
-  "slopes_by_difficulty": {
-    "easy": {
-      "open": 0,
-      "total": 7,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "intermediate": {
-      "open": 0,
-      "total": 5,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    },
-    "difficult": {
-      "open": 0,
-      "total": 3,
-      "open_km": 0.0,
-      "total_km": null,
-      "open_km_estimated": false
-    }
-  },
+  "lifts_by_type": null,
+  "slopes_by_difficulty": null,
   "lifts_updated_at": null,
-  "details": "json/it/corno-alle-scale.details.json",
   "lift_history": "history/it/corno-alle-scale.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [
+    "conditions": [],
+    "resort_info": [
       {
         "url": "https://cornoallescale.org/",
         "attribution_required": null
-      }
-    ],
-    "resort_info": [
+      },
       {
         "url": "https://openskimap.org/",
         "attribution_required": null

@@ -14,7 +14,7 @@
   "website": "https://www.la-norma.fr",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.851111+01:00",
+  "fetched_at": "2026-12-21T09:41:07.294693+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -49,9 +49,9 @@
     "total": 13
   },
   "slopes": {
-    "open": 23,
+    "open": 25,
     "total": 30,
-    "open_km": 49.7,
+    "open_km": 51.5,
     "total_km": 65,
     "open_km_estimated": true
   },
@@ -82,7 +82,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 7,
+      "open": 9,
       "total": 13,
       "open_km": null,
       "total_km": null,
@@ -107,22 +107,22 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       },
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

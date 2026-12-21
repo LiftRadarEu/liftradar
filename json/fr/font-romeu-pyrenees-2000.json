@@ -15,7 +15,7 @@
   },
   "website": "https://font-romeu.fr",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.513715+01:00",
+  "fetched_at": "2026-12-21T09:41:07.297203+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 13,
+    "open": 15,
     "total": 24
   },
   "slopes": {
-    "open": 16,
+    "open": 22,
     "total": 41,
-    "open_km": 19.8,
+    "open_km": 27.6,
     "total_km": 46,
     "open_km_estimated": true
   },
@@ -43,11 +43,11 @@
       "total": 4
     },
     "chairlift": {
-      "open": 6,
+      "open": 7,
       "total": 9
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 10
     },
     "gondola": {
@@ -57,21 +57,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 11,
+      "open": 15,
       "total": 26,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 4,
       "total": 7,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 8,
       "open_km": null,
       "total_km": null,

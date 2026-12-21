@@ -15,7 +15,7 @@
   },
   "website": "https://www.leukerbad.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845014+01:00",
+  "fetched_at": "2026-12-21T09:41:07.287775+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -113,7 +113,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T09:30:00+01:00",
   "details": "json/ch/leukerbad-torrent.details.json",
   "lift_history": "history/ch/leukerbad-torrent.lifts.json",
   "season": {
@@ -131,22 +131,23 @@
   "avalanche": {
     "region_id": "CH-4211",
     "region": "Leukerbad - Lötschental",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [
