@@ -37,7 +37,7 @@ export async function homePage(html, language, read) {
   return withHolidays(builtPage(dated, result), language, read("json/index.json"));
 }
 
-// The language's holiday page (holidays.mjs) under the trip finder's link, while its holidays are near.
+// The language's holiday page (holidays.mjs) beside the trip finder's link, while its holidays are near.
 /** @param {string} html @param {string} language @param {any} index */
 function withHolidays(html, language, index) {
   const strings = languages().find((l) => l.language === language)?.strings ?? {};
@@ -52,7 +52,10 @@ function withHolidays(html, language, index) {
     '<span class="go">→</span>',
     "</a>",
   ].join("");
-  return html.replace(/(<a class="trip-finder" href="[^"]*">[\s\S]*?<\/a>)/, `$1\n  ${card}`);
+  return html.replace(
+    /(<a class="trip-finder" href="[^"]*">[\s\S]*?<\/a>)/,
+    `<div class="trip-links">\n  $1\n  ${card}\n  </div>`,
+  );
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
