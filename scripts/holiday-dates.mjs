@@ -64,7 +64,7 @@ export const HOLIDAYS = {
     ],
   },
   cz: {
-    source: "https://loudavymkrokem.cz/jarni-prazdniny-2027/",
+    source: "https://msmt.gov.cz/organizace-skolniho-roku",
     checked: "2026-12-21",
     periods: [
       {
@@ -830,25 +830,24 @@ export const HOLIDAYS = {
 /** @type {Record<string, HolidayPage>} */
 export const HOLIDAY_PAGES = {
   pl: { slug: "ferie-zimowe", home: ["pl"], destinations: ["pl", "sk", "cz", "at", "it"], indexed: true },
-  de: { slug: "winterferien", home: ["de", "at", "ch"], destinations: ["at", "it", "ch", "fr", "de"], indexed: false },
-  // The Czech dates are from a guide, not yet checked against the ministry's (MŠMT): check them before indexing.
-  cs: { slug: "jarni-prazdniny", home: ["cz"], destinations: ["cz", "at", "it", "sk", "pl"], indexed: false },
-  nl: { slug: "voorjaarsvakantie", home: ["nl", "be"], destinations: ["at", "fr", "it", "ch", "de"], indexed: false },
+  de: { slug: "winterferien", home: ["de", "at", "ch"], destinations: ["at", "it", "ch", "fr", "de"], indexed: true },
+  cs: { slug: "jarni-prazdniny", home: ["cz"], destinations: ["cz", "at", "it", "sk", "pl"], indexed: true },
+  nl: { slug: "voorjaarsvakantie", home: ["nl", "be"], destinations: ["at", "fr", "it", "ch", "de"], indexed: true },
   fr: {
     slug: "vacances-d-hiver",
     home: ["fr", "be", "ch"],
     destinations: ["fr", "ch", "it", "ad", "at", "es"],
-    indexed: false,
+    indexed: true,
   },
-  it: { slug: "settimana-bianca", home: ["it"], destinations: ["it", "at", "ch", "fr", "si"], indexed: false },
-  es: { slug: "semana-blanca", home: ["es"], destinations: ["ad", "es", "fr", "at", "it"], indexed: false },
+  it: { slug: "settimana-bianca", home: ["it"], destinations: ["it", "at", "ch", "fr", "si"], indexed: true },
+  es: { slug: "semana-blanca", home: ["es"], destinations: ["ad", "es", "fr", "at", "it"], indexed: true },
   // English has no translation to name its holidays in: its page names the UK's own, half term.
   en: {
     slug: "half-term-skiing",
     home: ["gb"],
     destinations: ["fr", "at", "it", "ch", "ad"],
-    indexed: false,
-    title: "February half term {year} snow report: where is the snow?",
+    indexed: true,
+    title: "Half term {year}: ski snow conditions and open resorts",
     heading: "February half term {year} in England and Wales",
   },
 };

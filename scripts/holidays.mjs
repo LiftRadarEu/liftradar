@@ -67,7 +67,7 @@ export function holidayLink(language, today, strings, seen = null) {
   const t = translator(language, strings, seen);
   return {
     href: `${prefix(language)}/${page.slug}`,
-    title: t(page.title ?? "School winter holidays {year}: where is the snow?", { year: SEASON }),
+    title: t(page.title ?? "School winter holidays {year}: snow conditions and open slopes", { year: SEASON }),
     text: t("The holidays' dates and the resorts with the most open slopes now, country by country."),
   };
 }
@@ -116,7 +116,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
   const homes = page.home;
   const year = SEASON;
   // A page can name its holidays in its own words (title, heading): English, which has nothing to translate them to.
-  const title = t(page.title ?? "School winter holidays {year}: where is the snow?", { year });
+  const title = t(page.title ?? "School winter holidays {year}: snow conditions and open slopes", { year });
 
   // Each destination's resorts: how many are open, and the open ones with the most km of slopes open.
   const byCountry = page.destinations.map((code) => {
