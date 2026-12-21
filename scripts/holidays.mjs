@@ -189,7 +189,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     });
     return [
       homes.length > 1 ? `<h3>${flag(code)}${escaped(countryName(code))}</h3>` : "",
-      '<div class="table-wrap"><table>',
+      '<div class="table-wrap"><table class="stacked">',
       `<thead><tr><th scope="col">${escaped(t("Dates|holiday periods"))}</th><th scope="col">${escaped(t("Where|holiday regions"))}</th><th scope="col"><span class="sr-only">${escaped(t("Find a resort"))}</span></th></tr></thead>`,
       `<tbody>${rows.join("")}</tbody>`,
       "</table></div>",
@@ -203,14 +203,16 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
   const none = t("No resort there is open yet.");
   const sections = byCountry.map(({ code, here, open, ranked }) => {
     const name = countryName(code);
+    // Each number with its column's name, which a phone shows beside it in place of the table's heading.
+    const labels = [t("Slopes open"), t("Lifts open"), t("Snow on the mountain"), t("Top of the slopes")].map(escaped);
     const rows = ranked.map((r) =>
       [
         "<tr>",
         `<th scope="row"><a href="resort/${r.country}/${r.id}">${escaped(r.name)}</a>${r.region ? `<span class="meta">${escaped(r.region)}</span>` : ""}</th>`,
-        `<td>${km(r.slopes?.open_km)}</td>`,
-        `<td>${r.lifts ? `${r.lifts.open}/${r.lifts.total}` : "–"}</td>`,
-        `<td>${r.snow.mountain_cm === null ? "–" : glued(`${r.snow.mountain_cm} cm`)}</td>`,
-        `<td>${top(r) === null ? "–" : glued(`${number.format(top(r))} m`)}</td>`,
+        `<td data-label="${labels[0]}">${km(r.slopes?.open_km)}</td>`,
+        `<td data-label="${labels[1]}">${r.lifts ? `${r.lifts.open}/${r.lifts.total}` : "–"}</td>`,
+        `<td data-label="${labels[2]}">${r.snow.mountain_cm === null ? "–" : glued(`${r.snow.mountain_cm} cm`)}</td>`,
+        `<td data-label="${labels[3]}">${top(r) === null ? "–" : glued(`${number.format(top(r))} m`)}</td>`,
         "</tr>",
       ].join(""),
     );
@@ -221,8 +223,8 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
       `<p class="meta">${escaped(t("Resorts open: {open} of {n}", { open: open.length, n: here.length }))}</p>`,
       ranked.length
         ? [
-            '<div class="table-wrap"><table>',
-            `<thead><tr><th scope="col">${escaped(t("Resort"))}</th><th scope="col">${escaped(t("Slopes open"))}</th><th scope="col">${escaped(t("Lifts open"))}</th><th scope="col">${escaped(t("Snow on the mountain"))}</th><th scope="col">${escaped(t("Top of the slopes"))}</th></tr></thead>`,
+            '<div class="table-wrap"><table class="resorts">',
+            `<thead><tr><th scope="col">${escaped(t("Resort"))}</th>${labels.map((l) => `<th scope="col">${l}</th>`).join("")}</tr></thead>`,
             `<tbody>${rows.join("")}</tbody>`,
             "</table></div>",
           ].join("")
@@ -297,7 +299,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     '<section class="card crowds" id="crowds" aria-labelledby="crowds-title">',
     `<h2 id="crowds-title">${escaped(t("When the slopes are busiest: school holidays across Europe"))}</h2>`,
     `<p class="meta">${escaped(t("Week by week, whose schools are off. The Alps are busiest when several countries' holidays meet."))}</p>`,
-    `<div class="table-wrap"><table><thead><tr><th scope="col">${escaped(t("Week"))}</th><th scope="col">${escaped(t("Holidays"))}</th></tr></thead><tbody>${weeks.join("")}</tbody></table></div>`,
+    `<div class="table-wrap"><table class="stacked"><thead><tr><th scope="col">${escaped(t("Week"))}</th><th scope="col">${escaped(t("Holidays"))}</th></tr></thead><tbody>${weeks.join("")}</tbody></table></div>`,
     partial.length
       ? `<p class="meta">${escaped(t("{countries}: only some regions; the others have other dates or no break then.", { countries: partial.join(", ") }))}</p>`
       : "",

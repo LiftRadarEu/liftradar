@@ -37,7 +37,7 @@
   text-decoration: underline;
 }
 
-/* The tables: the dates, the resorts and the weeks; scrolled sideways on a narrow screen rather than squeezed. */
+/* The tables: the dates, the resorts and the weeks; laid out anew on a phone (below), scrolled only if still too wide. */
 .table-wrap {
   overflow-x: auto;
 }
@@ -120,11 +120,11 @@
   list-style: none;
 }
 .crowds li {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 6px;
   color: var(--muted);
   font-size: 0.9rem;
+}
+.crowds li .flag {
+  margin-right: 6px;
 }
 .crowds li b {
   color: var(--fg);
@@ -152,4 +152,99 @@
 }
 .holiday-dates .state {
   vertical-align: 1px;
+}
+
+/* The resorts' numbers to the right, under headings to the right, so their digits line up. */
+.holidays table.resorts td,
+.holidays table.resorts thead th:not(:first-child) {
+  text-align: right;
+}
+.holidays table.resorts th,
+.holidays table.resorts td {
+  padding-right: 0;
+  padding-left: 12px;
+}
+.holidays table.resorts th:first-child {
+  padding-left: 0;
+}
+.holidays tbody tr:hover {
+  background: color-mix(in srgb, var(--accent) 5%, transparent);
+}
+
+/* On a phone the tables fit the card instead of scrolling: the dates and the weeks one row under the other, each
+   row's heading above its cells; a resort's name over its four numbers, each number under its column's name. */
+@media (max-width: 640px) {
+  .holidays table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .holidays table.stacked tr {
+    display: block;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .holidays table.stacked tr:last-child {
+    border-bottom: 0;
+  }
+  .holidays table.stacked th,
+  .holidays table.stacked td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+  .holidays table.stacked td {
+    margin-top: 4px;
+    white-space: normal;
+  }
+  .holidays table.stacked td:empty {
+    display: none;
+  }
+  .holidays table.resorts tr {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .holidays table.resorts tr:last-child {
+    border-bottom: 0;
+  }
+  .holidays table.resorts th,
+  .holidays table.resorts td {
+    padding: 0;
+    border: 0;
+    text-align: left;
+  }
+  .holidays table.resorts tbody th {
+    grid-column: 1 / -1;
+  }
+  .holidays table.resorts tbody th .meta {
+    display: inline;
+    margin-left: 6px;
+  }
+  .holidays table.resorts td {
+    font-weight: 600;
+  }
+  .holidays table.resorts td::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--muted);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    white-space: normal;
+  }
+  .holidays tbody tr:hover {
+    background: none;
+  }
+  /* A country a line, so that its regions wrap under it rather than beside the next country. */
+  .crowds ul {
+    display: grid;
+    gap: 4px;
+  }
 }
