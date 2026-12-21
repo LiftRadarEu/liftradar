@@ -14,12 +14,12 @@
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845763+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508184+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 64,
-    "valley_cm": null,
-    "fresh_cm": 2,
+    "mountain_cm": 72,
+    "valley_cm": 47,
+    "fresh_cm": 12,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -27,8 +27,17 @@
       {
         "name": "Madrisa (SLF)",
         "elevation_m": 2147,
-        "depth_cm": 64,
-        "fresh_cm": 2,
+        "depth_cm": 72,
+        "fresh_cm": 11,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Klosters KW (SLF)",
+        "elevation_m": 1190,
+        "depth_cm": 47,
+        "fresh_cm": 12,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -101,23 +110,23 @@
   "avalanche": {
     "region_id": "CH-5111",
     "region": "Northern Prättigau",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "persistent_weak_layers",
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

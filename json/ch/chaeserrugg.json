@@ -15,12 +15,12 @@
   },
   "website": "https://www.chaeserrugg.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.844384+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507125+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 110,
+    "mountain_cm": 120,
     "valley_cm": null,
-    "fresh_cm": 10,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-20",
     "condition": null,
     "condition_type": null,
@@ -28,8 +28,8 @@
       {
         "name": "Chäserrugg",
         "elevation_m": 2262,
-        "depth_cm": 110,
-        "fresh_cm": 10,
+        "depth_cm": 120,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -103,7 +103,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T08:37:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:12:00+01:00",
   "details": "json/ch/chaeserrugg.details.json",
   "lift_history": "history/ch/chaeserrugg.lifts.json",
   "season": null,
@@ -121,11 +121,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -18,7 +18,7 @@
   "website": "https://www.rittnerhorn.com/",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.846651+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508849+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -33,7 +33,7 @@
         "elevation_m": null,
         "depth_cm": 30,
         "fresh_cm": 5,
-        "temperature_c": 0.5,
+        "temperature_c": -1.7,
         "condition": null,
         "condition_type": null
       },
@@ -42,18 +42,18 @@
         "elevation_m": null,
         "depth_cm": 40,
         "fresh_cm": 20,
-        "temperature_c": -1.2,
+        "temperature_c": -4.4,
         "condition": null,
         "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 1,
+    "open": 3,
     "total": 3
   },
   "slopes": {
-    "open": 3,
+    "open": 5,
     "total": 7,
     "open_km": null,
     "total_km": 13,
@@ -61,7 +61,7 @@
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "gondola": {
@@ -96,9 +96,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

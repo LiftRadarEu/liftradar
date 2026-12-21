@@ -18,7 +18,7 @@
   "website": "https://www.alpelusia.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.846070+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508409+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -30,13 +30,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 19,
+    "open": 20,
     "total": 21
   },
   "slopes": {
-    "open": 35,
+    "open": 36,
     "total": 64,
-    "open_km": 48.0,
+    "open_km": 48.8,
     "total_km": 88,
     "open_km_estimated": false
   },
@@ -46,7 +46,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 10,
+      "open": 11,
       "total": 12
     },
     "drag_lift": {
@@ -74,9 +74,9 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 7,
-      "open_km": 5.3,
+      "open_km": 6.1,
       "total_km": 10,
       "open_km_estimated": false
     },
@@ -88,7 +88,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T11:00:07.091983+01:00",
+  "lifts_updated_at": "2026-12-20T21:00:10.022762+01:00",
   "details": "json/it/alpe-lusia-san-pellegrino.details.json",
   "lift_history": "history/it/alpe-lusia-san-pellegrino.lifts.json",
   "season": {
@@ -110,14 +110,8 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": "treeline",
-        "period": "all_day"
-      },
-      {
         "level": "considerable",
-        "lower_bound": "treeline",
+        "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -126,9 +120,9 @@
       "wind_slab",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

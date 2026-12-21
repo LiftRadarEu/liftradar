@@ -14,7 +14,7 @@
   },
   "website": "https://www.bellwald.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.844329+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507086+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -54,13 +54,13 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 1,
     "total": 5
   },
   "slopes": {
-    "open": 10,
+    "open": 3,
     "total": 13,
-    "open_km": 19.2,
+    "open_km": 3.2,
     "total_km": 20,
     "open_km_estimated": false
   },
@@ -70,45 +70,45 @@
       "total": 1
     },
     "chairlift": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "drag_lift": {
-      "open": 2,
+      "open": 0,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 1,
       "total": 3,
-      "open_km": 5.7,
+      "open_km": 0.7,
       "total_km": 6,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 0,
       "total": 3,
-      "open_km": 5.4,
+      "open_km": 0.0,
       "total_km": 6,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 1,
       "total": 3,
-      "open_km": 1.0,
+      "open_km": 0.6,
       "total_km": 2,
       "open_km_estimated": false
     },
     "other": {
-      "open": 3,
+      "open": 1,
       "total": 4,
-      "open_km": 7.1,
+      "open_km": 1.9,
       "total_km": 8,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
   "details": "json/ch/bellwald.details.json",
   "lift_history": "history/ch/bellwald.lifts.json",
   "season": {
@@ -126,22 +126,23 @@
   "avalanche": {
     "region_id": "CH-4214",
     "region": "Riederalp",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

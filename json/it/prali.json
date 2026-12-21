@@ -14,7 +14,7 @@
   },
   "website": "https://www.nuova13laghi.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.847826+01:00",
+  "fetched_at": "2026-12-21T08:21:30.509837+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 250,
@@ -92,15 +92,15 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T09:15:01.546000+01:00",
+  "lifts_updated_at": "2026-12-20T16:00:01.434000+01:00",
   "details": "json/it/prali.details.json",
   "lift_history": "history/it/prali.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "IT-21-TO-01",
     "region": "Alpi Graie di confine",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
         "level": "low",
@@ -109,19 +109,18 @@
         "period": "all_day"
       },
       {
-        "level": "moderate",
+        "level": "considerable",
         "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab",
-      "new_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T00:00:00+01:00",
-    "valid_until": "2026-12-21T00:00:00+01:00"
+    "published_at": "2026-12-20T17:00:00+01:00",
+    "valid_from": "2026-12-21T00:00:00+01:00",
+    "valid_until": "2026-12-22T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [

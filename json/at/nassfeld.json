@@ -15,10 +15,10 @@
   },
   "website": "https://www.nassfeld.at",
   "status": "open",
-  "fetched_at": "2026-12-20T13:42:48.662536+01:00",
+  "fetched_at": "2026-12-21T08:22:31.585025+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 90,
+    "mountain_cm": 110,
     "valley_cm": 10,
     "fresh_cm": null,
     "last_snowfall": "2026-12-20",
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 23,
+    "open": 22,
     "total": 29
   },
   "slopes": {
@@ -39,15 +39,15 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 8,
+      "open": 7,
       "total": 9
     },
     "chairlift": {
-      "open": 8,
+      "open": 7,
       "total": 9
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 5
     },
     "gondola": {

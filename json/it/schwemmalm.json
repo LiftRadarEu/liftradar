@@ -17,7 +17,7 @@
   "website": "https://www.schwemmalm.com",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.846603+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508810+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,7 +29,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 8
   },
   "slopes": {
@@ -45,7 +45,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
@@ -87,17 +87,17 @@
   "avalanche": {
     "region_id": "IT-32-BZ-15",
     "region": "Ulten Valley",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
@@ -107,9 +107,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

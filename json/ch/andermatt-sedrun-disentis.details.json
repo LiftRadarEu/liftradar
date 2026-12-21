@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "andermatt-sedrun-disentis",
   "country": "ch",
-  "fetched_at": "2026-12-20T13:41:41.845625+01:00",
-  "updated_at": "2026-12-20T10:11:59+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508070+01:00",
+  "updated_at": "2026-12-21T07:59:40+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -548,7 +548,7 @@
       "name": "101 La Paliu",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -1364,7 +1364,7 @@
       "name": "30 Hinter Felli",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 2880,
       "map_bottom_m": 2039,

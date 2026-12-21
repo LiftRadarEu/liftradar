@@ -2,10 +2,25 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "madonna-di-campiglio",
   "country": "it",
-  "fetched_at": "2026-12-20T13:41:41.846299+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508579+01:00",
   "updated_at": null,
   "source": "https://www.ski.it/",
   "lifts": [
+    {
+      "id": "lift-groste-1",
+      "ref": null,
+      "name": "Groste' 1",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 3360,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1641,
+      "map_top_m": 2078,
+      "stations": null
+    },
     {
       "id": "lift-spinale",
       "ref": null,
@@ -142,6 +157,36 @@
       "stations": null
     },
     {
+      "id": "lift-patascoss",
+      "ref": null,
+      "name": "Patascoss",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1790,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1699,
+      "map_top_m": 2148,
+      "stations": null
+    },
+    {
+      "id": "lift-pinzolo-campiglio-express-iii-colarin-patascoss",
+      "ref": null,
+      "name": "Pinzolo Campiglio express III Colarin-Patascoss",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1190,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1502,
+      "map_top_m": 1748,
+      "stations": null
+    },
+    {
       "id": "lift-larici",
       "ref": null,
       "name": "Larici",
@@ -187,18 +232,18 @@
       "stations": null
     },
     {
-      "id": "lift-groste-1",
+      "id": "lift-pancugolo",
       "ref": null,
-      "name": "Groste' 1",
-      "type": "gondola",
-      "status": "closed",
+      "name": "Pancugolo",
+      "type": "chairlift",
+      "status": "open",
       "length_m": null,
-      "map_length_m": 3360,
+      "map_length_m": 430,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1641,
-      "map_top_m": 2078,
+      "map_bottom_m": 1875,
+      "map_top_m": 2087,
       "stations": null
     },
     {
@@ -247,36 +292,6 @@
       "stations": null
     },
     {
-      "id": "lift-patascoss",
-      "ref": null,
-      "name": "Patascoss",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1790,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1699,
-      "map_top_m": 2148,
-      "stations": null
-    },
-    {
-      "id": "lift-pinzolo-campiglio-express-iii-colarin-patascoss",
-      "ref": null,
-      "name": "Pinzolo Campiglio express III Colarin-Patascoss",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1190,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1502,
-      "map_top_m": 1748,
-      "stations": null
-    },
-    {
       "id": "lift-miramonti",
       "ref": null,
       "name": "Miramonti",
@@ -289,21 +304,6 @@
       "top_m": null,
       "map_bottom_m": 1551,
       "map_top_m": 1728,
-      "stations": null
-    },
-    {
-      "id": "lift-pancugolo",
-      "ref": null,
-      "name": "Pancugolo",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 430,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1875,
-      "map_top_m": 2087,
       "stations": null
     },
     {

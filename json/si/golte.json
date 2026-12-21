@@ -14,7 +14,7 @@
   },
   "website": "https://www.golte.si",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.862069+01:00",
+  "fetched_at": "2026-12-21T08:21:30.521268+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -74,42 +74,11 @@
   "details": "json/si/golte.details.json",
   "lift_history": "history/si/golte.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "SI-4",
-    "region": "Savinja Alps and Carinthia",
-    "danger_level": 4,
-    "danger": "high",
-    "ratings": [
-      {
-        "level": "high",
-        "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2200,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wet_snow",
-      "wind_slab",
-      "new_snow"
-    ],
-    "published_at": "2026-12-19T17:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.golte.si/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://meteo.arso.gov.si/",
         "attribution_required": null
       }
     ],

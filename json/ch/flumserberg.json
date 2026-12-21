@@ -15,13 +15,13 @@
   },
   "website": "https://www.flumserberg.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.844617+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507308+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
-    "valley_cm": 80,
-    "fresh_cm": 5,
-    "last_snowfall": "2026-12-20",
+    "valley_cm": 90,
+    "fresh_cm": 20,
+    "last_snowfall": "2026-12-21",
     "condition": "mainly: powder / partially: hard",
     "condition_type": "powder",
     "stations": [
@@ -37,8 +37,8 @@
       {
         "name": "Tannenboden",
         "elevation_m": null,
-        "depth_cm": 40,
-        "fresh_cm": 3,
+        "depth_cm": 50,
+        "fresh_cm": 13,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,8 +46,8 @@
       {
         "name": "Maschgenkamm",
         "elevation_m": null,
-        "depth_cm": 80,
-        "fresh_cm": 5,
+        "depth_cm": 90,
+        "fresh_cm": 20,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -109,7 +109,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
   "details": "json/ch/flumserberg.details.json",
   "lift_history": "history/ch/flumserberg.lifts.json",
   "season": {
@@ -138,11 +138,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

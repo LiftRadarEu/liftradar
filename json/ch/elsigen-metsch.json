@@ -15,7 +15,7 @@
   "website": "https://elsigen-metsch.ch",
   "ski_region": "skiregion-adelboden-lenk",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.844563+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507269+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 2,
@@ -116,11 +116,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

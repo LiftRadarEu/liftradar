@@ -17,7 +17,7 @@
   "website": "https://www.skipasscortina.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845814+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508226+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -104,12 +104,12 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2500,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2500,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -118,9 +118,9 @@
       "wind_slab",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T00:00:00+01:00",
-    "valid_until": "2026-12-21T00:00:00+01:00"
+    "published_at": "2026-12-20T17:00:00+01:00",
+    "valid_from": "2026-12-21T00:00:00+01:00",
+    "valid_until": "2026-12-22T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [

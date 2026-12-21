@@ -16,23 +16,23 @@
   },
   "website": "https://www.obertilliacher-bergbahnen.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:43:55.559407+01:00",
+  "fetched_at": "2026-12-21T08:23:34.217331+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 50,
+    "mountain_cm": 70,
     "valley_cm": 20,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-19",
+    "last_snowfall": "2026-12-20",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 5,
     "total": 5
   },
   "slopes": {
-    "open": 6,
+    "open": 9,
     "total": 9,
     "open_km": 3.5,
     "total_km": 4,
@@ -40,7 +40,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-20T08:04:00+01:00",
+  "lifts_updated_at": "2026-12-20T23:57:00+01:00",
   "season": {
     "opens": {
       "date": "2026-12-16",
@@ -56,17 +56,17 @@
   "avalanche": {
     "region_id": "AT-07-29-02",
     "region": "Lienz Dolomites",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": 1800,
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
@@ -76,9 +76,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

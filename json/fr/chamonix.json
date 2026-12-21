@@ -18,13 +18,13 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.851299+01:00",
+  "fetched_at": "2026-12-21T08:21:30.512630+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 300,
     "valley_cm": 5,
-    "fresh_cm": 70,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": 80,
+    "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
@@ -41,7 +41,7 @@
         "name": "Aiguille du Midi",
         "elevation_m": 3842,
         "depth_cm": 300,
-        "fresh_cm": 70,
+        "fresh_cm": 80,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -59,7 +59,7 @@
         "name": "Brévent",
         "elevation_m": 2525,
         "depth_cm": 155,
-        "fresh_cm": 30,
+        "fresh_cm": 11,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -77,7 +77,7 @@
         "name": "Balme Tour-Vallorcine",
         "elevation_m": 2270,
         "depth_cm": 100,
-        "fresh_cm": 5,
+        "fresh_cm": 70,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -85,8 +85,8 @@
       {
         "name": "Les Houches",
         "elevation_m": 1900,
-        "depth_cm": 32,
-        "fresh_cm": 15,
+        "depth_cm": 55,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -94,8 +94,8 @@
       {
         "name": "Grands Montets",
         "elevation_m": 2765,
-        "depth_cm": 260,
-        "fresh_cm": 30,
+        "depth_cm": 300,
+        "fresh_cm": 40,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -103,19 +103,19 @@
     ]
   },
   "lifts": {
-    "open": 52,
+    "open": 46,
     "total": 65
   },
   "slopes": {
-    "open": 83,
+    "open": 66,
     "total": 124,
-    "open_km": 92.8,
+    "open_km": 71.3,
     "total_km": 139,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 4,
+      "open": 2,
       "total": 4
     },
     "carpet": {
@@ -123,11 +123,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 18,
+      "open": 16,
       "total": 21
     },
     "drag_lift": {
-      "open": 17,
+      "open": 15,
       "total": 27
     },
     "funicular": {
@@ -145,21 +145,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 48,
+      "open": 39,
       "total": 58,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 27,
+      "open": 20,
       "total": 48,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 8,
+      "open": 7,
       "total": 18,
       "open_km": null,
       "total_km": null,
@@ -190,9 +190,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

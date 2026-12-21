@@ -16,7 +16,7 @@
   },
   "website": "https://www.lienzer-bergbahnen.at",
   "status": "open",
-  "fetched_at": "2026-12-20T13:43:50.441704+01:00",
+  "fetched_at": "2026-12-21T08:23:31.016319+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -32,9 +32,9 @@
     "total": 7
   },
   "slopes": {
-    "open": 6,
+    "open": 7,
     "total": 15,
-    "open_km": 10.4,
+    "open_km": 12.2,
     "total_km": 21,
     "open_km_estimated": false
   },
@@ -68,9 +68,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 3,
       "total": 7,
-      "open_km": 3.9,
+      "open_km": 5.8,
       "total_km": 9,
       "open_km_estimated": false
     },
@@ -82,24 +82,24 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T08:35:39+01:00",
+  "lifts_updated_at": "2026-12-21T08:15:43+01:00",
   "details": "json/at/lienz-zettersfeld-hochstein.details.json",
   "lift_history": "history/at/lienz-zettersfeld-hochstein.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "AT-07-27",
     "region": "Deferegger Alps East",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
@@ -109,9 +109,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

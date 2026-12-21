@@ -14,21 +14,21 @@
   },
   "website": "https://www.spluegen.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845303+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507806+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 34,
-    "valley_cm": 32,
-    "fresh_cm": 18,
-    "last_snowfall": "2026-12-20",
+    "mountain_cm": 43,
+    "valley_cm": 76,
+    "fresh_cm": 43,
+    "last_snowfall": "2026-12-21",
     "condition": "mainly: powder / partially: wet",
     "condition_type": "powder",
     "stations": [
       {
         "name": "In the ski area below",
         "elevation_m": null,
-        "depth_cm": 34,
-        "fresh_cm": 8,
+        "depth_cm": 43,
+        "fresh_cm": 19,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,8 +36,8 @@
       {
         "name": "In the ski area above",
         "elevation_m": null,
-        "depth_cm": 32,
-        "fresh_cm": 18,
+        "depth_cm": 76,
+        "fresh_cm": 43,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 5,
     "total": 7
   },
   "slopes": {
-    "open": 4,
+    "open": 3,
     "total": 16,
-    "open_km": 7.7,
+    "open_km": 5.9,
     "total_km": 28,
     "open_km_estimated": false
   },
@@ -61,7 +61,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 2
     },
     "drag_lift": {
@@ -75,9 +75,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 2,
       "total": 8,
-      "open_km": 5.8,
+      "open_km": 4.0,
       "total_km": 14,
       "open_km_estimated": false
     },
@@ -103,7 +103,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T10:51:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:13:00+01:00",
   "details": "json/ch/spluegen.details.json",
   "lift_history": "history/ch/spluegen.lifts.json",
   "season": {
@@ -135,9 +135,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

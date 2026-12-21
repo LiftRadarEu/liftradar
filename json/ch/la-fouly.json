@@ -15,13 +15,13 @@
   },
   "website": "https://www.saint-bernard.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.844825+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507462+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 75,
     "valley_cm": 95,
-    "fresh_cm": 8,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": 10,
+    "last_snowfall": "2026-12-21",
     "condition": "powder",
     "condition_type": "powder",
     "stations": [
@@ -29,7 +29,7 @@
         "name": "in place",
         "elevation_m": null,
         "depth_cm": 75,
-        "fresh_cm": 8,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,7 +38,7 @@
         "name": "In the ski area below",
         "elevation_m": null,
         "depth_cm": 80,
-        "fresh_cm": 8,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -47,7 +47,7 @@
         "name": "In the ski area above",
         "elevation_m": null,
         "depth_cm": 95,
-        "fresh_cm": 8,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -59,9 +59,9 @@
     "total": 4
   },
   "slopes": {
-    "open": 13,
+    "open": 9,
     "total": 13,
-    "open_km": 15.0,
+    "open_km": 10.5,
     "total_km": 15,
     "open_km_estimated": false
   },
@@ -95,21 +95,21 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 2,
       "total": 4,
-      "open_km": 3.1,
+      "open_km": 1.4,
       "total_km": 4,
       "open_km_estimated": false
     },
     "ski_route": {
-      "open": 3,
+      "open": 1,
       "total": 3,
-      "open_km": 3.8,
+      "open_km": 1.0,
       "total_km": 4,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:20:00+01:00",
   "details": "json/ch/la-fouly.details.json",
   "lift_history": "history/ch/la-fouly.lifts.json",
   "season": null,
@@ -127,11 +127,11 @@
       }
     ],
     "problems": [
-      "new_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

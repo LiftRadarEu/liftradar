@@ -18,13 +18,13 @@
   "linked_area": "adelboden-lenk",
   "ski_region": "skiregion-adelboden-lenk",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.844200+01:00",
+  "fetched_at": "2026-12-21T08:21:30.506973+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
     "valley_cm": null,
-    "fresh_cm": 12,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": 4,
+    "last_snowfall": "2026-12-21",
     "condition": "powder",
     "condition_type": "powder",
     "stations": [
@@ -32,7 +32,7 @@
         "name": "Sillerenbühl",
         "elevation_m": 1974,
         "depth_cm": 70,
-        "fresh_cm": 12,
+        "fresh_cm": 4,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -101,7 +101,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
   "details": "json/ch/adelboden.details.json",
   "lift_history": "history/ch/adelboden.lifts.json",
   "season": null,
@@ -119,11 +119,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

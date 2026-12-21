@@ -14,10 +14,10 @@
   },
   "website": "https://www.bergeralm.net",
   "status": "open",
-  "fetched_at": "2026-12-20T13:42:56.811161+01:00",
+  "fetched_at": "2026-12-21T08:22:37.154826+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 50,
+    "mountain_cm": 70,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-03-15",
@@ -30,9 +30,9 @@
     "total": 8
   },
   "slopes": {
-    "open": 6,
+    "open": 8,
     "total": 14,
-    "open_km": 14.2,
+    "open_km": 17.7,
     "total_km": 38,
     "open_km_estimated": true
   },
@@ -63,7 +63,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 5,
       "total": 6,
       "open_km": null,
       "total_km": null,
@@ -84,7 +84,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T08:37:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
   "details": "json/at/bergeralm.details.json",
   "lift_history": "history/at/bergeralm.lifts.json",
   "season": null,
@@ -111,9 +111,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

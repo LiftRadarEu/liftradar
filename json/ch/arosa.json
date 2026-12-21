@@ -12,13 +12,13 @@
   "website": "https://arosalenzerheide.swiss",
   "linked_area": "arosa-lenzerheide",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.844292+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507049+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
     "valley_cm": 55,
-    "fresh_cm": 10,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": 15,
+    "last_snowfall": "2026-12-22",
     "condition": "mainly: hard / partially: powder",
     "condition_type": "hard",
     "stations": [
@@ -26,7 +26,7 @@
         "name": "in place",
         "elevation_m": null,
         "depth_cm": 40,
-        "fresh_cm": 5,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -35,7 +35,7 @@
         "name": "In the ski area below",
         "elevation_m": null,
         "depth_cm": 45,
-        "fresh_cm": null,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -44,7 +44,7 @@
         "name": "In the ski area above",
         "elevation_m": null,
         "depth_cm": 55,
-        "fresh_cm": 10,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -52,7 +52,7 @@
     ]
   },
   "lifts": {
-    "open": 14,
+    "open": 13,
     "total": 14
   },
   "slopes": {
@@ -64,7 +64,7 @@
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 3,
+      "open": 2,
       "total": 3
     },
     "chairlift": {
@@ -117,7 +117,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:41:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:20:00+01:00",
   "details": "json/ch/arosa.details.json",
   "lift_history": "history/ch/arosa.lifts.json",
   "season": null,
@@ -138,9 +138,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

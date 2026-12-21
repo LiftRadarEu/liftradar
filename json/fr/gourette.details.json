@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gourette",
   "country": "fr",
-  "fetched_at": "2026-12-20T13:41:41.851719+01:00",
+  "fetched_at": "2026-12-21T08:21:30.512961+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -52,6 +52,21 @@
       "stations": null
     },
     {
+      "id": "lift-pitchouns",
+      "ref": null,
+      "name": "Pitchouns",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
       "id": "lift-lievre",
       "ref": null,
       "name": "Lievre",
@@ -65,9 +80,84 @@
       "map_bottom_m": 1598,
       "map_top_m": 1608,
       "stations": null
+    },
+    {
+      "id": "lift-tetras",
+      "ref": null,
+      "name": "Tétras",
+      "type": "carpet",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
     }
   ],
   "slopes": [
+    {
+      "id": "slope-les-rhododendrons",
+      "ref": null,
+      "name": "Les Rhododendrons",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-bouy",
+      "ref": null,
+      "name": "Bouy",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-hakuna-matata",
+      "ref": null,
+      "name": "Hakuna Matata",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-la-balade",
+      "ref": null,
+      "name": "La Balade",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-la-cabane",
+      "ref": null,
+      "name": "La Cabane",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
     {
       "id": "slope-les-iris",
       "ref": null,
@@ -79,6 +169,18 @@
       "map_length_m": 80,
       "map_bottom_m": 1598,
       "map_top_m": 1608
+    },
+    {
+      "id": "slope-bleue-pitchouns",
+      "ref": null,
+      "name": "Bleue Pitchouns",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     }
   ],
   "bottom": {

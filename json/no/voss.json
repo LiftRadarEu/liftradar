@@ -15,15 +15,15 @@
   },
   "website": "https://www.vossresort.no/",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.858329+01:00",
+  "fetched_at": "2026-12-21T08:21:30.518370+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
     "valley_cm": 55,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Kjempebra forhold!",
-    "condition_type": null,
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -89,7 +89,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T06:04:16+01:00",
+  "lifts_updated_at": "2026-12-21T06:48:22+01:00",
   "details": "json/no/voss.details.json",
   "lift_history": "history/no/voss.lifts.json",
   "season": {
@@ -120,9 +120,9 @@
     "problems": [
       "new_snow"
     ],
-    "published_at": "2026-12-19T15:28:22+01:00",
-    "valid_from": "2026-12-20T00:00:00+01:00",
-    "valid_until": "2026-12-20T23:59:59+01:00"
+    "published_at": "2026-12-20T15:31:43+01:00",
+    "valid_from": "2026-12-21T00:00:00+01:00",
+    "valid_until": "2026-12-21T23:59:59+01:00"
   },
   "source_details": {
     "conditions": [

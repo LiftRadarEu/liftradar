@@ -14,7 +14,7 @@
   },
   "website": "https://www.leysin.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845033+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507607+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 5,
@@ -54,11 +54,11 @@
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 7,
     "total": 13
   },
   "slopes": {
-    "open": 11,
+    "open": 12,
     "total": 22,
     "open_km": null,
     "total_km": null,
@@ -70,7 +70,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 3,
+      "open": 4,
       "total": 6
     },
     "drag_lift": {
@@ -88,9 +88,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 8,
+      "open": 9,
       "total": 15,
-      "open_km": 26.7,
+      "open_km": 27.7,
       "total_km": 47,
       "open_km_estimated": false
     },
@@ -109,7 +109,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
   "details": "json/ch/leysin.details.json",
   "lift_history": "history/ch/leysin.lifts.json",
   "season": {
@@ -138,11 +138,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

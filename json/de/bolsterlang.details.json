@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bolsterlang",
   "country": "de",
-  "fetched_at": "2026-12-20T13:41:41.856711+01:00",
-  "updated_at": "2026-12-18T16:01:01+01:00",
+  "fetched_at": "2026-12-21T08:21:30.517046+01:00",
+  "updated_at": "2026-12-21T08:08:09+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -149,7 +149,7 @@
       "name": "5 Snowcross",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 850,
       "map_length_m": null,
       "map_bottom_m": null,

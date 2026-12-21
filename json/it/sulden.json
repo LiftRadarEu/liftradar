@@ -16,7 +16,7 @@
   "website": "https://www.seilbahnensulden.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.846520+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508746+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -42,9 +42,9 @@
     "total": 11
   },
   "slopes": {
-    "open": 4,
+    "open": 8,
     "total": 19,
-    "open_km": 8.2,
+    "open_km": 20.8,
     "total_km": 41,
     "open_km_estimated": false
   },
@@ -68,16 +68,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 5,
       "total": 7,
-      "open_km": 4.8,
+      "open_km": 13.5,
       "total_km": 19,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 2,
       "total": 8,
-      "open_km": 0.7,
+      "open_km": 4.6,
       "total_km": 15,
       "open_km_estimated": false
     },
@@ -116,9 +116,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

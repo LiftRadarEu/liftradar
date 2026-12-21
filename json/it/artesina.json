@@ -14,7 +14,7 @@
   "website": "https://www.artesina.it/",
   "linked_area": "mondole-ski",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.847211+01:00",
+  "fetched_at": "2026-12-21T08:21:30.509289+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,11 +26,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 5,
     "total": 11
   },
   "slopes": {
-    "open": 3,
+    "open": 4,
     "total": 28,
     "open_km": null,
     "total_km": 39,
@@ -42,13 +42,13 @@
       "total": 4
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 4,
       "total": 11,
       "open_km": null,
       "total_km": null,
@@ -100,12 +100,11 @@
       }
     ],
     "problems": [
-      "wind_slab",
-      "new_snow"
+      "wind_slab"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T00:00:00+01:00",
-    "valid_until": "2026-12-21T00:00:00+01:00"
+    "published_at": "2026-12-20T17:00:00+01:00",
+    "valid_from": "2026-12-21T00:00:00+01:00",
+    "valid_until": "2026-12-22T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [

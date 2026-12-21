@@ -14,12 +14,12 @@
   "website": "https://www.davosklostersmountains.ch",
   "ski_region": "davos-klosters",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845776+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508195+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 50,
-    "valley_cm": 34,
-    "fresh_cm": 6,
+    "mountain_cm": 64,
+    "valley_cm": 36,
+    "fresh_cm": 14,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -27,8 +27,8 @@
       {
         "name": "Bärentälli (SLF)",
         "elevation_m": 2558,
-        "depth_cm": 50,
-        "fresh_cm": 6,
+        "depth_cm": 64,
+        "fresh_cm": 14,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,8 +36,8 @@
       {
         "name": "Matta Frauenkirch (SLF)",
         "elevation_m": 1655,
-        "depth_cm": 34,
-        "fresh_cm": 0,
+        "depth_cm": 36,
+        "fresh_cm": 8,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -45,7 +45,7 @@
     ]
   },
   "lifts": {
-    "open": 4,
+    "open": 5,
     "total": 5
   },
   "slopes": {
@@ -57,7 +57,7 @@
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 4
     },
     "gondola": {
@@ -116,9 +116,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

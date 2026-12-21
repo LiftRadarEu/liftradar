@@ -15,16 +15,16 @@
   },
   "website": "https://www.glacier3000.ch",
   "ski_region": "gstaad",
-  "status": "closed",
-  "fetched_at": "2026-12-20T13:41:41.844634+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-21T08:21:30.507320+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 358,
+    "valley_cm": 358,
     "fresh_cm": null,
     "last_snowfall": "2026-12-12",
-    "condition": null,
-    "condition_type": null,
+    "condition": "powder",
+    "condition_type": "powder",
     "stations": [
       {
         "name": "in place",
@@ -47,23 +47,23 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 11
   },
   "slopes": {
-    "open": 0,
+    "open": 1,
     "total": 17,
-    "open_km": 0.0,
+    "open_km": 0.5,
     "total_km": 32,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 2,
       "total": 3
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 3
     },
     "drag_lift": {
@@ -80,9 +80,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": 0.5,
       "total_km": 6,
       "open_km_estimated": false
     },
@@ -101,7 +101,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T12:15:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:16:00+01:00",
   "details": "json/ch/glacier-3000.details.json",
   "lift_history": "history/ch/glacier-3000.lifts.json",
   "season": {
@@ -130,11 +130,12 @@
       }
     ],
     "problems": [
-      "new_snow"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

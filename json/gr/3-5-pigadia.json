@@ -16,7 +16,7 @@
   },
   "website": "https://35pigadia.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.862598+01:00",
+  "fetched_at": "2026-12-21T08:21:30.521710+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
@@ -56,11 +56,11 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 3,
     "total": 8
   },
   "slopes": {
-    "open": 3,
+    "open": 2,
     "total": 9,
     "open_km": null,
     "total_km": 6,
@@ -68,7 +68,7 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "chairlift": {
@@ -76,7 +76,7 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 4
     },
     "other": {
@@ -107,7 +107,7 @@
       "open_km_estimated": false
     },
     "other": {
-      "open": 1,
+      "open": 0,
       "total": 1,
       "open_km": null,
       "total_km": null,

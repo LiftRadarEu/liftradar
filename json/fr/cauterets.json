@@ -13,7 +13,7 @@
   },
   "website": "https://www.cauterets.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.852157+01:00",
+  "fetched_at": "2026-12-21T08:21:30.513293+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -86,7 +86,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T12:38:15.866000+01:00",
+  "lifts_updated_at": "2026-12-20T18:30:01.383000+01:00",
   "details": "json/fr/cauterets.details.json",
   "lift_history": "history/fr/cauterets.lifts.json",
   "season": null,
@@ -97,22 +97,16 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
         "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -15,12 +15,12 @@
   },
   "website": "https://www.vt.sk",
   "ski_region": "tatry-mountain-resorts",
-  "status": "closed",
-  "fetched_at": "2026-12-20T13:41:41.855201+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-21T08:21:30.515802+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 60,
+    "valley_cm": 60,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -28,29 +28,50 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 7,
     "total": 11
   },
   "slopes": {
-    "open": 0,
+    "open": 7,
     "total": 15,
-    "open_km": 0.0,
+    "open_km": 6.1,
     "total_km": 15,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
-  "lifts_by_type": null,
+  "lifts_by_type": {
+    "cable_car": {
+      "open": 0,
+      "total": 1
+    },
+    "carpet": {
+      "open": 0,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 2,
+      "total": 4
+    },
+    "drag_lift": {
+      "open": 3,
+      "total": 3
+    },
+    "gondola": {
+      "open": 2,
+      "total": 2
+    }
+  },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 6,
       "total": 8,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": 0.7,
       "total_km": 6,
       "open_km_estimated": false
     },
@@ -81,12 +102,11 @@
     ],
     "problems": [
       "wet_snow",
-      "gliding_snow",
       "wind_slab"
     ],
-    "published_at": "2026-12-19T17:00:00+01:00",
-    "valid_from": "2026-12-20T00:00:00+01:00",
-    "valid_until": "2026-12-21T00:00:00+01:00"
+    "published_at": "2026-12-20T17:00:00+01:00",
+    "valid_from": "2026-12-21T00:00:00+01:00",
+    "valid_until": "2026-12-22T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [
@@ -99,6 +119,11 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.openstreetmap.org/copyright",
+        "attribution_required": null
+      }
+    ]
   }
 }

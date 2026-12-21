@@ -17,12 +17,12 @@
   "website": "https://www.hintertuxergletscher.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.839327+01:00",
+  "fetched_at": "2026-12-21T08:21:30.503290+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
     "valley_cm": 65,
-    "fresh_cm": null,
+    "fresh_cm": 50,
     "last_snowfall": "2026-12-14",
     "condition": "grippy/hard powder",
     "condition_type": "packed",
@@ -31,8 +31,8 @@
         "name": "Gefrorene Wand",
         "elevation_m": 3250,
         "depth_cm": 100,
-        "fresh_cm": null,
-        "temperature_c": -4.8,
+        "fresh_cm": 50,
+        "temperature_c": -8.8,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
@@ -40,8 +40,8 @@
         "name": "Tuxer Fernerhaus",
         "elevation_m": 2660,
         "depth_cm": 80,
-        "fresh_cm": null,
-        "temperature_c": -2.1,
+        "fresh_cm": 50,
+        "temperature_c": -7.4,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
@@ -49,19 +49,19 @@
         "name": "Sommerbergalm",
         "elevation_m": 2100,
         "depth_cm": 65,
-        "fresh_cm": null,
-        "temperature_c": -0.6,
+        "fresh_cm": 50,
+        "temperature_c": -4.5,
         "condition": "grippy",
         "condition_type": "packed"
       }
     ]
   },
   "lifts": {
-    "open": 10,
+    "open": 14,
     "total": 22
   },
   "slopes": {
-    "open": 8,
+    "open": 19,
     "total": 32,
     "open_km": 58.0,
     "total_km": 64,
@@ -73,15 +73,15 @@
       "total": 1
     },
     "chairlift": {
-      "open": 3,
+      "open": 4,
       "total": 6
     },
     "drag_lift": {
-      "open": 3,
+      "open": 5,
       "total": 9
     },
     "gondola": {
-      "open": 4,
+      "open": 5,
       "total": 6
     }
   },
@@ -94,14 +94,14 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 4,
+      "open": 8,
       "total": 11,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 10,
       "total": 12,
       "open_km": null,
       "total_km": null,
@@ -122,7 +122,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T10:32:25+01:00",
+  "lifts_updated_at": "2026-12-21T08:18:09+01:00",
   "details": "json/at/hintertux.details.json",
   "lift_history": "history/at/hintertux.lifts.json",
   "season": null,
@@ -149,9 +149,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

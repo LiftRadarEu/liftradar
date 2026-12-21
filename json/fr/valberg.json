@@ -13,7 +13,7 @@
   },
   "website": "https://www.valberg.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.851699+01:00",
+  "fetched_at": "2026-12-21T08:21:30.512947+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -95,20 +95,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2000,
+        "upper_bound": 2200,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2000,
+        "lower_bound": 2200,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

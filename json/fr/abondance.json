@@ -15,35 +15,16 @@
   "website": "https://www.skipass-abondance.com",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.851448+01:00",
+  "fetched_at": "2026-12-21T08:21:30.512742+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
-    "fresh_cm": 35,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": null,
+    "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": [
-      {
-        "name": "Abondance Altitude",
-        "elevation_m": 1730,
-        "depth_cm": null,
-        "fresh_cm": 35,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Abondance Station",
-        "elevation_m": 950,
-        "depth_cm": null,
-        "fresh_cm": 10,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      }
-    ]
+    "stations": []
   },
   "lifts": {
     "open": 4,
@@ -117,9 +98,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

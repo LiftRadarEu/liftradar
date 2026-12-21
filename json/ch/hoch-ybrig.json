@@ -16,13 +16,13 @@
   },
   "website": "https://www.hoch-ybrig.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.844741+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507397+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
     "valley_cm": 60,
-    "fresh_cm": 5,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": 20,
+    "last_snowfall": "2026-12-21",
     "condition": "powder",
     "condition_type": "powder",
     "stations": [
@@ -30,7 +30,7 @@
         "name": "In the ski area below",
         "elevation_m": 1085,
         "depth_cm": 60,
-        "fresh_cm": 5,
+        "fresh_cm": 20,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -39,7 +39,7 @@
         "name": "In the ski area above",
         "elevation_m": 1856,
         "depth_cm": 80,
-        "fresh_cm": 5,
+        "fresh_cm": 20,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -112,7 +112,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
   "details": "json/ch/hoch-ybrig.details.json",
   "lift_history": "history/ch/hoch-ybrig.lifts.json",
   "season": {
@@ -141,11 +141,11 @@
       }
     ],
     "problems": [
-      "no_distinct_avalanche_problem"
+      "wind_slab"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

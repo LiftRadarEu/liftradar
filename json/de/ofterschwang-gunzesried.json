@@ -15,7 +15,7 @@
   },
   "website": "https://www.go-ofterschwang.de",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.856731+01:00",
+  "fetched_at": "2026-12-21T08:21:30.517061+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -81,7 +81,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T07:57:20+01:00",
+  "lifts_updated_at": "2026-12-21T07:57:23+01:00",
   "details": "json/de/ofterschwang-gunzesried.details.json",
   "lift_history": "history/de/ofterschwang-gunzesried.lifts.json",
   "season": null,
@@ -105,12 +105,11 @@
       }
     ],
     "problems": [
-      "gliding_snow",
-      "persistent_weak_layers"
+      "gliding_snow"
     ],
-    "published_at": "2026-12-19T17:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T17:00:00+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

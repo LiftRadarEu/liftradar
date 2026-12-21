@@ -15,7 +15,7 @@
   },
   "website": "https://www.grosseck-speiereck.at",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:45.522000+01:00",
+  "fetched_at": "2026-12-21T08:21:33.778227+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 9,
+    "open": 8,
     "total": 10
   },
   "slopes": {
-    "open": 13,
+    "open": 11,
     "total": 19,
-    "open_km": 34.7,
+    "open_km": 33.7,
     "total_km": 50,
     "open_km_estimated": false
   },
@@ -43,7 +43,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 4,
+      "open": 3,
       "total": 4
     },
     "gondola": {
@@ -60,9 +60,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 4,
       "total": 8,
-      "open_km": 17.5,
+      "open_km": 16.5,
       "total_km": 24,
       "open_km_estimated": false
     },

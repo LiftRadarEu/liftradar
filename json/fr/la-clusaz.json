@@ -15,13 +15,13 @@
   "linked_area": "la-clusaz-manigod",
   "ski_region": "aravis",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.851178+01:00",
+  "fetched_at": "2026-12-21T08:21:30.512538+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 180,
-    "valley_cm": 45,
+    "valley_cm": 50,
     "fresh_cm": 30,
-    "last_snowfall": "2026-12-20",
+    "last_snowfall": "2026-12-21",
     "condition": "Neige damée",
     "condition_type": "packed",
     "stations": [
@@ -46,22 +46,22 @@
       {
         "name": "La Clusaz",
         "elevation_m": 1040,
-        "depth_cm": 45,
-        "fresh_cm": 5,
+        "depth_cm": 50,
+        "fresh_cm": 8,
         "temperature_c": null,
-        "condition": "De culture",
-        "condition_type": "artificial"
+        "condition": "Neige damée",
+        "condition_type": "packed"
       }
     ]
   },
   "lifts": {
-    "open": 25,
+    "open": 28,
     "total": 33
   },
   "slopes": {
-    "open": 33,
+    "open": 34,
     "total": 55,
-    "open_km": 74.7,
+    "open_km": 81.6,
     "total_km": 125,
     "open_km_estimated": true
   },
@@ -79,7 +79,7 @@
       "total": 11
     },
     "drag_lift": {
-      "open": 9,
+      "open": 12,
       "total": 16
     },
     "gondola": {
@@ -89,7 +89,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 18,
+      "open": 19,
       "total": 31,
       "open_km": null,
       "total_km": null,
@@ -134,9 +134,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

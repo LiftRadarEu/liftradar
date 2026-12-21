@@ -13,21 +13,24 @@
     "lon": 12.8481
   },
   "website": "https://www.saalfelden.at",
-  "status": "closed",
-  "fetched_at": "2026-12-20T13:41:45.522197+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-21T08:21:33.778433+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 10,
+    "valley_cm": 5,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-11-27",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
-  "lifts": null,
+  "lifts": {
+    "open": 2,
+    "total": 2
+  },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 6,
     "open_km": null,
     "total_km": 9,
@@ -35,7 +38,7 @@
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-12-20T08:40:00+01:00",
+  "lifts_updated_at": "2026-12-21T04:49:00+01:00",
   "season": {
     "opens": {
       "date": "2026-12-19",

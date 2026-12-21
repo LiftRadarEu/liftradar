@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-molina",
   "country": "es",
-  "fetched_at": "2026-12-20T13:41:41.861414+01:00",
+  "fetched_at": "2026-12-21T08:21:30.520819+01:00",
   "updated_at": null,
   "source": "https://pirineu365.cat/",
   "lifts": [
@@ -187,21 +187,6 @@
       "stations": null
     },
     {
-      "id": "lift-tq-pedro",
-      "ref": null,
-      "name": "TQ Pedró",
-      "type": "drag_lift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 500,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1828,
-      "map_top_m": 1949,
-      "stations": null
-    },
-    {
       "id": "lift-tq-sant-jordi",
       "ref": null,
       "name": "TQ Sant Jordi",
@@ -229,6 +214,21 @@
       "top_m": null,
       "map_bottom_m": 2267,
       "map_top_m": 2446,
+      "stations": null
+    },
+    {
+      "id": "lift-tq-pedro",
+      "ref": null,
+      "name": "TQ Pedró",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 500,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1828,
+      "map_top_m": 1949,
       "stations": null
     },
     {

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "parsenn",
   "country": "ch",
-  "fetched_at": "2026-12-20T13:41:41.845730+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508158+01:00",
   "updated_at": null,
   "source": "https://www.davos.ch/",
   "lifts": [
@@ -112,21 +112,6 @@
       "stations": null
     },
     {
-      "id": "115",
-      "ref": null,
-      "name": "Rapid (Dorftäli) | 6er Sesselbahn",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1990,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2217,
-      "map_top_m": 2650,
-      "stations": null
-    },
-    {
       "id": "109",
       "ref": null,
       "name": "Totalp | 4er Sesselbahn",
@@ -139,6 +124,21 @@
       "top_m": null,
       "map_bottom_m": 2200,
       "map_top_m": 2673,
+      "stations": null
+    },
+    {
+      "id": "117",
+      "ref": null,
+      "name": "Meierhoftälli | 4er Sesselbahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1620,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2230,
+      "map_top_m": 2584,
       "stations": null
     },
     {
@@ -157,18 +157,18 @@
       "stations": null
     },
     {
-      "id": "117",
+      "id": "115",
       "ref": null,
-      "name": "Meierhoftälli | 4er Sesselbahn",
+      "name": "Rapid (Dorftäli) | 6er Sesselbahn",
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1620,
+      "map_length_m": 1990,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2230,
-      "map_top_m": 2584,
+      "map_bottom_m": 2217,
+      "map_top_m": 2650,
       "stations": null
     },
     {
@@ -325,6 +325,18 @@
       "map_length_m": 1150,
       "map_bottom_m": 2272,
       "map_top_m": 2481
+    },
+    {
+      "id": "125",
+      "ref": null,
+      "name": "Meierhofertäli",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": 2000,
+      "map_length_m": 1840,
+      "map_bottom_m": 2230,
+      "map_top_m": 2541
     },
     {
       "id": "129",
@@ -493,18 +505,6 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
-    },
-    {
-      "id": "125",
-      "ref": null,
-      "name": "Meierhofertäli",
-      "difficulty": "easy",
-      "colour": "blue",
-      "status": "closed",
-      "length_m": 2000,
-      "map_length_m": 1840,
-      "map_bottom_m": 2230,
-      "map_top_m": 2541
     },
     {
       "id": "201",

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alpe-lusia-san-pellegrino",
   "country": "it",
-  "fetched_at": "2026-12-20T13:41:41.846070+01:00",
-  "updated_at": "2026-12-20T11:00:07.091983+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508409+01:00",
+  "updated_at": "2026-12-20T21:00:10.022762+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -290,7 +290,7 @@
       "ref": null,
       "name": "Lago Cavia - Col Margherita",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1976,
       "map_length_m": 2050,
       "capacity_per_hour": 1800,
@@ -740,7 +740,7 @@
       "name": "Direttissima",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 770,
       "map_length_m": 1020,
       "map_bottom_m": 1912,

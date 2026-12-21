@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "le-corbier",
   "country": "fr",
-  "fetched_at": "2026-12-20T13:41:41.850997+01:00",
+  "fetched_at": "2026-12-21T08:21:30.512400+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -686,7 +686,7 @@
       "name": "JONQUILLES",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": 700,
       "map_length_m": 800,
       "map_bottom_m": 1854,

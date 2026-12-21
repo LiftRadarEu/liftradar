@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "neukirchen-bramberg-wildkogel",
   "country": "at",
-  "fetched_at": "2026-12-20T13:43:52.739766+01:00",
-  "updated_at": "2026-12-19T17:30:23+01:00",
+  "fetched_at": "2026-12-21T08:23:32.896518+01:00",
+  "updated_at": "2026-12-20T17:27:33+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -206,7 +206,7 @@
       "ref": null,
       "name": "XV Wennser Gletscher II",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 100,
       "capacity_per_hour": null,
@@ -266,7 +266,7 @@
       "ref": null,
       "name": "XVIII Wildkogelscharte II",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 110,
       "capacity_per_hour": null,

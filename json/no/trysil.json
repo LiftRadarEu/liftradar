@@ -14,25 +14,25 @@
   },
   "website": "https://www.trysil.com/",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.858164+01:00",
+  "fetched_at": "2026-12-21T08:21:30.518235+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 28,
-    "valley_cm": 75,
-    "fresh_cm": 6,
+    "mountain_cm": 69,
+    "valley_cm": 81,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": "Variable forhold",
     "condition_type": "variable",
     "stations": []
   },
   "lifts": {
-    "open": 16,
+    "open": 19,
     "total": 40
   },
   "slopes": {
-    "open": 23,
+    "open": 26,
     "total": 70,
-    "open_km": 29.9,
+    "open_km": 37.8,
     "total_km": 81,
     "open_km_estimated": true
   },
@@ -42,11 +42,11 @@
       "total": 9
     },
     "chairlift": {
-      "open": 2,
+      "open": 4,
       "total": 5
     },
     "drag_lift": {
-      "open": 8,
+      "open": 9,
       "total": 24
     },
     "gondola": {
@@ -60,7 +60,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 19,
       "total": 44,
       "open_km": null,
       "total_km": null,
@@ -74,7 +74,7 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 12,
       "open_km": null,
       "total_km": null,
@@ -88,7 +88,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T08:30:09+01:00",
+  "lifts_updated_at": "2026-12-21T07:43:31+01:00",
   "details": "json/no/trysil.details.json",
   "lift_history": "history/no/trysil.lifts.json",
   "season": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "diedamskopf",
   "country": "at",
-  "fetched_at": "2026-12-20T13:41:41.842898+01:00",
-  "updated_at": "2026-12-20T10:36:27+01:00",
+  "fetched_at": "2026-12-21T08:21:30.505955+01:00",
+  "updated_at": "2026-12-21T08:15:12+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -329,7 +329,7 @@
       "name": "18 Nordhang",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1340,
       "map_length_m": 580,
       "map_bottom_m": 1599,
@@ -425,7 +425,7 @@
       "name": "19 Falzer See",
       "difficulty": "ski_route",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1410,
       "map_length_m": null,
       "map_bottom_m": null,

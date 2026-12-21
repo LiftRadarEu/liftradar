@@ -14,21 +14,21 @@
   },
   "website": "https://www.belalp.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.844311+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507072+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 100,
+    "mountain_cm": 98,
     "valley_cm": null,
-    "fresh_cm": 11,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": 5,
+    "last_snowfall": "2026-12-21",
     "condition": "powder",
     "condition_type": "powder",
     "stations": [
       {
         "name": "Belalp",
         "elevation_m": 2554,
-        "depth_cm": 100,
-        "fresh_cm": 11,
+        "depth_cm": 98,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
   "details": "json/ch/belalp.details.json",
   "lift_history": "history/ch/belalp.lifts.json",
   "season": {
@@ -123,22 +123,23 @@
   "avalanche": {
     "region_id": "CH-4214",
     "region": "Riederalp",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

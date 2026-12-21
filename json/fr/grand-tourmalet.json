@@ -15,7 +15,7 @@
   },
   "website": "https://www.tourmaletpicdumidi.com",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.852206+01:00",
+  "fetched_at": "2026-12-21T08:21:30.513334+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,11 +31,11 @@
     "total": 27
   },
   "slopes": {
-    "open": 6,
+    "open": 9,
     "total": 51,
-    "open_km": 6.7,
+    "open_km": null,
     "total_km": 100,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "cable_car": {
@@ -61,7 +61,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 9,
       "total": 33,
       "open_km": null,
       "total_km": null,
@@ -82,7 +82,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:24:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:13:00+01:00",
   "details": "json/fr/grand-tourmalet.details.json",
   "lift_history": "history/fr/grand-tourmalet.lifts.json",
   "season": {
@@ -100,22 +100,16 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
         "level": "considerable",
         "lower_bound": null,
         "upper_bound": null,
-        "period": "later"
+        "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [
@@ -131,10 +125,6 @@
     "resort_info": [
       {
         "url": "https://www.n-py.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

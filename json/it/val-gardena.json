@@ -21,7 +21,7 @@
   "linked_area": "sella-ronda",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845872+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508266+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -70,7 +70,7 @@
     ]
   },
   "lifts": {
-    "open": 49,
+    "open": 47,
     "total": 53
   },
   "slopes": {
@@ -82,7 +82,7 @@
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "carpet": {
@@ -90,11 +90,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 19,
+      "open": 18,
       "total": 21
     },
     "drag_lift": {
-      "open": 18,
+      "open": 16,
       "total": 18
     },
     "funicular": {
@@ -129,7 +129,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:00:06.923504+01:00",
+  "lifts_updated_at": "2026-12-20T15:00:08.119327+01:00",
   "details": "json/it/val-gardena.details.json",
   "lift_history": "history/it/val-gardena.lifts.json",
   "season": {
@@ -147,17 +147,17 @@
   "avalanche": {
     "region_id": "IT-32-BZ-18-02",
     "region": "Gröden Dolomites",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
@@ -167,9 +167,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

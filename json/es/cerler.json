@@ -15,12 +15,12 @@
   "website": "https://www.aramon.com/cerler",
   "ski_region": "aramon",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.861753+01:00",
+  "fetched_at": "2026-12-21T08:21:30.521050+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 70,
-    "valley_cm": 45,
-    "fresh_cm": 23,
+    "mountain_cm": 80,
+    "valley_cm": 55,
+    "fresh_cm": 15,
     "last_snowfall": null,
     "condition": "Polvo",
     "condition_type": "powder",
@@ -28,7 +28,7 @@
       {
         "name": "Sector Ampriu, top",
         "elevation_m": null,
-        "depth_cm": 70,
+        "depth_cm": 80,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Polvo",
@@ -37,7 +37,7 @@
       {
         "name": "Sector Cerler, top",
         "elevation_m": null,
-        "depth_cm": 55,
+        "depth_cm": 60,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Polvo",
@@ -46,7 +46,7 @@
       {
         "name": "Sector Cerler, base",
         "elevation_m": null,
-        "depth_cm": 45,
+        "depth_cm": 55,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Polvo",
@@ -55,7 +55,7 @@
       {
         "name": "Sector Ampriu, base",
         "elevation_m": null,
-        "depth_cm": 45,
+        "depth_cm": 55,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Polvo",
@@ -118,7 +118,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T11:28:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
   "details": "json/es/cerler.details.json",
   "lift_history": "history/es/cerler.lifts.json",
   "season": null,

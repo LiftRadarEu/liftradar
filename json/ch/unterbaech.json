@@ -14,10 +14,10 @@
   },
   "website": "https://www.unterbaech.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845422+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507915+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 99,
+    "mountain_cm": 101,
     "valley_cm": null,
     "fresh_cm": 7,
     "last_snowfall": null,
@@ -27,7 +27,7 @@
       {
         "name": "Chiematte (SLF)",
         "elevation_m": 2205,
-        "depth_cm": 99,
+        "depth_cm": 101,
         "fresh_cm": 7,
         "temperature_c": null,
         "condition": null,
@@ -94,7 +94,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T11:05:00+01:00",
+  "lifts_updated_at": "2026-12-20T13:49:00+01:00",
   "details": "json/ch/unterbaech.details.json",
   "lift_history": "history/ch/unterbaech.lifts.json",
   "season": null,
@@ -115,9 +115,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

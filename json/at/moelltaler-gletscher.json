@@ -14,31 +14,31 @@
   },
   "website": "https://www.moelltaler-gletscher.at",
   "status": "open",
-  "fetched_at": "2026-12-20T13:43:03.514888+01:00",
+  "fetched_at": "2026-12-21T08:22:44.838514+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 70,
-    "valley_cm": 70,
+    "mountain_cm": 100,
+    "valley_cm": 80,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-14",
+    "last_snowfall": "2026-12-20",
     "condition": "griffig",
     "condition_type": "packed",
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 4,
     "total": 9
   },
   "slopes": {
-    "open": 3,
+    "open": 5,
     "total": 20,
-    "open_km": 4.2,
+    "open_km": 5.2,
     "total_km": 18,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 5
     },
     "drag_lift": {
@@ -70,9 +70,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": 1.0,
       "total_km": 9,
       "open_km_estimated": false
     },
@@ -84,7 +84,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T07:42:41+01:00",
+  "lifts_updated_at": "2026-12-21T07:40:37+01:00",
   "details": "json/at/moelltaler-gletscher.details.json",
   "lift_history": "history/at/moelltaler-gletscher.lifts.json",
   "season": null,

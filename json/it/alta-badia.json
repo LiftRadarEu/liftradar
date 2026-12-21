@@ -19,7 +19,7 @@
   "linked_area": "sella-ronda",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845853+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508253+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -37,7 +37,7 @@
   "slopes": {
     "open": 87,
     "total": 109,
-    "open_km": 100.1,
+    "open_km": 99.5,
     "total_km": 130,
     "open_km_estimated": true
   },
@@ -61,16 +61,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 65,
+      "open": 64,
       "total": 82,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 19,
+      "open": 20,
       "total": 23,
-      "open_km": 24.1,
+      "open_km": 24.4,
       "total_km": 28,
       "open_km_estimated": false
     },
@@ -82,7 +82,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T11:00:07.819908+01:00",
+  "lifts_updated_at": "2026-12-21T07:20:44.972092+01:00",
   "details": "json/it/alta-badia.details.json",
   "lift_history": "history/it/alta-badia.lifts.json",
   "season": {
@@ -100,17 +100,17 @@
   "avalanche": {
     "region_id": "IT-32-BZ-18-02",
     "region": "Gröden Dolomites",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
@@ -120,9 +120,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

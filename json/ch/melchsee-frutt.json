@@ -14,7 +14,7 @@
   },
   "website": "https://www.melchsee-frutt.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845068+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507633+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 130,
@@ -37,7 +37,7 @@
         "name": "Melchsee-Frutt",
         "elevation_m": 1920,
         "depth_cm": 100,
-        "fresh_cm": 5,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -109,7 +109,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:15:00+01:00",
   "details": "json/ch/melchsee-frutt.details.json",
   "lift_history": "history/ch/melchsee-frutt.lifts.json",
   "season": {
@@ -134,11 +134,12 @@
       }
     ],
     "problems": [
-      "wind_slab"
+      "wind_slab",
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

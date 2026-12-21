@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gitschberg-jochtal",
   "country": "it",
-  "fetched_at": "2026-12-20T13:41:41.846054+01:00",
-  "updated_at": "2026-12-20T09:20:13.031918+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508394+01:00",
+  "updated_at": "2026-12-20T17:21:11.555426+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -74,7 +74,7 @@
       "ref": null,
       "name": "Gitschberg",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 807,
       "map_length_m": 820,
       "capacity_per_hour": 1500,
@@ -389,7 +389,7 @@
       "name": "Gitsch",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1800,
       "map_length_m": 910,
       "map_bottom_m": 2202,

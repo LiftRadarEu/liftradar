@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "courmayeur",
   "country": "it",
-  "fetched_at": "2026-12-20T13:41:41.846122+01:00",
-  "updated_at": "2026-12-20T10:49:00+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508445+01:00",
+  "updated_at": "2026-12-21T08:06:00+01:00",
   "source": "https://www.courmayeur-montblanc.com/",
   "lifts": [
     {
@@ -650,7 +650,7 @@
       "name": "26 - Snow Park",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

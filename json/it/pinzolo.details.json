@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pinzolo",
   "country": "it",
-  "fetched_at": "2026-12-20T13:41:41.846320+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508593+01:00",
   "updated_at": null,
   "source": "https://www.ski.it/",
   "lifts": [
@@ -112,6 +112,51 @@
       "stations": null
     },
     {
+      "id": "lift-pinzolo-campiglio-express-i-puza-dai-fo-plaza",
+      "ref": null,
+      "name": "Pinzolo Campiglio express I Puza dai Fo-Plaza",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1260,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1141,
+      "map_top_m": 1660,
+      "stations": null
+    },
+    {
+      "id": "lift-pinzolo-campiglio-express-ii-plaza-colarin",
+      "ref": null,
+      "name": "Pinzolo Campiglio express II Plaza-Colarin",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2400,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1141,
+      "map_top_m": 1506,
+      "stations": null
+    },
+    {
+      "id": "lift-pinzolo-campiglio-express-iii-colarin-patascoss",
+      "ref": null,
+      "name": "Pinzolo Campiglio express III Colarin-Patascoss",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    },
+    {
       "id": "lift-tulot-malga-cioca",
       "ref": null,
       "name": "Tulot - Malga Cioca",
@@ -169,51 +214,6 @@
       "top_m": null,
       "map_bottom_m": 1507,
       "map_top_m": 1514,
-      "stations": null
-    },
-    {
-      "id": "lift-pinzolo-campiglio-express-i-puza-dai-fo-plaza",
-      "ref": null,
-      "name": "Pinzolo Campiglio express I Puza dai Fo-Plaza",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1260,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1141,
-      "map_top_m": 1660,
-      "stations": null
-    },
-    {
-      "id": "lift-pinzolo-campiglio-express-ii-plaza-colarin",
-      "ref": null,
-      "name": "Pinzolo Campiglio express II Plaza-Colarin",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 2400,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1141,
-      "map_top_m": 1506,
-      "stations": null
-    },
-    {
-      "id": "lift-pinzolo-campiglio-express-iii-colarin-patascoss",
-      "ref": null,
-      "name": "Pinzolo Campiglio express III Colarin-Patascoss",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
       "stations": null
     }
   ],
@@ -351,18 +351,6 @@
       "map_top_m": 1968
     },
     {
-      "id": "slope-cioca-2",
-      "ref": null,
-      "name": "Cioca 2",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "open",
-      "length_m": 1700,
-      "map_length_m": 1440,
-      "map_bottom_m": 1603,
-      "map_top_m": 1968
-    },
-    {
       "id": "slope-campo-primi-passi",
       "ref": null,
       "name": "Campo primi passi",
@@ -373,6 +361,18 @@
       "map_length_m": 90,
       "map_bottom_m": 1507,
       "map_top_m": 1514
+    },
+    {
+      "id": "slope-cioca-2",
+      "ref": null,
+      "name": "Cioca 2",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": 1700,
+      "map_length_m": 1440,
+      "map_bottom_m": 1603,
+      "map_top_m": 1968
     },
     {
       "id": "slope-tulot-b",

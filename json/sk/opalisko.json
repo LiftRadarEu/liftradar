@@ -16,7 +16,7 @@
   },
   "website": "https://skiopalisko.sk",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.855535+01:00",
+  "fetched_at": "2026-12-21T08:21:30.516079+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
-    "total": 5
+    "open": 4,
+    "total": 6
   },
   "slopes": {
-    "open": 2,
+    "open": 4,
     "total": 5,
-    "open_km": 1.2,
+    "open_km": 1.7,
     "total_km": 4,
     "open_km_estimated": false
   },
@@ -44,15 +44,15 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
-      "total": 4
+      "open": 3,
+      "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 3,
       "total": 3,
-      "open_km": 0.3,
+      "open_km": 0.8,
       "total_km": 1,
       "open_km_estimated": false
     },

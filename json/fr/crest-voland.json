@@ -14,7 +14,7 @@
   "website": "https://www.crestvoland.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.850891+01:00",
+  "fetched_at": "2026-12-21T08:21:30.512336+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -49,9 +49,9 @@
     "total": 14
   },
   "slopes": {
-    "open": 20,
+    "open": 24,
     "total": 31,
-    "open_km": 23.2,
+    "open_km": 26.8,
     "total_km": 34,
     "open_km_estimated": true
   },
@@ -71,14 +71,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 19,
       "total": 21,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 5,
       "total": 10,
       "open_km": null,
       "total_km": null,
@@ -116,9 +116,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

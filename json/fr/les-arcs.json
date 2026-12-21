@@ -19,12 +19,12 @@
   "website": "https://www.lesarcs.com",
   "linked_area": "paradiski",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.850808+01:00",
+  "fetched_at": "2026-12-21T08:21:30.512272+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 235,
+    "mountain_cm": 260,
     "valley_cm": 0,
-    "fresh_cm": 26,
+    "fresh_cm": 40,
     "last_snowfall": "2026-12-20",
     "condition": "Douce",
     "condition_type": "packed",
@@ -32,8 +32,8 @@
       {
         "name": "GRAND COL",
         "elevation_m": 3000,
-        "depth_cm": 235,
-        "fresh_cm": 15,
+        "depth_cm": 260,
+        "fresh_cm": 40,
         "temperature_c": null,
         "condition": "Douce",
         "condition_type": "packed"
@@ -41,7 +41,7 @@
       {
         "name": "ARC 2000",
         "elevation_m": 2000,
-        "depth_cm": 97,
+        "depth_cm": 112,
         "fresh_cm": 26,
         "temperature_c": null,
         "condition": "Douce",
@@ -77,19 +77,19 @@
     ]
   },
   "lifts": {
-    "open": 48,
+    "open": 50,
     "total": 52
   },
   "slopes": {
-    "open": 92,
+    "open": 96,
     "total": 115,
-    "open_km": 160.9,
+    "open_km": 171.5,
     "total_km": 200,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "carpet": {
@@ -97,7 +97,7 @@
       "total": 5
     },
     "chairlift": {
-      "open": 23,
+      "open": 24,
       "total": 24
     },
     "drag_lift": {
@@ -122,16 +122,16 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 26,
+      "open": 28,
       "total": 35,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 6,
+      "open": 8,
       "total": 17,
-      "open_km": 6.6,
+      "open_km": 10.3,
       "total_km": 22,
       "open_km_estimated": false
     }
@@ -167,9 +167,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

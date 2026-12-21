@@ -15,7 +15,7 @@
   },
   "website": "https://www.skijizerky.cz",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.849011+01:00",
+  "fetched_at": "2026-12-21T08:21:30.510821+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 8,
+    "open": 5,
     "total": 9
   },
   "slopes": {
-    "open": 6,
+    "open": 5,
     "total": 10,
-    "open_km": 4.7,
+    "open_km": 3.0,
     "total_km": 10,
     "open_km_estimated": false
   },
@@ -43,19 +43,19 @@
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 1,
       "total": 2
     },
     "drag_lift": {
-      "open": 4,
+      "open": 2,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 3,
       "total": 4,
-      "open_km": 2.7,
+      "open_km": 0.9,
       "total_km": 3,
       "open_km_estimated": false
     },

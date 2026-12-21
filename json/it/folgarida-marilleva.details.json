@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "folgarida-marilleva",
   "country": "it",
-  "fetched_at": "2026-12-20T13:41:41.846333+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508602+01:00",
   "updated_at": null,
   "source": "https://www.ski.it/",
   "lifts": [
@@ -202,21 +202,6 @@
       "stations": null
     },
     {
-      "id": "lift-marilleva",
-      "ref": null,
-      "name": "Marilleva",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1330,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1445,
-      "map_top_m": 1888,
-      "stations": null
-    },
-    {
       "id": "lift-panciana",
       "ref": null,
       "name": "Panciana",
@@ -307,6 +292,21 @@
       "stations": null
     },
     {
+      "id": "lift-doss-della-pesa",
+      "ref": null,
+      "name": "Doss della Pesa",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1210,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1784,
+      "map_top_m": 2143,
+      "stations": null
+    },
+    {
       "id": "lift-biancaneve",
       "ref": null,
       "name": "Biancaneve",
@@ -322,18 +322,18 @@
       "stations": null
     },
     {
-      "id": "lift-doss-della-pesa",
+      "id": "lift-marilleva",
       "ref": null,
-      "name": "Doss della Pesa",
+      "name": "Marilleva",
       "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 1210,
+      "map_length_m": 1330,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1784,
-      "map_top_m": 2143,
+      "map_bottom_m": 1445,
+      "map_top_m": 1888,
       "stations": null
     },
     {
@@ -630,6 +630,30 @@
       "map_top_m": null
     },
     {
+      "id": "slope-doss-della-pesa",
+      "ref": null,
+      "name": "Doss della Pesa",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 1700,
+      "map_length_m": 1270,
+      "map_bottom_m": 1887,
+      "map_top_m": 2139
+    },
+    {
+      "id": "slope-orti",
+      "ref": null,
+      "name": "Orti",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "open",
+      "length_m": 700,
+      "map_length_m": 760,
+      "map_bottom_m": 1868,
+      "map_top_m": 2083
+    },
+    {
       "id": "slope-skiweg-orti",
       "ref": null,
       "name": "Skiweg Orti",
@@ -640,18 +664,6 @@
       "map_length_m": 820,
       "map_bottom_m": 2054,
       "map_top_m": 2139
-    },
-    {
-      "id": "slope-doss-della-pesa-orti-m1400",
-      "ref": null,
-      "name": "Doss della Pesa - Orti - M1400",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "open",
-      "length_m": 3200,
-      "map_length_m": 230,
-      "map_bottom_m": 1930,
-      "map_top_m": 1945
     },
     {
       "id": "slope-belvedere",
@@ -702,30 +714,6 @@
       "map_top_m": 1477
     },
     {
-      "id": "slope-doss-della-pesa",
-      "ref": null,
-      "name": "Doss della Pesa",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 1700,
-      "map_length_m": 1270,
-      "map_bottom_m": 1887,
-      "map_top_m": 2139
-    },
-    {
-      "id": "slope-orti",
-      "ref": null,
-      "name": "Orti",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "closed",
-      "length_m": 700,
-      "map_length_m": 760,
-      "map_bottom_m": 1868,
-      "map_top_m": 2083
-    },
-    {
       "id": "slope-nera-marilleva",
       "ref": null,
       "name": "Nera Marilleva",
@@ -736,6 +724,18 @@
       "map_length_m": 1340,
       "map_bottom_m": 1477,
       "map_top_m": 1868
+    },
+    {
+      "id": "slope-doss-della-pesa-orti-m1400",
+      "ref": null,
+      "name": "Doss della Pesa - Orti - M1400",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "closed",
+      "length_m": 3200,
+      "map_length_m": 230,
+      "map_bottom_m": 1930,
+      "map_top_m": 1945
     },
     {
       "id": "slope-nera-folgarida",

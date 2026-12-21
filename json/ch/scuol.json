@@ -15,21 +15,21 @@
   },
   "website": "https://www.bergbahnen-scuol.ch",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845259+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507780+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 56,
-    "valley_cm": 13,
-    "fresh_cm": 8,
-    "last_snowfall": "2026-12-20",
+    "mountain_cm": 65,
+    "valley_cm": 20,
+    "fresh_cm": 10,
+    "last_snowfall": "2026-12-21",
     "condition": "mainly: powder / partially: hard",
     "condition_type": "powder",
     "stations": [
       {
         "name": "Snow depth in the valley",
         "elevation_m": 1250,
-        "depth_cm": 13,
-        "fresh_cm": 1,
+        "depth_cm": 20,
+        "fresh_cm": 7,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,8 +37,8 @@
       {
         "name": "Motta Naluns",
         "elevation_m": 2146,
-        "depth_cm": 56,
-        "fresh_cm": 8,
+        "depth_cm": 65,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -97,7 +97,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-21T08:20:00+01:00",
   "details": "json/ch/scuol.details.json",
   "lift_history": "history/ch/scuol.lifts.json",
   "season": {
@@ -129,9 +129,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-20T08:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-21T08:00:00+01:00",
+    "valid_from": "2026-12-21T08:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

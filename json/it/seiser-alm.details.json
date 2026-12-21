@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "seiser-alm",
   "country": "it",
-  "fetched_at": "2026-12-20T13:41:41.845886+01:00",
-  "updated_at": "2026-12-20T11:00:08.177957+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508278+01:00",
+  "updated_at": "2026-12-20T17:00:26.602348+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "Florian",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1957,
       "map_length_m": 2030,
       "capacity_per_hour": 2400,

@@ -19,7 +19,7 @@
   "website": "https://www.dreizinnen.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845962+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508325+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,13 +31,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 27,
+    "open": 29,
     "total": 30
   },
   "slopes": {
-    "open": 74,
+    "open": 76,
     "total": 86,
-    "open_km": 92.2,
+    "open_km": 95.9,
     "total_km": 115,
     "open_km_estimated": true
   },
@@ -47,11 +47,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 6,
+      "open": 7,
       "total": 7
     },
     "drag_lift": {
-      "open": 13,
+      "open": 14,
       "total": 15
     },
     "gondola": {
@@ -61,16 +61,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 36,
+      "open": 37,
       "total": 39,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 25,
+      "open": 26,
       "total": 29,
-      "open_km": 35.2,
+      "open_km": 38.6,
       "total_km": 41,
       "open_km_estimated": false
     },
@@ -89,7 +89,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T13:00:09.956145+01:00",
+  "lifts_updated_at": "2026-12-20T17:21:12.050155+01:00",
   "details": "json/it/3-zinnen-dolomiten.details.json",
   "lift_history": "history/it/3-zinnen-dolomiten.lifts.json",
   "season": {
@@ -107,17 +107,17 @@
   "avalanche": {
     "region_id": "IT-32-BZ-20",
     "region": "Sexten Dolomites",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
@@ -127,9 +127,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "meiringen-hasliberg",
   "country": "ch",
-  "fetched_at": "2026-12-20T13:41:41.845048+01:00",
-  "updated_at": "2026-12-20T13:31:00+01:00",
+  "fetched_at": "2026-12-21T08:21:30.507618+01:00",
+  "updated_at": "2026-12-21T08:15:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -206,7 +206,7 @@
       "ref": null,
       "name": "Muggestutzlift Mägisalp",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -278,7 +278,7 @@
       "name": "3 • Feldmoos",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": 1500,
       "map_length_m": 1070,
       "map_bottom_m": 1679,

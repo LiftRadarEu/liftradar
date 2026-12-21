@@ -14,33 +14,33 @@
   "website": "https://www.le-corbier.com",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.850997+01:00",
+  "fetched_at": "2026-12-21T08:21:30.512400+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
     "valley_cm": 18,
-    "fresh_cm": 30,
-    "last_snowfall": "2026-12-20",
-    "condition": "Neige damée",
-    "condition_type": "packed",
+    "fresh_cm": 20,
+    "last_snowfall": "2026-12-21",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "L OUILLON",
         "elevation_m": 2431,
         "depth_cm": 100,
-        "fresh_cm": 30,
+        "fresh_cm": 20,
         "temperature_c": null,
-        "condition": "Neige damée",
-        "condition_type": "packed"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "LE CORBIER",
         "elevation_m": 1550,
         "depth_cm": 18,
-        "fresh_cm": 15,
+        "fresh_cm": 20,
         "temperature_c": null,
-        "condition": "Neige damée",
-        "condition_type": "packed"
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       }
     ]
   },
@@ -49,9 +49,9 @@
     "total": 20
   },
   "slopes": {
-    "open": 22,
+    "open": 23,
     "total": 41,
-    "open_km": 22.2,
+    "open_km": 22.9,
     "total_km": 40,
     "open_km_estimated": true
   },
@@ -85,9 +85,9 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 4,
-      "open_km": 1.5,
+      "open_km": 2.2,
       "total_km": 5,
       "open_km_estimated": false
     }
@@ -116,9 +116,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-19T16:00:00+01:00",
-    "valid_from": "2026-12-19T16:00:00+01:00",
-    "valid_until": "2026-12-20T18:00:00+01:00"
+    "published_at": "2026-12-20T16:00:00+01:00",
+    "valid_from": "2026-12-20T16:00:00+01:00",
+    "valid_until": "2026-12-21T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

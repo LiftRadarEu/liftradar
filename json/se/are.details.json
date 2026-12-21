@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "are",
   "country": "se",
-  "fetched_at": "2026-12-20T13:41:41.860053+01:00",
+  "fetched_at": "2026-12-21T08:21:30.519682+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
@@ -382,21 +382,6 @@
       "stations": null
     },
     {
-      "id": "l-292",
-      "ref": null,
-      "name": "B46 Copperhill liften",
-      "type": "other",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": null
-    },
-    {
       "id": "l-342",
       "ref": null,
       "name": "B37 Sadelexpressen",
@@ -562,18 +547,18 @@
       "stations": null
     },
     {
-      "id": "l-292-2",
+      "id": "l-292",
       "ref": null,
       "name": "B46 Copperhill liften",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": 440,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 654,
-      "map_top_m": 700,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {

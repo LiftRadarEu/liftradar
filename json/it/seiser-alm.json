@@ -16,7 +16,7 @@
   "website": "https://www.seiseralm.it",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-20T13:41:41.845886+01:00",
+  "fetched_at": "2026-12-21T08:21:30.508278+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -65,7 +65,7 @@
     ]
   },
   "lifts": {
-    "open": 20,
+    "open": 21,
     "total": 22
   },
   "slopes": {
@@ -77,7 +77,7 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 15,
+      "open": 16,
       "total": 16
     },
     "drag_lift": {
@@ -112,7 +112,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-20T11:00:08.177957+01:00",
+  "lifts_updated_at": "2026-12-20T17:00:26.602348+01:00",
   "details": "json/it/seiser-alm.details.json",
   "lift_history": "history/it/seiser-alm.lifts.json",
   "season": {
@@ -130,17 +130,17 @@
   "avalanche": {
     "region_id": "IT-32-BZ-18-02",
     "region": "Gröden Dolomites",
-    "danger_level": 4,
-    "danger": "high",
+    "danger_level": 3,
+    "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": "treeline",
         "period": "all_day"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
@@ -150,9 +150,9 @@
       "persistent_weak_layers",
       "new_snow"
     ],
-    "published_at": "2026-12-20T08:00:00+01:00",
-    "valid_from": "2026-12-19T17:00:00+01:00",
-    "valid_until": "2026-12-20T17:00:00+01:00"
+    "published_at": "2026-12-20T18:09:11+01:00",
+    "valid_from": "2026-12-20T17:00:00+01:00",
+    "valid_until": "2026-12-21T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [
