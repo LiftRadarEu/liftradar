@@ -798,7 +798,16 @@ section {
   background: var(--open);
 }
 
-/* Where the data comes from: a paragraph, as wide as reads well. */
+/* Where the data comes from: a paragraph in a tinted box, as the API page's support box, as wide as reads well. */
+.about-data {
+  padding: 14px 18px 16px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+.about-data h2 {
+  margin-top: 0;
+}
 .about-data p {
   max-width: 46rem;
   margin: 8px 0 0;
@@ -999,7 +1008,26 @@ section {
     grid-column: 3;
   }
 }
-/* The language's holiday page (scripts/holidays.mjs), under the trip finder's link while its holidays are near. */
-.trip-finder.holidays-link {
-  margin-top: 10px;
+/* The language's holiday page (scripts/holidays.mjs), beside the trip finder's link while its holidays are near:
+   two cards side by side, their arrows without words; one under the other on a phone. */
+.trip-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  max-width: 900px;
+  margin: 14px auto 0;
+}
+.trip-links .trip-finder {
+  max-width: none;
+  margin: 0;
+}
+.trip-links .trip-finder .go > span {
+  display: none;
+}
+@media (max-width: 760px) {
+  .trip-links {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 10px;
+  }
 }

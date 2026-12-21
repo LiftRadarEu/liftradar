@@ -532,7 +532,7 @@ slopes open (`SHOWN`).
 A new language's page goes in with `indexed: false` (`noindex`, out of the sitemap) until someone other than whoever
 wrote it has read its text through: search engines take machine-written translations no one has checked for spam.
 Until then nothing links to it and it has no alternates; the indexed pages are each other's alternates.
-`holidayLink()` is an indexed page's link that the home page (`home.mjs`, under the trip finder's) and the pages of the
+`holidayLink()` is an indexed page's link that the home page (`home.mjs`, beside the trip finder's) and the pages of the
 countries it shows (`countries.mjs`, above the other countries) carry from November until its holidays' last day: its
 words are translated once the page is indexed (`npm run check` asks for them then).
 `npm run dev` builds a page as it's asked for; `npm run check` builds them from made-up resorts, to validate them and
