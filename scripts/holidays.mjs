@@ -98,9 +98,8 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
   const number = new Intl.NumberFormat(language);
   const regions = (/** @type {Record<string, string>} */ names) => names[language] ?? names.en;
   const slugs = countrySlugs();
-  // style.css has the flags of the countries with resorts (those with a page): the others go without.
-  const flag = (/** @type {string} */ code) =>
-    slugs[code] ? `<span class="flag" data-country="${code}" aria-hidden="true"></span>` : "";
+  // style.css has the flags of the countries with resorts and of those whose holidays the pages name.
+  const flag = (/** @type {string} */ code) => `<span class="flag" data-country="${code}" aria-hidden="true"></span>`;
   const countryPage = (/** @type {string} */ code) =>
     slugs[code]?.[language] ? `${prefix(language)}/${slugs[code][language]}` : null;
 
@@ -188,11 +187,6 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
       `<thead><tr><th scope="col">${escaped(t("Dates"))}</th><th scope="col">${escaped(t("Where"))}</th><th scope="col"><span class="sr-only">${escaped(t("Find a resort"))}</span></th></tr></thead>`,
       `<tbody>${rows.join("")}</tbody>`,
       "</table></div>",
-      `<p class="meta">${t('Source: <a href="{url}">{site}</a>, checked {date}.', {
-        url: escaped(holidays.source),
-        site: escaped(new URL(holidays.source).hostname.replace(/^www\./, "")),
-        date: escaped(dates.format(day(holidays.checked))),
-      })}</p>`,
     ].join("\n");
   });
 

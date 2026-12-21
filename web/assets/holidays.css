@@ -144,11 +144,12 @@
   margin: 0 0 8px;
 }
 
-/* The dates on one line, the period's state under them. */
-.holiday-dates tbody th {
+/* The dates on one line with the period's state beside them, and the link to the trip finder on one line with its
+   arrow. */
+.holiday-dates tbody th,
+.holiday-dates td:last-child {
   white-space: nowrap;
 }
 .holiday-dates .state {
-  display: table;
-  margin: 4px 0 0;
+  vertical-align: 1px;
 }

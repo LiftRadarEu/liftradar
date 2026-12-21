@@ -508,7 +508,7 @@ holidays week by week (when the slopes are busiest) and three questions answered
 holidays ("ferie 2027 gdzie jest śnieg"), which a country page doesn't answer.
 
 `scripts/holiday-dates.mjs` holds what's set by hand: each country's holidays in the season (`HOLIDAYS`: the periods
-with their regions, named in the pages' languages, the source and the day it was checked; `partial` where only some
+with their regions, named in the pages' languages, the source and the day it was checked, for whoever updates them, not shown on the pages; `partial` where only some
 regions are listed), and the pages (`HOLIDAY_PAGES`: by language, the address in its folder, the countries whose
 holidays it's about, the countries whose resorts it shows, in its sections' order, and `indexed`). A language without
 a line there has no page. Update the dates once a year, when the ministries publish them (September), and `SEASON`
