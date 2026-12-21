@@ -182,10 +182,10 @@ export function translatePage(page, language, strings, seen = newSeen(), source 
   return html;
 }
 
-// A link to another site may lead to its page or file in the translation's language: only the site has to match.
+// The avalanche danger scale's link leads to each language's own PDF on the EAWS's site; every other link stays as it is.
 const tags = (text) =>
   [...text.matchAll(/<[^>]+>/g)]
-    .map((match) => match[0].replace(/(href="https:\/\/(?!liftradar\.eu)[^/"]+)[^"]*/, "$1"))
+    .map((match) => match[0].replace(/(href="https:\/\/www\.avalanches\.org\/)[^"]+/, "$1"))
     .sort()
     .join();
 const placeholders = (text) =>

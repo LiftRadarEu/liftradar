@@ -522,18 +522,18 @@ function elevation(rating) {
 /** @type {Record<number, string>} */
 const DANGER_MEANINGS = {
   1: t(
-    "Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain.",
+    "Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain. Only small and medium natural avalanches are possible.",
   ),
   2: t(
-    "A heavy load, such as a group of skiers, can trigger an avalanche on some steep slopes. Very large natural avalanches are unlikely.",
+    "An avalanche can be triggered mainly by a heavy load, such as two or more skiers close together, above all on the steep slopes the bulletin describes. Very large natural avalanches are unlikely.",
   ),
   3: t(
-    "A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large natural avalanches are possible.",
+    "A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large and, in isolated cases, very large natural avalanches are possible.",
   ),
   4: t(
-    "A single skier is likely to trigger an avalanche on many steep slopes. Many large natural avalanches are possible.",
+    "A single skier is likely to trigger an avalanche on many steep slopes. In some cases, many large and often very large natural avalanches are to be expected.",
   ),
-  5: t("Many very large natural avalanches are expected, even on moderately steep terrain."),
+  5: t("Many very large and often extremely large natural avalanches are expected, even on moderately steep terrain."),
 };
 
 /** @param {Avalanche | null | undefined} bulletin */
