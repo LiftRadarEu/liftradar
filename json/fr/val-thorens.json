@@ -15,13 +15,13 @@
   "website": "https://www.valthorens.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.294181+01:00",
+  "fetched_at": "2026-12-21T13:41:42.975340+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 140,
     "valley_cm": 70,
-    "fresh_cm": 35,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": 25,
+    "last_snowfall": "2026-12-21",
     "condition": "Dure",
     "condition_type": "hard",
     "stations": [
@@ -29,7 +29,7 @@
         "name": "Station",
         "elevation_m": 2300,
         "depth_cm": 70,
-        "fresh_cm": 26,
+        "fresh_cm": 19,
         "temperature_c": null,
         "condition": "Dure",
         "condition_type": "hard"
@@ -38,7 +38,7 @@
         "name": "Altitude",
         "elevation_m": 3200,
         "depth_cm": 140,
-        "fresh_cm": 35,
+        "fresh_cm": 25,
         "temperature_c": null,
         "condition": "Dure",
         "condition_type": "hard"
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 23,
+    "open": 22,
     "total": 23
   },
   "slopes": {
-    "open": 67,
+    "open": 65,
     "total": 75,
-    "open_km": 133.1,
+    "open_km": 130.3,
     "total_km": 150,
     "open_km_estimated": true
   },
@@ -74,7 +74,7 @@
       "total": 1
     },
     "gondola": {
-      "open": 9,
+      "open": 8,
       "total": 9
     }
   },
@@ -87,14 +87,14 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 22,
+      "open": 21,
       "total": 26,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 5,
+      "open": 4,
       "total": 7,
       "open_km": null,
       "total_km": null,

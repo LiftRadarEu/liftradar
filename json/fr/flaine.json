@@ -14,20 +14,20 @@
   "website": "https://www.flaine.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.295024+01:00",
+  "fetched_at": "2026-12-21T13:41:42.975890+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 220,
-    "valley_cm": 60,
-    "fresh_cm": 25,
-    "last_snowfall": "2026-12-20",
+    "mountain_cm": 230,
+    "valley_cm": 78,
+    "fresh_cm": 20,
+    "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
       {
         "name": "FORUM",
         "elevation_m": 1600,
-        "depth_cm": 60,
+        "depth_cm": 78,
         "fresh_cm": 20,
         "temperature_c": null,
         "condition": "Douce",
@@ -36,8 +36,8 @@
       {
         "name": "GRANDES PLATIERES",
         "elevation_m": 2500,
-        "depth_cm": 220,
-        "fresh_cm": 25,
+        "depth_cm": 230,
+        "fresh_cm": 20,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 14,
+    "open": 15,
     "total": 23
   },
   "slopes": {
-    "open": 36,
+    "open": 37,
     "total": 60,
-    "open_km": 49.8,
+    "open_km": 51.3,
     "total_km": 92,
     "open_km_estimated": true
   },
@@ -61,7 +61,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 7,
+      "open": 8,
       "total": 9
     },
     "drag_lift": {
@@ -75,7 +75,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 29,
+      "open": 30,
       "total": 33,
       "open_km": null,
       "total_km": null,

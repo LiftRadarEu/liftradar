@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ischgl-silvretta-arena",
   "country": "at",
-  "fetched_at": "2026-12-21T09:43:16.558700+01:00",
-  "updated_at": "2026-12-21T09:32:44+01:00",
+  "fetched_at": "2026-12-21T13:43:19.562210+01:00",
+  "updated_at": "2026-12-21T13:32:56+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -386,7 +386,7 @@
       "ref": null,
       "name": "F1 Velilleckbahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1948,
       "map_length_m": 1980,
       "capacity_per_hour": null,

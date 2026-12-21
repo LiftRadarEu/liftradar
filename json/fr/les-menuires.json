@@ -14,13 +14,13 @@
   "website": "https://www.lesmenuires.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.512248+01:00",
+  "fetched_at": "2026-12-21T13:41:42.975362+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
     "valley_cm": 18,
     "fresh_cm": 20,
-    "last_snowfall": "2026-12-20",
+    "last_snowfall": "2026-12-21",
     "condition": "Poudreuse",
     "condition_type": "powder",
     "stations": [
@@ -36,8 +36,8 @@
       {
         "name": "LES MENUIRES",
         "elevation_m": 1850,
-        "depth_cm": 33,
-        "fresh_cm": 14,
+        "depth_cm": 41,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": "Poudreuse",
         "condition_type": "powder"
@@ -58,9 +58,9 @@
     "total": 31
   },
   "slopes": {
-    "open": 62,
+    "open": 56,
     "total": 87,
-    "open_km": 122.6,
+    "open_km": 111.3,
     "total_km": 160,
     "open_km_estimated": true
   },
@@ -88,7 +88,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 41,
+      "open": 35,
       "total": 53,
       "open_km": null,
       "total_km": null,

@@ -17,19 +17,19 @@
   "website": "https://www.gurgl.com",
   "ski_region": "oetztal",
   "status": "open",
-  "fetched_at": "2026-12-21T09:43:27.177625+01:00",
+  "fetched_at": "2026-12-21T13:43:29.317290+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 117,
-    "valley_cm": 46,
+    "mountain_cm": 125,
+    "valley_cm": 36,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-20",
+    "last_snowfall": "2026-12-21",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 19,
+    "open": 20,
     "total": 26
   },
   "slopes": {
@@ -45,7 +45,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 4,
+      "open": 5,
       "total": 6
     },
     "drag_lift": {
@@ -87,7 +87,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T09:20:30+01:00",
+  "lifts_updated_at": "2026-12-21T11:37:28+01:00",
   "details": "json/at/obergurgl-hochgurgl.details.json",
   "lift_history": "history/at/obergurgl-hochgurgl.lifts.json",
   "season": null,

@@ -15,7 +15,7 @@
   },
   "website": "https://www.bualie.no/",
   "status": "closed",
-  "fetched_at": "2026-12-21T09:41:07.307819+01:00",
+  "fetched_at": "2026-12-21T13:41:42.983686+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -73,18 +73,7 @@
   "lifts_updated_at": "2026-12-17T11:02:30+01:00",
   "details": "json/no/bualie-golsfjellet.details.json",
   "lift_history": "history/no/bualie-golsfjellet.lifts.json",
-  "season": {
-    "opens": {
-      "date": "2027-01-09",
-      "source": null,
-      "checked": null
-    },
-    "closes": {
-      "date": "2027-04-11",
-      "source": null,
-      "checked": null
-    }
-  },
+  "season": null,
   "avalanche": {
     "region_id": "NO-3032",
     "region": "Hallingdal",

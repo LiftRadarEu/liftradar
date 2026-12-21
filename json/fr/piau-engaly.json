@@ -14,7 +14,7 @@
   },
   "website": "https://www.piau-engaly.com",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.296582+01:00",
+  "fetched_at": "2026-12-21T13:41:42.976927+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 4,
+    "open": 8,
     "total": 9
   },
   "slopes": {
-    "open": 6,
+    "open": 11,
     "total": 41,
-    "open_km": 4.4,
+    "open_km": 9.2,
     "total_km": 33,
     "open_km_estimated": true
   },
@@ -61,17 +61,17 @@
       "total": 1
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
-      "open": 1,
+      "open": 4,
       "total": 4
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 11,
       "total": 25,
       "open_km": null,
       "total_km": null,
@@ -92,7 +92,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T09:27:01.298000+01:00",
+  "lifts_updated_at": "2026-12-21T13:33:43.900000+01:00",
   "details": "json/fr/piau-engaly.details.json",
   "lift_history": "history/fr/piau-engaly.lifts.json",
   "season": null,

@@ -14,7 +14,7 @@
   },
   "website": "https://www.val-louron-ski.com",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.512996+01:00",
+  "fetched_at": "2026-12-21T13:41:42.976361+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -45,11 +45,11 @@
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 1,
     "total": 9
   },
   "slopes": {
-    "open": 7,
+    "open": 3,
     "total": 22,
     "open_km": null,
     "total_km": 16,
@@ -61,7 +61,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 3
     },
     "drag_lift": {
@@ -71,7 +71,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 3,
       "total": 14,
       "open_km": null,
       "total_km": null,

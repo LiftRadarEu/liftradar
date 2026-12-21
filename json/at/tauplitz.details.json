@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "tauplitz",
   "country": "at",
-  "fetched_at": "2026-12-21T08:21:30.506043+01:00",
-  "updated_at": "2026-12-21T07:03:31+01:00",
+  "fetched_at": "2026-12-21T13:41:42.967461+01:00",
+  "updated_at": "2026-12-21T13:13:43+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -629,7 +629,7 @@
       "name": "Talabfahrt Bad Mitterndorf",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 3000,
       "map_length_m": 490,
       "map_bottom_m": 1378,

@@ -17,7 +17,7 @@
   "website": "https://www.la-plagne.com",
   "linked_area": "paradiski",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.294231+01:00",
+  "fetched_at": "2026-12-21T13:41:42.975377+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 168,
@@ -57,13 +57,13 @@
     ]
   },
   "lifts": {
-    "open": 64,
+    "open": 65,
     "total": 77
   },
   "slopes": {
-    "open": 101,
+    "open": 102,
     "total": 139,
-    "open_km": 158.6,
+    "open_km": 159.3,
     "total_km": 225,
     "open_km_estimated": true
   },
@@ -77,15 +77,15 @@
       "total": 5
     },
     "chairlift": {
-      "open": 26,
+      "open": 27,
       "total": 29
     },
     "drag_lift": {
-      "open": 19,
+      "open": 20,
       "total": 27
     },
     "gondola": {
-      "open": 11,
+      "open": 10,
       "total": 13
     }
   },
@@ -98,7 +98,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 17,
+      "open": 18,
       "total": 33,
       "open_km": null,
       "total_km": null,

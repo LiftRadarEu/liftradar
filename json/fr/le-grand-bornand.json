@@ -14,7 +14,7 @@
   "website": "https://www.legrandbornand.com",
   "ski_region": "aravis",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.294875+01:00",
+  "fetched_at": "2026-12-21T13:41:42.975793+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 130,
@@ -63,13 +63,13 @@
     ]
   },
   "lifts": {
-    "open": 16,
+    "open": 17,
     "total": 25
   },
   "slopes": {
-    "open": 39,
+    "open": 38,
     "total": 50,
-    "open_km": 73.2,
+    "open_km": 71.7,
     "total_km": 90,
     "open_km_estimated": true
   },
@@ -79,7 +79,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 8,
+      "open": 9,
       "total": 10
     },
     "drag_lift": {
@@ -107,9 +107,9 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 3,
       "total": 5,
-      "open_km": 5.8,
+      "open_km": 4.4,
       "total_km": 7,
       "open_km_estimated": false
     }

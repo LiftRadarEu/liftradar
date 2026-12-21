@@ -14,7 +14,7 @@
   },
   "website": "https://www.trysil.com/",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.305976+01:00",
+  "fetched_at": "2026-12-21T13:41:42.982541+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 69,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 17,
+    "open": 20,
     "total": 40
   },
   "slopes": {
-    "open": 26,
+    "open": 27,
     "total": 70,
-    "open_km": 37.8,
+    "open_km": 38.5,
     "total_km": 81,
     "open_km_estimated": true
   },
@@ -42,11 +42,11 @@
       "total": 9
     },
     "chairlift": {
-      "open": 3,
+      "open": 4,
       "total": 5
     },
     "drag_lift": {
-      "open": 8,
+      "open": 10,
       "total": 24
     },
     "gondola": {
@@ -60,7 +60,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 19,
+      "open": 20,
       "total": 44,
       "open_km": null,
       "total_km": null,

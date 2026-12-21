@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "turracher-hoehe",
   "country": "at",
-  "fetched_at": "2026-12-21T09:42:26.085046+01:00",
-  "updated_at": "2026-12-21T08:43:27+01:00",
+  "fetched_at": "2026-12-21T13:42:42.110575+01:00",
+  "updated_at": "2026-12-21T10:56:45+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "Kornockbahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1400,
       "capacity_per_hour": null,
@@ -191,7 +191,7 @@
       "ref": null,
       "name": "Schafalmbahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1290,
       "capacity_per_hour": null,

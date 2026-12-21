@@ -15,7 +15,7 @@
   "website": "https://www.skipass-abondance.com",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.512742+01:00",
+  "fetched_at": "2026-12-21T13:41:42.976042+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 5,
     "total": 9
   },
   "slopes": {
-    "open": 3,
+    "open": 6,
     "total": 14,
-    "open_km": 3.8,
+    "open_km": 7.3,
     "total_km": 17,
     "open_km_estimated": true
   },
@@ -43,7 +43,7 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 7
     },
     "gondola": {
@@ -53,21 +53,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 4,
       "total": 12,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 1,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 1,
       "open_km": null,
       "total_km": null,

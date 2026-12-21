@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zillertal-arena",
   "country": "at",
-  "fetched_at": "2026-12-21T09:43:11.865052+01:00",
-  "updated_at": "2026-12-21T09:38:43+01:00",
+  "fetched_at": "2026-12-21T13:43:13.997550+01:00",
+  "updated_at": "2026-12-21T11:29:19+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -866,7 +866,7 @@
       "name": "Königsleiten Nr. 53 Abfahrt Gipfelbahn",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3800,
       "map_length_m": 1600,
       "map_bottom_m": 2050,

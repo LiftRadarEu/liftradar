@@ -13,7 +13,7 @@
   },
   "website": "https://www.champsaur-valgaudemar.com",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.297858+01:00",
+  "fetched_at": "2026-12-21T13:41:42.977646+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
@@ -44,13 +44,13 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 12
   },
   "slopes": {
-    "open": 4,
+    "open": 5,
     "total": 20,
-    "open_km": 4.0,
+    "open_km": 4.4,
     "total_km": 23,
     "open_km_estimated": true
   },
@@ -60,13 +60,13 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 10
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 4,
       "total": 12,
       "open_km": null,
       "total_km": null,
@@ -87,7 +87,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T09:15:01.251000+01:00",
+  "lifts_updated_at": "2026-12-21T10:41:48.594000+01:00",
   "details": "json/fr/ancelle.details.json",
   "lift_history": "history/fr/ancelle.lifts.json",
   "season": {

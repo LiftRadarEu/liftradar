@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fassa",
   "country": "it",
-  "fetched_at": "2026-12-21T09:41:07.288711+01:00",
-  "updated_at": "2026-12-21T09:20:15.728863+01:00",
+  "fetched_at": "2026-12-21T13:41:42.970435+01:00",
+  "updated_at": "2026-12-21T11:00:11.460667+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -98,7 +98,7 @@
       "ref": null,
       "name": "Buffaure di sotto",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 524,
       "map_length_m": 570,
       "capacity_per_hour": 1800,

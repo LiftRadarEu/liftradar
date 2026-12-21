@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "schmittenhoehe",
   "country": "at",
-  "fetched_at": "2026-12-21T09:41:10.786964+01:00",
-  "updated_at": "2026-12-21T09:26:31+01:00",
+  "fetched_at": "2026-12-21T13:41:46.154658+01:00",
+  "updated_at": "2026-12-21T10:37:26+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -887,7 +887,7 @@
       "name": "X1 Breiteck Route",
       "difficulty": "ski_route",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1049,
       "map_length_m": null,
       "map_bottom_m": null,

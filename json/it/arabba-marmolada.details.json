@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "arabba-marmolada",
   "country": "it",
-  "fetched_at": "2026-12-21T09:41:07.288739+01:00",
-  "updated_at": "2026-12-21T09:20:15.778947+01:00",
+  "fetched_at": "2026-12-21T13:41:42.970464+01:00",
+  "updated_at": "2026-12-21T11:00:11.934275+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "Alpenrose",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 911,
       "map_length_m": 950,
       "capacity_per_hour": 2600,
@@ -804,18 +804,6 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:6_612505",
-      "ref": null,
-      "name": "Rientro",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 1294,
-      "map_length_m": 1100,
-      "map_bottom_m": 1669,
-      "map_top_m": 1802
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:6_65186381",
       "ref": null,
       "name": "Rientro",
@@ -826,6 +814,18 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:6_612505",
+      "ref": null,
+      "name": "Rientro",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 1294,
+      "map_length_m": 1100,
+      "map_bottom_m": 1669,
+      "map_top_m": 1802
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:6_215804",

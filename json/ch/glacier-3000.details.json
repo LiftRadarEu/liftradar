@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "glacier-3000",
   "country": "ch",
-  "fetched_at": "2026-12-21T09:41:07.287396+01:00",
-  "updated_at": "2026-12-21T09:22:00+01:00",
+  "fetched_at": "2026-12-21T13:41:42.969127+01:00",
+  "updated_at": "2026-12-21T11:15:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -131,7 +131,7 @@
       "ref": null,
       "name": "Borer Scex Rouge",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

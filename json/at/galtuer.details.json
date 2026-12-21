@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "galtuer",
   "country": "at",
-  "fetched_at": "2026-12-21T09:43:08.228666+01:00",
-  "updated_at": "2026-12-20T16:00:27+01:00",
+  "fetched_at": "2026-12-21T13:43:09.786543+01:00",
+  "updated_at": "2026-12-21T10:50:08+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -149,7 +149,7 @@
       "name": "1 Birkhahnabfahrt",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2300,
       "map_length_m": 1640,
       "map_bottom_m": 1635,

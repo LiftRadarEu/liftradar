@@ -16,7 +16,7 @@
   "website": "https://www.valcenis.com",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.296687+01:00",
+  "fetched_at": "2026-12-21T13:41:42.977004+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -47,13 +47,13 @@
     ]
   },
   "lifts": {
-    "open": 23,
+    "open": 24,
     "total": 28
   },
   "slopes": {
-    "open": 50,
-    "total": 66,
-    "open_km": 99.7,
+    "open": 51,
+    "total": 67,
+    "open_km": 99.6,
     "total_km": 125,
     "open_km_estimated": true
   },
@@ -63,7 +63,7 @@
       "total": 14
     },
     "drag_lift": {
-      "open": 7,
+      "open": 8,
       "total": 12
     },
     "gondola": {
@@ -74,7 +74,7 @@
   "slopes_by_difficulty": {
     "easy": {
       "open": 29,
-      "total": 37,
+      "total": 38,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
@@ -87,7 +87,7 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 4,
       "total": 6,
       "open_km": null,
       "total_km": null,

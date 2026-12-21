@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-cenis",
   "country": "fr",
-  "fetched_at": "2026-12-21T09:41:07.296687+01:00",
+  "fetched_at": "2026-12-21T13:41:42.977004+01:00",
   "updated_at": null,
   "source": "https://skionlive.com/",
   "lifts": [
@@ -56,7 +56,7 @@
       "ref": null,
       "name": "Essarts",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 470,
       "capacity_per_hour": null,
@@ -938,7 +938,7 @@
       "name": "Vers le Mont Cenis",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 830,
       "map_bottom_m": 2325,
@@ -993,16 +993,16 @@
       "map_top_m": 2285
     },
     {
-      "id": "slope-forestiere",
+      "id": "slope-haut-forestiere",
       "ref": null,
-      "name": "Forestière",
+      "name": "Haut Forestière",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": 120,
-      "map_bottom_m": 2083,
-      "map_top_m": 2098
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-girarde",
@@ -1219,6 +1219,18 @@
       "map_length_m": 560,
       "map_bottom_m": 2250,
       "map_top_m": 2422
+    },
+    {
+      "id": "slope-bas-forestiere",
+      "ref": null,
+      "name": "Bas Forestière",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     }
   ],
   "bottom": {

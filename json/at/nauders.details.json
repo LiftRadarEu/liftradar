@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "nauders",
   "country": "at",
-  "fetched_at": "2026-12-21T08:23:31.928677+01:00",
-  "updated_at": "2026-12-19T09:30:41+01:00",
+  "fetched_at": "2026-12-21T13:43:27.235349+01:00",
+  "updated_at": "2026-12-21T10:26:33+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -161,7 +161,7 @@
       "ref": null,
       "name": "M Snow Base Bergkastel",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -191,7 +191,7 @@
       "ref": null,
       "name": "Mutzkopf ab 25.12. immer mittwochs",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1020,
       "capacity_per_hour": null,

@@ -15,7 +15,7 @@
   "website": "https://www.valloire.net",
   "linked_area": "galibier-thabor",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.294608+01:00",
+  "fetched_at": "2026-12-21T13:41:42.975639+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 75,
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 15,
+    "open": 14,
     "total": 15
   },
   "slopes": {
-    "open": 35,
+    "open": 34,
     "total": 47,
-    "open_km": 50.1,
+    "open_km": 49.6,
     "total_km": 66,
     "open_km_estimated": true
   },
@@ -66,7 +66,7 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 5,
+      "open": 4,
       "total": 5
     },
     "gondola": {
@@ -83,9 +83,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 15,
+      "open": 14,
       "total": 21,
-      "open_km": 16.2,
+      "open_km": 15.7,
       "total_km": 23,
       "open_km_estimated": false
     },

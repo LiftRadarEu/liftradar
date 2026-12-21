@@ -14,13 +14,13 @@
   "website": "https://www.ski-saintgervais.com",
   "linked_area": "evasion-mont-blanc",
   "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.512590+01:00",
+  "fetched_at": "2026-12-21T13:41:42.975823+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 85,
+    "mountain_cm": 93,
     "valley_cm": 30,
-    "fresh_cm": 20,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": 15,
+    "last_snowfall": "2026-12-21",
     "condition": "Neige damée",
     "condition_type": "packed",
     "stations": [
@@ -36,8 +36,8 @@
       {
         "name": "Saint Gervais - Mont Arbois",
         "elevation_m": 1840,
-        "depth_cm": 85,
-        "fresh_cm": 20,
+        "depth_cm": 93,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": "Neige damée",
         "condition_type": "packed"

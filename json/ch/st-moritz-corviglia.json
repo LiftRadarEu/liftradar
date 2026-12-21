@@ -15,7 +15,7 @@
   "website": "https://www.mountains.ch",
   "ski_region": "engadin-st-moritz",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.288111+01:00",
+  "fetched_at": "2026-12-21T13:41:42.969821+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 73,
@@ -38,7 +38,7 @@
         "name": "St.Moritz (SLF)",
         "elevation_m": 1850,
         "depth_cm": 44,
-        "fresh_cm": null,
+        "fresh_cm": 13,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 20,
+    "open": 21,
     "total": 23
   },
   "slopes": {
-    "open": 17,
+    "open": 20,
     "total": 34,
-    "open_km": 83.6,
+    "open_km": 96.4,
     "total_km": 164,
     "open_km_estimated": false
   },
@@ -66,7 +66,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 9,
+      "open": 10,
       "total": 12
     },
     "drag_lift": {
@@ -84,23 +84,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 7,
       "total": 8,
-      "open_km": 32.6,
+      "open_km": 37.4,
       "total_km": 45,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 9,
+      "open": 10,
       "total": 18,
-      "open_km": 42.2,
+      "open_km": 45.4,
       "total_km": 84,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 7,
-      "open_km": 8.8,
+      "open_km": 13.6,
       "total_km": 32,
       "open_km_estimated": false
     },
@@ -112,7 +112,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T09:21:00+01:00",
+  "lifts_updated_at": "2026-12-21T12:02:00+01:00",
   "details": "json/ch/st-moritz-corviglia.details.json",
   "lift_history": "history/ch/st-moritz-corviglia.lifts.json",
   "season": null,

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "manigod",
   "country": "fr",
-  "fetched_at": "2026-12-21T09:41:07.294847+01:00",
+  "fetched_at": "2026-12-21T13:41:42.975775+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -221,7 +221,7 @@
       "ref": null,
       "name": "Petit Chamois",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 440,
       "capacity_per_hour": null,

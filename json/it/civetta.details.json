@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "civetta",
   "country": "it",
-  "fetched_at": "2026-12-21T09:41:07.288895+01:00",
-  "updated_at": "2026-12-21T09:20:15.099878+01:00",
+  "fetched_at": "2026-12-21T13:41:42.970615+01:00",
+  "updated_at": "2026-12-21T13:20:14.258002+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -273,7 +273,7 @@
     {
       "id": "urn:odhactivitypoi:dss:lift:12_710",
       "ref": null,
-      "name": "Lastiè",
+      "name": "Lastie",
       "type": "drag_lift",
       "status": "closed",
       "length_m": 819,
@@ -408,7 +408,7 @@
     {
       "id": "urn:odhactivitypoi:dss:lift:12_708",
       "ref": null,
-      "name": "Pescul/Fertazza",
+      "name": "Pescul - Fertazza",
       "type": "chairlift",
       "status": "open",
       "length_m": 1559,
@@ -721,18 +721,6 @@
       "map_length_m": 780,
       "map_bottom_m": 1450,
       "map_top_m": 1534
-    },
-    {
-      "id": "urn:odhactivitypoi:dss:slope:12_6550903",
-      "ref": null,
-      "name": "Col Fioret",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": 697,
-      "map_length_m": 440,
-      "map_bottom_m": 1891,
-      "map_top_m": 1962
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:12_6550882",
@@ -1105,6 +1093,18 @@
       "map_length_m": 2570,
       "map_bottom_m": 1408,
       "map_top_m": 2000
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:12_6550903",
+      "ref": null,
+      "name": "Sotto Col Fioret",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 697,
+      "map_length_m": 440,
+      "map_bottom_m": 1891,
+      "map_top_m": 1962
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:12_187099",

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "krippenstein",
   "country": "at",
-  "fetched_at": "2026-12-21T09:41:07.286297+01:00",
-  "updated_at": "2026-12-21T08:57:00+01:00",
+  "fetched_at": "2026-12-21T13:41:42.968081+01:00",
+  "updated_at": "2026-12-21T10:07:00+01:00",
   "source": "https://www.dachstein-salzkammergut.com/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "D Übungslift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

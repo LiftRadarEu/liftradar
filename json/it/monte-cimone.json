@@ -16,8 +16,8 @@
     "lon": 10.7189
   },
   "website": "https://cimonesci.it",
-  "status": "closed",
-  "fetched_at": "2026-12-21T09:41:07.289991+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-21T13:41:42.971688+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,9 +33,9 @@
     "total": 16
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 26,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 50,
     "open_km_estimated": false
   },
@@ -55,9 +55,9 @@
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 0,
+      "open": null,
       "total": 26,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }

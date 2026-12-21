@@ -16,12 +16,12 @@
   "website": "https://www.courchevel.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.294114+01:00",
+  "fetched_at": "2026-12-21T13:41:42.975293+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 125,
-    "valley_cm": 72,
-    "fresh_cm": 7,
+    "mountain_cm": 130,
+    "valley_cm": 80,
+    "fresh_cm": 20,
     "last_snowfall": "2026-12-21",
     "condition": null,
     "condition_type": null,
@@ -29,8 +29,8 @@
       {
         "name": "COURCHEVEL CROISETTE",
         "elevation_m": 1850,
-        "depth_cm": 72,
-        "fresh_cm": 5,
+        "depth_cm": 80,
+        "fresh_cm": 17,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,8 +38,8 @@
       {
         "name": "SAULIRE",
         "elevation_m": 2700,
-        "depth_cm": 125,
-        "fresh_cm": 7,
+        "depth_cm": 130,
+        "fresh_cm": 20,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -47,19 +47,19 @@
     ]
   },
   "lifts": {
-    "open": 42,
+    "open": 48,
     "total": 57
   },
   "slopes": {
-    "open": 87,
+    "open": 91,
     "total": 114,
-    "open_km": 119.3,
+    "open_km": 125.1,
     "total_km": 150,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "carpet": {
@@ -67,7 +67,7 @@
       "total": 11
     },
     "chairlift": {
-      "open": 9,
+      "open": 14,
       "total": 16
     },
     "drag_lift": {
@@ -88,14 +88,14 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 27,
+      "open": 28,
       "total": 40,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 7,
       "total": 12,
       "open_km": null,
       "total_km": null,

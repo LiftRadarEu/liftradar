@@ -15,7 +15,7 @@
   "website": "https://www.morzine-avoriaz.com",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.295192+01:00",
+  "fetched_at": "2026-12-21T13:41:42.976023+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 15
   },
   "slopes": {
-    "open": 5,
+    "open": 6,
     "total": 10,
-    "open_km": 16.4,
+    "open_km": 19.9,
     "total_km": 33,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
@@ -57,7 +57,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 5,
       "total": 7,
       "open_km": null,
       "total_km": null,
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T09:43:09+01:00",
+  "lifts_updated_at": "2026-12-21T13:26:41+01:00",
   "details": "json/fr/morzine.details.json",
   "lift_history": "history/fr/morzine.lifts.json",
   "season": {

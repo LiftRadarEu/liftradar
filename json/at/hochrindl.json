@@ -15,7 +15,7 @@
   },
   "website": "https://www.hochrindl.at",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.285990+01:00",
+  "fetched_at": "2026-12-21T13:41:42.967795+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 4,
+    "open": 6,
     "total": 7
   },
   "slopes": {
@@ -39,11 +39,11 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 6
     }
   },
@@ -70,7 +70,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-19T17:25:03+01:00",
+  "lifts_updated_at": "2026-12-21T11:14:13+01:00",
   "details": "json/at/hochrindl.details.json",
   "lift_history": "history/at/hochrindl.lifts.json",
   "season": null,

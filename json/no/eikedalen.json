@@ -14,47 +14,47 @@
     "lon": 5.9162
   },
   "website": "https://www.eikedalen.no",
-  "status": "open",
-  "fetched_at": "2026-12-21T08:21:30.518413+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-21T13:41:42.982771+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 45,
+    "mountain_cm": null,
     "valley_cm": null,
-    "fresh_cm": 0,
+    "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Faste og fine forhold",
-    "condition_type": "packed",
+    "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 0,
     "total": 8
   },
   "slopes": {
-    "open": 3,
+    "open": 0,
     "total": 12,
-    "open_km": null,
+    "open_km": 0.0,
     "total_km": 15,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 2,
+      "open": 0,
       "total": 8
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 0,
       "total": 7,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 5,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }

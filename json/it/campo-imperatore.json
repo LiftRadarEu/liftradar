@@ -14,8 +14,8 @@
     "lon": 13.5291
   },
   "website": "https://www.ilgransasso.it/",
-  "status": "no_report",
-  "fetched_at": "2026-12-21T09:41:07.291234+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-21T13:41:42.972928+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,15 +31,33 @@
     "total": 3
   },
   "slopes": {
-    "open": null,
-    "total": 9,
-    "open_km": null,
+    "open": 0,
+    "total": 11,
+    "open_km": 0.0,
     "total_km": 13,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
+  "lifts_by_type": {
+    "cable_car": {
+      "open": 0,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 0,
+      "total": 2
+    }
+  },
+  "slopes_by_difficulty": {
+    "other": {
+      "open": 0,
+      "total": 11,
+      "open_km": 0.0,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
   "lifts_updated_at": null,
+  "details": "json/it/campo-imperatore.details.json",
   "lift_history": "history/it/campo-imperatore.lifts.json",
   "season": null,
   "avalanche": null,

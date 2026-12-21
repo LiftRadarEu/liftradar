@@ -14,7 +14,7 @@
   },
   "website": "https://heiligenblut.at",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.285905+01:00",
+  "fetched_at": "2026-12-21T13:41:42.967707+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,27 +26,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 10,
     "total": 12
   },
   "slopes": {
-    "open": 4,
+    "open": 7,
     "total": 18,
-    "open_km": 14.0,
+    "open_km": 19.1,
     "total_km": 55,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 7
     },
     "gondola": {
-      "open": 2,
+      "open": 4,
       "total": 4
     }
   },
@@ -59,14 +59,14 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 1,
+      "open": 2,
       "total": 4,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 5,
       "total": 8,
       "open_km": null,
       "total_km": null,
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T08:27:19+01:00",
+  "lifts_updated_at": "2026-12-21T12:50:19+01:00",
   "details": "json/at/heiligenblut.details.json",
   "lift_history": "history/at/heiligenblut.lifts.json",
   "season": null,

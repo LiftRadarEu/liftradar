@@ -1,0 +1,218 @@
+{
+  "time": "2026-12-21T13:43:57+01:00",
+  "resorts": [
+    {
+      "id": "tarvisio",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "sella-nevea",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=sella&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "zoncolan",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T13:41:56.836655+01:00",
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=zoncolan&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "forni-di-sopra",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-20T08:21:45.807525+01:00",
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=forni&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "sappada",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=sappada&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "piancavallo",
+      "country": "it",
+      "status": "open",
+      "status_from": "2026-12-19T13:41:56.836693+01:00",
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=piancavallo&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "corno-alle-scale",
+      "country": "it",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "live: ReadTimeout: cornoallescale.org"
+      ]
+    },
+    {
+      "id": "salla",
+      "country": "fi",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://ski.salla.fi/aukioloajat-talvi/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      ]
+    },
+    {
+      "id": "krvavec",
+      "country": "si",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "kranjska-gora",
+      "country": "si",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "vogel",
+      "country": "si",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "mariborsko-pohorje",
+      "country": "si",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "golte",
+      "country": "si",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "stari-vrh",
+      "country": "si",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "cerkno",
+      "country": "si",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "soriska-planina",
+      "country": "si",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "gace",
+      "country": "si",
+      "status": "closed",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "rogla",
+      "country": "si",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "kope",
+      "country": "si",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "velika-planina",
+      "country": "si",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "ribnisko-pohorje",
+      "country": "si",
+      "status": "no_report",
+      "status_from": null,
+      "errors": [
+        "avalanche: ConnectTimeout: static.avalanche.report"
+      ]
+    },
+    {
+      "id": "elatochori",
+      "country": "gr",
+      "status": "open",
+      "status_from": "2026-12-19T13:41:56.850552+01:00",
+      "errors": [
+        "status: ValueError: unknown state of 'Απόλλων': 'εκτός λειτουργίας' (layout changed?)"
+      ]
+    },
+    {
+      "id": "anilio",
+      "country": "gr",
+      "status": "open",
+      "status_from": "2026-12-20T08:21:45.833281+01:00",
+      "errors": [
+        "status: ValueError: unknown state ['status-ride'] of 'CD6-ΑΛΕΞΑΝΔΡΟΣ - 6-θέσιο εναέριο Lift' (layout changed?)"
+      ]
+    }
+  ],
+  "warnings": [
+    "kitzsteinhorn: no OpenStreetMap length for open slopes 40; open km undercounts",
+    "gerardmer: its report lists nothing since its opening day (2026-12-19): no_report",
+    "zillertal-arena: open km 125.0 below the map's 128.8: the map's kept",
+    "neukirchen-bramberg-wildkogel: open km 69.2 take in a slope of 63500 m: left out"
+  ]
+}

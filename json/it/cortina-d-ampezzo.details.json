@@ -2,34 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "cortina-d-ampezzo",
   "country": "it",
-  "fetched_at": "2026-12-21T09:41:07.288621+01:00",
-  "updated_at": "2026-12-21T09:20:15.256352+01:00",
+  "fetched_at": "2026-12-21T13:41:42.970346+01:00",
+  "updated_at": "2026-12-21T11:00:10.808240+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
-    {
-      "id": "urn:odhactivitypoi:dss:lift:1_218",
-      "ref": null,
-      "name": "5 Torri",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": 946,
-      "map_length_m": null,
-      "capacity_per_hour": 1200,
-      "bottom_m": 2183,
-      "top_m": 2424,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": {
-        "bottom": {
-          "lat": 46.510898,
-          "lon": 12.041848
-        },
-        "top": {
-          "lat": 46.501079,
-          "lon": 12.041314
-        }
-      }
-    },
     {
       "id": "urn:odhactivitypoi:dss:lift:1_217",
       "ref": null,
@@ -51,6 +27,30 @@
         "top": {
           "lat": 46.507845,
           "lon": 12.046797
+        }
+      }
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:lift:1_218",
+      "ref": null,
+      "name": "5 Torri",
+      "type": "chairlift",
+      "status": "closed",
+      "length_m": 946,
+      "map_length_m": null,
+      "capacity_per_hour": 1200,
+      "bottom_m": 2183,
+      "top_m": 2424,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": {
+        "bottom": {
+          "lat": 46.510898,
+          "lon": 12.041848
+        },
+        "top": {
+          "lat": 46.501079,
+          "lon": 12.041314
         }
       }
     },
@@ -873,18 +873,6 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:1_30683525",
-      "ref": null,
-      "name": "Cacciatori",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": 680,
-      "map_length_m": 1430,
-      "map_bottom_m": 1747,
-      "map_top_m": 2604
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:1_215848",
       "ref": null,
       "name": "Cacciatori",
@@ -895,6 +883,18 @@
       "map_length_m": 10,
       "map_bottom_m": 2438,
       "map_top_m": 2441
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:1_30683525",
+      "ref": null,
+      "name": "Cacciatori",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 680,
+      "map_length_m": 1430,
+      "map_bottom_m": 1747,
+      "map_top_m": 2604
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:1_13503193",
@@ -1101,18 +1101,6 @@
       "map_top_m": 2167
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:1_1703176754",
-      "ref": null,
-      "name": "Donarié",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 601,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:1_215872",
       "ref": null,
       "name": "Donarié",
@@ -1123,6 +1111,18 @@
       "map_length_m": 660,
       "map_bottom_m": 1046,
       "map_top_m": 1146
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:1_1703176754",
+      "ref": null,
+      "name": "Donarié",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 601,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:1_215873",
@@ -1653,18 +1653,6 @@
       "map_top_m": 2352
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:1_215922",
-      "ref": null,
-      "name": "Stries",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": 1737,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:1_1681714202",
       "ref": null,
       "name": "Stries",
@@ -1672,6 +1660,18 @@
       "colour": null,
       "status": "closed",
       "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:1_215922",
+      "ref": null,
+      "name": "Stries",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 1737,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null

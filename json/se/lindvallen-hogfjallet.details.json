@@ -2,10 +2,25 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "lindvallen-hogfjallet",
   "country": "se",
-  "fetched_at": "2026-12-21T09:41:07.309110+01:00",
+  "fetched_at": "2026-12-21T13:41:42.984543+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
+    {
+      "id": "l-139",
+      "ref": null,
+      "name": "L2 Sydpolen",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 390,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 572,
+      "map_top_m": 610,
+      "stations": null
+    },
     {
       "id": "l-485",
       "ref": null,
@@ -247,18 +262,18 @@
       "stations": null
     },
     {
-      "id": "l-139",
+      "id": "l-139-2",
       "ref": null,
       "name": "L2 Sydpolen",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
-      "map_length_m": 390,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 572,
-      "map_top_m": 610,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {

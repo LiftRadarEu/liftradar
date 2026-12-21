@@ -17,7 +17,7 @@
   },
   "website": "https://www.serre-chevalier.com",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.296529+01:00",
+  "fetched_at": "2026-12-21T13:41:42.976909+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 180,
@@ -57,13 +57,13 @@
     ]
   },
   "lifts": {
-    "open": 44,
+    "open": 46,
     "total": 57
   },
   "slopes": {
-    "open": 49,
+    "open": 52,
     "total": 82,
-    "open_km": 130.5,
+    "open_km": 136.5,
     "total_km": 250,
     "open_km_estimated": true
   },
@@ -77,11 +77,11 @@
       "total": 5
     },
     "chairlift": {
-      "open": 18,
+      "open": 19,
       "total": 20
     },
     "drag_lift": {
-      "open": 15,
+      "open": 16,
       "total": 26
     },
     "gondola": {
@@ -98,21 +98,21 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 15,
+      "open": 16,
       "total": 28,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 6,
       "total": 13,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T09:20:01.378000+01:00",
+  "lifts_updated_at": "2026-12-21T13:38:10.135000+01:00",
   "details": "json/fr/serre-chevalier.details.json",
   "lift_history": "history/fr/serre-chevalier.lifts.json",
   "season": {

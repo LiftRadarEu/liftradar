@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obergurgl-hochgurgl",
   "country": "at",
-  "fetched_at": "2026-12-21T09:43:27.177625+01:00",
-  "updated_at": "2026-12-21T09:20:30+01:00",
+  "fetched_at": "2026-12-21T13:43:29.317290+01:00",
+  "updated_at": "2026-12-21T11:37:28+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -116,7 +116,7 @@
       "ref": null,
       "name": "4SB Plattachbahn",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 1830,
       "map_length_m": 950,
       "capacity_per_hour": 2000,

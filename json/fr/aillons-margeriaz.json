@@ -15,7 +15,7 @@
   },
   "website": "https://www.aillons-margeriaz.com",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.297887+01:00",
+  "fetched_at": "2026-12-21T13:41:42.977663+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,7 @@
   "slopes": {
     "open": 26,
     "total": 29,
-    "open_km": 21.4,
+    "open_km": 21.8,
     "total_km": 23,
     "open_km_estimated": true
   },
@@ -53,14 +53,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 21,
+      "open": 20,
       "total": 23,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 4,
       "total": 4,
       "open_km": null,
       "total_km": null,
@@ -74,7 +74,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T09:39:00+01:00",
+  "lifts_updated_at": "2026-12-21T11:39:00+01:00",
   "details": "json/fr/aillons-margeriaz.details.json",
   "lift_history": "history/fr/aillons-margeriaz.lifts.json",
   "season": null,

@@ -13,19 +13,19 @@
   },
   "website": "https://www.obertauern.com",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:10.786716+01:00",
+  "fetched_at": "2026-12-21T13:41:46.154455+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 105,
     "valley_cm": 75,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-19",
+    "last_snowfall": "2026-12-20",
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 22,
+    "open": 25,
     "total": 26
   },
   "slopes": {
@@ -41,7 +41,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 16,
+      "open": 18,
       "total": 19
     },
     "drag_lift": {
@@ -49,7 +49,7 @@
       "total": 5
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },

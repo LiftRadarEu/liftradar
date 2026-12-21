@@ -15,13 +15,13 @@
   },
   "website": "https://www.ski-gavarnie.com",
   "status": "closed",
-  "fetched_at": "2026-12-21T09:41:07.295718+01:00",
+  "fetched_at": "2026-12-21T13:41:42.976380+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-21",
     "condition": null,
     "condition_type": null,
     "stations": [
@@ -29,7 +29,7 @@
         "name": "Col des Tentes",
         "elevation_m": 2200,
         "depth_cm": 0,
-        "fresh_cm": null,
+        "fresh_cm": 70,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,7 +38,7 @@
         "name": "Pied de piste",
         "elevation_m": 1850,
         "depth_cm": 0,
-        "fresh_cm": null,
+        "fresh_cm": 50,
         "temperature_c": null,
         "condition": null,
         "condition_type": null

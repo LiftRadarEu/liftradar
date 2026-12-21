@@ -13,21 +13,21 @@
   },
   "website": "https://www.lapierrestmartin.com",
   "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.295667+01:00",
+  "fetched_at": "2026-12-21T13:41:42.976347+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
-    "valley_cm": 15,
-    "fresh_cm": 7,
-    "last_snowfall": "2026-12-20",
+    "mountain_cm": 70,
+    "valley_cm": 50,
+    "fresh_cm": 60,
+    "last_snowfall": "2026-12-21",
     "condition": "Poudreuse",
     "condition_type": "powder",
     "stations": [
       {
         "name": "Pied de piste",
         "elevation_m": 1527,
-        "depth_cm": 15,
-        "fresh_cm": 7,
+        "depth_cm": 50,
+        "fresh_cm": 40,
         "temperature_c": null,
         "condition": "Poudreuse",
         "condition_type": "powder"
@@ -35,8 +35,8 @@
       {
         "name": "Sommet",
         "elevation_m": 2153,
-        "depth_cm": 30,
-        "fresh_cm": 7,
+        "depth_cm": 70,
+        "fresh_cm": 60,
         "temperature_c": null,
         "condition": "Poudreuse",
         "condition_type": "powder"
