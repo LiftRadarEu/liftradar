@@ -285,6 +285,20 @@ export const HOLIDAYS = {
       },
       {
         from: "2027-02-08",
+        to: "2027-02-12",
+        regions: {
+          en: "Fribourg (most municipalities)",
+          it: "Friburgo (quasi tutti i comuni)",
+          es: "Friburgo (la mayoría de los municipios)",
+          nl: "Fribourg (de meeste gemeenten)",
+          fr: "Fribourg (la plupart des communes)",
+          pl: "Fryburg (większość gmin)",
+          de: "Freiburg (die meisten Gemeinden)",
+          cs: "Fribourg (většina obcí)",
+        },
+      },
+      {
+        from: "2027-02-08",
         to: "2027-02-19",
         regions: {
           en: "Saxony, Mecklenburg-Vorpommern",
@@ -305,6 +319,7 @@ export const HOLIDAYS = {
     source: [
       "https://www.schulferien.org/schweiz/ferien/2027/",
       "https://www.tcs.ch/mam/Corporate-Communication/PDF/Info-Sheet/schulferien-2027.pdf",
+      "https://www.fr.ch/dfac/vacances-scolaires",
     ],
     checked: "2026-12-21",
     partial: true,
@@ -463,7 +478,10 @@ export const HOLIDAYS = {
     ],
   },
   be: {
-    source: "https://schulferienplaner.de/nachbarland/belgien",
+    source: [
+      "https://www.vlaanderen.be/onderwijs-en-vorming/wat-mag-en-moet-op-school/schoolvakanties-vrije-dagen-en-afwezigheden/schoolvakanties",
+      "https://www.enseignement.be/calendrier-scolaire",
+    ],
     checked: "2026-12-21",
     periods: [
       {
@@ -545,7 +563,16 @@ export const HOLIDAYS = {
     ],
   },
   gb: {
-    source: "https://www.flight-delayed.com/en-gb/blog/2026/12/17/february-half-term-2027",
+    // England's from a summary (each council sets its own: most take 15–19 February); Wales's from the Welsh Government's
+    // list of every council's; Scotland's from two councils (each sets its own: Glasgow's and others' are missing);
+    // Northern Ireland's from its Department of Education.
+    source: [
+      "https://www.flight-delayed.com/en-gb/blog/2026/12/17/february-half-term-2027",
+      "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+      "https://www.edinburgh.gov.uk/schools/term-dates",
+      "https://www.highland.gov.uk/schools/school-term-dates/2",
+      "https://www.education-ni.gov.uk/articles/school-holidays",
+    ],
     checked: "2026-12-21",
     partial: true,
     periods: [
@@ -564,17 +591,45 @@ export const HOLIDAYS = {
         },
       },
       {
+        from: "2027-02-11",
+        to: "2027-02-12",
+        regions: {
+          en: "Northern Ireland",
+          it: "Irlanda del Nord",
+          es: "Irlanda del Norte",
+          nl: "Noord-Ierland",
+          fr: "Irlande du Nord",
+          pl: "Irlandia Północna",
+          de: "Nordirland",
+          cs: "Severní Irsko",
+        },
+      },
+      {
         from: "2027-02-15",
         to: "2027-02-19",
         regions: {
-          en: "England (most schools)",
-          it: "Inghilterra (quasi tutte le scuole)",
-          es: "Inglaterra (la mayoría de los colegios)",
-          nl: "Engeland (de meeste scholen)",
-          fr: "Angleterre (la plupart des écoles)",
-          pl: "Anglia (większość szkół)",
-          de: "England (die meisten Schulen)",
-          cs: "Anglie (většina škol)",
+          en: "England (most schools), Edinburgh",
+          it: "Inghilterra (quasi tutte le scuole), Edimburgo",
+          es: "Inglaterra (la mayoría de los colegios), Edimburgo",
+          nl: "Engeland (de meeste scholen), Edinburgh",
+          fr: "Angleterre (la plupart des écoles), Édimbourg",
+          pl: "Anglia (większość szkół), Edynburg",
+          de: "England (die meisten Schulen), Edinburgh",
+          cs: "Anglie (většina škol), Edinburgh",
+        },
+      },
+      {
+        from: "2027-02-15",
+        to: "2027-02-16",
+        regions: {
+          en: "Scottish Highlands (Highland Council)",
+          it: "Highlands scozzesi (Highland Council)",
+          es: "Tierras Altas de Escocia (Highland Council)",
+          nl: "Schotse Hooglanden (Highland Council)",
+          fr: "Highlands écossais (Highland Council)",
+          pl: "Szkocja, Highlands (Highland Council)",
+          de: "Schottische Highlands (Highland Council)",
+          cs: "Skotská vysočina (Highland Council)",
         },
       },
     ],
@@ -659,9 +714,13 @@ export const HOLIDAYS = {
     ],
   },
   es: {
-    // Madrid's semana blanca (the other communities leave February's days to each school), and Semana Santa in
+    // Madrid's and Málaga's semana blanca (the others leave February's days to each school or take only a long weekend), and Semana Santa in
     // every community, the season's busiest days in the Pyrenees and Sierra Nevada.
-    source: "https://natuaventura.com/blog/calendario-escolar-2026-2027/",
+    // Málaga's semana blanca from a summary of the eight provinces' calendars (the others take only 26 February–1 March).
+    source: [
+      "https://natuaventura.com/blog/calendario-escolar-2026-2027/",
+      "https://www.micole.net/articulos/escolarizacion-y-eleccion-de-centro/guia-para-elegir-colegio/calendario-escolar-2026-2027-en-andalucia",
+    ],
     checked: "2026-12-21",
     partial: true,
     periods: [
@@ -677,6 +736,20 @@ export const HOLIDAYS = {
           fr: "Madrid (semana blanca)",
           it: "Madrid (semana blanca)",
           es: "Comunidad de Madrid (semana blanca)",
+        },
+      },
+      {
+        from: "2027-02-22",
+        to: "2027-02-26",
+        regions: {
+          en: "Málaga province (semana blanca)",
+          it: "Provincia di Malaga (semana blanca)",
+          es: "Provincia de Málaga (semana blanca)",
+          nl: "Provincie Málaga (semana blanca)",
+          fr: "Province de Malaga (semana blanca)",
+          pl: "Prowincja Málaga (semana blanca)",
+          de: "Provinz Málaga (semana blanca)",
+          cs: "Provincie Málaga (semana blanca)",
         },
       },
       {
@@ -848,6 +921,6 @@ export const HOLIDAY_PAGES = {
     destinations: ["fr", "at", "it", "ch", "ad"],
     indexed: true,
     title: "Half term {year}: ski snow conditions and open resorts",
-    heading: "February half term {year} in England and Wales",
+    heading: "February half term {year} across the UK",
   },
 };
