@@ -1105,6 +1105,9 @@
     "en": "cf02d6da"
   },
   "The list's <code>sources</code> is deprecated: read <code>source_details</code>.": "<code>sources</code> na liście jest przestarzałe: czytaj <code>source_details</code>.",
+  "We read the bulletins with the reports, and again at about 19:00 CET. By then most services have published the next day's, so in the evening you see tomorrow's level.": "Komunikaty lawinowe odczytujemy razem z raportami i jeszcze raz około 19:00 CET. Większość służb ma już wtedy komunikat na następny dzień, więc wieczorem widać stopień na jutro.",
+  "At about 19:00 CET one more run changes only the avalanche bulletin (<code>avalanche</code>), to the next day's where it's out. <code>fetched_at</code> stays as it was.": "Około 19:00 CET jeszcze jeden odczyt zmienia tylko komunikat lawinowy (<code>avalanche</code>) na ten na następny dzień, jeśli już jest. <code>fetched_at</code> zostaje bez zmian.",
+  "<strong>22 December 2026</strong>: <code>avalanche</code> also changes at about 19:00 CET, to the next day's bulletin.": "<strong>22 grudnia 2026</strong>: <code>avalanche</code> zmienia się też około 19:00 CET, na komunikat na następny dzień.",
   "<strong>19 December 2026</strong>: <code>sources</code> and <code>errors</code> are removed from the reports.": "<strong>19 grudnia 2026</strong>: <code>sources</code> i <code>errors</code> usunięte z raportów.",
   "<strong>5 December 2026</strong>: <code>sources</code> and <code>errors</code> are published empty, and will be removed on 19 December 2026.": "<strong>5 grudnia 2026</strong>: <code>sources</code> i <code>errors</code> są publikowane puste i zostaną usunięte 19 grudnia 2026.",
   "My region": "Mój region",
