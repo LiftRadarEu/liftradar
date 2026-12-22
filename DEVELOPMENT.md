@@ -302,6 +302,17 @@ what it does for them:
   `SkiResort`.
 - The home page's JSON-LD has the `Organization` (with its GitHub and app store links as `sameAs`) and the `Dataset`
   with `dateModified` (the index's `generated_at`, set by `scripts/home.mjs`); `api.html` has a `WebAPI`.
+- A resort page's `SkiResort` has `sameAs`: its Wikidata item and its Wikipedia articles (in the page's language and
+  in English), from `wikidata.json`, which `scripts/wikidata.mjs` writes (run by hand now and then, with
+  `--data ../liftradar-data`; it reads Wikidata's query service, so Node needs `NODE_USE_ENV_PROXY=1` behind a proxy).
+  It matches strictly (the resort's own name, the nearest ski resort or area item within 25 km, not a village's,
+  not one several resorts share): about a fifth of the resorts. Fix a wrong or missing one in the file's `fixed`
+  (an item, or `null` for none), which the script keeps; review the diff before committing.
+- IndexNow: after a data deploy (dispatched by the data branch), `scripts/indexnow.mjs` sends Bing (whose index
+  ChatGPT's and Copilot's search read) and the other engines that take IndexNow the resort pages whose status or
+  numbers changed since the data deployed before (its `generated_at`, read from the live site before the deploy),
+  in every language, with the home and Today pages. The key is public by design: IndexNow checks it at
+  `/<key>.txt` (`web/`). `--dry-run` lists the addresses without sending them. A failure doesn't stop the deploy.
 
 ## Social preview
 
