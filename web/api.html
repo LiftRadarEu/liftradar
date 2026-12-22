@@ -196,7 +196,7 @@
     <li data-i18n="api-runs">A run is one read of every resort, which writes all the files at once: scheduled at about 08:20, 09:40
       and 13:40 CET, and now and then another. The morning's runs can leave a resort's file as it was, <code>fetched_at</code>
       too, and then it gets no new point in its <a href="#history">history</a>.</li>
-    <li data-i18n>At about 19:00 CET one more run changes only the avalanche bulletin (<code>avalanche</code>), to the next day's where it's out. <code>fetched_at</code> stays as it was.</li>
+    <li data-i18n>At about 19:10 CET one more run changes only the avalanche bulletin (<code>avalanche</code>), to the next day's where it's out. <code>fetched_at</code> stays as it was.</li>
     <li data-i18n="api-times"><code>fetched_at</code> is when we read the report and <code>lifts_updated_at</code> is the resort's own report
       time, <code>null</code> if its source has none. <code>status_from</code> is set when the latest run couldn't read
       the report, and gives the time of the run the values come from.</li>
@@ -535,7 +535,7 @@ curl -s -o /dev/null -w '%{http_code}\n' -H 'If-None-Match: "&lt;etag&gt;"' http
     anything on this page, we write to everyone who has told us they use the API, so tell us: miron [at] liftradar.eu.
     Every change is listed here.</p>
   <ul>
-    <li data-i18n><strong>22 December 2026</strong>: <code>avalanche</code> also changes at about 19:00 CET, to the next day's bulletin.</li>
+    <li data-i18n><strong>22 December 2026</strong>: <code>avalanche</code> also changes at about 19:10 CET, to the next day's bulletin.</li>
     <li data-i18n><strong>19 December 2026</strong>: <code>sources</code> and <code>errors</code> are removed from the reports.</li>
     <li data-i18n><strong>5 December 2026</strong>: <code>sources</code> and <code>errors</code> are published empty, and will
       be removed on 19 December 2026.</li>

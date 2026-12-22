@@ -6,7 +6,7 @@ and the short way to run it, is in the [README](README.md).
 ## What's where
 
 
-- **Data** (branch `data`): published by the fetcher three times a day (08:20, 09:40, 13:40), the avalanche bulletins alone at 19:00 too. Don't edit it by hand: every publish replaces
+- **Data** (branch `data`): published by the fetcher three times a day (08:20, 09:40, 13:40), the avalanche bulletins alone at 19:10 too. Don't edit it by hand: every publish replaces
   it. What each file holds, and its format, is in liftradar-fetcher's README
   ([Output](https://github.com/LiftRadarEu/fetcher#output) and "Data details"), with a JSON Schema for each in
   `schema/`; here only what the site reads it for:
