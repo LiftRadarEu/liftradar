@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "manigod",
   "country": "fr",
-  "fetched_at": "2026-12-21T13:41:42.975775+01:00",
+  "fetched_at": "2026-12-22T08:21:49.081660+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -436,6 +436,18 @@
       "colour": "yellow",
       "status": "open",
       "length_m": 640,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "73684",
+      "ref": null,
+      "name": "Slidepark",
+      "difficulty": "other",
+      "colour": "yellow",
+      "status": "open",
+      "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null

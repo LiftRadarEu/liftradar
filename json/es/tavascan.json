@@ -15,7 +15,7 @@
   },
   "website": "https://www.tavascan.net",
   "status": "no_report",
-  "fetched_at": "2026-12-21T13:41:42.986391+01:00",
+  "fetched_at": "2026-12-20T13:41:41.861957+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -41,32 +41,7 @@
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
-  "avalanche": {
-    "region_id": "ES-CT-PA",
-    "region": "Pallaresa",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      },
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wind_slab"
-    ],
-    "published_at": "2026-12-19T00:00:00+01:00",
-    "valid_from": "2026-12-20T00:00:00+01:00",
-    "valid_until": "2026-12-21T23:59:59.999999+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {

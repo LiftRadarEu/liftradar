@@ -15,7 +15,7 @@
   },
   "website": "https://www.consorziomontecampione.it/",
   "status": "no_report",
-  "fetched_at": "2026-12-21T13:41:42.971914+01:00",
+  "fetched_at": "2026-12-21T09:41:07.290219+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -50,23 +50,23 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 1500,
+        "upper_bound": 1600,
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 1500,
+        "lower_bound": 1600,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
       "wind_slab",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-20T17:00:00+01:00",
-    "valid_from": "2026-12-21T00:00:00+01:00",
-    "valid_until": "2026-12-22T00:00:00+01:00"
+    "published_at": "2026-12-21T17:23:13+01:00",
+    "valid_from": "2026-12-22T00:00:00+01:00",
+    "valid_until": "2026-12-23T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [

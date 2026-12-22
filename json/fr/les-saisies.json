@@ -12,12 +12,12 @@
   "website": "https://www.lessaisies.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.975463+01:00",
+  "fetched_at": "2026-12-22T08:21:49.081160+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 108,
     "valley_cm": 91,
-    "fresh_cm": 25,
+    "fresh_cm": 14,
     "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
     "condition_type": "fresh",
@@ -26,7 +26,7 @@
         "name": "Sommet de Brichou",
         "elevation_m": 1900,
         "depth_cm": 108,
-        "fresh_cm": 25,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -47,9 +47,9 @@
     "total": 30
   },
   "slopes": {
-    "open": 78,
+    "open": 79,
     "total": 90,
-    "open_km": 73.1,
+    "open_km": 74.0,
     "total_km": 84,
     "open_km_estimated": true
   },
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 13,
+      "open": 14,
       "total": 20,
       "open_km": null,
       "total_km": null,
@@ -107,20 +107,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1900,
+        "upper_bound": 1800,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 1900,
+        "lower_bound": 1800,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-20T16:00:00+01:00",
-    "valid_from": "2026-12-20T16:00:00+01:00",
-    "valid_until": "2026-12-21T18:00:00+01:00"
+    "published_at": "2026-12-21T17:00:00+01:00",
+    "valid_from": "2026-12-21T17:00:00+01:00",
+    "valid_until": "2026-12-22T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -14,7 +14,7 @@
   },
   "website": "https://www.velikaplanina.si",
   "status": "no_report",
-  "fetched_at": "2026-12-21T13:41:42.986686+01:00",
+  "fetched_at": "2026-12-21T09:41:07.312559+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -40,33 +40,7 @@
   "slopes_by_difficulty": null,
   "lifts_updated_at": null,
   "season": null,
-  "avalanche": {
-    "region_id": "SI-3",
-    "region": "Kamnik Alps",
-    "danger_level": 4,
-    "danger": "high",
-    "ratings": [
-      {
-        "level": "considerable",
-        "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "all_day"
-      },
-      {
-        "level": "high",
-        "lower_bound": 2200,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wet_snow",
-      "wind_slab"
-    ],
-    "published_at": "2026-12-20T17:00:00+01:00",
-    "valid_from": "2026-12-20T17:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {

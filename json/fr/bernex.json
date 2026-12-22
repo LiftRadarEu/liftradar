@@ -14,10 +14,10 @@
   },
   "website": "https://www.bernex.fr",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.976639+01:00",
+  "fetched_at": "2026-12-22T08:21:49.083123+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 25,
     "valley_cm": null,
     "fresh_cm": 15,
     "last_snowfall": "2026-12-21",
@@ -27,7 +27,7 @@
       {
         "name": "Pré Richard",
         "elevation_m": 1300,
-        "depth_cm": null,
+        "depth_cm": 25,
         "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
@@ -40,19 +40,19 @@
     "total": 10
   },
   "slopes": {
-    "open": 2,
+    "open": 5,
     "total": 17,
-    "open_km": 0.7,
+    "open_km": 4.9,
     "total_km": 16,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 3
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 7
     }
   },
@@ -65,14 +65,14 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 8,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 2,
       "total": 2,
       "open_km": null,
       "total_km": null,
@@ -92,20 +92,20 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
+        "upper_bound": 1700,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": 1700,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-20T16:00:00+01:00",
-    "valid_from": "2026-12-20T16:00:00+01:00",
-    "valid_until": "2026-12-21T18:00:00+01:00"
+    "published_at": "2026-12-21T16:00:00+01:00",
+    "valid_from": "2026-12-21T16:00:00+01:00",
+    "valid_until": "2026-12-22T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -14,7 +14,7 @@
   },
   "website": "https://www.sulitjelma-fjellandsby.no/",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.983717+01:00",
+  "fetched_at": "2026-12-22T08:21:49.094793+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -73,36 +73,12 @@
       "checked": null
     }
   },
-  "avalanche": {
-    "region_id": "NO-3016",
-    "region": "Salten",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "new_snow",
-      "persistent_weak_layers"
-    ],
-    "published_at": "2026-12-20T15:31:43+01:00",
-    "valid_from": "2026-12-21T00:00:00+01:00",
-    "valid_until": "2026-12-21T23:59:59+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/sulitjelma/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.varsom.no/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

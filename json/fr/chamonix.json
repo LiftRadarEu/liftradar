@@ -18,7 +18,7 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.975876+01:00",
+  "fetched_at": "2026-12-22T08:21:49.081806+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 300,
@@ -32,10 +32,10 @@
         "name": "Chamonix",
         "elevation_m": 1035,
         "depth_cm": 5,
-        "fresh_cm": 5,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraîche",
-        "condition_type": "fresh"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "Aiguille du Midi",
@@ -49,8 +49,8 @@
       {
         "name": "Montenvers",
         "elevation_m": 1913,
-        "depth_cm": 80,
-        "fresh_cm": 30,
+        "depth_cm": 85,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -59,7 +59,7 @@
         "name": "Brévent",
         "elevation_m": 2525,
         "depth_cm": 155,
-        "fresh_cm": 11,
+        "fresh_cm": 13,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -68,7 +68,7 @@
         "name": "Flégère",
         "elevation_m": 2385,
         "depth_cm": 182,
-        "fresh_cm": 27,
+        "fresh_cm": 13,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -107,9 +107,9 @@
     "total": 65
   },
   "slopes": {
-    "open": 89,
+    "open": 90,
     "total": 124,
-    "open_km": 99.1,
+    "open_km": 101.6,
     "total_km": 139,
     "open_km_estimated": true
   },
@@ -123,11 +123,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 19,
+      "open": 17,
       "total": 21
     },
     "drag_lift": {
-      "open": 20,
+      "open": 22,
       "total": 27
     },
     "funicular": {
@@ -152,7 +152,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 32,
+      "open": 33,
       "total": 48,
       "open_km": null,
       "total_km": null,
@@ -190,9 +190,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-20T16:00:00+01:00",
-    "valid_from": "2026-12-20T16:00:00+01:00",
-    "valid_until": "2026-12-21T18:00:00+01:00"
+    "published_at": "2026-12-21T16:00:00+01:00",
+    "valid_from": "2026-12-21T16:00:00+01:00",
+    "valid_until": "2026-12-22T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

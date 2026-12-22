@@ -15,7 +15,7 @@
   "website": "https://pila.it",
   "ski_region": "valle-d-aosta",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.970684+01:00",
+  "fetched_at": "2026-12-22T08:21:49.073861+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -84,12 +84,12 @@
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": "treeline",
         "period": "all_day"
       },
       {
         "level": "moderate",
-        "lower_bound": 2200,
+        "lower_bound": "treeline",
         "upper_bound": null,
         "period": "all_day"
       }
@@ -97,9 +97,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-20T17:00:00+01:00",
-    "valid_from": "2026-12-21T00:00:00+01:00",
-    "valid_until": "2026-12-22T00:00:00+01:00"
+    "published_at": "2026-12-21T17:23:13+01:00",
+    "valid_from": "2026-12-22T00:00:00+01:00",
+    "valid_until": "2026-12-23T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [

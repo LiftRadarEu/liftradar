@@ -15,7 +15,7 @@
   },
   "website": "https://www.brauneck-bergbahn.de",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.981163+01:00",
+  "fetched_at": "2026-12-22T08:21:49.090785+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -33,7 +33,7 @@
   "slopes": {
     "open": 14,
     "total": 24,
-    "open_km": 19.9,
+    "open_km": 19.6,
     "total_km": 34,
     "open_km_estimated": true
   },
@@ -64,21 +64,21 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 9,
+      "open": 8,
       "total": 17,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 4,
-      "open_km": 5.0,
+      "open_km": 6.5,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T11:22:48+01:00",
+  "lifts_updated_at": "2026-12-21T14:34:39+01:00",
   "details": "json/de/brauneck.details.json",
   "lift_history": "history/de/brauneck.lifts.json",
   "season": null,
@@ -98,9 +98,9 @@
     "problems": [
       "gliding_snow"
     ],
-    "published_at": "2026-12-20T17:00:00+01:00",
-    "valid_from": "2026-12-20T17:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
+    "published_at": "2026-12-21T17:00:00+01:00",
+    "valid_from": "2026-12-21T17:00:00+01:00",
+    "valid_until": "2026-12-22T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -13,12 +13,12 @@
     "lon": 21.549
   },
   "website": "https://szwajcariabaltowska.pl",
-  "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.974916+01:00",
-  "status_from": null,
+  "status": "no_report",
+  "fetched_at": "2026-12-22T08:21:49.080293+01:00",
+  "status_from": "2026-12-20T08:21:45.812970+01:00",
   "snow": {
-    "mountain_cm": 80,
-    "valley_cm": 80,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -26,51 +26,50 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 0,
     "total": 6
   },
   "slopes": {
-    "open": 4,
+    "open": null,
     "total": 5,
-    "open_km": 2.1,
+    "open_km": null,
     "total_km": 3,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 0,
       "total": 3
     },
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": null,
       "total": 5,
-      "open_km": 2.1,
+      "open_km": null,
       "total_km": 3,
       "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
-  "details": "json/pl/szwajcaria-baltowska.details.json",
   "lift_history": "history/pl/szwajcaria-baltowska.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [
+    "conditions": [],
+    "resort_info": [
       {
-        "url": "https://szwajcariabaltowska.pl/",
+        "url": "https://openskimap.org/",
         "attribution_required": null
       }
-    ],
-    "resort_info": []
+    ]
   }
 }

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "breuil-cervinia",
   "country": "it",
-  "fetched_at": "2026-12-21T13:41:42.970632+01:00",
-  "updated_at": "2026-12-21T13:03:00+01:00",
+  "fetched_at": "2026-12-22T08:21:49.073796+01:00",
+  "updated_at": "2026-12-22T07:49:00+01:00",
   "source": "https://www.cervinia.it/",
   "lifts": [
     {
@@ -450,6 +450,18 @@
       "map_top_m": 2435
     },
     {
+      "id": "slope-1-reine-blanche-alta",
+      "ref": null,
+      "name": "1 Reine Blanche Alta",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
       "id": "slope-1-reine-blanche-bassa",
       "ref": null,
       "name": "1 Reine Blanche Bassa",
@@ -460,6 +472,18 @@
       "map_length_m": 6910,
       "map_bottom_m": 1559,
       "map_top_m": 2891
+    },
+    {
+      "id": "slope-1-reine-blanche-media",
+      "ref": null,
+      "name": "1 Reine Blanche Media",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-12-gran-lago",
@@ -484,6 +508,18 @@
       "map_length_m": 1890,
       "map_bottom_m": 2420,
       "map_top_m": 2854
+    },
+    {
+      "id": "slope-1a-chateau",
+      "ref": null,
+      "name": "1A Chateau",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "slope-5-canestrini",
@@ -935,7 +971,7 @@
       "name": "7 Ventina-Cime Bianche Laghi",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 3180,
       "map_bottom_m": 2810,

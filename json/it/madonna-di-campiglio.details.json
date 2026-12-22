@@ -2,10 +2,25 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "madonna-di-campiglio",
   "country": "it",
-  "fetched_at": "2026-12-21T13:41:42.970829+01:00",
+  "fetched_at": "2026-12-22T08:21:49.074065+01:00",
   "updated_at": null,
   "source": "https://www.ski.it/",
   "lifts": [
+    {
+      "id": "lift-groste-1",
+      "ref": null,
+      "name": "Groste' 1",
+      "type": "gondola",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 3360,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1641,
+      "map_top_m": 2078,
+      "stations": null
+    },
     {
       "id": "lift-spinale",
       "ref": null,
@@ -187,18 +202,18 @@
       "stations": null
     },
     {
-      "id": "lift-groste-1",
+      "id": "lift-vagliana",
       "ref": null,
-      "name": "Groste' 1",
-      "type": "gondola",
-      "status": "closed",
+      "name": "Vagliana",
+      "type": "chairlift",
+      "status": "open",
       "length_m": null,
-      "map_length_m": 3360,
+      "map_length_m": 810,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1641,
-      "map_top_m": 2078,
+      "map_bottom_m": 1894,
+      "map_top_m": 2079,
       "stations": null
     },
     {
@@ -274,21 +289,6 @@
       "top_m": null,
       "map_bottom_m": 1551,
       "map_top_m": 1728,
-      "stations": null
-    },
-    {
-      "id": "lift-vagliana",
-      "ref": null,
-      "name": "Vagliana",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 810,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1894,
-      "map_top_m": 2079,
       "stations": null
     },
     {
@@ -430,6 +430,18 @@
       "map_length_m": 440,
       "map_bottom_m": 1650,
       "map_top_m": 1759
+    },
+    {
+      "id": "slope-grotte",
+      "ref": null,
+      "name": "Grotte",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": 1250,
+      "map_length_m": 1230,
+      "map_bottom_m": 1513,
+      "map_top_m": 1650
     },
     {
       "id": "slope-variante-marchi",
@@ -718,18 +730,6 @@
       "map_length_m": 1280,
       "map_bottom_m": 1765,
       "map_top_m": 2006
-    },
-    {
-      "id": "slope-grotte",
-      "ref": null,
-      "name": "Grotte",
-      "difficulty": "easy",
-      "colour": "blue",
-      "status": "closed",
-      "length_m": 1250,
-      "map_length_m": 1230,
-      "map_bottom_m": 1513,
-      "map_top_m": 1650
     },
     {
       "id": "slope-spinale-direttissima",

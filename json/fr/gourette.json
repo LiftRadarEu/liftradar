@@ -14,10 +14,10 @@
   },
   "website": "https://www.gourette.com",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.976314+01:00",
+  "fetched_at": "2026-12-22T08:21:49.082440+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
+    "mountain_cm": 70,
     "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": null,
@@ -36,7 +36,7 @@
       {
         "name": "Sommet",
         "elevation_m": 2450,
-        "depth_cm": 60,
+        "depth_cm": 70,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -45,12 +45,12 @@
     ]
   },
   "lifts": {
-    "open": 6,
-    "total": 6
+    "open": 8,
+    "total": 8
   },
   "slopes": {
-    "open": 7,
-    "total": 7,
+    "open": 8,
+    "total": 8,
     "open_km": null,
     "total_km": 42,
     "open_km_estimated": false
@@ -61,8 +61,8 @@
       "total": 2
     },
     "chairlift": {
-      "open": 1,
-      "total": 1
+      "open": 3,
+      "total": 3
     },
     "gondola": {
       "open": 3,
@@ -71,8 +71,8 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
-      "total": 7,
+      "open": 8,
+      "total": 8,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
@@ -92,20 +92,26 @@
   "avalanche": {
     "region_id": "FR-65",
     "region": "Aspe-Ossau",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
         "level": "considerable",
         "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "all_day"
+      },
+      {
+        "level": "high",
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-20T16:00:00+01:00",
-    "valid_from": "2026-12-20T16:00:00+01:00",
-    "valid_until": "2026-12-21T18:00:00+01:00"
+    "published_at": "2026-12-21T17:00:00+01:00",
+    "valid_from": "2026-12-21T17:00:00+01:00",
+    "valid_until": "2026-12-22T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

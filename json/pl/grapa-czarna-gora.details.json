@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grapa-czarna-gora",
   "country": "pl",
-  "fetched_at": "2026-12-21T13:41:42.974512+01:00",
+  "fetched_at": "2026-12-22T08:21:49.079716+01:00",
   "updated_at": null,
   "source": "https://tatrysuperski.pl/",
   "lifts": [
@@ -37,12 +37,12 @@
       "stations": null
     },
     {
-      "id": "5fd3813fa539d93aea577034",
+      "id": "5fd38140a539d93aea577058",
       "ref": null,
-      "name": "Orczyk mały",
-      "type": "drag_lift",
+      "name": "Taśma",
+      "type": "carpet",
       "status": "open",
-      "length_m": 120,
+      "length_m": 40,
       "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
@@ -52,12 +52,12 @@
       "stations": null
     },
     {
-      "id": "5fd38140a539d93aea577058",
+      "id": "5fd3813fa539d93aea577034",
       "ref": null,
-      "name": "Taśma",
-      "type": "carpet",
-      "status": "open",
-      "length_m": 40,
+      "name": "Orczyk mały",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": 120,
       "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,

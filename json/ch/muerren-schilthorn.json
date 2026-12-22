@@ -16,11 +16,11 @@
   "website": "https://www.schilthorn.ch",
   "ski_region": "jungfrau-ski-region",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.970224+01:00",
+  "fetched_at": "2026-12-22T08:21:49.073257+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 99,
-    "valley_cm": 42,
+    "mountain_cm": 98,
+    "valley_cm": 40,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "Schilthorn",
         "elevation_m": 2970,
-        "depth_cm": 99,
+        "depth_cm": 98,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -38,7 +38,7 @@
       {
         "name": "Mürren",
         "elevation_m": 1638,
-        "depth_cm": 42,
+        "depth_cm": 40,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -51,9 +51,9 @@
     "total": 13
   },
   "slopes": {
-    "open": 15,
+    "open": 16,
     "total": 27,
-    "open_km": 31.1,
+    "open_km": 31.6,
     "total_km": 56,
     "open_km_estimated": true
   },
@@ -91,9 +91,9 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 4,
       "total": 9,
-      "open_km": 4.8,
+      "open_km": 5.3,
       "total_km": 11,
       "open_km_estimated": false
     },
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T07:55:06+01:00",
+  "lifts_updated_at": "2026-12-22T07:45:14+01:00",
   "details": "json/ch/muerren-schilthorn.details.json",
   "lift_history": "history/ch/muerren-schilthorn.lifts.json",
   "season": null,
@@ -126,9 +126,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-21T08:00:00+01:00",
-    "valid_from": "2026-12-21T08:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
+    "published_at": "2026-12-22T08:00:00+01:00",
+    "valid_from": "2026-12-22T08:00:00+01:00",
+    "valid_until": "2026-12-22T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

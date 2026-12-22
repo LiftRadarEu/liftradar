@@ -15,7 +15,7 @@
   },
   "website": "https://www.ordinoarcalis.com/",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.986818+01:00",
+  "fetched_at": "2026-12-22T08:21:49.099245+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 45,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 10,
     "total": 16
   },
   "slopes": {
@@ -39,15 +39,15 @@
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 9
     },
     "gondola": {
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T10:47:00+01:00",
+  "lifts_updated_at": "2026-12-22T08:22:00+01:00",
   "details": "json/ad/ordino-arcalis.details.json",
   "lift_history": "history/ad/ordino-arcalis.lifts.json",
   "season": {
@@ -89,38 +89,11 @@
     },
     "closes": null
   },
-  "avalanche": {
-    "region_id": "AD-01",
-    "region": "North Zone",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      },
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-20T00:00:00+01:00",
-    "valid_from": "2026-12-20T16:00:00+01:00",
-    "valid_until": "2026-12-21T15:59:59+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.ordinoarcalis.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.meteo.ad/",
         "attribution_required": null
       }
     ],

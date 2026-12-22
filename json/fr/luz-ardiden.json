@@ -15,11 +15,11 @@
   },
   "website": "https://luz-ardiden.com",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.976333+01:00",
+  "fetched_at": "2026-12-22T08:21:49.082465+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 60,
-    "valley_cm": 40,
+    "mountain_cm": 90,
+    "valley_cm": 60,
     "fresh_cm": 60,
     "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
@@ -28,7 +28,7 @@
       {
         "name": "Pied de piste",
         "elevation_m": 1730,
-        "depth_cm": 40,
+        "depth_cm": 60,
         "fresh_cm": 40,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -37,7 +37,7 @@
       {
         "name": "Sommet",
         "elevation_m": 2500,
-        "depth_cm": 60,
+        "depth_cm": 90,
         "fresh_cm": 60,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -50,9 +50,9 @@
     "total": 9
   },
   "slopes": {
-    "open": 8,
+    "open": 11,
     "total": 29,
-    "open_km": 19.6,
+    "open_km": 32.0,
     "total_km": 60,
     "open_km_estimated": true
   },
@@ -72,14 +72,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 8,
       "total": 11,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 3,
       "total": 15,
       "open_km": null,
       "total_km": null,
@@ -100,20 +100,26 @@
   "avalanche": {
     "region_id": "FR-66",
     "region": "Haute-Bigorre",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
         "level": "considerable",
         "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "all_day"
+      },
+      {
+        "level": "high",
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-20T16:00:00+01:00",
-    "valid_from": "2026-12-20T16:00:00+01:00",
-    "valid_until": "2026-12-21T18:00:00+01:00"
+    "published_at": "2026-12-21T17:00:00+01:00",
+    "valid_from": "2026-12-21T17:00:00+01:00",
+    "valid_until": "2026-12-22T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

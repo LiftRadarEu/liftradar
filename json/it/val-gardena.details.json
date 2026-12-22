@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-gardena",
   "country": "it",
-  "fetched_at": "2026-12-21T13:41:42.970401+01:00",
-  "updated_at": "2026-12-21T13:00:05.950679+01:00",
+  "fetched_at": "2026-12-22T08:21:49.073502+01:00",
+  "updated_at": "2026-12-22T07:20:32.809764+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1563,18 +1563,6 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:4_216112",
-      "ref": null,
-      "name": "Dantercepies",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 3000,
-      "map_length_m": 710,
-      "map_bottom_m": 1939,
-      "map_top_m": 2120
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:4_216114",
       "ref": null,
       "name": "Dantercepies",
@@ -1585,6 +1573,18 @@
       "map_length_m": 710,
       "map_bottom_m": 2138,
       "map_top_m": 2289
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:4_216112",
+      "ref": null,
+      "name": "Dantercepies",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 3000,
+      "map_length_m": 710,
+      "map_bottom_m": 1939,
+      "map_top_m": 2120
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_216113",
@@ -2456,7 +2456,7 @@
       "name": "Sochers 2",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 740,
       "map_length_m": 640,
       "map_bottom_m": 1952,

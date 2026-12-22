@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "valmalenco",
   "country": "it",
-  "fetched_at": "2026-12-21T13:41:42.971829+01:00",
-  "updated_at": "2026-12-20T07:59:00+01:00",
+  "fetched_at": "2026-12-22T08:21:49.075410+01:00",
+  "updated_at": "2026-12-21T18:18:00+01:00",
   "source": "https://valmalencoskiresort.com/",
   "lifts": [
     {
@@ -242,7 +242,7 @@
       "name": "4 Prati Pedrana",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 900,
       "map_bottom_m": 1526,

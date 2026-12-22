@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "saas-fee",
   "country": "ch",
-  "fetched_at": "2026-12-21T13:41:42.969680+01:00",
-  "updated_at": "2026-12-21T10:35:51+01:00",
+  "fetched_at": "2026-12-22T08:21:49.072513+01:00",
+  "updated_at": "2026-12-22T07:58:17+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -24,7 +24,7 @@
     {
       "id": "L_49645",
       "ref": "17",
-      "name": "Plattjen (pedestrians only)",
+      "name": "Plattjen",
       "type": "gondola",
       "status": "open",
       "length_m": null,
@@ -527,7 +527,7 @@
       "name": "02 Galen (red)",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3500,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -599,7 +599,7 @@
       "name": "02 Galen (black)",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2000,
       "map_length_m": null,
       "map_bottom_m": null,

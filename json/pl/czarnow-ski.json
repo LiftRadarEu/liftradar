@@ -16,11 +16,11 @@
   },
   "website": "https://czarnow-ski.pl",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.974901+01:00",
+  "fetched_at": "2026-12-22T08:21:49.080271+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
-    "valley_cm": 20,
+    "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -29,18 +29,18 @@
   },
   "lifts": null,
   "slopes": {
-    "open": 4,
+    "open": 3,
     "total": 4,
-    "open_km": 2.6,
+    "open_km": 1.6,
     "total_km": 3,
     "open_km_estimated": false
   },
   "lifts_by_type": null,
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 2,
       "total": 3,
-      "open_km": 1.8,
+      "open_km": 0.8,
       "total_km": 2,
       "open_km_estimated": false
     },

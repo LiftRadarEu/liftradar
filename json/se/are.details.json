@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "are",
   "country": "se",
-  "fetched_at": "2026-12-21T13:41:42.984517+01:00",
+  "fetched_at": "2026-12-22T08:21:49.095804+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
@@ -262,21 +262,6 @@
       "stations": null
     },
     {
-      "id": "l-253",
-      "ref": null,
-      "name": "H23 Gondolen",
-      "type": "other",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": null
-    },
-    {
       "id": "l-252",
       "ref": null,
       "name": "Å29 Kabinbanan",
@@ -292,18 +277,18 @@
       "stations": null
     },
     {
-      "id": "l-253-2",
+      "id": "l-253",
       "ref": null,
       "name": "H23 Gondolen",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": 1660,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 828,
-      "map_top_m": 1277,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -1263,18 +1248,6 @@
       "map_top_m": 1277
     },
     {
-      "id": "s-403",
-      "ref": null,
-      "name": "59 Störtloppet Högzon",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 2470,
-      "map_bottom_m": 784,
-      "map_top_m": 1275
-    },
-    {
       "id": "s-413",
       "ref": null,
       "name": "60 Röda Rappet",
@@ -1345,6 +1318,18 @@
       "map_length_m": 1000,
       "map_bottom_m": 1022,
       "map_top_m": 1314
+    },
+    {
+      "id": "s-403",
+      "ref": null,
+      "name": "59 Störtloppet Högzon",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2470,
+      "map_bottom_m": 784,
+      "map_top_m": 1275
     },
     {
       "id": "s-572",

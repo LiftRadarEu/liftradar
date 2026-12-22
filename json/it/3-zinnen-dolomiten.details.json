@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "3-zinnen-dolomiten",
   "country": "it",
-  "fetched_at": "2026-12-21T13:41:42.970482+01:00",
-  "updated_at": "2026-12-20T17:21:12.050155+01:00",
+  "fetched_at": "2026-12-22T08:21:49.073611+01:00",
+  "updated_at": "2026-12-21T17:20:14.050957+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -83,7 +83,7 @@
       "ref": null,
       "name": "Doris",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": 777,
       "map_length_m": 800,
       "capacity_per_hour": 720,
@@ -749,7 +749,7 @@
       "name": "Doris",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1508,
       "map_length_m": 1040,
       "map_bottom_m": 1276,
@@ -1368,18 +1368,6 @@
       "map_top_m": 1978
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:7_183151",
-      "ref": null,
-      "name": "Sonnleiten",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 1100,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:7_183150",
       "ref": null,
       "name": "Sonnleiten",
@@ -1387,6 +1375,18 @@
       "colour": null,
       "status": "open",
       "length_m": 1400,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:7_183151",
+      "ref": null,
+      "name": "Sonnleiten",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 1100,
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
@@ -1481,7 +1481,7 @@
       "name": "Trainingspiste - Untertal",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 770,
       "map_length_m": null,
       "map_bottom_m": null,

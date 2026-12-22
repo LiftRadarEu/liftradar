@@ -15,13 +15,13 @@
   "website": "https://www.verbier.ch",
   "linked_area": "4-vallees",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.969951+01:00",
+  "fetched_at": "2026-12-22T08:21:49.072915+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 170,
     "valley_cm": 21,
-    "fresh_cm": 10,
-    "last_snowfall": "2026-12-21",
+    "fresh_cm": 2,
+    "last_snowfall": "2026-12-22",
     "condition": "mainly: spring snow / partially: wet",
     "condition_type": "spring",
     "stations": [
@@ -29,7 +29,7 @@
         "name": "Verbier",
         "elevation_m": 1500,
         "depth_cm": 21,
-        "fresh_cm": 1,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,8 +37,8 @@
       {
         "name": "Les Ruinettes",
         "elevation_m": 2200,
-        "depth_cm": 75,
-        "fresh_cm": 5,
+        "depth_cm": 72,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,8 +46,8 @@
       {
         "name": "Lac des Vaux",
         "elevation_m": 2550,
-        "depth_cm": 122,
-        "fresh_cm": 7,
+        "depth_cm": 120,
+        "fresh_cm": 2,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -56,7 +56,7 @@
         "name": "Col des Gentianes",
         "elevation_m": 2894,
         "depth_cm": 170,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -64,19 +64,19 @@
     ]
   },
   "lifts": {
-    "open": 13,
+    "open": 14,
     "total": 17
   },
   "slopes": {
     "open": 21,
     "total": 28,
-    "open_km": 73.7,
+    "open_km": 77.9,
     "total_km": 103,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "carpet": {
@@ -126,18 +126,18 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T13:43:00+01:00",
+  "lifts_updated_at": "2026-12-22T08:24:00+01:00",
   "details": "json/ch/verbier.details.json",
   "lift_history": "history/ch/verbier.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-4115",
     "region": "Martigny - Verbier",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -146,9 +146,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-21T08:00:00+01:00",
-    "valid_from": "2026-12-21T08:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
+    "published_at": "2026-12-22T08:00:00+01:00",
+    "valid_from": "2026-12-22T08:00:00+01:00",
+    "valid_until": "2026-12-22T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

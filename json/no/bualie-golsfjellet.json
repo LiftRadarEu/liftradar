@@ -74,26 +74,7 @@
   "details": "json/no/bualie-golsfjellet.details.json",
   "lift_history": "history/no/bualie-golsfjellet.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "NO-3032",
-    "region": "Hallingdal",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "persistent_weak_layers"
-    ],
-    "published_at": "2026-12-20T15:31:44+01:00",
-    "valid_from": "2026-12-21T00:00:00+01:00",
-    "valid_until": "2026-12-21T23:59:59+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {

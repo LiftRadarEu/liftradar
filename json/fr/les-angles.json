@@ -14,21 +14,21 @@
   },
   "website": "https://www.lesangles.com",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.976397+01:00",
+  "fetched_at": "2026-12-22T08:21:49.082631+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
-    "valley_cm": 15,
-    "fresh_cm": 5,
-    "last_snowfall": "2026-12-21",
+    "mountain_cm": 30,
+    "valley_cm": 30,
+    "fresh_cm": 15,
+    "last_snowfall": "2026-12-22",
     "condition": "De culture",
     "condition_type": "artificial",
     "stations": [
       {
         "name": "Plateau",
         "elevation_m": 2100,
-        "depth_cm": 20,
-        "fresh_cm": 5,
+        "depth_cm": 30,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": "De culture",
         "condition_type": "artificial"
@@ -36,8 +36,8 @@
       {
         "name": "Les Angles",
         "elevation_m": 1600,
-        "depth_cm": 15,
-        "fresh_cm": 5,
+        "depth_cm": 30,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": "De culture",
         "condition_type": "artificial"
@@ -45,8 +45,8 @@
       {
         "name": "Roc d Aude",
         "elevation_m": 2325,
-        "depth_cm": 20,
-        "fresh_cm": 5,
+        "depth_cm": 30,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": "De culture",
         "condition_type": "artificial"
@@ -54,13 +54,13 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 23
   },
   "slopes": {
-    "open": 7,
+    "open": 13,
     "total": 42,
-    "open_km": 10.6,
+    "open_km": 18.9,
     "total_km": 50,
     "open_km_estimated": true
   },
@@ -70,7 +70,7 @@
       "total": 5
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
@@ -84,23 +84,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 9,
       "total": 22,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 3,
       "total": 16,
-      "open_km": 0.0,
+      "open_km": 2.5,
       "total_km": 14,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": 1.4,
       "total_km": 3,
       "open_km_estimated": false
     }
@@ -112,26 +112,38 @@
   "avalanche": {
     "region_id": "FR-73",
     "region": "Capcir-Puymorens",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
         "upper_bound": 2200,
-        "period": "all_day"
+        "period": "later"
       },
       {
         "level": "considerable",
         "lower_bound": 2200,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2200,
+        "period": "later"
+      },
+      {
+        "level": "high",
+        "lower_bound": 2200,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-20T16:00:00+01:00",
-    "valid_from": "2026-12-20T16:00:00+01:00",
-    "valid_until": "2026-12-21T18:00:00+01:00"
+    "published_at": "2026-12-21T17:00:00+01:00",
+    "valid_from": "2026-12-21T17:00:00+01:00",
+    "valid_until": "2026-12-22T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

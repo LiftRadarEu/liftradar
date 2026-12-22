@@ -15,7 +15,7 @@
   },
   "website": "https://pianidibobbio.com/it/",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.972029+01:00",
+  "fetched_at": "2026-12-22T08:21:49.075683+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,27 +27,27 @@
     "stations": []
   },
   "lifts": {
-    "open": 11,
-    "total": 12
+    "open": 9,
+    "total": 11
   },
   "slopes": {
-    "open": 11,
-    "total": 11,
-    "open_km": 18.0,
+    "open": 8,
+    "total": 10,
+    "open_km": null,
     "total_km": 18,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 4,
-      "total": 4
+      "open": 3,
+      "total": 3
     },
     "chairlift": {
       "open": 5,
       "total": 5
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 2
     },
     "gondola": {
@@ -57,8 +57,8 @@
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 11,
-      "total": 11,
+      "open": 8,
+      "total": 10,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
@@ -77,23 +77,23 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
         "level": "considerable",
-        "lower_bound": 2200,
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [
       "wind_slab",
-      "new_snow"
+      "persistent_weak_layers"
     ],
-    "published_at": "2026-12-20T17:00:00+01:00",
-    "valid_from": "2026-12-21T00:00:00+01:00",
-    "valid_until": "2026-12-22T00:00:00+01:00"
+    "published_at": "2026-12-21T17:23:13+01:00",
+    "valid_from": "2026-12-22T00:00:00+01:00",
+    "valid_until": "2026-12-23T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [
@@ -109,10 +109,6 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

@@ -15,7 +15,7 @@
   },
   "website": "https://www.guzet.ski",
   "status": "closed",
-  "fetched_at": "2026-12-21T13:41:42.977357+01:00",
+  "fetched_at": "2026-12-21T09:41:07.297348+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -82,26 +82,38 @@
   "avalanche": {
     "region_id": "FR-69",
     "region": "Couserans",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 2000,
-        "period": "all_day"
+        "upper_bound": 1800,
+        "period": "earlier"
       },
       {
         "level": "considerable",
-        "lower_bound": 2000,
+        "lower_bound": 1800,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "earlier"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": null,
+        "upper_bound": 1800,
+        "period": "later"
+      },
+      {
+        "level": "high",
+        "lower_bound": 1800,
+        "upper_bound": null,
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-20T16:00:00+01:00",
-    "valid_from": "2026-12-20T16:00:00+01:00",
-    "valid_until": "2026-12-21T18:00:00+01:00"
+    "published_at": "2026-12-21T17:00:00+01:00",
+    "valid_from": "2026-12-21T17:00:00+01:00",
+    "valid_until": "2026-12-22T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

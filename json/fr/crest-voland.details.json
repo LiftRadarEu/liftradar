@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "crest-voland",
   "country": "fr",
-  "fetched_at": "2026-12-21T13:41:42.975477+01:00",
+  "fetched_at": "2026-12-22T08:21:49.081180+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -64,21 +64,6 @@
       "top_m": null,
       "map_bottom_m": 1476,
       "map_top_m": 1607,
-      "stations": null
-    },
-    {
-      "id": "4910",
-      "ref": null,
-      "name": "TS du Lachat",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1350,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1237,
-      "map_top_m": 1590,
       "stations": null
     },
     {
@@ -303,18 +288,6 @@
       "map_top_m": null
     },
     {
-      "id": "4883",
-      "ref": null,
-      "name": "Piste Enfants",
-      "difficulty": "easy",
-      "colour": "green",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "4884",
       "ref": null,
       "name": "Prarian",
@@ -337,6 +310,18 @@
       "map_length_m": 2480,
       "map_bottom_m": 1221,
       "map_top_m": 1580
+    },
+    {
+      "id": "4895",
+      "ref": null,
+      "name": "Crestvo'Park - Snowpark",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "11992",
@@ -459,18 +444,6 @@
       "map_top_m": 1524
     },
     {
-      "id": "4895",
-      "ref": null,
-      "name": "Snowpark",
-      "difficulty": "easy",
-      "colour": "blue",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "4896",
       "ref": null,
       "name": "Ballevard",
@@ -485,7 +458,7 @@
     {
       "id": "4904",
       "ref": null,
-      "name": "Boardercross François Place",
+      "name": "Crestvo'Cross Boardercross",
       "difficulty": "intermediate",
       "colour": "red",
       "status": "open",
@@ -584,6 +557,18 @@
       "name": "Stade",
       "difficulty": "intermediate",
       "colour": "red",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "73690",
+      "ref": null,
+      "name": "Canyon",
+      "difficulty": "difficult",
+      "colour": "black",
       "status": "closed",
       "length_m": null,
       "map_length_m": null,

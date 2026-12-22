@@ -17,7 +17,7 @@
   },
   "website": "https://www.monts-jura.com",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.976499+01:00",
+  "fetched_at": "2026-12-22T08:21:49.082919+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 35,
@@ -31,7 +31,7 @@
         "name": "Mijoux - Valserine",
         "elevation_m": 1000,
         "depth_cm": 15,
-        "fresh_cm": 15,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -58,7 +58,7 @@
         "name": "Menthieres",
         "elevation_m": 1070,
         "depth_cm": 5,
-        "fresh_cm": 5,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -67,7 +67,7 @@
         "name": "Lelex",
         "elevation_m": 900,
         "depth_cm": 15,
-        "fresh_cm": 15,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"

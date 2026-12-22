@@ -67,26 +67,7 @@
   "details": "json/si/soriska-planina.details.json",
   "lift_history": "history/si/soriska-planina.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "SI-8",
-    "region": "Eastern Julian Alps",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "considerable",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wet_snow"
-    ],
-    "published_at": "2026-12-20T17:00:00+01:00",
-    "valid_from": "2026-12-20T17:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {

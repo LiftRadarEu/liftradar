@@ -14,12 +14,12 @@
   },
   "website": "https://moosalp.ch",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.969572+01:00",
+  "fetched_at": "2026-12-22T08:21:49.072344+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
     "valley_cm": 10,
-    "fresh_cm": 7,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-20",
     "condition": "hard",
     "condition_type": "hard",
@@ -28,7 +28,7 @@
         "name": "Kinderparadies Bürchen",
         "elevation_m": 1480,
         "depth_cm": 10,
-        "fresh_cm": 1,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,7 +37,7 @@
         "name": "Moosalp",
         "elevation_m": 2048,
         "depth_cm": 30,
-        "fresh_cm": 7,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -88,7 +88,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T13:30:00+01:00",
+  "lifts_updated_at": "2026-12-22T08:16:00+01:00",
   "details": "json/ch/moosalp.details.json",
   "lift_history": "history/ch/moosalp.lifts.json",
   "season": {
@@ -106,11 +106,11 @@
   "avalanche": {
     "region_id": "CH-4221",
     "region": "Lower Visp valleys",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -120,9 +120,9 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-21T08:00:00+01:00",
-    "valid_from": "2026-12-21T08:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
+    "published_at": "2026-12-22T08:00:00+01:00",
+    "valid_from": "2026-12-22T08:00:00+01:00",
+    "valid_until": "2026-12-22T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

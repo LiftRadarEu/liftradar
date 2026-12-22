@@ -15,7 +15,7 @@
   },
   "website": "https://alpedimera.it/",
   "status": "closed",
-  "fetched_at": "2026-12-21T13:41:42.972190+01:00",
+  "fetched_at": "2026-12-21T09:41:07.290472+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -71,8 +71,14 @@
     "danger": "considerable",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "all_day"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -80,9 +86,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-20T17:00:00+01:00",
-    "valid_from": "2026-12-21T00:00:00+01:00",
-    "valid_until": "2026-12-22T00:00:00+01:00"
+    "published_at": "2026-12-21T17:23:13+01:00",
+    "valid_from": "2026-12-22T00:00:00+01:00",
+    "valid_until": "2026-12-23T00:00:00+01:00"
   },
   "source_details": {
     "conditions": [

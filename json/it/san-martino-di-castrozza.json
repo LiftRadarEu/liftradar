@@ -15,13 +15,13 @@
   "website": "https://www.sanmartino.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.970547+01:00",
+  "fetched_at": "2026-12-22T08:21:49.073696+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
-    "valley_cm": 5,
+    "mountain_cm": 40,
+    "valley_cm": 10,
     "fresh_cm": null,
-    "last_snowfall": "2026-11-26",
+    "last_snowfall": "2026-12-21",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -121,9 +121,9 @@
       "wind_slab",
       "new_snow"
     ],
-    "published_at": "2026-12-20T18:09:11+01:00",
-    "valid_from": "2026-12-20T17:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
+    "published_at": "2026-12-21T17:00:00+01:00",
+    "valid_from": "2026-12-21T17:00:00+01:00",
+    "valid_until": "2026-12-22T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

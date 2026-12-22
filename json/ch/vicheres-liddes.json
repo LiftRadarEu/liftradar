@@ -14,12 +14,12 @@
   },
   "website": "https://www.vicheres.ch",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.970009+01:00",
+  "fetched_at": "2026-12-22T08:21:49.072974+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 5,
     "valley_cm": 75,
-    "fresh_cm": 10,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-20",
     "condition": null,
     "condition_type": null,
@@ -28,7 +28,7 @@
         "name": "in place",
         "elevation_m": null,
         "depth_cm": 5,
-        "fresh_cm": 5,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,7 +37,7 @@
         "name": "In the ski area below",
         "elevation_m": null,
         "depth_cm": 10,
-        "fresh_cm": 5,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,7 +46,7 @@
         "name": "In the ski area above",
         "elevation_m": null,
         "depth_cm": 75,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -58,9 +58,9 @@
     "total": 5
   },
   "slopes": {
-    "open": 10,
+    "open": 11,
     "total": 13,
-    "open_km": 9.0,
+    "open_km": 14.1,
     "total_km": 16,
     "open_km_estimated": false
   },
@@ -76,9 +76,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 5,
       "total": 6,
-      "open_km": 2.7,
+      "open_km": 7.8,
       "total_km": 9,
       "open_km_estimated": false
     },
@@ -97,18 +97,18 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T08:59:00+01:00",
+  "lifts_updated_at": "2026-12-22T07:45:00+01:00",
   "details": "json/ch/vicheres-liddes.details.json",
   "lift_history": "history/ch/vicheres-liddes.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "CH-4113",
     "region": "Val d'Entremont - Val Ferret",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "considerable",
+        "level": "moderate",
         "lower_bound": null,
         "upper_bound": null,
         "period": "all_day"
@@ -117,9 +117,9 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-21T08:00:00+01:00",
-    "valid_from": "2026-12-21T08:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
+    "published_at": "2026-12-22T08:00:00+01:00",
+    "valid_from": "2026-12-22T08:00:00+01:00",
+    "valid_until": "2026-12-22T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

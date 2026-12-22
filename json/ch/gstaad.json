@@ -18,30 +18,21 @@
   "website": "https://www.gstaad.ch",
   "ski_region": "gstaad",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.969219+01:00",
+  "fetched_at": "2026-12-22T08:21:49.071792+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 3,
-    "valley_cm": 65,
-    "fresh_cm": 5,
+    "mountain_cm": 55,
+    "valley_cm": 98,
+    "fresh_cm": 25,
     "last_snowfall": "2026-12-21",
     "condition": "mainly: hard / partially: powder",
     "condition_type": "hard",
     "stations": [
       {
-        "name": "in place",
-        "elevation_m": null,
-        "depth_cm": 3,
-        "fresh_cm": 3,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
         "name": "In the ski area below",
         "elevation_m": null,
-        "depth_cm": 45,
-        "fresh_cm": 5,
+        "depth_cm": 55,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -49,8 +40,8 @@
       {
         "name": "In the ski area above",
         "elevation_m": null,
-        "depth_cm": 65,
-        "fresh_cm": 5,
+        "depth_cm": 98,
+        "fresh_cm": 25,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -58,7 +49,7 @@
     ]
   },
   "lifts": {
-    "open": 23,
+    "open": 21,
     "total": 31
   },
   "slopes": {
@@ -74,11 +65,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 9,
+      "open": 8,
       "total": 11
     },
     "drag_lift": {
-      "open": 7,
+      "open": 6,
       "total": 12
     },
     "gondola": {
@@ -109,7 +100,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T11:46:00+01:00",
+  "lifts_updated_at": "2026-12-22T08:18:00+01:00",
   "details": "json/ch/gstaad.details.json",
   "lift_history": "history/ch/gstaad.lifts.json",
   "season": null,
@@ -130,9 +121,9 @@
       "wind_slab",
       "gliding_snow"
     ],
-    "published_at": "2026-12-21T08:00:00+01:00",
-    "valid_from": "2026-12-21T08:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
+    "published_at": "2026-12-22T08:00:00+01:00",
+    "valid_from": "2026-12-22T08:00:00+01:00",
+    "valid_until": "2026-12-22T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

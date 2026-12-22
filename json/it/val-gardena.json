@@ -21,13 +21,13 @@
   "linked_area": "sella-ronda",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.970401+01:00",
+  "fetched_at": "2026-12-22T08:21:49.073502+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
     "valley_cm": 50,
-    "fresh_cm": 20,
-    "last_snowfall": "2026-12-18",
+    "fresh_cm": 46,
+    "last_snowfall": "2026-12-20",
     "condition": null,
     "condition_type": null,
     "stations": [
@@ -35,7 +35,7 @@
         "name": "Mountain station",
         "elevation_m": null,
         "depth_cm": 90,
-        "fresh_cm": 20,
+        "fresh_cm": 46,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -44,7 +44,7 @@
         "name": "Valley station",
         "elevation_m": null,
         "depth_cm": 50,
-        "fresh_cm": 15,
+        "fresh_cm": 24,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -53,7 +53,7 @@
         "name": "Mountain station",
         "elevation_m": null,
         "depth_cm": 90,
-        "fresh_cm": 20,
+        "fresh_cm": 46,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -62,7 +62,7 @@
         "name": "Valley station",
         "elevation_m": null,
         "depth_cm": 50,
-        "fresh_cm": 15,
+        "fresh_cm": 24,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -74,9 +74,9 @@
     "total": 53
   },
   "slopes": {
-    "open": 118,
+    "open": 119,
     "total": 124,
-    "open_km": 120.9,
+    "open_km": 121.6,
     "total_km": 130,
     "open_km_estimated": false
   },
@@ -115,9 +115,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 57,
+      "open": 58,
       "total": 61,
-      "open_km": 75.9,
+      "open_km": 76.7,
       "total_km": 80,
       "open_km_estimated": false
     },
@@ -129,7 +129,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T13:00:05.950679+01:00",
+  "lifts_updated_at": "2026-12-22T07:20:32.809764+01:00",
   "details": "json/it/val-gardena.details.json",
   "lift_history": "history/it/val-gardena.lifts.json",
   "season": {
@@ -165,11 +165,11 @@
     ],
     "problems": [
       "persistent_weak_layers",
-      "new_snow"
+      "gliding_snow"
     ],
-    "published_at": "2026-12-20T18:09:11+01:00",
-    "valid_from": "2026-12-20T17:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
+    "published_at": "2026-12-21T17:00:00+01:00",
+    "valid_from": "2026-12-21T17:00:00+01:00",
+    "valid_until": "2026-12-22T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

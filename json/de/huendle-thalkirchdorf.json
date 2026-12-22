@@ -15,7 +15,7 @@
   },
   "website": "https://www.huendle-imberg.de",
   "status": "closed",
-  "fetched_at": "2026-12-21T13:41:42.981546+01:00",
+  "fetched_at": "2026-12-21T09:41:07.304292+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -95,18 +95,12 @@
   "avalanche": {
     "region_id": "DE-BY-11",
     "region": "Allgäu Prealps",
-    "danger_level": 2,
-    "danger": "moderate",
+    "danger_level": 1,
+    "danger": "low",
     "ratings": [
       {
         "level": "low",
         "lower_bound": null,
-        "upper_bound": 1400,
-        "period": "all_day"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": 1400,
         "upper_bound": null,
         "period": "all_day"
       }
@@ -114,9 +108,9 @@
     "problems": [
       "gliding_snow"
     ],
-    "published_at": "2026-12-20T17:00:00+01:00",
-    "valid_from": "2026-12-20T17:00:00+01:00",
-    "valid_until": "2026-12-21T17:00:00+01:00"
+    "published_at": "2026-12-21T17:00:00+01:00",
+    "valid_from": "2026-12-21T17:00:00+01:00",
+    "valid_until": "2026-12-22T17:00:00+01:00"
   },
   "source_details": {
     "conditions": [

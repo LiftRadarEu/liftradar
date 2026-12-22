@@ -15,7 +15,7 @@
   },
   "website": "https://www.pkl.pl",
   "status": "closed",
-  "fetched_at": "2026-12-21T13:41:42.974335+01:00",
+  "fetched_at": "2026-12-21T09:41:07.292649+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -67,34 +67,7 @@
   "details": "json/pl/kasprowy-wierch.details.json",
   "lift_history": "history/pl/kasprowy-wierch.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "PL-12",
-    "region": "Polskie Tatry",
-    "danger_level": 2,
-    "danger": "moderate",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": "treeline",
-        "upper_bound": null,
-        "period": "all_day"
-      },
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": "treeline",
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "wind_slab",
-      "gliding_snow",
-      "wet_snow"
-    ],
-    "published_at": "2026-12-20T17:29:00+01:00",
-    "valid_from": "2026-12-20T17:29:00+01:00",
-    "valid_until": "2026-12-21T20:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {

@@ -17,7 +17,7 @@
   "website": "https://www.lesportesdumontblanc.fr",
   "linked_area": "evasion-mont-blanc",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.975858+01:00",
+  "fetched_at": "2026-12-22T08:21:49.081781+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 135,
@@ -52,9 +52,9 @@
     "total": 22
   },
   "slopes": {
-    "open": 28,
+    "open": 33,
     "total": 62,
-    "open_km": 40.1,
+    "open_km": 47.8,
     "total_km": 89,
     "open_km_estimated": true
   },
@@ -78,14 +78,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 15,
+      "open": 16,
       "total": 25,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 15,
       "total": 28,
       "open_km": null,
       "total_km": null,
@@ -130,9 +130,9 @@
       }
     ],
     "problems": [],
-    "published_at": "2026-12-20T16:00:00+01:00",
-    "valid_from": "2026-12-20T16:00:00+01:00",
-    "valid_until": "2026-12-21T18:00:00+01:00"
+    "published_at": "2026-12-21T16:00:00+01:00",
+    "valid_from": "2026-12-21T16:00:00+01:00",
+    "valid_until": "2026-12-22T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

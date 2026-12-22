@@ -14,12 +14,12 @@
   },
   "website": "https://www.val-louron-ski.com",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.976361+01:00",
+  "fetched_at": "2026-12-22T08:21:49.082557+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
     "valley_cm": 30,
-    "fresh_cm": 30,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-20",
     "condition": "Fraîche",
     "condition_type": "fresh",
@@ -28,7 +28,7 @@
         "name": "Sommet",
         "elevation_m": 2150,
         "depth_cm": 30,
-        "fresh_cm": 30,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,7 +37,7 @@
         "name": "Val Louron",
         "elevation_m": 1450,
         "depth_cm": 30,
-        "fresh_cm": 30,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -45,11 +45,11 @@
     ]
   },
   "lifts": {
-    "open": 1,
+    "open": 2,
     "total": 9
   },
   "slopes": {
-    "open": 3,
+    "open": 7,
     "total": 22,
     "open_km": null,
     "total_km": 16,
@@ -61,7 +61,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 3
     },
     "drag_lift": {
@@ -71,7 +71,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 7,
       "total": 14,
       "open_km": null,
       "total_km": null,
@@ -99,20 +99,26 @@
   "avalanche": {
     "region_id": "FR-67",
     "region": "Aure-Louron",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 4,
+    "danger": "high",
     "ratings": [
       {
         "level": "considerable",
         "lower_bound": null,
+        "upper_bound": 1900,
+        "period": "all_day"
+      },
+      {
+        "level": "high",
+        "lower_bound": 1900,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-20T16:00:00+01:00",
-    "valid_from": "2026-12-20T16:00:00+01:00",
-    "valid_until": "2026-12-21T18:00:00+01:00"
+    "published_at": "2026-12-21T17:00:00+01:00",
+    "valid_from": "2026-12-21T17:00:00+01:00",
+    "valid_until": "2026-12-22T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [
