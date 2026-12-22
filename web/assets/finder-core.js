@@ -16,7 +16,12 @@
  * }} Runs
  * @typedef {{ bottom?: number[], top?: number[], runs?: Runs }} Elevations
  * @typedef {{ name: string, km: number, members: number }} Linked
- * @typedef {{ key: string, r: IndexResort, e: Elevations | undefined, km: number | null, linked: Linked | null }} Candidate
+ * The other resorts near one on the ski pass they share: how much each counts for its distance (near, 0 to 1).
+ * @typedef {{ name: string, others: { r: IndexResort, km: number, near: number }[] }} SharedPass
+ * @typedef {{
+ *   key: string, r: IndexResort, e: Elevations | undefined, km: number | null, linked: Linked | null,
+ *   pass: SharedPass | null
+ * }} Candidate
  * @typedef {{ key: string, params: Record<string, any> }} Why
  * @typedef {{ score: number | null, why?: Why[] }} Part
  * @typedef {{ tempC: number | null, gusts: number | null, rainMm: number | null, sunHours: number | null }} Mild
@@ -73,6 +78,13 @@ const FinderCore = (() => {
   // The season the resort announced: how much of the trip it covers weighs a lot, and a resort closed on all the
   // trip's days is left out.
   const SEASON_WEIGHT = 2;
+  // The other resorts on the same ski pass: a bonus on top of the score, at most this much and at most half of
+  // what the score lacks to 1, so that a resort without them loses nothing and no two end up equal at the top.
+  const PASS_BONUS = 0.05;
+  // How far they may be, in km in a straight line: up to near all of one counts, then less, none from far on.
+  const PASS_KM = { near: 15, far: 30 };
+  // How many of them the why names.
+  const PASS_NAMES = 4;
 
   // --- helpers ----------------------------------------------------------------------------------------------------
 
@@ -103,10 +115,20 @@ const FinderCore = (() => {
     return addDays(today, day === 6 ? 7 : day === 0 ? 6 : 6 - day);
   }
 
+  /** The km between two places in a straight line. @param {{ lat: number, lon: number }} a @param {{ lat: number, lon: number }} b */
+  function kmBetween(a, b) {
+    const rad = Math.PI / 180;
+    const h =
+      Math.sin(((b.lat - a.lat) * rad) / 2) ** 2 +
+      Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(((b.lon - a.lon) * rad) / 2) ** 2;
+    return 12742 * Math.asin(Math.sqrt(h));
+  }
+
   // --- the data ---------------------------------------------------------------------------------------------------
 
   // Each resort with its slopes on the map and, for a member of a linked ski area, the whole area's size: a week in
-  // Les 3 Vallées is a week on all of its slopes.
+  // Les 3 Vallées is a week on all of its slopes. And the other resorts near it on the pass they share without being
+  // linked (Galtür, Kappl and See for Ischgl), but those of its linked area, which its size counts already.
   /** @param {Index} index @param {Record<string, Elevations>} elevations @param {Groups["groups"]} groups @returns {Candidate[]} */
   function candidates(index, elevations, groups) {
     const byKey = new Map(index.resorts.map((r) => [keyOf(r), r]));
@@ -124,12 +146,33 @@ const FinderCore = (() => {
       };
       for (const r of members) linked.set(keyOf(r), area);
     }
+    /** @type {Map<string, SharedPass>} */
+    const passes = new Map();
+    for (const group of Object.values(groups)) {
+      if (group.kind !== "region") continue;
+      const members = /** @type {IndexResort[]} */ (group.members.map((key) => byKey.get(key)).filter(present));
+      for (const r of members) {
+        const area = linked.get(keyOf(r));
+        const others = [];
+        for (const other of members) {
+          const km = kmOf(other);
+          if (other === r || !km || !r.location || !other.location) continue;
+          if (area && linked.get(keyOf(other)) === area) continue;
+          const away = kmBetween(r.location, other.location);
+          const near = clamp((PASS_KM.far - away) / (PASS_KM.far - PASS_KM.near));
+          if (near > 0) others.push({ r: other, km, near });
+        }
+        others.sort((a, b) => b.km * b.near - a.km * a.near || (keyOf(a.r) < keyOf(b.r) ? -1 : 1));
+        if (others.length) passes.set(keyOf(r), { name: group.name, others });
+      }
+    }
     return index.resorts.map((r) => ({
       key: keyOf(r),
       r,
       e: elevations[keyOf(r)],
       km: kmOf(r),
       linked: linked.get(keyOf(r)) ?? null,
+      pass: passes.get(keyOf(r)) ?? null,
     }));
   }
 
@@ -224,6 +267,33 @@ const FinderCore = (() => {
       return { score: km <= 40 ? Math.min(1, 0.5 + km / 10 / 2) : clamp(1 - (km - 40) / 110), why };
     const need = sizeNeeded(trip.days);
     return { score: 0.8 * Math.min(1, km / need) + 0.2 * Math.min(1, km / (3 * need)), why };
+  }
+
+  // Shared ski pass: the slopes of the other resorts near it on the same pass, for a change on a longer trip. By their
+  // km, each one's less the further it is, and each km a little less than the one before (50 km is half of it, 100 km
+  // three quarters); none of it for two days, half for four, all from six. For a trip within the week, without those
+  // closed now. Null when there's nothing to add: it's a bonus, not a criterion a resort can do badly on.
+  /** @param {Candidate} c @param {Trip} trip @param {number} ahead days until the trip @returns {Part | null} */
+  function pass(c, trip, ahead) {
+    const long = clamp((trip.days - 2) / 4);
+    const others = (c.pass?.others ?? []).filter((o) => ahead > 7 || o.r.status !== "closed");
+    if (!c.pass || !long || !others.length) return null;
+    const km = others.reduce((total, o) => total + o.km * o.near, 0);
+    const resorts = others
+      .slice(0, PASS_NAMES)
+      .map((o) => o.r.name)
+      .join(", ");
+    const more = others.length - PASS_NAMES;
+    return {
+      score: long * (1 - 2 ** (-km / 50)),
+      why: [
+        t("{name}: {km} km more nearby", {
+          name: c.pass.name,
+          km: Math.round(others.reduce((total, o) => total + o.km, 0)),
+        }),
+        more > 0 ? t("resorts: {resorts} and {n} more", { resorts, n: more }) : t("resorts: {resorts}", { resorts }),
+      ],
+    };
   }
 
   // Sunshine: the hours of sun forecast for the trip, when it's read, and a little the share of slopes facing south;
@@ -541,7 +611,12 @@ const FinderCore = (() => {
       total += w * (part.score ?? UNKNOWN);
       weight += w;
     }
-    return { c, score: weight ? total / weight : 0, parts, unknown, weather: weather ?? undefined };
+    // The shared pass on top of the mean: it only ever adds.
+    const shared = pass(c, trip, ahead);
+    if (shared) parts.pass = shared;
+    const mean = weight ? total / weight : 0;
+    const score = mean + Math.min(PASS_BONUS * (shared?.score ?? 0), (1 - mean) / 2);
+    return { c, score, parts, unknown, weather: weather ?? undefined };
   }
 
   // Best first; equals by their key, so that every engine sorts them alike.

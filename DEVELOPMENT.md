@@ -252,6 +252,13 @@ matter" 0, "matters" 1, "very important" 2.5); a criterion without data counts 0
   (none) to 100 (all), times how high the top is (a third at 1000 m and under, all of it from 2500 m), so a strong wind
   ranks a high resort a little lower, as its upper lifts are the first to stop.
 
+On top of that mean comes a bonus for a shared ski pass (`PASS_BONUS`, at most 0.05 and half of what the score lacks to 1), so a resort
+without one loses nothing: the other resorts of its `region` group in `json/groups.json` (Galtür, Kappl and See for
+Ischgl), except those of its own linked area, whose km its size counts already. By their km, each one's by its distance
+in a straight line (all of it up to 15 km, none from 30: Aramón's areas are 300 km apart, and a road round the
+mountains can be longer than it looks), 50 km half of it and 100 km three quarters; and by the trip's length, none for
+two days, half for four, all from six. For a trip within 7 days, without those closed now.
+
 The score shows in a ring that fills as far as it goes.
 
 ## App links

@@ -28,6 +28,7 @@ const CRITERIA = {
   season: t("Season"),
   high: t("Not too high"),
   mild: t("Weather for kids"),
+  pass: t("Shared ski pass"),
 };
 
 // --- helpers ------------------------------------------------------------------------------------------------------
@@ -542,6 +543,7 @@ function card(x, place, trip) {
         key === "season" ||
         key === "now" ||
         key === "wind" ||
+        key === "pass" ||
         trip.weights[key],
     )
     .map(([key, part]) =>

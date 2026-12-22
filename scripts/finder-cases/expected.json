@@ -7275,118 +7275,8 @@
   "closed": 0,
   "results": [
    {
-    "key": "at/serfaus-fiss-ladis",
-    "score": 0.8789582772,
-    "unknown": false,
-    "days": [
-     "2026-12-12",
-     "2026-12-18"
-    ],
-    "parts": {
-     "level": {
-      "score": 1,
-      "why": [
-       {
-        "key": "{km} km easy",
-        "params": {
-         "km": 39
-        }
-       },
-       {
-        "key": "{km} km intermediate",
-        "params": {
-         "km": 85
-        }
-       },
-       {
-        "key": "{km} km difficult",
-        "params": {
-         "km": 24
-        }
-       }
-      ]
-     },
-     "snow": {
-      "score": 0.8923463694,
-      "why": [
-       {
-        "key": "{km} km of slopes above {line} m ({share}%)",
-        "params": {
-         "km": 163,
-         "line": 1550,
-         "share": 93
-        }
-       }
-      ]
-     },
-     "size": {
-      "score": 0.9426666667,
-      "why": [
-       {
-        "key": "{km} km of slopes",
-        "params": {
-         "km": 214
-        }
-       }
-      ]
-     },
-     "sun": {
-      "score": 0.8661829698,
-      "why": [
-       {
-        "key": "{hours} h of sun a day",
-        "params": {
-         "hours": 8
-        }
-       }
-      ]
-     },
-     "now": {
-      "score": 0.6359538208,
-      "why": [
-       {
-        "key": "{open} of {total} lifts open",
-        "params": {
-         "open": 55,
-         "total": 68
-        }
-       },
-       {
-        "key": "{open} of {total} km of slopes open",
-        "params": {
-         "open": 99,
-         "total": 214
-        }
-       }
-      ]
-     },
-     "powder": {
-      "score": 0.7990372523,
-      "why": [
-       {
-        "key": "{cm} cm of new snow forecast",
-        "params": {
-         "cm": 46
-        }
-       }
-      ]
-     },
-     "wind": {
-      "score": 0.956,
-      "why": [
-       {
-        "key": "gusts up to {kmh} km/h",
-        "params": {
-         "kmh": 52
-        }
-       }
-      ]
-     }
-    }
-   },
-   {
     "key": "at/ischgl-silvretta-arena",
-    "score": 0.8696105408,
+    "score": 0.8916783624,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -7494,6 +7384,134 @@
         "key": "gusts up to {kmh} km/h",
         "params": {
          "kmh": 48
+        }
+       }
+      ]
+     },
+     "pass": {
+      "score": 0.441356431,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 42
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Galtür"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "key": "at/serfaus-fiss-ladis",
+    "score": 0.8789582772,
+    "unknown": false,
+    "days": [
+     "2026-12-12",
+     "2026-12-18"
+    ],
+    "parts": {
+     "level": {
+      "score": 1,
+      "why": [
+       {
+        "key": "{km} km easy",
+        "params": {
+         "km": 39
+        }
+       },
+       {
+        "key": "{km} km intermediate",
+        "params": {
+         "km": 85
+        }
+       },
+       {
+        "key": "{km} km difficult",
+        "params": {
+         "km": 24
+        }
+       }
+      ]
+     },
+     "snow": {
+      "score": 0.8923463694,
+      "why": [
+       {
+        "key": "{km} km of slopes above {line} m ({share}%)",
+        "params": {
+         "km": 163,
+         "line": 1550,
+         "share": 93
+        }
+       }
+      ]
+     },
+     "size": {
+      "score": 0.9426666667,
+      "why": [
+       {
+        "key": "{km} km of slopes",
+        "params": {
+         "km": 214
+        }
+       }
+      ]
+     },
+     "sun": {
+      "score": 0.8661829698,
+      "why": [
+       {
+        "key": "{hours} h of sun a day",
+        "params": {
+         "hours": 8
+        }
+       }
+      ]
+     },
+     "now": {
+      "score": 0.6359538208,
+      "why": [
+       {
+        "key": "{open} of {total} lifts open",
+        "params": {
+         "open": 55,
+         "total": 68
+        }
+       },
+       {
+        "key": "{open} of {total} km of slopes open",
+        "params": {
+         "open": 99,
+         "total": 214
+        }
+       }
+      ]
+     },
+     "powder": {
+      "score": 0.7990372523,
+      "why": [
+       {
+        "key": "{cm} cm of new snow forecast",
+        "params": {
+         "cm": 46
+        }
+       }
+      ]
+     },
+     "wind": {
+      "score": 0.956,
+      "why": [
+       {
+        "key": "gusts up to {kmh} km/h",
+        "params": {
+         "kmh": 52
         }
        }
       ]
@@ -7734,7 +7752,7 @@
    },
    {
     "key": "at/galtuer",
-    "score": 0.6369573049,
+    "score": 0.6851374086,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -7851,6 +7869,24 @@
         "key": "gusts up to {kmh} km/h",
         "params": {
          "kmh": 33
+        }
+       }
+      ]
+     },
+     "pass": {
+      "score": 0.9636020754,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 239
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Ischgl - Silvretta Arena"
         }
        }
       ]
@@ -8716,7 +8752,7 @@
    },
    {
     "key": "at/ischgl-silvretta-arena",
-    "score": 0.7738468618,
+    "score": 0.7910024193,
     "unknown": false,
     "days": [
      "2026-12-18",
@@ -8805,6 +8841,24 @@
         "key": "gusts up to {kmh} km/h",
         "params": {
          "kmh": 37
+        }
+       }
+      ]
+     },
+     "pass": {
+      "score": 0.3431111492,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 84
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Galtür, Kappl"
         }
        }
       ]
@@ -9388,7 +9442,7 @@
    },
    {
     "key": "at/kappl",
-    "score": 0.5523868307,
+    "score": 0.576734043,
     "unknown": false,
     "days": [
      "2026-12-18",
@@ -9489,12 +9543,30 @@
         "params": {}
        }
       ]
+     },
+     "pass": {
+      "score": 0.4869442467,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 281
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Ischgl - Silvretta Arena, Galtür"
+        }
+       }
+      ]
      }
     }
    },
    {
     "key": "at/galtuer",
-    "score": 0.5318195125,
+    "score": 0.5561865394,
     "unknown": false,
     "days": [
      "2026-12-18",
@@ -9583,6 +9655,24 @@
         "key": "gusts up to {kmh} km/h",
         "params": {
          "kmh": 29
+        }
+       }
+      ]
+     },
+     "pass": {
+      "score": 0.4873405377,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 281
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Ischgl - Silvretta Arena, Kappl"
         }
        }
       ]
@@ -10364,6 +10454,83 @@
   "closed": 0,
   "results": [
    {
+    "key": "at/ischgl-silvretta-arena",
+    "score": 0.9054025902,
+    "unknown": false,
+    "days": null,
+    "parts": {
+     "level": {
+      "score": 0.9466666667,
+      "why": [
+       {
+        "key": "{km} km easy",
+        "params": {
+         "km": 42
+        }
+       },
+       {
+        "key": "{km} km intermediate",
+        "params": {
+         "km": 83
+        }
+       },
+       {
+        "key": "{km} km difficult",
+        "params": {
+         "km": 27
+        }
+       }
+      ]
+     },
+     "snow": {
+      "score": 0.9881034898,
+      "why": [
+       {
+        "key": "{km} km of slopes above {line} m ({share}%)",
+        "params": {
+         "km": 163,
+         "line": 1400,
+         "share": 98
+        }
+       }
+      ]
+     },
+     "size": {
+      "score": 0.9593333333,
+      "why": [
+       {
+        "key": "{km} km of slopes",
+        "params": {
+         "km": 239
+        }
+       }
+      ]
+     },
+     "sun": {
+      "score": 0.376956794,
+      "why": []
+     },
+     "pass": {
+      "score": 0.6862222984,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 84
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Galtür, Kappl"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
     "key": "at/serfaus-fiss-ladis",
     "score": 0.8772925944,
     "unknown": false,
@@ -10418,65 +10585,6 @@
      },
      "sun": {
       "score": 0.4808033077,
-      "why": []
-     }
-    }
-   },
-   {
-    "key": "at/ischgl-silvretta-arena",
-    "score": 0.8710914753,
-    "unknown": false,
-    "days": null,
-    "parts": {
-     "level": {
-      "score": 0.9466666667,
-      "why": [
-       {
-        "key": "{km} km easy",
-        "params": {
-         "km": 42
-        }
-       },
-       {
-        "key": "{km} km intermediate",
-        "params": {
-         "km": 83
-        }
-       },
-       {
-        "key": "{km} km difficult",
-        "params": {
-         "km": 27
-        }
-       }
-      ]
-     },
-     "snow": {
-      "score": 0.9881034898,
-      "why": [
-       {
-        "key": "{km} km of slopes above {line} m ({share}%)",
-        "params": {
-         "km": 163,
-         "line": 1400,
-         "share": 98
-        }
-       }
-      ]
-     },
-     "size": {
-      "score": 0.9593333333,
-      "why": [
-       {
-        "key": "{km} km of slopes",
-        "params": {
-         "km": 239
-        }
-       }
-      ]
-     },
-     "sun": {
-      "score": 0.376956794,
       "why": []
      }
     }
@@ -10977,7 +11085,7 @@
    },
    {
     "key": "at/kappl",
-    "score": 0.6057291667,
+    "score": 0.6544235913,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11054,6 +11162,24 @@
        {
         "key": "the season has begun",
         "params": {}
+       }
+      ]
+     },
+     "pass": {
+      "score": 0.9738884934,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 281
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Ischgl - Silvretta Arena, Galtür"
+        }
        }
       ]
      }
@@ -11188,7 +11314,7 @@
    },
    {
     "key": "at/galtuer",
-    "score": 0.4868591936,
+    "score": 0.5355932474,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11251,6 +11377,24 @@
      "sun": {
       "score": 0.1038961039,
       "why": []
+     },
+     "pass": {
+      "score": 0.9746810755,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 281
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Ischgl - Silvretta Arena, Kappl"
+        }
+       }
+      ]
      }
     }
    },
