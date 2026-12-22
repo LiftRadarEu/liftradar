@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "parsenn",
   "country": "ch",
-  "fetched_at": "2026-12-22T09:41:09.307887+01:00",
+  "fetched_at": "2026-12-22T13:41:47.377946+01:00",
   "updated_at": null,
   "source": "https://www.davos.ch/",
   "lifts": [
@@ -423,6 +423,18 @@
       "map_top_m": 2086
     },
     {
+      "id": "147",
+      "ref": null,
+      "name": "Verbindungspiste 22/21 Klosters",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 700,
+      "map_length_m": 40,
+      "map_bottom_m": 2337,
+      "map_top_m": 2345
+    },
+    {
       "id": "149",
       "ref": null,
       "name": "Casanna Alp - Schifer",
@@ -541,18 +553,6 @@
       "map_length_m": 1140,
       "map_bottom_m": 2203,
       "map_top_m": 2417
-    },
-    {
-      "id": "147",
-      "ref": null,
-      "name": "Verbindungspiste 22/21 Klosters",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 700,
-      "map_length_m": 40,
-      "map_bottom_m": 2337,
-      "map_top_m": 2345
     },
     {
       "id": "155",
@@ -675,6 +675,18 @@
       "map_top_m": 2280
     },
     {
+      "id": "171",
+      "ref": null,
+      "name": "Hirtenhütte - Schwarzseealp",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": 600,
+      "map_length_m": 1300,
+      "map_bottom_m": 1955,
+      "map_top_m": 2296
+    },
+    {
       "id": "173",
       "ref": null,
       "name": "Hochroute - Casanna Alp",
@@ -697,18 +709,6 @@
       "map_length_m": null,
       "map_bottom_m": null,
       "map_top_m": null
-    },
-    {
-      "id": "171",
-      "ref": null,
-      "name": "Hirtenhütte - Schwarzseealp",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": 600,
-      "map_length_m": 1300,
-      "map_bottom_m": 1955,
-      "map_top_m": 2296
     },
     {
       "id": "177",

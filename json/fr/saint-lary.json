@@ -13,7 +13,7 @@
   },
   "website": "https://www.saintlary.com",
   "status": "open",
-  "fetched_at": "2026-12-22T09:41:09.316613+01:00",
+  "fetched_at": "2026-12-22T13:41:47.385350+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,13 +25,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 15,
+    "open": 8,
     "total": 24
   },
   "slopes": {
-    "open": 21,
+    "open": 11,
     "total": 59,
-    "open_km": 34.6,
+    "open_km": 14.1,
     "total_km": 100,
     "open_km_estimated": true
   },
@@ -45,35 +45,35 @@
       "total": 2
     },
     "chairlift": {
-      "open": 8,
+      "open": 3,
       "total": 10
     },
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 9
     },
     "gondola": {
-      "open": 2,
+      "open": 1,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 11,
       "total": 33,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 0,
       "total": 15,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 11,
       "open_km": null,
       "total_km": null,

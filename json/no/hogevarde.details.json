@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hogevarde",
   "country": "no",
-  "fetched_at": "2026-12-22T09:41:09.324470+01:00",
-  "updated_at": "2026-10-21T15:51:48+02:00",
+  "fetched_at": "2026-12-22T13:41:47.392797+01:00",
+  "updated_at": "2026-12-22T12:11:08+01:00",
   "source": "https://fnugg.no/hogevarde/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "Familieheisen",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 260,
       "capacity_per_hour": null,
@@ -74,7 +74,7 @@
       "name": "Bamsebakken",
       "difficulty": "easy",
       "colour": "green",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

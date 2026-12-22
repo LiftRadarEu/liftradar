@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "vemdalsskalet",
   "country": "se",
-  "fetched_at": "2026-12-22T09:41:09.325943+01:00",
+  "fetched_at": "2026-12-22T13:41:47.394135+01:00",
   "updated_at": null,
   "source": "https://www.skistar.com/",
   "lifts": [
-    {
-      "id": "l-364",
-      "ref": null,
-      "name": "H Väst Express",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1190,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 589,
-      "map_top_m": 908,
-      "stations": null
-    },
     {
       "id": "l-216",
       "ref": null,
@@ -52,18 +37,18 @@
       "stations": null
     },
     {
-      "id": "l-364-2",
+      "id": "l-364",
       "ref": null,
       "name": "H Väst Express",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
-      "map_length_m": null,
+      "map_length_m": 1190,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
+      "map_bottom_m": 589,
+      "map_top_m": 908,
       "stations": null
     },
     {

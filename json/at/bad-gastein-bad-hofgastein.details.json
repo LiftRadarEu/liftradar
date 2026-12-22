@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bad-gastein-bad-hofgastein",
   "country": "at",
-  "fetched_at": "2026-12-22T09:41:12.607711+01:00",
-  "updated_at": "2026-12-22T08:57:44+01:00",
+  "fetched_at": "2026-12-22T13:41:50.943115+01:00",
+  "updated_at": "2026-12-22T09:53:07+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -329,7 +329,7 @@
       "name": "H1 Hohe Scharte-Nord",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3800,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -749,7 +749,7 @@
       "name": "H2 Kleine Scharte",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 4200,
       "map_length_m": 3060,
       "map_bottom_m": 1365,

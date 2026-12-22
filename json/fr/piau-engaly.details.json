@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "piau-engaly",
   "country": "fr",
-  "fetched_at": "2026-12-22T09:41:09.316512+01:00",
-  "updated_at": "2026-12-22T09:37:01.400000+01:00",
+  "fetched_at": "2026-12-22T13:41:47.385251+01:00",
+  "updated_at": "2026-12-22T13:42:01.302000+01:00",
   "source": "https://www.piau-engaly.com/",
   "lifts": [
     {
@@ -245,7 +245,7 @@
       "name": "Canyon",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 440,
       "map_bottom_m": 2068,

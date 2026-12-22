@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "ax-3-domaines",
   "country": "fr",
-  "fetched_at": "2026-12-22T09:41:09.316828+01:00",
-  "updated_at": "2026-12-22T09:40:35.830000+01:00",
+  "fetched_at": "2026-12-22T13:41:47.385552+01:00",
+  "updated_at": "2026-12-22T12:29:10.327000+01:00",
   "source": "https://www.ax.ski/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "Télésiège Tute",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1320,
       "capacity_per_hour": null,
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "Télécorde Flocon",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 130,
       "capacity_per_hour": null,

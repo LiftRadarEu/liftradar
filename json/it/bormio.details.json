@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bormio",
   "country": "it",
-  "fetched_at": "2026-12-22T09:41:09.309110+01:00",
-  "updated_at": "2026-12-22T09:40:00+01:00",
+  "fetched_at": "2026-12-22T13:41:47.378983+01:00",
+  "updated_at": "2026-12-22T13:40:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "10 Ciuk - Laghetti",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 920,
       "capacity_per_hour": null,

@@ -15,13 +15,13 @@
   "website": "https://www.skigastein.com",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-22T09:41:12.607711+01:00",
+  "fetched_at": "2026-12-22T13:41:50.943115+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 82,
     "valley_cm": 20,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-20",
+    "last_snowfall": "2026-12-21",
     "condition": null,
     "condition_type": null,
     "stations": []
@@ -31,9 +31,9 @@
     "total": 17
   },
   "slopes": {
-    "open": 22,
+    "open": 24,
     "total": 30,
-    "open_km": 60.8,
+    "open_km": 68.8,
     "total_km": 78,
     "open_km_estimated": false
   },
@@ -64,9 +64,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 12,
+      "open": 14,
       "total": 15,
-      "open_km": 31.6,
+      "open_km": 39.6,
       "total_km": 41,
       "open_km_estimated": false
     },
@@ -88,7 +88,18 @@
   "lifts_updated_at": null,
   "details": "json/at/bad-gastein-bad-hofgastein.details.json",
   "lift_history": "history/at/bad-gastein-bad-hofgastein.lifts.json",
-  "season": null,
+  "season": {
+    "opens": {
+      "date": "2026-12-18",
+      "source": null,
+      "checked": null
+    },
+    "closes": {
+      "date": "2027-05-02",
+      "source": null,
+      "checked": null
+    }
+  },
   "avalanche": null,
   "source_details": {
     "conditions": [

@@ -12,10 +12,10 @@
   "website": "https://www.lessaisies.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-22T09:41:09.314519+01:00",
+  "fetched_at": "2026-12-22T13:41:47.383814+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 120,
+    "mountain_cm": 115,
     "valley_cm": 85,
     "fresh_cm": 5,
     "last_snowfall": "2026-12-22",
@@ -25,7 +25,7 @@
       {
         "name": "Sommet de Brichou",
         "elevation_m": 1900,
-        "depth_cm": 120,
+        "depth_cm": 115,
         "fresh_cm": 5,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -47,9 +47,9 @@
     "total": 30
   },
   "slopes": {
-    "open": 80,
+    "open": 84,
     "total": 90,
-    "open_km": 75.1,
+    "open_km": 79.0,
     "total_km": 84,
     "open_km_estimated": true
   },
@@ -59,11 +59,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 15,
+      "open": 14,
       "total": 15
     },
     "drag_lift": {
-      "open": 10,
+      "open": 11,
       "total": 12
     },
     "gondola": {
@@ -73,14 +73,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 61,
+      "open": 62,
       "total": 65,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 15,
+      "open": 18,
       "total": 20,
       "open_km": null,
       "total_km": null,

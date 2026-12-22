@@ -15,7 +15,7 @@
   },
   "website": "https://www.villarddelans.com",
   "status": "open",
-  "fetched_at": "2026-12-22T09:41:09.316392+01:00",
+  "fetched_at": "2026-12-22T13:41:47.385153+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 20,
+    "open": 25,
     "total": 28
   },
   "slopes": {
-    "open": 21,
+    "open": 17,
     "total": 37,
-    "open_km": 33.9,
+    "open_km": 31.0,
     "total_km": 125,
     "open_km_estimated": false
   },
@@ -62,11 +62,11 @@
       "total": 8
     },
     "chairlift": {
-      "open": 4,
+      "open": 7,
       "total": 7
     },
     "drag_lift": {
-      "open": 7,
+      "open": 9,
       "total": 11
     },
     "gondola": {
@@ -76,23 +76,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 12,
+      "open": 13,
       "total": 21,
-      "open_km": 24.6,
+      "open_km": 26.4,
       "total_km": 40,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 2,
       "total": 8,
-      "open_km": 6.0,
+      "open_km": 2.3,
       "total_km": 11,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 2,
       "total": 8,
-      "open_km": 3.4,
+      "open_km": 2.3,
       "total_km": 8,
       "open_km_estimated": false
     }

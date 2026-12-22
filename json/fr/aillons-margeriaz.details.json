@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "aillons-margeriaz",
   "country": "fr",
-  "fetched_at": "2026-12-22T09:41:09.317497+01:00",
-  "updated_at": "2026-12-22T09:32:00+01:00",
+  "fetched_at": "2026-12-22T13:41:47.386143+01:00",
+  "updated_at": "2026-12-22T13:13:00+01:00",
   "source": "https://reservation.chamberymontagnes.com/",
   "lifts": [
     {
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "TK La Bergerie",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 830,
       "capacity_per_hour": null,

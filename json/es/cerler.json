@@ -15,7 +15,7 @@
   "website": "https://www.aramon.com/cerler",
   "ski_region": "aramon",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.098382+01:00",
+  "fetched_at": "2026-12-22T13:41:47.396110+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -64,13 +64,13 @@
     ]
   },
   "lifts": {
-    "open": 10,
+    "open": 11,
     "total": 19
   },
   "slopes": {
-    "open": 16,
+    "open": 19,
     "total": 75,
-    "open_km": 17.9,
+    "open_km": 26.3,
     "total_km": 81,
     "open_km_estimated": true
   },
@@ -80,7 +80,7 @@
       "total": 6
     },
     "chairlift": {
-      "open": 5,
+      "open": 6,
       "total": 9
     },
     "drag_lift": {
@@ -90,14 +90,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 10,
+      "open": 12,
       "total": 30,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 7,
       "total": 29,
       "open_km": null,
       "total_km": null,
@@ -118,7 +118,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T08:13:00+01:00",
+  "lifts_updated_at": "2026-12-22T12:25:00+01:00",
   "details": "json/es/cerler.details.json",
   "lift_history": "history/es/cerler.lifts.json",
   "season": null,

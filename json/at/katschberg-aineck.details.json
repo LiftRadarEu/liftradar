@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "katschberg-aineck",
   "country": "at",
-  "fetched_at": "2026-12-22T09:41:12.608256+01:00",
-  "updated_at": "2026-12-22T08:40:41+01:00",
+  "fetched_at": "2026-12-22T13:41:50.943649+01:00",
+  "updated_at": "2026-12-22T10:26:05+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -221,7 +221,7 @@
       "ref": "6",
       "name": "6 Gamskogelexpress",
       "type": "chairlift",
-      "status": "preparation",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1220,
       "capacity_per_hour": null,

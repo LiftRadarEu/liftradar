@@ -16,11 +16,11 @@
   },
   "website": "https://www.pitztaler-gletscher.at",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.065197+01:00",
+  "fetched_at": "2026-12-22T13:41:47.371365+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 170,
-    "valley_cm": 80,
+    "mountain_cm": 200,
+    "valley_cm": 0,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "Tirols höchste Aussicht 3440",
         "elevation_m": null,
-        "depth_cm": 170,
+        "depth_cm": 200,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -38,7 +38,7 @@
       {
         "name": "Bergstation Gletscherexpress",
         "elevation_m": null,
-        "depth_cm": 160,
+        "depth_cm": 150,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -47,7 +47,7 @@
       {
         "name": "Talstation Gletscherexpress",
         "elevation_m": null,
-        "depth_cm": 40,
+        "depth_cm": 30,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -56,7 +56,7 @@
       {
         "name": "Bergstation Grubenkopf",
         "elevation_m": null,
-        "depth_cm": 130,
+        "depth_cm": 65,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -65,7 +65,7 @@
       {
         "name": "Bergstation Rifflseebahn",
         "elevation_m": null,
-        "depth_cm": 80,
+        "depth_cm": 0,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,

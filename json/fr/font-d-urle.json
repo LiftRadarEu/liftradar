@@ -15,11 +15,11 @@
   },
   "website": "https://www.lesstationsdeladrome.fr/stations/font-durle/",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.083050+01:00",
+  "fetched_at": "2026-12-22T13:41:47.384909+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
-    "valley_cm": 20,
+    "mountain_cm": 45,
+    "valley_cm": 55,
     "fresh_cm": 25,
     "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
@@ -28,7 +28,7 @@
       {
         "name": "Font d Urle - bas de station",
         "elevation_m": 1400,
-        "depth_cm": 20,
+        "depth_cm": 55,
         "fresh_cm": 20,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -37,7 +37,7 @@
       {
         "name": "Font d'Urle - Sommet",
         "elevation_m": 1650,
-        "depth_cm": 30,
+        "depth_cm": 45,
         "fresh_cm": 25,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -46,11 +46,11 @@
     ]
   },
   "lifts": {
-    "open": 4,
+    "open": 5,
     "total": 11
   },
   "slopes": {
-    "open": 4,
+    "open": 8,
     "total": 27,
     "open_km": null,
     "total_km": 16,
@@ -62,13 +62,13 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 9
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 8,
       "total": 22,
       "open_km": null,
       "total_km": null,

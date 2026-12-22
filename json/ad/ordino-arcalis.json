@@ -15,11 +15,11 @@
   },
   "website": "https://www.ordinoarcalis.com/",
   "status": "open",
-  "fetched_at": "2026-12-22T09:41:09.328625+01:00",
-  "status_from": null,
+  "fetched_at": "2026-12-22T13:41:47.396842+01:00",
+  "status_from": "2026-12-22T09:41:09.328625+01:00",
   "snow": {
-    "mountain_cm": 45,
-    "valley_cm": 15,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -91,19 +91,14 @@
   },
   "avalanche": null,
   "source_details": {
-    "conditions": [
+    "conditions": [],
+    "resort_info": [
       {
         "url": "https://www.ordinoarcalis.com/",
         "attribution_required": null
-      }
-    ],
-    "resort_info": [
-      {
-        "url": "https://visitandorra.com/",
-        "attribution_required": null
       },
       {
-        "url": "https://www.openstreetmap.org/copyright",
+        "url": "https://visitandorra.com/",
         "attribution_required": null
       }
     ]

@@ -16,7 +16,7 @@
   "website": "https://www.tignes.net",
   "linked_area": "tignes-val-d-isere",
   "status": "open",
-  "fetched_at": "2026-12-22T09:41:09.314451+01:00",
+  "fetched_at": "2026-12-22T13:41:47.383763+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 190,
@@ -47,19 +47,19 @@
     ]
   },
   "lifts": {
-    "open": 33,
+    "open": 31,
     "total": 37
   },
   "slopes": {
-    "open": 71,
+    "open": 69,
     "total": 82,
-    "open_km": 81.6,
+    "open_km": 78.3,
     "total_km": 96,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "carpet": {
@@ -67,7 +67,7 @@
       "total": 5
     },
     "chairlift": {
-      "open": 17,
+      "open": 16,
       "total": 20
     },
     "drag_lift": {
@@ -92,7 +92,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 19,
+      "open": 17,
       "total": 21,
       "open_km": null,
       "total_km": null,

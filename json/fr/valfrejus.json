@@ -14,7 +14,7 @@
   "website": "https://www.valfrejus.com",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-22T09:41:09.314817+01:00",
+  "fetched_at": "2026-12-22T13:41:47.384005+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -49,9 +49,9 @@
     "total": 9
   },
   "slopes": {
-    "open": 30,
+    "open": 21,
     "total": 31,
-    "open_km": 68.4,
+    "open_km": 50.9,
     "total_km": 70,
     "open_km_estimated": true
   },
@@ -82,14 +82,14 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 5,
       "total": 10,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 0,
       "total": 4,
       "open_km": null,
       "total_km": null,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "berwang",
   "country": "at",
-  "fetched_at": "2026-12-22T09:42:18.556365+01:00",
-  "updated_at": "2026-12-22T08:42:05+01:00",
+  "fetched_at": "2026-12-22T13:43:03.193084+01:00",
+  "updated_at": "2026-12-22T13:13:50+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -851,7 +851,7 @@
       "name": "10 Bilig",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "open",
+      "status": "closed",
       "length_m": 1200,
       "map_length_m": null,
       "map_bottom_m": null,

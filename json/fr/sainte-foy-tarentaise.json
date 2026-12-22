@@ -14,7 +14,7 @@
   },
   "website": "https://www.saintefoy-tarentaise.com",
   "status": "open",
-  "fetched_at": "2026-12-22T09:41:09.314492+01:00",
+  "fetched_at": "2026-12-22T13:41:47.383794+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 6,
+    "open": 5,
     "total": 6
   },
   "slopes": {
-    "open": 24,
+    "open": 21,
     "total": 25,
-    "open_km": 26.1,
+    "open_km": 23.0,
     "total_km": 27,
     "open_km_estimated": true
   },
@@ -42,7 +42,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 4,
+      "open": 3,
       "total": 4
     }
   },
@@ -55,16 +55,16 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 10,
       "total": 12,
-      "open_km": 12.1,
+      "open_km": 10.6,
       "total_km": 14,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 2,
       "total": 4,
-      "open_km": 3.7,
+      "open_km": 1.7,
       "total_km": 4,
       "open_km_estimated": false
     }

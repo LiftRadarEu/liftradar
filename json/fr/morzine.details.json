@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "morzine",
   "country": "fr",
-  "fetched_at": "2026-12-22T09:41:09.315378+01:00",
-  "updated_at": "2026-12-22T09:41:20+01:00",
+  "fetched_at": "2026-12-22T13:41:47.384356+01:00",
+  "updated_at": "2026-12-22T13:19:13+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "TSD Belvédère",
       "type": "chairlift",
-      "status": "preparation",
+      "status": "open",
       "length_m": 974,
       "map_length_m": 970,
       "capacity_per_hour": 2100,

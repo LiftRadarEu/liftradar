@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "orcieres",
   "country": "fr",
-  "fetched_at": "2026-12-22T09:41:09.316846+01:00",
-  "updated_at": "2026-12-22T09:37:02.010000+01:00",
+  "fetched_at": "2026-12-22T13:41:47.385568+01:00",
+  "updated_at": "2026-12-22T13:30:01.461000+01:00",
   "source": "https://www.orcieres.com/",
   "lifts": [
     {
@@ -524,7 +524,7 @@
       "name": "GNOUROU",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1050,
       "map_bottom_m": 2345,

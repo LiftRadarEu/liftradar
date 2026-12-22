@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "goldeck",
   "country": "at",
-  "fetched_at": "2026-12-22T09:42:16.178671+01:00",
-  "updated_at": "2026-12-21T12:23:07+01:00",
+  "fetched_at": "2026-12-22T13:43:00.361624+01:00",
+  "updated_at": "2026-12-22T10:00:16+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -224,7 +224,7 @@
       "name": "7 Seeblickpiste",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1200,
       "map_length_m": 1460,
       "map_bottom_m": 1839,

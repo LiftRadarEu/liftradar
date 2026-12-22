@@ -15,7 +15,7 @@
   },
   "website": "https://www.obersaxen-mundaun.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T09:41:09.307160+01:00",
+  "fetched_at": "2026-12-22T13:41:47.377279+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 59,
@@ -55,13 +55,13 @@
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 9,
     "total": 17
   },
   "slopes": {
-    "open": 14,
+    "open": 15,
     "total": 49,
-    "open_km": 27.1,
+    "open_km": 30.5,
     "total_km": 120,
     "open_km_estimated": true
   },
@@ -75,7 +75,7 @@
       "total": 9
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 6
     }
   },
@@ -88,7 +88,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 6,
       "total": 22,
       "open_km": null,
       "total_km": null,
@@ -102,7 +102,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T09:31:00+01:00",
+  "lifts_updated_at": "2026-12-22T13:31:00+01:00",
   "details": "json/ch/obersaxen-mundaun.details.json",
   "lift_history": "history/ch/obersaxen-mundaun.lifts.json",
   "season": {

@@ -14,21 +14,21 @@
   },
   "website": "https://www.piau-engaly.com",
   "status": "open",
-  "fetched_at": "2026-12-22T09:41:09.316512+01:00",
+  "fetched_at": "2026-12-22T13:41:47.385251+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 50,
-    "valley_cm": 35,
-    "fresh_cm": null,
-    "last_snowfall": "2026-12-20",
+    "mountain_cm": 70,
+    "valley_cm": 50,
+    "fresh_cm": 25,
+    "last_snowfall": "2026-12-22",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
       {
         "name": "Pied de Pistes",
         "elevation_m": 1860,
-        "depth_cm": 35,
-        "fresh_cm": null,
+        "depth_cm": 50,
+        "fresh_cm": 20,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -36,8 +36,8 @@
       {
         "name": "Haut station",
         "elevation_m": 2600,
-        "depth_cm": 50,
-        "fresh_cm": null,
+        "depth_cm": 70,
+        "fresh_cm": 25,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -49,9 +49,9 @@
     "total": 9
   },
   "slopes": {
-    "open": 14,
+    "open": 15,
     "total": 41,
-    "open_km": 13.0,
+    "open_km": 13.4,
     "total_km": 33,
     "open_km_estimated": true
   },
@@ -71,7 +71,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 13,
+      "open": 14,
       "total": 25,
       "open_km": null,
       "total_km": null,
@@ -92,7 +92,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T09:37:01.400000+01:00",
+  "lifts_updated_at": "2026-12-22T13:42:01.302000+01:00",
   "details": "json/fr/piau-engaly.details.json",
   "lift_history": "history/fr/piau-engaly.lifts.json",
   "season": null,
