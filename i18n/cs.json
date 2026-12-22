@@ -1110,6 +1110,9 @@
     "en": "cf02d6da"
   },
   "The list's <code>sources</code> is deprecated: read <code>source_details</code>.": "<code>sources</code> v seznamu je zastaralé: čtěte <code>source_details</code>.",
+  "We read the bulletins with the reports, and again at about 19:10 CET. By then most services have published the next day's, so in the evening you see tomorrow's level.": "Lavinové předpovědi načítáme spolu s hlášeními a znovu kolem 19:10 SEČ. To už většina služeb zveřejnila předpověď na další den, takže večer vidíte zítřejší stupeň.",
+  "At about 19:10 CET one more run changes only the avalanche bulletin (<code>avalanche</code>), to the next day's where it's out. <code>fetched_at</code> stays as it was.": "Kolem 19:10 SEČ ještě jedno načtení mění jen lavinovou předpověď (<code>avalanche</code>) na předpověď na další den, pokud už vyšla. <code>fetched_at</code> zůstává beze změny.",
+  "<strong>22 December 2026</strong>: <code>avalanche</code> also changes at about 19:10 CET, to the next day's bulletin.": "<strong>22. prosince 2026</strong>: <code>avalanche</code> se mění i kolem 19:10 SEČ, na předpověď na další den.",
   "<strong>19 December 2026</strong>: <code>sources</code> and <code>errors</code> are removed from the reports.": "<strong>19. prosince 2026</strong>: <code>sources</code> a <code>errors</code> jsou z hlášení odstraněny.",
   "<strong>5 December 2026</strong>: <code>sources</code> and <code>errors</code> are published empty, and will be removed on 19 December 2026.": "<strong>5. prosince 2026</strong>: <code>sources</code> a <code>errors</code> se zveřejňují prázdné a 19. prosince 2026 budou odstraněny.",
   "My region": "Můj region",
