@@ -31,3 +31,15 @@ test("a weekend is the next one not yet begun, a trip starts tomorrow", () => {
   assert.equal(core.nextSaturday("2026-12-06"), "2026-12-12"); // Sunday
   assert.equal(core.firstDay("2026-12-31"), "2027-01-01");
 });
+
+test("at most two resorts of one pass among the first ten, unless what's left is much worse or regions are picked", () => {
+  const ranked = (/** @type {[string, number, string?][]} */ rows) =>
+    rows.map(([key, score, pass]) => ({ c: { key, pass: pass ? { name: pass, others: [] } : null }, score }));
+  const keys = (/** @type {any[]} */ list, regions = /** @type {string[]} */ ([])) =>
+    [...core.spread(list, { regions })].map((x) => x.c.key).join("");
+  const others = /** @type {[string, number][]} */ ([..."efghijklm"].map((key, i) => [key, 0.89 - i / 1000]));
+  const pass = /** @type {[string, number, string][]} */ ([..."abcd"].map((key, i) => [key, 0.95 - i / 100, "P"]));
+  assert.equal(keys(ranked([...pass, ...others])), "abefghijklcdm");
+  assert.equal(keys(ranked([...pass, ...others]), ["it:Trentino"]), "abcdefghijklm");
+  assert.equal(keys(ranked([...pass, ["z", 0.5]])), "abcdz");
+});
