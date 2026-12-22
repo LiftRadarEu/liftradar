@@ -261,6 +261,11 @@ in a straight line (all of it up to 15 km, none from 30: Aramón's areas are 300
 mountains can be longer than it looks), 50 km half of it and 100 km three quarters; and by the trip's length, none for
 two days, half for four, all from six. For a trip within 7 days, without those closed now.
 
+So that one big pass doesn't fill the top of the list (Dolomiti Superski had four of the first five for a holiday with
+kids), at most two resorts of one shared pass are among the first ten (`PASS_LIMIT`, `spread()`): the next in line takes
+the place of a third when its score is at most 0.1 lower. The scores stay, so one further down can have a higher one.
+Not when the visitor picked regions, often a single pass.
+
 The score shows in a ring that fills as far as it goes.
 
 ## App links

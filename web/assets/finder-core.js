@@ -95,6 +95,9 @@ const FinderCore = (() => {
   const PASS_KM = { near: 15, far: 30 };
   // How many of them the why names.
   const PASS_NAMES = 4;
+  // So that one big pass doesn't fill the top of the list: at most this many of its resorts among the first ones, the
+  // next in line taking their place when its score is at most this much lower.
+  const PASS_LIMIT = { resorts: 2, first: 10, lower: 0.1 };
 
   // --- helpers ----------------------------------------------------------------------------------------------------
 
@@ -669,6 +672,29 @@ const FinderCore = (() => {
     trip.countries.includes(r.country) ||
     trip.regions.includes(`${r.country}:${r.region ?? ""}`);
 
+  // The ranked with at most PASS_LIMIT.resorts of one shared pass among the first PASS_LIMIT.first: the others after
+  // them, where nothing about as good is left to take their place. As ranked for the regions the visitor picked: a
+  // region is often one pass. Only the order changes, not the scores.
+  /** @param {Ranked[]} ranked best first @param {Trip} trip @returns {Ranked[]} */
+  function spread(ranked, trip) {
+    if (trip.regions.length) return ranked;
+    const rest = [...ranked];
+    /** @type {Ranked[]} */
+    const first = [];
+    /** @type {Map<string, number>} */
+    const counts = new Map();
+    while (rest.length && first.length < PASS_LIMIT.first) {
+      const lowest = rest[0].score - PASS_LIMIT.lower;
+      const i = rest.findIndex(
+        (x) => x.score >= lowest && (!x.c.pass || (counts.get(x.c.pass.name) ?? 0) < PASS_LIMIT.resorts),
+      );
+      const [x] = rest.splice(Math.max(0, i), 1);
+      if (x.c.pass) counts.set(x.c.pass.name, (counts.get(x.c.pass.name) ?? 0) + 1);
+      first.push(x);
+    }
+    return [...first, ...rest];
+  }
+
   // The first ranking, from the index and the ski tiles alone: the resorts in the places (open now, if asked), one for
   // each linked area (the best of its members, which the area's size counts for).
   /** @param {Candidate[]} pool @param {Trip} trip @returns {Ranked[]} */
@@ -679,12 +705,13 @@ const FinderCore = (() => {
       .map((c) => rank(c, trip))
       .sort(byScore);
     const seen = new Set();
-    return ranked.filter((x) => {
+    const list = ranked.filter((x) => {
       if (!x.c.linked) return true;
       if (seen.has(x.c.linked.name)) return false;
       seen.add(x.c.linked.name);
       return true;
     });
+    return spread(list, trip);
   }
 
   // The resorts of the first ranking whose forecast (when the trip is within its days) and resort file (for the
@@ -716,7 +743,7 @@ const FinderCore = (() => {
       return rank(x.c, trip, w ? forecastOfTrip(x.c, w, trip, file) : null, file);
     });
     const open = again.filter((x) => x.parts.season?.score !== 0).sort(byScore);
-    return { list: [...open, ...list.slice(checked.length)], closed: again.length - open.length };
+    return { list: [...spread(open, trip), ...list.slice(checked.length)], closed: again.length - open.length };
   }
 
   // --- who's going ------------------------------------------------------------------------------------------------
@@ -780,6 +807,7 @@ const FinderCore = (() => {
     toCheck,
     rankAgain,
     rank,
+    spread,
     forecastOfTrip,
     nearestGroup,
   };
