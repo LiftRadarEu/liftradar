@@ -15,7 +15,7 @@
   },
   "website": "https://www.turismofvg.it/en/mountain365/ski-area-sella-nevea",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.074848+01:00",
+  "fetched_at": "2026-12-22T09:41:09.309317+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -112,10 +112,6 @@
   "source_details": {
     "conditions": [
       {
-        "url": "https://www.turismofvg.it/",
-        "attribution_required": null
-      },
-      {
         "url": "https://www.intermaps.com/",
         "attribution_required": true
       },
@@ -124,6 +120,11 @@
         "attribution_required": null
       }
     ],
-    "resort_info": []
+    "resort_info": [
+      {
+        "url": "https://www.turismofvg.it/",
+        "attribution_required": null
+      }
+    ]
   }
 }

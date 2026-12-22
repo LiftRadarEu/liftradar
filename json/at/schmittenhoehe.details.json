@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "schmittenhoehe",
   "country": "at",
-  "fetched_at": "2026-12-22T08:21:52.894497+01:00",
-  "updated_at": "2026-12-22T08:02:40+01:00",
+  "fetched_at": "2026-12-22T09:41:12.608692+01:00",
+  "updated_at": "2026-12-22T09:21:25+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -281,7 +281,7 @@
       "ref": null,
       "name": "Schmidolins Zauberteppich",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 120,
       "capacity_per_hour": 1440,

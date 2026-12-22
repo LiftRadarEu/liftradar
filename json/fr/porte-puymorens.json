@@ -14,13 +14,13 @@
   },
   "website": "https://www.porte-puymorens.eu",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.082674+01:00",
+  "fetched_at": "2026-12-22T09:41:09.315862+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
     "valley_cm": 0,
-    "fresh_cm": 10,
-    "last_snowfall": "2026-12-21",
+    "fresh_cm": 15,
+    "last_snowfall": "2026-12-22",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
@@ -28,7 +28,7 @@
         "name": "Haut de station",
         "elevation_m": 2471,
         "depth_cm": 0,
-        "fresh_cm": 10,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -37,7 +37,7 @@
         "name": "Bas de station",
         "elevation_m": 1600,
         "depth_cm": 0,
-        "fresh_cm": 5,
+        "fresh_cm": 10,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"

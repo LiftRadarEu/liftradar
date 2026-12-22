@@ -17,7 +17,7 @@
   "website": "https://www.zillertalarena.com",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-22T08:23:51.011839+01:00",
+  "fetched_at": "2026-12-22T09:42:49.941065+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -29,13 +29,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 50,
+    "open": 49,
     "total": 52
   },
   "slopes": {
     "open": 67,
     "total": 85,
-    "open_km": 128.8,
+    "open_km": 125.6,
     "total_km": 150,
     "open_km_estimated": false
   },
@@ -45,7 +45,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 19,
+      "open": 18,
       "total": 19
     },
     "drag_lift": {
@@ -87,7 +87,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T08:01:35+01:00",
+  "lifts_updated_at": "2026-12-22T09:31:16+01:00",
   "details": "json/at/zillertal-arena.details.json",
   "lift_history": "history/at/zillertal-arena.lifts.json",
   "season": null,

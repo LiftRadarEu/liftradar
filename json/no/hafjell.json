@@ -15,7 +15,7 @@
   },
   "website": "https://www.alpinco.com/no/hafjell",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.093244+01:00",
+  "fetched_at": "2026-12-22T09:41:09.323593+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 14,
+    "open": 13,
     "total": 18
   },
   "slopes": {
@@ -51,7 +51,7 @@
       "total": 10
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T09:38:00+01:00",
+  "lifts_updated_at": "2026-12-22T08:32:47+01:00",
   "details": "json/no/hafjell.details.json",
   "lift_history": "history/no/hafjell.lifts.json",
   "season": null,

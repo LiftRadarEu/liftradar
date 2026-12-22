@@ -14,13 +14,13 @@
   },
   "website": "https://www.saint-bernard.ch/fr/destination/champex-lac-26/",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.071342+01:00",
+  "fetched_at": "2026-12-22T09:41:09.306268+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
     "valley_cm": 82,
-    "fresh_cm": 5,
-    "last_snowfall": "2026-12-21",
+    "fresh_cm": null,
+    "last_snowfall": "2026-12-22",
     "condition": "powder",
     "condition_type": "powder",
     "stations": [
@@ -37,7 +37,7 @@
         "name": "In the ski area below",
         "elevation_m": null,
         "depth_cm": 31,
-        "fresh_cm": 4,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -46,7 +46,7 @@
         "name": "In the ski area above",
         "elevation_m": null,
         "depth_cm": 82,
-        "fresh_cm": 5,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -104,7 +104,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T10:02:00+01:00",
+  "lifts_updated_at": "2026-12-22T08:38:00+01:00",
   "details": "json/ch/champex-lac.details.json",
   "lift_history": "history/ch/champex-lac.lifts.json",
   "season": null,

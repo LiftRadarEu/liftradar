@@ -15,7 +15,7 @@
   },
   "website": "https://www.dagalifjellpark.no",
   "status": "closed",
-  "fetched_at": "2026-12-21T09:41:07.307992+01:00",
+  "fetched_at": "2026-12-22T09:41:09.325079+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,7 +32,7 @@
   },
   "slopes": {
     "open": 0,
-    "total": 6,
+    "total": 5,
     "open_km": 0.0,
     "total_km": 6,
     "open_km_estimated": false
@@ -53,7 +53,7 @@
     },
     "intermediate": {
       "open": 0,
-      "total": 4,
+      "total": 3,
       "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
@@ -63,7 +63,7 @@
   "lift_history": "history/no/dagali-fjellpark.lifts.json",
   "season": {
     "opens": {
-      "date": "2026-12-25",
+      "date": "2026-12-27",
       "source": null,
       "checked": null
     },
@@ -79,10 +79,6 @@
       {
         "url": "https://fnugg.no/dagalifjellpark/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.varsom.no/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

@@ -18,10 +18,10 @@
   "website": "https://www.szczyrkowski.pl",
   "ski_region": "tatry-mountain-resorts",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.079597+01:00",
+  "fetched_at": "2026-12-22T09:41:09.313217+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 80,
+    "mountain_cm": 60,
     "valley_cm": 19,
     "fresh_cm": null,
     "last_snowfall": null,
@@ -34,9 +34,9 @@
     "total": 9
   },
   "slopes": {
-    "open": 7,
+    "open": 6,
     "total": 21,
-    "open_km": 10.6,
+    "open_km": 8.6,
     "total_km": 32,
     "open_km_estimated": false
   },
@@ -56,9 +56,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 5,
       "total": 13,
-      "open_km": 7.8,
+      "open_km": 5.8,
       "total_km": 20,
       "open_km_estimated": false
     },

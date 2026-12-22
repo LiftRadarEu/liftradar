@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "silvretta-montafon",
   "country": "at",
-  "fetched_at": "2026-12-22T08:21:49.069017+01:00",
-  "updated_at": "2026-12-22T07:19:08+01:00",
+  "fetched_at": "2026-12-22T09:41:09.304296+01:00",
+  "updated_at": "2026-12-22T09:22:05+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -1478,7 +1478,7 @@
       "name": "R5",
       "difficulty": "ski_route",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1255,
       "map_length_m": 800,
       "map_bottom_m": 1829,

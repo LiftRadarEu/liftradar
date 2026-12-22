@@ -17,13 +17,13 @@
   },
   "website": "https://www.serre-chevalier.com",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.976909+01:00",
+  "fetched_at": "2026-12-22T09:41:09.316491+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 180,
     "valley_cm": 35,
-    "fresh_cm": 35,
-    "last_snowfall": "2026-12-20",
+    "fresh_cm": 25,
+    "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
@@ -31,7 +31,7 @@
         "name": "Bas station",
         "elevation_m": 1400,
         "depth_cm": 35,
-        "fresh_cm": 10,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -40,7 +40,7 @@
         "name": "Haut station",
         "elevation_m": 2800,
         "depth_cm": 180,
-        "fresh_cm": null,
+        "fresh_cm": 25,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -48,8 +48,8 @@
       {
         "name": "Intermédiaire",
         "elevation_m": 2100,
-        "depth_cm": 92,
-        "fresh_cm": 35,
+        "depth_cm": 90,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -61,9 +61,9 @@
     "total": 57
   },
   "slopes": {
-    "open": 52,
+    "open": 53,
     "total": 82,
-    "open_km": 136.5,
+    "open_km": 137.4,
     "total_km": 250,
     "open_km_estimated": true
   },
@@ -98,7 +98,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 16,
+      "open": 17,
       "total": 28,
       "open_km": null,
       "total_km": null,
@@ -112,7 +112,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T13:38:10.135000+01:00",
+  "lifts_updated_at": "2026-12-22T09:34:35.066000+01:00",
   "details": "json/fr/serre-chevalier.details.json",
   "lift_history": "history/fr/serre-chevalier.lifts.json",
   "season": {
@@ -123,32 +123,11 @@
     },
     "closes": null
   },
-  "avalanche": {
-    "region_id": "FR-13",
-    "region": "Thabor",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "considerable",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-21T16:00:00+01:00",
-    "valid_from": "2026-12-21T16:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.serre-chevalier.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://meteofrance.com/",
         "attribution_required": null
       }
     ],

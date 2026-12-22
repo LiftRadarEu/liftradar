@@ -15,11 +15,11 @@
   "website": "https://www.valmeinier.com",
   "linked_area": "galibier-thabor",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.975654+01:00",
+  "fetched_at": "2026-12-22T09:41:09.314787+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 125,
-    "valley_cm": 62,
+    "valley_cm": 63,
     "fresh_cm": null,
     "last_snowfall": "2026-01-11",
     "condition": "Fraîche",
@@ -28,7 +28,7 @@
       {
         "name": "VALMEINIER",
         "elevation_m": 1800,
-        "depth_cm": 62,
+        "depth_cm": 63,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -50,7 +50,7 @@
     "total": 15
   },
   "slopes": {
-    "open": 32,
+    "open": 35,
     "total": 44,
     "open_km": null,
     "total_km": null,
@@ -75,14 +75,14 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 8,
       "total": 13,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 3,
       "open_km": null,
       "total_km": null,
@@ -100,39 +100,12 @@
     },
     "closes": null
   },
-  "avalanche": {
-    "region_id": "FR-09",
-    "region": "Maurienne",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1800,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-21T17:00:00+01:00",
-    "valid_from": "2026-12-21T17:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.lumiplan.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://meteofrance.com/",
-        "attribution_required": null
       }
     ],
     "resort_info": []

@@ -15,7 +15,7 @@
   "website": "https://www.valloire.net",
   "linked_area": "galibier-thabor",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.975639+01:00",
+  "fetched_at": "2026-12-22T09:41:09.314755+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 75,
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 14,
+    "open": 15,
     "total": 15
   },
   "slopes": {
-    "open": 34,
+    "open": 36,
     "total": 47,
-    "open_km": 49.6,
+    "open_km": 51.7,
     "total_km": 66,
     "open_km_estimated": true
   },
@@ -66,7 +66,7 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 5
     },
     "gondola": {
@@ -83,16 +83,16 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 14,
+      "open": 15,
       "total": 21,
-      "open_km": 15.7,
+      "open_km": 16.2,
       "total_km": 23,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 5,
-      "open_km": 1.6,
+      "open_km": 3.1,
       "total_km": 7,
       "open_km_estimated": false
     },
@@ -115,39 +115,12 @@
     },
     "closes": null
   },
-  "avalanche": {
-    "region_id": "FR-09",
-    "region": "Maurienne",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1800,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-21T17:00:00+01:00",
-    "valid_from": "2026-12-21T17:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.lumiplan.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://meteofrance.com/",
-        "attribution_required": null
       }
     ],
     "resort_info": []

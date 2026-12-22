@@ -17,7 +17,7 @@
   },
   "website": "https://www.monts-jura.com",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.082919+01:00",
+  "fetched_at": "2026-12-22T09:41:09.315991+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 35,
@@ -84,13 +84,13 @@
     ]
   },
   "lifts": {
-    "open": 12,
+    "open": 10,
     "total": 19
   },
   "slopes": {
-    "open": 20,
+    "open": 22,
     "total": 36,
-    "open_km": 19.1,
+    "open_km": 21.0,
     "total_km": 36,
     "open_km_estimated": false
   },
@@ -100,11 +100,11 @@
       "total": 1
     },
     "chairlift": {
-      "open": 3,
+      "open": 2,
       "total": 3
     },
     "drag_lift": {
-      "open": 6,
+      "open": 5,
       "total": 12
     },
     "gondola": {
@@ -114,16 +114,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 14,
+      "open": 15,
       "total": 23,
-      "open_km": 14.1,
+      "open_km": 14.3,
       "total_km": 24,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 7,
       "total": 10,
-      "open_km": 5.0,
+      "open_km": 6.7,
       "total_km": 11,
       "open_km_estimated": false
     },

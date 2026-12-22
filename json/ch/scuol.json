@@ -15,10 +15,10 @@
   },
   "website": "https://www.bergbahnen-scuol.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.072613+01:00",
+  "fetched_at": "2026-12-22T09:41:09.307303+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 65,
+    "mountain_cm": 60,
     "valley_cm": 21,
     "fresh_cm": null,
     "last_snowfall": "2026-12-22",
@@ -37,7 +37,7 @@
       {
         "name": "Motta Naluns",
         "elevation_m": 2146,
-        "depth_cm": 65,
+        "depth_cm": 60,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -50,9 +50,9 @@
     "total": 12
   },
   "slopes": {
-    "open": 15,
+    "open": 16,
     "total": 26,
-    "open_km": 30.5,
+    "open_km": 33.5,
     "total_km": 70,
     "open_km_estimated": false
   },
@@ -76,9 +76,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 8,
+      "open": 9,
       "total": 12,
-      "open_km": 17.0,
+      "open_km": 20.0,
       "total_km": 26,
       "open_km_estimated": false
     },
@@ -97,7 +97,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-22T09:30:00+01:00",
   "details": "json/ch/scuol.details.json",
   "lift_history": "history/ch/scuol.lifts.json",
   "season": {

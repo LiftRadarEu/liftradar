@@ -15,7 +15,7 @@
   "website": "https://www.avoriaz.com",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.976792+01:00",
+  "fetched_at": "2026-12-22T09:41:09.316346+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -74,43 +74,16 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T13:26:41+01:00",
+  "lifts_updated_at": "2026-12-22T09:41:20+01:00",
   "details": "json/fr/avoriaz.details.json",
   "lift_history": "history/fr/avoriaz.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "FR-01",
-    "region": "Chablais",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1700,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1700,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-21T16:00:00+01:00",
-    "valid_from": "2026-12-21T16:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://meteofrance.com/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

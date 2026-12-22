@@ -14,16 +14,35 @@
   },
   "website": "https://formigueres.fr",
   "status": "closed",
-  "fetched_at": "2026-12-21T09:41:07.295808+01:00",
+  "fetched_at": "2026-12-22T09:41:09.315906+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
+    "mountain_cm": 0,
+    "valley_cm": 0,
+    "fresh_cm": 30,
+    "last_snowfall": "2026-12-22",
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Haut de station",
+        "elevation_m": 2400,
+        "depth_cm": 0,
+        "fresh_cm": 30,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Bas de station",
+        "elevation_m": 1700,
+        "depth_cm": 0,
+        "fresh_cm": 10,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 0,
@@ -75,51 +94,12 @@
   },
   "lifts_updated_at": null,
   "season": null,
-  "avalanche": {
-    "region_id": "FR-73",
-    "region": "Capcir-Puymorens",
-    "danger_level": 4,
-    "danger": "high",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "later"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 2200,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 2200,
-        "period": "later"
-      },
-      {
-        "level": "high",
-        "lower_bound": 2200,
-        "upper_bound": null,
-        "period": "later"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-21T17:00:00+01:00",
-    "valid_from": "2026-12-21T17:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.lumiplan.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://meteofrance.com/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

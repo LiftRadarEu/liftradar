@@ -14,8 +14,8 @@
     "lon": 8.9676
   },
   "website": "https://storefjell.no/storefjell-skisenter/",
-  "status": "closed",
-  "fetched_at": "2026-12-21T09:41:07.307298+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-22T09:41:09.324544+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,9 +31,9 @@
     "total": 3
   },
   "slopes": {
-    "open": 0,
+    "open": null,
     "total": 9,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 8,
     "open_km_estimated": false
   },
@@ -45,16 +45,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": null,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": null,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -67,10 +67,6 @@
       {
         "url": "https://fnugg.no/storefjell/",
         "attribution_required": true
-      },
-      {
-        "url": "https://www.varsom.no/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

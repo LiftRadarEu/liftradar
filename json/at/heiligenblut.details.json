@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "heiligenblut",
   "country": "at",
-  "fetched_at": "2026-12-22T08:21:49.069676+01:00",
-  "updated_at": "2026-12-21T12:50:19+01:00",
+  "fetched_at": "2026-12-22T09:41:09.304865+01:00",
+  "updated_at": "2026-12-22T09:25:26+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -266,7 +266,7 @@
       "name": "4 Schareck",
       "difficulty": "ski_route",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1240,
       "map_bottom_m": 1884,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grand-tourmalet",
   "country": "fr",
-  "fetched_at": "2026-12-22T08:21:49.083362+01:00",
-  "updated_at": "2026-12-22T08:13:00+01:00",
+  "fetched_at": "2026-12-22T09:41:09.316372+01:00",
+  "updated_at": "2026-12-22T09:33:00+01:00",
   "source": "https://www.tourmaletpicdumidi.com/",
   "lifts": [
     {
@@ -251,7 +251,7 @@
       "ref": null,
       "name": "TS Béarnais",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1450,
       "capacity_per_hour": null,

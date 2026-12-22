@@ -15,13 +15,13 @@
   },
   "website": "https://www.gerlitzen.com",
   "status": "open",
-  "fetched_at": "2026-12-22T08:22:42.782787+01:00",
+  "fetched_at": "2026-12-22T09:41:51.000208+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 40,
-    "valley_cm": null,
+    "mountain_cm": 80,
+    "valley_cm": 60,
     "fresh_cm": null,
-    "last_snowfall": null,
+    "last_snowfall": "2026-12-21",
     "condition": "griffig",
     "condition_type": "packed",
     "stations": []

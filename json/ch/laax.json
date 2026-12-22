@@ -15,12 +15,12 @@
   },
   "website": "https://www.flimslaax.com",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.969363+01:00",
+  "fetched_at": "2026-12-22T09:41:09.306811+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 125,
-    "valley_cm": 2,
-    "fresh_cm": 15,
+    "valley_cm": 4,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-21",
     "condition": "mainly: powder / partially: hard",
     "condition_type": "powder",
@@ -28,7 +28,7 @@
       {
         "name": "Laax Murschetg",
         "elevation_m": 1050,
-        "depth_cm": 2,
+        "depth_cm": 4,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -37,8 +37,8 @@
       {
         "name": "La Fuorcla",
         "elevation_m": 2325,
-        "depth_cm": 96,
-        "fresh_cm": 15,
+        "depth_cm": 94,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -47,7 +47,7 @@
         "name": "Vorab Gletscher",
         "elevation_m": 2730,
         "depth_cm": 125,
-        "fresh_cm": 5,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -59,9 +59,9 @@
     "total": 32
   },
   "slopes": {
-    "open": 64,
+    "open": 65,
     "total": 145,
-    "open_km": 77.4,
+    "open_km": 78.6,
     "total_km": 216,
     "open_km_estimated": true
   },
@@ -79,11 +79,11 @@
       "total": 9
     },
     "funicular": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "gondola": {
-      "open": 12,
+      "open": 13,
       "total": 13
     }
   },
@@ -96,9 +96,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 20,
+      "open": 21,
       "total": 44,
-      "open_km": 27.2,
+      "open_km": 28.4,
       "total_km": 75,
       "open_km_estimated": false
     },
@@ -117,7 +117,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T13:41:00+01:00",
+  "lifts_updated_at": "2026-12-22T09:31:00+01:00",
   "details": "json/ch/laax.details.json",
   "lift_history": "history/ch/laax.lifts.json",
   "season": {

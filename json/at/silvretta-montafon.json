@@ -16,7 +16,7 @@
   },
   "website": "https://www.silvretta-montafon.at",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.069017+01:00",
+  "fetched_at": "2026-12-22T09:41:09.304296+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -32,9 +32,9 @@
     "total": 40
   },
   "slopes": {
-    "open": 64,
+    "open": 65,
     "total": 104,
-    "open_km": 97.9,
+    "open_km": 99.1,
     "total_km": 153,
     "open_km_estimated": false
   },
@@ -58,9 +58,9 @@
   },
   "slopes_by_difficulty": {
     "ski_route": {
-      "open": 11,
+      "open": 12,
       "total": 28,
-      "open_km": 7.5,
+      "open_km": 8.7,
       "total_km": 33,
       "open_km_estimated": false
     },
@@ -93,7 +93,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T07:19:08+01:00",
+  "lifts_updated_at": "2026-12-22T09:22:05+01:00",
   "details": "json/at/silvretta-montafon.details.json",
   "lift_history": "history/at/silvretta-montafon.lifts.json",
   "season": null,

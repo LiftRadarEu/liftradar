@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "laye",
   "country": "fr",
-  "fetched_at": "2026-12-22T08:21:49.086047+01:00",
-  "updated_at": "2026-12-21T09:30:30.388000+01:00",
+  "fetched_at": "2026-12-22T09:41:09.318361+01:00",
+  "updated_at": "2026-12-22T08:54:20.151000+01:00",
   "source": "https://www.champsaur-valgaudemar.com/",
   "lifts": [
     {
@@ -86,7 +86,7 @@
       "ref": null,
       "name": "Tapis 2 Gimkhana",
       "type": "carpet",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

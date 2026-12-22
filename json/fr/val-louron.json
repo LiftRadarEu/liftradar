@@ -14,11 +14,11 @@
   },
   "website": "https://www.val-louron-ski.com",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.082557+01:00",
+  "fetched_at": "2026-12-22T09:41:09.315802+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
-    "valley_cm": 30,
+    "mountain_cm": 40,
+    "valley_cm": 40,
     "fresh_cm": null,
     "last_snowfall": "2026-12-20",
     "condition": "Fraîche",
@@ -27,16 +27,16 @@
       {
         "name": "Sommet",
         "elevation_m": 2150,
-        "depth_cm": 30,
+        "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
-        "condition": null,
-        "condition_type": null
+        "condition": "Fraîche",
+        "condition_type": "fresh"
       },
       {
         "name": "Val Louron",
         "elevation_m": 1450,
-        "depth_cm": 30,
+        "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -45,11 +45,11 @@
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 3,
     "total": 9
   },
   "slopes": {
-    "open": 7,
+    "open": 11,
     "total": 22,
     "open_km": null,
     "total_km": 16,
@@ -61,7 +61,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 3
     },
     "drag_lift": {
@@ -71,14 +71,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 9,
       "total": 14,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 7,
       "open_km": null,
       "total_km": null,

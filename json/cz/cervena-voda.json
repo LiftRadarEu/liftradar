@@ -14,51 +14,51 @@
     "lon": 16.7429
   },
   "website": "https://www.skibukovka.cz",
-  "status": "open",
-  "fetched_at": "2026-12-21T09:41:07.292222+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-22T09:41:09.312356+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 100,
-    "valley_cm": 60,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "mokrý",
-    "condition_type": "wet",
+    "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 0,
     "total": 2
   },
   "slopes": {
-    "open": 4,
+    "open": 0,
     "total": 6,
-    "open_km": 3.0,
+    "open_km": 0.0,
     "total_km": 6,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 3,
+      "open": 0,
       "total": 4,
-      "open_km": 0.9,
+      "open_km": 0.0,
       "total_km": 1,
       "open_km_estimated": false
     },
     "other": {
-      "open": 1,
+      "open": 0,
       "total": 2,
-      "open_km": 2.1,
+      "open_km": 0.0,
       "total_km": 5,
       "open_km_estimated": false
     }
@@ -67,34 +67,11 @@
   "details": "json/cz/cervena-voda.details.json",
   "lift_history": "history/cz/cervena-voda.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "CZ-06",
-    "region": "Jeseníky",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "no_distanc_avalanche_problem"
-    ],
-    "published_at": "2026-12-22T07:46:00+01:00",
-    "valid_from": "2026-12-22T07:46:00+01:00",
-    "valid_until": "2026-12-23T07:46:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],

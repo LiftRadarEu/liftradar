@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "aletsch-arena",
   "country": "ch",
-  "fetched_at": "2026-12-21T13:41:42.970238+01:00",
-  "updated_at": "2026-12-21T13:40:00+01:00",
+  "fetched_at": "2026-12-22T09:41:09.307853+01:00",
+  "updated_at": "2026-12-22T09:40:00+01:00",
   "source": "https://www.aletscharena.ch/",
   "lifts": [
     {
@@ -67,18 +67,18 @@
       "stations": null
     },
     {
-      "id": "lift-hohfluh-riederalp-view-point",
+      "id": "lift-hohfluh-riederalp",
       "ref": null,
-      "name": "Hohfluh Riederalp (View Point)",
+      "name": "Hohfluh Riederalp",
       "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1010,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1925,
-      "map_top_m": 2218,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -112,9 +112,9 @@
       "stations": null
     },
     {
-      "id": "lift-riederalp-moosfluh-riederalp-view-point",
+      "id": "lift-riederalp-moosfluh-riederalp",
       "ref": null,
-      "name": "Riederalp – Moosfluh Riederalp (View Point)",
+      "name": "Riederalp – Moosfluh Riederalp",
       "type": "gondola",
       "status": "open",
       "length_m": null,
@@ -292,18 +292,18 @@
       "stations": null
     },
     {
-      "id": "lift-bettmeralp-bettmerhorn-view-point",
+      "id": "lift-bettmeralp-bettmerhorn",
       "ref": null,
-      "name": "Bettmeralp – Bettmerhorn (View Point)",
+      "name": "Bettmeralp – Bettmerhorn",
       "type": "gondola",
       "status": "open",
       "length_m": null,
-      "map_length_m": 2370,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1983,
-      "map_top_m": 2647,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {
@@ -487,18 +487,18 @@
       "stations": null
     },
     {
-      "id": "lift-fiescheralp-eggishorn-view-point",
+      "id": "lift-fiescheralp-eggishorn",
       "ref": null,
-      "name": "Fiescheralp – Eggishorn (View Point)",
+      "name": "Fiescheralp – Eggishorn",
       "type": "cable_car",
       "status": "open",
       "length_m": null,
-      "map_length_m": 1850,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2211,
-      "map_top_m": 2867,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {

@@ -13,7 +13,7 @@
   },
   "website": "https://www.champsaur-valgaudemar.com",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.977646+01:00",
+  "fetched_at": "2026-12-22T09:41:09.317472+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
@@ -48,9 +48,9 @@
     "total": 12
   },
   "slopes": {
-    "open": 5,
+    "open": 6,
     "total": 20,
-    "open_km": 4.4,
+    "open_km": 5.5,
     "total_km": 23,
     "open_km_estimated": true
   },
@@ -66,7 +66,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 5,
       "total": 12,
       "open_km": null,
       "total_km": null,
@@ -87,7 +87,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T10:41:48.594000+01:00",
+  "lifts_updated_at": "2026-12-22T09:15:01.228000+01:00",
   "details": "json/fr/ancelle.details.json",
   "lift_history": "history/fr/ancelle.lifts.json",
   "season": {
@@ -98,32 +98,11 @@
     },
     "closes": null
   },
-  "avalanche": {
-    "region_id": "FR-19",
-    "region": "Champsaur",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "considerable",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-21T16:00:00+01:00",
-    "valid_from": "2026-12-21T16:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.champsaur-valgaudemar.com/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://meteofrance.com/",
         "attribution_required": null
       }
     ],

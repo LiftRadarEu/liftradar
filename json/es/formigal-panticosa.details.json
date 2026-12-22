@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "formigal-panticosa",
   "country": "es",
-  "fetched_at": "2026-12-22T08:21:49.098410+01:00",
-  "updated_at": "2026-12-22T08:13:50+01:00",
+  "fetched_at": "2026-12-22T09:41:09.327978+01:00",
+  "updated_at": "2026-12-22T09:16:48+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -461,7 +461,7 @@
       "ref": null,
       "name": "La Mina",
       "type": "carpet",
-      "status": "open",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 200,
       "capacity_per_hour": null,
@@ -1430,7 +1430,7 @@
       "name": "Pena Blanca",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1550,
       "map_bottom_m": 1546,

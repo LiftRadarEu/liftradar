@@ -14,7 +14,7 @@
   "website": "https://www.valfrejus.com",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.975671+01:00",
+  "fetched_at": "2026-12-22T09:41:09.314817+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -49,9 +49,9 @@
     "total": 9
   },
   "slopes": {
-    "open": 21,
+    "open": 30,
     "total": 31,
-    "open_km": 37.9,
+    "open_km": 68.4,
     "total_km": 70,
     "open_km_estimated": true
   },
@@ -75,21 +75,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 15,
+      "open": 16,
       "total": 17,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 10,
       "total": 10,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 4,
       "total": 4,
       "open_km": null,
       "total_km": null,
@@ -107,39 +107,12 @@
     },
     "closes": null
   },
-  "avalanche": {
-    "region_id": "FR-11",
-    "region": "Haute-Maurienne",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1900,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1900,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-21T17:00:00+01:00",
-    "valid_from": "2026-12-21T17:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.lumiplan.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://meteofrance.com/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

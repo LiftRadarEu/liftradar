@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-molina",
   "country": "es",
-  "fetched_at": "2026-12-22T08:21:49.097965+01:00",
+  "fetched_at": "2026-12-22T09:41:09.327561+01:00",
   "updated_at": null,
   "source": "https://pirineu365.cat/",
   "lifts": [
-    {
-      "id": "lift-tsc-fontcanaleta",
-      "ref": null,
-      "name": "TSC Fontcanaleta",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 950,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1662,
-      "map_top_m": 1864,
-      "stations": null
-    },
     {
       "id": "lift-tsc-pista-llarga",
       "ref": null,
@@ -97,18 +82,18 @@
       "stations": null
     },
     {
-      "id": "lift-ct-comabella",
+      "id": "lift-tsc-fontcanaleta",
       "ref": null,
-      "name": "CT Comabella",
-      "type": "carpet",
+      "name": "TSC Fontcanaleta",
+      "type": "chairlift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 60,
+      "map_length_m": 950,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2024,
-      "map_top_m": 2033,
+      "map_bottom_m": 1662,
+      "map_top_m": 1864,
       "stations": null
     },
     {
@@ -157,6 +142,21 @@
       "stations": null
     },
     {
+      "id": "lift-ct-comabella",
+      "ref": null,
+      "name": "CT Comabella",
+      "type": "carpet",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 60,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2024,
+      "map_top_m": 2033,
+      "stations": null
+    },
+    {
       "id": "lift-tsd-alabau",
       "ref": null,
       "name": "TSD Alabau",
@@ -187,21 +187,6 @@
       "stations": null
     },
     {
-      "id": "lift-tq-set-fonts",
-      "ref": null,
-      "name": "TQ. Set Fonts",
-      "type": "drag_lift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 980,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2267,
-      "map_top_m": 2446,
-      "stations": null
-    },
-    {
       "id": "lift-tq-pedro",
       "ref": null,
       "name": "TQ Pedró",
@@ -229,6 +214,21 @@
       "top_m": null,
       "map_bottom_m": 1988,
       "map_top_m": 2066,
+      "stations": null
+    },
+    {
+      "id": "lift-tq-set-fonts",
+      "ref": null,
+      "name": "TQ. Set Fonts",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 980,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2267,
+      "map_top_m": 2446,
       "stations": null
     },
     {

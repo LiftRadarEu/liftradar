@@ -14,7 +14,7 @@
   },
   "website": "https://www.haute-garonne-montagne.com/stations/le-mourtis-hiver/",
   "status": "closed",
-  "fetched_at": "2026-12-21T09:41:07.296214+01:00",
+  "fetched_at": "2026-12-22T09:41:09.316243+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -77,51 +77,12 @@
   "details": "json/fr/le-mourtis.details.json",
   "lift_history": "history/fr/le-mourtis.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "FR-69",
-    "region": "Couserans",
-    "danger_level": 4,
-    "danger": "high",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "earlier"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1800,
-        "upper_bound": null,
-        "period": "earlier"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "later"
-      },
-      {
-        "level": "high",
-        "lower_bound": 1800,
-        "upper_bound": null,
-        "period": "later"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-21T17:00:00+01:00",
-    "valid_from": "2026-12-21T17:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.lumiplan.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://meteofrance.com/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

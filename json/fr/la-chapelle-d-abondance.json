@@ -15,8 +15,8 @@
   },
   "website": "https://www.haute-savoie-tourisme.org/loisirs/lieux-sportifs/stations-ski/4826027-domaine-skiable-la-chapelle-liberte-espace-liberte",
   "linked_area": "portes-du-soleil",
-  "status": "closed",
-  "fetched_at": "2026-12-21T09:41:07.301031+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-22T09:41:09.319818+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -28,13 +28,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 1,
     "total": 9
   },
   "slopes": {
-    "open": 0,
+    "open": 1,
     "total": 25,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 27,
     "open_km_estimated": false
   },
@@ -44,7 +44,7 @@
       "total": 3
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 5
     },
     "gondola": {
@@ -54,56 +54,29 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 1,
       "total": 19,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 6,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T09:41:58.531000+01:00",
+  "lifts_updated_at": "2026-12-22T09:41:29.378000+01:00",
   "details": "json/fr/la-chapelle-d-abondance.details.json",
   "lift_history": "history/fr/la-chapelle-d-abondance.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "FR-01",
-    "region": "Chablais",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1700,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1700,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-21T16:00:00+01:00",
-    "valid_from": "2026-12-21T16:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.haute-savoie-tourisme.org/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://meteofrance.com/",
         "attribution_required": null
       }
     ],

@@ -13,21 +13,21 @@
   },
   "website": "https://www.cauterets.com",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.083283+01:00",
+  "fetched_at": "2026-12-22T09:41:09.316303+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 100,
+    "mountain_cm": 115,
     "valley_cm": null,
-    "fresh_cm": 60,
-    "last_snowfall": "2026-12-21",
+    "fresh_cm": 35,
+    "last_snowfall": "2026-12-22",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
       {
         "name": "Cauterets Lys",
         "elevation_m": 2400,
-        "depth_cm": 100,
-        "fresh_cm": 60,
+        "depth_cm": 115,
+        "fresh_cm": 35,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -86,7 +86,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T08:06:40.558000+01:00",
+  "lifts_updated_at": "2026-12-22T09:30:01.342000+01:00",
   "details": "json/fr/cauterets.details.json",
   "lift_history": "history/fr/cauterets.lifts.json",
   "season": null,

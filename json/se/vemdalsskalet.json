@@ -14,7 +14,7 @@
   },
   "website": "https://vemdalen.se/",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.095914+01:00",
+  "fetched_at": "2026-12-22T09:41:09.325943+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -27,10 +27,10 @@
   },
   "lifts": {
     "open": 12,
-    "total": 13
+    "total": 14
   },
   "slopes": {
-    "open": 15,
+    "open": 17,
     "total": 24,
     "open_km": null,
     "total_km": null,
@@ -42,17 +42,17 @@
       "total": 2
     },
     "chairlift": {
-      "open": 4,
-      "total": 4
+      "open": 3,
+      "total": 5
     },
     "drag_lift": {
-      "open": 6,
+      "open": 7,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 9,
       "total": 11,
       "open_km": null,
       "total_km": null,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "les-karellis",
   "country": "fr",
-  "fetched_at": "2026-12-21T13:41:42.977201+01:00",
-  "updated_at": "2026-12-21T09:58:44.474000+01:00",
+  "fetched_at": "2026-12-22T09:41:09.316864+01:00",
+  "updated_at": "2026-12-22T09:10:01.388000+01:00",
   "source": "https://www.karellis.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "TK La Plagne",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1070,
       "capacity_per_hour": null,

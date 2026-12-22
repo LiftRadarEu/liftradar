@@ -16,15 +16,15 @@
   },
   "website": "https://www.tyinfilefjell.no",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.093861+01:00",
+  "fetched_at": "2026-12-22T09:41:09.324112+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
     "valley_cm": null,
-    "fresh_cm": 3,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Nypreparert med pudder",
-    "condition_type": "powder",
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -32,9 +32,9 @@
     "total": 5
   },
   "slopes": {
-    "open": 2,
+    "open": 3,
     "total": 17,
-    "open_km": 1.8,
+    "open_km": 2.1,
     "total_km": 17,
     "open_km_estimated": true
   },
@@ -54,7 +54,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 2,
       "total": 13,
       "open_km": null,
       "total_km": null,
@@ -75,7 +75,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T08:30:34+01:00",
+  "lifts_updated_at": "2026-12-22T08:36:58+01:00",
   "details": "json/no/tyin-filefjell.details.json",
   "lift_history": "history/no/tyin-filefjell.lifts.json",
   "season": {

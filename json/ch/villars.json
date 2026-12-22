@@ -15,13 +15,13 @@
   "website": "https://www.villars-diablerets.ch",
   "linked_area": "villars-gryon-les-diablerets",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.073001+01:00",
+  "fetched_at": "2026-12-22T09:41:09.307616+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 15,
-    "valley_cm": 93,
-    "fresh_cm": 6,
-    "last_snowfall": "2026-12-21",
+    "valley_cm": 91,
+    "fresh_cm": 4,
+    "last_snowfall": "2026-12-22",
     "condition": "mainly: powder / partially: hard",
     "condition_type": "powder",
     "stations": [
@@ -37,8 +37,8 @@
       {
         "name": "In the ski area above",
         "elevation_m": null,
-        "depth_cm": 93,
-        "fresh_cm": 6,
+        "depth_cm": 91,
+        "fresh_cm": 4,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -108,7 +108,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T08:16:00+01:00",
+  "lifts_updated_at": "2026-12-22T09:31:00+01:00",
   "details": "json/ch/villars.details.json",
   "lift_history": "history/ch/villars.lifts.json",
   "season": null,

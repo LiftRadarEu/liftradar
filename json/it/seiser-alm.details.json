@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "seiser-alm",
   "country": "it",
-  "fetched_at": "2026-12-22T08:21:49.073527+01:00",
-  "updated_at": "2026-12-20T17:00:26.602348+01:00",
+  "fetched_at": "2026-12-22T09:41:09.308085+01:00",
+  "updated_at": "2026-12-22T09:21:18.327970+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -566,7 +566,7 @@
       "name": "Bamby - Laurin",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 500,
       "map_length_m": null,
       "map_bottom_m": null,
@@ -1082,7 +1082,7 @@
       "name": "Paradiso - Bamby",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 500,
       "map_length_m": 90,
       "map_bottom_m": 1905,

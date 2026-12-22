@@ -14,12 +14,12 @@
   "website": "https://www.regiondentsdumidi.ch",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-21T13:41:42.969587+01:00",
+  "fetched_at": "2026-12-22T09:41:09.307111+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 96,
-    "valley_cm": 28,
-    "fresh_cm": 14,
+    "mountain_cm": 104,
+    "valley_cm": 29,
+    "fresh_cm": 6,
     "last_snowfall": null,
     "condition": "mainly: hard / partially: powder",
     "condition_type": "hard",
@@ -27,8 +27,8 @@
       {
         "name": "Les Collines (SLF)",
         "elevation_m": 2022,
-        "depth_cm": 96,
-        "fresh_cm": 13,
+        "depth_cm": 104,
+        "fresh_cm": 6,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -36,8 +36,8 @@
       {
         "name": "Morgins (SLF)",
         "elevation_m": 1320,
-        "depth_cm": 28,
-        "fresh_cm": 14,
+        "depth_cm": 29,
+        "fresh_cm": 1,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -49,9 +49,9 @@
     "total": 17
   },
   "slopes": {
-    "open": 19,
+    "open": 21,
     "total": 31,
-    "open_km": 25.9,
+    "open_km": 28.6,
     "total_km": 46,
     "open_km_estimated": true
   },
@@ -75,7 +75,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 9,
+      "open": 11,
       "total": 18,
       "open_km": null,
       "total_km": null,
@@ -96,7 +96,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T11:39:00+01:00",
+  "lifts_updated_at": "2026-12-22T09:30:00+01:00",
   "details": "json/ch/morgins.details.json",
   "lift_history": "history/ch/morgins.lifts.json",
   "season": null,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "morzine",
   "country": "fr",
-  "fetched_at": "2026-12-21T13:41:42.976023+01:00",
-  "updated_at": "2026-12-21T13:26:41+01:00",
+  "fetched_at": "2026-12-22T09:41:09.315378+01:00",
+  "updated_at": "2026-12-22T09:41:20+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -71,7 +71,7 @@
       "ref": null,
       "name": "TK du Poireau 1",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 260,
       "capacity_per_hour": null,
@@ -176,7 +176,7 @@
       "ref": null,
       "name": "TSD Belvédère",
       "type": "chairlift",
-      "status": "open",
+      "status": "preparation",
       "length_m": 974,
       "map_length_m": 970,
       "capacity_per_hour": 2100,

@@ -14,7 +14,7 @@
   },
   "website": "https://www.lesangles.com",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.082631+01:00",
+  "fetched_at": "2026-12-22T09:41:09.315843+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
@@ -54,19 +54,19 @@
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 8,
     "total": 23
   },
   "slopes": {
-    "open": 13,
+    "open": 15,
     "total": 42,
-    "open_km": 18.9,
+    "open_km": 20.4,
     "total_km": 50,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 5
     },
     "chairlift": {
@@ -74,7 +74,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 13
     },
     "gondola": {
@@ -84,23 +84,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 9,
+      "open": 10,
       "total": 22,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 5,
       "total": 16,
-      "open_km": 2.5,
+      "open_km": 4.8,
       "total_km": 14,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 4,
-      "open_km": 1.4,
+      "open_km": 0.0,
       "total_km": 3,
       "open_km_estimated": false
     }

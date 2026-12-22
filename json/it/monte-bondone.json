@@ -16,7 +16,7 @@
   "website": "https://www.skimontebondone.it",
   "ski_region": "skirama",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.074243+01:00",
+  "fetched_at": "2026-12-22T09:41:09.308758+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -28,19 +28,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 2,
     "total": 4
   },
   "slopes": {
-    "open": 3,
+    "open": 7,
     "total": 15,
-    "open_km": 2.9,
+    "open_km": 8.6,
     "total_km": 18,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 4
     }
   },
@@ -53,9 +53,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 4,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": 5.7,
       "total_km": 12,
       "open_km_estimated": false
     },

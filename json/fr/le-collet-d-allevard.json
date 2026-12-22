@@ -15,7 +15,7 @@
   },
   "website": "https://www.lecollet.com",
   "status": "closed",
-  "fetched_at": "2026-12-21T09:41:07.295311+01:00",
+  "fetched_at": "2026-12-22T09:41:09.315485+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -78,39 +78,12 @@
   "details": "json/fr/le-collet-d-allevard.details.json",
   "lift_history": "history/fr/le-collet-d-allevard.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "FR-08",
-    "region": "Belledonne",
-    "danger_level": 3,
-    "danger": "considerable",
-    "ratings": [
-      {
-        "level": "moderate",
-        "lower_bound": null,
-        "upper_bound": 1900,
-        "period": "all_day"
-      },
-      {
-        "level": "considerable",
-        "lower_bound": 1900,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [],
-    "published_at": "2026-12-21T16:00:00+01:00",
-    "valid_from": "2026-12-21T16:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.lumiplan.com/",
         "attribution_required": true
-      },
-      {
-        "url": "https://meteofrance.com/",
-        "attribution_required": null
       }
     ],
     "resort_info": [

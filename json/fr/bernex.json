@@ -14,7 +14,7 @@
   },
   "website": "https://www.bernex.fr",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.083123+01:00",
+  "fetched_at": "2026-12-22T09:41:09.316162+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 25,
@@ -36,29 +36,29 @@
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 5,
     "total": 10
   },
   "slopes": {
-    "open": 5,
+    "open": 7,
     "total": 17,
-    "open_km": 4.9,
+    "open_km": 5.6,
     "total_km": 16,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 3
     },
     "drag_lift": {
-      "open": 0,
+      "open": 2,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 2,
+      "open": 4,
       "total": 7,
       "open_km": null,
       "total_km": null,

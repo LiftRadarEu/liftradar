@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zillertal-arena",
   "country": "at",
-  "fetched_at": "2026-12-22T08:23:51.011839+01:00",
-  "updated_at": "2026-12-22T08:01:35+01:00",
+  "fetched_at": "2026-12-22T09:42:49.941065+01:00",
+  "updated_at": "2026-12-22T09:31:16+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -296,7 +296,7 @@
       "ref": null,
       "name": "6er Karspitz X-Press",
       "type": "chairlift",
-      "status": "open",
+      "status": "preparation",
       "length_m": null,
       "map_length_m": 1700,
       "capacity_per_hour": 2800,

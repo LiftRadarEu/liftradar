@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "stubaier-gletscher",
   "country": "at",
-  "fetched_at": "2026-12-22T08:24:25.485993+01:00",
-  "updated_at": "2026-12-22T08:23:14+01:00",
+  "fetched_at": "2026-12-22T09:43:20.751316+01:00",
+  "updated_at": "2026-12-22T09:32:54+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "Schaufeljoch",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": 1155,
       "map_length_m": 1180,
       "capacity_per_hour": 2400,
@@ -191,7 +191,7 @@
       "ref": null,
       "name": "Schlepplift Daunferner II",
       "type": "drag_lift",
-      "status": "open",
+      "status": "preparation",
       "length_m": 1146,
       "map_length_m": 1490,
       "capacity_per_hour": 1428,

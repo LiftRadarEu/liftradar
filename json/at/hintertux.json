@@ -17,38 +17,38 @@
   "website": "https://www.hintertuxergletscher.at",
   "ski_region": "zillertal",
   "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.064751+01:00",
+  "fetched_at": "2026-12-22T09:41:09.299980+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 100,
-    "valley_cm": 65,
+    "mountain_cm": 140,
+    "valley_cm": 80,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-14",
+    "last_snowfall": "2026-12-20",
     "condition": "grippy/hard powder",
     "condition_type": "packed",
     "stations": [
       {
         "name": "Gefrorene Wand",
         "elevation_m": 3250,
-        "depth_cm": 100,
+        "depth_cm": 140,
         "fresh_cm": null,
-        "temperature_c": -11.3,
+        "temperature_c": -11.8,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
       {
         "name": "Tuxer Fernerhaus",
         "elevation_m": 2660,
-        "depth_cm": 80,
+        "depth_cm": 110,
         "fresh_cm": null,
-        "temperature_c": -7.8,
+        "temperature_c": -8.0,
         "condition": "grippy/hard powder",
         "condition_type": "packed"
       },
       {
         "name": "Sommerbergalm",
         "elevation_m": 2100,
-        "depth_cm": 65,
+        "depth_cm": 80,
         "fresh_cm": null,
         "temperature_c": -4.1,
         "condition": "grippy",
@@ -63,7 +63,7 @@
   "slopes": {
     "open": 19,
     "total": 32,
-    "open_km": 58.0,
+    "open_km": 60.0,
     "total_km": 64,
     "open_km_estimated": false
   },
