@@ -28,6 +28,7 @@ const CRITERIA = {
   season: t("Season"),
   high: t("Not too high"),
   mild: t("Weather for kids"),
+  pass: t("Shared ski pass"),
 };
 
 // --- helpers ------------------------------------------------------------------------------------------------------
@@ -132,7 +133,7 @@ const LEVEL_LABELS = /** @type {Record<string, string>} */ ({
   expert: t("Experts"),
 });
 const SIZES = /** @type {[string, string, string][]} */ ([
-  ["small", t("Cozy"), t("Up to about 40 km of slopes")],
+  ["small", t("Cozy"), t("Up to about 40 km of slopes, 60 km for a week")],
   ["any", t("Enough"), t("As much as the trip's length wants")],
   ["big", t("Big"), t("The more km of slopes, the better")],
 ]);
@@ -542,6 +543,7 @@ function card(x, place, trip) {
         key === "season" ||
         key === "now" ||
         key === "wind" ||
+        key === "pass" ||
         trip.weights[key],
     )
     .map(([key, part]) =>
@@ -639,7 +641,7 @@ function ask(filter) {
 // --- the questions first ------------------------------------------------------------------------------------------
 
 // A visitor without answers (no when, no levels in the address) gets the questions one at a time, in place of the
-// panel and the results: when, who, where. Then done() shows the results, and the panel changes the answers.
+// panel and the results: when (unless the address has it), who, where. Then done() shows the results, and the panel changes the answers.
 /** @param {TripFilter} filter @param {Candidate[]} all @param {() => void} done */
 function questionsFirst(filter, all, done) {
   const box = /** @type {HTMLElement} */ (document.getElementById("wizard"));
@@ -728,11 +730,13 @@ function questionsFirst(filter, all, done) {
     );
   };
 
+  // With dates, they're shown over the question, and back goes to them.
   const who = () =>
     show(
       2,
-      when,
+      filter.soon ? when : dates,
       t("Who's going?"),
+      filter.soon ? "" : el("p", { class: "muted" }, daysName({ start: filter.from, end: filter.to })),
       el(
         "div",
         { class: "options" },
@@ -949,7 +953,12 @@ function questionsFirst(filter, all, done) {
 
   layout.hidden = true;
   box.hidden = false;
-  when();
+  // When is answered already by a link with it (a holiday page's, with the period's dates): on to who's going. Dates
+  // begun since start tomorrow; those over are asked again.
+  if (!filter.soon && filter.from < firstDay() && filter.to >= firstDay()) filter.from = firstDay();
+  const known = filter.soon ? filter.days > 0 : filter.from >= firstDay();
+  if (known) who();
+  else when();
 }
 
 /** @type {Candidate[]} */

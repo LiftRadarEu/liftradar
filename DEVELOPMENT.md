@@ -189,7 +189,8 @@ week, or dates) and who skis (a level at least). A visitor without them in the a
 at a time in place of the panel and the results (`questionsFirst()`): when (a day, the weekend, a week, or dates), who's
 going (a kind of trip from `GROUPS`, or the levels picked one by one), what matters (the priorities, the size and "only open now", set by who's going: a group's own, or `levelDefaults()` for the levels, as the group they're nearest) and where (all of Europe, or countries picked, each with its regions under it: the whole country or some of them),
 then the results, the panel changing the answers ("Start over", beside its first heading, forgets them and asks again) (on a phone closed, its button showing them). An address with both (a
-shared link) ranks at once; a visitor who unpresses every level in the panel gets the two questions, ticked as
+shared link) ranks at once; one with only when (a holiday page's link, with the period's dates) starts at who's going,
+the dates shown over it and "Back" leading to them; a visitor who unpresses every level in the panel gets the two questions, ticked as
 they're answered, in the results' place, and on a phone a disabled "Show the resorts".
 
 The filters are the map's (see `filterPanel()` in `assets/map.js`), in a panel beside the results (over them on a
@@ -230,8 +231,9 @@ matter" 0, "matters" 1, "very important" 2.5); a criterion without data counts 0
   February, 150 m higher in December and March, 450 m in November and April, 800 m in October and May.
 - Size (1, or 1.5 for cozy or big): the km of slopes, the whole linked area's for one of its members. Enough (the
   default): against what the trip's length wants (20 km for a day, 50 for two or three, 100 for four and more). Big:
-  the more the better (10 km none of it, 100 km two thirds, 300 km all). Cozy: all of it up to 40 km (half at 5 km),
-  then less, none from 150 km. Only the best member of a linked area is listed.
+  the more the better (10 km none of it, all from 150 km for a day, 200 for two or three, 300 for longer). Cozy: all
+  of it from 10 to 40 km for a day, 20 to 40 for two or three, 40 to 60 for longer; with fewer less, down to half, with
+  more less, none 110 km further. Only the best member of a linked area is listed.
 - Not too high (1.5, with kids): high up it's cold and windy, and glaciers are up there. By the share of the runs'
   km above 2500 m (up to 20% is fine, 60% none of it) and, half as much again for each 10%, above 3000 m.
 - Weather for kids (1.5, with kids, only with the forecast): mild days. The mean of the days' highest temperatures at
@@ -241,7 +243,7 @@ matter" 0, "matters" 1, "very important" 2.5); a criterion without data counts 0
   and during the trip, and for a trip that starts today or tomorrow the fresh snow reported now; each cm a little less
   than the one before, with no most (20 cm is half of it, 40 cm three quarters, 80 cm nearly all).
 - Sunshine: the forecast's mean hours of sun on the trip's days at the top (8 h is the most), and a quarter the share
-  of slopes facing south; without the forecast, that share alone.
+  of slopes facing south; without the forecast, that share alone, at 0.4 of the weight chosen (`SUN_UNFORECAST`).
 - Open now (for a trip within 7 days, last minute from the days chosen for the resort; 2 within 2 days, else 1): the
   mean of the share of lifts open and of the slopes open (in km, else counted), none when closed, 0.15 without a
   report from the resort.
@@ -251,6 +253,13 @@ matter" 0, "matters" 1, "very important" 2.5); a criterion without data counts 0
 - Wind (1, for everyone, only with the forecast): the strongest gusts at the top on the trip's days, from 50 km/h
   (none) to 100 (all), times how high the top is (a third at 1000 m and under, all of it from 2500 m), so a strong wind
   ranks a high resort a little lower, as its upper lifts are the first to stop.
+
+On top of that mean comes a bonus for a shared ski pass (`PASS_BONUS`, at most 0.05 and half of what the score lacks to 1), so a resort
+without one loses nothing: the other resorts of its `region` group in `json/groups.json` (Galtür, Kappl and See for
+Ischgl), except those of its own linked area, whose km its size counts already. By their km, each one's by its distance
+in a straight line (all of it up to 15 km, none from 30: Aramón's areas are 300 km apart, and a road round the
+mountains can be longer than it looks), 50 km half of it and 100 km three quarters; and by the trip's length, none for
+two days, half for four, all from six. For a trip within 7 days, without those closed now.
 
 The score shows in a ring that fills as far as it goes.
 

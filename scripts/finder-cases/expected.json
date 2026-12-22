@@ -8,8 +8,124 @@
   "closed": 1,
   "results": [
    {
+    "key": "at/ischgl-silvretta-arena",
+    "score": 0.8849953708,
+    "unknown": false,
+    "days": [
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "parts": {
+     "level": {
+      "score": 1,
+      "why": [
+       {
+        "key": "{km} km easy",
+        "params": {
+         "km": 42
+        }
+       },
+       {
+        "key": "{km} km intermediate",
+        "params": {
+         "km": 83
+        }
+       },
+       {
+        "key": "{km} km difficult",
+        "params": {
+         "km": 27
+        }
+       }
+      ]
+     },
+     "snow": {
+      "score": 0.704343562,
+      "why": [
+       {
+        "key": "{km} km of slopes above {line} m ({share}%)",
+        "params": {
+         "km": 160,
+         "line": 1550,
+         "share": 96
+        }
+       },
+       {
+        "key": "{cm} cm of snow now",
+        "params": {
+         "cm": 55
+        }
+       }
+      ]
+     },
+     "size": {
+      "score": 1,
+      "why": [
+       {
+        "key": "{km} km of slopes",
+        "params": {
+         "km": 239
+        }
+       }
+      ]
+     },
+     "sun": {
+      "score": 0.8161141985,
+      "why": [
+       {
+        "key": "{hours} h of sun a day",
+        "params": {
+         "hours": 8
+        }
+       }
+      ]
+     },
+     "now": {
+      "score": 0.7804256867,
+      "why": [
+       {
+        "key": "{open} of {total} lifts open",
+        "params": {
+         "open": 36,
+         "total": 46
+        }
+       },
+       {
+        "key": "{open} of {total} km of slopes open",
+        "params": {
+         "open": 186,
+         "total": 239
+        }
+       }
+      ]
+     },
+     "powder": {
+      "score": 0.8150765613,
+      "why": [
+       {
+        "key": "{cm} cm of new snow forecast",
+        "params": {
+         "cm": 49
+        }
+       }
+      ]
+     },
+     "wind": {
+      "score": 1,
+      "why": [
+       {
+        "key": "gusts up to {kmh} km/h",
+        "params": {
+         "kmh": 48
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
     "key": "at/ski-arlberg",
-    "score": 0.8822692632,
+    "score": 0.8834942574,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -59,7 +175,7 @@
       ]
      },
      "size": {
-      "score": 0.9930583665,
+      "score": 1,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -124,8 +240,8 @@
     }
    },
    {
-    "key": "at/ischgl-silvretta-arena",
-    "score": 0.8732009645,
+    "key": "at/serfaus-fiss-ladis",
+    "score": 0.8802227436,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -138,55 +254,49 @@
        {
         "key": "{km} km easy",
         "params": {
-         "km": 42
+         "km": 39
         }
        },
        {
         "key": "{km} km intermediate",
         "params": {
-         "km": 83
+         "km": 85
         }
        },
        {
         "key": "{km} km difficult",
         "params": {
-         "km": 27
+         "km": 24
         }
        }
       ]
      },
      "snow": {
-      "score": 0.704343562,
+      "score": 0.8923463694,
       "why": [
        {
         "key": "{km} km of slopes above {line} m ({share}%)",
         "params": {
-         "km": 160,
+         "km": 163,
          "line": 1550,
-         "share": 96
-        }
-       },
-       {
-        "key": "{cm} cm of snow now",
-        "params": {
-         "cm": 55
+         "share": 93
         }
        }
       ]
      },
      "size": {
-      "score": 0.9331650307,
+      "score": 1,
       "why": [
        {
         "key": "{km} km of slopes",
         "params": {
-         "km": 239
+         "km": 214
         }
        }
       ]
      },
      "sun": {
-      "score": 0.8161141985,
+      "score": 0.8467633269,
       "why": [
        {
         "key": "{hours} h of sun a day",
@@ -197,42 +307,42 @@
       ]
      },
      "now": {
-      "score": 0.7804256867,
+      "score": 0.6359538208,
       "why": [
        {
         "key": "{open} of {total} lifts open",
         "params": {
-         "open": 36,
-         "total": 46
+         "open": 55,
+         "total": 68
         }
        },
        {
         "key": "{open} of {total} km of slopes open",
         "params": {
-         "open": 186,
-         "total": 239
+         "open": 99,
+         "total": 214
         }
        }
       ]
      },
      "powder": {
-      "score": 0.8150765613,
+      "score": 0.7990372523,
       "why": [
        {
         "key": "{cm} cm of new snow forecast",
         "params": {
-         "cm": 49
+         "cm": 46
         }
        }
       ]
      },
      "wind": {
-      "score": 1,
+      "score": 0.956,
       "why": [
        {
         "key": "gusts up to {kmh} km/h",
         "params": {
-         "kmh": 48
+         "kmh": 52
         }
        }
       ]
@@ -357,118 +467,8 @@
     }
    },
    {
-    "key": "at/serfaus-fiss-ladis",
-    "score": 0.8626957089,
-    "unknown": false,
-    "days": [
-     "2026-12-12",
-     "2026-12-13"
-    ],
-    "parts": {
-     "level": {
-      "score": 1,
-      "why": [
-       {
-        "key": "{km} km easy",
-        "params": {
-         "km": 39
-        }
-       },
-       {
-        "key": "{km} km intermediate",
-        "params": {
-         "km": 85
-        }
-       },
-       {
-        "key": "{km} km difficult",
-        "params": {
-         "km": 24
-        }
-       }
-      ]
-     },
-     "snow": {
-      "score": 0.8923463694,
-      "why": [
-       {
-        "key": "{km} km of slopes above {line} m ({share}%)",
-        "params": {
-         "km": 163,
-         "line": 1550,
-         "share": 93
-        }
-       }
-      ]
-     },
-     "size": {
-      "score": 0.9006801365,
-      "why": [
-       {
-        "key": "{km} km of slopes",
-        "params": {
-         "km": 214
-        }
-       }
-      ]
-     },
-     "sun": {
-      "score": 0.8467633269,
-      "why": [
-       {
-        "key": "{hours} h of sun a day",
-        "params": {
-         "hours": 8
-        }
-       }
-      ]
-     },
-     "now": {
-      "score": 0.6359538208,
-      "why": [
-       {
-        "key": "{open} of {total} lifts open",
-        "params": {
-         "open": 55,
-         "total": 68
-        }
-       },
-       {
-        "key": "{open} of {total} km of slopes open",
-        "params": {
-         "open": 99,
-         "total": 214
-        }
-       }
-      ]
-     },
-     "powder": {
-      "score": 0.7990372523,
-      "why": [
-       {
-        "key": "{cm} cm of new snow forecast",
-        "params": {
-         "cm": 46
-        }
-       }
-      ]
-     },
-     "wind": {
-      "score": 0.956,
-      "why": [
-       {
-        "key": "gusts up to {kmh} km/h",
-        "params": {
-         "kmh": 52
-        }
-       }
-      ]
-     }
-    }
-   },
-   {
     "key": "it/livigno",
-    "score": 0.782715237,
+    "score": 0.7965996648,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -512,7 +512,7 @@
       ]
      },
      "size": {
-      "score": 0.7180844748,
+      "score": 0.8152754694,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -700,7 +700,7 @@
    },
    {
     "key": "at/hochkoenig",
-    "score": 0.7036008873,
+    "score": 0.7210511136,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -744,7 +744,7 @@
       ]
      },
      "size": {
-      "score": 0.7305976017,
+      "score": 0.8294822177,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -810,7 +810,7 @@
    },
    {
     "key": "at/hintertux",
-    "score": 0.6970809347,
+    "score": 0.7101167645,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -860,7 +860,7 @@
       ]
      },
      "size": {
-      "score": 0.54577779,
+      "score": 0.6196474921,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -927,7 +927,7 @@
    },
    {
     "key": "at/galtuer",
-    "score": 0.6327958419,
+    "score": 0.6428737053,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -986,7 +986,7 @@
       ]
      },
      "size": {
-      "score": 0.4219350906,
+      "score": 0.4790429832,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -1052,7 +1052,7 @@
    },
    {
     "key": "at/kitzsteinhorn",
-    "score": 0.6161252256,
+    "score": 0.6308153153,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -1102,7 +1102,7 @@
       ]
      },
      "size": {
-      "score": 0.6150375374,
+      "score": 0.6982813785,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -1169,7 +1169,7 @@
    },
    {
     "key": "at/axamer-lizum",
-    "score": 0.6029757616,
+    "score": 0.6128844003,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -1222,7 +1222,7 @@
       ]
      },
      "size": {
-      "score": 0.4148500705,
+      "score": 0.4709990229,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -1289,7 +1289,7 @@
    },
    {
     "key": "at/grossglockner-resort-kals-matrei",
-    "score": 0.5661594326,
+    "score": 0.5771750185,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -1339,7 +1339,7 @@
       ]
      },
      "size": {
-      "score": 0.4611952033,
+      "score": 0.5236168571,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -1406,7 +1406,7 @@
    },
    {
     "key": "at/kappl",
-    "score": 0.5078770517,
+    "score": 0.5160353221,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -1459,7 +1459,7 @@
       ]
      },
      "size": {
-      "score": 0.4219350906,
+      "score": 0.4790429832,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -1532,7 +1532,7 @@
    },
    {
     "key": "at/muttereralm",
-    "score": 0.4976200153,
+    "score": 0.50092061,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -1591,7 +1591,7 @@
       ]
      },
      "size": {
-      "score": 0.1381876958,
+      "score": 0.1568910658,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -1657,7 +1657,7 @@
    },
    {
     "key": "cz/spindleruv-mlyn",
-    "score": 0.4815855671,
+    "score": 0.4895308245,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -1716,7 +1716,7 @@
       ]
      },
      "size": {
-      "score": 0.3326481778,
+      "score": 0.3776713031,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -1782,7 +1782,7 @@
    },
    {
     "key": "pl/szczyrk-mountain-resort",
-    "score": 0.4765454614,
+    "score": 0.4847136736,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -1841,7 +1841,7 @@
       ]
      },
      "size": {
-      "score": 0.3419827429,
+      "score": 0.388269279,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -1907,7 +1907,7 @@
    },
    {
     "key": "at/katschberg-aineck",
-    "score": 0.4528319503,
+    "score": 0.4674348029,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -1960,7 +1960,7 @@
       ]
      },
      "size": {
-      "score": 0.6113851413,
+      "score": 0.6941346395,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -2027,7 +2027,7 @@
    },
    {
     "key": "sk/jasna",
-    "score": 0.426137209,
+    "score": 0.4375785306,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -2086,7 +2086,7 @@
       ]
      },
      "size": {
-      "score": 0.4790196972,
+      "score": 0.5438538531,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -2261,7 +2261,7 @@
    },
    {
     "key": "pl/zieleniec",
-    "score": 0.401943872,
+    "score": 0.4089189704,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -2320,7 +2320,7 @@
       ]
      },
      "size": {
-      "score": 0.2920300299,
+      "score": 0.3315555872,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -2386,7 +2386,7 @@
    },
    {
     "key": "pl/kotelnica-bialczanska",
-    "score": 0.3297618396,
+    "score": 0.3349720855,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -2445,7 +2445,7 @@
       ]
      },
      "size": {
-      "score": 0.2181400435,
+      "score": 0.2476647701,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -3437,122 +3437,6 @@
     }
    },
    {
-    "key": "at/muttereralm",
-    "score": 0.6608700702,
-    "unknown": false,
-    "days": [
-     "2026-12-12",
-     "2026-12-13"
-    ],
-    "parts": {
-     "level": {
-      "score": 0.2412,
-      "why": [
-       {
-        "key": "{km} km easy",
-        "params": {
-         "km": 5
-        }
-       },
-       {
-        "key": "{km} km intermediate",
-        "params": {
-         "km": 5
-        }
-       },
-       {
-        "key": "{km} km difficult",
-        "params": {
-         "km": 1
-        }
-       }
-      ]
-     },
-     "snow": {
-      "score": 0.3620334288,
-      "why": [
-       {
-        "key": "{km} km of slopes above {line} m ({share}%)",
-        "params": {
-         "km": 6,
-         "line": 1550,
-         "share": 49
-        }
-       },
-       {
-        "key": "{cm} cm of snow now",
-        "params": {
-         "cm": 50
-        }
-       }
-      ]
-     },
-     "size": {
-      "score": 1,
-      "why": [
-       {
-        "key": "{km} km of slopes",
-        "params": {
-         "km": 16
-        }
-       }
-      ]
-     },
-     "sun": {
-      "score": 0.56875,
-      "why": [
-       {
-        "key": "{hours} h of sun a day",
-        "params": {
-         "hours": 6
-        }
-       }
-      ]
-     },
-     "now": {
-      "score": 0.653125,
-      "why": [
-       {
-        "key": "{open} of {total} lifts open",
-        "params": {
-         "open": 4,
-         "total": 5
-        }
-       },
-       {
-        "key": "{open} of {total} km of slopes open",
-        "params": {
-         "open": 8,
-         "total": 16
-        }
-       }
-      ]
-     },
-     "powder": {
-      "score": 0.7491320629,
-      "why": [
-       {
-        "key": "{cm} cm of new snow forecast",
-        "params": {
-         "cm": 40
-        }
-       }
-      ]
-     },
-     "wind": {
-      "score": 1,
-      "why": [
-       {
-        "key": "gusts up to {kmh} km/h",
-        "params": {
-         "kmh": 44
-        }
-       }
-      ]
-     }
-    }
-   },
-   {
     "key": "at/ski-arlberg",
     "score": 0.6603363667,
     "unknown": false,
@@ -3895,6 +3779,122 @@
         "key": "gusts up to {kmh} km/h",
         "params": {
          "kmh": 52
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "key": "at/muttereralm",
+    "score": 0.6394414988,
+    "unknown": false,
+    "days": [
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "parts": {
+     "level": {
+      "score": 0.2412,
+      "why": [
+       {
+        "key": "{km} km easy",
+        "params": {
+         "km": 5
+        }
+       },
+       {
+        "key": "{km} km intermediate",
+        "params": {
+         "km": 5
+        }
+       },
+       {
+        "key": "{km} km difficult",
+        "params": {
+         "km": 1
+        }
+       }
+      ]
+     },
+     "snow": {
+      "score": 0.3620334288,
+      "why": [
+       {
+        "key": "{km} km of slopes above {line} m ({share}%)",
+        "params": {
+         "km": 6,
+         "line": 1550,
+         "share": 49
+        }
+       },
+       {
+        "key": "{cm} cm of snow now",
+        "params": {
+         "cm": 50
+        }
+       }
+      ]
+     },
+     "size": {
+      "score": 0.9,
+      "why": [
+       {
+        "key": "{km} km of slopes",
+        "params": {
+         "km": 16
+        }
+       }
+      ]
+     },
+     "sun": {
+      "score": 0.56875,
+      "why": [
+       {
+        "key": "{hours} h of sun a day",
+        "params": {
+         "hours": 6
+        }
+       }
+      ]
+     },
+     "now": {
+      "score": 0.653125,
+      "why": [
+       {
+        "key": "{open} of {total} lifts open",
+        "params": {
+         "open": 4,
+         "total": 5
+        }
+       },
+       {
+        "key": "{open} of {total} km of slopes open",
+        "params": {
+         "open": 8,
+         "total": 16
+        }
+       }
+      ]
+     },
+     "powder": {
+      "score": 0.7491320629,
+      "why": [
+       {
+        "key": "{cm} cm of new snow forecast",
+        "params": {
+         "cm": 40
+        }
+       }
+      ]
+     },
+     "wind": {
+      "score": 1,
+      "why": [
+       {
+        "key": "gusts up to {kmh} km/h",
+        "params": {
+         "kmh": 44
         }
        }
       ]
@@ -4824,7 +4824,7 @@
    },
    {
     "key": "at/joechelspitze-lechtal",
-    "score": 0.4954953301,
+    "score": 0.4687096158,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -4868,7 +4868,7 @@
       ]
      },
      "size": {
-      "score": 0.75,
+      "score": 0.625,
       "why": [
        {
         "key": "{km} km of slopes",
@@ -7275,118 +7275,8 @@
   "closed": 0,
   "results": [
    {
-    "key": "at/serfaus-fiss-ladis",
-    "score": 0.8789582772,
-    "unknown": false,
-    "days": [
-     "2026-12-12",
-     "2026-12-18"
-    ],
-    "parts": {
-     "level": {
-      "score": 1,
-      "why": [
-       {
-        "key": "{km} km easy",
-        "params": {
-         "km": 39
-        }
-       },
-       {
-        "key": "{km} km intermediate",
-        "params": {
-         "km": 85
-        }
-       },
-       {
-        "key": "{km} km difficult",
-        "params": {
-         "km": 24
-        }
-       }
-      ]
-     },
-     "snow": {
-      "score": 0.8923463694,
-      "why": [
-       {
-        "key": "{km} km of slopes above {line} m ({share}%)",
-        "params": {
-         "km": 163,
-         "line": 1550,
-         "share": 93
-        }
-       }
-      ]
-     },
-     "size": {
-      "score": 0.9426666667,
-      "why": [
-       {
-        "key": "{km} km of slopes",
-        "params": {
-         "km": 214
-        }
-       }
-      ]
-     },
-     "sun": {
-      "score": 0.8661829698,
-      "why": [
-       {
-        "key": "{hours} h of sun a day",
-        "params": {
-         "hours": 8
-        }
-       }
-      ]
-     },
-     "now": {
-      "score": 0.6359538208,
-      "why": [
-       {
-        "key": "{open} of {total} lifts open",
-        "params": {
-         "open": 55,
-         "total": 68
-        }
-       },
-       {
-        "key": "{open} of {total} km of slopes open",
-        "params": {
-         "open": 99,
-         "total": 214
-        }
-       }
-      ]
-     },
-     "powder": {
-      "score": 0.7990372523,
-      "why": [
-       {
-        "key": "{cm} cm of new snow forecast",
-        "params": {
-         "cm": 46
-        }
-       }
-      ]
-     },
-     "wind": {
-      "score": 0.956,
-      "why": [
-       {
-        "key": "gusts up to {kmh} km/h",
-        "params": {
-         "kmh": 52
-        }
-       }
-      ]
-     }
-    }
-   },
-   {
     "key": "at/ischgl-silvretta-arena",
-    "score": 0.8696105408,
+    "score": 0.8916783624,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -7494,6 +7384,134 @@
         "key": "gusts up to {kmh} km/h",
         "params": {
          "kmh": 48
+        }
+       }
+      ]
+     },
+     "pass": {
+      "score": 0.441356431,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 42
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Galtür"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "key": "at/serfaus-fiss-ladis",
+    "score": 0.8789582772,
+    "unknown": false,
+    "days": [
+     "2026-12-12",
+     "2026-12-18"
+    ],
+    "parts": {
+     "level": {
+      "score": 1,
+      "why": [
+       {
+        "key": "{km} km easy",
+        "params": {
+         "km": 39
+        }
+       },
+       {
+        "key": "{km} km intermediate",
+        "params": {
+         "km": 85
+        }
+       },
+       {
+        "key": "{km} km difficult",
+        "params": {
+         "km": 24
+        }
+       }
+      ]
+     },
+     "snow": {
+      "score": 0.8923463694,
+      "why": [
+       {
+        "key": "{km} km of slopes above {line} m ({share}%)",
+        "params": {
+         "km": 163,
+         "line": 1550,
+         "share": 93
+        }
+       }
+      ]
+     },
+     "size": {
+      "score": 0.9426666667,
+      "why": [
+       {
+        "key": "{km} km of slopes",
+        "params": {
+         "km": 214
+        }
+       }
+      ]
+     },
+     "sun": {
+      "score": 0.8661829698,
+      "why": [
+       {
+        "key": "{hours} h of sun a day",
+        "params": {
+         "hours": 8
+        }
+       }
+      ]
+     },
+     "now": {
+      "score": 0.6359538208,
+      "why": [
+       {
+        "key": "{open} of {total} lifts open",
+        "params": {
+         "open": 55,
+         "total": 68
+        }
+       },
+       {
+        "key": "{open} of {total} km of slopes open",
+        "params": {
+         "open": 99,
+         "total": 214
+        }
+       }
+      ]
+     },
+     "powder": {
+      "score": 0.7990372523,
+      "why": [
+       {
+        "key": "{cm} cm of new snow forecast",
+        "params": {
+         "cm": 46
+        }
+       }
+      ]
+     },
+     "wind": {
+      "score": 0.956,
+      "why": [
+       {
+        "key": "gusts up to {kmh} km/h",
+        "params": {
+         "kmh": 52
         }
        }
       ]
@@ -7734,7 +7752,7 @@
    },
    {
     "key": "at/galtuer",
-    "score": 0.6369573049,
+    "score": 0.6851374086,
     "unknown": false,
     "days": [
      "2026-12-12",
@@ -7851,6 +7869,24 @@
         "key": "gusts up to {kmh} km/h",
         "params": {
          "kmh": 33
+        }
+       }
+      ]
+     },
+     "pass": {
+      "score": 0.9636020754,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 239
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Ischgl - Silvretta Arena"
         }
        }
       ]
@@ -8716,7 +8752,7 @@
    },
    {
     "key": "at/ischgl-silvretta-arena",
-    "score": 0.7738468618,
+    "score": 0.7910024193,
     "unknown": false,
     "days": [
      "2026-12-18",
@@ -8805,6 +8841,24 @@
         "key": "gusts up to {kmh} km/h",
         "params": {
          "kmh": 37
+        }
+       }
+      ]
+     },
+     "pass": {
+      "score": 0.3431111492,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 84
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Galtür, Kappl"
         }
        }
       ]
@@ -9388,7 +9442,7 @@
    },
    {
     "key": "at/kappl",
-    "score": 0.5523868307,
+    "score": 0.576734043,
     "unknown": false,
     "days": [
      "2026-12-18",
@@ -9489,12 +9543,30 @@
         "params": {}
        }
       ]
+     },
+     "pass": {
+      "score": 0.4869442467,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 281
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Ischgl - Silvretta Arena, Galtür"
+        }
+       }
+      ]
      }
     }
    },
    {
     "key": "at/galtuer",
-    "score": 0.5318195125,
+    "score": 0.5561865394,
     "unknown": false,
     "days": [
      "2026-12-18",
@@ -9583,6 +9655,24 @@
         "key": "gusts up to {kmh} km/h",
         "params": {
          "kmh": 29
+        }
+       }
+      ]
+     },
+     "pass": {
+      "score": 0.4873405377,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 281
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Ischgl - Silvretta Arena, Kappl"
         }
        }
       ]
@@ -10364,8 +10454,85 @@
   "closed": 0,
   "results": [
    {
+    "key": "at/ischgl-silvretta-arena",
+    "score": 0.9603064437,
+    "unknown": false,
+    "days": null,
+    "parts": {
+     "level": {
+      "score": 0.9466666667,
+      "why": [
+       {
+        "key": "{km} km easy",
+        "params": {
+         "km": 42
+        }
+       },
+       {
+        "key": "{km} km intermediate",
+        "params": {
+         "km": 83
+        }
+       },
+       {
+        "key": "{km} km difficult",
+        "params": {
+         "km": 27
+        }
+       }
+      ]
+     },
+     "snow": {
+      "score": 0.9881034898,
+      "why": [
+       {
+        "key": "{km} km of slopes above {line} m ({share}%)",
+        "params": {
+         "km": 163,
+         "line": 1400,
+         "share": 98
+        }
+       }
+      ]
+     },
+     "size": {
+      "score": 0.9593333333,
+      "why": [
+       {
+        "key": "{km} km of slopes",
+        "params": {
+         "km": 239
+        }
+       }
+      ]
+     },
+     "sun": {
+      "score": 0.376956794,
+      "why": []
+     },
+     "pass": {
+      "score": 0.6862222984,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 84
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Galtür, Kappl"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
     "key": "at/serfaus-fiss-ladis",
-    "score": 0.8772925944,
+    "score": 0.9213469595,
     "unknown": false,
     "days": null,
     "parts": {
@@ -10423,67 +10590,8 @@
     }
    },
    {
-    "key": "at/ischgl-silvretta-arena",
-    "score": 0.8710914753,
-    "unknown": false,
-    "days": null,
-    "parts": {
-     "level": {
-      "score": 0.9466666667,
-      "why": [
-       {
-        "key": "{km} km easy",
-        "params": {
-         "km": 42
-        }
-       },
-       {
-        "key": "{km} km intermediate",
-        "params": {
-         "km": 83
-        }
-       },
-       {
-        "key": "{km} km difficult",
-        "params": {
-         "km": 27
-        }
-       }
-      ]
-     },
-     "snow": {
-      "score": 0.9881034898,
-      "why": [
-       {
-        "key": "{km} km of slopes above {line} m ({share}%)",
-        "params": {
-         "km": 163,
-         "line": 1400,
-         "share": 98
-        }
-       }
-      ]
-     },
-     "size": {
-      "score": 0.9593333333,
-      "why": [
-       {
-        "key": "{km} km of slopes",
-        "params": {
-         "km": 239
-        }
-       }
-      ]
-     },
-     "sun": {
-      "score": 0.376956794,
-      "why": []
-     }
-    }
-   },
-   {
     "key": "fr/les-menuires",
-    "score": 0.8612032645,
+    "score": 0.9116286395,
     "unknown": false,
     "days": null,
     "parts": {
@@ -10542,67 +10650,8 @@
     }
    },
    {
-    "key": "at/ski-arlberg",
-    "score": 0.8380857927,
-    "unknown": false,
-    "days": null,
-    "parts": {
-     "level": {
-      "score": 0.8933333333,
-      "why": [
-       {
-        "key": "{km} km easy",
-        "params": {
-         "km": 128
-        }
-       },
-       {
-        "key": "{km} km intermediate",
-        "params": {
-         "km": 108
-        }
-       },
-       {
-        "key": "{km} km difficult",
-        "params": {
-         "km": 44
-        }
-       }
-      ]
-     },
-     "snow": {
-      "score": 0.8782373186,
-      "why": [
-       {
-        "key": "{km} km of slopes above {line} m ({share}%)",
-        "params": {
-         "km": 271,
-         "line": 1400,
-         "share": 94
-        }
-       }
-      ]
-     },
-     "size": {
-      "score": 0.9953333333,
-      "why": [
-       {
-        "key": "{km} km of slopes",
-        "params": {
-         "km": 293
-        }
-       }
-      ]
-     },
-     "sun": {
-      "score": 0.4975881262,
-      "why": []
-     }
-    }
-   },
-   {
     "key": "it/livigno",
-    "score": 0.8366060323,
+    "score": 0.8830593653,
     "unknown": false,
     "days": null,
     "parts": {
@@ -10671,8 +10720,127 @@
     }
    },
    {
+    "key": "at/ski-arlberg",
+    "score": 0.8759188667,
+    "unknown": false,
+    "days": null,
+    "parts": {
+     "level": {
+      "score": 0.8933333333,
+      "why": [
+       {
+        "key": "{km} km easy",
+        "params": {
+         "km": 128
+        }
+       },
+       {
+        "key": "{km} km intermediate",
+        "params": {
+         "km": 108
+        }
+       },
+       {
+        "key": "{km} km difficult",
+        "params": {
+         "km": 44
+        }
+       }
+      ]
+     },
+     "snow": {
+      "score": 0.8782373186,
+      "why": [
+       {
+        "key": "{km} km of slopes above {line} m ({share}%)",
+        "params": {
+         "km": 271,
+         "line": 1400,
+         "share": 94
+        }
+       }
+      ]
+     },
+     "size": {
+      "score": 0.9953333333,
+      "why": [
+       {
+        "key": "{km} km of slopes",
+        "params": {
+         "km": 293
+        }
+       }
+      ]
+     },
+     "sun": {
+      "score": 0.4975881262,
+      "why": []
+     }
+    }
+   },
+   {
+    "key": "it/breuil-cervinia",
+    "score": 0.8644537409,
+    "unknown": false,
+    "days": null,
+    "parts": {
+     "level": {
+      "score": 0.6536666667,
+      "why": [
+       {
+        "key": "{km} km easy",
+        "params": {
+         "km": 27
+        }
+       },
+       {
+        "key": "{km} km intermediate",
+        "params": {
+         "km": 66
+        }
+       },
+       {
+        "key": "{km} km difficult",
+        "params": {
+         "km": 8
+        }
+       }
+      ]
+     },
+     "snow": {
+      "score": 1,
+      "why": [
+       {
+        "key": "{km} km of slopes above {line} m ({share}%)",
+        "params": {
+         "km": 104,
+         "line": 1500,
+         "share": 100
+        }
+       }
+      ]
+     },
+     "size": {
+      "score": 1,
+      "why": [
+       {
+        "key": "{km} km in {name}",
+        "params": {
+         "km": 357,
+         "name": "Matterhorn Ski Paradise (Zermatt - Cervinia)"
+        }
+       }
+      ]
+     },
+     "sun": {
+      "score": 0.468875502,
+      "why": []
+     }
+    }
+   },
+   {
     "key": "at/obertauern",
-    "score": 0.829748167,
+    "score": 0.8444789371,
     "unknown": false,
     "days": null,
     "parts": {
@@ -10739,68 +10907,8 @@
     }
    },
    {
-    "key": "it/breuil-cervinia",
-    "score": 0.824895917,
-    "unknown": false,
-    "days": null,
-    "parts": {
-     "level": {
-      "score": 0.6536666667,
-      "why": [
-       {
-        "key": "{km} km easy",
-        "params": {
-         "km": 27
-        }
-       },
-       {
-        "key": "{km} km intermediate",
-        "params": {
-         "km": 66
-        }
-       },
-       {
-        "key": "{km} km difficult",
-        "params": {
-         "km": 8
-        }
-       }
-      ]
-     },
-     "snow": {
-      "score": 1,
-      "why": [
-       {
-        "key": "{km} km of slopes above {line} m ({share}%)",
-        "params": {
-         "km": 104,
-         "line": 1500,
-         "share": 100
-        }
-       }
-      ]
-     },
-     "size": {
-      "score": 1,
-      "why": [
-       {
-        "key": "{km} km in {name}",
-        "params": {
-         "km": 357,
-         "name": "Matterhorn Ski Paradise (Zermatt - Cervinia)"
-        }
-       }
-      ]
-     },
-     "sun": {
-      "score": 0.468875502,
-      "why": []
-     }
-    }
-   },
-   {
     "key": "at/kitzsteinhorn",
-    "score": 0.7105060147,
+    "score": 0.7832650699,
     "unknown": false,
     "days": null,
     "parts": {
@@ -10859,7 +10967,7 @@
    },
    {
     "key": "at/hintertux",
-    "score": 0.6917227541,
+    "score": 0.7499458507,
     "unknown": false,
     "days": null,
     "parts": {
@@ -10918,7 +11026,7 @@
    },
    {
     "key": "at/grossglockner-resort-kals-matrei",
-    "score": 0.6578629575,
+    "score": 0.6849047393,
     "unknown": false,
     "days": null,
     "parts": {
@@ -10977,7 +11085,7 @@
    },
    {
     "key": "at/kappl",
-    "score": 0.6057291667,
+    "score": 0.6359691994,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11056,12 +11164,30 @@
         "params": {}
        }
       ]
+     },
+     "pass": {
+      "score": 0.9738884934,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 281
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Ischgl - Silvretta Arena, Galtür"
+        }
+       }
+      ]
      }
     }
    },
    {
     "key": "at/hochkoenig",
-    "score": 0.5565780316,
+    "score": 0.6011020275,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11120,7 +11246,7 @@
    },
    {
     "key": "at/katschberg-aineck",
-    "score": 0.5456251276,
+    "score": 0.5803954409,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11188,7 +11314,7 @@
    },
    {
     "key": "at/galtuer",
-    "score": 0.4868591936,
+    "score": 0.5781447018,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11251,12 +11377,30 @@
      "sun": {
       "score": 0.1038961039,
       "why": []
+     },
+     "pass": {
+      "score": 0.9746810755,
+      "why": [
+       {
+        "key": "{name}: {km} km more nearby",
+        "params": {
+         "name": "Paznaun (Silvretta Skipass)",
+         "km": 281
+        }
+       },
+       {
+        "key": "resorts: {resorts}",
+        "params": {
+         "resorts": "Ischgl - Silvretta Arena, Kappl"
+        }
+       }
+      ]
      }
     }
    },
    {
     "key": "at/axamer-lizum",
-    "score": 0.4678525739,
+    "score": 0.4933326254,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11324,7 +11468,7 @@
    },
    {
     "key": "cz/spindleruv-mlyn",
-    "score": 0.3226602748,
+    "score": 0.2977027568,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11391,76 +11535,8 @@
     }
    },
    {
-    "key": "at/joechelspitze-lechtal",
-    "score": 0.2939939304,
-    "unknown": false,
-    "days": null,
-    "parts": {
-     "level": {
-      "score": 0.045,
-      "why": [
-       {
-        "key": "{km} km easy",
-        "params": {
-         "km": 3
-        }
-       },
-       {
-        "key": "{km} km intermediate",
-        "params": {
-         "km": 2
-        }
-       },
-       {
-        "key": "{km} km difficult",
-        "params": {
-         "km": 0
-        }
-       },
-       {
-        "key": "least for {who}",
-        "params": {
-         "who": {
-          "key": "experts",
-          "params": {}
-         }
-        }
-       }
-      ]
-     },
-     "snow": {
-      "score": 0.3867422956,
-      "why": [
-       {
-        "key": "{km} km of slopes above {line} m ({share}%)",
-        "params": {
-         "km": 4,
-         "line": 1350,
-         "share": 67
-        }
-       }
-      ]
-     },
-     "size": {
-      "score": 0.0433333333,
-      "why": [
-       {
-        "key": "{km} km of slopes",
-        "params": {
-         "km": 5
-        }
-       }
-      ]
-     },
-     "sun": {
-      "score": 0.6862745098,
-      "why": []
-     }
-    }
-   },
-   {
     "key": "sk/jasna",
-    "score": 0.2811084616,
+    "score": 0.2807335397,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11527,8 +11603,76 @@
     }
    },
    {
+    "key": "at/joechelspitze-lechtal",
+    "score": 0.2504071993,
+    "unknown": false,
+    "days": null,
+    "parts": {
+     "level": {
+      "score": 0.045,
+      "why": [
+       {
+        "key": "{km} km easy",
+        "params": {
+         "km": 3
+        }
+       },
+       {
+        "key": "{km} km intermediate",
+        "params": {
+         "km": 2
+        }
+       },
+       {
+        "key": "{km} km difficult",
+        "params": {
+         "km": 0
+        }
+       },
+       {
+        "key": "least for {who}",
+        "params": {
+         "who": {
+          "key": "experts",
+          "params": {}
+         }
+        }
+       }
+      ]
+     },
+     "snow": {
+      "score": 0.3867422956,
+      "why": [
+       {
+        "key": "{km} km of slopes above {line} m ({share}%)",
+        "params": {
+         "km": 4,
+         "line": 1350,
+         "share": 67
+        }
+       }
+      ]
+     },
+     "size": {
+      "score": 0.0433333333,
+      "why": [
+       {
+        "key": "{km} km of slopes",
+        "params": {
+         "km": 5
+        }
+       }
+      ]
+     },
+     "sun": {
+      "score": 0.6862745098,
+      "why": []
+     }
+    }
+   },
+   {
     "key": "at/muttereralm",
-    "score": 0.2208053965,
+    "score": 0.238394885,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11596,7 +11740,7 @@
    },
    {
     "key": "pl/szczyrk-mountain-resort",
-    "score": 0.1687678627,
+    "score": 0.1793613393,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11664,7 +11808,7 @@
    },
    {
     "key": "pl/zieleniec",
-    "score": 0.0995374251,
+    "score": 0.0939304724,
     "unknown": false,
     "days": null,
     "parts": {
@@ -11732,7 +11876,7 @@
    },
    {
     "key": "pl/kotelnica-bialczanska",
-    "score": 0.0741522989,
+    "score": 0.063234355,
     "unknown": false,
     "days": null,
     "parts": {
