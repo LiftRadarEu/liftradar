@@ -89,11 +89,40 @@
   "details": "json/at/hinterstoder.details.json",
   "lift_history": "history/at/hinterstoder.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "AT-04-04",
+    "region": "Phyrgas, Haller Mauern",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-22T17:00:00+01:00",
+    "valid_from": "2026-12-22T17:00:00+01:00",
+    "valid_until": "2026-12-23T17:00:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
+        "url": "https://oberoesterreich.avalanche-warnings.eu/",
         "attribution_required": true
       }
     ],

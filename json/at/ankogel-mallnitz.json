@@ -48,12 +48,41 @@
     },
     "closes": null
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "AT-02-03-01-01",
+    "region": "Ankogel-Hochalm Group",
+    "danger_level": 3,
+    "danger": "considerable",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-22T17:00:00+01:00",
+    "valid_from": "2026-12-22T17:00:00+01:00",
+    "valid_until": "2026-12-23T17:00:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kaernten.at/",
         "attribution_required": null
+      },
+      {
+        "url": "https://lawinenwarndienst.ktn.gv.at/",
+        "attribution_required": true
       }
     ],
     "resort_info": [

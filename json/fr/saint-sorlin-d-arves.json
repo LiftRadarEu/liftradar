@@ -110,20 +110,32 @@
       {
         "level": "moderate",
         "lower_bound": null,
-        "upper_bound": 1800,
-        "period": "all_day"
+        "upper_bound": 2000,
+        "period": "later"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 2000,
+        "upper_bound": null,
+        "period": "earlier"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 2000,
+        "period": "later"
       },
       {
         "level": "considerable",
-        "lower_bound": 1800,
+        "lower_bound": 2000,
         "upper_bound": null,
-        "period": "all_day"
+        "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-21T17:00:00+01:00",
-    "valid_from": "2026-12-21T17:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
+    "published_at": "2026-12-22T16:00:00+01:00",
+    "valid_from": "2026-12-22T16:00:00+01:00",
+    "valid_until": "2026-12-23T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

@@ -54,12 +54,35 @@
   },
   "lifts_updated_at": "2026-04-10T13:23:47+02:00",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3023",
+    "region": "Romsdal",
+    "danger_level": 1,
+    "danger": "low",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-22T15:53:18+01:00",
+    "valid_from": "2026-12-23T00:00:00+01:00",
+    "valid_until": "2026-12-23T23:59:59+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/rauma/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

@@ -76,26 +76,26 @@
   "avalanche": {
     "region_id": "FR-21",
     "region": "Ubaye",
-    "danger_level": 3,
-    "danger": "considerable",
+    "danger_level": 2,
+    "danger": "moderate",
     "ratings": [
       {
-        "level": "moderate",
+        "level": "low",
         "lower_bound": null,
-        "upper_bound": 2200,
+        "upper_bound": 2000,
         "period": "all_day"
       },
       {
-        "level": "considerable",
-        "lower_bound": 2200,
+        "level": "moderate",
+        "lower_bound": 2000,
         "upper_bound": null,
         "period": "all_day"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-21T16:00:00+01:00",
-    "valid_from": "2026-12-21T16:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
+    "published_at": "2026-12-22T15:00:00+01:00",
+    "valid_from": "2026-12-22T15:00:00+01:00",
+    "valid_until": "2026-12-23T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

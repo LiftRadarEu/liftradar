@@ -81,11 +81,40 @@
   "details": "json/es/la-molina.details.json",
   "lift_history": "history/es/la-molina.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "ES-CT-VN",
+    "region": "Vessant Nord Cadí - Moixeró",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-22T00:00:00+01:00",
+    "valid_from": "2026-12-23T00:00:00+01:00",
+    "valid_until": "2026-12-23T23:59:59.999999+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://pirineu365.cat/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.icgc.cat/",
         "attribution_required": null
       }
     ],

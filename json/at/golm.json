@@ -86,11 +86,36 @@
   "details": "json/at/golm.details.json",
   "lift_history": "history/at/golm.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "AT-08-05-01",
+    "region": "Rätikon East",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab",
+      "persistent_weak_layers",
+      "gliding_snow"
+    ],
+    "published_at": "2026-12-22T17:00:00+01:00",
+    "valid_from": "2026-12-22T17:00:00+01:00",
+    "valid_until": "2026-12-23T17:00:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
+        "url": "https://warnung.vorarlberg.at/",
         "attribution_required": true
       }
     ],

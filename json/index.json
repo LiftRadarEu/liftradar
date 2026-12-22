@@ -161,7 +161,10 @@
         "total_km": 81,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.kitzsteinhorn.at/",
         "https://www.intermaps.com/",
@@ -175,6 +178,10 @@
           },
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
             "attribution_required": true
           }
         ],
@@ -2912,7 +2919,10 @@
         "total_km": 75,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.snowcard.tirol.at/",
         "https://www.intermaps.com/",
@@ -2932,6 +2942,10 @@
           {
             "url": "https://www.wildkogel-arena.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -4649,7 +4663,10 @@
         "total_km": 12,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://karkogel.at/"
@@ -4663,6 +4680,10 @@
           {
             "url": "https://karkogel.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -4702,7 +4723,10 @@
         "total_km": 51,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.intermaps.com/",
@@ -4722,6 +4746,10 @@
           {
             "url": "https://www.dachstein.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://oberoesterreich.avalanche-warnings.eu/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -4766,7 +4794,10 @@
         "total_km": 10,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://duerrnberg.at/"
@@ -4776,6 +4807,10 @@
           {
             "url": "https://www.salzburgerland.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -4818,7 +4853,10 @@
         "total_km": 78,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.intermaps.com/",
@@ -4837,6 +4875,10 @@
           {
             "url": "https://www.skigastein.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -4877,7 +4919,10 @@
         "total_km": 120,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.skiamade.com/",
@@ -4893,6 +4938,10 @@
           {
             "url": "https://www.skiamade.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -4942,7 +4991,10 @@
         "total_km": 70,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.skiamade.com/",
@@ -4958,6 +5010,10 @@
           {
             "url": "https://www.skiamade.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5006,7 +5062,10 @@
         "total_km": 6,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.intermaps.com/",
@@ -5027,6 +5086,10 @@
           {
             "url": "https://www.skiamade.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5075,7 +5138,10 @@
         "total_km": 17,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.skiamade.com/",
@@ -5090,6 +5156,10 @@
           {
             "url": "https://www.skiamade.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5133,7 +5203,10 @@
         "total_km": 1,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/"
       ],
@@ -5142,6 +5215,10 @@
           {
             "url": "https://www.salzburgerland.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -5178,7 +5255,10 @@
         "total_km": 20,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.skiamade.com/",
@@ -5194,6 +5274,10 @@
           {
             "url": "https://www.skiamade.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5245,7 +5329,10 @@
         "total_km": 120,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.skiamade.com/",
@@ -5261,6 +5348,10 @@
           {
             "url": "https://www.skiamade.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5309,7 +5400,10 @@
         "total_km": 30,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.gaissauhintersee.at/"
@@ -5319,6 +5413,10 @@
           {
             "url": "https://www.salzburgerland.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5361,7 +5459,10 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/"
       ],
@@ -5370,6 +5471,10 @@
           {
             "url": "https://www.salzburgerland.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -5407,7 +5512,10 @@
         "total_km": 80,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.intermaps.com/",
@@ -5428,6 +5536,10 @@
           {
             "url": "https://www.katschi.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5475,7 +5587,10 @@
         "total_km": 46,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.skialm-lofer.com/",
@@ -5490,6 +5605,10 @@
           {
             "url": "https://www.skialm-lofer.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5535,7 +5654,10 @@
         "total_km": 30,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.fanningberg.info/"
@@ -5545,6 +5667,10 @@
           {
             "url": "https://www.salzburgerland.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5587,7 +5713,10 @@
         "total_km": 50,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.speiereck.at/",
@@ -5602,6 +5731,10 @@
           {
             "url": "https://www.speiereck.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5644,7 +5777,10 @@
         "total_km": 100,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.intermaps.com/",
@@ -5665,6 +5801,10 @@
           {
             "url": "https://www.obertauern.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5714,7 +5854,10 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://postalm.ski/"
@@ -5724,6 +5867,10 @@
           {
             "url": "https://www.salzburgerland.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5766,7 +5913,10 @@
         "total_km": 13,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.skiamade.com/",
@@ -5782,6 +5932,10 @@
           {
             "url": "https://www.skiamade.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5829,7 +5983,10 @@
         "total_km": 33,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.intermaps.com/"
@@ -5842,6 +5999,10 @@
           },
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
             "attribution_required": true
           }
         ],
@@ -5881,7 +6042,10 @@
         "total_km": 9,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.ski-mariaalm.at/"
@@ -5891,6 +6055,10 @@
           {
             "url": "https://www.salzburgerland.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -5934,7 +6102,10 @@
         "total_km": 73,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.intermaps.com/",
@@ -5954,6 +6125,10 @@
           {
             "url": "https://www.schmitten.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -6001,7 +6176,10 @@
         "total_km": 40,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.skiamade.com/",
@@ -6016,6 +6194,10 @@
           {
             "url": "https://www.skiamade.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -6064,7 +6246,10 @@
         "total_km": 270,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.intermaps.com/",
@@ -6084,6 +6269,10 @@
           {
             "url": "https://www.saalbach.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -6129,7 +6318,10 @@
         "total_km": 24,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.intermaps.com/",
@@ -6148,6 +6340,10 @@
           {
             "url": "https://www.skigastein.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -6186,7 +6382,10 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.stmartin.info/",
@@ -6197,6 +6396,10 @@
           {
             "url": "https://www.salzburgerland.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -6243,7 +6446,10 @@
         "total_km": 14,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/"
       ],
@@ -6252,6 +6458,10 @@
           {
             "url": "https://www.salzburgerland.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -6289,7 +6499,10 @@
         "total_km": 12,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.intermaps.com/",
@@ -6304,6 +6517,10 @@
           },
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
             "attribution_required": true
           }
         ],
@@ -6352,7 +6569,10 @@
         "total_km": 29,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.bergbahnen-werfenweng.com/",
@@ -6367,6 +6587,10 @@
           {
             "url": "https://www.bergbahnen-werfenweng.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -6413,7 +6637,10 @@
         "total_km": 42,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.skiamade.com/",
@@ -6430,6 +6657,10 @@
           {
             "url": "https://www.skiamade.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine.salzburg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -6482,7 +6713,10 @@
         "total_km": 11,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.salzburgerland.com/",
         "https://www.feuerkogel.info/",
@@ -6497,6 +6731,10 @@
           {
             "url": "https://www.feuerkogel.info/",
             "attribution_required": null
+          },
+          {
+            "url": "https://oberoesterreich.avalanche-warnings.eu/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -6539,7 +6777,10 @@
         "total_km": 103,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.kaernten.at/",
         "https://www.intermaps.com/",
@@ -6558,6 +6799,10 @@
           {
             "url": "https://www.badkleinkirchheim.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -6597,7 +6842,10 @@
         "total_km": 68,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.kaernten.at/",
         "https://www.intermaps.com/"
@@ -6610,6 +6858,10 @@
           },
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -6650,7 +6902,10 @@
         "total_km": 110,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.kaernten.at/",
         "https://www.intermaps.com/",
@@ -6670,6 +6925,10 @@
           {
             "url": "https://www.nassfeld.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -6712,7 +6971,10 @@
         "total_km": 43,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.kaernten.at/",
         "https://www.intermaps.com/",
@@ -6726,6 +6988,10 @@
           },
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -6771,7 +7037,10 @@
         "total_km": 13,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.kaernten.at/",
         "https://www.ankogel-mallnitz.at/"
@@ -6781,6 +7050,10 @@
           {
             "url": "https://www.kaernten.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -6822,7 +7095,10 @@
         "total_km": 27,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.kaernten.at/",
         "https://www.intermaps.com/"
@@ -6835,6 +7111,10 @@
           },
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -6874,7 +7154,10 @@
         "total_km": 18,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.kaernten.at/",
         "https://www.intermaps.com/",
@@ -6888,6 +7171,10 @@
           },
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -6932,7 +7219,10 @@
         "total_km": 18,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.kaernten.at/"
       ],
@@ -6941,6 +7231,10 @@
           {
             "url": "https://www.kaernten.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -6979,7 +7273,10 @@
         "total_km": 15,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.kaernten.at/",
         "https://www.intermaps.com/",
@@ -6993,6 +7290,10 @@
           },
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -7039,7 +7340,10 @@
         "total_km": 153,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/"
       ],
@@ -7047,6 +7351,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
             "attribution_required": true
           }
         ],
@@ -7088,7 +7396,10 @@
         "total_km": 45,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/"
       ],
@@ -7096,6 +7407,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
             "attribution_required": true
           }
         ],
@@ -7136,7 +7451,10 @@
         "total_km": 31,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.montafon.at/",
@@ -7147,6 +7465,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
             "attribution_required": true
           }
         ],
@@ -7199,7 +7521,10 @@
         "total_km": 64,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.vorarlberg-alpenregion.at/"
@@ -7208,6 +7533,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
             "attribution_required": true
           }
         ],
@@ -7252,7 +7581,10 @@
         "total_km": 31,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://klostertal.at/"
@@ -7261,6 +7593,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
             "attribution_required": true
           }
         ],
@@ -7305,7 +7641,10 @@
         "total_km": 40,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.diedamskopf.at/"
@@ -7314,6 +7653,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
             "attribution_required": true
           }
         ],
@@ -7361,7 +7704,10 @@
         "total_km": 109,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.damuels.travel/",
@@ -7371,6 +7717,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
             "attribution_required": true
           }
         ],
@@ -7420,7 +7770,10 @@
         "total_km": 27,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.laterns.net/",
@@ -7430,6 +7783,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
             "attribution_required": true
           }
         ],
@@ -7478,7 +7835,10 @@
         "total_km": 42,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.kreischberg.at/"
@@ -7487,6 +7847,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
             "attribution_required": true
           }
         ],
@@ -7531,7 +7895,10 @@
         "total_km": 26,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.lachtal.at/"
@@ -7540,6 +7907,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
             "attribution_required": true
           }
         ],
@@ -7584,7 +7955,10 @@
         "total_km": 32,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.riesneralm.at/"
@@ -7593,6 +7967,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
             "attribution_required": true
           }
         ],
@@ -7637,7 +8015,10 @@
         "total_km": 15,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.schladming-dachstein.at/",
@@ -7649,6 +8030,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
             "attribution_required": true
           }
         ],
@@ -7707,7 +8092,10 @@
         "total_km": 43,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.dietauplitz.com/",
@@ -7717,6 +8105,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
             "attribution_required": true
           }
         ],
@@ -7765,7 +8157,10 @@
         "total_km": 26,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.stuhleck.at/"
@@ -7774,6 +8169,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
             "attribution_required": true
           }
         ],
@@ -7819,7 +8218,10 @@
         "total_km": 34,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.loser.at/",
@@ -7829,6 +8231,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
             "attribution_required": true
           }
         ],
@@ -7877,7 +8283,10 @@
         "total_km": 27,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.grebenzen.at/"
@@ -7886,6 +8295,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
             "attribution_required": true
           }
         ],
@@ -7930,7 +8343,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/"
       ],
@@ -7938,6 +8354,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
             "attribution_required": true
           }
         ],
@@ -8024,7 +8444,10 @@
         "total_km": 23,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://kasberg.at/"
@@ -8033,6 +8456,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://oberoesterreich.avalanche-warnings.eu/",
             "attribution_required": true
           }
         ],
@@ -8078,7 +8505,10 @@
         "total_km": 40,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://skisport.com/"
@@ -8087,6 +8517,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://oberoesterreich.avalanche-warnings.eu/",
             "attribution_required": true
           }
         ],
@@ -8132,7 +8566,10 @@
         "total_km": 22,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://skisport.com/",
@@ -8142,6 +8579,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://oberoesterreich.avalanche-warnings.eu/",
             "attribution_required": true
           }
         ],
@@ -8190,7 +8631,10 @@
         "total_km": 19,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.mostviertel.at/"
@@ -8199,6 +8643,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://www.lawinenwarndienst-niederoesterreich.at/",
             "attribution_required": true
           }
         ],
@@ -8243,7 +8691,10 @@
         "total_km": 16,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/"
       ],
@@ -8251,6 +8702,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://www.lawinenwarndienst-niederoesterreich.at/",
             "attribution_required": true
           }
         ],
@@ -8287,7 +8742,10 @@
         "total_km": 10,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.mostviertel.at/",
@@ -8299,6 +8757,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://www.lawinenwarndienst-niederoesterreich.at/",
             "attribution_required": true
           }
         ],
@@ -8355,7 +8817,10 @@
         "total_km": 16,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.gemeindealpe.at/"
@@ -8364,6 +8829,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://www.lawinenwarndienst-niederoesterreich.at/",
             "attribution_required": true
           }
         ],
@@ -8411,7 +8880,10 @@
         "total_km": 14,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.erlebnisalm.com/",
@@ -8421,6 +8893,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://www.lawinenwarndienst-niederoesterreich.at/",
             "attribution_required": true
           }
         ],
@@ -8471,7 +8947,10 @@
         "total_km": 14,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.semmering.com/",
@@ -8481,6 +8960,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://www.lawinenwarndienst-niederoesterreich.at/",
             "attribution_required": true
           }
         ],
@@ -8529,7 +9012,10 @@
         "total_km": 55,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://heiligenblut.at/",
@@ -8539,6 +9025,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -8587,7 +9077,10 @@
         "total_km": 28,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.kaernten.at/",
@@ -8597,6 +9090,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -8645,7 +9142,10 @@
         "total_km": 11,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.kaernten.at/",
@@ -8656,6 +9156,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -8755,7 +9259,10 @@
         "total_km": 7,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/"
       ],
@@ -8763,6 +9270,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -8803,7 +9314,10 @@
         "total_km": 20,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.hochrindl.at/",
@@ -8813,6 +9327,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -8863,7 +9381,10 @@
         "total_km": 11,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.heidialm.at/"
@@ -8872,6 +9393,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -8916,7 +9441,10 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/"
       ],
@@ -8924,6 +9452,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -8964,7 +9496,10 @@
         "total_km": 5,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.nassfeld.at/",
@@ -8974,6 +9509,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -9022,7 +9561,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.intermaps.com/"
       ],
@@ -9030,6 +9572,10 @@
         "conditions": [
           {
             "url": "https://www.intermaps.com/",
+            "attribution_required": true
+          },
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
             "attribution_required": true
           }
         ],
@@ -9070,12 +9616,20 @@
         "total_km": 10,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://embergeralm.info/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://lawinenwarndienst.ktn.gv.at/",
+            "attribution_required": true
+          }
+        ],
         "resort_info": [
           {
             "url": "https://embergeralm.info/",
@@ -9116,12 +9670,20 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://stiftadmont.at/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://lawine-steiermark.at/",
+            "attribution_required": true
+          }
+        ],
         "resort_info": [
           {
             "url": "https://stiftadmont.at/",
@@ -9163,7 +9725,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.dachstein-salzkammergut.com/"
       ],
@@ -9172,6 +9737,10 @@
           {
             "url": "https://www.dachstein-salzkammergut.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://oberoesterreich.avalanche-warnings.eu/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -9260,7 +9829,10 @@
         "total": 7
       },
       "slopes": null,
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.schetteregg.at/"
       ],
@@ -9269,6 +9841,10 @@
           {
             "url": "https://www.schetteregg.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -9309,7 +9885,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.alpenarena.com/"
       ],
@@ -9318,6 +9897,10 @@
           {
             "url": "https://www.alpenarena.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -9350,7 +9933,10 @@
         "total": 3
       },
       "slopes": null,
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.walsertal.at/"
       ],
@@ -9359,6 +9945,10 @@
           {
             "url": "https://www.walsertal.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -9392,7 +9982,10 @@
         "total": 2
       },
       "slopes": null,
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.walsertal.at/"
       ],
@@ -9401,6 +9994,10 @@
           {
             "url": "https://www.walsertal.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://warnung.vorarlberg.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -9434,7 +10031,10 @@
         "total": 4
       },
       "slopes": null,
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.wexlarena.at/"
       ],
@@ -9443,6 +10043,10 @@
           {
             "url": "https://www.wexlarena.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://www.lawinenwarndienst-niederoesterreich.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -9586,7 +10190,10 @@
         "total_km": 20,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.praebichl.at/"
       ],
@@ -9595,6 +10202,10 @@
           {
             "url": "https://www.praebichl.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -9628,7 +10239,10 @@
         "total_km": 12,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.salzstiegl.at/"
       ],
@@ -9637,6 +10251,10 @@
           {
             "url": "https://www.salzstiegl.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -9673,12 +10291,20 @@
         "total_km": 12,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.niederalpl.at/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://lawine-steiermark.at/",
+            "attribution_required": true
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.niederalpl.at/",
@@ -9786,7 +10412,10 @@
         "total_km": 123,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.schladming-dachstein.at/",
         "https://www.planai.at/",
@@ -9797,6 +10426,10 @@
           {
             "url": "https://www.schladming-dachstein.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -9846,7 +10479,10 @@
         "total_km": 15,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.schladming-dachstein.at/"
       ],
@@ -9855,6 +10491,10 @@
           {
             "url": "https://www.schladming-dachstein.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": []
@@ -9895,7 +10535,10 @@
         "total_km": 21,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.schladming-dachstein.at/",
         "https://openskimap.org/"
@@ -9905,6 +10548,10 @@
           {
             "url": "https://www.schladming-dachstein.at/",
             "attribution_required": null
+          },
+          {
+            "url": "https://lawine-steiermark.at/",
+            "attribution_required": true
           }
         ],
         "resort_info": [
@@ -13531,8 +14178,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://infosnow.ch/",
@@ -15129,8 +15776,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.davos.ch/",
@@ -15190,8 +15837,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.davos.ch/",
@@ -15356,8 +16003,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.davos.ch/",
@@ -17775,8 +18422,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.visittrentino.info/",
@@ -17830,8 +18477,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.visittrentino.info/",
@@ -19517,8 +20164,8 @@
         "open_km_estimated": true
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.intermaps.com/",
@@ -19584,8 +20231,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.intermaps.com/",
@@ -19831,8 +20478,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.intermaps.com/",
@@ -20028,8 +20675,8 @@
         "open_km_estimated": true
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://riservabianca.it/",
@@ -20829,8 +21476,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.oasizegna.com/",
@@ -21276,8 +21923,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://alpedimera.it/",
@@ -21661,8 +22308,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.nuova13laghi.com/",
@@ -21887,8 +22534,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.mottarone.it/",
@@ -22110,8 +22757,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.visitossola.it/",
@@ -27804,7 +28451,10 @@
         "total_km": 225,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.la-plagne.com/",
@@ -27815,6 +28465,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -28778,7 +29432,10 @@
         "total_km": 66,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/"
       ],
@@ -28787,6 +29444,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -28826,7 +29487,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/"
       ],
@@ -28835,6 +29499,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -28873,7 +29541,10 @@
         "total_km": 70,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.valfrejus.com/",
@@ -28884,6 +29555,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -29936,7 +30611,10 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.grand-massif.com/",
@@ -29947,6 +30625,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -29995,7 +30677,10 @@
         "total_km": 63,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.intermaps.com/",
@@ -30011,6 +30696,10 @@
           {
             "url": "https://www.intermaps.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -30058,7 +30747,10 @@
         "total_km": 120,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.intermaps.com/",
@@ -30074,6 +30766,10 @@
           {
             "url": "https://www.intermaps.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -30122,7 +30818,10 @@
         "total_km": 33,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.intermaps.com/",
@@ -30138,6 +30837,10 @@
           {
             "url": "https://www.intermaps.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -30451,7 +31154,10 @@
         "total_km": 35,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.lecollet.com/"
@@ -30461,6 +31167,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -30967,8 +31677,8 @@
         "open_km_estimated": false
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.lumiplan.com/"
@@ -31020,7 +31730,10 @@
         "total_km": 39,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.lumiplan.com/"
       ],
@@ -31029,6 +31742,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -31067,8 +31784,8 @@
         "open_km_estimated": true
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.lumiplan.com/",
@@ -31131,8 +31848,8 @@
         "open_km_estimated": true
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.lumiplan.com/",
@@ -31446,7 +32163,10 @@
         "total_km": 33,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.ski-gavarnie.com/"
@@ -31456,6 +32176,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -31634,7 +32358,10 @@
         "total_km": 25,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.trio-pyrenees.com/"
@@ -31644,6 +32371,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -32066,7 +32797,10 @@
         "total_km": 18,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.lesstationsdeladrome.fr/",
@@ -32077,6 +32811,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -32183,7 +32921,10 @@
         "total_km": 7,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://www.lesstationsdeladrome.fr/",
@@ -32194,6 +32935,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -32428,7 +33173,10 @@
         "total_km": 10,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://hautacam.com/"
@@ -32438,6 +33186,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -32536,7 +33288,10 @@
         "total_km": 14,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.lumiplan.com/",
         "https://openskimap.org/"
@@ -32546,6 +33301,10 @@
           {
             "url": "https://www.lumiplan.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -32661,7 +33420,10 @@
         "total_km": 95,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://montgenevre.com/",
         "https://www.openstreetmap.org/copyright"
@@ -32670,6 +33432,10 @@
         "conditions": [
           {
             "url": "https://montgenevre.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -32766,7 +33532,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.cauterets.com/"
       ],
@@ -32774,6 +33543,10 @@
         "conditions": [
           {
             "url": "https://www.cauterets.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -32814,7 +33587,10 @@
         "total_km": 75,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.intermaps.com/",
         "https://www.avoriaz.com/",
@@ -32825,6 +33601,10 @@
           {
             "url": "https://www.intermaps.com/",
             "attribution_required": true
+          },
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -32939,7 +33719,10 @@
         "total_km": 125,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://villard-correncon.withog.com/",
         "https://www.villarddelans-correnconenvercors.com/"
@@ -32948,6 +33731,10 @@
         "conditions": [
           {
             "url": "https://villard-correncon.withog.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -33186,7 +33973,10 @@
         "total_km": 250,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.serre-chevalier.com/",
         "https://openskimap.org/",
@@ -33196,6 +33986,10 @@
         "conditions": [
           {
             "url": "https://www.serre-chevalier.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -33244,7 +34038,10 @@
         "total_km": 33,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.piau-engaly.com/",
         "https://openskimap.org/",
@@ -33254,6 +34051,10 @@
         "conditions": [
           {
             "url": "https://www.piau-engaly.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -33303,7 +34104,10 @@
         "total_km": 50,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.areches-beaufort.com/",
         "https://www.openstreetmap.org/copyright"
@@ -33312,6 +34116,10 @@
         "conditions": [
           {
             "url": "https://www.areches-beaufort.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -33356,7 +34164,10 @@
         "total_km": 22,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.serreponcon.com/",
         "https://www.openstreetmap.org/copyright"
@@ -33365,6 +34176,10 @@
         "conditions": [
           {
             "url": "https://www.serreponcon.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -33411,7 +34226,10 @@
         "total_km": 100,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.praloup.com/",
         "https://www.openstreetmap.org/copyright"
@@ -33420,6 +34238,10 @@
         "conditions": [
           {
             "url": "https://www.praloup.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -33594,12 +34416,20 @@
         "total_km": 135,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://hiver.auron.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://hiver.auron.com/",
@@ -33701,7 +34531,10 @@
         "total_km": 90,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.chamrousse.com/",
         "https://www.openstreetmap.org/copyright"
@@ -33710,6 +34543,10 @@
         "conditions": [
           {
             "url": "https://www.chamrousse.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -33756,7 +34593,10 @@
         "total_km": 51,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.ax.ski/",
         "https://openskimap.org/",
@@ -33766,6 +34606,10 @@
         "conditions": [
           {
             "url": "https://www.ax.ski/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -33814,7 +34658,10 @@
         "total_km": 50,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.orcieres.com/",
         "https://openskimap.org/",
@@ -33824,6 +34671,10 @@
         "conditions": [
           {
             "url": "https://www.orcieres.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -33871,7 +34722,10 @@
         "total_km": 60,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.karellis.com/",
         "https://www.openstreetmap.org/copyright"
@@ -33880,6 +34734,10 @@
         "conditions": [
           {
             "url": "https://www.karellis.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -33924,12 +34782,20 @@
         "total_km": 55,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.matheysine-tourisme.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.matheysine-tourisme.com/",
@@ -34035,12 +34901,20 @@
         "total_km": 33,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.haute-garonne-montagne.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.haute-garonne-montagne.com/",
@@ -34081,7 +34955,10 @@
         "total_km": 51,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.rocdenfer.com/",
         "https://www.openstreetmap.org/copyright"
@@ -34090,6 +34967,10 @@
         "conditions": [
           {
             "url": "https://www.rocdenfer.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -34135,7 +35016,10 @@
         "total_km": 40,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.guzet.ski/",
         "https://openskimap.org/"
@@ -34144,6 +35028,10 @@
         "conditions": [
           {
             "url": "https://www.guzet.ski/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -34232,13 +35120,21 @@
         "total_km": 25,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://hirmentaz-bellevaux.com/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://hirmentaz-bellevaux.com/",
@@ -34283,12 +35179,20 @@
         "total_km": 26,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -34328,7 +35232,10 @@
         "total_km": 26,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.pralognan.com/",
         "https://openskimap.org/",
@@ -34338,6 +35245,10 @@
         "conditions": [
           {
             "url": "https://www.pralognan.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -34387,12 +35298,20 @@
         "total_km": 55,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.montclar.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.montclar.com/",
@@ -34522,7 +35441,10 @@
         "total_km": 23,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.champsaur-valgaudemar.com/",
         "https://openskimap.org/",
@@ -34532,6 +35454,10 @@
         "conditions": [
           {
             "url": "https://www.champsaur-valgaudemar.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -34581,7 +35507,10 @@
         "total_km": 23,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://reservation.chamberymontagnes.com/",
         "https://openskimap.org/",
@@ -34591,6 +35520,10 @@
         "conditions": [
           {
             "url": "https://reservation.chamberymontagnes.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -34640,8 +35573,8 @@
         "open_km_estimated": true
       },
       "avalanche": {
-        "danger_level": 3,
-        "danger": "considerable"
+        "danger_level": 2,
+        "danger": "moderate"
       },
       "sources": [
         "https://www.ubaye.com/",
@@ -34704,13 +35637,21 @@
         "total_km": 16,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.semnoz.fr/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.semnoz.fr/",
@@ -34756,12 +35697,20 @@
         "total_km": 37,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://lesbrasses.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://lesbrasses.com/",
@@ -34801,7 +35750,10 @@
         "total_km": 21,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.montsdolmes.ski/"
       ],
@@ -34809,6 +35761,10 @@
         "conditions": [
           {
             "url": "https://www.montsdolmes.ski/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -34848,12 +35804,20 @@
         "total_km": 16,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -34894,7 +35858,10 @@
         "total_km": 16,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.ski-pelvoux.com/",
         "https://openskimap.org/",
@@ -34904,6 +35871,10 @@
         "conditions": [
           {
             "url": "https://www.ski-pelvoux.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -34951,13 +35922,21 @@
         "total_km": 15,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.champsaur-valgaudemar.com/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.champsaur-valgaudemar.com/",
@@ -35001,13 +35980,21 @@
         "total_km": 15,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.colmiane.com/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.colmiane.com/",
@@ -35051,7 +36038,10 @@
         "total_km": 40,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.reallon-ski.com/",
         "https://www.serreponcon.com/"
@@ -35060,6 +36050,10 @@
         "conditions": [
           {
             "url": "https://www.reallon-ski.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -35104,7 +36098,10 @@
         "total_km": 13,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://gresse-en-vercors.fr/",
         "https://openskimap.org/"
@@ -35113,6 +36110,10 @@
         "conditions": [
           {
             "url": "https://gresse-en-vercors.fr/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -35159,12 +36160,20 @@
         "total_km": 31,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.explore-savoie.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.explore-savoie.com/",
@@ -35205,13 +36214,21 @@
         "total_km": 13,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.ascou.ski/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.ascou.ski/",
@@ -35306,13 +36323,21 @@
         "total_km": 12,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.ski-mijanes.fr/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.ski-mijanes.fr/",
@@ -35356,12 +36381,20 @@
         "total_km": 10,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -35757,12 +36790,20 @@
         "total_km": 25,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://artouste.fr/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://artouste.fr/",
@@ -35803,13 +36844,21 @@
         "total_km": 12,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.passy-mont-blanc.com/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.passy-mont-blanc.com/",
@@ -35904,12 +36953,20 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -35949,13 +37006,21 @@
         "total_km": 7,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.col-dornon.com/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.col-dornon.com/",
@@ -36049,12 +37114,20 @@
         "total_km": 7,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -36094,13 +37167,21 @@
         "total_km": 7,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.station-camurac.com/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.station-camurac.com/",
@@ -36340,13 +37421,21 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.station-ski-saint-hilaire.fr/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.station-ski-saint-hilaire.fr/",
@@ -36391,12 +37480,20 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 4,
+        "danger": "high"
+      },
       "sources": [
         "https://www.goulier-neige.fr/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.goulier-neige.fr/",
@@ -36486,13 +37583,21 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://ski-alpin-chartreuse.com/",
         "https://www.entremonts.fr/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://ski-alpin-chartreuse.com/",
@@ -36538,12 +37643,20 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -36583,12 +37696,20 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -36780,12 +37901,20 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.alpes-isere.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.alpes-isere.com/",
@@ -36825,13 +37954,21 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.stationdugranier.com/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.stationdugranier.com/",
@@ -36920,13 +38057,21 @@
         "total_km": 2,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.chartreuse-tourisme.com/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.chartreuse-tourisme.com/",
@@ -37017,12 +38162,20 @@
         "total_km": 1,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -37062,13 +38215,21 @@
         "total_km": 1,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.coldeporte.fr/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.coldeporte.fr/",
@@ -37111,12 +38272,20 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteofrance.com/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -37158,7 +38327,10 @@
         "total_km": 27,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.haute-savoie-tourisme.org/",
         "https://openskimap.org/"
@@ -37167,6 +38339,10 @@
         "conditions": [
           {
             "url": "https://www.haute-savoie-tourisme.org/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteofrance.com/",
             "attribution_required": null
           }
         ],
@@ -37214,7 +38390,10 @@
         "total_km": 51,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.jasna.sk/"
       ],
@@ -37222,6 +38401,10 @@
         "conditions": [
           {
             "url": "https://www.jasna.sk/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.laviny.sk/",
             "attribution_required": null
           }
         ],
@@ -37263,7 +38446,10 @@
         "total_km": 15,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.vt.sk/",
         "https://www.openstreetmap.org/copyright"
@@ -37272,6 +38458,10 @@
         "conditions": [
           {
             "url": "https://www.vt.sk/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.laviny.sk/",
             "attribution_required": null
           }
         ],
@@ -37317,7 +38507,10 @@
         "total_km": 9,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.vt.sk/",
         "https://openskimap.org/"
@@ -37326,6 +38519,10 @@
         "conditions": [
           {
             "url": "https://www.vt.sk/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.laviny.sk/",
             "attribution_required": null
           }
         ],
@@ -37477,7 +38674,10 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://tatrysuperski.pl/"
       ],
@@ -37485,6 +38685,10 @@
         "conditions": [
           {
             "url": "https://tatrysuperski.pl/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.laviny.sk/",
             "attribution_required": null
           }
         ],
@@ -37770,7 +38974,10 @@
         "total_km": 10,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.skipark.sk/"
       ],
@@ -37778,6 +38985,10 @@
         "conditions": [
           {
             "url": "https://www.skipark.sk/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.laviny.sk/",
             "attribution_required": null
           }
         ],
@@ -37868,7 +39079,10 @@
         "total_km": 14,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.vratna.sk/",
         "https://slovakia.travel/"
@@ -37877,6 +39091,10 @@
         "conditions": [
           {
             "url": "https://www.vratna.sk/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.laviny.sk/",
             "attribution_required": null
           }
         ],
@@ -38079,7 +39297,10 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.jasenskadolina.sk/",
         "https://slovakia.travel/"
@@ -38088,6 +39309,10 @@
         "conditions": [
           {
             "url": "https://www.jasenskadolina.sk/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.laviny.sk/",
             "attribution_required": null
           }
         ],
@@ -38133,7 +39358,10 @@
         "total_km": 13,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.martinky.com/",
         "https://slovakia.travel/"
@@ -38142,6 +39370,10 @@
         "conditions": [
           {
             "url": "https://www.martinky.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.laviny.sk/",
             "attribution_required": null
           }
         ],
@@ -38751,12 +39983,20 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://slovakia.travel/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.laviny.sk/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://slovakia.travel/",
@@ -41945,7 +43185,10 @@
         "total_km": 36,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.ok-bergbahnen.com/"
       ],
@@ -41953,6 +43196,10 @@
         "conditions": [
           {
             "url": "https://www.ok-bergbahnen.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
             "attribution_required": null
           }
         ],
@@ -41988,7 +43235,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.ok-bergbahnen.com/"
       ],
@@ -41996,6 +43246,10 @@
         "conditions": [
           {
             "url": "https://www.ok-bergbahnen.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
             "attribution_required": null
           }
         ],
@@ -42031,7 +43285,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.ok-bergbahnen.com/"
       ],
@@ -42039,6 +43296,10 @@
         "conditions": [
           {
             "url": "https://www.ok-bergbahnen.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
             "attribution_required": null
           }
         ],
@@ -42351,7 +43612,10 @@
         "total": 7
       },
       "slopes": null,
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.familienparadies-kranzberg.de/"
       ],
@@ -42359,6 +43623,10 @@
         "conditions": [
           {
             "url": "https://www.familienparadies-kranzberg.de/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
             "attribution_required": null
           }
         ],
@@ -42670,7 +43938,10 @@
         "total_km": 18,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.huendle-imberg.de/",
         "https://www.oberstaufen.de/"
@@ -42679,6 +43950,10 @@
         "conditions": [
           {
             "url": "https://www.huendle-imberg.de/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
             "attribution_required": null
           }
         ],
@@ -42724,7 +43999,10 @@
         "total_km": 18,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.huendle-imberg.de/",
         "https://www.oberstaufen.de/"
@@ -42733,6 +44011,10 @@
         "conditions": [
           {
             "url": "https://www.huendle-imberg.de/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
             "attribution_required": null
           }
         ],
@@ -42824,12 +44106,20 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.alpspitzbahn.de/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.alpspitzbahn.de/",
@@ -42962,12 +44252,20 @@
         "total_km": 10,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.adelharzlifte.de/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.adelharzlifte.de/",
@@ -43005,12 +44303,20 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -43051,12 +44357,20 @@
         "total_km": 7,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.schneehoehen.de/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.schneehoehen.de/",
@@ -43097,12 +44411,20 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.spieserlifte.de/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.spieserlifte.de/",
@@ -43143,12 +44465,20 @@
         "total_km": 9,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.hoernlebahn.de/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.hoernlebahn.de/",
@@ -43189,12 +44519,20 @@
         "total_km": 11,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.wendelsteinbahn.de/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.wendelsteinbahn.de/",
@@ -43234,13 +44572,21 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.skigebiet-berchtesgaden.de/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.skigebiet-berchtesgaden.de/",
@@ -43284,14 +44630,22 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.bischofswiesen.de/",
         "https://www.goetschen.com/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.bischofswiesen.de/",
@@ -43339,12 +44693,20 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.rossfeld.info/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lawinenwarndienst.bayern.de/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.rossfeld.info/",
@@ -43990,7 +45352,10 @@
         "total_km": 48,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/hemsedal/",
         "https://hemsedal.com/",
@@ -44002,6 +45367,10 @@
           {
             "url": "https://fnugg.no/hemsedal/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44052,7 +45421,10 @@
         "total_km": 34,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/geilo/",
         "https://openskimap.org/"
@@ -44062,6 +45434,10 @@
           {
             "url": "https://fnugg.no/geilo/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44221,7 +45597,10 @@
         "total_km": 41,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/oppdal/",
         "https://openskimap.org/",
@@ -44232,6 +45611,10 @@
           {
             "url": "https://fnugg.no/oppdal/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44339,7 +45722,10 @@
         "total_km": 35,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/gausta/",
         "https://gausta.com/"
@@ -44349,6 +45735,10 @@
           {
             "url": "https://fnugg.no/gausta/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44395,7 +45785,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/rauland/"
       ],
@@ -44404,6 +45797,10 @@
           {
             "url": "https://fnugg.no/rauland/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -44442,7 +45839,10 @@
         "total_km": 29,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/myrkdalen/",
         "https://www.norwaysbest.com/",
@@ -44453,6 +45853,10 @@
           {
             "url": "https://fnugg.no/myrkdalen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44558,7 +45962,10 @@
         "total_km": 40,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/voss/",
         "https://www.vossresort.no/"
@@ -44568,6 +45975,10 @@
           {
             "url": "https://fnugg.no/voss/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44612,7 +46023,10 @@
         "total_km": 15,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/sirdal/",
         "https://sirdalfjellpark.no/",
@@ -44623,6 +46037,10 @@
           {
             "url": "https://fnugg.no/sirdal/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44670,7 +46088,10 @@
         "total_km": 43,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/hovden/",
         "https://hovden.com/",
@@ -44681,6 +46102,10 @@
           {
             "url": "https://fnugg.no/hovden/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44777,7 +46202,10 @@
         "total_km": 15,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/eikedalen/",
         "https://www.eikedalen.no/"
@@ -44787,6 +46215,10 @@
           {
             "url": "https://fnugg.no/eikedalen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44888,7 +46320,10 @@
         "total_km": 11,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/beitostolen/",
         "https://openskimap.org/",
@@ -44899,6 +46334,10 @@
           {
             "url": "https://fnugg.no/beitostolen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44946,7 +46385,10 @@
         "total_km": 23,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/stranda/",
         "https://www.strandafjellet.no/"
@@ -44956,6 +46398,10 @@
           {
             "url": "https://fnugg.no/stranda/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -44999,7 +46445,10 @@
         "total_km": 13,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/al/",
         "https://aalski.no/",
@@ -45011,6 +46460,10 @@
           {
             "url": "https://fnugg.no/al/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -45062,7 +46515,10 @@
         "total_km": 16,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/narvik/",
         "https://www.norwaysbest.com/"
@@ -45072,6 +46528,10 @@
           {
             "url": "https://fnugg.no/narvik/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -45115,7 +46575,10 @@
         "total_km": 15,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/roldal/",
         "https://www.roldal.com/"
@@ -45125,6 +46588,10 @@
           {
             "url": "https://fnugg.no/roldal/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -45279,7 +46746,10 @@
         "total_km": 10,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/harpefossen/",
         "https://www.harpefossen.no/",
@@ -45290,6 +46760,10 @@
           {
             "url": "https://fnugg.no/harpefossen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -45337,7 +46811,10 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/bortelid/",
         "https://www.bortelid.no/",
@@ -45348,6 +46825,10 @@
           {
             "url": "https://fnugg.no/bortelid/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -45394,7 +46875,10 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/haukelifjell/",
         "https://visithaukeli.no/",
@@ -45405,6 +46889,10 @@
           {
             "url": "https://fnugg.no/haukelifjell/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -45452,7 +46940,10 @@
         "total_km": 9,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/sauda/",
         "https://www.saudaskisenter.no/",
@@ -45463,6 +46954,10 @@
           {
             "url": "https://fnugg.no/sauda/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -45682,7 +47177,10 @@
         "total_km": 17,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/tyin/",
         "https://www.tyinfilefjell.no/",
@@ -45693,6 +47191,10 @@
           {
             "url": "https://fnugg.no/tyin/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -45741,7 +47243,10 @@
         "total_km": 6,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/sunnmorsalpene/",
         "https://www.sunnmorsalpane.no/",
@@ -45752,6 +47257,10 @@
           {
             "url": "https://fnugg.no/sunnmorsalpene/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -45918,7 +47427,10 @@
         "total_km": 13,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/sogndal/",
         "https://www.sogndalskisenter.no/",
@@ -45929,6 +47441,10 @@
           {
             "url": "https://fnugg.no/sogndal/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -46035,7 +47551,10 @@
         "total_km": 10,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/orsta/",
         "https://www.orstaskisenter.no/",
@@ -46046,6 +47565,10 @@
           {
             "url": "https://fnugg.no/orsta/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -46093,7 +47616,10 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/tromso/",
         "https://openskimap.org/"
@@ -46103,6 +47629,10 @@
           {
             "url": "https://fnugg.no/tromso/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -46147,7 +47677,10 @@
         "total_km": 13,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/sognskisenter/",
         "https://openskimap.org/"
@@ -46157,6 +47690,10 @@
           {
             "url": "https://fnugg.no/sognskisenter/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -46200,7 +47737,10 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/stavtjorn/",
         "https://openskimap.org/"
@@ -46210,6 +47750,10 @@
           {
             "url": "https://fnugg.no/stavtjorn/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -46252,7 +47796,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/tusten/"
       ],
@@ -46261,6 +47808,10 @@
           {
             "url": "https://fnugg.no/tusten/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -46469,7 +48020,10 @@
         "total_km": 13,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/maalselv/",
         "https://www.malselvfjellandsby.no/"
@@ -46479,6 +48033,10 @@
           {
             "url": "https://fnugg.no/maalselv/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -46522,7 +48080,10 @@
         "total_km": 7,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/strynvinterski/",
         "https://www.strynvinterski.no/",
@@ -46533,6 +48094,10 @@
           {
             "url": "https://fnugg.no/strynvinterski/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -46627,7 +48192,10 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/arenaoveroye/",
         "https://openskimap.org/"
@@ -46637,6 +48205,10 @@
           {
             "url": "https://fnugg.no/arenaoveroye/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -46736,7 +48308,10 @@
         "total_km": 7,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/adneram/",
         "https://www.aadneram-skitrekk.no/",
@@ -46747,6 +48322,10 @@
           {
             "url": "https://fnugg.no/adneram/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47059,7 +48638,10 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/storefjell/",
         "https://storefjell.no/",
@@ -47070,6 +48652,10 @@
           {
             "url": "https://fnugg.no/storefjell/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47115,7 +48701,10 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/ljosland/",
         "https://ljoslandinfo.no/",
@@ -47126,6 +48715,10 @@
           {
             "url": "https://fnugg.no/ljosland/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47221,7 +48814,10 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/hallingskarvet/",
         "https://openskimap.org/"
@@ -47231,6 +48827,10 @@
           {
             "url": "https://fnugg.no/hallingskarvet/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47275,7 +48875,10 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/solheisen/",
         "https://solheisen.no/",
@@ -47286,6 +48889,10 @@
           {
             "url": "https://fnugg.no/solheisen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47334,7 +48941,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/kjemsaasen/"
       ],
@@ -47343,6 +48953,10 @@
           {
             "url": "https://fnugg.no/kjemsaasen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -47492,7 +49106,10 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/orskogfjell/",
         "https://www.orskogfjellet.no/",
@@ -47503,6 +49120,10 @@
           {
             "url": "https://fnugg.no/orskogfjell/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47549,7 +49170,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/jolster/"
       ],
@@ -47558,6 +49182,10 @@
           {
             "url": "https://fnugg.no/jolster/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -47595,7 +49223,10 @@
         "total_km": 9,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/lemonsjo/",
         "https://lemonsjoen.no/",
@@ -47606,6 +49237,10 @@
           {
             "url": "https://fnugg.no/lemonsjo/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47651,7 +49286,10 @@
         "total_km": 1,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/glomfjord/",
         "https://openskimap.org/"
@@ -47661,6 +49299,10 @@
           {
             "url": "https://fnugg.no/glomfjord/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47804,7 +49446,10 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/furedalen/",
         "https://furedalen.no/",
@@ -47815,6 +49460,10 @@
           {
             "url": "https://fnugg.no/furedalen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47862,7 +49511,10 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/sollifjellet/",
         "https://www.sollifjellet.no/"
@@ -47872,6 +49524,10 @@
           {
             "url": "https://fnugg.no/sollifjellet/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47913,7 +49569,10 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/fidjeland/",
         "https://www.fidjeland.com/",
@@ -47924,6 +49583,10 @@
           {
             "url": "https://fnugg.no/fidjeland/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -47969,7 +49632,10 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/nerskogen/",
         "https://www.nerskogenskisenter.no/"
@@ -47979,6 +49645,10 @@
           {
             "url": "https://fnugg.no/nerskogen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -48072,7 +49742,10 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/breimsbygda/",
         "https://openskimap.org/"
@@ -48082,6 +49755,10 @@
           {
             "url": "https://fnugg.no/breimsbygda/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -48123,7 +49800,10 @@
         "total_km": 11,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/gol/",
         "https://www.golskisenter.no/",
@@ -48134,6 +49814,10 @@
           {
             "url": "https://fnugg.no/gol/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -48234,7 +49918,10 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/bualiegolsfjellet/",
         "https://openskimap.org/"
@@ -48244,6 +49931,10 @@
           {
             "url": "https://fnugg.no/bualiegolsfjellet/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -48342,7 +50033,10 @@
         "total_km": 2,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/sulitjelma/",
         "https://openskimap.org/"
@@ -48352,6 +50046,10 @@
           {
             "url": "https://fnugg.no/sulitjelma/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -48491,7 +50189,10 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/hornindal/",
         "https://hornindalski.no/"
@@ -48501,6 +50202,10 @@
           {
             "url": "https://fnugg.no/hornindal/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -48542,7 +50247,10 @@
         "total_km": 7,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/volda/",
         "https://openskimap.org/"
@@ -48552,6 +50260,10 @@
           {
             "url": "https://fnugg.no/volda/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -48594,7 +50306,10 @@
         "total_km": 6,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/dagalifjellpark/",
         "https://dagalifjellpark.no/"
@@ -48604,6 +50319,10 @@
           {
             "url": "https://fnugg.no/dagalifjellpark/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -48647,7 +50366,10 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/skarslia/",
         "https://openskimap.org/"
@@ -48657,6 +50379,10 @@
           {
             "url": "https://fnugg.no/skarslia/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -48982,7 +50708,10 @@
         "total_km": 6,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/vestvatn/",
         "https://www.vestvatn.no/",
@@ -48993,6 +50722,10 @@
           {
             "url": "https://fnugg.no/vestvatn/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -49040,7 +50773,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/steilia/"
       ],
@@ -49049,6 +50785,10 @@
           {
             "url": "https://fnugg.no/steilia/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -49085,7 +50825,10 @@
         "total_km": 2,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/bjornestad/",
         "https://www.bski.no/",
@@ -49096,6 +50839,10 @@
           {
             "url": "https://fnugg.no/bjornestad/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -49141,7 +50888,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/stordalen/"
       ],
@@ -49150,6 +50900,10 @@
           {
             "url": "https://fnugg.no/stordalen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -49331,7 +51085,10 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/ankenes/",
         "https://www.ankenesalpin.no/",
@@ -49342,6 +51099,10 @@
           {
             "url": "https://fnugg.no/ankenes/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -49387,7 +51148,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/skarmoen-alpinpark/"
       ],
@@ -49396,6 +51160,10 @@
           {
             "url": "https://fnugg.no/skarmoen-alpinpark/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -49432,7 +51200,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/knaben/"
       ],
@@ -49441,6 +51212,10 @@
           {
             "url": "https://fnugg.no/knaben/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": []
@@ -49582,7 +51357,10 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/fjellhaugen/",
         "https://openskimap.org/"
@@ -49592,6 +51370,10 @@
           {
             "url": "https://fnugg.no/fjellhaugen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -49741,7 +51523,10 @@
         "total_km": 2,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/aanstadblaaheia/",
         "https://www.sortland-alpinklubb.no/"
@@ -49751,6 +51536,10 @@
           {
             "url": "https://fnugg.no/aanstadblaaheia/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -49792,7 +51581,10 @@
         "total_km": 7,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/sarvesalta/",
         "https://www.sarvesalta.no/",
@@ -49803,6 +51595,10 @@
           {
             "url": "https://fnugg.no/sarvesalta/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -49848,7 +51644,10 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/surnadal/",
         "https://openskimap.org/"
@@ -49858,6 +51657,10 @@
           {
             "url": "https://fnugg.no/surnadal/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -49900,7 +51703,10 @@
         "total_km": 4,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://fnugg.no/rauma/",
         "https://raumaskisenter.com/",
@@ -49911,6 +51717,10 @@
           {
             "url": "https://fnugg.no/rauma/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -50007,7 +51817,10 @@
         "total_km": 2,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/giljastolen/",
         "https://openskimap.org/"
@@ -50017,6 +51830,10 @@
           {
             "url": "https://fnugg.no/giljastolen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -50060,7 +51877,10 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/galdhopiggen/",
         "http://gpss.no/",
@@ -50071,6 +51891,10 @@
           {
             "url": "https://fnugg.no/galdhopiggen/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -50117,7 +51941,10 @@
         "total_km": 6,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://fnugg.no/strynsommerski/",
         "https://openskimap.org/"
@@ -50127,6 +51954,10 @@
           {
             "url": "https://fnugg.no/strynsommerski/",
             "attribution_required": true
+          },
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
           }
         ],
         "resort_info": [
@@ -50487,13 +52318,21 @@
         "total": 3
       },
       "slopes": null,
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://sunnfjordskisenter.fordeidrettslag.no/",
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.varsom.no/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://sunnfjordskisenter.fordeidrettslag.no/",
@@ -50541,7 +52380,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.skistar.com/"
       ],
@@ -50550,6 +52392,10 @@
           {
             "url": "https://www.skistar.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
           }
         ],
         "resort_info": []
@@ -50873,7 +52719,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://hemavan.nu/"
       ],
@@ -50882,6 +52731,10 @@
           {
             "url": "https://hemavan.nu/",
             "attribution_required": null
+          },
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
           }
         ],
         "resort_info": []
@@ -51336,7 +53189,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.bydalsfjallen.se/"
       ],
@@ -51345,6 +53201,10 @@
           {
             "url": "https://www.bydalsfjallen.se/",
             "attribution_required": null
+          },
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
           }
         ],
         "resort_info": []
@@ -51429,7 +53289,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.storlienhogfjallshotell.se/"
       ],
@@ -51438,6 +53301,10 @@
           {
             "url": "https://www.storlienhogfjallshotell.se/",
             "attribution_required": null
+          },
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
           }
         ],
         "resort_info": []
@@ -51477,7 +53344,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.tanndalen.com/"
       ],
@@ -51486,6 +53356,10 @@
           {
             "url": "https://www.tanndalen.com/",
             "attribution_required": null
+          },
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
           }
         ],
         "resort_info": []
@@ -51523,7 +53397,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://edsasdalen.se/"
       ],
@@ -51532,6 +53409,10 @@
           {
             "url": "https://edsasdalen.se/",
             "attribution_required": null
+          },
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
           }
         ],
         "resort_info": []
@@ -51614,7 +53495,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.ramundberget.se/"
       ],
@@ -51623,6 +53507,10 @@
           {
             "url": "https://www.ramundberget.se/",
             "attribution_required": null
+          },
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
           }
         ],
         "resort_info": []
@@ -51751,7 +53639,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://tarnabyalpint.se/"
       ],
@@ -51760,6 +53651,10 @@
           {
             "url": "https://tarnabyalpint.se/",
             "attribution_required": null
+          },
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
           }
         ],
         "resort_info": []
@@ -51799,7 +53694,10 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://borgafjallbackarna.se/"
       ],
@@ -51808,6 +53706,10 @@
           {
             "url": "https://borgafjallbackarna.se/",
             "attribution_required": null
+          },
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
           }
         ],
         "resort_info": []
@@ -51843,12 +53745,20 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.trillevallen.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.trillevallen.com/",
@@ -52022,12 +53932,20 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.funasfjallen.se/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.funasfjallen.se/",
@@ -52242,12 +54160,20 @@
         "total_km": null,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://www.kittelfjall.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.lavinprognoser.se/",
+            "attribution_required": false
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.kittelfjall.com/",
@@ -52653,7 +54579,10 @@
         "total_km": 71,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://pirineu365.cat/",
         "https://www.openstreetmap.org/copyright"
@@ -52662,6 +54591,10 @@
         "conditions": [
           {
             "url": "https://pirineu365.cat/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.icgc.cat/",
             "attribution_required": null
           }
         ],
@@ -52706,7 +54639,10 @@
         "total_km": 8,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://pirineu365.cat/"
       ],
@@ -52714,6 +54650,10 @@
         "conditions": [
           {
             "url": "https://pirineu365.cat/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.icgc.cat/",
             "attribution_required": null
           }
         ],
@@ -52754,7 +54694,10 @@
         "total_km": 12,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 1,
+        "danger": "low"
+      },
       "sources": [
         "https://pirineu365.cat/"
       ],
@@ -52762,6 +54705,10 @@
         "conditions": [
           {
             "url": "https://pirineu365.cat/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.icgc.cat/",
             "attribution_required": null
           }
         ],
@@ -52802,7 +54749,10 @@
         "total_km": 25,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://pirineu365.cat/",
         "https://www.openstreetmap.org/copyright"
@@ -52811,6 +54761,10 @@
         "conditions": [
           {
             "url": "https://pirineu365.cat/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.icgc.cat/",
             "attribution_required": null
           }
         ],
@@ -52856,7 +54810,10 @@
         "total_km": 27,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://pirineu365.cat/",
         "https://www.openstreetmap.org/copyright"
@@ -52865,6 +54822,10 @@
         "conditions": [
           {
             "url": "https://pirineu365.cat/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.icgc.cat/",
             "attribution_required": null
           }
         ],
@@ -52909,7 +54870,10 @@
         "total_km": 45,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://pirineu365.cat/",
         "https://www.openstreetmap.org/copyright"
@@ -52918,6 +54882,10 @@
         "conditions": [
           {
             "url": "https://pirineu365.cat/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.icgc.cat/",
             "attribution_required": null
           }
         ],
@@ -53452,7 +55420,10 @@
         "total_km": 74,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.masella.com/"
       ],
@@ -53460,6 +55431,10 @@
         "conditions": [
           {
             "url": "https://www.masella.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://www.icgc.cat/",
             "attribution_required": null
           }
         ],
@@ -53792,12 +55767,20 @@
         "total_km": 5,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.spain.info/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.icgc.cat/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.spain.info/",
@@ -53837,7 +55820,10 @@
         "total_km": 30,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://rtc-krvavec.si/",
         "https://www.openstreetmap.org/copyright"
@@ -53846,6 +55832,10 @@
         "conditions": [
           {
             "url": "https://rtc-krvavec.si/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteo.arso.gov.si/",
             "attribution_required": null
           }
         ],
@@ -53890,7 +55880,10 @@
         "total_km": 20,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.ski-kranjska-gora.com/"
       ],
@@ -53898,6 +55891,10 @@
         "conditions": [
           {
             "url": "https://www.ski-kranjska-gora.com/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteo.arso.gov.si/",
             "attribution_required": null
           }
         ],
@@ -53936,7 +55933,10 @@
         "total_km": 22,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://vogel.si/"
       ],
@@ -53944,6 +55944,10 @@
         "conditions": [
           {
             "url": "https://vogel.si/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteo.arso.gov.si/",
             "attribution_required": null
           }
         ],
@@ -54035,7 +56039,10 @@
         "total_km": 12,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.golte.si/"
       ],
@@ -54043,6 +56050,10 @@
         "conditions": [
           {
             "url": "https://www.golte.si/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteo.arso.gov.si/",
             "attribution_required": null
           }
         ],
@@ -54176,7 +56187,10 @@
         "total_km": 10,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://www.soriska-planina.si/"
       ],
@@ -54184,6 +56198,10 @@
         "conditions": [
           {
             "url": "https://www.soriska-planina.si/",
+            "attribution_required": null
+          },
+          {
+            "url": "https://meteo.arso.gov.si/",
             "attribution_required": null
           }
         ],
@@ -54369,12 +56387,20 @@
         "total_km": 3,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://openskimap.org/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://meteo.arso.gov.si/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",
@@ -54463,12 +56489,20 @@
         "total_km": 215,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.grandvalira.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.meteo.ad/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.grandvalira.com/",
@@ -54511,13 +56545,21 @@
         "total_km": 31,
         "open_km_estimated": true
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 3,
+        "danger": "considerable"
+      },
       "sources": [
         "https://www.ordinoarcalis.com/",
         "https://visitandorra.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.meteo.ad/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://www.ordinoarcalis.com/",
@@ -54565,13 +56607,21 @@
         "total_km": 63,
         "open_km_estimated": false
       },
-      "avalanche": null,
+      "avalanche": {
+        "danger_level": 2,
+        "danger": "moderate"
+      },
       "sources": [
         "https://openskimap.org/",
         "https://www.palarinsal.com/"
       ],
       "source_details": {
-        "conditions": [],
+        "conditions": [
+          {
+            "url": "https://www.meteo.ad/",
+            "attribution_required": null
+          }
+        ],
         "resort_info": [
           {
             "url": "https://openskimap.org/",

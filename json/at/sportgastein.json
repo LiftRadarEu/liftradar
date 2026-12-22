@@ -89,7 +89,33 @@
     },
     "closes": null
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "AT-05-05",
+    "region": "Goldberg Group Central",
+    "danger_level": 3,
+    "danger": "considerable",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": 1800,
+        "period": "all_day"
+      },
+      {
+        "level": "considerable",
+        "lower_bound": 1800,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "persistent_weak_layers",
+      "wind_slab"
+    ],
+    "published_at": "2026-12-22T17:00:00+01:00",
+    "valid_from": "2026-12-22T17:00:00+01:00",
+    "valid_until": "2026-12-23T17:00:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {
@@ -103,6 +129,10 @@
       {
         "url": "https://www.skigastein.com/",
         "attribution_required": null
+      },
+      {
+        "url": "https://lawine.salzburg.at/",
+        "attribution_required": true
       }
     ],
     "resort_info": []

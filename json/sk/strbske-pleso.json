@@ -71,11 +71,40 @@
   "details": "json/sk/strbske-pleso.details.json",
   "lift_history": "history/sk/strbske-pleso.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "SK-02",
+    "region": "Vysoké Tatry - západ",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "new_snow"
+    ],
+    "published_at": "2026-12-22T17:00:00+01:00",
+    "valid_from": "2026-12-23T00:00:00+01:00",
+    "valid_until": "2026-12-24T00:00:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://www.vt.sk/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.laviny.sk/",
         "attribution_required": null
       }
     ],

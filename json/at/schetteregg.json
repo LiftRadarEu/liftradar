@@ -49,12 +49,36 @@
   "details": "json/at/schetteregg.details.json",
   "lift_history": "history/at/schetteregg.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "AT-08-01",
+    "region": "Bregenzerwald Mountains",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab",
+      "gliding_snow"
+    ],
+    "published_at": "2026-12-22T17:00:00+01:00",
+    "valid_from": "2026-12-22T17:00:00+01:00",
+    "valid_until": "2026-12-23T17:00:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://www.schetteregg.at/",
         "attribution_required": null
+      },
+      {
+        "url": "https://warnung.vorarlberg.at/",
+        "attribution_required": true
       }
     ],
     "resort_info": []

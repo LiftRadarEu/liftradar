@@ -72,12 +72,36 @@
   },
   "lifts_updated_at": "2025-04-13T09:55:21+02:00",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "NO-3028",
+    "region": "Jotunheimen",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "persistent_weak_layers",
+      "new_snow"
+    ],
+    "published_at": "2026-12-22T15:53:18+01:00",
+    "valid_from": "2026-12-23T00:00:00+01:00",
+    "valid_until": "2026-12-23T23:59:59+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://fnugg.no/lemonsjo/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.varsom.no/",
+        "attribution_required": null
       }
     ],
     "resort_info": [

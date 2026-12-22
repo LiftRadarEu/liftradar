@@ -122,7 +122,7 @@
         "period": "later"
       },
       {
-        "level": "considerable",
+        "level": "high",
         "lower_bound": 2200,
         "upper_bound": null,
         "period": "earlier"
@@ -134,16 +134,16 @@
         "period": "later"
       },
       {
-        "level": "high",
+        "level": "considerable",
         "lower_bound": 2200,
         "upper_bound": null,
         "period": "later"
       }
     ],
     "problems": [],
-    "published_at": "2026-12-21T17:00:00+01:00",
-    "valid_from": "2026-12-21T17:00:00+01:00",
-    "valid_until": "2026-12-22T18:00:00+01:00"
+    "published_at": "2026-12-22T16:00:00+01:00",
+    "valid_from": "2026-12-22T16:00:00+01:00",
+    "valid_until": "2026-12-23T18:00:00+01:00"
   },
   "source_details": {
     "conditions": [

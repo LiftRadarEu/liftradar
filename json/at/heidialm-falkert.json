@@ -64,11 +64,40 @@
   "details": "json/at/heidialm-falkert.details.json",
   "lift_history": "history/at/heidialm-falkert.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "AT-02-04-01",
+    "region": "Nockberge Central",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": 1800,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": 1800,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "persistent_weak_layers"
+    ],
+    "published_at": "2026-12-22T17:00:00+01:00",
+    "valid_from": "2026-12-22T17:00:00+01:00",
+    "valid_until": "2026-12-23T17:00:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
+        "url": "https://lawinenwarndienst.ktn.gv.at/",
         "attribution_required": true
       }
     ],

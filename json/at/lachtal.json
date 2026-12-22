@@ -84,11 +84,40 @@
   "details": "json/at/lachtal.details.json",
   "lift_history": "history/at/lachtal.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "AT-06-07-01",
+    "region": "Southern Wölz Tauern",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": "treeline",
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": "treeline",
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "wind_slab"
+    ],
+    "published_at": "2026-12-22T17:00:00+01:00",
+    "valid_from": "2026-12-22T17:00:00+01:00",
+    "valid_until": "2026-12-23T17:00:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {
         "url": "https://www.intermaps.com/",
+        "attribution_required": true
+      },
+      {
+        "url": "https://lawine-steiermark.at/",
         "attribution_required": true
       }
     ],

@@ -92,9 +92,37 @@
     },
     "closes": null
   },
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "AD-01",
+    "region": "North Zone",
+    "danger_level": 3,
+    "danger": "considerable",
+    "ratings": [
+      {
+        "level": "considerable",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      },
+      {
+        "level": "moderate",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [],
+    "published_at": "2026-12-22T00:00:00+01:00",
+    "valid_from": "2026-12-22T16:00:00+01:00",
+    "valid_until": "2026-12-23T15:59:59+01:00"
+  },
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://www.meteo.ad/",
+        "attribution_required": null
+      }
+    ],
     "resort_info": [
       {
         "url": "https://www.grandvalira.com/",
