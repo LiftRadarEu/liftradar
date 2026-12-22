@@ -184,6 +184,7 @@
   "all elevations": "wszystkie wysokości",
   "Problems: {list}": "Problemy: {list}",
   "Avalanche bulletin": "Komunikat lawinowy",
+  "What the levels mean": "Co oznaczają stopnie",
   "Valid {from} – {until}": "Ważny {from} – {until}",
   "JSON URL": "Adres JSON",
   "Copy": "Kopiuj",
@@ -330,6 +331,15 @@
     "text": "Stopień (1&ndash;5) to najwyższy stopień danego dnia w regionie ostrzegawczym ośrodka, według oficjalnej służby lawinowej wymienionej na stronie <a href=\"sources.html\">Źródła danych</a>. To podsumowanie dla jednego punktu na ośrodek, więc ośrodek leżący w dwóch regionach pokazuje tylko jeden. Przed wyjściem poza trasy przeczytaj pełny komunikat.",
     "en": "bd9804c7"
   },
+  "about-avalanche-scale": {
+    "text": "Stopnie pochodzą z <a href=\"https://www.avalanches.org/wp-content/uploads/2022/12/Stopnie_zagrozenia_lawinowego-EAWS.pdf\">europejskiej skali zagrożenia lawinowego</a> (EAWS) i opisują zagrożenie poza przygotowanymi, zabezpieczonymi trasami. W skrócie:",
+    "en": "2944ea6d"
+  },
+  "Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain. Only small and medium natural avalanches are possible.": "Śnieg na ogół stabilny. Lawinę wywołuje z reguły tylko duże obciążenie, w pojedynczych miejscach w bardzo stromym, ekstremalnym terenie. Możliwe są tylko małe i średnie samoistne lawiny.",
+  "An avalanche can be triggered mainly by a heavy load, such as two or more skiers close together, above all on the steep slopes the bulletin describes. Very large natural avalanches are unlikely.": "Lawinę może wywołać przeważnie duże obciążenie, np. dwóch lub więcej narciarzy blisko siebie, zwłaszcza na stromych stokach opisanych w komunikacie. Bardzo duże samoistne lawiny są mało prawdopodobne.",
+  "A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large and, in isolated cases, very large natural avalanches are possible.": "Już jeden narciarz może wywołać lawinę, zwłaszcza na stromych stokach opisanych w komunikacie. Możliwe są duże, a w pojedynczych przypadkach także bardzo duże samoistne lawiny.",
+  "A single skier is likely to trigger an avalanche on many steep slopes. In some cases, many large and often very large natural avalanches are to be expected.": "Już jeden narciarz prawdopodobnie wywoła lawinę na wielu stromych stokach. W niektórych przypadkach należy się spodziewać licznych dużych, a często bardzo dużych samoistnych lawin.",
+  "Many very large and often extremely large natural avalanches are expected, even on moderately steep terrain.": "Należy się spodziewać licznych bardzo dużych, a często ekstremalnie dużych samoistnych lawin, nawet w umiarkowanie stromym terenie.",
   "about-avalanche-missing": {
     "text": "Nie ma go poza sezonem, gdy nie obowiązuje żaden komunikat, oraz tam, gdzie nie mamy czego odczytać: w Austrii poza Tyrolem, w Finlandii, w Szwecji, w Bułgarii, w Grecji, w Rumunii, na Sycylii, w Apeninach i w niższych pasmach gdzie indziej, takich jak niemieckie góry średnie, Wogezy czy słoweńskie Pohorje.",
     "en": "51bbfc4e"

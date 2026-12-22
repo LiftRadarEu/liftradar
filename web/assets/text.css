@@ -31,6 +31,19 @@ li {
 .toc li {
   margin: 0;
 }
+/* The avalanche danger scale: each level's badge, then its name and what it means. */
+.danger-scale {
+  padding: 0;
+  list-style: none;
+}
+.danger-scale li {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+.danger-scale .badge {
+  flex: none;
+}
 dt {
   margin-top: 10px;
   font-weight: 600;

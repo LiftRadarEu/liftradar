@@ -518,6 +518,24 @@ function elevation(rating) {
   return t("all elevations");
 }
 
+// What each level of the European scale means, in short; about.html lists the same texts.
+/** @type {Record<number, string>} */
+const DANGER_MEANINGS = {
+  1: t(
+    "Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain. Only small and medium natural avalanches are possible.",
+  ),
+  2: t(
+    "An avalanche can be triggered mainly by a heavy load, such as two or more skiers close together, above all on the steep slopes the bulletin describes. Very large natural avalanches are unlikely.",
+  ),
+  3: t(
+    "A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large and, in isolated cases, very large natural avalanches are possible.",
+  ),
+  4: t(
+    "A single skier is likely to trigger an avalanche on many steep slopes. In some cases, many large and often very large natural avalanches are to be expected.",
+  ),
+  5: t("Many very large and often extremely large natural avalanches are expected, even on moderately steep terrain."),
+};
+
 /** @param {Avalanche | null | undefined} bulletin */
 function avalanche(bulletin) {
   if (!bulletin) return null;
@@ -538,6 +556,8 @@ function avalanche(bulletin) {
         t("Problems: {list}", { list: bulletin.problems.map((p) => PROBLEMS[p] ?? label(p)).join(", ") }),
       )
     : "";
+  // The day's highest level in words, then the whole scale.
+  const meaning = DANGER_MEANINGS[bulletin.danger_level ?? 0];
   return el(
     "section",
     { class: "card" },
@@ -545,6 +565,12 @@ function avalanche(bulletin) {
     el("div", {}, el("strong", {}, bulletin.region), el("span", { class: "meta" }, ` (${bulletin.region_id})`)),
     el("div", { class: "ratings" }, ...ratings),
     problems,
+    el(
+      "p",
+      { class: "meta" },
+      meaning ? `${bulletin.danger_level}: ${meaning} ` : "",
+      el("a", { href: "about.html#avalanche-danger" }, t("What the levels mean")),
+    ),
     el(
       "p",
       { class: "meta" },

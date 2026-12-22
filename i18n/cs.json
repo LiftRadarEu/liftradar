@@ -184,6 +184,7 @@
   "all elevations": "všechny výšky",
   "Problems: {list}": "Problémy: {list}",
   "Avalanche bulletin": "Lavinová předpověď",
+  "What the levels mean": "Co stupně znamenají",
   "Valid {from} – {until}": "Platí {from} – {until}",
   "JSON URL": "Adresa JSON",
   "Copy": "Kopírovat",
@@ -335,6 +336,15 @@
     "text": "Stupeň (1&ndash;5) je nejvyšší stupeň daného dne ve výstražném regionu střediska, podle oficiální lavinové služby uvedené na stránce <a href=\"sources.html\">Zdroje dat</a>. Je to shrnutí pro jeden bod na středisko, takže středisko ležící ve dvou regionech ukazuje jen jeden. Než vyrazíte mimo sjezdovky, přečtěte si celou předpověď.",
     "en": "bd9804c7"
   },
+  "about-avalanche-scale": {
+    "text": "Stupně odpovídají <a href=\"https://www.avalanches.org/standards/avalanche-danger-scale/\">evropské stupnici lavinového nebezpečí</a> (EAWS, anglicky) a popisují nebezpečí mimo upravené a zabezpečené sjezdovky. Stručně:",
+    "en": "2944ea6d"
+  },
+  "Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain. Only small and medium natural avalanches are possible.": "Sníh je celkově stabilní. Lavinu zpravidla uvolní jen velké zatížení, na ojedinělých místech ve velmi strmém, extrémním terénu. Možné jsou jen malé a střední samovolné laviny.",
+  "An avalanche can be triggered mainly by a heavy load, such as two or more skiers close together, above all on the steep slopes the bulletin describes. Very large natural avalanches are unlikely.": "Lavinu může uvolnit především velké zatížení, třeba dva nebo více lyžařů blízko sebe, zejména na strmých svazích popsaných v předpovědi. Velmi velké samovolné laviny jsou nepravděpodobné.",
+  "A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large and, in isolated cases, very large natural avalanches are possible.": "Lavinu může uvolnit i jediný lyžař, především na strmých svazích popsaných v předpovědi. Možné jsou některé velké a ojediněle i velmi velké samovolné laviny.",
+  "A single skier is likely to trigger an avalanche on many steep slopes. In some cases, many large and often very large natural avalanches are to be expected.": "Na mnoha strmých svazích lavinu pravděpodobně uvolní i jediný lyžař. V některých případech lze očekávat četné velké a často i velmi velké samovolné laviny.",
+  "Many very large and often extremely large natural avalanches are expected, even on moderately steep terrain.": "Lze očekávat četné velmi velké a často i extrémně velké samovolné laviny, a to i v mírně strmém terénu.",
   "about-avalanche-missing": {
     "text": "Chybí mimo sezónu, kdy neplatí žádná předpověď, a tam, kde nemáme co načíst: v Rakousku mimo Tyrolsko, ve Finsku, ve Švédsku, v Bulharsku, v Řecku, v Rumunsku, na Sicílii, v Apeninách a v nižších pohořích jinde, jako jsou německá středohoří, Vogézy nebo slovinské Pohorje.",
     "en": "51bbfc4e"
