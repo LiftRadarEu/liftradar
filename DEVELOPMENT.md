@@ -231,8 +231,9 @@ matter" 0, "matters" 1, "very important" 2.5); a criterion without data counts 0
   February, 150 m higher in December and March, 450 m in November and April, 800 m in October and May.
 - Size (1, or 1.5 for cozy or big): the km of slopes, the whole linked area's for one of its members. Enough (the
   default): against what the trip's length wants (20 km for a day, 50 for two or three, 100 for four and more). Big:
-  the more the better (10 km none of it, 100 km two thirds, 300 km all). Cozy: all of it up to 40 km (half at 5 km),
-  then less, none from 150 km. Only the best member of a linked area is listed.
+  the more the better (10 km none of it, all from 150 km for a day, 200 for two or three, 300 for longer). Cozy: all
+  of it from 10 to 40 km for a day, 20 to 40 for two or three, 40 to 60 for longer; with fewer less, down to half, with
+  more less, none 110 km further. Only the best member of a linked area is listed.
 - Not too high (1.5, with kids): high up it's cold and windy, and glaciers are up there. By the share of the runs'
   km above 2500 m (up to 20% is fine, 60% none of it) and, half as much again for each 10%, above 3000 m.
 - Weather for kids (1.5, with kids, only with the forecast): mild days. The mean of the days' highest temperatures at
@@ -242,7 +243,7 @@ matter" 0, "matters" 1, "very important" 2.5); a criterion without data counts 0
   and during the trip, and for a trip that starts today or tomorrow the fresh snow reported now; each cm a little less
   than the one before, with no most (20 cm is half of it, 40 cm three quarters, 80 cm nearly all).
 - Sunshine: the forecast's mean hours of sun on the trip's days at the top (8 h is the most), and a quarter the share
-  of slopes facing south; without the forecast, that share alone.
+  of slopes facing south; without the forecast, that share alone, at 0.4 of the weight chosen (`SUN_UNFORECAST`).
 - Open now (for a trip within 7 days, last minute from the days chosen for the resort; 2 within 2 days, else 1): the
   mean of the share of lifts open and of the slopes open (in km, else counted), none when closed, 0.15 without a
   report from the resort.

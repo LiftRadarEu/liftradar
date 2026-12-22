@@ -133,7 +133,7 @@ const LEVEL_LABELS = /** @type {Record<string, string>} */ ({
   expert: t("Experts"),
 });
 const SIZES = /** @type {[string, string, string][]} */ ([
-  ["small", t("Cozy"), t("Up to about 40 km of slopes")],
+  ["small", t("Cozy"), t("Up to about 40 km of slopes, 60 km for a week")],
   ["any", t("Enough"), t("As much as the trip's length wants")],
   ["big", t("Big"), t("The more km of slopes, the better")],
 ]);
