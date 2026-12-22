@@ -189,7 +189,8 @@ week, or dates) and who skis (a level at least). A visitor without them in the a
 at a time in place of the panel and the results (`questionsFirst()`): when (a day, the weekend, a week, or dates), who's
 going (a kind of trip from `GROUPS`, or the levels picked one by one), what matters (the priorities, the size and "only open now", set by who's going: a group's own, or `levelDefaults()` for the levels, as the group they're nearest) and where (all of Europe, or countries picked, each with its regions under it: the whole country or some of them),
 then the results, the panel changing the answers ("Start over", beside its first heading, forgets them and asks again) (on a phone closed, its button showing them). An address with both (a
-shared link) ranks at once; a visitor who unpresses every level in the panel gets the two questions, ticked as
+shared link) ranks at once; one with only when (a holiday page's link, with the period's dates) starts at who's going,
+the dates shown over it and "Back" leading to them; a visitor who unpresses every level in the panel gets the two questions, ticked as
 they're answered, in the results' place, and on a phone a disabled "Show the resorts".
 
 The filters are the map's (see `filterPanel()` in `assets/map.js`), in a panel beside the results (over them on a
