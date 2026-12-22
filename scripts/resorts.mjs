@@ -47,6 +47,26 @@ const ALL = () => (allLanguages ??= ["en", ...languages().map((l) => l.language)
 let paths;
 const COUNTRY_PATHS = () => (paths ??= countryPaths());
 
+// Each resort's Wikidata item and Wikipedia articles (wikidata.json, written by scripts/wikidata.mjs), read once: its
+// JSON-LD's sameAs, which ties the page to the resort search engines and AI assistants already know.
+/** @type {Record<string, { q: string, wiki?: Record<string, string> }> | undefined} */
+let wikidata;
+const WIKIDATA = () => {
+  if (!wikidata) {
+    const file = join(root, "wikidata.json");
+    wikidata = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")).resorts : {};
+  }
+  return /** @type {Record<string, { q: string, wiki?: Record<string, string> }>} */ (wikidata);
+};
+/** The sameAs of a resort's page in a language: its Wikidata item, and its Wikipedia article in the language and in
+ * English. @param {{ country: string, id: string }} r @param {string} language */
+export function sameAs(r, language) {
+  const entry = WIKIDATA()[`${r.country}/${r.id}`];
+  if (!entry) return [];
+  const articles = [entry.wiki?.[language], language === "en" ? null : entry.wiki?.en].filter(Boolean);
+  return [`https://www.wikidata.org/wiki/${entry.q}`, ...articles];
+}
+
 // The address of a resort's page in a language, without the site: /resort/at/soelden, /pl/resort/at/soelden.
 /** @param {string} language @param {{ country: string, id: string }} r */
 export const resortPagePath = (language, r) => `${prefix(language)}/resort/${r.country}/${r.id}`;
@@ -125,6 +145,7 @@ export async function resortPage(
         ...(r.aliases?.length ? { alternateName: r.aliases } : {}),
         url: r.website ?? url(language),
         description,
+        ...(sameAs(r, language).length ? { sameAs: sameAs(r, language) } : {}),
         ...(r.location
           ? { geo: { "@type": "GeoCoordinates", latitude: r.location.lat, longitude: r.location.lon } }
           : {}),

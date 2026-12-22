@@ -116,6 +116,14 @@ jobs:
           if [ "$deployed" = "$(cat _images/build.txt)" ]; then echo "The resort images haven't changed: not deployed."; exit 0; fi
           site/node_modules/.bin/wrangler deploy --config site/images/wrangler.jsonc --assets _images
 
+      # When the data deployed before was read (its index's generated_at), for IndexNow below: only what changed
+      # since then is sent. Empty when it can't be read, and IndexNow sends the latest run's changes.
+      - name: Note the deployed data's time
+        id: deployed
+        if: ${{ !inputs.preview && github.event_name == 'workflow_dispatch' }}
+        continue-on-error: true
+        run: echo "generated_at=$(curl -fsS --max-time 20 https://liftradar.eu/json/index.json | jq -r .generated_at)" >> "$GITHUB_OUTPUT"
+
       # An assets-only Worker (wrangler.jsonc), uploaded from here: the site is combined
       # from two branches, so Cloudflare's own Git builds can't make it. wrangler is the one
       # in package.json (installed above), so Dependabot moves it with the other packages.
@@ -125,6 +133,16 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         if: ${{ !inputs.preview }}
         run: site/node_modules/.bin/wrangler deploy --config site/wrangler.jsonc --assets _site
+
+      # IndexNow (DEVELOPMENT.md "AI assistants"): tells Bing and the other search engines that take it which resort
+      # pages changed since the data deployed before, after a data update (dispatched; a push to main changes no
+      # numbers). A failure doesn't fail the deploy: the sitemap's lastmod says the same, later.
+      - name: Send the changed pages to IndexNow
+        if: ${{ !inputs.preview && github.event_name == 'workflow_dispatch' }}
+        continue-on-error: true
+        env:
+          SINCE: ${{ steps.deployed.outputs.generated_at }}
+        run: node site/scripts/indexnow.mjs _site ${SINCE:+--since "$SINCE"}
 
       # The webhooks (DEVELOPMENT.md "Webhooks"): the Worker sends each subscriber the day's changes it hasn't had,
       # from the files just deployed. Skipped without the token; a failure here doesn't fail the deploy.

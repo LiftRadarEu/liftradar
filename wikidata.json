@@ -1,0 +1,1498 @@
+{
+  "about": "Each resort's Wikidata item and Wikipedia articles, for its page's JSON-LD sameAs (scripts/resorts.mjs), found by scripts/wikidata.mjs (run by hand; it keeps fixed). fixed: a resort's item set by hand, or null for none, over what the script finds.",
+  "fixed": {},
+  "resorts": {
+    "ad/grandvalira": {
+      "q": "Q1918034",
+      "wiki": {
+        "es": "https://es.wikipedia.org/wiki/Grandvalira",
+        "fr": "https://fr.wikipedia.org/wiki/Grandvalira",
+        "it": "https://it.wikipedia.org/wiki/Grandvalira",
+        "nl": "https://nl.wikipedia.org/wiki/Grandvalira",
+        "pl": "https://pl.wikipedia.org/wiki/Grandvalira"
+      }
+    },
+    "ad/ordino-arcalis": {
+      "q": "Q546015",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Ordino-Arcal%C3%ADs",
+        "es": "https://es.wikipedia.org/wiki/Ordino-Arcal%C3%ADs",
+        "fr": "https://fr.wikipedia.org/wiki/Ordino_Arcal%C3%ADs",
+        "it": "https://it.wikipedia.org/wiki/Arcal%C3%ADs",
+        "nl": "https://nl.wikipedia.org/wiki/Ordino-Arcalis"
+      }
+    },
+    "ad/pal-arinsal": {
+      "q": "Q2551051",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Vallnord",
+        "es": "https://es.wikipedia.org/wiki/Vallnord",
+        "fr": "https://fr.wikipedia.org/wiki/Vallnord",
+        "it": "https://it.wikipedia.org/wiki/Vallnord",
+        "nl": "https://nl.wikipedia.org/wiki/Vallnord",
+        "pl": "https://pl.wikipedia.org/wiki/Vallnord"
+      }
+    },
+    "at/bergeralm": {
+      "q": "Q46995824",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Bergeralm"
+      }
+    },
+    "at/dachstein-west": {
+      "q": "Q1156792",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Dachstein_West",
+        "de": "https://de.wikipedia.org/wiki/Dachstein-West"
+      }
+    },
+    "at/ehrwalder-alm": {
+      "q": "Q109568210",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Ehrwalder_Alm"
+      }
+    },
+    "at/embergeralm": {
+      "q": "Q1335004",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Emberger_Alm",
+        "fr": "https://fr.wikipedia.org/wiki/Emberger_Alm"
+      }
+    },
+    "at/fageralm": {
+      "q": "Q15110597",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Fageralm_(Forstau)"
+      }
+    },
+    "at/galsterberg": {
+      "q": "Q3094866",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Galsterberg"
+      }
+    },
+    "at/goldeck": {
+      "q": "Q1279288",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Goldeck"
+      }
+    },
+    "at/golm": {
+      "q": "Q1239826",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Golm_(%C3%96sterreich)"
+      }
+    },
+    "at/grossglockner-resort-kals-matrei": {
+      "q": "Q1546875",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner_Resort_Kals%E2%80%93Matrei",
+        "fr": "https://fr.wikipedia.org/wiki/Grossglockner_Resort"
+      }
+    },
+    "at/hintertux": {
+      "q": "Q688964",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Hintertux",
+        "de": "https://de.wikipedia.org/wiki/Hintertuxer_Gletscher",
+        "en": "https://en.wikipedia.org/wiki/Hintertux_Glacier",
+        "fr": "https://fr.wikipedia.org/wiki/Glacier_de_Hintertux",
+        "it": "https://it.wikipedia.org/wiki/Ghiacciaio_dell%27Hintertux",
+        "nl": "https://nl.wikipedia.org/wiki/Hintertuxer_Gletscher",
+        "pl": "https://pl.wikipedia.org/wiki/Hintertux"
+      }
+    },
+    "at/kaiserau": {
+      "q": "Q1721611",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Kaiserau_(Admont)"
+      }
+    },
+    "at/kitzsteinhorn": {
+      "q": "Q124610584"
+    },
+    "at/kreischberg": {
+      "q": "Q875914",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Kreischberg",
+        "en": "https://en.wikipedia.org/wiki/Kreischberg",
+        "fr": "https://fr.wikipedia.org/wiki/Kreischberg",
+        "pl": "https://pl.wikipedia.org/wiki/Kreischberg"
+      }
+    },
+    "at/lachtal": {
+      "q": "Q3215823",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Lachtal",
+        "fr": "https://fr.wikipedia.org/wiki/Lachtal"
+      }
+    },
+    "at/laterns-gapfohl": {
+      "q": "Q28054228",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Laterns-Gapfohl",
+        "en": "https://en.wikipedia.org/wiki/Laterns-Gapfohl",
+        "nl": "https://nl.wikipedia.org/wiki/Skigebied_Laterns-Gapfohl"
+      }
+    },
+    "at/mariazeller-buergeralpe": {
+      "q": "Q1021029",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/B%C3%BCrgeralpe",
+        "en": "https://en.wikipedia.org/wiki/B%C3%BCrgeralpe",
+        "fr": "https://fr.wikipedia.org/wiki/Mariazeller_B%C3%BCrgeralpe"
+      }
+    },
+    "at/moelltaler-gletscher": {
+      "q": "Q651684",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/M%C3%B6lltaler_Gletscher",
+        "fr": "https://fr.wikipedia.org/wiki/Glacier_de_M%C3%B6lltaler"
+      }
+    },
+    "at/muttereralm": {
+      "q": "Q61279053",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Muttereralmbahn"
+      }
+    },
+    "at/nassfeld": {
+      "q": "Q427860",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Nassfeld",
+        "pl": "https://pl.wikipedia.org/wiki/Nassfeld"
+      }
+    },
+    "at/niederalpl": {
+      "q": "Q872240",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Niederalpl",
+        "en": "https://en.wikipedia.org/wiki/Niederalpl_Pass",
+        "fr": "https://fr.wikipedia.org/wiki/Niederalpl"
+      }
+    },
+    "at/obertauern": {
+      "q": "Q60727349"
+    },
+    "at/riesneralm": {
+      "q": "Q2152531",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Riesneralm",
+        "fr": "https://fr.wikipedia.org/wiki/Riesneralm"
+      }
+    },
+    "at/salzstiegl": {
+      "q": "Q3470429",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Salzstiegl"
+      }
+    },
+    "at/schlick-2000": {
+      "q": "Q2239632",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Schlick_(%C3%96sterreich)"
+      }
+    },
+    "at/serfaus-fiss-ladis": {
+      "q": "Q1741253",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Serfaus%E2%80%93Fiss%E2%80%93Ladis",
+        "nl": "https://nl.wikipedia.org/wiki/Serfaus-Fiss-Ladis"
+      }
+    },
+    "at/silvretta-montafon": {
+      "q": "Q2286879",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Silvretta_Montafon",
+        "en": "https://en.wikipedia.org/wiki/Silvretta_Montafon",
+        "nl": "https://nl.wikipedia.org/wiki/Silvretta_Montafon"
+      }
+    },
+    "at/simonhoehe": {
+      "q": "Q2288194",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Simonh%C3%B6he",
+        "fr": "https://fr.wikipedia.org/wiki/Simonh%C3%B6he"
+      }
+    },
+    "at/ski-arlberg": {
+      "q": "Q21040821",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Ski_Arlberg",
+        "en": "https://en.wikipedia.org/wiki/Ski_Arlberg",
+        "fr": "https://fr.wikipedia.org/wiki/Domaine_skiable_Ski_Arlberg",
+        "nl": "https://nl.wikipedia.org/wiki/Ski_Arlberg"
+      }
+    },
+    "at/skicircus-saalbach": {
+      "q": "Q2292171",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skicircus_Saalbach-Hinterglemm/Leogang/Fieberbrunn",
+        "en": "https://en.wikipedia.org/wiki/Skicircus_Saalbach-Hinterglemm/Leogang",
+        "nl": "https://nl.wikipedia.org/wiki/Skicircus_Saalbach_Hinterglemm_Leogang_Fieberbrunn"
+      }
+    },
+    "at/skiwelt": {
+      "q": "Q2292116",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/SkiWelt_Wilder_Kaiser_%E2%80%93_Brixental",
+        "en": "https://en.wikipedia.org/wiki/SkiWelt",
+        "nl": "https://nl.wikipedia.org/wiki/Skiwelt_Wilderkaiser_Brixental"
+      }
+    },
+    "at/sonnenkopf": {
+      "q": "Q1655578",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Sonnenkopf_(Vorarlberg)"
+      }
+    },
+    "at/stubaier-gletscher": {
+      "q": "Q701945",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Stubaier_Gletscher",
+        "it": "https://it.wikipedia.org/wiki/Ghiacciaio_dello_Stubai",
+        "nl": "https://nl.wikipedia.org/wiki/Stubaier_Gletscher",
+        "pl": "https://pl.wikipedia.org/wiki/Lodowiec_Stubai"
+      }
+    },
+    "at/zillertal-arena": {
+      "q": "Q203118",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Zillertal_Arena",
+        "en": "https://en.wikipedia.org/wiki/Zillertal_Arena",
+        "nl": "https://nl.wikipedia.org/wiki/Zillertal_Arena"
+      }
+    },
+    "ch/aletsch-arena": {
+      "q": "Q14547435",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Aletsch_Arena",
+        "fr": "https://fr.wikipedia.org/wiki/Aletsch_Arena"
+      }
+    },
+    "ch/crans-montana": {
+      "q": "Q138779655"
+    },
+    "ch/hoch-ybrig": {
+      "q": "Q257350",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Hoch-Ybrig",
+        "en": "https://en.wikipedia.org/wiki/Hoch-Ybrig",
+        "it": "https://it.wikipedia.org/wiki/Hoch-Ybrig",
+        "pl": "https://pl.wikipedia.org/wiki/Hoch-Ybrig"
+      }
+    },
+    "ch/jakobshorn": {
+      "q": "Q59945375"
+    },
+    "ch/lauchernalp": {
+      "q": "Q1265072",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Lauchernalp",
+        "en": "https://en.wikipedia.org/wiki/Lauchernalp",
+        "fr": "https://fr.wikipedia.org/wiki/Lauchernalp"
+      }
+    },
+    "ch/les-diablerets": {
+      "q": "Q31088669"
+    },
+    "ch/parsenn": {
+      "q": "Q1688797",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Parsenn",
+        "en": "https://en.wikipedia.org/wiki/Parsenn"
+      }
+    },
+    "de/garmisch-classic": {
+      "q": "Q5523564",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Garmisch_Classic",
+        "en": "https://en.wikipedia.org/wiki/Garmisch_Classic"
+      }
+    },
+    "de/hesselbacher-gletscher": {
+      "q": "Q1628542",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Hesselbach"
+      }
+    },
+    "de/sudelfeld": {
+      "q": "Q2363135",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Sudelfeld"
+      }
+    },
+    "es/alto-campoo": {
+      "q": "Q4736779",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Alto_Campoo",
+        "es": "https://es.wikipedia.org/wiki/Alto_Campoo"
+      }
+    },
+    "es/astun-candanchu": {
+      "q": "Q2402284",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Ast%C3%BAn-Candanch%C3%BA"
+      }
+    },
+    "es/baqueira-beret": {
+      "q": "Q1502252",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Baqueira-Beret",
+        "en": "https://en.wikipedia.org/wiki/Baqueira-Beret",
+        "es": "https://es.wikipedia.org/wiki/Baqueira_Beret",
+        "fr": "https://fr.wikipedia.org/wiki/Baqueira_Beret",
+        "it": "https://it.wikipedia.org/wiki/Baqueira-Beret",
+        "nl": "https://nl.wikipedia.org/wiki/Baqueira-Beret"
+      }
+    },
+    "es/boi-taull": {
+      "q": "Q2747063",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Bo%C3%AD_Ta%C3%BCll_Resort",
+        "es": "https://es.wikipedia.org/wiki/Bo%C3%AD_Ta%C3%BCll_Resort",
+        "fr": "https://fr.wikipedia.org/wiki/Bo%C3%AD_Ta%C3%BCll"
+      }
+    },
+    "es/cerler": {
+      "q": "Q625867",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Aram%C3%B3n_Cerler",
+        "en": "https://en.wikipedia.org/wiki/Cerler",
+        "es": "https://es.wikipedia.org/wiki/Aram%C3%B3n_Cerler",
+        "fr": "https://fr.wikipedia.org/wiki/Aram%C3%B3n_Cerler"
+      }
+    },
+    "es/espot": {
+      "q": "Q2717381",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Espot_Esqu%C3%AD",
+        "es": "https://es.wikipedia.org/wiki/Espot_Esqu%C3%AD",
+        "fr": "https://fr.wikipedia.org/wiki/Espot_Esqu%C3%AD"
+      }
+    },
+    "es/fuentes-de-invierno": {
+      "q": "Q613056",
+      "wiki": {
+        "es": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Invernal_Fuentes_de_Invierno",
+        "fr": "https://fr.wikipedia.org/wiki/Fuentes_de_Invierno"
+      }
+    },
+    "es/javalambre": {
+      "q": "Q3572035",
+      "wiki": {
+        "es": "https://es.wikipedia.org/wiki/Aram%C3%B3n_Javalambre"
+      }
+    },
+    "es/la-covatilla": {
+      "q": "Q4566905",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/La_Covatilla",
+        "es": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_esqu%C3%AD_de_La_Covatilla",
+        "fr": "https://fr.wikipedia.org/wiki/Sierra_de_B%C3%A9jar-La_Covatilla",
+        "it": "https://it.wikipedia.org/wiki/La_Covatilla",
+        "nl": "https://nl.wikipedia.org/wiki/La_Covatilla"
+      }
+    },
+    "es/la-molina": {
+      "q": "Q18180984",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/La_Molina",
+        "de": "https://de.wikipedia.org/wiki/La_Molina",
+        "en": "https://en.wikipedia.org/wiki/La_Molina_(ski_resort)",
+        "es": "https://es.wikipedia.org/wiki/La_Molina_(estaci%C3%B3n_de_esqu%C3%AD)",
+        "fr": "https://fr.wikipedia.org/wiki/La_Molina",
+        "nl": "https://nl.wikipedia.org/wiki/La_Molina"
+      }
+    },
+    "es/leitariegos": {
+      "q": "Q5847607",
+      "wiki": {
+        "es": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_esqu%C3%AD_de_Leitariegos",
+        "fr": "https://fr.wikipedia.org/wiki/Leitariegos"
+      }
+    },
+    "es/manzaneda": {
+      "q": "Q7400581",
+      "wiki": {
+        "es": "https://es.wikipedia.org/wiki/Manzaneda_(estaci%C3%B3n_de_esqu%C3%AD)"
+      }
+    },
+    "es/masella": {
+      "q": "Q3179913",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Masella",
+        "es": "https://es.wikipedia.org/wiki/Masella",
+        "fr": "https://fr.wikipedia.org/wiki/Masella",
+        "it": "https://it.wikipedia.org/wiki/Masella",
+        "nl": "https://nl.wikipedia.org/wiki/Masella",
+        "pl": "https://pl.wikipedia.org/wiki/Masella"
+      }
+    },
+    "es/port-aine": {
+      "q": "Q2717352",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Port_Ain%C3%A9",
+        "es": "https://es.wikipedia.org/wiki/Port_Ain%C3%A9",
+        "fr": "https://fr.wikipedia.org/wiki/Port_Ain%C3%A9"
+      }
+    },
+    "es/sierra-nevada": {
+      "q": "Q534256",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Sierra_Nevada_Ski_Station",
+        "es": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_esqu%C3%AD_de_Sierra_Nevada",
+        "fr": "https://fr.wikipedia.org/wiki/Sierra_Nevada_(station_de_ski)",
+        "it": "https://it.wikipedia.org/wiki/Sierra_Nevada_(stazione_sciistica)",
+        "pl": "https://pl.wikipedia.org/wiki/Sierra_Nevada_(o%C5%9Brodek_sport%C3%B3w_zimowych_w_Hiszpanii)"
+      }
+    },
+    "es/tavascan": {
+      "q": "Q3516284",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Tavascan_Pleta_del_Prat",
+        "es": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Esqu%C3%AD_Tavasc%C3%A1n",
+        "fr": "https://fr.wikipedia.org/wiki/Tavascan"
+      }
+    },
+    "es/valdelinares": {
+      "q": "Q3572141",
+      "wiki": {
+        "es": "https://es.wikipedia.org/wiki/Aram%C3%B3n_Valdelinares",
+        "fr": "https://fr.wikipedia.org/wiki/Aram%C3%B3n_Valdelinares"
+      }
+    },
+    "es/valdesqui": {
+      "q": "Q3750961",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Valdesqu%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Valdesqu%C3%AD",
+        "es": "https://es.wikipedia.org/wiki/Valdesqu%C3%AD",
+        "it": "https://it.wikipedia.org/wiki/Valdesqu%C3%AD",
+        "nl": "https://nl.wikipedia.org/wiki/Valdesqu%C3%AD"
+      }
+    },
+    "es/valdezcaray": {
+      "q": "Q3553510",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Valdezcaray",
+        "en": "https://en.wikipedia.org/wiki/Valdezcaray",
+        "es": "https://es.wikipedia.org/wiki/Valdezcaray",
+        "fr": "https://fr.wikipedia.org/wiki/Valdezcaray",
+        "nl": "https://nl.wikipedia.org/wiki/Valdezcaray"
+      }
+    },
+    "es/valgrande-pajares": {
+      "q": "Q6159000",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Valgrande-Pajares",
+        "es": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_Invernal_y_de_Monta%C3%B1a_Valgrande-Pajares"
+      }
+    },
+    "es/vall-de-nuria": {
+      "q": "Q2717343",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Vall_de_N%C3%BAria_(ski_resort)",
+        "es": "https://es.wikipedia.org/wiki/Vall_de_N%C3%BAria",
+        "fr": "https://fr.wikipedia.org/wiki/Vall_de_N%C3%BAria"
+      }
+    },
+    "es/vallter": {
+      "q": "Q2717359",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Vallter_2000",
+        "en": "https://en.wikipedia.org/wiki/Vallter_2000",
+        "es": "https://es.wikipedia.org/wiki/Vallter_2000",
+        "fr": "https://fr.wikipedia.org/wiki/Vallter_2000"
+      }
+    },
+    "fi/hakarinteet": {
+      "q": "Q18680640"
+    },
+    "fi/himos": {
+      "q": "Q4497769",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Himos"
+      }
+    },
+    "fi/kalpalinna": {
+      "q": "Q11869502"
+    },
+    "fi/levi": {
+      "q": "Q262837",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Levi",
+        "de": "https://de.wikipedia.org/wiki/Levi_(Finnland)",
+        "en": "https://en.wikipedia.org/wiki/Levi,_Finland",
+        "es": "https://es.wikipedia.org/wiki/Levi_(estaci%C3%B3n_de_esqu%C3%AD)",
+        "fr": "https://fr.wikipedia.org/wiki/Levi_(Finlande)",
+        "it": "https://it.wikipedia.org/wiki/Levi_(stazione_sciistica)",
+        "nl": "https://nl.wikipedia.org/wiki/Levi_(stad)",
+        "pl": "https://pl.wikipedia.org/wiki/Levi"
+      }
+    },
+    "fi/riihivuori": {
+      "q": "Q11890705"
+    },
+    "fi/ruka": {
+      "q": "Q762945",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Ruka",
+        "en": "https://en.wikipedia.org/wiki/Rukatunturi",
+        "fr": "https://fr.wikipedia.org/wiki/Ruka",
+        "nl": "https://nl.wikipedia.org/wiki/Ruka",
+        "pl": "https://pl.wikipedia.org/wiki/Ruka"
+      }
+    },
+    "fi/saariselka": {
+      "q": "Q60808746"
+    },
+    "fi/salla": {
+      "q": "Q60617874"
+    },
+    "fi/sappee": {
+      "q": "Q18681043"
+    },
+    "fi/suomutunturi": {
+      "q": "Q7641858",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Suomu",
+        "fr": "https://fr.wikipedia.org/wiki/Suomu",
+        "pl": "https://pl.wikipedia.org/wiki/Suomu"
+      }
+    },
+    "fi/tahko": {
+      "q": "Q4452833",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Tahkovuori",
+        "fr": "https://fr.wikipedia.org/wiki/Tahko",
+        "nl": "https://nl.wikipedia.org/wiki/Tahko"
+      }
+    },
+    "fi/ukkohalla": {
+      "q": "Q11899386",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Ukkohalla"
+      }
+    },
+    "fi/vihti": {
+      "q": "Q11901276"
+    },
+    "fi/yllas": {
+      "q": "Q28040576",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Yll%C3%A4s"
+      }
+    },
+    "fr/abondance": {
+      "q": "Q4668292",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Abondance_Ski_Valley"
+      }
+    },
+    "fr/aillons-margeriaz": {
+      "q": "Q3230435",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Les_Aillons-Marg%C3%A9riaz",
+        "nl": "https://nl.wikipedia.org/wiki/Les_Aillons-Marg%C3%A9riaz"
+      }
+    },
+    "fr/albiez-montrond": {
+      "q": "Q138734135",
+      "wiki": {
+        "nl": "https://nl.wikipedia.org/wiki/Albiez"
+      }
+    },
+    "fr/alpe-d-huez": {
+      "q": "Q214364",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Alpe-d%E2%80%99Huez",
+        "de": "https://de.wikipedia.org/wiki/Alpe_d%E2%80%99Huez",
+        "en": "https://en.wikipedia.org/wiki/Alpe_d%27Huez",
+        "es": "https://es.wikipedia.org/wiki/Alpe_d%27Huez",
+        "fr": "https://fr.wikipedia.org/wiki/Alpe_d%27Huez",
+        "it": "https://it.wikipedia.org/wiki/Alpe_d%27Huez",
+        "nl": "https://nl.wikipedia.org/wiki/Alpe_d%27Huez",
+        "pl": "https://pl.wikipedia.org/wiki/L%E2%80%99Alpe_d%E2%80%99Huez"
+      }
+    },
+    "fr/alpe-du-grand-serre": {
+      "q": "Q2839398",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Alpe_du_Grand_Serre",
+        "fr": "https://fr.wikipedia.org/wiki/Alpe_du_Grand_Serre",
+        "nl": "https://nl.wikipedia.org/wiki/Alpe_du_Grand_Serre"
+      }
+    },
+    "fr/artouste": {
+      "q": "Q2865855",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Artouste",
+        "fr": "https://fr.wikipedia.org/wiki/Artouste"
+      }
+    },
+    "fr/ascou": {
+      "q": "Q2866428",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Ascou-Pailh%C3%A8res"
+      }
+    },
+    "fr/audibergue": {
+      "q": "Q3202586",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/L%27Audibergue_-_La_Mouli%C3%A8re",
+        "nl": "https://nl.wikipedia.org/wiki/L%27Audibergue-La_Mouli%C3%A8re"
+      }
+    },
+    "fr/avoriaz": {
+      "q": "Q127037",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Avoriaz",
+        "en": "https://en.wikipedia.org/wiki/Avoriaz",
+        "es": "https://es.wikipedia.org/wiki/Avoriaz",
+        "fr": "https://fr.wikipedia.org/wiki/Avoriaz",
+        "it": "https://it.wikipedia.org/wiki/Avoriaz",
+        "nl": "https://nl.wikipedia.org/wiki/Avoriaz"
+      }
+    },
+    "fr/ax-3-domaines": {
+      "q": "Q791836",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Ax-3_Domaines",
+        "en": "https://en.wikipedia.org/wiki/Ax_3_Domaines",
+        "es": "https://es.wikipedia.org/wiki/Ax_3_Domaines",
+        "fr": "https://fr.wikipedia.org/wiki/Ax_3_Domaines",
+        "nl": "https://nl.wikipedia.org/wiki/Ax-3_Domaines"
+      }
+    },
+    "fr/bonneval-sur-arc": {
+      "q": "Q141806418",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Bonneval-sur-Arc_(station_de_sports_d%27hiver)"
+      }
+    },
+    "fr/brameloup": {
+      "q": "Q16533890",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Brameloup"
+      }
+    },
+    "fr/camurac": {
+      "q": "Q2935670",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Camurac_(station)"
+      }
+    },
+    "fr/cauterets": {
+      "q": "Q2943178",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Cauterets_(station)"
+      }
+    },
+    "fr/chabanon": {
+      "q": "Q120312263",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Chabanon"
+      }
+    },
+    "fr/chalmazel": {
+      "q": "Q16964617",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Chalmazel_Ski_Resort",
+        "fr": "https://fr.wikipedia.org/wiki/Chalmazel_(station)"
+      }
+    },
+    "fr/chamrousse": {
+      "q": "Q142379132",
+      "wiki": {
+        "nl": "https://nl.wikipedia.org/wiki/Chamrousse_(skigebied)"
+      }
+    },
+    "fr/chastreix-sancy": {
+      "q": "Q2961473",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Chastreix-Sancy",
+        "fr": "https://fr.wikipedia.org/wiki/Chastreix-Sancy"
+      }
+    },
+    "fr/col-de-rousset": {
+      "q": "Q120300121"
+    },
+    "fr/courchevel": {
+      "q": "Q290817",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Courchevel",
+        "de": "https://de.wikipedia.org/wiki/Courchevel",
+        "en": "https://en.wikipedia.org/wiki/Courchevel",
+        "es": "https://es.wikipedia.org/wiki/Courchevel",
+        "fr": "https://fr.wikipedia.org/wiki/Courchevel",
+        "it": "https://it.wikipedia.org/wiki/Courchevel",
+        "nl": "https://nl.wikipedia.org/wiki/Courchevel_(skigebied)",
+        "pl": "https://pl.wikipedia.org/wiki/Courchevel"
+      }
+    },
+    "fr/font-romeu-pyrenees-2000": {
+      "q": "Q3075973",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Font-Romeu_Pyr%C3%A9n%C3%A9es_2000"
+      }
+    },
+    "fr/formigueres": {
+      "q": "Q3077529",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Station_de_Formigu%C3%A8res"
+      }
+    },
+    "fr/gavarnie": {
+      "q": "Q2835507",
+      "wiki": {
+        "es": "https://es.wikipedia.org/wiki/Gavarnie-G%C3%A8dre",
+        "fr": "https://fr.wikipedia.org/wiki/Gavarnie-G%C3%A8dre_(station)"
+      }
+    },
+    "fr/goulier-neige": {
+      "q": "Q60845809",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Goulier_Neige"
+      }
+    },
+    "fr/gourette": {
+      "q": "Q1540224",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Gourette",
+        "en": "https://en.wikipedia.org/wiki/Gourette",
+        "es": "https://es.wikipedia.org/wiki/Gourette",
+        "fr": "https://fr.wikipedia.org/wiki/Gourette"
+      }
+    },
+    "fr/greolieres-les-neiges": {
+      "q": "Q3118616",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Gr%C3%A9oli%C3%A8res_1400"
+      }
+    },
+    "fr/guzet": {
+      "q": "Q3122376",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Guzet-Neige",
+        "fr": "https://fr.wikipedia.org/wiki/Guzet",
+        "it": "https://it.wikipedia.org/wiki/Guzet-Neige"
+      }
+    },
+    "fr/hautacam": {
+      "q": "Q645628",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Hautacam",
+        "de": "https://de.wikipedia.org/wiki/Hautacam",
+        "en": "https://en.wikipedia.org/wiki/Hautacam",
+        "es": "https://es.wikipedia.org/wiki/Hautacam",
+        "fr": "https://fr.wikipedia.org/wiki/Hautacam",
+        "it": "https://it.wikipedia.org/wiki/Hautacam",
+        "nl": "https://nl.wikipedia.org/wiki/Hautacam"
+      }
+    },
+    "fr/isola-2000": {
+      "q": "Q746545",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Isola_2000",
+        "en": "https://en.wikipedia.org/wiki/Isola_2000",
+        "fr": "https://fr.wikipedia.org/wiki/Isola_2000",
+        "it": "https://it.wikipedia.org/wiki/Isola_2000",
+        "nl": "https://nl.wikipedia.org/wiki/Isola_2000"
+      }
+    },
+    "fr/la-bresse-hohneck": {
+      "q": "Q3206868",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/La_Bresse_Hohneck"
+      }
+    },
+    "fr/la-bresse-lispach": {
+      "q": "Q30141101",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/La_Bresse_Lispach"
+      }
+    },
+    "fr/la-chapelle-d-abondance": {
+      "q": "Q61201217"
+    },
+    "fr/la-croix-de-bauzon": {
+      "q": "Q3207973",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/La_Croix_de_Bauzon"
+      }
+    },
+    "fr/la-norma": {
+      "q": "Q1798981",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/La_Norma",
+        "en": "https://en.wikipedia.org/wiki/La_Norma",
+        "fr": "https://fr.wikipedia.org/wiki/La_Norma",
+        "nl": "https://nl.wikipedia.org/wiki/La_Norma"
+      }
+    },
+    "fr/la-pierre-saint-martin": {
+      "q": "Q3211628",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/La_Pierre_Saint-Martin"
+      }
+    },
+    "fr/la-plagne": {
+      "q": "Q969723",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/La_Plagne",
+        "en": "https://en.wikipedia.org/wiki/La_Plagne",
+        "es": "https://es.wikipedia.org/wiki/La_Plagne",
+        "fr": "https://fr.wikipedia.org/wiki/La_Plagne",
+        "nl": "https://nl.wikipedia.org/wiki/La_Plagne",
+        "pl": "https://pl.wikipedia.org/wiki/La_Plagne"
+      }
+    },
+    "fr/la-rosiere": {
+      "q": "Q1058626",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/La_Rosi%C3%A8re_(Montvalezan)",
+        "en": "https://en.wikipedia.org/wiki/La_Rosi%C3%A8re,_Savoie",
+        "fr": "https://fr.wikipedia.org/wiki/La_Rosi%C3%A8re_(Montvalezan)",
+        "it": "https://it.wikipedia.org/wiki/La_Rosi%C3%A8re_(Montvalezan)",
+        "nl": "https://nl.wikipedia.org/wiki/La_Rosi%C3%A8re_(Savoie)"
+      }
+    },
+    "fr/la-toussuire": {
+      "q": "Q20669949",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/La_Toussuire",
+        "fr": "https://fr.wikipedia.org/wiki/La_Toussuire",
+        "nl": "https://nl.wikipedia.org/wiki/La_Toussuire"
+      }
+    },
+    "fr/le-champ-du-feu": {
+      "q": "Q60617666"
+    },
+    "fr/le-collet-d-allevard": {
+      "q": "Q3497434",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Le_Collet_d%27Allevard",
+        "fr": "https://fr.wikipedia.org/wiki/Le_Collet_d%27Allevard"
+      }
+    },
+    "fr/le-desert-d-entremont": {
+      "q": "Q3045057",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Le_D%C3%A9sert_d%27Entremont",
+        "fr": "https://fr.wikipedia.org/wiki/Le_D%C3%A9sert_d%27Entremont",
+        "nl": "https://nl.wikipedia.org/wiki/Le_D%C3%A9sert_d%27Entremont"
+      }
+    },
+    "fr/le-granier": {
+      "q": "Q115625471",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Le_Granier"
+      }
+    },
+    "fr/le-lioran": {
+      "q": "Q2367178",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Le_Lioran",
+        "en": "https://en.wikipedia.org/wiki/Le_Lioran",
+        "fr": "https://fr.wikipedia.org/wiki/Le_Lioran",
+        "it": "https://it.wikipedia.org/wiki/Le_Lioran",
+        "nl": "https://nl.wikipedia.org/wiki/Le_Lioran"
+      }
+    },
+    "fr/le-mourtis": {
+      "q": "Q3224822",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Le_Mourtis"
+      }
+    },
+    "fr/le-sauze": {
+      "q": "Q3226943",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Le_Sauze_(station)"
+      }
+    },
+    "fr/le-semnoz": {
+      "q": "Q130260373"
+    },
+    "fr/les-2-alpes": {
+      "q": "Q974478",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Les_Deux_Alpes",
+        "de": "https://de.wikipedia.org/wiki/Les_Deux_Alpes_(Skigebiet)",
+        "en": "https://en.wikipedia.org/wiki/Les_Deux_Alpes",
+        "es": "https://es.wikipedia.org/wiki/Les_Deux_Alpes",
+        "fr": "https://fr.wikipedia.org/wiki/Les_Deux_Alpes_(station_touristique)",
+        "it": "https://it.wikipedia.org/wiki/Les_Deux_Alpes",
+        "nl": "https://nl.wikipedia.org/wiki/Les_Deux_Alpes_(skigebied)",
+        "pl": "https://pl.wikipedia.org/wiki/Les_Deux_Alpes_(o%C5%9Brodek_narciarski)"
+      }
+    },
+    "fr/les-7-laux": {
+      "q": "Q674302",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Les_Sept_Laux",
+        "es": "https://es.wikipedia.org/wiki/Les_Sept_Laux",
+        "fr": "https://fr.wikipedia.org/wiki/Les_Sept_Laux_(station)",
+        "nl": "https://nl.wikipedia.org/wiki/Les_7_Laux"
+      }
+    },
+    "fr/les-angles": {
+      "q": "Q3230567",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Les_Angles_(station)"
+      }
+    },
+    "fr/les-arcs": {
+      "q": "Q670977",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Les_Arcs_(Savoie)",
+        "en": "https://en.wikipedia.org/wiki/Les_Arcs",
+        "es": "https://es.wikipedia.org/wiki/Les_Arcs_(estaci%C3%B3n_de_esqu%C3%AD)",
+        "fr": "https://fr.wikipedia.org/wiki/Les_Arcs_(Savoie)",
+        "it": "https://it.wikipedia.org/wiki/Les_Arcs",
+        "nl": "https://nl.wikipedia.org/wiki/Les_Arcs_(Savoie)"
+      }
+    },
+    "fr/les-brasses": {
+      "q": "Q3231156",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Massif_des_Brasses",
+        "fr": "https://fr.wikipedia.org/wiki/Les_Brasses"
+      }
+    },
+    "fr/les-carroz": {
+      "q": "Q3079691",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Les_Carroz",
+        "nl": "https://nl.wikipedia.org/wiki/Les_Carroz_d%27Ar%C3%A2ches"
+      }
+    },
+    "fr/les-estables": {
+      "q": "Q121028976",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Les_Estables_(station)"
+      }
+    },
+    "fr/les-fourgs": {
+      "q": "Q2409088",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Les_Fourgs_(station_de_sports_d%27hiver)"
+      }
+    },
+    "fr/les-karellis": {
+      "q": "Q2562838",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Les_Karellis",
+        "fr": "https://fr.wikipedia.org/wiki/Les_Karellis",
+        "nl": "https://nl.wikipedia.org/wiki/Les_Karellis"
+      }
+    },
+    "fr/les-menuires": {
+      "q": "Q1414722",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Les_Menuires",
+        "en": "https://en.wikipedia.org/wiki/Les_Menuires",
+        "fr": "https://fr.wikipedia.org/wiki/Les_Menuires",
+        "nl": "https://nl.wikipedia.org/wiki/Les_Menuires",
+        "pl": "https://pl.wikipedia.org/wiki/Les_Menuires"
+      }
+    },
+    "fr/les-rousses": {
+      "q": "Q3497364",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Station_des_Rousses"
+      }
+    },
+    "fr/les-saisies": {
+      "q": "Q3830853",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Les_Saisies",
+        "fr": "https://fr.wikipedia.org/wiki/Les_Saisies",
+        "it": "https://it.wikipedia.org/wiki/Les_Saisies",
+        "nl": "https://nl.wikipedia.org/wiki/Les_Saisies",
+        "pl": "https://pl.wikipedia.org/wiki/Les_Saisies"
+      }
+    },
+    "fr/luz-ardiden": {
+      "q": "Q1450764",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Luz_Ardiden",
+        "en": "https://en.wikipedia.org/wiki/Luz_Ardiden",
+        "es": "https://es.wikipedia.org/wiki/Luz-Ardiden",
+        "fr": "https://fr.wikipedia.org/wiki/Luz-Ardiden",
+        "it": "https://it.wikipedia.org/wiki/Luz_Ardiden",
+        "nl": "https://nl.wikipedia.org/wiki/Luz-Ardiden"
+      }
+    },
+    "fr/meribel": {
+      "q": "Q914361",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/M%C3%A9ribel",
+        "de": "https://de.wikipedia.org/wiki/M%C3%A9ribel",
+        "en": "https://en.wikipedia.org/wiki/M%C3%A9ribel",
+        "es": "https://es.wikipedia.org/wiki/M%C3%A9ribel",
+        "fr": "https://fr.wikipedia.org/wiki/M%C3%A9ribel",
+        "it": "https://it.wikipedia.org/wiki/M%C3%A9ribel",
+        "nl": "https://nl.wikipedia.org/wiki/M%C3%A9ribel",
+        "pl": "https://pl.wikipedia.org/wiki/M%C3%A9ribel"
+      }
+    },
+    "fr/metabief": {
+      "q": "Q16665845",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/M%C3%A9tabief_(station_de_sports_d%27hiver)"
+      }
+    },
+    "fr/mijanes-donezan": {
+      "q": "Q3313099",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Mijan%C3%A8s-Donezan"
+      }
+    },
+    "fr/mont-dore": {
+      "q": "Q3224756",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Le_Mont-Dore_(station_de_sports_d%27hiver)"
+      }
+    },
+    "fr/mont-serein": {
+      "q": "Q61232702"
+    },
+    "fr/montclar": {
+      "q": "Q3462509",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Montclar_les_2_Vall%C3%A9es"
+      }
+    },
+    "fr/monts-d-olmes": {
+      "q": "Q3323128",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Monts_d%27Olmes"
+      }
+    },
+    "fr/monts-jura": {
+      "q": "Q3323063",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Monts_Jura_(station_de_sports_d%27hiver)"
+      }
+    },
+    "fr/orcieres": {
+      "q": "Q3355386",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Orci%C3%A8res_Merlette_1850",
+        "en": "https://en.wikipedia.org/wiki/Orci%C3%A8res-Merlette",
+        "es": "https://es.wikipedia.org/wiki/Orci%C3%A8res-Merlette",
+        "fr": "https://fr.wikipedia.org/wiki/Orci%C3%A8res_Merlette_1850",
+        "nl": "https://nl.wikipedia.org/wiki/Orci%C3%A8res-Merlette"
+      }
+    },
+    "fr/peyragudes": {
+      "q": "Q2180837",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Peyragudes",
+        "en": "https://en.wikipedia.org/wiki/Peyragudes",
+        "es": "https://es.wikipedia.org/wiki/Peyragudes",
+        "fr": "https://fr.wikipedia.org/wiki/Peyragudes",
+        "it": "https://it.wikipedia.org/wiki/Peyragudes",
+        "nl": "https://nl.wikipedia.org/wiki/Peyragudes"
+      }
+    },
+    "fr/piau-engaly": {
+      "q": "Q3382234",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Piau-Engaly",
+        "es": "https://es.wikipedia.org/wiki/Piau_Engaly",
+        "fr": "https://fr.wikipedia.org/wiki/Piau-Engaly"
+      }
+    },
+    "fr/porte-puymorens": {
+      "q": "Q3399576",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Port%C3%A9-Puymorens_(station)"
+      }
+    },
+    "fr/portes-du-mont-blanc": {
+      "q": "Q30158143",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Portes_du_Mont-Blanc"
+      }
+    },
+    "fr/praboure": {
+      "q": "Q3401167",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Prabour%C3%A9"
+      }
+    },
+    "fr/prat-peyrot": {
+      "q": "Q1651385",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Prat_Peyrot",
+        "fr": "https://fr.wikipedia.org/wiki/Prat_Peyrot"
+      }
+    },
+    "fr/praz-de-lys-sommand": {
+      "q": "Q3401482",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Praz_de_Lys-Sommand",
+        "fr": "https://fr.wikipedia.org/wiki/Praz_de_Lys_-_Sommand",
+        "pl": "https://pl.wikipedia.org/wiki/Praz_de_Lys_%E2%80%93_Sommand"
+      }
+    },
+    "fr/roc-d-enfer": {
+      "q": "Q19407210",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Roc_d%27Enfer_(domaine_skiable)"
+      }
+    },
+    "fr/sainte-anne-la-condamine": {
+      "q": "Q16511275",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Sainte-Anne-la-Condamine"
+      }
+    },
+    "fr/savoie-grand-revard": {
+      "q": "Q3474593",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Savoie_Grand_Revard"
+      }
+    },
+    "fr/schnepfenried": {
+      "q": "Q28041177",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Schnepfenried"
+      }
+    },
+    "fr/serre-chevalier": {
+      "q": "Q2274046",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Serre_Chevalier",
+        "en": "https://en.wikipedia.org/wiki/Serre_Chevalier",
+        "es": "https://es.wikipedia.org/wiki/Serre_Chevalier",
+        "fr": "https://fr.wikipedia.org/wiki/Serre_Chevalier",
+        "it": "https://it.wikipedia.org/wiki/Serre_Chevalier",
+        "nl": "https://nl.wikipedia.org/wiki/Serre_Chevalier",
+        "pl": "https://pl.wikipedia.org/wiki/Serre_Chevalier"
+      }
+    },
+    "fr/super-besse": {
+      "q": "Q265487",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Super_Besse",
+        "de": "https://de.wikipedia.org/wiki/Super_Besse",
+        "en": "https://en.wikipedia.org/wiki/Super_Besse",
+        "es": "https://es.wikipedia.org/wiki/Super-Besse",
+        "fr": "https://fr.wikipedia.org/wiki/Super-Besse",
+        "nl": "https://nl.wikipedia.org/wiki/Super_Besse",
+        "pl": "https://pl.wikipedia.org/wiki/Super_Besse"
+      }
+    },
+    "fr/superbagneres": {
+      "q": "Q844809",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Luchon-Superbagn%C3%A8res",
+        "en": "https://en.wikipedia.org/wiki/Superbagn%C3%A8res",
+        "es": "https://es.wikipedia.org/wiki/Luchon-Superbagn%C3%A8res",
+        "fr": "https://fr.wikipedia.org/wiki/Luchon-Superbagn%C3%A8res",
+        "it": "https://it.wikipedia.org/wiki/Superbagn%C3%A8res",
+        "nl": "https://nl.wikipedia.org/wiki/Luchon-Superbagn%C3%A8res"
+      }
+    },
+    "fr/superdevoluy": {
+      "q": "Q3504072",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/SuperD%C3%A9voluy",
+        "en": "https://en.wikipedia.org/wiki/SuperD%C3%A9voluy",
+        "fr": "https://fr.wikipedia.org/wiki/Superd%C3%A9voluy"
+      }
+    },
+    "fr/val-cenis": {
+      "q": "Q2920718",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Val_Cenis_Vanoise",
+        "fr": "https://fr.wikipedia.org/wiki/Val_Cenis_(domaine_skiable)",
+        "nl": "https://nl.wikipedia.org/wiki/Val_Cenis"
+      }
+    },
+    "fr/val-louron": {
+      "q": "Q3553369",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Val-Louron",
+        "es": "https://es.wikipedia.org/wiki/Val-Louron",
+        "fr": "https://fr.wikipedia.org/wiki/Val-Louron"
+      }
+    },
+    "fr/val-thorens": {
+      "q": "Q1026835",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Val_Thorens",
+        "de": "https://de.wikipedia.org/wiki/Val_Thorens",
+        "en": "https://en.wikipedia.org/wiki/Val_Thorens",
+        "es": "https://es.wikipedia.org/wiki/Val_Thorens",
+        "fr": "https://fr.wikipedia.org/wiki/Val_Thorens",
+        "it": "https://it.wikipedia.org/wiki/Val_Thorens",
+        "nl": "https://nl.wikipedia.org/wiki/Val_Thorens",
+        "pl": "https://pl.wikipedia.org/wiki/Val_Thorens"
+      }
+    },
+    "fr/valberg": {
+      "q": "Q2507894",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Valberg",
+        "en": "https://en.wikipedia.org/wiki/Valberg_(ski_resort)",
+        "fr": "https://fr.wikipedia.org/wiki/Valberg"
+      }
+    },
+    "fr/valmorel": {
+      "q": "Q2509456",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Valmorel",
+        "en": "https://en.wikipedia.org/wiki/Valmorel",
+        "fr": "https://fr.wikipedia.org/wiki/Valmorel",
+        "nl": "https://nl.wikipedia.org/wiki/Valmorel"
+      }
+    },
+    "gr/3-5-pigadia": {
+      "q": "Q17346965",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/3-5_Pigadia"
+      }
+    },
+    "gr/seli": {
+      "q": "Q12886104",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Seli"
+      }
+    },
+    "it/alta-badia": {
+      "q": "Q433534",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Alta_Badia",
+        "de": "https://de.wikipedia.org/wiki/Alta_Badia",
+        "en": "https://en.wikipedia.org/wiki/Alta_Badia",
+        "es": "https://es.wikipedia.org/wiki/Alta_Badia",
+        "fr": "https://fr.wikipedia.org/wiki/Alta_Badia",
+        "it": "https://it.wikipedia.org/wiki/Alta_Badia",
+        "nl": "https://nl.wikipedia.org/wiki/Alta_Badia",
+        "pl": "https://pl.wikipedia.org/wiki/Alta_Badia"
+      }
+    },
+    "it/crevacol": {
+      "q": "Q16507699",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Cr%C3%A9vacol"
+      }
+    },
+    "it/klausberg": {
+      "q": "Q1680472",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Klausberg"
+      }
+    },
+    "it/kronplatz": {
+      "q": "Q1789966",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Kronplatz",
+        "de": "https://de.wikipedia.org/wiki/Kronplatz",
+        "en": "https://en.wikipedia.org/wiki/Kronplatz_(Plan_de_Corones)",
+        "fr": "https://fr.wikipedia.org/wiki/Plan_de_Corones",
+        "it": "https://it.wikipedia.org/wiki/Plan_de_Corones",
+        "nl": "https://nl.wikipedia.org/wiki/Kronplatz",
+        "pl": "https://pl.wikipedia.org/wiki/Kronplatz"
+      }
+    },
+    "it/meran-2000": {
+      "q": "Q1921096",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Meran_2000"
+      }
+    },
+    "it/monterosa-ski": {
+      "q": "Q3322642",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Monterosa_Ski",
+        "fr": "https://fr.wikipedia.org/wiki/Monterosa_Ski",
+        "it": "https://it.wikipedia.org/wiki/Monterosa_Ski"
+      }
+    },
+    "it/ratschings-jaufen": {
+      "q": "Q2292238",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Ratschings-Jaufen"
+      }
+    },
+    "it/schwemmalm": {
+      "q": "Q2256838",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Schwemmalm"
+      }
+    },
+    "it/speikboden": {
+      "q": "Q2554578",
+      "wiki": {
+        "nl": "https://nl.wikipedia.org/wiki/Skiregio_Speikboden"
+      }
+    },
+    "no/hafjell": {
+      "q": "Q954639",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Hafjell",
+        "en": "https://en.wikipedia.org/wiki/Hafjell",
+        "fr": "https://fr.wikipedia.org/wiki/Hafjell",
+        "it": "https://it.wikipedia.org/wiki/Hafjell",
+        "nl": "https://nl.wikipedia.org/wiki/Hafjell",
+        "pl": "https://pl.wikipedia.org/wiki/Hafjell"
+      }
+    },
+    "no/kvitfjell": {
+      "q": "Q256064",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Kvitfjell",
+        "de": "https://de.wikipedia.org/wiki/Kvitfjell",
+        "en": "https://en.wikipedia.org/wiki/Kvitfjell",
+        "es": "https://es.wikipedia.org/wiki/Kvitfjell",
+        "fr": "https://fr.wikipedia.org/wiki/Kvitfjell",
+        "it": "https://it.wikipedia.org/wiki/Kvitfjell",
+        "nl": "https://nl.wikipedia.org/wiki/Kvitfjell",
+        "pl": "https://pl.wikipedia.org/wiki/Kvitfjell"
+      }
+    },
+    "no/myrkdalen": {
+      "q": "Q12010113"
+    },
+    "no/stryn-sommerski": {
+      "q": "Q10856520",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Stryn_Sommerski"
+      }
+    },
+    "pl/karpacz": {
+      "q": "Q11741969",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Kopa",
+        "pl": "https://pl.wikipedia.org/wiki/Kompleks_Narciarski_Kopa_w_Karpaczu"
+      }
+    },
+    "pl/kasprowy-wierch": {
+      "q": "Q3193740",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Kasprowy_Wierch",
+        "fr": "https://fr.wikipedia.org/wiki/Kasprowy_Wierch_(station)",
+        "pl": "https://pl.wikipedia.org/wiki/Kasprowy_Wierch_(o%C5%9Brodek_narciarski)"
+      }
+    },
+    "pl/nowa-osada": {
+      "q": "Q11801627",
+      "wiki": {
+        "pl": "https://pl.wikipedia.org/wiki/O%C5%9Brodek_Narciarski_Nowa_Osada_w_Wi%C5%9Ble"
+      }
+    },
+    "pl/slotwiny-arena": {
+      "q": "Q11689619",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_S%C5%82otwiny_Arena",
+        "pl": "https://pl.wikipedia.org/wiki/S%C5%82otwiny_Arena_Ski_%26_Bike_w_Krynicy-Zdroju"
+      }
+    },
+    "pl/szczyrk-mountain-resort": {
+      "q": "Q11801624",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Szczyrk_Mountain_Resort",
+        "pl": "https://pl.wikipedia.org/wiki/Szczyrk_Mountain_Resort"
+      }
+    },
+    "pl/tylicz-ski": {
+      "q": "Q9341021",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Tylicz",
+        "pl": "https://pl.wikipedia.org/wiki/Stacja_Narciarska_Tylicz"
+      }
+    },
+    "se/are": {
+      "q": "Q10726608",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/%C3%85re_(ly%C5%BEa%C5%99sk%C3%A9_st%C5%99edisko)",
+        "en": "https://en.wikipedia.org/wiki/%C3%85re_ski_resort"
+      }
+    },
+    "se/branas": {
+      "q": "Q3368232",
+      "wiki": {
+        "fr": "https://fr.wikipedia.org/wiki/Bran%C3%A4s",
+        "nl": "https://nl.wikipedia.org/wiki/Bran%C3%A4s",
+        "pl": "https://pl.wikipedia.org/wiki/Bran%C3%A4s"
+      }
+    },
+    "se/idre-fjall": {
+      "q": "Q10534105",
+      "wiki": {
+        "nl": "https://nl.wikipedia.org/wiki/Idre_Fj%C3%A4ll"
+      }
+    },
+    "se/klappen": {
+      "q": "Q3815892",
+      "wiki": {
+        "it": "https://it.wikipedia.org/wiki/Kl%C3%A4ppen"
+      }
+    },
+    "se/ramundberget": {
+      "q": "Q10649543"
+    },
+    "se/sunne": {
+      "q": "Q10670117"
+    },
+    "se/trillevallen": {
+      "q": "Q10703774"
+    },
+    "si/golte": {
+      "q": "Q5580979",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Golte-Skigebiet",
+        "en": "https://en.wikipedia.org/wiki/Golte_Ski_Resort"
+      }
+    },
+    "si/krvavec": {
+      "q": "Q61245618",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Skigebiet_Krvavec",
+        "en": "https://en.wikipedia.org/wiki/Krvavec_Ski_Resort"
+      }
+    },
+    "si/mariborsko-pohorje": {
+      "q": "Q3291410",
+      "wiki": {
+        "de": "https://de.wikipedia.org/wiki/Mariborsko-Pohorje-Skigebiet",
+        "en": "https://en.wikipedia.org/wiki/Maribor_Pohorje_Ski_Resort",
+        "fr": "https://fr.wikipedia.org/wiki/Mariborsko_Pohorje"
+      }
+    },
+    "si/soriska-planina": {
+      "q": "Q3491225",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Sori%C5%A1ka_Planina_Ski_Resort",
+        "fr": "https://fr.wikipedia.org/wiki/Sori%C5%A1ka_Planina"
+      }
+    },
+    "si/stari-vrh": {
+      "q": "Q3497168",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Stari_Vrh_Ski_Resort",
+        "fr": "https://fr.wikipedia.org/wiki/Stari_Vrh"
+      }
+    },
+    "si/velika-planina": {
+      "q": "Q7918958",
+      "wiki": {
+        "en": "https://en.wikipedia.org/wiki/Velika_Planina_Ski_Resort"
+      }
+    },
+    "sk/pezinska-baba": {
+      "q": "Q11816075",
+      "wiki": {
+        "cs": "https://cs.wikipedia.org/wiki/Pezinsk%C3%A1_Baba",
+        "de": "https://de.wikipedia.org/wiki/Pezinsk%C3%A1_Baba",
+        "pl": "https://pl.wikipedia.org/wiki/Pezinsk%C3%A1_Baba"
+      }
+    }
+  }
+}
