@@ -1,6 +1,9 @@
 __pycache__/
 node_modules/
 
+# The data npm run dev downloads (scripts/data.mjs)
+/.data
+/.data-*
 # Local data links (see DEVELOPMENT.md)
 /web/json
 /web/history

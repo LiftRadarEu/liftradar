@@ -23,6 +23,7 @@ import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statS
 import { dirname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
+import { ARCHIVE } from "./data.mjs";
 import { FETCHER_SOURCES_PAGE } from "./sources-page.mjs";
 import { moduleFiles, PAGES } from "./translate.mjs";
 
@@ -150,6 +151,28 @@ for (const left of ["json/sources.json", "schema/sources.schema.json"]) rmSync(j
 // yet, or GitHub failing) those pages go without the elevations.
 if (existsSync(join(data, "ski"))) cpSync(join(data, "ski"), join(out, "ski"), { recursive: true, dereference: true });
 else console.warn(`No ski/ in ${data}: the pages go without the ski tiles' elevations`);
+
+// The data as one file, /data.tar.gz, for running the site locally (scripts/data.mjs; DEVELOPMENT.md "Running locally"):
+// with the ski tiles' elevations, which pages are drawn with, not the tiles. Left out before it reaches Cloudflare's
+// 25 MiB a file, which would stop the deploy.
+const ARCHIVE_LIMIT = 24 * 1024 * 1024;
+optional(`Packing ${ARCHIVE}`, () => {
+  const archive = join(out, ARCHIVE);
+  try {
+    const meta = join("ski", "v1", "meta.json");
+    const ski = existsSync(join(out, meta))
+      ? [meta, join("ski", "v1", JSON.parse(readFileSync(join(out, meta), "utf8")).elevations)]
+      : [];
+    // COPYFILE_DISABLE: without macOS's own ._ files.
+    const env = { ...process.env, COPYFILE_DISABLE: "1" };
+    execFileSync("tar", ["-czf", archive, "-C", out, ...DATA_PARTS, ...ski], { env });
+    const { size } = statSync(archive);
+    if (size > ARCHIVE_LIMIT) throw new Error(`${size} bytes, over the ${ARCHIVE_LIMIT} it may have`);
+  } catch (error) {
+    rmSync(archive, { force: true });
+    throw error;
+  }
+});
 
 // The 3D engine (DEVELOPMENT.md "3D engine"), into /engine/<tag>/: the pinned one copied when it's unpacked here already,
 // else downloaded. Without it, 3d.html shows the diorama it falls back to.

@@ -7,7 +7,8 @@
 const INDEX_URL = "/json/index.json";
 
 // The ski tiles (DEVELOPMENT.md "Ski tiles"): on a Worker of their own, or locally where npm run dev serves them with
-// the data (npm run preview has none). liftradar.eu/ski/ sends older apps there.
+// the data, or sends to that Worker for those it doesn't have (npm run preview has none). liftradar.eu/ski/ sends older
+// apps there.
 export const SKI_URL = ["localhost", "127.0.0.1"].includes(location.hostname)
   ? "/ski/v1"
   : "https://tiles.liftradar.eu/ski/v1";

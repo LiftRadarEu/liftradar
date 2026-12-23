@@ -35,15 +35,14 @@ where each resort's report comes from.
 
 ## Running it locally
 
-You need Node.js 24 and git. Check the data out next to this folder, then serve the site:
+You need Node.js 24:
 
 ```sh
-git worktree add ../liftradar-data data   # the data; git -C ../liftradar-data pull for newer
 npm install
-npm run dev -- --data ../liftradar-data   # http://localhost:8000
+npm run dev   # http://localhost:8000
 ```
 
-An edit shows on reload. Before committing, run `npm run check` (`npm run format` fixes the formatting).
+It downloads the site's current data (about 5 MB) when there's something newer. An edit shows on reload. Before committing, run `npm run check` (`npm run format` fixes the formatting).
 
 How the site is built, deployed and translated, and everything else you need to change it, is in
 [DEVELOPMENT.md](DEVELOPMENT.md).
