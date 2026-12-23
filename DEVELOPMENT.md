@@ -387,32 +387,35 @@ says how many areas); the others are a marker at their `location`, with no OpenS
 
 ## Running locally
 
-The pages need the data (the `data` branch) next to them. Check it out once, beside this folder:
-
 ```sh
-git worktree add ../liftradar-data data   # once; git -C ../liftradar-data pull for newer data
-npm install                               # once
+npm install   # once
+npm run dev   # http://localhost:8000
 ```
 
-Then, to work on the pages:
-
-```sh
-npm run dev -- --data ../liftradar-data   # http://localhost:8000
-```
+The pages need data, and `npm run dev` gets the site's: `https://liftradar.eu/data.tar.gz`, which every build makes
+(`json/`, `history/`, `schema/`, and the ski tiles' `meta.json` and elevations, which some pages are drawn with),
+unpacked into `.data/` (git-ignored) by `scripts/data.mjs`. Each start downloads it again only when there's a newer one
+(its `ETag`); when it can't, it goes on with the last. `npm run data` only downloads it, and `npm run data -- --from
+<url>` takes another address, such as a preview's, until the next start. The build leaves the archive out, with a
+warning, if it nears Cloudflare's 25 MiB a file (it's about 5 MB).
 
 It serves `web/` as it is (`scripts/serve.mjs`): an edit shows on reload, `/cs/`, `/de/`, `/es/`, `/fr/`, `/it/`, `/nl/` and `/pl/`
 translated as they're asked for, `/about` as `about.html` and missing addresses as `404.html`, as on Cloudflare.
-It unpacks the 3D engine first if it isn't here yet (see [3D engine](#3d-engine)). Without `--data` it reads
-`json/`, `history/`, `schema/` and `ski/` from `web/`, where you can link them instead (git-ignored):
+It unpacks the 3D engine first if it isn't here yet (see [3D engine](#3d-engine)). 
+To use other data, such as a fetch's `public/` or a checkout of the `data` branch (`git worktree add ../liftradar-data
+data`), give its folder: `npm run dev -- --data ../liftradar-data`. Or link its `json/`, `history/`, `schema/` and
+`ski/` in `web/` (git-ignored), which come before the download:
 `for part in json history schema; do ln -sfn ../../liftradar-data/$part web/; done`. With them there, any static
-server works too, without the translations (`python3 -m http.server -d web`). The ski tiles are optional: built
-as in [Ski tiles](#ski-tiles), or unpacked from the release `ski-latest`, into the data's `ski/`.
+server works too, without the translations (`python3 -m http.server -d web`). The ski tiles the data doesn't have are
+read from tiles.liftradar.eu; to work on them, build them as in [Ski tiles](#ski-tiles), or unpack them from the
+release `ski-latest`, into the data's `ski/`.
 
 To see exactly what's deployed, build it, then serve the build with the MCP server, as Cloudflare does:
 
 ```sh
-npm run build -- --data ../liftradar-data  # into _site/ and _images/ (git-ignored), as pages.yml does
-npm run preview                            # http://localhost:8787, /mcp included
+npm run data                     # the site's current data, into .data/
+npm run build -- --data .data    # into _site/ and _images/ (git-ignored), as pages.yml does
+npm run preview                  # http://localhost:8787, /mcp included
 ```
 
 Static checks, also run on every push (`.github/workflows/checks.yml`):
@@ -767,7 +770,8 @@ far, put a new `WEBHOOK_PATH`: subscriptions stay.
 
 `https://tiles.liftradar.eu/ski/` has the lifts, pistes and ski areas of [OpenSkiData](https://openskidata.org) cut
 into static tiles, and each resort's outline and map point. The map and resort pages draw them (`assets/ski.js`, from
-`SKI_URL` in `assets/data.js`: `/ski/v1` on localhost, where `npm run dev` serves them with the data),
+`SKI_URL` in `assets/data.js`: `/ski/v1` on localhost, where `npm run dev` serves them with
+the data, or sends to tiles.liftradar.eu for those it doesn't have),
 and apps use the tiles to recognise lifts in a GPS track (TrailRider). They aren't in git:
 `.github/workflows/ski.yml` builds them on Mondays at 03:00 UTC (started by the Cloudflare Worker
 `liftradar-trigger`, in liftradar-fetcher's `deploy/trigger/`, as GitHub's own schedule skips runs),

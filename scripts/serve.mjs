@@ -3,8 +3,9 @@
 //
 //   node scripts/serve.mjs [--data <dir>] [--sources <file>] [--port 8000]
 //
-// --data: where json/, history/, schema/ and ski/ are (the data branch); web/ when left out, where DEVELOPMENT.md
-//         "Running locally" links them.
+// --data: where json/, history/, schema/ and ski/ are (the data branch, or a fetch's public/). When left out: web/, if
+//         they're linked there (DEVELOPMENT.md "Running locally"), else the site's current data, downloaded into
+//         .data/ (data.mjs).
 // --sources: liftradar-fetcher's data/sources_page.json, for the sources page; its checkout next to this repo when left
 //         out (sources-page.mjs).
 // Each request reads the files again, so an edit shows on reload. /cs/, /de/, /es/, /fr/, /it/, /nl/ and /pl/ are translated as they're
@@ -20,6 +21,7 @@ import { parseArgs } from "node:util";
 import { areaPageFor } from "./areas.mjs";
 import { CHANGES_DIR, changesFile, dayPage, dayPageAddress, feedFile } from "./changes.mjs";
 import { countryPageFor, countryPaths } from "./countries.mjs";
+import { localData } from "./data.mjs";
 import { holidayPageFor, holidayPaths } from "./holidays.mjs";
 import { homePage } from "./home.mjs";
 import { absoluteLinks, reader } from "./prerender.mjs";
@@ -32,9 +34,12 @@ const web = join(root, "web");
 const { values } = parseArgs({
   options: { data: { type: "string" }, sources: { type: "string" }, port: { type: "string", default: "8000" } },
 });
-const data = resolve(values.data ?? web);
+const linked = existsSync(join(web, "json"));
+const data = values.data ? resolve(values.data) : linked ? web : await localData();
 const sourcesPage = resolve(values.sources ?? FETCHER_SOURCES_PAGE);
 const DATA_PARTS = ["json", "history", "schema", "ski"];
+// The ski tiles the data doesn't have (the download has only their elevations) are read from the site's.
+const SKI_SITE = "https://tiles.liftradar.eu";
 const TYPES = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
@@ -161,6 +166,11 @@ createServer(async (request, response) => {
   let found;
   try {
     found = await find(path);
+    if (!found && path.startsWith("/ski/")) {
+      response.writeHead(302, { Location: SKI_SITE + request.url, "Cache-Control": "no-store" });
+      response.end();
+      return;
+    }
     if (!found) {
       status = 404;
       const language = path.split("/")[1];
