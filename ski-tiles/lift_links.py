@@ -810,7 +810,18 @@ def lengths(
     for resort, types in by_resort({"lifts": lines.get("lifts", {})}, line_type).items():
         if types["lifts"]:
             out.setdefault(resort, {"lifts": {}, "slopes": {}})["lift_types"] = types["lifts"]
+    for resort, lit in by_resort({"slopes": lines.get("slopes", {})}, is_lit).items():
+        if lit["slopes"] and resort in out:
+            out[resort]["lit"] = sorted(lit["slopes"])
     return out
+
+
+def is_lit(fs: list[dict]) -> bool | None:
+    """True when at least half of a linked slope's length is mapped as lit (`piste:lit`), else None: a map without the
+    tag doesn't say the slope has no lights."""
+    total = sum(line_metres(f["c"]) for f in fs)
+    lit = sum(line_metres(f["c"]) for f in fs if f.get("lit") is True)
+    return True if lit and lit >= total / 2 else None
 
 
 def line_type(fs: list[dict]) -> str | None:
@@ -1061,7 +1072,8 @@ def length_summary(measured: dict) -> str:
     lifts = sum(len(r["lifts"]) for r in measured.values())
     slopes = sum(len(r["slopes"]) for r in measured.values())
     types = sum(len(r.get("lift_types", {})) for r in measured.values())
-    return f"measured {lifts} lifts and {slopes} slopes on the map, the type of {types} lifts"
+    lit = sum(len(r.get("lit", [])) for r in measured.values())
+    return f"measured {lifts} lifts and {slopes} slopes on the map, the type of {types} lifts; {lit} slopes are lit"
 
 
 def main() -> None:

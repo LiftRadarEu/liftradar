@@ -73,6 +73,14 @@ export type Difficulty = ("easy" | "intermediate" | "difficult" | "ski_route" | 
  */
 export type Colour = (("green" | "blue" | "red" | "black" | "yellow" | "orange" | "blue_red" | "red_black" | "black_blue" | "yellow_red") | null)
 export type Status1 = ("open" | "closed" | "preparation" | "unknown")
+/**
+ * True when the resort says it has lights (its list, the slope's name, or `night_skiing`); null when it doesn't say. Lights don't mean it's open tonight: see the evening sessions of `hours`
+ */
+export type Lit = (true | null)
+/**
+ * True when the slope is mapped as lit on OpenStreetMap; null says nothing
+ */
+export type MapLit = (true | null)
 export type LengthM1 = (number | null)
 /**
  * Its length on the map: its OpenStreetMap lines (OpenSkiData, © OpenStreetMap contributors, ODbL), measured along the slope by liftradar's weekly ski tiles, where they're matched to it; a slope's covers only its segments drawn as lines. Resorts often give longer slope lengths than their map
@@ -166,6 +174,8 @@ name: Name1
 difficulty: Difficulty
 colour: Colour
 status: Status1
+lit: Lit
+map_lit: MapLit
 length_m: LengthM1
 map_length_m: MapLengthM1
 map_bottom_m: MapBottomM1
