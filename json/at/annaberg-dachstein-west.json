@@ -15,7 +15,7 @@
   },
   "website": "https://www.dachstein.at",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:50.188637+01:00",
+  "fetched_at": "2026-12-23T09:41:08.680163+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 20,
+    "open": 21,
     "total": 21
   },
   "slopes": {
-    "open": 29,
+    "open": 31,
     "total": 52,
-    "open_km": 30.9,
+    "open_km": 32.0,
     "total_km": 51,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 2,
+      "open": 3,
       "total": 3
     },
     "chairlift": {
@@ -64,7 +64,7 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 9,
+      "open": 11,
       "total": 16,
       "open_km": null,
       "total_km": null,

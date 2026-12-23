@@ -15,7 +15,7 @@
   "website": "https://www.skigastein.com",
   "ski_region": "ski-amade",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:50.188893+01:00",
+  "fetched_at": "2026-12-23T09:41:08.680357+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 82,
@@ -31,9 +31,9 @@
     "total": 17
   },
   "slopes": {
-    "open": 20,
+    "open": 24,
     "total": 30,
-    "open_km": 58.2,
+    "open_km": 68.8,
     "total_km": 78,
     "open_km_estimated": false
   },
@@ -57,23 +57,23 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 9,
       "total": 11,
-      "open_km": 20.9,
+      "open_km": 27.0,
       "total_km": 33,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 13,
+      "open": 14,
       "total": 15,
-      "open_km": 37.3,
+      "open_km": 39.6,
       "total_km": 41,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": 2.2,
       "total_km": 4,
       "open_km_estimated": false
     },

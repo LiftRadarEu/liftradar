@@ -14,7 +14,7 @@
   },
   "website": "https://surnadal-alpinsenter.no/",
   "status": "closed",
-  "fetched_at": "2026-12-22T09:41:09.325492+01:00",
+  "fetched_at": "2026-12-23T09:41:05.109996+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -59,6 +59,8 @@
     }
   },
   "lifts_updated_at": "2025-03-21T12:09:59+01:00",
+  "details": "json/no/surnadal.details.json",
+  "lift_history": "history/no/surnadal.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-19",

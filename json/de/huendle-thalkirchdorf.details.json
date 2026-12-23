@@ -2,10 +2,25 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "huendle-thalkirchdorf",
   "country": "de",
-  "fetched_at": "2026-12-22T13:41:47.390720+01:00",
+  "fetched_at": "2026-12-23T09:41:05.108034+01:00",
   "updated_at": null,
   "source": "https://www.huendle-imberg.de/",
   "lifts": [
+    {
+      "id": "60b78dda4279e90012718029",
+      "ref": null,
+      "name": "Hündle Gondelbahn",
+      "type": "gondola",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 960,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 762,
+      "map_top_m": 1056,
+      "stations": null
+    },
     {
       "id": "60b78d689d71c30012efc15b",
       "ref": null,
@@ -34,21 +49,6 @@
       "top_m": null,
       "map_bottom_m": 921,
       "map_top_m": 1123,
-      "stations": null
-    },
-    {
-      "id": "60b78dda4279e90012718029",
-      "ref": null,
-      "name": "Hündle Gondelbahn",
-      "type": "gondola",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 960,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 762,
-      "map_top_m": 1056,
       "stations": null
     },
     {

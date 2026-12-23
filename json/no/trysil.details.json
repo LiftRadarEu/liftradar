@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "trysil",
   "country": "no",
-  "fetched_at": "2026-12-23T08:21:46.897109+01:00",
-  "updated_at": "2026-12-22T07:43:09+01:00",
+  "fetched_at": "2026-12-23T09:41:05.108790+01:00",
+  "updated_at": "2026-12-23T08:56:56+01:00",
   "source": "https://fnugg.no/trysil/",
   "lifts": [
     {
@@ -794,7 +794,7 @@
       "name": "60 - Barneområdet Eventyr",
       "difficulty": "easy",
       "colour": "green",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

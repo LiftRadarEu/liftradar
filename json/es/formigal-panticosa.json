@@ -16,7 +16,7 @@
   "website": "https://www.aramon.com/formigal-panticosa",
   "ski_region": "aramon",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.901759+01:00",
+  "fetched_at": "2026-12-23T09:41:05.111631+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 130,
@@ -101,23 +101,23 @@
     ]
   },
   "lifts": {
-    "open": 28,
+    "open": 26,
     "total": 36
   },
   "slopes": {
-    "open": 76,
+    "open": 75,
     "total": 139,
-    "open_km": 98.2,
+    "open_km": 97.0,
     "total_km": 182,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 9,
+      "open": 8,
       "total": 9
     },
     "chairlift": {
-      "open": 13,
+      "open": 12,
       "total": 18
     },
     "drag_lift": {
@@ -138,7 +138,7 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 36,
+      "open": 35,
       "total": 45,
       "open_km": null,
       "total_km": null,
@@ -166,7 +166,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:03:57+01:00",
+  "lifts_updated_at": "2026-12-23T09:18:55+01:00",
   "details": "json/es/formigal-panticosa.details.json",
   "lift_history": "history/es/formigal-panticosa.lifts.json",
   "season": null,

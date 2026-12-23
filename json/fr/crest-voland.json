@@ -14,13 +14,13 @@
   "website": "https://www.crestvoland.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.888091+01:00",
+  "fetched_at": "2026-12-23T09:41:05.103347+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 95,
     "valley_cm": 25,
-    "fresh_cm": 5,
-    "last_snowfall": "2026-12-22",
+    "fresh_cm": null,
+    "last_snowfall": null,
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
@@ -28,7 +28,7 @@
         "name": "Crest-Voland Village",
         "elevation_m": 1230,
         "depth_cm": 25,
-        "fresh_cm": 3,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -37,7 +37,7 @@
         "name": "Sommet mont Lachat",
         "elevation_m": 1650,
         "depth_cm": 95,
-        "fresh_cm": 5,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-di-fassa",
   "country": "it",
-  "fetched_at": "2026-12-23T08:21:46.881746+01:00",
-  "updated_at": "2026-12-22T09:21:18.901252+01:00",
+  "fetched_at": "2026-12-23T09:41:05.099487+01:00",
+  "updated_at": "2026-12-23T09:20:34.251461+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -890,7 +890,7 @@
       "name": "3-Tre var. agonistica",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 680,
       "map_length_m": 630,
       "map_bottom_m": 1815,
@@ -1490,7 +1490,7 @@
       "name": "Variante Super Red",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 327,
       "map_length_m": 470,
       "map_bottom_m": 2075,

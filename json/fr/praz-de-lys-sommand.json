@@ -16,11 +16,11 @@
   },
   "website": "https://www.prazdelys-sommand.com",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.888808+01:00",
+  "fetched_at": "2026-12-23T09:41:05.103776+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 65,
-    "valley_cm": 65,
+    "mountain_cm": 95,
+    "valley_cm": 95,
     "fresh_cm": null,
     "last_snowfall": "2026-12-21",
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "Haut Fleury",
         "elevation_m": 1970,
-        "depth_cm": 65,
+        "depth_cm": 95,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -38,7 +38,7 @@
       {
         "name": "Centre station",
         "elevation_m": 1450,
-        "depth_cm": 65,
+        "depth_cm": 95,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -51,9 +51,9 @@
     "total": 23
   },
   "slopes": {
-    "open": 40,
+    "open": 39,
     "total": 59,
-    "open_km": 46.1,
+    "open_km": 45.6,
     "total_km": 72,
     "open_km_estimated": true
   },
@@ -73,7 +73,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 30,
+      "open": 29,
       "total": 41,
       "open_km": null,
       "total_km": null,

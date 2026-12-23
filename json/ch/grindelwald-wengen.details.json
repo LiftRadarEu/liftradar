@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "grindelwald-wengen",
   "country": "ch",
-  "fetched_at": "2026-12-23T08:21:46.881438+01:00",
-  "updated_at": "2026-12-23T07:35:05+01:00",
+  "fetched_at": "2026-12-23T09:41:05.099298+01:00",
+  "updated_at": "2026-12-23T09:05:05+01:00",
   "source": "https://www.jungfrau.ch/",
   "lifts": [
     {
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "Gummi",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 690,
       "capacity_per_hour": null,

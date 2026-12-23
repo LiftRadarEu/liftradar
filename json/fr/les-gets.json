@@ -15,7 +15,7 @@
   "website": "https://www.lesgets.com",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.384322+01:00",
+  "fetched_at": "2026-12-23T09:41:05.103726+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -46,23 +46,23 @@
     ]
   },
   "lifts": {
-    "open": 17,
+    "open": 15,
     "total": 20
   },
   "slopes": {
-    "open": 19,
+    "open": 17,
     "total": 32,
-    "open_km": 41.2,
+    "open_km": 37.8,
     "total_km": 63,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 12,
+      "open": 11,
       "total": 12
     },
     "drag_lift": {
-      "open": 3,
+      "open": 2,
       "total": 6
     },
     "gondola": {
@@ -79,21 +79,21 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 5,
+      "open": 4,
       "total": 7,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 1,
       "total": 8,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T13:19:13+01:00",
+  "lifts_updated_at": "2026-12-23T09:39:01+01:00",
   "details": "json/fr/les-gets.details.json",
   "lift_history": "history/fr/les-gets.lifts.json",
   "season": {

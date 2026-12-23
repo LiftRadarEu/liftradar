@@ -13,12 +13,12 @@
   },
   "website": "https://www.skigeilo.no",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.897155+01:00",
+  "fetched_at": "2026-12-23T09:41:05.108819+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
     "valley_cm": 0,
-    "fresh_cm": 0,
+    "fresh_cm": 3,
     "last_snowfall": null,
     "condition": "Faste og fine forhold",
     "condition_type": "packed",
@@ -29,7 +29,7 @@
     "total": 20
   },
   "slopes": {
-    "open": 19,
+    "open": 22,
     "total": 46,
     "open_km": null,
     "total_km": 34,
@@ -55,14 +55,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 18,
       "total": 29,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 4,
       "total": 14,
       "open_km": null,
       "total_km": null,
@@ -76,7 +76,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T09:03:28+01:00",
+  "lifts_updated_at": "2026-12-23T08:53:42+01:00",
   "details": "json/no/geilo.details.json",
   "lift_history": "history/no/geilo.lifts.json",
   "season": {

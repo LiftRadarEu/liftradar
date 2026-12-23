@@ -15,11 +15,11 @@
   },
   "website": "https://www.ordinoarcalis.com/",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.396842+01:00",
-  "status_from": "2026-12-22T09:41:09.328625+01:00",
+  "fetched_at": "2026-12-23T09:41:05.112031+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 120,
+    "valley_cm": 70,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 10,
+    "open": 9,
     "total": 16
   },
   "slopes": {
-    "open": 16,
+    "open": 17,
     "total": 27,
-    "open_km": 20.8,
+    "open_km": 20.6,
     "total_km": 31,
     "open_km_estimated": true
   },
@@ -43,15 +43,15 @@
       "total": 2
     },
     "chairlift": {
-      "open": 3,
+      "open": 2,
       "total": 4
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 9
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
@@ -64,7 +64,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 7,
       "total": 11,
       "open_km": null,
       "total_km": null,
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T08:47:00+01:00",
+  "lifts_updated_at": "2026-12-23T09:31:00+01:00",
   "details": "json/ad/ordino-arcalis.details.json",
   "lift_history": "history/ad/ordino-arcalis.lifts.json",
   "season": {
@@ -116,17 +116,21 @@
   "source_details": {
     "conditions": [
       {
+        "url": "https://www.ordinoarcalis.com/",
+        "attribution_required": null
+      },
+      {
         "url": "https://www.meteo.ad/",
         "attribution_required": null
       }
     ],
     "resort_info": [
       {
-        "url": "https://www.ordinoarcalis.com/",
+        "url": "https://visitandorra.com/",
         "attribution_required": null
       },
       {
-        "url": "https://visitandorra.com/",
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

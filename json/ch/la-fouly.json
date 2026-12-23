@@ -15,7 +15,7 @@
   },
   "website": "https://www.saint-bernard.ch",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.880379+01:00",
+  "fetched_at": "2026-12-23T09:41:05.098681+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 95,
@@ -59,9 +59,9 @@
     "total": 4
   },
   "slopes": {
-    "open": 10,
+    "open": 12,
     "total": 13,
-    "open_km": 11.5,
+    "open_km": 14.3,
     "total_km": 15,
     "open_km_estimated": false
   },
@@ -102,14 +102,14 @@
       "open_km_estimated": false
     },
     "ski_route": {
-      "open": 1,
+      "open": 3,
       "total": 3,
-      "open_km": 1.0,
+      "open_km": 3.8,
       "total_km": 4,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:20:00+01:00",
+  "lifts_updated_at": "2026-12-23T09:30:00+01:00",
   "details": "json/ch/la-fouly.details.json",
   "lift_history": "history/ch/la-fouly.lifts.json",
   "season": null,

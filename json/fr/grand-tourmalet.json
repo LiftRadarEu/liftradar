@@ -15,7 +15,7 @@
   },
   "website": "https://www.tourmaletpicdumidi.com",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.889794+01:00",
+  "fetched_at": "2026-12-23T09:41:05.104350+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,15 +31,15 @@
     "total": 27
   },
   "slopes": {
-    "open": 15,
+    "open": 19,
     "total": 51,
-    "open_km": null,
+    "open_km": 39.5,
     "total_km": 100,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 2,
+      "open": 0,
       "total": 2
     },
     "carpet": {
@@ -47,7 +47,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 3,
+      "open": 5,
       "total": 13
     },
     "drag_lift": {
@@ -61,7 +61,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 14,
+      "open": 18,
       "total": 33,
       "open_km": null,
       "total_km": null,
@@ -82,7 +82,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:13:00+01:00",
+  "lifts_updated_at": "2026-12-23T09:33:00+01:00",
   "details": "json/fr/grand-tourmalet.details.json",
   "lift_history": "history/fr/grand-tourmalet.lifts.json",
   "season": {
@@ -131,6 +131,10 @@
     "resort_info": [
       {
         "url": "https://www.n-py.com/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

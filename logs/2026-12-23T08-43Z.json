@@ -1,0 +1,131 @@
+{
+  "time": "2026-12-23T09:43:36+01:00",
+  "resorts": [
+    {
+      "id": "praebichl",
+      "country": "at",
+      "status": "no_report",
+      "status_from": "2026-12-21T08:21:30.506610+01:00",
+      "errors": [
+        "status: ValueError: no 'Geöffnete Lifte' on the page (layout changed?)"
+      ]
+    },
+    {
+      "id": "tarvisio",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "sella-nevea",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=sella&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "zoncolan",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=zoncolan&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "forni-di-sopra",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=forni&day=today&type=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "sappada",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=sappada&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "piancavallo",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=piancavallo&day=today&type=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "cicmany",
+      "country": "sk",
+      "status": "no_report",
+      "status_from": "2026-12-20T11:43:46.525461+01:00",
+      "errors": [
+        "status: ValueError: unknown state 'veľmi dobré' (layout changed?)"
+      ]
+    },
+    {
+      "id": "salla",
+      "country": "fi",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Client error '403 Forbidden' for url 'https://ski.salla.fi/aukioloajat-talvi/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      ]
+    },
+    {
+      "id": "riksgransen",
+      "country": "se",
+      "status": "no_report",
+      "status_from": "2026-12-19T09:41:06.426746+01:00",
+      "errors": [
+        "status: HTTPStatusError: Client error '400 Bad Request' for url 'https://riksgransen.se/fjallstatus-snorapport/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "id": "bjorkliden",
+      "country": "se",
+      "status": "no_report",
+      "status_from": "2026-12-19T09:41:06.426769+01:00",
+      "errors": [
+        "status: HTTPStatusError: Client error '400 Bad Request' for url 'https://bjorkliden.com/snorapport-fjallstatus/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "id": "elatochori",
+      "country": "gr",
+      "status": "no_report",
+      "status_from": "2026-12-19T13:41:56.850552+01:00",
+      "errors": [
+        "status: ValueError: unknown state of 'Απόλλων': 'εκτός λειτουργίας' (layout changed?)"
+      ]
+    },
+    {
+      "id": "anilio",
+      "country": "gr",
+      "status": "no_report",
+      "status_from": "2026-12-20T08:21:45.833281+01:00",
+      "errors": [
+        "status: ValueError: unknown state ['status-ride'] of 'CD6-ΑΛΕΞΑΝΔΡΟΣ - 6-θέσιο εναέριο Lift' (layout changed?)"
+      ]
+    }
+  ],
+  "warnings": [
+    "fr/saint-colomban-des-villards: snow condition 'Faible enneigement, début de saison' has no type: add it to data/snow_conditions.json",
+    "kitzsteinhorn: no OpenStreetMap length for open slopes 40; open km undercounts",
+    "gerardmer: its report lists nothing since its opening day (2026-12-19): no_report",
+    "ischgl-silvretta-arena: open km 205.0 below the map's 206.0: the map's kept",
+    "neukirchen-bramberg-wildkogel: open km 69.2 take in a slope of 63500 m: left out",
+    "nauders: open km not estimated: the details have 17 slopes open, the report 18",
+    "nassfeld: open km not estimated: the details have 28 slopes open, the report 25"
+  ]
+}

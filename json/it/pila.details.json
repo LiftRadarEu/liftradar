@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "pila",
   "country": "it",
-  "fetched_at": "2026-12-23T08:21:46.882048+01:00",
-  "updated_at": "2026-12-22T08:30:00+01:00",
+  "fetched_at": "2026-12-23T09:41:05.099696+01:00",
+  "updated_at": "2026-12-23T08:00:00+01:00",
   "source": "https://pila.it/",
   "lifts": [
     {
@@ -575,7 +575,7 @@
       "name": "Snowpark",
       "difficulty": "other",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 620,
       "map_bottom_m": 2109,

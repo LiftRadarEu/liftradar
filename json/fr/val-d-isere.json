@@ -14,11 +14,11 @@
   "website": "https://www.valdisere.com",
   "linked_area": "tignes-val-d-isere",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.888026+01:00",
+  "fetched_at": "2026-12-23T09:41:05.103308+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 127,
-    "valley_cm": 66,
+    "valley_cm": 65,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": "Neige damée",
@@ -36,7 +36,7 @@
       {
         "name": "Station",
         "elevation_m": 1800,
-        "depth_cm": 66,
+        "depth_cm": 65,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Neige damée",
@@ -49,9 +49,9 @@
     "total": 37
   },
   "slopes": {
-    "open": 68,
+    "open": 66,
     "total": 79,
-    "open_km": 86.8,
+    "open_km": 83.0,
     "total_km": 100,
     "open_km_estimated": true
   },
@@ -90,9 +90,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 22,
+      "open": 20,
       "total": 24,
-      "open_km": 44.3,
+      "open_km": 39.1,
       "total_km": 49,
       "open_km_estimated": false
     },

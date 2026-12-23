@@ -2,11 +2,88 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "surnadal",
   "country": "no",
-  "fetched_at": "2026-12-22T13:41:47.393673+01:00",
-  "updated_at": null,
-  "source": null,
-  "lifts": null,
-  "slopes": null,
+  "fetched_at": "2026-12-23T09:41:05.109996+01:00",
+  "updated_at": "2025-03-21T12:09:59+01:00",
+  "source": "https://fnugg.no/surnadal/",
+  "lifts": [
+    {
+      "id": "lift-sterlia",
+      "ref": null,
+      "name": "Sæterlia",
+      "type": "other",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
+      "stations": null
+    }
+  ],
+  "slopes": [
+    {
+      "id": "slope-familielypa",
+      "ref": null,
+      "name": "Familieløypa",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-7-rn",
+      "ref": null,
+      "name": "7`rn",
+      "difficulty": "easy",
+      "colour": "green",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-hovedlypa",
+      "ref": null,
+      "name": "Hovedløypa",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-parken",
+      "ref": null,
+      "name": "Parken",
+      "difficulty": "easy",
+      "colour": "blue",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-11-rn",
+      "ref": null,
+      "name": "11`rn",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    }
+  ],
   "bottom": {
     "lat": 62.96507,
     "lon": 8.67968,

@@ -14,7 +14,7 @@
   },
   "website": "https://www.gresse-en-vercors.fr",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.891268+01:00",
+  "fetched_at": "2026-12-23T09:41:05.105262+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -30,11 +30,11 @@
     "total": 10
   },
   "slopes": {
-    "open": 1,
+    "open": 9,
     "total": 26,
-    "open_km": null,
+    "open_km": 4.1,
     "total_km": 13,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
@@ -52,7 +52,7 @@
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 1,
+      "open": 9,
       "total": 26,
       "open_km": null,
       "total_km": null,
@@ -95,6 +95,10 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
+        "attribution_required": null
+      },
+      {
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

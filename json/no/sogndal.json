@@ -15,15 +15,15 @@
   },
   "website": "https://www.sogndalskisenter.no/",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.897831+01:00",
+  "fetched_at": "2026-12-23T09:41:05.109184+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 25,
     "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Variable forhold",
-    "condition_type": "variable",
+    "condition": "Hardt og isete noen steder",
+    "condition_type": "hard",
     "stations": []
   },
   "lifts": {
@@ -63,7 +63,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T07:52:58+01:00",
+  "lifts_updated_at": "2026-12-23T08:37:05+01:00",
   "details": "json/no/sogndal.details.json",
   "lift_history": "history/no/sogndal.lifts.json",
   "season": {

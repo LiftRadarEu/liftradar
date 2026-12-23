@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "skiwelt",
   "country": "at",
-  "fetched_at": "2026-12-23T08:23:21.244805+01:00",
+  "fetched_at": "2026-12-23T09:42:39.199169+01:00",
   "updated_at": null,
   "source": "https://skimap.skiwelt.at/",
   "lifts": [
@@ -3731,7 +3731,7 @@
       "name": "Skiroute Schrandl",
       "difficulty": "ski_route",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 4683,
       "map_length_m": null,
       "map_bottom_m": null,

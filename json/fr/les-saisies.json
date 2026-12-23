@@ -12,11 +12,11 @@
   "website": "https://www.lessaisies.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.888069+01:00",
+  "fetched_at": "2026-12-23T09:41:05.103335+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
-    "valley_cm": 85,
+    "valley_cm": 82,
     "fresh_cm": 5,
     "last_snowfall": "2026-12-22",
     "condition": "Fraîche",
@@ -34,7 +34,7 @@
       {
         "name": "Col des Saisies",
         "elevation_m": 1650,
-        "depth_cm": 85,
+        "depth_cm": 82,
         "fresh_cm": 2,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -43,13 +43,13 @@
     ]
   },
   "lifts": {
-    "open": 28,
+    "open": 29,
     "total": 30
   },
   "slopes": {
     "open": 85,
     "total": 90,
-    "open_km": 79.7,
+    "open_km": 79.0,
     "total_km": 84,
     "open_km_estimated": true
   },
@@ -63,7 +63,7 @@
       "total": 15
     },
     "drag_lift": {
-      "open": 10,
+      "open": 11,
       "total": 12
     },
     "gondola": {
@@ -73,14 +73,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 63,
+      "open": 64,
       "total": 65,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 18,
+      "open": 17,
       "total": 20,
       "open_km": null,
       "total_km": null,

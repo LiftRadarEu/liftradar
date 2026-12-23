@@ -15,7 +15,7 @@
   },
   "website": "https://www.sappadaski.it",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.883051+01:00",
+  "fetched_at": "2026-12-23T09:41:05.100301+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -31,9 +31,9 @@
     "total": 8
   },
   "slopes": {
-    "open": 10,
+    "open": 8,
     "total": 16,
-    "open_km": 8.1,
+    "open_km": 6.6,
     "total_km": 15,
     "open_km_estimated": false
   },
@@ -56,9 +56,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 4,
       "total": 8,
-      "open_km": 4.7,
+      "open_km": 3.2,
       "total_km": 10,
       "open_km_estimated": false
     },
@@ -70,7 +70,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T08:42:08+01:00",
+  "lifts_updated_at": "2026-12-23T08:45:18+01:00",
   "details": "json/it/sappada.details.json",
   "lift_history": "history/it/sappada.lifts.json",
   "season": null,

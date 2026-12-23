@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "garmisch-classic",
   "country": "de",
-  "fetched_at": "2026-12-23T08:21:46.895522+01:00",
-  "updated_at": "2026-12-17T17:00:58+01:00",
+  "fetched_at": "2026-12-23T09:41:05.107828+01:00",
+  "updated_at": "2026-12-23T09:23:14+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -146,7 +146,7 @@
       "ref": null,
       "name": "C1 Übungslift",
       "type": "drag_lift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

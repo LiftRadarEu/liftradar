@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "kaimaktsalan",
   "country": "gr",
-  "fetched_at": "2026-12-23T08:21:46.902739+01:00",
+  "fetched_at": "2026-12-23T09:41:05.112231+01:00",
   "updated_at": null,
   "source": "https://kaimaktsalan.gr/",
   "lifts": [
@@ -188,6 +188,18 @@
       "name": "Πίστα 6",
       "difficulty": "intermediate",
       "colour": "red",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
+    },
+    {
+      "id": "slope-item",
+      "ref": null,
+      "name": "Αρχαρίων",
+      "difficulty": "other",
+      "colour": null,
       "status": "closed",
       "length_m": null,
       "map_length_m": null,

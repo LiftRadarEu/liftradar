@@ -2,25 +2,10 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "boi-taull",
   "country": "es",
-  "fetched_at": "2026-12-23T08:21:46.901471+01:00",
+  "fetched_at": "2026-12-23T09:41:05.111430+01:00",
   "updated_at": null,
   "source": "https://pirineu365.cat/",
   "lifts": [
-    {
-      "id": "lift-cinta-viuet",
-      "ref": null,
-      "name": "Cinta Viuet",
-      "type": "carpet",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": null,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null,
-      "stations": null
-    },
     {
       "id": "lift-cinta-neret",
       "ref": null,
@@ -49,6 +34,21 @@
       "top_m": null,
       "map_bottom_m": 2045,
       "map_top_m": 2064,
+      "stations": null
+    },
+    {
+      "id": "lift-cinta-viuet",
+      "ref": null,
+      "name": "Cinta Viuet",
+      "type": "other",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": null,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     },
     {

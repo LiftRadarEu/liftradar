@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "morzine",
   "country": "fr",
-  "fetched_at": "2026-12-22T13:41:47.384356+01:00",
-  "updated_at": "2026-12-22T13:19:13+01:00",
+  "fetched_at": "2026-12-23T09:41:05.103750+01:00",
+  "updated_at": "2026-12-23T09:39:01+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "TS des Mouilles",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": 736,
       "map_length_m": 740,
       "capacity_per_hour": 2400,

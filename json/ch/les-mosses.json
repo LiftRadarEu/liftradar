@@ -14,7 +14,7 @@
   },
   "website": "https://www.lesmosses.ch",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.880562+01:00",
+  "fetched_at": "2026-12-23T09:41:05.098788+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -54,13 +54,13 @@
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 9,
     "total": 14
   },
   "slopes": {
-    "open": 12,
+    "open": 14,
     "total": 24,
-    "open_km": 10.9,
+    "open_km": 13.2,
     "total_km": 26,
     "open_km_estimated": true
   },
@@ -70,15 +70,15 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 7,
+      "open": 8,
       "total": 13
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 8,
+      "open": 9,
       "total": 14,
-      "open_km": 8.6,
+      "open_km": 10.2,
       "total_km": 22,
       "open_km_estimated": false
     },
@@ -90,14 +90,14 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 3,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:03:00+01:00",
+  "lifts_updated_at": "2026-12-23T08:44:00+01:00",
   "details": "json/ch/les-mosses.details.json",
   "lift_history": "history/ch/les-mosses.lifts.json",
   "season": null,

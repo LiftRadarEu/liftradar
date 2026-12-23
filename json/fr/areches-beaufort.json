@@ -15,12 +15,12 @@
   },
   "website": "https://www.areches-beaufort.com",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.385270+01:00",
+  "fetched_at": "2026-12-23T09:41:05.104448+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 165,
     "valley_cm": 35,
-    "fresh_cm": 15,
+    "fresh_cm": 5,
     "last_snowfall": "2026-12-22",
     "condition": "Fraîche",
     "condition_type": "fresh",
@@ -29,7 +29,7 @@
         "name": "1200m",
         "elevation_m": 1200,
         "depth_cm": 35,
-        "fresh_cm": 15,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 14,
+    "open": 13,
     "total": 14
   },
   "slopes": {
-    "open": 30,
+    "open": 18,
     "total": 33,
-    "open_km": 43.3,
+    "open_km": 30.4,
     "total_km": 50,
     "open_km_estimated": true
   },
@@ -66,7 +66,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 8,
+      "open": 7,
       "total": 8
     },
     "gondola": {
@@ -76,28 +76,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 15,
+      "open": 9,
       "total": 16,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 12,
+      "open": 8,
       "total": 12,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 1,
       "total": 5,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T10:56:01.243000+01:00",
+  "lifts_updated_at": "2026-12-23T09:40:01.419000+01:00",
   "details": "json/fr/areches-beaufort.details.json",
   "lift_history": "history/fr/areches-beaufort.lifts.json",
   "season": {

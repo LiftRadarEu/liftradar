@@ -17,7 +17,7 @@
   },
   "website": "https://www.skiarlberg.at",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.879214+01:00",
+  "fetched_at": "2026-12-23T09:41:05.097978+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 185,
@@ -33,9 +33,9 @@
     "total": 85
   },
   "slopes": {
-    "open": 129,
+    "open": 151,
     "total": 203,
-    "open_km": 191.5,
+    "open_km": 229.2,
     "total_km": 293,
     "open_km_estimated": false
   },
@@ -55,30 +55,30 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 63,
+      "open": 70,
       "total": 76,
-      "open_km": 108.4,
+      "open_km": 122.2,
       "total_km": 124,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 24,
+      "open": 33,
       "total": 55,
-      "open_km": 39.6,
+      "open_km": 55.7,
       "total_km": 78,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 10,
+      "open": 11,
       "total": 18,
-      "open_km": 10.2,
+      "open_km": 10.7,
       "total_km": 25,
       "open_km_estimated": false
     },
     "ski_route": {
-      "open": 32,
+      "open": 37,
       "total": 54,
-      "open_km": 33.3,
+      "open_km": 40.6,
       "total_km": 66,
       "open_km_estimated": false
     }

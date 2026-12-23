@@ -14,7 +14,7 @@
   },
   "website": "https://www.meiringen-hasliberg.ch",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.880650+01:00",
+  "fetched_at": "2026-12-23T09:41:05.098839+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 63,
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 15,
+    "open": 14,
     "total": 16
   },
   "slopes": {
-    "open": 13,
+    "open": 10,
     "total": 23,
-    "open_km": 31.6,
+    "open_km": 23.1,
     "total_km": 61,
     "open_km_estimated": false
   },
@@ -61,7 +61,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 4,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
@@ -82,21 +82,21 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 7,
+      "open": 6,
       "total": 12,
-      "open_km": 16.5,
+      "open_km": 14.4,
       "total_km": 32,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 0,
       "total": 3,
-      "open_km": 6.4,
+      "open_km": 0.0,
       "total_km": 11,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-23T09:30:00+01:00",
   "details": "json/ch/meiringen-hasliberg.details.json",
   "lift_history": "history/ch/meiringen-hasliberg.lifts.json",
   "season": null,

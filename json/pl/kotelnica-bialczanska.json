@@ -15,7 +15,7 @@
   },
   "website": "https://bialkatatrzanska.pl",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.886851+01:00",
+  "fetched_at": "2026-12-23T09:41:05.102599+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 152,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 12,
+    "open": 13,
     "total": 22
   },
   "slopes": {
-    "open": 17,
+    "open": 18,
     "total": 28,
-    "open_km": 13.9,
+    "open_km": 14.3,
     "total_km": 21,
     "open_km_estimated": false
   },
@@ -47,15 +47,15 @@
       "total": 9
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 9
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 15,
+      "open": 16,
       "total": 23,
-      "open_km": 12.5,
+      "open_km": 12.9,
       "total_km": 17,
       "open_km_estimated": false
     },

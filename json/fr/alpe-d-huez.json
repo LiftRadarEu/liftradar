@@ -16,66 +16,66 @@
   },
   "website": "https://www.alpedhuez.com",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.385044+01:00",
+  "fetched_at": "2026-12-23T09:41:05.104283+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 190,
+    "mountain_cm": 200,
     "valley_cm": 81,
-    "fresh_cm": 13,
-    "last_snowfall": "2026-12-21",
-    "condition": "Fraiche",
-    "condition_type": "fresh",
+    "fresh_cm": 2,
+    "last_snowfall": "2026-12-22",
+    "condition": "Douce",
+    "condition_type": "packed",
     "stations": [
       {
         "name": "Alpe d'Huez",
         "elevation_m": 1800,
         "depth_cm": 116,
-        "fresh_cm": 5,
+        "fresh_cm": 2,
         "temperature_c": null,
-        "condition": "Fraiche",
-        "condition_type": "fresh"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "Pic Blanc",
         "elevation_m": 3300,
-        "depth_cm": 190,
-        "fresh_cm": 13,
+        "depth_cm": 200,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraiche",
-        "condition_type": "fresh"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "Villard",
         "elevation_m": 1650,
         "depth_cm": 50,
-        "fresh_cm": 8,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraiche",
-        "condition_type": "fresh"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "Auris",
         "elevation_m": 1600,
         "depth_cm": 30,
-        "fresh_cm": 2,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraiche",
-        "condition_type": "fresh"
+        "condition": "Dure",
+        "condition_type": "hard"
       },
       {
         "name": "Oz",
         "elevation_m": 1350,
         "depth_cm": 50,
-        "fresh_cm": 7,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraiche",
-        "condition_type": "fresh"
+        "condition": "Douce",
+        "condition_type": "packed"
       },
       {
         "name": "Vaujany – Montfrais",
         "elevation_m": 1250,
         "depth_cm": 81,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraiche",
         "condition_type": "fresh"
@@ -84,21 +84,21 @@
         "name": "Dôme des Rousses",
         "elevation_m": 2810,
         "depth_cm": 125,
-        "fresh_cm": 4,
+        "fresh_cm": null,
         "temperature_c": null,
-        "condition": "Fraiche",
-        "condition_type": "fresh"
+        "condition": "Douce",
+        "condition_type": "packed"
       }
     ]
   },
   "lifts": {
-    "open": 58,
+    "open": 59,
     "total": 61
   },
   "slopes": {
-    "open": 85,
+    "open": 88,
     "total": 108,
-    "open_km": 197.2,
+    "open_km": 192.0,
     "total_km": 250,
     "open_km_estimated": true
   },
@@ -124,27 +124,27 @@
       "total": 1
     },
     "gondola": {
-      "open": 12,
+      "open": 13,
       "total": 13
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 57,
+      "open": 61,
       "total": 67,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 19,
+      "open": 20,
       "total": 25,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 9,
+      "open": 7,
       "total": 16,
       "open_km": null,
       "total_km": null,

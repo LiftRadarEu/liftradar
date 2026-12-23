@@ -13,22 +13,22 @@
     "lon": 1.746
   },
   "website": "https://www.montsdolmes.ski",
-  "status": "closed",
-  "fetched_at": "2026-12-22T13:41:47.386285+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T09:41:05.105118+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 50,
+    "valley_cm": 40,
     "fresh_cm": null,
     "last_snowfall": "2026-12-21",
-    "condition": null,
-    "condition_type": null,
+    "condition": "Fraîche",
+    "condition_type": "fresh",
     "stations": [
       {
         "name": "Station",
         "elevation_m": 1450,
-        "depth_cm": 30,
-        "fresh_cm": 30,
+        "depth_cm": 40,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -37,7 +37,7 @@
         "name": "Col de Cadène",
         "elevation_m": 2000,
         "depth_cm": 50,
-        "fresh_cm": 50,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 11
   },
   "slopes": {
-    "open": 0,
+    "open": 6,
     "total": 21,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 21,
     "open_km_estimated": false
   },
@@ -61,34 +61,34 @@
       "total": 1
     },
     "drag_lift": {
-      "open": 0,
+      "open": 5,
       "total": 10
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 6,
       "total": 10,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T12:46:12.351000+01:00",
+  "lifts_updated_at": "2026-12-23T09:13:28.209000+01:00",
   "details": "json/fr/monts-d-olmes.details.json",
   "lift_history": "history/fr/monts-d-olmes.lifts.json",
   "season": {

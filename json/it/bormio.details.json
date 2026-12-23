@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bormio",
   "country": "it",
-  "fetched_at": "2026-12-23T08:21:46.882773+01:00",
-  "updated_at": "2026-12-23T08:15:00+01:00",
+  "fetched_at": "2026-12-23T09:41:05.100132+01:00",
+  "updated_at": "2026-12-23T09:35:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -386,7 +386,7 @@
       "name": "J S. Ambrogio",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 920,
       "map_bottom_m": 2202,

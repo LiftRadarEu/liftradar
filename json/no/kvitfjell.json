@@ -15,15 +15,15 @@
   },
   "website": "https://www.alpinco.com/no/kvitfjell",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.897283+01:00",
+  "fetched_at": "2026-12-23T09:41:05.108865+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
     "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Nysnø og nypreparert",
-    "condition_type": "fresh",
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -85,7 +85,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T09:49:53+01:00",
+  "lifts_updated_at": "2026-12-23T09:36:17+01:00",
   "details": "json/no/kvitfjell.details.json",
   "lift_history": "history/no/kvitfjell.lifts.json",
   "season": {

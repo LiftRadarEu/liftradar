@@ -15,7 +15,7 @@
   },
   "website": "https://www.puysaintvincent.com",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.888981+01:00",
+  "fetched_at": "2026-12-23T09:41:05.103881+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 164,
@@ -55,13 +55,13 @@
     ]
   },
   "lifts": {
-    "open": 11,
+    "open": 10,
     "total": 11
   },
   "slopes": {
-    "open": 36,
+    "open": 26,
     "total": 36,
-    "open_km": 75.0,
+    "open_km": 55.3,
     "total_km": 75,
     "open_km_estimated": true
   },
@@ -75,20 +75,20 @@
       "total": 8
     },
     "drag_lift": {
-      "open": 2,
+      "open": 1,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 22,
+      "open": 14,
       "total": 22,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 11,
+      "open": 9,
       "total": 11,
       "open_km": null,
       "total_km": null,

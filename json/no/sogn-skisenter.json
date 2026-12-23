@@ -14,24 +14,24 @@
     "lon": 7.215
   },
   "website": "https://www.sognskisenter.no",
-  "status": "open",
-  "fetched_at": "2026-12-22T08:21:49.094038+01:00",
+  "status": "no_report",
+  "fetched_at": "2026-12-23T09:41:05.109225+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 20,
-    "valley_cm": 30,
-    "fresh_cm": 0,
+    "mountain_cm": null,
+    "valley_cm": null,
+    "fresh_cm": null,
     "last_snowfall": null,
-    "condition": "Variable forhold",
-    "condition_type": "variable",
+    "condition": null,
+    "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 1,
+    "open": 0,
     "total": 4
   },
   "slopes": {
-    "open": 1,
+    "open": null,
     "total": 10,
     "open_km": null,
     "total_km": 13,
@@ -39,27 +39,31 @@
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 1,
-      "total": 4
+      "open": 0,
+      "total": 3
+    },
+    "other": {
+      "open": 0,
+      "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": null,
       "total": 7,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": null,
       "total": 2,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": null,
       "total": 1,
       "open_km": null,
       "total_km": null,
@@ -67,7 +71,6 @@
     }
   },
   "lifts_updated_at": "2026-12-08T20:24:23+01:00",
-  "details": "json/no/sogn-skisenter.details.json",
   "lift_history": "history/no/sogn-skisenter.lifts.json",
   "season": null,
   "avalanche": {

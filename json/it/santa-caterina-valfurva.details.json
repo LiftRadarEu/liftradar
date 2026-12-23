@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "santa-caterina-valfurva",
   "country": "it",
-  "fetched_at": "2026-12-23T08:21:46.882792+01:00",
-  "updated_at": "2026-12-19T09:35:00+01:00",
+  "fetched_at": "2026-12-23T09:41:05.100143+01:00",
+  "updated_at": "2026-12-23T09:23:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "S.Caterina - Mirtilla Land",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,
@@ -173,7 +173,7 @@
       "name": "Campo Scuola S. Caterina - Mirtilla Land",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

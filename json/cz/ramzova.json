@@ -15,7 +15,7 @@
   },
   "website": "https://www.bonera.cz",
   "status": "closed",
-  "fetched_at": "2026-12-22T13:41:47.382296+01:00",
+  "fetched_at": "2026-12-23T09:41:05.102256+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -81,7 +81,26 @@
   "details": "json/cz/ramzova.details.json",
   "lift_history": "history/cz/ramzova.lifts.json",
   "season": null,
-  "avalanche": null,
+  "avalanche": {
+    "region_id": "CZ-06",
+    "region": "Jeseníky",
+    "danger_level": 1,
+    "danger": "low",
+    "ratings": [
+      {
+        "level": "low",
+        "lower_bound": null,
+        "upper_bound": null,
+        "period": "all_day"
+      }
+    ],
+    "problems": [
+      "no_distanc_avalanche_problem"
+    ],
+    "published_at": "2026-12-23T08:08:00+01:00",
+    "valid_from": "2026-12-23T08:08:00+01:00",
+    "valid_until": "2026-12-24T08:08:00+01:00"
+  },
   "source_details": {
     "conditions": [
       {

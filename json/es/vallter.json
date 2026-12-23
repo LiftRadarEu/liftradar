@@ -15,7 +15,7 @@
   },
   "website": "https://pirineu365.cat/vallter/inici/",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.901409+01:00",
+  "fetched_at": "2026-12-23T09:41:05.111391+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -26,7 +26,10 @@
     "condition_type": "powder",
     "stations": []
   },
-  "lifts": null,
+  "lifts": {
+    "open": 4,
+    "total": 4
+  },
   "slopes": {
     "open": 3,
     "total": 14,
@@ -34,7 +37,16 @@
     "total_km": 12,
     "open_km_estimated": true
   },
-  "lifts_by_type": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 2,
+      "total": 2
+    },
+    "drag_lift": {
+      "open": 2,
+      "total": 2
+    }
+  },
   "slopes_by_difficulty": {
     "easy": {
       "open": 3,

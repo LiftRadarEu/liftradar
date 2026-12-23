@@ -18,13 +18,13 @@
   },
   "website": "https://www.chamonix.com",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.888598+01:00",
+  "fetched_at": "2026-12-23T09:41:05.103651+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 300,
     "valley_cm": 5,
-    "fresh_cm": 6,
-    "last_snowfall": "2026-12-23",
+    "fresh_cm": null,
+    "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
@@ -95,7 +95,7 @@
         "name": "Grands Montets",
         "elevation_m": 2765,
         "depth_cm": 290,
-        "fresh_cm": 6,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -103,13 +103,13 @@
     ]
   },
   "lifts": {
-    "open": 57,
+    "open": 58,
     "total": 65
   },
   "slopes": {
-    "open": 95,
+    "open": 96,
     "total": 124,
-    "open_km": 104.9,
+    "open_km": 105.8,
     "total_km": 139,
     "open_km_estimated": true
   },
@@ -123,7 +123,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 19,
+      "open": 20,
       "total": 21
     },
     "drag_lift": {
@@ -145,7 +145,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 48,
+      "open": 49,
       "total": 58,
       "open_km": null,
       "total_km": null,

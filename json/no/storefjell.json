@@ -14,24 +14,24 @@
     "lon": 8.9676
   },
   "website": "https://storefjell.no/storefjell-skisenter/",
-  "status": "no_report",
-  "fetched_at": "2026-12-22T09:41:09.324544+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T09:41:05.109412+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 50,
     "valley_cm": null,
-    "fresh_cm": null,
+    "fresh_cm": 3,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "Nysnø og nypreparert",
+    "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 1,
     "total": 3
   },
   "slopes": {
-    "open": null,
+    "open": 1,
     "total": 9,
     "open_km": null,
     "total_km": 8,
@@ -39,27 +39,29 @@
   },
   "lifts_by_type": {
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 3
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": null,
+      "open": 1,
       "total": 5,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": null,
+      "open": 0,
       "total": 4,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-04-18T01:01:55+02:00",
+  "lifts_updated_at": "2026-12-23T09:30:41+01:00",
+  "details": "json/no/storefjell.details.json",
+  "lift_history": "history/no/storefjell.lifts.json",
   "season": null,
   "avalanche": {
     "region_id": "NO-3032",

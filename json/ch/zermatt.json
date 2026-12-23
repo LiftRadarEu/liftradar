@@ -15,7 +15,7 @@
   "website": "https://www.matterhornparadise.ch",
   "linked_area": "matterhorn-ski-paradise",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.377768+01:00",
+  "fetched_at": "2026-12-23T09:41:05.099223+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 62,
@@ -50,9 +50,9 @@
     "total": 36
   },
   "slopes": {
-    "open": 41,
+    "open": 43,
     "total": 88,
-    "open_km": 115.6,
+    "open_km": 118.2,
     "total_km": 200,
     "open_km_estimated": true
   },
@@ -91,16 +91,16 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 33,
+      "open": 34,
       "total": 51,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 2,
       "total": 8,
-      "open_km": 0.9,
+      "open_km": 1.5,
       "total_km": 9,
       "open_km_estimated": false
     },
@@ -112,7 +112,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T13:41:00+01:00",
+  "lifts_updated_at": "2026-12-23T09:41:00+01:00",
   "details": "json/ch/zermatt.details.json",
   "lift_history": "history/ch/zermatt.lifts.json",
   "season": null,

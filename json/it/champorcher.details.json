@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "champorcher",
   "country": "it",
-  "fetched_at": "2026-12-23T08:21:46.882108+01:00",
-  "updated_at": "2026-12-22T12:50:00+01:00",
+  "fetched_at": "2026-12-23T09:41:05.099734+01:00",
+  "updated_at": "2026-12-23T08:40:00+01:00",
   "source": "https://www.lovevda.it/",
   "lifts": [
     {
@@ -275,7 +275,7 @@
       "name": "L8 DEL BOSCO",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 580,
       "map_bottom_m": 1811,

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "feldberg",
   "country": "de",
-  "fetched_at": "2026-12-23T08:21:46.895498+01:00",
-  "updated_at": "2026-12-23T07:51:40+01:00",
+  "fetched_at": "2026-12-23T09:41:05.107814+01:00",
+  "updated_at": "2026-12-23T09:09:21+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -161,7 +161,7 @@
       "ref": null,
       "name": "C Resilift II",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 360,
       "capacity_per_hour": null,
@@ -236,7 +236,7 @@
       "ref": null,
       "name": "Förderband Seebuck II",
       "type": "carpet",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

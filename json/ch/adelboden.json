@@ -18,7 +18,7 @@
   "linked_area": "adelboden-lenk",
   "ski_region": "skiregion-adelboden-lenk",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.879558+01:00",
+  "fetched_at": "2026-12-23T09:41:05.098180+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 79,
@@ -44,9 +44,9 @@
     "total": 12
   },
   "slopes": {
-    "open": 25,
+    "open": 24,
     "total": 40,
-    "open_km": 35.0,
+    "open_km": 33.2,
     "total_km": 56,
     "open_km_estimated": false
   },
@@ -73,9 +73,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 16,
+      "open": 15,
       "total": 21,
-      "open_km": 19.4,
+      "open_km": 17.6,
       "total_km": 26,
       "open_km_estimated": false
     },
@@ -101,7 +101,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-23T09:30:00+01:00",
   "details": "json/ch/adelboden.details.json",
   "lift_history": "history/ch/adelboden.lifts.json",
   "season": null,

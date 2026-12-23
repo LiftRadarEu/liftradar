@@ -17,15 +17,15 @@
   },
   "website": "https://visitrauland.com/rauland-skisenter/",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.897333+01:00",
+  "fetched_at": "2026-12-23T09:41:05.108890+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
     "valley_cm": null,
-    "fresh_cm": 10,
+    "fresh_cm": 3,
     "last_snowfall": null,
-    "condition": "Deilig vårsnø",
-    "condition_type": "spring",
+    "condition": "Nysnø og nypreparert",
+    "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
@@ -76,7 +76,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T09:20:24+01:00",
+  "lifts_updated_at": "2026-12-23T09:17:37+01:00",
   "details": "json/no/rauland.details.json",
   "lift_history": "history/no/rauland.lifts.json",
   "season": {

@@ -17,7 +17,7 @@
   "website": "https://www.schoeneben.it",
   "ski_region": "suedtirol-skiarena",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.883094+01:00",
+  "fetched_at": "2026-12-23T09:41:05.100326+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -29,13 +29,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 10,
+    "open": 11,
     "total": 11
   },
   "slopes": {
-    "open": 14,
+    "open": 15,
     "total": 15,
-    "open_km": 63.6,
+    "open_km": 65.0,
     "total_km": 65,
     "open_km_estimated": true
   },
@@ -49,7 +49,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "gondola": {
@@ -59,7 +59,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 7,
       "total": 7,
       "open_km": null,
       "total_km": null,
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T14:25:55+01:00",
+  "lifts_updated_at": "2026-12-23T08:55:11+01:00",
   "details": "json/it/schoeneben-haideralm.details.json",
   "lift_history": "history/it/schoeneben-haideralm.lifts.json",
   "season": null,

@@ -15,7 +15,7 @@
   },
   "website": "https://www.ledevoluy.com",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.889007+01:00",
+  "fetched_at": "2026-12-23T09:41:05.103895+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -55,13 +55,13 @@
     ]
   },
   "lifts": {
-    "open": 12,
+    "open": 19,
     "total": 22
   },
   "slopes": {
-    "open": 36,
+    "open": 49,
     "total": 55,
-    "open_km": 68.8,
+    "open_km": 93.8,
     "total_km": 100,
     "open_km_estimated": true
   },
@@ -71,11 +71,11 @@
       "total": 2
     },
     "chairlift": {
-      "open": 5,
+      "open": 3,
       "total": 5
     },
     "drag_lift": {
-      "open": 4,
+      "open": 13,
       "total": 14
     },
     "gondola": {
@@ -85,14 +85,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 27,
+      "open": 35,
       "total": 35,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 9,
+      "open": 14,
       "total": 14,
       "open_km": null,
       "total_km": null,

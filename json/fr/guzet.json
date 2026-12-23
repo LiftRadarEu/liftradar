@@ -14,63 +14,84 @@
     "lon": 1.3021
   },
   "website": "https://www.guzet.ski",
-  "status": "closed",
-  "fetched_at": "2026-12-22T09:41:09.317105+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T09:41:05.104779+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
-    "fresh_cm": null,
-    "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
-    "stations": []
+    "mountain_cm": 60,
+    "valley_cm": 40,
+    "fresh_cm": 60,
+    "last_snowfall": "2026-12-22",
+    "condition": "Fraîche",
+    "condition_type": "fresh",
+    "stations": [
+      {
+        "name": "Guzet 1400",
+        "elevation_m": 1400,
+        "depth_cm": 40,
+        "fresh_cm": 40,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      },
+      {
+        "name": "Le Freychet 2100",
+        "elevation_m": 2100,
+        "depth_cm": 60,
+        "fresh_cm": 60,
+        "temperature_c": null,
+        "condition": "Fraîche",
+        "condition_type": "fresh"
+      }
+    ]
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 13
   },
   "slopes": {
-    "open": 0,
+    "open": 8,
     "total": 31,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 40,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 4
     },
     "drag_lift": {
-      "open": 0,
+      "open": 2,
       "total": 9
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 6,
       "total": 17,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 2,
       "total": 10,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-16T14:29:18.582000+01:00",
+  "lifts_updated_at": "2026-12-23T09:29:58.055000+01:00",
+  "details": "json/fr/guzet.details.json",
+  "lift_history": "history/fr/guzet.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-19",
