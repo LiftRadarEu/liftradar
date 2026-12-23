@@ -1134,6 +1134,9 @@ button.fav:focus-visible {
 .flag[data-country="ro"] {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2' preserveAspectRatio='none'%3E%3Cpath fill='%23002b7f' d='M0 0h1v2H0z'/%3E%3Cpath fill='%23fcd116' d='M1 0h1v2H1z'/%3E%3Cpath fill='%23ce1126' d='M2 0h1v2H2z'/%3E%3C/svg%3E");
 }
+.flag[data-country="rs"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 6' preserveAspectRatio='none'%3E%3Cpath fill='%23c6363c' d='M0 0h9v2H0z'/%3E%3Cpath fill='%230c4076' d='M0 2h9v2H0z'/%3E%3Cpath fill='%23fff' d='M0 4h9v2H0z'/%3E%3Cpath fill='%23c6363c' stroke='%23fff' stroke-width='.2' d='M2.1 1.7h2v1.6q0 .9-1 1.3q-1-.4-1-1.3z'/%3E%3Cpath fill='%23fff' d='M2.95 2.1h.3v2.1h-.3zM2.4 2.9h1.4v.3H2.4z'/%3E%3Cpath fill='%23edb92e' d='M2.5 1.6V1l.3.3.3-.4.3.4.3-.3v.6z'/%3E%3C/svg%3E");
+}
 .flag[data-country="se"] {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10' preserveAspectRatio='none'%3E%3Cpath fill='%23006aa7' d='M0 0h16v10H0z'/%3E%3Cpath fill='%23fecc02' d='M5 0h2v10H5zM0 4h16v2H0z'/%3E%3C/svg%3E");
 }
