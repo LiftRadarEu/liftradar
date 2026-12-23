@@ -86,6 +86,70 @@ export type Source = (string | null)
  * When it was read there, for one read by hand; null for the source's, read on every run
  */
 export type Checked = (string | null)
+/**
+ * @minItems 1
+ */
+export type Sessions = [Session, ...(Session)[]]
+/**
+ * `evening` for a session of its own that starts at 15:30 or later (night skiing, mostly); a `day` one can run into the evening too
+ */
+export type Kind = ("day" | "evening")
+/**
+ * The days of the week it holds for; null when the source names none: every day, or the day of the report
+ */
+export type Days = ([("mon" | "tue" | "wed" | "thu" | "fri" | "sat" | "sun"), ...(("mon" | "tue" | "wed" | "thu" | "fri" | "sat" | "sun"))[]] | null)
+/**
+ * Local time
+ */
+export type From = string
+/**
+ * Local time
+ */
+export type To = string
+/**
+ * The page it was read from, where it isn't the hours' own `source` (night skiing often has its own page)
+ */
+export type Source1 = (string | null)
+export type Date1 = string
+/**
+ * Null when it's closed that day
+ */
+export type From1 = (string | null)
+export type To1 = (string | null)
+/**
+ * The next two weeks' dates with other hours, which replace that day's sessions
+ */
+export type SpecialDays = SpecialDay[]
+/**
+ * The page it was read from, for what we read by hand from the resort's site; null for what the report's own source gives (`source_details`)
+ */
+export type Source2 = (string | null)
+/**
+ * When it was read there, for what we read by hand; null for the source's
+ */
+export type Checked1 = (string | null)
+/**
+ * Experimental, may change without notice: the resort's sledge runs; not counted in `slopes`. Empty when it has none, null when we don't know
+ */
+export type SledRuns = (SledRun[] | null)
+export type Name2 = string
+/**
+ * unknown when the source doesn't say, or for a run we read by hand
+ */
+export type Status1 = ("open" | "closed" | "unknown")
+export type LengthM = (number | null)
+/**
+ * Whether it's lit; null when the source doesn't say
+ */
+export type Lit = (boolean | null)
+/**
+ * The page it was read from, for what we read by hand from the resort's site; null for what the report's own source gives (`source_details`)
+ */
+export type Source3 = (string | null)
+/**
+ * When it was read there, for what we read by hand; null for the source's
+ */
+export type Checked2 = (string | null)
 export type RegionId = string
 export type Region1 = string
 export type DangerLevel = (number | null)
@@ -139,6 +203,11 @@ lift_history?: LiftHistory
  * Experimental, may change without notice: the season's first and last day as the resort announced them (its source's, or read by hand from its site); null when neither is known
  */
 season: (Season | null)
+/**
+ * Experimental, may change without notice: when the lifts run, as the resort gives it (its source's, or read by hand from its site); null when we don't know
+ */
+hours: (Hours | null)
+sled_runs: SledRuns
 avalanche: (Avalanche | null)
 source_details: SourceDetails
 }
@@ -209,6 +278,44 @@ export interface SeasonDay {
 date: Date
 source: Source
 checked: Checked
+}
+/**
+ * The lifts' hours in the current part of the season, as the resort gives them: a plan, not whether they run.
+ */
+export interface Hours {
+sessions: Sessions
+special_days: SpecialDays
+source: Source2
+checked: Checked1
+}
+/**
+ * When the lifts run, on the days it holds for.
+ */
+export interface Session {
+kind: Kind
+days: Days
+from: From
+to: To
+source: Source1
+}
+/**
+ * A date with hours of its own: a holiday, a day it's closed.
+ */
+export interface SpecialDay {
+date: Date1
+from: From1
+to: To1
+}
+/**
+ * A sledge (toboggan) run on snow.
+ */
+export interface SledRun {
+name: Name2
+status: Status1
+length_m: LengthM
+lit: Lit
+source: Source3
+checked: Checked2
 }
 /**
  * The avalanche bulletin for the resort's warning region (micro-region).
