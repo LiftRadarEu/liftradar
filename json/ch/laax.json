@@ -15,7 +15,7 @@
   },
   "website": "https://www.flimslaax.com",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.098711+01:00",
+  "fetched_at": "2026-12-23T13:41:45.089900+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 125,
@@ -59,9 +59,9 @@
     "total": 32
   },
   "slopes": {
-    "open": 65,
+    "open": 56,
     "total": 145,
-    "open_km": 78.6,
+    "open_km": 65.2,
     "total_km": 216,
     "open_km_estimated": true
   },
@@ -79,45 +79,45 @@
       "total": 9
     },
     "funicular": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "gondola": {
-      "open": 12,
+      "open": 11,
       "total": 13
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 41,
+      "open": 40,
       "total": 81,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 21,
+      "open": 15,
       "total": 44,
-      "open_km": 28.4,
+      "open_km": 21.5,
       "total_km": 75,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 1,
       "total": 8,
-      "open_km": 2.8,
+      "open_km": 1.2,
       "total_km": 17,
       "open_km_estimated": false
     },
     "ski_route": {
-      "open": 1,
+      "open": 0,
       "total": 12,
-      "open_km": 2.8,
+      "open_km": 0.0,
       "total_km": 34,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:34:00+01:00",
+  "lifts_updated_at": "2026-12-23T12:59:00+01:00",
   "details": "json/ch/laax.details.json",
   "lift_history": "history/ch/laax.lifts.json",
   "season": {

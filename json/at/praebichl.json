@@ -14,9 +14,9 @@
     "lon": 14.9472
   },
   "website": "https://www.praebichl.at/",
-  "status": "no_report",
-  "fetched_at": "2026-12-23T09:41:05.097868+01:00",
-  "status_from": "2026-12-21T08:21:30.506610+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T13:41:45.088796+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -27,7 +27,7 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 7
   },
   "slopes": {

@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alta-badia",
   "country": "it",
-  "fetched_at": "2026-12-23T08:21:46.881685+01:00",
-  "updated_at": "2026-12-22T21:20:35.087515+01:00",
+  "fetched_at": "2026-12-23T13:41:45.090919+01:00",
+  "updated_at": "2026-12-23T11:21:08.484510+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -2178,12 +2178,24 @@
       "map_top_m": 2028
     },
     {
+      "id": "urn:odhactivitypoi:dss:slope:3_215747",
+      "ref": null,
+      "name": "Seggiovia Pralongiá",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "closed",
+      "length_m": 651,
+      "map_length_m": 600,
+      "map_bottom_m": 1948,
+      "map_top_m": 2020
+    },
+    {
       "id": "urn:odhactivitypoi:dss:slope:3_64461768",
       "ref": null,
       "name": "Seggiovia Pralongiá",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1290,
       "map_length_m": 1410,
       "map_bottom_m": 1711,
@@ -2200,18 +2212,6 @@
       "map_length_m": 730,
       "map_bottom_m": 1761,
       "map_top_m": 1897
-    },
-    {
-      "id": "urn:odhactivitypoi:dss:slope:3_215747",
-      "ref": null,
-      "name": "Seggiovia Pralongiá",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "closed",
-      "length_m": 651,
-      "map_length_m": 600,
-      "map_bottom_m": 1948,
-      "map_top_m": 2020
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:3_215748",

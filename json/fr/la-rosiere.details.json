@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-rosiere",
   "country": "fr",
-  "fetched_at": "2026-12-23T09:41:05.104408+01:00",
+  "fetched_at": "2026-12-23T13:41:45.097543+01:00",
   "updated_at": null,
   "source": "https://www.larosiere.ski/",
   "lifts": [
@@ -41,7 +41,7 @@
       "ref": null,
       "name": "TSD FORT",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1390,
       "capacity_per_hour": null,

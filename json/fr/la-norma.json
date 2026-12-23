@@ -14,7 +14,7 @@
   "website": "https://www.la-norma.fr",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103499+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096288+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 13,
+    "open": 12,
     "total": 13
   },
   "slopes": {
-    "open": 29,
+    "open": 28,
     "total": 30,
-    "open_km": 61.1,
+    "open_km": 58.0,
     "total_km": 65,
     "open_km_estimated": true
   },
@@ -65,7 +65,7 @@
       "total": 5
     },
     "drag_lift": {
-      "open": 6,
+      "open": 5,
       "total": 6
     },
     "gondola": {
@@ -82,7 +82,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 12,
+      "open": 11,
       "total": 13,
       "open_km": null,
       "total_km": null,

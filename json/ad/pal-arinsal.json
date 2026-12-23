@@ -16,7 +16,7 @@
   },
   "website": "https://www.palarinsal.com/",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.902454+01:00",
+  "fetched_at": "2026-12-23T13:41:45.107694+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -32,9 +32,9 @@
     "total": 25
   },
   "slopes": {
-    "open": 30,
+    "open": 31,
     "total": 47,
-    "open_km": 43.3,
+    "open_km": 44.6,
     "total_km": 63,
     "open_km_estimated": true
   },
@@ -58,14 +58,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 19,
+      "open": 21,
       "total": 26,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 9,
       "total": 17,
       "open_km": null,
       "total_km": null,
@@ -79,7 +79,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:15:00+01:00",
+  "lifts_updated_at": "2026-12-23T13:34:00+01:00",
   "details": "json/ad/pal-arinsal.details.json",
   "lift_history": "history/ad/pal-arinsal.lifts.json",
   "season": {

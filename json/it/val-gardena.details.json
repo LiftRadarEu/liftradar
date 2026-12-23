@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "val-gardena",
   "country": "it",
-  "fetched_at": "2026-12-23T09:41:05.099461+01:00",
+  "fetched_at": "2026-12-23T13:41:45.090935+01:00",
   "updated_at": "2026-12-23T09:00:09.271871+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
@@ -1563,18 +1563,6 @@
       "map_top_m": null
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:4_216114",
-      "ref": null,
-      "name": "Dantercepies",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 700,
-      "map_length_m": 710,
-      "map_bottom_m": 2138,
-      "map_top_m": 2289
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:4_216112",
       "ref": null,
       "name": "Dantercepies",
@@ -1585,6 +1573,18 @@
       "map_length_m": 710,
       "map_bottom_m": 1939,
       "map_top_m": 2120
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:4_216114",
+      "ref": null,
+      "name": "Dantercepies",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 700,
+      "map_length_m": 710,
+      "map_bottom_m": 2138,
+      "map_top_m": 2289
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_216113",
@@ -1599,18 +1599,6 @@
       "map_top_m": 1675
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:4_71489779",
-      "ref": null,
-      "name": "Dantercepies-Verbindung",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 20,
-      "map_length_m": 3660,
-      "map_bottom_m": 1561,
-      "map_top_m": 2294
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:4_71460569",
       "ref": null,
       "name": "Dantercepies-Verbindung",
@@ -1621,6 +1609,18 @@
       "map_length_m": 640,
       "map_bottom_m": 1812,
       "map_top_m": 1962
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:4_71489779",
+      "ref": null,
+      "name": "Dantercepies-Verbindung",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 20,
+      "map_length_m": 3660,
+      "map_bottom_m": 1561,
+      "map_top_m": 2294
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_216115",
@@ -2379,18 +2379,6 @@
       "map_top_m": 2453
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:4_216110",
-      "ref": null,
-      "name": "Sef",
-      "difficulty": "easy",
-      "colour": null,
-      "status": "open",
-      "length_m": 450,
-      "map_length_m": null,
-      "map_bottom_m": null,
-      "map_top_m": null
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:4_216107",
       "ref": null,
       "name": "Sef",
@@ -2401,6 +2389,18 @@
       "map_length_m": 1810,
       "map_bottom_m": 1870,
       "map_top_m": 2159
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:4_216110",
+      "ref": null,
+      "name": "Sef",
+      "difficulty": "easy",
+      "colour": null,
+      "status": "open",
+      "length_m": 450,
+      "map_length_m": null,
+      "map_bottom_m": null,
+      "map_top_m": null
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_612312",
@@ -2535,18 +2535,6 @@
       "map_top_m": 1658
     },
     {
-      "id": "urn:odhactivitypoi:dss:slope:4_216098",
-      "ref": null,
-      "name": "Val Setus",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "open",
-      "length_m": 400,
-      "map_length_m": 370,
-      "map_bottom_m": 2235,
-      "map_top_m": 2284
-    },
-    {
       "id": "urn:odhactivitypoi:dss:slope:4_216219",
       "ref": null,
       "name": "Val Setus",
@@ -2557,6 +2545,18 @@
       "map_length_m": 660,
       "map_bottom_m": 2119,
       "map_top_m": 2252
+    },
+    {
+      "id": "urn:odhactivitypoi:dss:slope:4_216098",
+      "ref": null,
+      "name": "Val Setus",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": 400,
+      "map_length_m": 370,
+      "map_bottom_m": 2235,
+      "map_top_m": 2284
     },
     {
       "id": "urn:odhactivitypoi:dss:slope:4_216220",

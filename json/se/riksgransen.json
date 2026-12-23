@@ -13,8 +13,8 @@
   },
   "website": "https://riksgransen.se/",
   "status": "no_report",
-  "fetched_at": "2026-12-23T08:21:46.899768+01:00",
-  "status_from": "2026-12-19T09:41:06.426746+01:00",
+  "fetched_at": "2026-12-23T13:41:45.105491+01:00",
+  "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
@@ -68,11 +68,16 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-09-30T15:28:00+02:00",
+  "lifts_updated_at": "2026-06-19T09:40:35+02:00",
   "season": null,
   "avalanche": null,
   "source_details": {
-    "conditions": [],
+    "conditions": [
+      {
+        "url": "https://riksgransen.se/",
+        "attribution_required": null
+      }
+    ],
     "resort_info": []
   }
 }

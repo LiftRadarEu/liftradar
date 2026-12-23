@@ -18,7 +18,7 @@
   "website": "https://www.gitschberg-jochtal.com",
   "ski_region": "dolomiti-superski",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.881930+01:00",
+  "fetched_at": "2026-12-23T13:41:45.091115+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -82,7 +82,7 @@
   "slopes": {
     "open": 23,
     "total": 31,
-    "open_km": 48.1,
+    "open_km": 45.7,
     "total_km": 55,
     "open_km_estimated": true
   },
@@ -102,16 +102,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 11,
+      "open": 10,
       "total": 15,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 11,
       "total": 13,
-      "open_km": 27.1,
+      "open_km": 27.6,
       "total_km": 29,
       "open_km_estimated": false
     },
@@ -123,7 +123,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T17:20:13.695897+01:00",
+  "lifts_updated_at": "2026-12-23T13:20:33.447835+01:00",
   "details": "json/it/gitschberg-jochtal.details.json",
   "lift_history": "history/it/gitschberg-jochtal.lifts.json",
   "season": {

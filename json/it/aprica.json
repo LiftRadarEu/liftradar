@@ -13,7 +13,7 @@
   },
   "website": "https://www.apricaonline.com/",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.883159+01:00",
+  "fetched_at": "2026-12-23T13:41:45.092116+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -25,11 +25,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 13,
+    "open": 14,
     "total": 15
   },
   "slopes": {
-    "open": 19,
+    "open": 21,
     "total": 32,
     "open_km": null,
     "total_km": null,
@@ -45,7 +45,7 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 5
     },
     "gondola": {
@@ -55,16 +55,16 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 9,
+      "open": 10,
       "total": 12,
-      "open_km": 21.2,
+      "open_km": 22.2,
       "total_km": 24,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 9,
+      "open": 10,
       "total": 11,
-      "open_km": 10.2,
+      "open_km": 12.0,
       "total_km": 14,
       "open_km_estimated": false
     },

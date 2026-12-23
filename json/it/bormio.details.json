@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "bormio",
   "country": "it",
-  "fetched_at": "2026-12-23T09:41:05.100132+01:00",
-  "updated_at": "2026-12-23T09:35:00+01:00",
+  "fetched_at": "2026-12-23T13:41:45.091794+01:00",
+  "updated_at": "2026-12-23T13:40:00+01:00",
   "source": "https://www.bormio.eu/",
   "lifts": [
     {
@@ -188,6 +188,18 @@
     }
   ],
   "slopes": [
+    {
+      "id": "slope-a1-cervi",
+      "ref": null,
+      "name": "A1 Cervi",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1780,
+      "map_bottom_m": 1420,
+      "map_top_m": 1789
+    },
     {
       "id": "slope-c4-bimbi-al-sole",
       "ref": null,
@@ -482,7 +494,7 @@
       "name": "F1 Praimont",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 560,
       "map_bottom_m": 2538,

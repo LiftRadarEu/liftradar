@@ -15,11 +15,11 @@
   "website": "https://www.grand-massif.com",
   "linked_area": "grand-massif",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103705+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096565+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 112,
-    "valley_cm": 16,
+    "mountain_cm": 113,
+    "valley_cm": 5,
     "fresh_cm": null,
     "last_snowfall": "2026-12-21",
     "condition": "Douce",
@@ -28,7 +28,7 @@
       {
         "name": "MORILLON LES ESSERTS",
         "elevation_m": 1077,
-        "depth_cm": 16,
+        "depth_cm": 5,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Douce",
@@ -37,7 +37,7 @@
       {
         "name": "SAIRON",
         "elevation_m": 1714,
-        "depth_cm": 112,
+        "depth_cm": 113,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Douce",
@@ -50,9 +50,9 @@
     "total": 9
   },
   "slopes": {
-    "open": 12,
+    "open": 11,
     "total": 23,
-    "open_km": 16.6,
+    "open_km": 15.5,
     "total_km": 32,
     "open_km_estimated": true
   },
@@ -83,7 +83,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 3,
       "total": 5,
       "open_km": null,
       "total_km": null,

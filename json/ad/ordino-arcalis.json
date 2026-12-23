@@ -15,7 +15,7 @@
   },
   "website": "https://www.ordinoarcalis.com/",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.112031+01:00",
+  "fetched_at": "2026-12-23T13:41:45.107678+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 9,
+    "open": 11,
     "total": 16
   },
   "slopes": {
-    "open": 17,
+    "open": 18,
     "total": 27,
-    "open_km": 20.6,
+    "open_km": 21.9,
     "total_km": 31,
     "open_km_estimated": true
   },
@@ -43,7 +43,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
@@ -51,13 +51,13 @@
       "total": 9
     },
     "gondola": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 10,
+      "open": 11,
       "total": 14,
       "open_km": null,
       "total_km": null,
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:31:00+01:00",
+  "lifts_updated_at": "2026-12-23T13:15:00+01:00",
   "details": "json/ad/ordino-arcalis.details.json",
   "lift_history": "history/ad/ordino-arcalis.lifts.json",
   "season": {

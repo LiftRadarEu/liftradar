@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "la-thuile",
   "country": "it",
-  "fetched_at": "2026-12-23T08:21:46.882029+01:00",
+  "fetched_at": "2026-12-23T13:41:45.091199+01:00",
   "updated_at": null,
   "source": "https://www.lathuile.it/",
   "lifts": [
@@ -653,7 +653,7 @@
       "name": "8 - Primavera",
       "difficulty": "intermediate",
       "colour": "red",
-      "status": "closed",
+      "status": "open",
       "length_m": 7000,
       "map_length_m": 1390,
       "map_bottom_m": 2126,

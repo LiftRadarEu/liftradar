@@ -12,7 +12,7 @@
   "website": "https://www.lessaisies.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103335+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096069+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
@@ -47,9 +47,9 @@
     "total": 30
   },
   "slopes": {
-    "open": 85,
+    "open": 86,
     "total": 90,
-    "open_km": 79.0,
+    "open_km": 80.8,
     "total_km": 84,
     "open_km_estimated": true
   },
@@ -73,21 +73,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 64,
+      "open": 63,
       "total": 65,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 17,
+      "open": 18,
       "total": 20,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 5,
       "total": 5,
       "open_km": null,
       "total_km": null,

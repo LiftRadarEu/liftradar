@@ -16,7 +16,7 @@
   "website": "https://www.aramon.com/formigal-panticosa",
   "ski_region": "aramon",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.111631+01:00",
+  "fetched_at": "2026-12-23T13:41:45.107109+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 130,
@@ -101,13 +101,13 @@
     ]
   },
   "lifts": {
-    "open": 26,
+    "open": 29,
     "total": 36
   },
   "slopes": {
-    "open": 75,
+    "open": 78,
     "total": 139,
-    "open_km": 97.0,
+    "open_km": 100.6,
     "total_km": 182,
     "open_km_estimated": true
   },
@@ -117,11 +117,11 @@
       "total": 9
     },
     "chairlift": {
-      "open": 12,
+      "open": 14,
       "total": 18
     },
     "drag_lift": {
-      "open": 5,
+      "open": 6,
       "total": 8
     },
     "gondola": {
@@ -138,14 +138,14 @@
       "open_km_estimated": false
     },
     "easy": {
-      "open": 35,
+      "open": 36,
       "total": 45,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 30,
+      "open": 31,
       "total": 50,
       "open_km": null,
       "total_km": null,
@@ -159,14 +159,14 @@
       "open_km_estimated": false
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:18:55+01:00",
+  "lifts_updated_at": "2026-12-23T12:12:28+01:00",
   "details": "json/es/formigal-panticosa.details.json",
   "lift_history": "history/es/formigal-panticosa.lifts.json",
   "season": null,

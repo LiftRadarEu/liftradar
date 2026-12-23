@@ -13,7 +13,7 @@
   },
   "website": "https://www.cauterets.com",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.104310+01:00",
+  "fetched_at": "2026-12-23T13:41:45.097411+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 115,
@@ -35,13 +35,13 @@
     ]
   },
   "lifts": {
-    "open": 9,
+    "open": 10,
     "total": 11
   },
   "slopes": {
-    "open": 16,
+    "open": 18,
     "total": 23,
-    "open_km": 26.6,
+    "open_km": 28.8,
     "total_km": 36,
     "open_km_estimated": true
   },
@@ -51,7 +51,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 2,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
@@ -72,21 +72,21 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 5,
       "total": 8,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 2,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:30:01.676000+01:00",
+  "lifts_updated_at": "2026-12-23T11:42:36.716000+01:00",
   "details": "json/fr/cauterets.details.json",
   "lift_history": "history/fr/cauterets.lifts.json",
   "season": null,

@@ -14,7 +14,7 @@
   "website": "https://www.chatel.com",
   "linked_area": "portes-du-soleil",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103740+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096616+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 26,
+    "open": 27,
     "total": 30
   },
   "slopes": {
-    "open": 11,
+    "open": 13,
     "total": 17,
-    "open_km": 77.0,
+    "open_km": 86.3,
     "total_km": 120,
     "open_km_estimated": true
   },
@@ -65,7 +65,7 @@
       "total": 13
     },
     "drag_lift": {
-      "open": 11,
+      "open": 12,
       "total": 15
     },
     "gondola": {
@@ -75,14 +75,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 7,
       "total": 8,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 5,
       "total": 6,
       "open_km": null,
       "total_km": null,
@@ -96,7 +96,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:39:01+01:00",
+  "lifts_updated_at": "2026-12-23T12:45:48+01:00",
   "details": "json/fr/chatel.details.json",
   "lift_history": "history/fr/chatel.lifts.json",
   "season": {

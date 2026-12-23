@@ -13,12 +13,12 @@
     "lon": 18.5222
   },
   "website": "https://www.cicmany-ski.sk",
-  "status": "no_report",
-  "fetched_at": "2026-12-23T08:21:46.893752+01:00",
-  "status_from": "2026-12-20T11:43:46.525461+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T13:41:45.100676+01:00",
+  "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 65,
+    "valley_cm": 50,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -26,32 +26,33 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 3,
     "total": 5
   },
   "slopes": {
-    "open": null,
+    "open": 2,
     "total": 4,
-    "open_km": null,
+    "open_km": 1.2,
     "total_km": 5,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 3,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": null,
+      "open": 2,
       "total": 4,
-      "open_km": null,
+      "open_km": 1.2,
       "total_km": 4,
       "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
+  "details": "json/sk/cicmany.details.json",
   "lift_history": "history/sk/cicmany.lifts.json",
   "season": null,
   "avalanche": null,

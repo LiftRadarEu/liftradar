@@ -14,11 +14,11 @@
     "lon": 2.8469
   },
   "website": "https://www.aubrac-laguiole.com/fr/loisirs-et-activites/en-hiver/la-station-de-ski-de-laguiole",
-  "status": "closed",
-  "fetched_at": "2026-12-23T09:41:05.104257+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T13:41:45.097309+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 10,
+    "mountain_cm": 15,
     "valley_cm": 10,
     "fresh_cm": null,
     "last_snowfall": "2026-12-20",
@@ -28,7 +28,7 @@
       {
         "name": "Le Bouyssou (haut des pistes)",
         "elevation_m": 1407,
-        "depth_cm": 10,
+        "depth_cm": 15,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
@@ -46,46 +46,48 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 6,
     "total": 9
   },
   "slopes": {
-    "open": 0,
+    "open": 7,
     "total": 15,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 9,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 6,
       "total": 9
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 6,
       "total": 9,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
   "lifts_updated_at": null,
+  "details": "json/fr/laguiole.details.json",
+  "lift_history": "history/fr/laguiole.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {

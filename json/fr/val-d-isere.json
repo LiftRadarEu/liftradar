@@ -14,7 +14,7 @@
   "website": "https://www.valdisere.com",
   "linked_area": "tignes-val-d-isere",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103308+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096034+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 127,
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 37,
+    "open": 34,
     "total": 37
   },
   "slopes": {
-    "open": 66,
+    "open": 68,
     "total": 79,
-    "open_km": 83.0,
+    "open_km": 86.8,
     "total_km": 100,
     "open_km_estimated": true
   },
@@ -65,11 +65,11 @@
       "total": 3
     },
     "chairlift": {
-      "open": 19,
+      "open": 18,
       "total": 19
     },
     "drag_lift": {
-      "open": 9,
+      "open": 7,
       "total": 9
     },
     "funicular": {
@@ -90,9 +90,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 20,
+      "open": 22,
       "total": 24,
-      "open_km": 39.1,
+      "open_km": 44.3,
       "total_km": 49,
       "open_km_estimated": false
     },

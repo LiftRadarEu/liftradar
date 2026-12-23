@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "obersaxen-mundaun",
   "country": "ch",
-  "fetched_at": "2026-12-23T09:41:05.098907+01:00",
-  "updated_at": "2026-12-23T09:30:00+01:00",
+  "fetched_at": "2026-12-23T13:41:45.090169+01:00",
+  "updated_at": "2026-12-23T13:30:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -247,18 +247,18 @@
       "stations": null
     },
     {
-      "id": "lift-c3-vella",
+      "id": "lift-c3-ponylift-vella",
       "ref": null,
-      "name": "C3 • Vella",
+      "name": "C3 • Ponylift Vella",
       "type": "drag_lift",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 190,
+      "map_length_m": null,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 1264,
-      "map_top_m": 1303,
+      "map_bottom_m": null,
+      "map_top_m": null,
       "stations": null
     }
   ],

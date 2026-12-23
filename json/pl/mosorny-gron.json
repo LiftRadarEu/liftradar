@@ -15,12 +15,12 @@
     "lon": 19.5579
   },
   "website": "https://www.pkl.pl",
-  "status": "closed",
-  "fetched_at": "2026-12-23T09:41:05.102513+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T13:41:45.094965+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 60,
+    "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -28,19 +28,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 1,
     "total": 1
   },
   "slopes": {
-    "open": 0,
+    "open": 1,
     "total": 3,
-    "open_km": 0.0,
+    "open_km": 1.4,
     "total_km": 7,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
@@ -53,9 +53,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": 1.4,
       "total_km": 7,
       "open_km_estimated": false
     }

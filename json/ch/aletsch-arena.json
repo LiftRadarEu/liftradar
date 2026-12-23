@@ -16,11 +16,11 @@
   },
   "website": "https://www.aletscharena.ch",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.099335+01:00",
+  "fetched_at": "2026-12-23T13:41:45.090771+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 83,
-    "valley_cm": null,
+    "valley_cm": 77,
     "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
@@ -30,6 +30,15 @@
         "name": "Flesch (SLF)",
         "elevation_m": 2500,
         "depth_cm": 83,
+        "fresh_cm": 0,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Kühboden (SLF)",
+        "elevation_m": 2210,
+        "depth_cm": 77,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -111,7 +120,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:40:00+01:00",
+  "lifts_updated_at": "2026-12-23T13:40:00+01:00",
   "details": "json/ch/aletsch-arena.details.json",
   "lift_history": "history/ch/aletsch-arena.lifts.json",
   "season": null,

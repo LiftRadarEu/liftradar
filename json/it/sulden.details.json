@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "sulden",
   "country": "it",
-  "fetched_at": "2026-12-23T09:41:05.099984+01:00",
-  "updated_at": "2026-12-23T09:30:11+01:00",
+  "fetched_at": "2026-12-23T13:41:45.091598+01:00",
+  "updated_at": "2026-12-23T09:55:55+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -251,7 +251,7 @@
       "name": "3 Beltovo",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1800,
       "map_length_m": 1180,
       "map_bottom_m": 2820,

@@ -14,21 +14,21 @@
   },
   "website": "https://www.lesstationsdeladrome.fr/stations/lus-la-jarjatte/",
   "status": "closed",
-  "fetched_at": "2026-12-23T09:41:05.104190+01:00",
+  "fetched_at": "2026-12-23T13:41:45.097222+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
     "fresh_cm": null,
-    "last_snowfall": "2026-12-22",
+    "last_snowfall": "2026-12-23",
     "condition": null,
     "condition_type": null,
     "stations": [
       {
         "name": "Lus la Jarjatte - Station",
         "elevation_m": 1180,
-        "depth_cm": 14,
-        "fresh_cm": 4,
+        "depth_cm": 20,
+        "fresh_cm": 6,
         "temperature_c": null,
         "condition": "Humide",
         "condition_type": "wet"
@@ -36,8 +36,8 @@
       {
         "name": "Lus la Jarjatte - Haut de station",
         "elevation_m": 1521,
-        "depth_cm": 19,
-        "fresh_cm": 4,
+        "depth_cm": 25,
+        "fresh_cm": 6,
         "temperature_c": null,
         "condition": "De printemps",
         "condition_type": "spring"

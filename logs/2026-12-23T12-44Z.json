@@ -1,0 +1,64 @@
+{
+  "time": "2026-12-23T13:44:00+01:00",
+  "resorts": [
+    {
+      "id": "tarvisio",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "sella-nevea",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=sella&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "zoncolan",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=zoncolan&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "forni-di-sopra",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=forni&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "sappada",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=sappada&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    },
+    {
+      "id": "piancavallo",
+      "country": "it",
+      "status": "open",
+      "status_from": null,
+      "errors": [
+        "status: HTTPStatusError: Server error '522 <none>' for url 'https://www.turismofvg.it/montagna/infoneve?hub=piancavallo&day=today&type=4'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/522"
+      ]
+    }
+  ],
+  "warnings": [
+    "kitzsteinhorn: no OpenStreetMap length for open slopes 40; open km undercounts",
+    "neukirchen-bramberg-wildkogel: open km 69.2 take in a slope of 63500 m: left out",
+    "nassfeld: open km not estimated: the details have 31 slopes open, the report 26"
+  ]
+}

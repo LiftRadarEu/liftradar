@@ -15,7 +15,7 @@
   },
   "website": "https://storefjell.no/storefjell-skisenter/",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.109412+01:00",
+  "fetched_at": "2026-12-23T13:41:45.104217+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -62,7 +62,18 @@
   "lifts_updated_at": "2026-12-23T09:30:41+01:00",
   "details": "json/no/storefjell.details.json",
   "lift_history": "history/no/storefjell.lifts.json",
-  "season": null,
+  "season": {
+    "opens": {
+      "date": "2026-12-23",
+      "source": null,
+      "checked": null
+    },
+    "closes": {
+      "date": "2027-04-11",
+      "source": null,
+      "checked": null
+    }
+  },
   "avalanche": {
     "region_id": "NO-3032",
     "region": "Hallingdal",

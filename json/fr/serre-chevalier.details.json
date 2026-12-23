@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "serre-chevalier",
   "country": "fr",
-  "fetched_at": "2026-12-23T09:41:05.104422+01:00",
-  "updated_at": "2026-12-23T09:34:47.265000+01:00",
+  "fetched_at": "2026-12-23T13:41:45.097561+01:00",
+  "updated_at": "2026-12-23T11:30:01.387000+01:00",
   "source": "https://www.serre-chevalier.com/",
   "lifts": [
     {
@@ -56,7 +56,7 @@
       "ref": null,
       "name": "Télécabine PROREL 1",
       "type": "gondola",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1250,
       "capacity_per_hour": null,
@@ -326,7 +326,7 @@
       "ref": null,
       "name": "Téléski PRE RATIER 1",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

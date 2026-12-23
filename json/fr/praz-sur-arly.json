@@ -11,16 +11,16 @@
   },
   "website": "https://www.prazsurarly.com",
   "linked_area": "espace-diamant",
-  "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.888135+01:00",
+  "status": "closed",
+  "fetched_at": "2026-12-23T13:41:45.096119+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 120,
-    "valley_cm": 10,
+    "mountain_cm": null,
+    "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-20",
-    "condition": "Fraîche",
-    "condition_type": "fresh",
+    "condition": null,
+    "condition_type": null,
     "stations": [
       {
         "name": "ND de Bellecombe",
@@ -61,45 +61,45 @@
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 0,
     "total": 11
   },
   "slopes": {
-    "open": 11,
+    "open": 0,
     "total": 26,
-    "open_km": 14.7,
+    "open_km": 0.0,
     "total_km": 34,
-    "open_km_estimated": true
+    "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 2,
+      "open": 0,
       "total": 3
     },
     "drag_lift": {
-      "open": 4,
+      "open": 0,
       "total": 8
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 0,
       "total": 16,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 6,
+      "open": 0,
       "total": 9,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": null,
+      "open_km": 0.0,
       "total_km": null,
       "open_km_estimated": false
     }
@@ -153,10 +153,6 @@
     "resort_info": [
       {
         "url": "https://openskimap.org/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

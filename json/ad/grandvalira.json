@@ -18,7 +18,7 @@
   },
   "website": "https://www.grandvalira.com/",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.112018+01:00",
+  "fetched_at": "2026-12-23T13:41:45.107659+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -30,13 +30,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 52,
+    "open": 55,
     "total": 73
   },
   "slopes": {
-    "open": 68,
+    "open": 76,
     "total": 140,
-    "open_km": 124.1,
+    "open_km": 133.0,
     "total_km": 215,
     "open_km_estimated": true
   },
@@ -46,11 +46,11 @@
       "total": 8
     },
     "chairlift": {
-      "open": 23,
+      "open": 25,
       "total": 29
     },
     "drag_lift": {
-      "open": 18,
+      "open": 19,
       "total": 31
     },
     "gondola": {
@@ -60,28 +60,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 53,
+      "open": 59,
       "total": 76,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 13,
+      "open": 14,
       "total": 44,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 20,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:39:00+01:00",
+  "lifts_updated_at": "2026-12-23T12:41:00+01:00",
   "details": "json/ad/grandvalira.details.json",
   "lift_history": "history/ad/grandvalira.lifts.json",
   "season": {

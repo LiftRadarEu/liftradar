@@ -13,16 +13,16 @@
     "lon": 6.0858
   },
   "website": "https://www.champsaur-valgaudemar.com/hiver/ski-et-neige/les-stations/laye/",
-  "status": "closed",
-  "fetched_at": "2026-12-23T09:41:05.105563+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T13:41:45.099038+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 45,
+    "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": "2026-12-09",
-    "condition": null,
-    "condition_type": null,
+    "condition": "hard",
+    "condition_type": "hard",
     "stations": [
       {
         "name": "Bas station",
@@ -45,19 +45,19 @@
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 6
   },
   "slopes": {
-    "open": 0,
+    "open": 1,
     "total": 10,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 9,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
@@ -67,28 +67,28 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 1,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:49:40.862000+01:00",
+  "lifts_updated_at": "2026-12-23T11:12:47.361000+01:00",
   "details": "json/fr/laye.details.json",
   "lift_history": "history/fr/laye.lifts.json",
   "season": null,

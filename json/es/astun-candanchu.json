@@ -15,7 +15,7 @@
   },
   "website": "https://astuncandanchu.com",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.111459+01:00",
+  "fetched_at": "2026-12-23T13:41:45.106915+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 140,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 18,
+    "open": 19,
     "total": 38
   },
   "slopes": {
-    "open": 56,
+    "open": 54,
     "total": 116,
-    "open_km": 47.1,
+    "open_km": 44.0,
     "total_km": 101,
     "open_km_estimated": false
   },
@@ -43,19 +43,19 @@
       "total": 6
     },
     "chairlift": {
-      "open": 5,
+      "open": 4,
       "total": 12
     },
     "drag_lift": {
-      "open": 10,
+      "open": 12,
       "total": 20
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 40,
+      "open": 38,
       "total": 49,
-      "open_km": 30.4,
+      "open_km": 27.3,
       "total_km": 38,
       "open_km_estimated": false
     },
@@ -74,7 +74,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:08:48+01:00",
+  "lifts_updated_at": "2026-12-23T13:18:49+01:00",
   "details": "json/es/astun-candanchu.details.json",
   "lift_history": "history/es/astun-candanchu.lifts.json",
   "season": null,

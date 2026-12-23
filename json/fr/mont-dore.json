@@ -15,7 +15,7 @@
   },
   "website": "https://lemontdore.fr",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.104084+01:00",
+  "fetched_at": "2026-12-23T13:41:45.097083+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 5,
     "total": 14
   },
   "slopes": {
-    "open": 10,
+    "open": 11,
     "total": 36,
-    "open_km": 4.7,
+    "open_km": 5.2,
     "total_km": 16,
     "open_km_estimated": true
   },
@@ -62,30 +62,30 @@
       "total": 1
     },
     "carpet": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 3
     },
     "drag_lift": {
-      "open": 1,
+      "open": 2,
       "total": 9
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 9,
+      "open": 8,
       "total": 26,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 3,
       "total": 6,
-      "open_km": 0.8,
+      "open_km": 2.1,
       "total_km": 5,
       "open_km_estimated": false
     },

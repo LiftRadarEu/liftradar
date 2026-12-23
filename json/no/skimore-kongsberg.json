@@ -15,7 +15,7 @@
   },
   "website": "https://kongsberg.skimore.no",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.110070+01:00",
+  "fetched_at": "2026-12-23T13:41:45.105117+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 3,
+    "open": 4,
     "total": 5
   },
   "slopes": {
-    "open": 7,
+    "open": 8,
     "total": 9,
-    "open_km": 8.3,
+    "open_km": 8.8,
     "total_km": 10,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "other": {
-      "open": 3,
+      "open": 4,
       "total": 5
     }
   },
@@ -59,7 +59,7 @@
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 2,
+      "open": 3,
       "total": 3,
       "open_km": null,
       "total_km": null,

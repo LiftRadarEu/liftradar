@@ -13,7 +13,7 @@
   },
   "website": "https://www.lapierrestmartin.com",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103996+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096962+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -44,40 +44,40 @@
     ]
   },
   "lifts": {
-    "open": 8,
+    "open": 6,
     "total": 11
   },
   "slopes": {
-    "open": 21,
+    "open": 16,
     "total": 26,
-    "open_km": 32.5,
+    "open_km": 26.1,
     "total_km": 37,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
-      "open": 4,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
-      "open": 3,
+      "open": 1,
       "total": 5
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 17,
+      "open": 13,
       "total": 18,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 2,
       "total": 6,
       "open_km": null,
       "total_km": null,

@@ -14,8 +14,8 @@
   },
   "website": "https://www.aramon.com/javalambre",
   "ski_region": "aramon",
-  "status": "closed",
-  "fetched_at": "2026-12-23T09:41:05.111643+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T13:41:45.107123+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,19 +27,56 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
-    "total": 9
+    "open": 5,
+    "total": 8
   },
   "slopes": {
-    "open": 0,
-    "total": 13,
+    "open": 8,
+    "total": 18,
     "open_km": null,
     "total_km": 15,
     "open_km_estimated": false
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": "2026-04-05T16:38:00+02:00",
+  "lifts_by_type": {
+    "carpet": {
+      "open": 1,
+      "total": 1
+    },
+    "chairlift": {
+      "open": 1,
+      "total": 3
+    },
+    "drag_lift": {
+      "open": 3,
+      "total": 4
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 8,
+      "total": 14,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 0,
+      "total": 1,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "ski_route": {
+      "open": 0,
+      "total": 3,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-23T11:10:00+01:00",
+  "details": "json/es/javalambre.details.json",
+  "lift_history": "history/es/javalambre.lifts.json",
   "season": null,
   "avalanche": null,
   "source_details": {

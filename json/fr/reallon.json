@@ -14,7 +14,7 @@
   },
   "website": "https://www.reallon-ski.com/",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.105248+01:00",
+  "fetched_at": "2026-12-23T13:41:45.098647+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
@@ -54,7 +54,7 @@
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 4,
     "total": 7
   },
   "slopes": {
@@ -74,7 +74,7 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 4
     }
   },
@@ -108,7 +108,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:00:01.779000+01:00",
+  "lifts_updated_at": "2026-12-23T10:47:00.014000+01:00",
   "details": "json/fr/reallon.details.json",
   "lift_history": "history/fr/reallon.lifts.json",
   "season": null,

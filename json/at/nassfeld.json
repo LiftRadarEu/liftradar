@@ -15,7 +15,7 @@
   },
   "website": "https://www.nassfeld.at",
   "status": "open",
-  "fetched_at": "2026-12-23T08:22:53.321919+01:00",
+  "fetched_at": "2026-12-23T13:42:41.420914+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 110,
@@ -31,8 +31,8 @@
     "total": 29
   },
   "slopes": {
-    "open": 25,
-    "total": 38,
+    "open": 26,
+    "total": 36,
     "open_km": null,
     "total_km": 110,
     "open_km_estimated": false
@@ -58,15 +58,15 @@
   "slopes_by_difficulty": {
     "easy": {
       "open": 7,
-      "total": 14,
+      "total": 12,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 18,
+      "open": 19,
       "total": 24,
-      "open_km": 42.1,
+      "open_km": 43.6,
       "total_km": 51,
       "open_km_estimated": false
     }

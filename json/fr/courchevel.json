@@ -16,7 +16,7 @@
   "website": "https://www.courchevel.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103206+01:00",
+  "fetched_at": "2026-12-23T13:41:45.095903+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 119,
@@ -47,13 +47,13 @@
     ]
   },
   "lifts": {
-    "open": 47,
+    "open": 49,
     "total": 57
   },
   "slopes": {
-    "open": 98,
+    "open": 97,
     "total": 114,
-    "open_km": 135.2,
+    "open_km": 134.5,
     "total_km": 150,
     "open_km_estimated": true
   },
@@ -67,21 +67,21 @@
       "total": 11
     },
     "chairlift": {
-      "open": 13,
+      "open": 15,
       "total": 16
     },
     "drag_lift": {
-      "open": 18,
+      "open": 17,
       "total": 20
     },
     "gondola": {
-      "open": 8,
+      "open": 9,
       "total": 9
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 58,
+      "open": 57,
       "total": 62,
       "open_km": null,
       "total_km": null,

@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "le-grand-bornand",
   "country": "fr",
-  "fetched_at": "2026-12-23T09:41:05.103590+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096409+01:00",
   "updated_at": null,
   "source": "https://www.lumiplan.com/",
   "lifts": [
@@ -818,7 +818,7 @@
     {
       "id": "9431",
       "ref": null,
-      "name": "ESPACE DEBUTANTS",
+      "name": "ESPACE DEBUTANTS LES RAICHES",
       "difficulty": "easy",
       "colour": "green",
       "status": "open",
@@ -965,7 +965,7 @@
       "name": "LA FREERIDE",
       "difficulty": "difficult",
       "colour": "black",
-      "status": "open",
+      "status": "closed",
       "length_m": 1365,
       "map_length_m": 430,
       "map_bottom_m": 1698,

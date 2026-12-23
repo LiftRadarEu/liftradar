@@ -18,7 +18,7 @@
   },
   "website": "https://www.queyras-montagne.com",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.889032+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096840+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 20,
@@ -103,11 +103,11 @@
     ]
   },
   "lifts": {
-    "open": 24,
+    "open": 25,
     "total": 32
   },
   "slopes": {
-    "open": 45,
+    "open": 48,
     "total": 77,
     "open_km": null,
     "total_km": 125,
@@ -123,7 +123,7 @@
       "total": 5
     },
     "drag_lift": {
-      "open": 16,
+      "open": 17,
       "total": 24
     }
   },
@@ -136,7 +136,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 15,
+      "open": 18,
       "total": 30,
       "open_km": null,
       "total_km": null,

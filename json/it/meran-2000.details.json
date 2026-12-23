@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "meran-2000",
   "country": "it",
-  "fetched_at": "2026-12-23T09:41:05.099997+01:00",
-  "updated_at": "2026-12-22T16:53:44+01:00",
+  "fetched_at": "2026-12-23T13:41:45.091619+01:00",
+  "updated_at": "2026-12-23T12:49:19+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -101,7 +101,7 @@
       "ref": null,
       "name": "Chairlift Kesselberg",
       "type": "chairlift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 1810,
       "capacity_per_hour": null,

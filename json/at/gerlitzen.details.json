@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "gerlitzen",
   "country": "at",
-  "fetched_at": "2026-12-23T08:22:33.932504+01:00",
-  "updated_at": "2026-12-23T00:01:52+01:00",
+  "fetched_at": "2026-12-23T13:42:25.582595+01:00",
+  "updated_at": "2026-12-23T10:19:46+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -413,7 +413,7 @@
       "name": "10 Neugartenabfahrt",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 2000,
       "map_length_m": 1400,
       "map_bottom_m": 1618,

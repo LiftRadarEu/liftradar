@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "avoriaz",
   "country": "fr",
-  "fetched_at": "2026-12-23T09:41:05.104336+01:00",
-  "updated_at": "2026-12-23T09:39:01+01:00",
+  "fetched_at": "2026-12-23T13:41:45.097449+01:00",
+  "updated_at": "2026-12-23T12:45:48+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -56,7 +56,7 @@
       "ref": null,
       "name": "TK ARARE 1",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 840,
       "capacity_per_hour": null,

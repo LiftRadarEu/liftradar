@@ -15,7 +15,7 @@
   "website": "https://www.saintfrancoislongchamp.com",
   "linked_area": "grand-domaine",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103398+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096152+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -46,13 +46,13 @@
     ]
   },
   "lifts": {
-    "open": 10,
+    "open": 11,
     "total": 15
   },
   "slopes": {
-    "open": 25,
+    "open": 29,
     "total": 37,
-    "open_km": 51.1,
+    "open_km": 57.5,
     "total_km": 70,
     "open_km_estimated": true
   },
@@ -66,20 +66,20 @@
       "total": 7
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 20,
+      "open": 23,
       "total": 25,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 3,
+      "open": 4,
       "total": 9,
       "open_km": null,
       "total_km": null,

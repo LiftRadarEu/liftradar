@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alpe-d-huez",
   "country": "fr",
-  "fetched_at": "2026-12-23T09:41:05.104283+01:00",
+  "fetched_at": "2026-12-23T13:41:45.097344+01:00",
   "updated_at": null,
   "source": "https://live.aten-altitude.com/",
   "lifts": [
@@ -292,21 +292,6 @@
       "stations": null
     },
     {
-      "id": "lift-enversin",
-      "ref": null,
-      "name": "Enversin",
-      "type": "gondola",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 580,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1121,
-      "map_top_m": 1234,
-      "stations": null
-    },
-    {
       "id": "lift-escargots",
       "ref": null,
       "name": "Escargots",
@@ -427,18 +412,18 @@
       "stations": null
     },
     {
-      "id": "lift-lama",
+      "id": "lift-lac-blanc",
       "ref": null,
-      "name": "Lama",
-      "type": "drag_lift",
+      "name": "Lac Blanc",
+      "type": "chairlift",
       "status": "open",
       "length_m": null,
-      "map_length_m": 190,
+      "map_length_m": 250,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2028,
-      "map_top_m": 2044,
+      "map_bottom_m": 2532,
+      "map_top_m": 2636,
       "stations": null
     },
     {
@@ -907,18 +892,33 @@
       "stations": null
     },
     {
-      "id": "lift-lac-blanc",
+      "id": "lift-enversin",
       "ref": null,
-      "name": "Lac Blanc",
-      "type": "chairlift",
+      "name": "Enversin",
+      "type": "gondola",
       "status": "closed",
       "length_m": null,
-      "map_length_m": 250,
+      "map_length_m": 580,
       "capacity_per_hour": null,
       "bottom_m": null,
       "top_m": null,
-      "map_bottom_m": 2532,
-      "map_top_m": 2636,
+      "map_bottom_m": 1121,
+      "map_top_m": 1234,
+      "stations": null
+    },
+    {
+      "id": "lift-lama",
+      "ref": null,
+      "name": "Lama",
+      "type": "drag_lift",
+      "status": "closed",
+      "length_m": null,
+      "map_length_m": 190,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2028,
+      "map_top_m": 2044,
       "stations": null
     }
   ],
@@ -1884,6 +1884,18 @@
       "map_top_m": 2533
     },
     {
+      "id": "slope-olmet",
+      "ref": null,
+      "name": "Olmet",
+      "difficulty": "intermediate",
+      "colour": "red",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2010,
+      "map_bottom_m": 1347,
+      "map_top_m": 1839
+    },
+    {
       "id": "slope-olympique",
       "ref": null,
       "name": "Olympique",
@@ -1992,18 +2004,6 @@
       "map_top_m": 1889
     },
     {
-      "id": "slope-olmet",
-      "ref": null,
-      "name": "Olmet",
-      "difficulty": "intermediate",
-      "colour": "red",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 2010,
-      "map_bottom_m": 1347,
-      "map_top_m": 1839
-    },
-    {
       "id": "slope-stade-montfrais",
       "ref": null,
       "name": "Stade Montfrais",
@@ -2076,6 +2076,18 @@
       "map_top_m": 2767
     },
     {
+      "id": "slope-col-de-cluy",
+      "ref": null,
+      "name": "Col de Cluy",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2420,
+      "map_bottom_m": 1648,
+      "map_top_m": 2150
+    },
+    {
       "id": "slope-cristaux",
       "ref": null,
       "name": "Cristaux",
@@ -2110,6 +2122,18 @@
       "map_length_m": 8410,
       "map_bottom_m": 1650,
       "map_top_m": 3313
+    },
+    {
+      "id": "slope-tunnel",
+      "ref": null,
+      "name": "Tunnel",
+      "difficulty": "difficult",
+      "colour": "black",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 3220,
+      "map_bottom_m": 2532,
+      "map_top_m": 3254
     },
     {
       "id": "slope-balcons",
@@ -2194,30 +2218,6 @@
       "map_length_m": 570,
       "map_bottom_m": 1382,
       "map_top_m": 1567
-    },
-    {
-      "id": "slope-col-de-cluy",
-      "ref": null,
-      "name": "Col de Cluy",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 2420,
-      "map_bottom_m": 1648,
-      "map_top_m": 2150
-    },
-    {
-      "id": "slope-tunnel",
-      "ref": null,
-      "name": "Tunnel",
-      "difficulty": "difficult",
-      "colour": "black",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 3220,
-      "map_bottom_m": 2532,
-      "map_top_m": 3254
     }
   ],
   "bottom": {

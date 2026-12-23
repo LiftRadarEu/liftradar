@@ -15,15 +15,15 @@
   },
   "website": "https://www.gautefall-skisenter.no/",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.897955+01:00",
+  "fetched_at": "2026-12-23T13:41:45.104011+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 30,
     "valley_cm": null,
     "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": "Våt snø",
-    "condition_type": "wet",
+    "condition": "Faste og fine forhold",
+    "condition_type": "packed",
     "stations": []
   },
   "lifts": {
@@ -74,7 +74,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:00:19+01:00",
+  "lifts_updated_at": "2026-12-23T10:43:29+01:00",
   "details": "json/no/gautefall.details.json",
   "lift_history": "history/no/gautefall.lifts.json",
   "season": {

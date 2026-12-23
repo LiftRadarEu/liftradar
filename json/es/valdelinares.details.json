@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "valdelinares",
   "country": "es",
-  "fetched_at": "2026-12-23T08:21:46.901797+01:00",
-  "updated_at": "2026-12-23T08:13:00+01:00",
+  "fetched_at": "2026-12-23T13:41:45.107137+01:00",
+  "updated_at": "2026-12-23T11:32:00+01:00",
   "source": "https://www.aramon.com/valdelinares",
   "lifts": [
     {
@@ -26,7 +26,7 @@
       "ref": null,
       "name": "El Bosque",
       "type": "chairlift",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "capacity_per_hour": null,

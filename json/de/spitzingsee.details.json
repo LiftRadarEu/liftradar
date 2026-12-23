@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "spitzingsee",
   "country": "de",
-  "fetched_at": "2026-12-23T08:21:46.895393+01:00",
-  "updated_at": "2026-12-23T07:17:19+01:00",
+  "fetched_at": "2026-12-23T13:41:45.101970+01:00",
+  "updated_at": "2026-12-23T12:57:09+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -146,7 +146,7 @@
       "ref": null,
       "name": "K Zubringerlift",
       "type": "drag_lift",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 50,
       "capacity_per_hour": null,
@@ -251,7 +251,7 @@
       "name": "8 Dreitannenhang",
       "difficulty": "easy",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 900,
       "map_length_m": 2240,
       "map_bottom_m": 1117,

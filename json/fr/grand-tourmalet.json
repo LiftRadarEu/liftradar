@@ -15,7 +15,7 @@
   },
   "website": "https://www.tourmaletpicdumidi.com",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.104350+01:00",
+  "fetched_at": "2026-12-23T13:41:45.097465+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 12,
+    "open": 14,
     "total": 27
   },
   "slopes": {
-    "open": 19,
+    "open": 21,
     "total": 51,
-    "open_km": 39.5,
+    "open_km": 42.3,
     "total_km": 100,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "carpet": {
@@ -61,14 +61,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 18,
+      "open": 19,
       "total": 33,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 1,
+      "open": 2,
       "total": 13,
       "open_km": null,
       "total_km": null,
@@ -82,7 +82,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:33:00+01:00",
+  "lifts_updated_at": "2026-12-23T13:24:00+01:00",
   "details": "json/fr/grand-tourmalet.details.json",
   "lift_history": "history/fr/grand-tourmalet.lifts.json",
   "season": {

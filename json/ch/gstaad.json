@@ -18,7 +18,7 @@
   "website": "https://www.gstaad.ch",
   "ski_region": "gstaad",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.098598+01:00",
+  "fetched_at": "2026-12-23T13:41:45.089749+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 98,
@@ -53,9 +53,9 @@
     "total": 31
   },
   "slopes": {
-    "open": 32,
+    "open": 33,
     "total": 71,
-    "open_km": 97.8,
+    "open_km": 98.4,
     "total_km": 174,
     "open_km_estimated": true
   },
@@ -86,7 +86,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 9,
+      "open": 10,
       "total": 25,
       "open_km": null,
       "total_km": null,
@@ -100,7 +100,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:52:00+01:00",
+  "lifts_updated_at": "2026-12-23T13:28:00+01:00",
   "details": "json/ch/gstaad.details.json",
   "lift_history": "history/ch/gstaad.lifts.json",
   "season": null,

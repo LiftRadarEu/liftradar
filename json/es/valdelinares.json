@@ -15,19 +15,19 @@
   "website": "https://www.aramon.com/valdelinares",
   "ski_region": "aramon",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.901797+01:00",
+  "fetched_at": "2026-12-23T13:41:45.107137+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
     "valley_cm": null,
-    "fresh_cm": 8,
+    "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
     "stations": []
   },
   "lifts": {
-    "open": 5,
+    "open": 4,
     "total": 10
   },
   "slopes": {
@@ -43,7 +43,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 2,
+      "open": 1,
       "total": 4
     },
     "drag_lift": {
@@ -67,7 +67,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T08:13:00+01:00",
+  "lifts_updated_at": "2026-12-23T11:32:00+01:00",
   "details": "json/es/valdelinares.details.json",
   "lift_history": "history/es/valdelinares.lifts.json",
   "season": null,

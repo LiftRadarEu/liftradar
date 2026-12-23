@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "serfaus-fiss-ladis",
   "country": "at",
-  "fetched_at": "2026-12-23T09:43:14.485159+01:00",
+  "fetched_at": "2026-12-23T13:43:36.415453+01:00",
   "updated_at": null,
   "source": "https://www.serfaus-fiss-ladis.at/",
   "lifts": [
@@ -1203,6 +1203,18 @@
       "map_top_m": 2362
     },
     {
+      "id": "slope-133-peischlkopfabfahrt",
+      "ref": null,
+      "name": "133 Peischlkopfabfahrt",
+      "difficulty": "intermediate",
+      "colour": null,
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2340,
+      "map_bottom_m": 1902,
+      "map_top_m": 2373
+    },
+    {
       "id": "slope-138-moosabfahrt",
       "ref": null,
       "name": "138 Moosabfahrt",
@@ -1383,16 +1395,16 @@
       "map_top_m": null
     },
     {
-      "id": "slope-133-peischlkopfabfahrt",
+      "id": "slope-68-gondeabfahrt",
       "ref": null,
-      "name": "133 Peischlkopfabfahrt",
+      "name": "68 Gondeabfahrt",
       "difficulty": "intermediate",
       "colour": null,
       "status": "closed",
       "length_m": null,
-      "map_length_m": 2340,
-      "map_bottom_m": 1902,
-      "map_top_m": 2373
+      "map_length_m": 1420,
+      "map_bottom_m": 1707,
+      "map_top_m": 2086
     },
     {
       "id": "slope-9-frommes-extrem",
@@ -1561,18 +1573,6 @@
       "map_length_m": 790,
       "map_bottom_m": 1878,
       "map_top_m": 2155
-    },
-    {
-      "id": "slope-68-gondeabfahrt",
-      "ref": null,
-      "name": "68 Gondeabfahrt",
-      "difficulty": "intermediate",
-      "colour": null,
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 1420,
-      "map_bottom_m": 1707,
-      "map_top_m": 2086
     },
     {
       "id": "slope-69-old-sattel",

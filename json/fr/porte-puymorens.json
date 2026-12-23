@@ -14,13 +14,13 @@
   },
   "website": "https://www.porte-puymorens.eu",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.889277+01:00",
+  "fetched_at": "2026-12-23T13:41:45.097029+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 0,
     "valley_cm": 0,
-    "fresh_cm": 15,
-    "last_snowfall": "2026-12-22",
+    "fresh_cm": 25,
+    "last_snowfall": "2026-12-23",
     "condition": "Fraîche",
     "condition_type": "fresh",
     "stations": [
@@ -28,7 +28,7 @@
         "name": "Haut de station",
         "elevation_m": 2471,
         "depth_cm": 0,
-        "fresh_cm": 15,
+        "fresh_cm": 25,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -37,7 +37,7 @@
         "name": "Bas de station",
         "elevation_m": 1600,
         "depth_cm": 0,
-        "fresh_cm": 10,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -45,19 +45,19 @@
     ]
   },
   "lifts": {
-    "open": 2,
+    "open": 4,
     "total": 10
   },
   "slopes": {
-    "open": 5,
+    "open": 9,
     "total": 30,
-    "open_km": 4.6,
+    "open_km": 9.1,
     "total_km": 27,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 3,
       "total": 4
     },
     "drag_lift": {
@@ -67,7 +67,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 5,
+      "open": 9,
       "total": 17,
       "open_km": null,
       "total_km": null,

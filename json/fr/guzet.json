@@ -15,7 +15,7 @@
   },
   "website": "https://www.guzet.ski",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.104779+01:00",
+  "fetched_at": "2026-12-23T13:41:45.098027+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 60,
@@ -46,11 +46,11 @@
     ]
   },
   "lifts": {
-    "open": 3,
+    "open": 4,
     "total": 13
   },
   "slopes": {
-    "open": 8,
+    "open": 15,
     "total": 31,
     "open_km": null,
     "total_km": 40,
@@ -62,20 +62,20 @@
       "total": 4
     },
     "drag_lift": {
-      "open": 2,
+      "open": 3,
       "total": 9
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 11,
       "total": 17,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 2,
+      "open": 4,
       "total": 10,
       "open_km": null,
       "total_km": null,
@@ -89,7 +89,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:29:58.055000+01:00",
+  "lifts_updated_at": "2026-12-23T13:05:16.449000+01:00",
   "details": "json/fr/guzet.details.json",
   "lift_history": "history/fr/guzet.lifts.json",
   "season": {

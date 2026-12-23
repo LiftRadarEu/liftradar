@@ -14,11 +14,11 @@
   "website": "https://www.ski-saintgervais.com",
   "linked_area": "evasion-mont-blanc",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103611+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096440+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 93,
-    "valley_cm": 35,
+    "mountain_cm": 90,
+    "valley_cm": 30,
     "fresh_cm": null,
     "last_snowfall": "2026-12-21",
     "condition": "Neige damée",
@@ -27,7 +27,7 @@
       {
         "name": "Saint Gervais - Le Bettex",
         "elevation_m": 1400,
-        "depth_cm": 35,
+        "depth_cm": 30,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Neige damée",
@@ -36,7 +36,7 @@
       {
         "name": "Saint Gervais - Mont Arbois",
         "elevation_m": 1840,
-        "depth_cm": 93,
+        "depth_cm": 90,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": "Neige damée",
@@ -49,9 +49,9 @@
     "total": 31
   },
   "slopes": {
-    "open": 33,
+    "open": 34,
     "total": 57,
-    "open_km": 46.1,
+    "open_km": 48.1,
     "total_km": 83,
     "open_km_estimated": true
   },
@@ -82,14 +82,14 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 10,
+      "open": 12,
       "total": 19,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 5,
+      "open": 4,
       "total": 9,
       "open_km": null,
       "total_km": null,

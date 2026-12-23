@@ -16,7 +16,7 @@
   },
   "website": "https://www.baqueira.es",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.111339+01:00",
+  "fetched_at": "2026-12-23T13:41:45.106768+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -74,13 +74,13 @@
     ]
   },
   "lifts": {
-    "open": 20,
+    "open": 27,
     "total": 36
   },
   "slopes": {
-    "open": 60,
+    "open": 68,
     "total": 133,
-    "open_km": 80.6,
+    "open_km": 92.3,
     "total_km": 175,
     "open_km_estimated": true
   },
@@ -90,7 +90,7 @@
       "total": 8
     },
     "chairlift": {
-      "open": 9,
+      "open": 16,
       "total": 20
     },
     "drag_lift": {
@@ -104,21 +104,21 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 36,
+      "open": 41,
       "total": 55,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 21,
+      "open": 23,
       "total": 56,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 3,
+      "open": 4,
       "total": 15,
       "open_km": null,
       "total_km": null,

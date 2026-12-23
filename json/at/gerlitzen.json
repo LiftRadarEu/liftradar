@@ -15,7 +15,7 @@
   },
   "website": "https://www.gerlitzen.com",
   "status": "open",
-  "fetched_at": "2026-12-23T08:22:33.932504+01:00",
+  "fetched_at": "2026-12-23T13:42:25.582595+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
@@ -31,9 +31,9 @@
     "total": 21
   },
   "slopes": {
-    "open": 25,
+    "open": 24,
     "total": 39,
-    "open_km": 41.8,
+    "open_km": 39.8,
     "total_km": 68,
     "open_km_estimated": false
   },
@@ -71,9 +71,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 15,
+      "open": 14,
       "total": 18,
-      "open_km": 31.9,
+      "open_km": 29.9,
       "total_km": 38,
       "open_km_estimated": false
     },
@@ -85,7 +85,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T00:01:52+01:00",
+  "lifts_updated_at": "2026-12-23T10:19:46+01:00",
   "details": "json/at/gerlitzen.details.json",
   "lift_history": "history/at/gerlitzen.lifts.json",
   "season": null,

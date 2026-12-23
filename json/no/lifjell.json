@@ -14,15 +14,15 @@
   },
   "website": "https://www.visitbo.no/lifjell",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.898855+01:00",
+  "fetched_at": "2026-12-23T13:41:45.104752+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
     "valley_cm": null,
-    "fresh_cm": 1,
+    "fresh_cm": 3,
     "last_snowfall": null,
-    "condition": "Faste og fine forhold",
-    "condition_type": "packed",
+    "condition": "Nysnø og nypreparert",
+    "condition_type": "fresh",
     "stations": []
   },
   "lifts": {
@@ -58,7 +58,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T13:44:47+01:00",
+  "lifts_updated_at": "2026-12-23T09:59:54+01:00",
   "details": "json/no/lifjell.details.json",
   "lift_history": "history/no/lifjell.lifts.json",
   "season": {

@@ -12,7 +12,7 @@
   "website": "https://www.notredamedebellecombe.com",
   "linked_area": "espace-diamant",
   "status": "open",
-  "fetched_at": "2026-12-23T08:21:46.888114+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096101+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
@@ -61,11 +61,11 @@
     ]
   },
   "lifts": {
-    "open": 9,
+    "open": 10,
     "total": 18
   },
   "slopes": {
-    "open": 22,
+    "open": 1,
     "total": 33,
     "open_km": null,
     "total_km": null,
@@ -77,27 +77,27 @@
       "total": 5
     },
     "drag_lift": {
-      "open": 5,
+      "open": 6,
       "total": 13
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 13,
+      "open": 0,
       "total": 20,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 8,
+      "open": 1,
       "total": 11,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 1,
+      "open": 0,
       "total": 2,
       "open_km": null,
       "total_km": null,

@@ -14,7 +14,7 @@
   },
   "website": "https://www.montsdolmes.ski",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.105118+01:00",
+  "fetched_at": "2026-12-23T13:41:45.098486+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -45,11 +45,11 @@
     ]
   },
   "lifts": {
-    "open": 5,
+    "open": 6,
     "total": 11
   },
   "slopes": {
-    "open": 6,
+    "open": 9,
     "total": 21,
     "open_km": null,
     "total_km": 21,
@@ -57,7 +57,7 @@
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "drag_lift": {
@@ -67,14 +67,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 6,
+      "open": 8,
       "total": 10,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 9,
       "open_km": null,
       "total_km": null,
@@ -88,7 +88,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-23T09:13:28.209000+01:00",
+  "lifts_updated_at": "2026-12-23T11:49:39.531000+01:00",
   "details": "json/fr/monts-d-olmes.details.json",
   "lift_history": "history/fr/monts-d-olmes.lifts.json",
   "season": {

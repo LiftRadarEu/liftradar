@@ -14,7 +14,7 @@
   "website": "https://www.lesmenuires.com",
   "linked_area": "les-3-vallees",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103251+01:00",
+  "fetched_at": "2026-12-23T13:41:45.095960+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 95,
@@ -58,15 +58,15 @@
     "total": 31
   },
   "slopes": {
-    "open": 63,
+    "open": 61,
     "total": 87,
-    "open_km": 123.5,
+    "open_km": 124.3,
     "total_km": 160,
     "open_km_estimated": true
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "carpet": {
@@ -78,7 +78,7 @@
       "total": 11
     },
     "drag_lift": {
-      "open": 3,
+      "open": 4,
       "total": 5
     },
     "gondola": {
@@ -95,14 +95,14 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 17,
+      "open": 16,
       "total": 25,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 4,
+      "open": 3,
       "total": 9,
       "open_km": null,
       "total_km": null,

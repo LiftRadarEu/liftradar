@@ -16,11 +16,11 @@
   "website": "https://www.valdallos.com",
   "linked_area": "espace-lumiere",
   "status": "open",
-  "fetched_at": "2026-12-23T09:41:05.103923+01:00",
+  "fetched_at": "2026-12-23T13:41:45.096858+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 118,
-    "valley_cm": 56,
+    "mountain_cm": 115,
+    "valley_cm": 53,
     "fresh_cm": 2,
     "last_snowfall": "2026-12-22",
     "condition": null,
@@ -29,7 +29,7 @@
       {
         "name": "La Foux d'Allos",
         "elevation_m": 1800,
-        "depth_cm": 56,
+        "depth_cm": 53,
         "fresh_cm": 2,
         "temperature_c": null,
         "condition": null,
@@ -38,7 +38,7 @@
       {
         "name": "La Foux d'Allos",
         "elevation_m": 2600,
-        "depth_cm": 118,
+        "depth_cm": 115,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -47,7 +47,7 @@
     ]
   },
   "lifts": {
-    "open": 15,
+    "open": 14,
     "total": 17
   },
   "slopes": {
@@ -63,7 +63,7 @@
       "total": 2
     },
     "chairlift": {
-      "open": 8,
+      "open": 7,
       "total": 8
     },
     "drag_lift": {
