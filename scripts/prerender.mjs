@@ -157,6 +157,25 @@ export const sampleResort = (id, name, open, country = "at") => ({
   lifts_by_type: { chairlift: { open: open ? 4 : 0, total: 8 } },
   slopes_by_difficulty: { easy: { open: open ? 3 : 0, total: 10, open_km: null, total_km: null } },
   avalanche: null,
+  hours: open
+    ? {
+        sessions: [
+          { kind: "day", days: null, from: "09:00", to: "16:00", starts: null, ends: null, varies: false },
+          {
+            kind: "evening",
+            days: ["wed", "sun"],
+            from: "18:00",
+            to: "21:00",
+            starts: null,
+            ends: null,
+            varies: false,
+          },
+        ],
+        special_days: [],
+        checked: "2026-11-29",
+      }
+    : null,
+  night_skiing: open ? { slopes: ["1 Sample slope"], lifts: [], checked: "2026-11-29" } : null,
   source_details: { conditions: [{ url: "https://example.com/", attribution_required: null }], resort_info: [] },
 });
 

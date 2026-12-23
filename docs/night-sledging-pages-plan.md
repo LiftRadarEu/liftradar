@@ -1,6 +1,7 @@
 # Plan: pages for night skiing and sledge runs
 
-23.12.2026. Status: a plan, nothing built. For people who search for "Nachtskilauf Tirol", "jazda nocna na nartach",
+23.12.2026. Status: the night skiing pages are built in English, German and Polish, not indexed yet
+(`DEVELOPMENT.md` "Night skiing pages"); sledging isn't. For people who search for "Nachtskilauf Tirol", "jazda nocna na nartach",
 "Rodelbahn beleuchtet heute": the resort page answers it for one resort, no page answers it for a country.
 
 ## What we have
@@ -74,9 +75,11 @@ before going; a slope that only has lights isn't listed as night skiing.
 ## Order
 
 1. [ ] The data live (fetcher: `night_skiing`, `report_day`; the resort page's cards), and looked at for some days.
-2. [ ] Words and addresses per language, checked against real searches.
-3. [ ] Night skiing: Europe and Austria, in English, German and Polish. Read through, then indexed.
-4. [ ] Its other countries and languages.
+2. [x] Words per language, checked against what resorts and articles call it (web search, 23.12.2026): the ones above are
+   in use. Not checked: how often each is searched for (Search Console).
+3. [x] Night skiing: Europe and the ten countries, in English, German and Polish.
+   [ ] Read through, then `indexed: true`, `llms.txt`, and a link from the resort page's hours card.
+4. [ ] Its other languages: cs, es, fr, it, nl.
 5. [ ] Sledging, the same way: the Alps first. More hours are worth collecting before it (Switzerland has them for 21 of 72).
 6. [ ] After a month: Search Console; regions or not.
 
@@ -84,8 +87,8 @@ In summer the pages stay, with last season's days marked as such, until the cata
 
 ## Open
 
-- The limit of 8 resorts, and whether Poland (6, plus those whose lifts just run late) gets its own page anyway: it is
-  the site's home market, and its resorts nearly all have lit slopes.
+- Decided: Poland (6 resorts) has its own page, under the limit of 8, as the site's home market. Its page is thin until
+  more hours are read.
 - One "evening" page for both subjects would be fuller, but answers neither search well: two pages proposed.
 - `day` sessions that run into the evening (Norway 10:00-20:00) count as night skiing or not. Proposed: a separate
   list, "open until 19:00 or later".

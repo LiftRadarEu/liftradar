@@ -171,6 +171,78 @@
   background: color-mix(in srgb, var(--accent) 5%, transparent);
 }
 
+/* The night skiing pages (scripts/evenings.mjs): each resort's days and hours a line each, and the evenings with who
+   has it. */
+.nights .plan,
+.evenings ul,
+.by-country {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nights td b,
+.evenings b {
+  font-weight: 600;
+}
+.nights .plan b {
+  white-space: nowrap;
+}
+.nights {
+  table-layout: fixed;
+}
+.evenings .time {
+  white-space: nowrap;
+}
+/* The regions' tables have the same columns: named over the first. */
+.holidays h3 ~ h3 + .table-wrap .nights thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.nights .flag,
+.evenings .flag,
+.by-country .flag {
+  margin-right: 8px;
+}
+.mark {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: var(--chip);
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+@media (min-width: 641px) {
+  .evenings tbody th {
+    width: 24%;
+  }
+}
+.evenings ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+}
+.holidays .evenings li a {
+  font-weight: 600;
+}
+.by-country {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 8px 24px;
+}
+.by-country a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.by-country a:hover b {
+  text-decoration: underline;
+}
+
 /* On a phone the tables fit the card instead of scrolling: the dates and the weeks one row under the other, each
    row's heading above its cells; a resort's name over its four numbers, each number under its column's name. */
 @media (max-width: 640px) {

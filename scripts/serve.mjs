@@ -22,6 +22,7 @@ import { areaPageFor } from "./areas.mjs";
 import { CHANGES_DIR, changesFile, dayPage, dayPageAddress, feedFile } from "./changes.mjs";
 import { countryPageFor, countryPaths } from "./countries.mjs";
 import { localData } from "./data.mjs";
+import { eveningPageFor, eveningPaths } from "./evenings.mjs";
 import { holidayPageFor, holidayPaths } from "./holidays.mjs";
 import { homePage } from "./home.mjs";
 import { absoluteLinks, reader } from "./prerender.mjs";
@@ -135,6 +136,11 @@ async function find(path) {
   // A language's holiday page (/pl/ferie-zimowe), built from the data's index as the build does.
   if (holidayPaths().some((p) => p.path === path.replace(/\.html$/, ""))) {
     const html = holidayPageFor(path, data);
+    return html && { body: html, type: TYPES[".html"] };
+  }
+  // A night skiing page (/night-skiing, /pl/austria/jazda-nocna), built from the resorts' files as the build does.
+  if (eveningPaths().some((p) => p.path === path.replace(/\.html$/, ""))) {
+    const html = eveningPageFor(path, data);
     return html && { body: html, type: TYPES[".html"] };
   }
   // A resort's own page (/resort/at/soelden, /pl/resort/at/soelden), built from its data as the build does.

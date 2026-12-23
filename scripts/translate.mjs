@@ -25,6 +25,7 @@ import { runInNewContext } from "node:vm";
 // Imported by it too: it only uses this module's functions once both are loaded.
 import { writeAreaPages } from "./areas.mjs";
 import { writeCountryPages } from "./countries.mjs";
+import { writeEveningPages } from "./evenings.mjs";
 import { writeHolidayPages } from "./holidays.mjs";
 import { writeResortImages } from "./og.mjs";
 import { writeResortPages } from "./resorts.mjs";
@@ -235,6 +236,8 @@ async function collect(all) {
   await writeCountryPages(null, null, { sample: true, seen });
   // The holiday pages' (holidays.mjs), in the languages that have one.
   writeHolidayPages(null, null, { sample: true, seen });
+  // The night skiing pages' (evenings.mjs), likewise.
+  writeEveningPages(null, null, { sample: true, seen });
   // And the resort and area pages' (resorts.mjs, areas.mjs).
   await writeResortPages(null, null, { sample: true, seen });
   await writeAreaPages(null, null, { sample: true, seen });

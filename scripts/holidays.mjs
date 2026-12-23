@@ -353,7 +353,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     ),
   ].join("\n");
 
-  let html = template(language, strings, seen);
+  let html = holidayTemplate(language, strings, seen);
   // The language menu: each language's holiday page, or its home page where it has none.
   for (const l of ALL()) {
     html = html.replace(
@@ -364,8 +364,8 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
   return html.replace("<!--HEAD-->", head).replace("<!--PAGE-->", content);
 }
 
-// The template in the language.
-function template(language, strings, seen = null) {
+// The template in the language (evenings.mjs draws its pages in it too).
+export function holidayTemplate(language, strings, seen = null) {
   const html = readFileSync(join(root, TEMPLATE), "utf8").replace(/^<!--[^\n]*-->\n/, "");
   return language === "en" ? html : translatePage(TEMPLATE, language, strings, seen ?? undefined, html);
 }
