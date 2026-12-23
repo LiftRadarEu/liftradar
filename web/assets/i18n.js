@@ -22,6 +22,7 @@ const ENGLISH_ONE = {
   "{n} seats": "{n} seat",
   "{n} websites": "{n} website",
   "{n} more changes today →": "{n} more change today →",
+  "{n} more sledge runs": "{n} more sledge run",
 };
 // The translation of text, which must be a literal for translate.mjs to find it, with its {names} filled in.
 // Text after a | is left out in English: it tells apart words that are the same there, but not when translated.

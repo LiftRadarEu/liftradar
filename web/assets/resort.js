@@ -1,6 +1,6 @@
 // resort.html?r=<country>/<id>: everything in one resort's JSON, its area on the
-// map (with the resorts around it) and its history (key numbers of past runs), with resort-lists.js, resort-map.js,
-// resort-weather.js and resort-timeline.js; this file shows the resort (show(), at the end).
+// map (with the resorts around it) and its history (key numbers of past runs), with resort-hours.js, resort-lists.js,
+// resort-map.js, resort-weather.js and resort-timeline.js; this file shows the resort (show(), at the end).
 
 import { chart } from "./chart.js";
 import { historyPath, loadGroups, loadIndex, resortKey, resortPath } from "./data.js";
@@ -9,6 +9,7 @@ import { favoriteButton } from "./favorites.js";
 import { kmPair, number, pair, present } from "./format.js";
 import { countryName, DATE_LOCALE, dateFormat, LANG, t, viennaTime } from "./i18n.js";
 import { areaPage, backLink, countryPagePath, moveTo, resortOnMap, resortPage } from "./pages.js";
+import { hoursCard, sledCard } from "./resort-hours.js";
 import { breakdown, label, listsDrawn, stations } from "./resort-lists.js";
 import { mapItemsReady, resortMap } from "./resort-map.js";
 import { liftsCard, timelineCard } from "./resort-timeline.js";
@@ -123,6 +124,9 @@ function tiles(r) {
   const { snow, lifts, slopes, avalanche } = r;
   // Bars and shares only for open resorts: elsewhere open counts are 0 or not reported.
   const active = statusKey(r) === "open";
+  const liftsText = pair(lifts?.open, lifts?.total);
+  const slopesText =
+    present(slopes?.open) || present(slopes?.total) ? pair(slopes?.open, slopes?.total) : kmPair(slopes);
   const share = (open, total) =>
     active && present(open) && total ? t("{share}% open", { share: Math.round((100 * open) / total) }) : null;
   const elevations = snowElevations(snow);
@@ -146,11 +150,11 @@ function tiles(r) {
     { class: "summary" },
     el(
       "div",
-      { class: "tiles key" },
+      { class: "tiles key", style: `--chars:${Math.max(liftsText.length, slopesText.length)}` },
       linked(
         tile(
           t("Lifts"),
-          pair(lifts?.open, lifts?.total),
+          liftsText,
           active && lifts?.total ? meter(lifts.open, lifts.total) : null,
           noteWith(share(lifts?.open, lifts?.total), active ? deltaSlot("lifts") : null),
         ),
@@ -159,7 +163,7 @@ function tiles(r) {
       linked(
         tile(
           t("Slopes"),
-          present(slopes?.open) || present(slopes?.total) ? pair(slopes?.open, slopes?.total) : kmPair(slopes),
+          slopesText,
           active && slopes?.total ? meter(slopes.open, slopes.total) : null,
           noteWith(
             present(slopes?.open) || present(slopes?.total)
@@ -862,6 +866,7 @@ async function render(r, { details = null, weather = null, built = false } = {})
     tiles(r),
     weatherBox,
     ...(counts ? [counts, ...lists] : []),
+    ...[hoursCard(r), sledCard(r)].filter((card) => card !== null),
     ...[stations(r.snow.stations), avalanche(r.avalanche)].filter(Boolean),
     el(
       "section",

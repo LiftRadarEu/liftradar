@@ -1016,7 +1016,8 @@ The modules several pages share:
 
 `format.js` and `status.js` make no elements: they're the place for what isn't about the page. The resort page's
 module, `resort.js`, shows the resort (its `show()` runs as it loads) with `resort-lists.js` (lifts by type, slopes by
-difficulty, every lift and slope), `resort-map.js`, `resort-weather.js` and `resort-timeline.js`, and `lifts.js` (the
+difficulty, every lift and slope), `resort-hours.js` (the lifts' hours and the sledge runs, as rows on a day's axis; the
+rows are made in `hours.js`, which needs no page), `resort-map.js`, `resort-weather.js` and `resort-timeline.js`, and `lifts.js` (the
 lift types' icons and names, which the Today page imports too). A page the build draws (resort, area, country, home,
 sources, Today's days) exports its `prerender()`.
 
