@@ -91,21 +91,13 @@ export type Checked = (string | null)
  */
 export type Sessions = [Session, ...(Session)[]]
 /**
- * `evening` for a session of its own that starts at 15:30 or later (night skiing, mostly); a `day` one can run into the evening too
+ * `evening` for a session of its own that starts at 15:30 or later (night skiing or sledging, mostly); a `day` one can run into the evening too
  */
 export type Kind = ("day" | "evening")
 /**
  * The days of the week it holds for; null when the source names none: every day, or the day of the report
  */
 export type Days = ([("mon" | "tue" | "wed" | "thu" | "fri" | "sat" | "sun"), ...(("mon" | "tue" | "wed" | "thu" | "fri" | "sat" | "sun"))[]] | null)
-/**
- * Local time
- */
-export type From = string
-/**
- * Local time; an evening session can end after midnight (`to` before `from`)
- */
-export type To = string
 /**
  * The first date it's held, for one not held all season (night skiing in the holidays)
  */
@@ -115,9 +107,17 @@ export type Starts = (string | null)
  */
 export type Ends = (string | null)
 /**
- * The page it was read from, where it isn't the hours' own `source` (night skiing often has its own page)
+ * True when it's held only sometimes and the resort names no fixed dates (on request, on some Fridays, a date still to be confirmed): check with the resort before going
  */
-export type Source1 = (string | null)
+export type Varies = boolean
+/**
+ * Local time
+ */
+export type From = string
+/**
+ * Local time; an evening session can end after midnight (`to` before `from`)
+ */
+export type To = string
 export type Date1 = string
 /**
  * Null when it's closed that day
@@ -129,11 +129,7 @@ export type To1 = (string | null)
  */
 export type SpecialDays = SpecialDay[]
 /**
- * The page it was read from, for what we read by hand from the resort's site; null for what the report's own source gives (`source_details`)
- */
-export type Source2 = (string | null)
-/**
- * When it was read there, for what we read by hand; null for the source's
+ * When we read it by hand on the resort's own site (named in `source_details`), or the part its source leaves out; null when all of it is the source's, read on every run
  */
 export type Checked1 = (string | null)
 /**
@@ -151,11 +147,39 @@ export type LengthM = (number | null)
  */
 export type Lit = (boolean | null)
 /**
- * The page it was read from, for what we read by hand from the resort's site; null for what the report's own source gives (`source_details`)
+ * When it's open, as the resort gives it: a plan; null when we don't know
  */
-export type Source3 = (string | null)
+export type Sessions1 = ([SledSession, ...(SledSession)[]] | null)
 /**
- * When it was read there, for what we read by hand; null for the source's
+ * `evening` for a session of its own that starts at 15:30 or later (night skiing or sledging, mostly); a `day` one can run into the evening too
+ */
+export type Kind1 = ("day" | "evening")
+/**
+ * The days of the week it holds for; null when the source names none: every day, or the day of the report
+ */
+export type Days1 = ([("mon" | "tue" | "wed" | "thu" | "fri" | "sat" | "sun"), ...(("mon" | "tue" | "wed" | "thu" | "fri" | "sat" | "sun"))[]] | null)
+/**
+ * The first date it's held, for one not held all season (night skiing in the holidays)
+ */
+export type Starts1 = (string | null)
+/**
+ * The last date it's held; the same as `starts` for a single date
+ */
+export type Ends1 = (string | null)
+/**
+ * True when it's held only sometimes and the resort names no fixed dates (on request, on some Fridays, a date still to be confirmed): check with the resort before going
+ */
+export type Varies1 = boolean
+/**
+ * Local time; null when the resort doesn't say
+ */
+export type From2 = (string | null)
+/**
+ * Local time; null when the resort doesn't say
+ */
+export type To2 = (string | null)
+/**
+ * When we read it by hand on the resort's own site (named in `source_details`), or the part its source leaves out; null when all of it is the source's, read on every run
  */
 export type Checked2 = (string | null)
 export type RegionId = string
@@ -293,7 +317,6 @@ checked: Checked
 export interface Hours {
 sessions: Sessions
 special_days: SpecialDays
-source: Source2
 checked: Checked1
 }
 /**
@@ -302,11 +325,11 @@ checked: Checked1
 export interface Session {
 kind: Kind
 days: Days
-from: From
-to: To
 starts: Starts
 ends: Ends
-source: Source1
+varies: Varies
+from: From
+to: To
 }
 /**
  * A date with hours of its own: a holiday, a day it's closed.
@@ -324,8 +347,20 @@ name: Name2
 status: Status1
 length_m: LengthM
 lit: Lit
-source: Source3
+sessions: Sessions1
 checked: Checked2
+}
+/**
+ * When a sledge run is open, on the days it holds for. Resorts often name the days only.
+ */
+export interface SledSession {
+kind: Kind1
+days: Days1
+starts: Starts1
+ends: Ends1
+varies: Varies1
+from: From2
+to: To2
 }
 /**
  * The avalanche bulletin for the resort's warning region (micro-region).
