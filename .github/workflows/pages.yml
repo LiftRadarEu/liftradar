@@ -1,9 +1,9 @@
 name: Deploy site
 
-# The site (this branch) and the data (the "data" branch, published by
+# The site (this repo) and the data (the private repo LiftRadarEu/data, published by
 # liftradar-fetcher) are combined and deployed to Cloudflare (the Worker "liftradar").
-# Runs when the site changes, and after every data update (dispatched by the data
-# branch's deploy.yml).
+# Runs when the site changes, and after every data update (dispatched by the Worker liftradar-trigger,
+# which liftradar-fetcher's workflows ask once the data is out).
 on:
   push:
     branches: [main]
@@ -31,11 +31,18 @@ jobs:
           persist-credentials: false
           path: site
 
+      # DATA_READ_KEY is the private half of a read-only deploy key on that repo. Only what the site publishes: not the
+      # archive or the logs.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-          ref: data
+          repository: LiftRadarEu/data
+          ssh-key: ${{ secrets.DATA_READ_KEY }}
           path: data
+          sparse-checkout: |
+            json
+            history
+            schema
 
       # The sources page's descriptions (DEVELOPMENT.md "Sources page"): liftradar-fetcher's data/sources_page.json,
       # which isn't published with the data. That repo is private: FETCHER_DEPLOY_KEY is the private half of a
@@ -125,7 +132,7 @@ jobs:
         run: echo "generated_at=$(curl -fsS --max-time 20 https://liftradar.eu/json/index.json | jq -r .generated_at)" >> "$GITHUB_OUTPUT"
 
       # An assets-only Worker (wrangler.jsonc), uploaded from here: the site is combined
-      # from two branches, so Cloudflare's own Git builds can't make it. wrangler is the one
+      # from two repos, so Cloudflare's own Git builds can't make it. wrangler is the one
       # in package.json (installed above), so Dependabot moves it with the other packages.
       - name: Deploy to Cloudflare
         env:

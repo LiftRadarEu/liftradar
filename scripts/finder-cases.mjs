@@ -10,7 +10,7 @@
 // node scripts/finder-cases.mjs                     writes expected.json from the other two (after a change to the
 //                                                   rules: check its diff is what the change meant)
 // node scripts/finder-cases.mjs --from <data dir>   writes data.json first, from a folder with json/ and ski/v1/ (a
-//                                                   data branch's checkout with the ski tiles' elevations.json)
+//                                                   data repo's checkout with the ski tiles' elevations.json)
 // scripts/finder-core.test.mjs (npm run check) checks expected.json; the apps' tests check it with their engines.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";

@@ -3,7 +3,7 @@
 //
 //   node scripts/serve.mjs [--data <dir>] [--sources <file>] [--port 8000]
 //
-// --data: where json/, history/, schema/ and ski/ are (the data branch, or a fetch's public/). When left out: web/, if
+// --data: where json/, history/, schema/ and ski/ are (the data repo, or a fetch's public/). When left out: web/, if
 //         they're linked there (DEVELOPMENT.md "Running locally"), else the site's current data, downloaded into
 //         .data/ (data.mjs).
 // --sources: liftradar-fetcher's data/sources_page.json, for the sources page; its checkout next to this repo when left

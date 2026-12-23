@@ -18,8 +18,8 @@ The site is in English, Czech, German, Spanish, French, Italian, Dutch and Polis
   - [Today](https://liftradar.eu/today): what changed since yesterday (openings, closings, more lifts, fresh snow, lift by lift), and
     each earlier day of the season, with an Atom feed per country
   - [Stats](https://liftradar.eu/stats) for the season so far, and [what the numbers mean](https://liftradar.eu/about)
-- **The data** (branch `data`): the JSON files the site reads, published three times a day by liftradar-fetcher, a separate
-  repository that reads the sources. Every run replaces the branch.
+- **The data** isn't in this repository: the JSON files the site reads are published three times a day by
+  liftradar-fetcher, a separate one that reads the sources. They're on the site (below).
 
 ## Using the data
 

@@ -256,7 +256,7 @@ export function timelineEvents(days) {
 // Each lift's days, from the resort's lift history (history/<country>/<id>.lifts.json) and its runs' times (the
 // history file's): a day for each day with a run, from the lift's first status to the run that last listed it. A
 // status holds until it changes; a change is at the run that saw it, so a lift open the evening before and closed
-// at the morning's run was closed all day. A change's time is its run's, or (filled in from the data branch's
+// at the morning's run was closed all day. A change's time is its run's, or (filled in from the data repo's
 // history) a few minutes after it: it counts at the last run before.
 /** @param {LiftHistory} history @param {string[]} runTimes @returns {LiftDays[]} */
 export function liftDays(history, runTimes) {
