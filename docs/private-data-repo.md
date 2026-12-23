@@ -1,7 +1,7 @@
 # Plan: the data in a repo of its own, and a site that runs without it
 
-Plan from 22 December 2026, simplified on 23 December. Step 1 is built, and the data repo
-exists with a copy of the branch (step 2, without its keys); the rest isn't.
+Plan from 22 December 2026, simplified on 23 December. Step 1 is live, the data repo
+exists with a copy of the branch (step 2, without its keys), and the pull requests of step 3 are open.
 
 The goal is a simpler setup: one repo for the site, one for the fetcher's code, one for the data, each with only its
 `main`, and anyone can run the site locally with one command. The `data` branch moves from here to a private repo,
@@ -81,8 +81,8 @@ resort's history), and that would be thousands of requests.
 ## Changes in liftradar-fetcher
 
 - **`fetch.yml`, `weather.yml`, `avalanche.yml`** (all three publish): check out and publish `LiftRadarEu/data`, branch
-  `main`; the last step asks the Worker for the deploy (retried, and failing the run if it can't). "Add the deploy trigger"
-  goes.
+  `main`; the last step asks the Worker for the deploy (`deploy/start-deploy.sh`: retried, and failing the
+  run if it can't). "Add the deploy trigger" goes.
 - **`deploy/trigger/index.js`**: `POST /v1/deploy`, only with `WEATHER_TOKEN`, starts `pages.yml` on `main` and nothing
   else. Deployed by hand (`npx wrangler deploy`) before the switch.
 - **`checks.yml`**: reads the last published `json/` from the data repo; Dependabot's pull requests need the key among

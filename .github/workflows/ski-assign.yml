@@ -34,14 +34,9 @@ jobs:
           ref: ${{ github.event.pull_request.base.sha }}
           path: base
 
-      # Only the index: the data branch's archive is large.
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-          ref: data
-          path: data
-          sparse-checkout: json/index.json
-          sparse-checkout-cone-mode: false
+      # From the site: the data's own repo is private, and a pull request from a fork gets no key to it.
+      - name: Download the resort index
+        run: curl -fsS --retry 3 --create-dirs -o data/json/index.json https://liftradar.eu/json/index.json
 
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 

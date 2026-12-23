@@ -27,7 +27,7 @@ const MORE_NAMES = ["ro", "bg", "el", "hr", "sr", "bs", "mk", "tr", "uk", "lt", 
 const dataAt = process.argv.indexOf("--data");
 const data = dataAt >= 0 ? process.argv[dataAt + 1] : null;
 if (!data || !existsSync(join(data, "json", "index.json"))) {
-  console.error("Usage: wikidata.mjs --data <the data branch>");
+  console.error("Usage: wikidata.mjs --data <the data's folder>");
   process.exit(2);
 }
 const site = ["en", ...readdirSync(join(root, "i18n")).map((f) => f.replace(/\.json$/, ""))];

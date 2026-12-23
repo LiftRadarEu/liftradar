@@ -26,12 +26,12 @@ runs it only when the Pi didn't publish.
 1. **08:40 and 13:40 Vienna time, on the Pi** (a local Home Assistant add-on with its own schedule,
    `TZ=Europe/Vienna`):
    - `git pull` liftradar-fetcher's main (the latest code),
-   - check out `archive/` and `logs/` from the `data` branch, as `fetch.yml` does,
+   - check out `archive/` and `logs/` from the data repo (`LiftRadarEu/data`), as `fetch.yml` does,
    - run the tests, `liftradar-fetcher --out public --previous previous` and the schema validation,
-   - `git push` the result to the `data` branch, with a commit title such as
-     "Update snow conditions (home)". The push also rebuilds the site, as `deploy.yml` goes with the data.
+   - `git push` the result to the data repo, with a commit title such as
+     "Update snow conditions (home)", then ask the trigger Worker for the deploy (`POST /v1/deploy`), as `fetch.yml` does.
 2. **08:50 and 13:50, the trigger Worker** (`deploy/trigger` in liftradar-fetcher, which today
-   dispatches `fetch.yml` at 08:40 and 13:40): reads the latest commit on `data` through the GitHub API.
+   dispatches `fetch.yml` at 08:40 and 13:40): reads the latest commit of the data repo through the GitHub API.
    Newer than this slot's 08:40 / 13:40? Done. Otherwise it dispatches `fetch.yml` on GitHub as today
    (with its existing retries).
 
@@ -46,7 +46,7 @@ The check lives in the Worker rather than in a GitHub run, so a slot the Pi cove
   publishing, the second without the first's archive row.
 - **Keys of its own on the Pi**, revocable without touching GitHub's:
   - a read-only deploy key on liftradar-fetcher (pull the code),
-  - a write deploy key on liftradar (push `data`).
+  - a write deploy key on the data repo, and the Worker's `WEATHER_TOKEN` (the deploy).
 - **Notify on failure**: the add-on reports a failed run to Home Assistant, which sends a notification.
 
 ## What stays as it is

@@ -1,7 +1,7 @@
 # liftradar
 
 The website (branch `main`: plain static pages in `web/`, no build step) for the data that
-**liftradar-fetcher** publishes to this repo's `data` branch. liftradar-fetcher is checked out next to
+**liftradar-fetcher** publishes to a private repo, `LiftRadarEu/data`. liftradar-fetcher is checked out next to
 this one at `../liftradar-fetcher`; its `src/liftradar_fetcher/core/models/` defines the data format, its
 README describes the data ("Output", "Data details"), and its `docs/sources/` every source in detail.
 
@@ -9,7 +9,7 @@ README describes the data ("Output", "Data details"), and its `docs/sources/` ev
 running locally, translations, country pages, MCP, ski tiles, 3D engine, scripts) is in `DEVELOPMENT.md`: read
 the section you're changing first, and keep it up to date in the same change.
 
-- Never edit the `data` branch by hand: every fetch run replaces it.
+- Never edit the data repo by hand: every fetch run replaces what's in it.
 - `web/` is everything the site serves, at the address it has there; the pages and `assets/` named below are in it.
 - `about.html` is the public description of liftradar-fetcher's output. Keep it in sync with what the fetcher does;
   when in doubt, check `../liftradar-fetcher/README.md`, its `docs/sources/` and the code there. It keeps to what a reader

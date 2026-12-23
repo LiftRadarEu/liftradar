@@ -6,7 +6,7 @@ and the short way to run it, is in the [README](README.md).
 ## What's where
 
 
-- **Data** (branch `data`): published by the fetcher three times a day (08:20, 09:40, 13:40), the avalanche bulletins alone at 19:10 too. Don't edit it by hand: every publish replaces
+- **Data** (`main` of the private repo `LiftRadarEu/data`): published by the fetcher three times a day (08:20, 09:40, 13:40), the avalanche bulletins alone at 19:10 too. Don't edit it by hand: every publish replaces
   it. What each file holds, and its format, is in liftradar-fetcher's README
   ([Output](https://github.com/LiftRadarEu/fetcher#output) and "Data details"), with a JSON Schema for each in
   `schema/`; here only what the site reads it for:
@@ -22,7 +22,7 @@ and the short way to run it, is in the [README](README.md).
     `json/stats.json`: `stats.html`; `json/groups.json`: the
     resort page's group cards and the area pages. The sources described on `sources.html` aren't in the data
     (see [Sources page](#sources-page)).
-  - `archive/` (every run's report) and `logs/` (each run's log) are on the branch but not served by the site.
+  - `archive/` (every run's report) and `logs/` (each run's log) are in the data repo but not served by the site.
   - Villages merged into one ski area on 26 October 2026 keep their old links, e.g.
     `json/at/soell-skiwelt.json`, as copies of the area's report with its `id` (not in
     `index.json`); new links should use the area's, `json/at/skiwelt.json`. Their archives
@@ -70,9 +70,10 @@ and the short way to run it, is in the [README](README.md).
   km of slopes and with a halo that keeps it apart from its neighbours. On a computer the card shows all of it, on a
   phone the part around the Alps. Redraw them only if resorts appear outside their frame.
 
-`.github/workflows/pages.yml` combines both with `scripts/build.mjs` (as `npm run build` does locally, see [Running locally](#running-locally)), which adds the 3D engine, generates the translated pages (see [Translations](#translations)), the sources page's list (see [Sources page](#sources-page)) and the sitemap, minifies `assets/*.js` and `*.css` with esbuild, compacts `json/index.json` and versions the asset links, and deploys to the Cloudflare Worker `liftradar`, after the resort images to theirs (see [Social preview](#social-preview))
+`.github/workflows/pages.yml` checks the data out with a read-only deploy key (the secret `DATA_READ_KEY`), combines both with `scripts/build.mjs` (as `npm run build` does locally, see [Running locally](#running-locally)), which adds the 3D engine, generates the translated pages (see [Translations](#translations)), the sources page's list (see [Sources page](#sources-page)) and the sitemap, minifies `assets/*.js` and `*.css` with esbuild, compacts `json/index.json` and versions the asset links, and deploys to the Cloudflare Worker `liftradar`, after the resort images to theirs (see [Social preview](#social-preview))
 (the files, plus the MCP server at `/mcp`, see [MCP](#mcp); `wrangler.jsonc`; needs the `CLOUDFLARE_API_TOKEN` and
-`CLOUDFLARE_ACCOUNT_ID` secrets), on every push to `main` and after every data update. It's
+`CLOUDFLARE_ACCOUNT_ID` secrets), on every push to `main` and after every data update (the fetcher's workflows ask the Worker `liftradar-trigger`,
+which starts it). It's
 also at <https://liftradar.liftradar.workers.dev>. `_headers` lets any origin read `json/`,
 `history/`, `schema/`, `experimental/` and `openapi.json`, and `404.html` is served for missing files (its lost skier is an inline SVG in
 the colours of the footer's `assets/author.svg`; `assets/notfound.js` suggests the resorts the address looks most like,
@@ -322,7 +323,7 @@ what it does for them:
   It matches strictly (the resort's own name, the nearest ski resort or area item within 25 km, not a village's,
   not one several resorts share): about a fifth of the resorts. Fix a wrong or missing one in the file's `fixed`
   (an item, or `null` for none), which the script keeps; review the diff before committing.
-- IndexNow: after a data deploy (dispatched by the data branch), `scripts/indexnow.mjs` sends Bing (whose index
+- IndexNow: after a data deploy (dispatched by `liftradar-trigger`), `scripts/indexnow.mjs` sends Bing (whose index
   ChatGPT's and Copilot's search read) and the other engines that take IndexNow the resort pages whose status or
   numbers changed since the data deployed before (its `generated_at`, read from the live site before the deploy),
   in every language, with the home and Today pages. The key is public by design: IndexNow checks it at
@@ -402,8 +403,8 @@ warning, if it nears Cloudflare's 25 MiB a file (it's about 5 MB).
 It serves `web/` as it is (`scripts/serve.mjs`): an edit shows on reload, `/cs/`, `/de/`, `/es/`, `/fr/`, `/it/`, `/nl/` and `/pl/`
 translated as they're asked for, `/about` as `about.html` and missing addresses as `404.html`, as on Cloudflare.
 It unpacks the 3D engine first if it isn't here yet (see [3D engine](#3d-engine)). 
-To use other data, such as a fetch's `public/` or a checkout of the `data` branch (`git worktree add ../liftradar-data
-data`), give its folder: `npm run dev -- --data ../liftradar-data`. Or link its `json/`, `history/`, `schema/` and
+To use other data, such as a fetch's `public/` or, with access to it, a clone of the data repo (`git clone
+https://github.com/LiftRadarEu/data.git ../liftradar-data`), give its folder: `npm run dev -- --data ../liftradar-data`. Or link its `json/`, `history/`, `schema/` and
 `ski/` in `web/` (git-ignored), which come before the download:
 `for part in json history schema; do ln -sfn ../../liftradar-data/$part web/; done`. With them there, any static
 server works too, without the translations (`python3 -m http.server -d web`). The ski tiles the data doesn't have are
@@ -664,7 +665,7 @@ same page for each day of the season, with links to the day before and after and
   `what: "lifts"`: the lifts that `started` (open on the day, not the day before) and `stopped`, each `[name, type]`,
   with a third `1` when it started only in the afternoon's run. The rules are `liftDays()` and `liftEvents()` in
   `assets/resort-timeline.js`: a lift is open on a day when any run had it open, as a resort, and a change counts
-  at the run that saw it (the history filled in from the `data` branch has the commit's time, a few minutes later).
+  at the run that saw it (the history filled in from the data repo's commits has the commit's time, a few minutes later).
   A lift's first day is how it was found, not a change. The page shows them in the "Lift by lift" card and the
   "Lifts started / stopped" tile, with the lift types' icons and names from `assets/lifts.js`.
 
@@ -707,7 +708,7 @@ on liftradar.eu (`mcp-publisher login dns`); after a change to the tools that's 
 To try it locally, on a build as in [Running locally](#running-locally):
 
 ```sh
-npm run build -- --data ../liftradar-data && npm run preview
+npm run data && npm run build -- --data .data && npm run preview
 npx @modelcontextprotocol/inspector   # then connect to http://localhost:8787/mcp (Streamable HTTP)
 ```
 

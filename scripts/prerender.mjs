@@ -84,7 +84,7 @@ export function reader(dir) {
     try {
       value = JSON.parse(readFileSync(join(dir, path), "utf8"));
     } catch {
-      // The data branch has no day files: the build writes them (changes.mjs), the dev server makes them.
+      // The data repo has no day files: the build writes them (changes.mjs), the dev server makes them.
       if (path.startsWith(`${CHANGES_DIR}/`)) {
         const text = changesFile(path.slice(CHANGES_DIR.length + 1), dir);
         value = text === null ? null : JSON.parse(text);

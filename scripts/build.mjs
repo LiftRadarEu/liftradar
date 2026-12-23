@@ -5,7 +5,7 @@
 //   node scripts/build.mjs [--data <dir>] [--sources <file>] [--out <dir>] [--images <dir>] [--image-cache <dir>]
 //   node scripts/build.mjs --check      the links the build stops on, in web/ as it is (npm run check)
 //
-// --data: where json/, history/ and schema/ are (the data branch), with ski/ if the ski tiles are there too
+// --data: where json/, history/ and schema/ are (the data repo, or npm run data's .data/), with ski/ if the ski tiles are there too
 //         (DEVELOPMENT.md "Ski tiles"); web/ when left out, where DEVELOPMENT.md "Running locally" links them.
 // --sources: liftradar-fetcher's data/sources_page.json, the sources page's descriptions (not in the data); its
 //         checkout next to this repo when left out (sources-page.mjs).
@@ -133,7 +133,8 @@ if (
   throw new Error(`--images ${images} would empty the repo, the data or the site: give a folder of its own`);
 }
 for (const part of DATA_PARTS) {
-  if (!existsSync(join(data, part))) throw new Error(`No ${part}/ in ${data}: give the data branch with --data`);
+  if (!existsSync(join(data, part)))
+    throw new Error(`No ${part}/ in ${data}: give the data's folder with --data (npm run data)`);
 }
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
@@ -276,7 +277,7 @@ optional("Minifying", () => {
   });
 });
 
-// The same data without its indentation; only the built copy, the data branch stays readable. Only the whitespace
+// The same data without its indentation; only the built copy, the data repo's stays readable. Only the whitespace
 // between values goes, so the values stay as the fetcher wrote them (JSON.stringify would turn 0.0 into 0).
 optional("Compacting the resort index", () => {
   const index = join(out, "json", "index.json");
