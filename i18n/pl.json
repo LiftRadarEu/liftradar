@@ -1367,5 +1367,56 @@
   "Is every resort with night skiing here?": "Czy są tu wszystkie ośrodki z nocną jazdą?",
   "No: only those whose hours we have found, on their own websites or in the reports we read. A slope that has lights isn't enough: we list a resort only when it gives its evening hours.": "Nie, tylko te, których godziny znaleźliśmy na ich stronach albo w raportach, które czytamy. Sama oświetlona trasa nie wystarczy: ośrodek trafia na listę dopiero wtedy, gdy podaje godziny wieczornej jazdy.",
   "Will the lifts really run?": "Czy wyciągi na pewno będą działać?",
-  "These hours are the resorts' plans. Wind, warm weather, too few skiers or a holiday can cancel an evening, and it often needs a separate ticket: check the resort's website before you go.": "To godziny z planów ośrodków. Wieczorna jazda może się nie odbyć z powodu wiatru, odwilży, małej liczby narciarzy albo święta, a często potrzebny jest na nią osobny karnet. Przed wyjazdem sprawdź stronę ośrodka."
+  "These hours are the resorts' plans. Wind, warm weather, too few skiers or a holiday can cancel an evening, and it often needs a separate ticket: check the resort's website before you go.": "To godziny z planów ośrodków. Wieczorna jazda może się nie odbyć z powodu wiatru, odwilży, małej liczby narciarzy albo święta, a często potrzebny jest na nią osobny karnet. Przed wyjazdem sprawdź stronę ośrodka.",
+  "Toboggan runs": "Tory saneczkowe",
+  "Which are open, which are for the evening and the longest ones: {n} runs.": {
+    "one": "Które są otwarte, które na wieczór i które są najdłuższe: {n} tor.",
+    "few": "Które są otwarte, które na wieczór i które są najdłuższe: {n} tory.",
+    "many": "Które są otwarte, które na wieczór i które są najdłuższe: {n} torów.",
+    "other": "Które są otwarte, które na wieczór i które są najdłuższe: {n} toru."
+  },
+  "With lights: {n}.|toboggan runs": "Oświetlone: {n}.",
+  "Toboggan runs: {country}, open today and the longest": "Tory saneczkowe: {country}, otwarte dziś i najdłuższe",
+  "It has lights.|toboggan run": "Jest oświetlony.",
+  "Toboggan run": "Tor",
+  "Length|of a run": "Długość",
+  "Evening hours": "Godziny wieczorem",
+  "open today|run": "dziś otwarty",
+  "closed today|run": "dziś zamknięty",
+  "has lights|run": "oświetlony",
+  "Toboggan runs: {country}, open today and lit": "Tory saneczkowe: {country}, otwarte dziś i oświetlone",
+  "Toboggan runs in Europe: open today, lit, the longest": "Tory saneczkowe w Europie: otwarte, oświetlone, najdłuższe",
+  "{country}, {date}: {n} toboggan runs at ski resorts. Reported open today: {open}.": {
+    "one": "{country}, {date}: {n} tor saneczkowy w ośrodkach narciarskich. Dziś zgłoszone jako otwarte: {open}.",
+    "few": "{country}, {date}: {n} tory saneczkowe w ośrodkach narciarskich. Dziś zgłoszone jako otwarte: {open}.",
+    "many": "{country}, {date}: {n} torów saneczkowych w ośrodkach narciarskich. Dziś zgłoszone jako otwarte: {open}.",
+    "other": "{country}, {date}: {n} toru saneczkowego w ośrodkach narciarskich. Dziś zgłoszone jako otwarte: {open}."
+  },
+  "{date}: {n} toboggan runs at ski resorts in Europe. Reported open today: {open}.": {
+    "one": "{date}: {n} tor saneczkowy w ośrodkach narciarskich w Europie. Dziś zgłoszone jako otwarte: {open}.",
+    "few": "{date}: {n} tory saneczkowe w ośrodkach narciarskich w Europie. Dziś zgłoszone jako otwarte: {open}.",
+    "many": "{date}: {n} torów saneczkowych w ośrodkach narciarskich w Europie. Dziś zgłoszone jako otwarte: {open}.",
+    "other": "{date}: {n} toru saneczkowego w ośrodkach narciarskich w Europie. Dziś zgłoszone jako otwarte: {open}."
+  },
+  "No resort reports an open toboggan run today.": "Żaden ośrodek nie zgłosił dziś otwartego toru saneczkowego.",
+  "Open today, {date}": "Otwarte dziś, {date}",
+  "Runs with lights or evening hours. Lights alone don't mean the run is open every evening.": "Tory oświetlone albo z godzinami wieczornymi. Samo oświetlenie nie znaczy, że tor jest otwarty co wieczór.",
+  "Tobogganing in the evening": "Sanki wieczorem",
+  "The longest toboggan runs": "Najdłuższe tory saneczkowe",
+  "Every toboggan run, by region": "Wszystkie tory saneczkowe według regionów",
+  "Toboggan runs by country": "Tory saneczkowe według krajów",
+  "{n} runs, {open} open today": {
+    "one": "{n} tor, otwarte dziś: {open}",
+    "few": "{n} tory, otwarte dziś: {open}",
+    "many": "{n} torów, otwarte dziś: {open}",
+    "other": "{n} toru, otwarte dziś: {open}"
+  },
+  "Of those we know, {run}.": "Z tych, które znamy: {run}.",
+  "The resorts don't say.": "Ośrodki tego nie podają.",
+  "The longest with lights: {run}.": "Najdłuższy oświetlony: {run}.",
+  "Which toboggan run is the longest?": "Który tor saneczkowy jest najdłuższy?",
+  "Is every toboggan run here?": "Czy są tu wszystkie tory saneczkowe?",
+  "No: only those the ski resorts list in their reports or on their websites. Many villages and mountain huts have a run of their own that isn't here.": "Nie, tylko te, które ośrodki narciarskie podają w raportach albo na swoich stronach. Wiele miejscowości i schronisk ma własne tory, których tu nie ma.",
+  "Is the run really open?": "Czy tor na pewno jest otwarty?",
+  "“Open today” is what the resort reported. Many resorts don't report their runs, and the hours are their plans: snow and weather can close a run at any time, so check with the resort before you go.": "„Dziś otwarty” to informacja z raportu ośrodka. Wiele ośrodków nie podaje stanu torów, a godziny to ich plany. Śnieg i pogoda mogą zamknąć tor w każdej chwili, więc przed wyjazdem sprawdź to w ośrodku."
 }

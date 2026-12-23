@@ -29,6 +29,7 @@ import { writeEveningPages } from "./evenings.mjs";
 import { writeHolidayPages } from "./holidays.mjs";
 import { writeResortImages } from "./og.mjs";
 import { writeResortPages } from "./resorts.mjs";
+import { writeSledPages } from "./sledging.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const web = join(root, "web");
@@ -236,8 +237,9 @@ async function collect(all) {
   await writeCountryPages(null, null, { sample: true, seen });
   // The holiday pages' (holidays.mjs), in the languages that have one.
   writeHolidayPages(null, null, { sample: true, seen });
-  // The night skiing pages' (evenings.mjs), likewise.
+  // The night skiing and toboggan run pages' (evenings.mjs, sledging.mjs), likewise.
   writeEveningPages(null, null, { sample: true, seen });
+  writeSledPages(null, null, { sample: true, seen });
   // And the resort and area pages' (resorts.mjs, areas.mjs).
   await writeResortPages(null, null, { sample: true, seen });
   await writeAreaPages(null, null, { sample: true, seen });

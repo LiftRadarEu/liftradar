@@ -1,7 +1,7 @@
 # Plan: pages for night skiing and sledge runs
 
-23.12.2026. Status: the night skiing pages are built in English, German and Polish, not indexed yet
-(`DEVELOPMENT.md` "Night skiing pages"); sledging isn't. For people who search for "Nachtskilauf Tirol", "jazda nocna na nartach",
+23.12.2026. Status: the night skiing and the toboggan run pages are built in English, German and Polish,
+not indexed yet (`DEVELOPMENT.md` "Night skiing and toboggan pages"). For people who search for "Nachtskilauf Tirol", "jazda nocna na nartach",
 "Rodelbahn beleuchtet heute": the resort page answers it for one resort, no page answers it for a country.
 
 ## What we have
@@ -31,7 +31,7 @@ at an address in that language, under the country's own:
 
 - `/night-skiing`, `/de/nachtskilauf`, `/pl/jazda-nocna`, `/cs/vecerni-lyzovani`, `/fr/ski-nocturne`,
   `/it/sci-notturno`, `/es/esqui-nocturno`, `/nl/avondskien`
-- `/sledging`, `/de/rodelbahnen`, `/pl/tory-saneczkowe`, `/cs/sankarske-drahy`, `/fr/pistes-de-luge`,
+- `/toboggan-runs`, `/de/rodelbahnen`, `/pl/tory-saneczkowe`, `/cs/sankarske-drahy`, `/fr/pistes-de-luge`,
   `/it/piste-da-slittino`, `/es/pistas-de-trineo`, `/nl/rodelbanen`
 - a country's: `/austria/night-skiing`, `/de/oesterreich/nachtskilauf`…
 
@@ -79,8 +79,10 @@ before going; a slope that only has lights isn't listed as night skiing.
    in use. Not checked: how often each is searched for (Search Console).
 3. [x] Night skiing: Europe and the ten countries, in English, German and Polish.
    [ ] Read through, then `indexed: true`, `llms.txt`, and a link from the resort page's hours card.
-4. [ ] Its other languages: cs, es, fr, it, nl.
-5. [ ] Sledging, the same way: the Alps first. More hours are worth collecting before it (Switzerland has them for 21 of 72).
+4. [ ] The other languages of both: cs, es, fr, it, nl.
+5. [x] Toboggan runs: Europe, at, ch, de, fr and it, in English, German and Polish.
+   [ ] Read through, then indexed as above, with a link from the resort page's toboggan card. More hours are worth
+   collecting (Switzerland has them for 21 of 72).
 6. [ ] After a month: Search Console; regions or not.
 
 In summer the pages stay, with last season's days marked as such, until the catalogs are read again in autumn.
