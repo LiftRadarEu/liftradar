@@ -5,6 +5,7 @@ import { el } from "./dom.js";
 import { dash, pair, present } from "./format.js";
 import { t } from "./i18n.js";
 import { LIFT_TYPE, liftIcon } from "./lifts.js";
+import { MOON } from "./resort-hours.js";
 import { mapItems } from "./resort-map.js";
 import { SLOPE_BLACK, snowCondition } from "./status.js";
 import { liftLoader, meter } from "./widgets.js";
@@ -188,18 +189,29 @@ function itemRef(item) {
   return start === ref.toLowerCase() ? [] : [el("span", { class: "ref" }, ref)];
 }
 
+// A moon after the name of a slope with lights, which the resort or OpenStreetMap says it has: not that it's open tonight.
+/** @param {{ lit?: true | null, map_lit?: true | null }} item */
+function lights(item) {
+  if (!item.lit && !item.map_lit) return [];
+  const title = item.lit ? t("Has lights for night skiing") : t("Has lights, by OpenStreetMap");
+  const moon = el("span", { class: "moon", role: "img", "aria-label": title, title });
+  moon.innerHTML = MOON;
+  return [moon];
+}
+
 // A lift's or slope's name, after what goes before it; once the resort map has drawn it, a button that shows
 // it there.
-/** @param {ResortDetails} d @param {{ id: string, name: string, ref?: string | null }} item @param {(HTMLElement | string)[]} before */
+/** @param {ResortDetails} d @param {{ id: string, name: string, ref?: string | null, lit?: true | null, map_lit?: true | null }} item @param {(HTMLElement | string)[]} before */
 function itemName(d, item, ...before) {
   before = [...before, ...itemRef(item)];
-  const cell = el("td", {}, ...before, item.name);
+  const after = lights(item);
+  const cell = el("td", {}, ...before, item.name, ...after);
   const key = `${d.country}/${d.id}/${item.id}`;
   mapItems.then((onMap) => {
     if (!onMap?.items.has(key)) return;
     const button = el("button", { type: "button", class: "on-map", "aria-pressed": "false" }, item.name);
     button.addEventListener("click", () => onMap.show(key, button));
-    cell.replaceChildren(...before, button);
+    cell.replaceChildren(...before, button, ...after);
   });
   return cell;
 }

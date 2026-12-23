@@ -242,12 +242,14 @@ h2 {
     order: 3;
   }
   .layout .summary,
+  .layout #hours,
   .layout .weather {
     order: 1;
   }
   .layout #breakdown,
   .layout #all-lifts,
   .layout #all-slopes,
+  .layout #sledging,
   .map-box {
     order: 2;
   }
@@ -278,10 +280,12 @@ h2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .tiles.key .tile {
+  container-type: inline-size;
   padding: 18px 20px;
 }
+/* Smaller where the longer of the two numbers (--chars: "105/157") doesn't fit its tile, on phones. */
 .tiles.key .value {
-  font-size: 2.8rem;
+  font-size: min(2.8rem, calc(100cqi / (var(--chars, 5) * 0.61)));
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.02em;
@@ -554,6 +558,215 @@ td .lift {
   display: flex;
   align-items: center;
   gap: 8px;
+}
+
+/* The lifts' hours and the sledge runs' (resort-hours.js): a row for the days that share their hours, with the day's
+   sessions as bars on one axis; the evening's in the colour of the night. */
+.hours,
+td .moon {
+  --evening: #4b3f9e;
+}
+@media (prefers-color-scheme: dark) {
+  .hours,
+  td .moon {
+    --evening: #b9a9f5;
+  }
+}
+.today-hours {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 18px;
+  margin: 0 0 14px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.today-hours .label {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.hours .time {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.hours .time.evening {
+  color: var(--evening);
+}
+.hours .moon {
+  display: inline-flex;
+  margin-right: 5px;
+}
+td .moon {
+  display: inline-flex;
+  margin-left: 6px;
+  color: var(--evening);
+  vertical-align: -1px;
+}
+.special.night {
+  gap: 6px;
+  align-items: center;
+}
+.night .place {
+  padding: 1px 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--evening) 12%, transparent);
+}
+.night .moon {
+  color: var(--evening);
+  vertical-align: -2px;
+}
+.timetable {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.hours .row {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr) 7.5rem;
+  align-items: center;
+  gap: 4px 16px;
+  padding: 7px 0;
+  font-size: 0.9rem;
+}
+.hours .row.axis {
+  padding: 0;
+}
+.scale {
+  position: relative;
+  height: 1.2em;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+}
+.scale span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+.hours .days {
+  font-weight: 500;
+}
+.hours .days small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+.hours .today .days {
+  font-weight: 700;
+}
+.hours .times {
+  display: grid;
+  justify-items: end;
+}
+.track {
+  position: relative;
+  height: 12px;
+  border-radius: 6px;
+  background: var(--chip);
+}
+.track .bar {
+  --c: var(--accent);
+  position: absolute;
+  inset-block: 0;
+  border-radius: 6px;
+  background: var(--c);
+}
+.track .bar.evening {
+  --c: var(--evening);
+}
+/* An end the resort doesn't give fades out. */
+.track .bar.open-start {
+  background: linear-gradient(to left, var(--c) 40%, transparent);
+}
+.track .bar.open-end {
+  background: linear-gradient(to right, var(--c) 40%, transparent);
+}
+.track .bar.open-start.open-end {
+  background: linear-gradient(to right, transparent, var(--c) 40% 60%, transparent);
+}
+/* Held only sometimes: striped. */
+.track .bar.varies {
+  background: repeating-linear-gradient(115deg, var(--c) 0 5px, transparent 5px 9px);
+}
+/* The time now. */
+.track i {
+  position: absolute;
+  inset-block: -4px;
+  width: 2px;
+  margin-left: -1px;
+  border-radius: 1px;
+  background: var(--fg);
+  box-shadow: 0 0 0 2px var(--bg);
+}
+.hours .fold {
+  margin-top: 6px;
+}
+.special {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  margin: 10px 0 0;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.hours .ask {
+  margin: 12px 0 0;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--chip);
+  font-size: 0.9rem;
+}
+.hours > .meta {
+  margin: 12px 0 0;
+  font-size: 0.8rem;
+}
+.sledging > .axis {
+  margin-bottom: 6px;
+}
+.sled-run {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.sledging > :is(h2, .axis) + .sled-run {
+  padding-top: 0;
+  border-top: 0;
+}
+.run-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+}
+.run-head h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.run-facts {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.run-head .status {
+  margin-left: auto;
+  padding: 2px 10px;
+  box-shadow: none;
+  font-size: 0.78rem;
+}
+/* Narrow: the days and their hours on a line, the bar under them. */
+@media (max-width: 560px) {
+  .hours .row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .hours .row .track,
+  .hours .row .scale {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .hours .row.axis > span {
+    display: none;
+  }
 }
 
 /* History charts. */
