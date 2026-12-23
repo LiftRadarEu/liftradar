@@ -143,6 +143,16 @@ export const COUNTRY_SLUGS = {
     nl: "roemenie",
     pl: "rumunia",
   },
+  rs: {
+    en: "serbia",
+    cs: "srbsko",
+    de: "serbien",
+    es: "serbia",
+    fr: "serbie",
+    it: "serbia",
+    nl: "servie",
+    pl: "serbia",
+  },
   se: {
     en: "sweden",
     cs: "svedsko",
