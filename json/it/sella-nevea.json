@@ -15,16 +15,35 @@
   },
   "website": "https://www.turismofvg.it/en/mountain365/ski-area-sella-nevea",
   "status": "open",
-  "fetched_at": "2026-12-23T13:41:45.091968+01:00",
+  "fetched_at": "2026-12-23T13:56:19.948467+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 122,
+    "valley_cm": 5,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Livinal Lunc (ARPA FVG)",
+        "elevation_m": 1837,
+        "depth_cm": 122,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      },
+      {
+        "name": "Sella Nevea (ARPA FVG)",
+        "elevation_m": 1174,
+        "depth_cm": 5,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 3,
@@ -114,6 +133,10 @@
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.meteo.fvg.it/",
+        "attribution_required": null
       },
       {
         "url": "https://bollettini.aineva.it/",

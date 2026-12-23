@@ -15,16 +15,26 @@
   },
   "website": "https://www.sappadaski.it",
   "status": "open",
-  "fetched_at": "2026-12-23T13:41:45.092023+01:00",
+  "fetched_at": "2026-12-23T13:56:19.948565+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": null,
+    "valley_cm": 12,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Sappada (ARPA FVG)",
+        "elevation_m": 1265,
+        "depth_cm": 12,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 4,
@@ -106,6 +116,10 @@
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.meteo.fvg.it/",
+        "attribution_required": null
       },
       {
         "url": "https://bollettini.aineva.it/",

@@ -15,16 +15,26 @@
   },
   "website": "https://www.turismofvg.it/en/mountain365/ski-area-tarvisio",
   "status": "open",
-  "fetched_at": "2026-12-23T13:41:45.091951+01:00",
+  "fetched_at": "2026-12-23T13:56:19.948117+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
-    "valley_cm": null,
+    "valley_cm": 2,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
-    "stations": []
+    "stations": [
+      {
+        "name": "Tarvisio (ARPA FVG)",
+        "elevation_m": 794,
+        "depth_cm": 2,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
+      }
+    ]
   },
   "lifts": {
     "open": 13,
@@ -114,6 +124,10 @@
       {
         "url": "https://www.intermaps.com/",
         "attribution_required": true
+      },
+      {
+        "url": "https://www.meteo.fvg.it/",
+        "attribution_required": null
       },
       {
         "url": "https://bollettini.aineva.it/",
