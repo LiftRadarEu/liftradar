@@ -144,6 +144,30 @@ test("a resort without a run that day counts in the day's totals as its run befo
   }
 });
 
+test("the day's totals count a resort by its last run, not its run with the most open", () => {
+  // Open at 08:40, closed at 13:40: the day's totals have it closed, as json/stats.json does.
+  const dir = mkdtempSync(join(tmpdir(), "changes-"));
+  const day = runs([
+    ["open", 6, 11, 0],
+    ["closed", 0, 11, 0],
+  ]);
+  day.time = ["2026-11-18T07:40:00Z", "2026-11-18T12:40:00Z"];
+  const files = {
+    "json/index.json": { resorts: [{ country: "fr", id: "praz-sur-arly", region: null }] },
+    "history/fr/praz-sur-arly.json": { runs: day },
+  };
+  try {
+    for (const [path, value] of Object.entries(files)) {
+      mkdirSync(join(dir, path, ".."), { recursive: true });
+      writeFileSync(join(dir, path), JSON.stringify(value));
+    }
+    const [totals] = changes(dir).files.get("2026-11-18").regions;
+    assert.deepEqual([totals.tracked, totals.open, totals.lifts, totals.slopes, totals.km], [1, 0, 0, 0, 0]);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test("a file that doesn't match its schema stops the build, saying where", () => {
   const day = { experimental: true, day: "2026-11-20", prev: null, next: null, updated: TIMES[2], runs: 1 };
   const event = { c: "at", id: "soelden", what: "snow", cm: 25 };

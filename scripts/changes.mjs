@@ -13,7 +13,8 @@
 //
 // The dev server (serve.mjs) makes the same files as they're asked for, with changesFile and dayPage.
 //
-// A day is Vienna's calendar day, each resort's run with the most open (as in the change history): the morning's runs
+// A day is Vienna's calendar day. Its events are from each resort's run with the most open (as in the change history),
+// its totals from each one's last run (as json/stats.json and json/index.json): the morning's runs
 // (08:20 and 09:40) write the day and the 13:40 one writes it again, so a day's entries can change in the afternoon.
 // An entry the morning's runs (before noon) didn't have yet has `pm`. A resort has no run in the history where the
 // fetcher left its report as it was (closed at 08:20, the same at 09:40), so a day can have one to three of them. Where a resort has its lift history (history/<c>/<id>.lifts.json), an entry with
@@ -133,20 +134,22 @@ export function changes(dir) {
       const file = files.get(day);
       file.runs = Math.max(file.runs, count);
     }
-    // The day's totals: a day without a run of the resort (its report left as it was, as the morning runs leave a
-    // closed one) counts it as its last day with one, from its first day on, as json/stats.json does.
-    let lastRunDay = null;
+    // The day's totals: the resort's last run up to the end of the day, from its first day on, by the same rule as
+    // json/stats.json (the fetcher's write_stats()), so that the home page, Today and the statistics agree. Not the
+    // run with the most open, as the events: a resort open in the morning and closed since isn't open. A day without
+    // a run (its report left as it was, as the morning runs leave a closed one) counts the run before.
+    const lastRuns = new Map(r.runDays.map((day, i) => [day, i]));
+    let last = -1;
     for (const day of allDays) {
-      if (r.runDays.includes(day)) lastRunDay = day;
-      if (lastRunDay === null) continue;
+      last = lastRuns.get(day) ?? last;
+      if (last < 0) continue;
       const totals = region(files.get(day), r);
       totals.tracked++;
-      const d = r.days[byDay.get(lastRunDay) ?? -1];
-      if (d?.status === "open") {
+      if (r.runs.status[last] === "open") {
         totals.open++;
-        totals.lifts += d.lifts_open ?? 0;
-        totals.slopes += d.slopes_open ?? 0;
-        totals.km += d.slopes_open_km ?? 0;
+        totals.lifts += r.runs.lifts_open[last] ?? 0;
+        totals.slopes += r.runs.slopes_open[last] ?? 0;
+        totals.km += r.runs.slopes_open_km[last] ?? 0;
       }
     }
 

@@ -45,7 +45,7 @@ regions: ChangesRegion[]
 events: ChangesEvent[]
 }
 /**
- * A region's totals on the day: its resorts (`tracked`; one without a run that day counted as its last day with one, as json/stats.json does), the open ones, and their open lifts, slopes and km; `prev` the same on the day before, null when it had none there.
+ * A region's totals on the day: its resorts (`tracked`), the open ones, each by its last run up to the end of the day, as json/stats.json does, and their open lifts, slopes and km; `prev` the same on the day before, null when it had none there.
  */
 export interface ChangesRegion {
 c: Country
