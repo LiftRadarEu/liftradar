@@ -103,9 +103,17 @@ export type Days = ([("mon" | "tue" | "wed" | "thu" | "fri" | "sat" | "sun"), ..
  */
 export type From = string
 /**
- * Local time
+ * Local time; an evening session can end after midnight (`to` before `from`)
  */
 export type To = string
+/**
+ * The first date it's held, for one not held all season (night skiing in the holidays)
+ */
+export type Starts = (string | null)
+/**
+ * The last date it's held; the same as `starts` for a single date
+ */
+export type Ends = (string | null)
 /**
  * The page it was read from, where it isn't the hours' own `source` (night skiing often has its own page)
  */
@@ -296,6 +304,8 @@ kind: Kind
 days: Days
 from: From
 to: To
+starts: Starts
+ends: Ends
 source: Source1
 }
 /**
