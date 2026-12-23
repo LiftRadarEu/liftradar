@@ -1308,5 +1308,48 @@
   "Is every resort with night skiing here?": "Sind hier alle Skigebiete mit Nachtskilauf aufgeführt?",
   "No: only those whose hours we have found, on their own websites or in the reports we read. A slope that has lights isn't enough: we list a resort only when it gives its evening hours.": "Nein, nur die, deren Zeiten wir auf ihren eigenen Websites oder in den Berichten gefunden haben, die wir auswerten. Eine beleuchtete Piste allein reicht nicht: Ein Skigebiet steht hier erst, wenn es seine Abendzeiten nennt.",
   "Will the lifts really run?": "Fahren die Lifte dann wirklich?",
-  "These hours are the resorts' plans. Wind, warm weather, too few skiers or a holiday can cancel an evening, and it often needs a separate ticket: check the resort's website before you go.": "Die Zeiten sind Planungen der Skigebiete. Wind, Tauwetter, zu wenige Gäste oder ein Feiertag können einen Abend ausfallen lassen, und oft braucht es dafür eine eigene Karte. Sieh vor der Fahrt auf der Website des Skigebiets nach."
+  "These hours are the resorts' plans. Wind, warm weather, too few skiers or a holiday can cancel an evening, and it often needs a separate ticket: check the resort's website before you go.": "Die Zeiten sind Planungen der Skigebiete. Wind, Tauwetter, zu wenige Gäste oder ein Feiertag können einen Abend ausfallen lassen, und oft braucht es dafür eine eigene Karte. Sieh vor der Fahrt auf der Website des Skigebiets nach.",
+  "Toboggan runs": "Rodelbahnen",
+  "Which are open, which are for the evening and the longest ones: {n} runs.": {
+    "one": "Welche geöffnet sind, welche für den Abend und welche die längsten: {n} Rodelbahn.",
+    "other": "Welche geöffnet sind, welche für den Abend und welche die längsten: {n} Rodelbahnen."
+  },
+  "With lights: {n}.|toboggan runs": "Beleuchtet: {n}.",
+  "Toboggan runs: {country}, open today and the longest": "Rodelbahnen {country}: heute geöffnet und die längsten",
+  "It has lights.|toboggan run": "Sie ist beleuchtet.",
+  "Toboggan run": "Rodelbahn",
+  "Length|of a run": "Länge",
+  "Evening hours": "Zeiten am Abend",
+  "open today|run": "heute geöffnet",
+  "closed today|run": "heute gesperrt",
+  "has lights|run": "beleuchtet",
+  "Toboggan runs: {country}, open today and lit": "Rodelbahnen {country}: heute geöffnet und beleuchtet",
+  "Toboggan runs in Europe: open today, lit, the longest": "Rodelbahnen in Europa: geöffnet, beleuchtet, die längsten",
+  "{country}, {date}: {n} toboggan runs at ski resorts. Reported open today: {open}.": {
+    "one": "{country}, {date}: {n} Rodelbahn in Skigebieten. Heute als geöffnet gemeldet: {open}.",
+    "other": "{country}, {date}: {n} Rodelbahnen in Skigebieten. Heute als geöffnet gemeldet: {open}."
+  },
+  "{date}: {n} toboggan runs at ski resorts in Europe. Reported open today: {open}.": {
+    "one": "{date}: {n} Rodelbahn in Skigebieten in Europa. Heute als geöffnet gemeldet: {open}.",
+    "other": "{date}: {n} Rodelbahnen in Skigebieten in Europa. Heute als geöffnet gemeldet: {open}."
+  },
+  "No resort reports an open toboggan run today.": "Kein Skigebiet meldet heute eine geöffnete Rodelbahn.",
+  "Open today, {date}": "Heute geöffnet, {date}",
+  "Runs with lights or evening hours. Lights alone don't mean the run is open every evening.": "Rodelbahnen mit Beleuchtung oder Abendzeiten. Beleuchtung allein heißt nicht, dass die Bahn jeden Abend geöffnet ist.",
+  "Tobogganing in the evening": "Nachtrodeln",
+  "The longest toboggan runs": "Die längsten Rodelbahnen",
+  "Every toboggan run, by region": "Alle Rodelbahnen nach Regionen",
+  "Toboggan runs by country": "Rodelbahnen nach Ländern",
+  "{n} runs, {open} open today": {
+    "one": "{n} Bahn, heute geöffnet: {open}",
+    "other": "{n} Bahnen, heute geöffnet: {open}"
+  },
+  "Of those we know, {run}.": "Von den uns bekannten: {run}.",
+  "The resorts don't say.": "Die Skigebiete geben es nicht an.",
+  "The longest with lights: {run}.": "Die längste beleuchtete: {run}.",
+  "Which toboggan run is the longest?": "Welche Rodelbahn ist die längste?",
+  "Is every toboggan run here?": "Sind hier alle Rodelbahnen aufgeführt?",
+  "No: only those the ski resorts list in their reports or on their websites. Many villages and mountain huts have a run of their own that isn't here.": "Nein, nur die, die Skigebiete in ihren Berichten oder auf ihren Websites nennen. Viele Orte und Hütten haben eigene Rodelbahnen, die hier fehlen.",
+  "Is the run really open?": "Ist die Rodelbahn wirklich geöffnet?",
+  "“Open today” is what the resort reported. Many resorts don't report their runs, and the hours are their plans: snow and weather can close a run at any time, so check with the resort before you go.": "„Heute geöffnet“ ist die Meldung des Skigebiets. Viele Skigebiete melden ihre Rodelbahnen nicht, und die Zeiten sind Planungen: Schnee und Wetter können eine Bahn jederzeit schließen. Frag vor der Fahrt beim Skigebiet nach."
 }

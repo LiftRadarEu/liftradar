@@ -175,6 +175,22 @@ export const sampleResort = (id, name, open, country = "at") => ({
         checked: "2026-11-29",
       }
     : null,
+  sled_runs: open
+    ? [
+        {
+          name: "Sample run",
+          status: "open",
+          length_m: 3200,
+          lit: true,
+          sessions: [
+            { kind: "day", days: null, from: "09:00", to: "16:00", starts: null, ends: null, varies: false },
+            { kind: "evening", days: ["fri"], from: "18:00", to: null, starts: null, ends: null, varies: true },
+          ],
+          checked: "2026-11-29",
+        },
+        { name: "Other run", status: "closed", length_m: 800, lit: null, sessions: null, checked: null },
+      ]
+    : null,
   night_skiing: open ? { slopes: ["1 Sample slope"], lifts: [], checked: "2026-11-29" } : null,
   source_details: { conditions: [{ url: "https://example.com/", attribution_required: null }], resort_info: [] },
 });

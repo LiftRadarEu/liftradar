@@ -568,27 +568,44 @@ words are translated once the page is indexed (`npm run check` asks for them the
 `npm run dev` builds a page as it's asked for; `npm run check` builds them from made-up resorts, to validate them and
 count their strings. The sitemap lists the indexed ones, with the data's day.
 
-## Night skiing pages
+## Night skiing and toboggan pages
 
 Who has night skiing, tonight and on the next evenings: a page for all of Europe (`/night-skiing`, `/de/nachtskilauf`,
 `/pl/jazda-nocna`) and one for each country in `EVENING_COUNTRIES` (`/austria/night-skiing`,
-`/de/oesterreich/nachtskilauf`), in the languages of `EVENING_PAGES`, both in `scripts/evenings.mjs`. The build draws them
+`/de/oesterreich/nachtskilauf`), in the languages of `EVENING_PAGES`, both in `scripts/evenings.mjs`. Toboggan runs have the
+same (`/toboggan-runs`, `/de/oesterreich/rodelbahnen`, `/pl/austria/tory-saneczkowe`): `SLED_PAGES` and `SLED_COUNTRIES` in
+`scripts/sledging.mjs`. What both share (addresses, head, frame, days and hours in words) is in `scripts/subject.mjs`. The build draws them
 with every data update, as plain HTML in the holiday pages' template (`scripts/holiday.html`, `assets/holidays.css`), from
-each resort's own file: `hours.sessions` of the kind `evening` and `night_skiing` (its slopes or lifts), which
-`json/index.json` doesn't have. The timetable is `assets/hours.js`'s, as on the resort page.
+each resort's own file: `hours.sessions` of the kind `evening` and `night_skiing` (its slopes or lifts), or `sled_runs`,
+which `json/index.json` doesn't have. The timetable is `assets/hours.js`'s, as on the resort page.
+
+Night skiing:
 
 - A resort is listed only when it gives its evening hours; a slope that has lights (`lit`) isn't enough.
 - Tonight counts the resorts open today. One without a report today is listed, marked and not counted. On the next
   evenings a resort closed today is listed last, marked and not counted: its season may not have started. Evenings
   outside `season`, on a special day and held only sometimes (`varies`) aren't listed there.
-- The countries are listed by hand, not counted, so that a page's address stays: from 8 resorts up, and Poland.
+
+Toboggan runs:
+
+- Open or closed is only what the resort reports; a run without a status (`unknown`) has no mark and isn't counted as open.
+- Hours that are only the report's day's (`report_day`, most of France's) are left out of an older report and for a
+  closed run.
+- "In the evening" has the runs with lights or evening hours, and says that lights alone don't mean it's open. The longest
+  are those from 500 m, so that children's areas aren't among them.
+- The countries without a page of their own are sections of the page for Europe.
+
+Both:
+
+- The countries are listed by hand, not counted, so that a page's address stays: from 8 resorts up, and Poland for night
+  skiing.
 - `indexed: false` keeps a language's pages from search engines, the sitemap and the country pages' links until
   someone who speaks it has read them. To index a language: read its pages, set `indexed: true`, and add them to
-  `llms.txt`. To add a language: its line in `EVENING_PAGES`, then the strings `npm run check` names.
+  `llms.txt`. To add a language: its line in `EVENING_PAGES` or `SLED_PAGES`, then the strings `npm run check` names.
 - `lang.js` sends a visitor to their language's version by the `hreflang` links; a page that names some languages but
   not theirs stays in English.
 
-The plan for the rest (the other languages, sledge runs): `docs/night-sledging-pages-plan.md`.
+The plan for the rest (the other languages): `docs/night-sledging-pages-plan.md`.
 
 ## Resort pages
 

@@ -77,6 +77,13 @@ const html = () => [
   ...files(out, (f) => statSync(join(out, f)).isDirectory()).flatMap((dir) => files(dir, (f) => f.endsWith(".html"))),
   ...[out, ...files(out, (f) => /^[a-z]{2}$/.test(f))].flatMap((dir) => htmlUnder(join(dir, "resort"))),
   ...files(out, (f) => /^[a-z]{2}$/.test(f)).flatMap((dir) => htmlUnder(join(dir, "area"))),
+  // The countries' night skiing and toboggan run pages (evenings.mjs, sledging.mjs), /pl/austria/jazda-nocna: English's
+  // are one folder down already.
+  ...files(out, (f) => /^[a-z]{2}$/.test(f)).flatMap((dir) =>
+    files(dir, (f) => !["resort", "area", "changes"].includes(f) && statSync(join(dir, f)).isDirectory()).flatMap(
+      htmlUnder,
+    ),
+  ),
   // Each day's page of the Today page (changes.mjs), changes/<day>.html: English's are one folder down already.
   ...files(out, (f) => /^[a-z]{2}$/.test(f)).flatMap((dir) => files(join(dir, "changes"), (f) => f.endsWith(".html"))),
 ];
@@ -192,8 +199,10 @@ node("home.mjs", out);
 node("countries.mjs", out);
 // Each language's holiday page, where it has one (DEVELOPMENT.md "Holiday pages").
 node("holidays.mjs", out);
-// The night skiing pages, for Europe and by country (DEVELOPMENT.md "Night skiing pages").
+// The night skiing pages, for Europe and by country (DEVELOPMENT.md "Night skiing and toboggan pages").
 node("evenings.mjs", out);
+// The toboggan run pages, likewise.
+node("sledging.mjs", out);
 // Each resort's page in each language, at /resort/<country>/<id> (DEVELOPMENT.md "Resort pages"), and each ski
 // area's, at /area/<id>. The site links to them: without them it doesn't go out.
 // Each resort's preview image (og.mjs), before its pages, which name it as their og:image when it's there: in their own

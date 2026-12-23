@@ -16,6 +16,7 @@ import { fileURLToPath } from "node:url";
 import { countryPaths } from "./countries.mjs";
 import { eveningPaths } from "./evenings.mjs";
 import { holidayPaths } from "./holidays.mjs";
+import { sledPaths } from "./sledging.mjs";
 
 const SITE = "https://liftradar.eu";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -97,8 +98,8 @@ for (const { code, path } of countryPaths()) if (countries.includes(code)) urls.
 for (const { path, indexed } of holidayPaths()) {
   if (indexed) urls.push({ url: `${SITE}${path}`, lastmod: index.generated_at.slice(0, 10) });
 }
-// The night skiing pages (evenings.mjs), likewise.
-for (const { path, indexed } of eveningPaths()) {
+// The night skiing and toboggan run pages (evenings.mjs, sledging.mjs), likewise.
+for (const { path, indexed } of [...eveningPaths(), ...sledPaths()]) {
   if (indexed) urls.push({ url: `${SITE}${path}`, lastmod: index.generated_at.slice(0, 10) });
 }
 

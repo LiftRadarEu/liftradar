@@ -27,6 +27,7 @@ import { holidayPageFor, holidayPaths } from "./holidays.mjs";
 import { homePage } from "./home.mjs";
 import { absoluteLinks, reader } from "./prerender.mjs";
 import { resortPageFor } from "./resorts.mjs";
+import { sledPageFor, sledPaths } from "./sledging.mjs";
 import { FETCHER_SOURCES_PAGE, SOURCES_PAGE } from "./sources-page.mjs";
 import { languages, PAGES, translatePage } from "./translate.mjs";
 
@@ -141,6 +142,11 @@ async function find(path) {
   // A night skiing page (/night-skiing, /pl/austria/jazda-nocna), built from the resorts' files as the build does.
   if (eveningPaths().some((p) => p.path === path.replace(/\.html$/, ""))) {
     const html = eveningPageFor(path, data);
+    return html && { body: html, type: TYPES[".html"] };
+  }
+  // A toboggan run page (/toboggan-runs, /pl/austria/tory-saneczkowe), likewise.
+  if (sledPaths().some((p) => p.path === path.replace(/\.html$/, ""))) {
+    const html = sledPageFor(path, data);
     return html && { body: html, type: TYPES[".html"] };
   }
   // A resort's own page (/resort/at/soelden, /pl/resort/at/soelden), built from its data as the build does.

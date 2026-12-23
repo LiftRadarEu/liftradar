@@ -217,6 +217,10 @@
   font-weight: 600;
   white-space: nowrap;
 }
+.mark.open {
+  background: var(--open-bg);
+  color: var(--open);
+}
 @media (min-width: 641px) {
   .evenings tbody th {
     width: 24%;
