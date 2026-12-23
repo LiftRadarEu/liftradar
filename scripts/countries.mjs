@@ -12,6 +12,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { eveningLink, readNights } from "./evenings.mjs";
 import { HOLIDAY_PAGES } from "./holiday-dates.mjs";
 import { holidayLink } from "./holidays.mjs";
 import { drawer, reader, sampleReader } from "./prerender.mjs";
@@ -50,11 +51,18 @@ export function countryPaths() {
 /**
  * The page in the language for the country's resorts (those of the index in it), drawn by draw (a drawer() of the
  * template in the language, prerender.mjs); codes: the countries with a page, for the list of the others; today: the
- * data's day, for the link to the language's holiday page while its holidays are near (holidays.mjs).
+ * data's day, for the link to the language's holiday page while its holidays are near (holidays.mjs); nights: how many
+ * of its resorts have night skiing, for the link to their page (evenings.mjs).
  * @param {string} code @param {string} language @param {Record<string, any>} strings @param {any[]} resorts
- * @param {{ draw: import("./prerender.mjs").Draw, seen?: any, codes?: string[], today?: string }} options
+ * @param {{ draw: import("./prerender.mjs").Draw, seen?: any, codes?: string[], today?: string, nights?: number }} options
  */
-export async function countryPage(code, language, strings, resorts, { draw, seen = null, codes = [], today = "" }) {
+export async function countryPage(
+  code,
+  language,
+  strings,
+  resorts,
+  { draw, seen = null, codes = [], today = "", nights = 0 },
+) {
   const t = translator(language, strings, seen);
   const allSlugs = countrySlugs();
   const slugs = allSlugs[code];
@@ -118,9 +126,14 @@ export async function countryPage(code, language, strings, resorts, { draw, seen
 
   // The language's holiday page, on the pages of the countries it shows, while its holidays are near.
   const link = HOLIDAY_PAGES[language]?.destinations.includes(code) && holidayLink(language, today, strings, seen);
-  const holidays = link
-    ? `<a class="holiday-link" href="${link.href}"><span><b>${escaped(link.title)}</b> <span class="muted">${escaped(link.text)}</span></span> <span class="go">→</span></a>\n  `
-    : "";
+  // And the country's night skiing page.
+  const links = [link, eveningLink(language, code, strings, nights, seen)]
+    .filter((l) => l)
+    .map(
+      (l) =>
+        `<a class="holiday-link" href="${l.href}"><span><b>${escaped(l.title)}</b> <span class="muted">${escaped(l.text)}</span></span> <span class="go">→</span></a>\n  `,
+    )
+    .join("");
 
   let html = template(language, strings, seen);
   // The language menu after the translation, which would send its English link to this language's page.
@@ -130,7 +143,7 @@ export async function countryPage(code, language, strings, resorts, { draw, seen
     .replace("<main ", "<main data-built ")
     .replace("<!--HEAD-->", head)
     .replace("<!--PAGE-->", content)
-    .replace("<!--COUNTRIES-->", holidays + countries);
+    .replace("<!--COUNTRIES-->", links + countries);
 }
 
 // The data's day ("2026-12-21"), in the time zone the pages tell its times in.
@@ -156,7 +169,12 @@ export async function countryPageFor(path, dir) {
   const strings = languages().find((l) => l.language === found.language)?.strings ?? {};
   const codes = [...new Set(index.resorts.map((r) => r.country))];
   const draw = drawer(template(found.language, strings), read);
-  return countryPage(found.code, found.language, strings, resorts, { draw, codes, today: dataDay(index) });
+  return countryPage(found.code, found.language, strings, resorts, {
+    draw,
+    codes,
+    today: dataDay(index),
+    nights: readNights(read).nights.filter((x) => x.r.country === found.code).length,
+  });
 }
 
 // Every page, for the build or the check (from made-up resorts in every country); seen collects the strings used, by
@@ -170,6 +188,7 @@ export async function writeCountryPages(out, dir, { sample: made = false, seen =
   for (const code of shown.filter((c) => !codes.includes(c))) {
     console.warn(`No page for ${code}: add its addresses to web/assets/countries.js`);
   }
+  const { nights } = readNights(read);
   let written = 0;
   for (const { language, strings } of [{ language: "en", strings: {} }, ...languages()]) {
     const draw = drawer(template(language, strings, seen[language]), read);
@@ -181,6 +200,7 @@ export async function writeCountryPages(out, dir, { sample: made = false, seen =
         seen: seen[language],
         codes: shown,
         today: dataDay(index),
+        nights: nights.filter((x) => x.r.country === code).length,
       });
       if (!out || html === null) continue;
       // The check validates pages one folder down: English goes in en/.

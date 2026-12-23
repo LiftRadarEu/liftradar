@@ -14,6 +14,7 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { countryPaths } from "./countries.mjs";
+import { eveningPaths } from "./evenings.mjs";
 import { holidayPaths } from "./holidays.mjs";
 
 const SITE = "https://liftradar.eu";
@@ -94,6 +95,10 @@ for (const language of languages) {
 for (const { code, path } of countryPaths()) if (countries.includes(code)) urls.push({ url: `${SITE}${path}` });
 // The holiday pages (holidays.mjs) that search engines may index, with the day of their data.
 for (const { path, indexed } of holidayPaths()) {
+  if (indexed) urls.push({ url: `${SITE}${path}`, lastmod: index.generated_at.slice(0, 10) });
+}
+// The night skiing pages (evenings.mjs), likewise.
+for (const { path, indexed } of eveningPaths()) {
   if (indexed) urls.push({ url: `${SITE}${path}`, lastmod: index.generated_at.slice(0, 10) });
 }
 

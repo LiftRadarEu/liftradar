@@ -24,8 +24,11 @@
     const alternate = /** @type {HTMLLinkElement | null} */ (
       document.querySelector(`link[rel="alternate"][hreflang="${wanted}"]`)
     );
-    const path = alternate ? new URL(alternate.href).pathname : `/${wanted}${location.pathname}`;
-    location.replace(`${path}${location.search}${location.hash}`);
+    // One that names some languages but not this one (a night skiing page) has no translation into it: it stays.
+    if (alternate || !document.querySelector('link[rel="alternate"][hreflang]')) {
+      const path = alternate ? new URL(alternate.href).pathname : `/${wanted}${location.pathname}`;
+      location.replace(`${path}${location.search}${location.hash}`);
+    }
   }
 
   // A language in the menu is remembered, and keeps the resort, filters and order of the address.

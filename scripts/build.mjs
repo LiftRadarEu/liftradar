@@ -192,6 +192,8 @@ node("home.mjs", out);
 node("countries.mjs", out);
 // Each language's holiday page, where it has one (DEVELOPMENT.md "Holiday pages").
 node("holidays.mjs", out);
+// The night skiing pages, for Europe and by country (DEVELOPMENT.md "Night skiing pages").
+node("evenings.mjs", out);
 // Each resort's page in each language, at /resort/<country>/<id> (DEVELOPMENT.md "Resort pages"), and each ski
 // area's, at /area/<id>. The site links to them: without them it doesn't go out.
 // Each resort's preview image (og.mjs), before its pages, which name it as their og:image when it's there: in their own
