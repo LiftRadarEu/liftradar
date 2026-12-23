@@ -16,7 +16,7 @@
   },
   "website": "https://www.klewenalp.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.376914+01:00",
+  "fetched_at": "2026-12-23T08:21:46.880328+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 40,
@@ -27,18 +27,18 @@
     "condition_type": "powder",
     "stations": [
       {
-        "name": "Stockhütte",
-        "elevation_m": 1284,
-        "depth_cm": 15,
+        "name": "Klewenalp",
+        "elevation_m": 1600,
+        "depth_cm": 40,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
       },
       {
-        "name": "Klewenalp",
-        "elevation_m": 1600,
-        "depth_cm": 40,
+        "name": "Stockhütte",
+        "elevation_m": 1284,
+        "depth_cm": 15,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -102,7 +102,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-23T08:15:00+01:00",
   "details": "json/ch/klewenalp-stockhuette.details.json",
   "lift_history": "history/ch/klewenalp-stockhuette.lifts.json",
   "season": {
@@ -133,8 +133,8 @@
     "problems": [
       "no_distinct_avalanche_problem"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

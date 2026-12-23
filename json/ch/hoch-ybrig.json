@@ -16,30 +16,30 @@
   },
   "website": "https://www.hoch-ybrig.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.376857+01:00",
+  "fetched_at": "2026-12-23T08:21:46.880259+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
     "valley_cm": 60,
-    "fresh_cm": 20,
-    "last_snowfall": "2026-12-21",
+    "fresh_cm": 5,
+    "last_snowfall": "2026-12-23",
     "condition": "powder",
     "condition_type": "powder",
     "stations": [
       {
-        "name": "In the ski area below",
-        "elevation_m": 1085,
-        "depth_cm": 60,
-        "fresh_cm": 20,
+        "name": "In the ski area above",
+        "elevation_m": 1856,
+        "depth_cm": 80,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
       },
       {
-        "name": "In the ski area above",
-        "elevation_m": 1856,
-        "depth_cm": 80,
-        "fresh_cm": 20,
+        "name": "In the ski area below",
+        "elevation_m": 1085,
+        "depth_cm": 60,
+        "fresh_cm": 5,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -51,9 +51,9 @@
     "total": 13
   },
   "slopes": {
-    "open": 15,
+    "open": 16,
     "total": 22,
-    "open_km": 26.9,
+    "open_km": 29.8,
     "total_km": 50,
     "open_km_estimated": true
   },
@@ -77,9 +77,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 8,
+      "open": 9,
       "total": 10,
-      "open_km": 12.7,
+      "open_km": 15.7,
       "total_km": 19,
       "open_km_estimated": false
     },
@@ -112,7 +112,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-23T08:15:00+01:00",
   "details": "json/ch/hoch-ybrig.details.json",
   "lift_history": "history/ch/hoch-ybrig.lifts.json",
   "season": {
@@ -143,8 +143,8 @@
     "problems": [
       "no_distinct_avalanche_problem"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

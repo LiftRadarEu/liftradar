@@ -14,12 +14,12 @@
   "website": "https://www.sybelles.ski",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.383961+01:00",
+  "fetched_at": "2026-12-23T08:21:46.888277+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 10,
     "valley_cm": null,
-    "fresh_cm": 30,
+    "fresh_cm": 5,
     "last_snowfall": "2026-12-22",
     "condition": "Faible enneigement, début de saison",
     "condition_type": null,
@@ -32,15 +32,6 @@
         "temperature_c": null,
         "condition": "Faible enneigement, début de saison",
         "condition_type": null
-      },
-      {
-        "name": "SAINT COLOMBAN SOMMET",
-        "elevation_m": 2431,
-        "depth_cm": null,
-        "fresh_cm": 30,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
       }
     ]
   },
@@ -49,9 +40,9 @@
     "total": 7
   },
   "slopes": {
-    "open": 9,
+    "open": 10,
     "total": 18,
-    "open_km": 7.2,
+    "open_km": 7.9,
     "total_km": 11,
     "open_km_estimated": true
   },
@@ -71,7 +62,7 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 7,
+      "open": 8,
       "total": 13,
       "open_km": null,
       "total_km": null,

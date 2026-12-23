@@ -14,7 +14,7 @@
   },
   "website": "https://www.skipaseky.cz",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.381845+01:00",
+  "fetched_at": "2026-12-23T08:21:46.885743+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -30,9 +30,9 @@
     "total": 6
   },
   "slopes": {
-    "open": 5,
+    "open": 4,
     "total": 11,
-    "open_km": 4.2,
+    "open_km": 2.8,
     "total_km": 11,
     "open_km_estimated": false
   },
@@ -52,9 +52,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 4,
+      "open": 3,
       "total": 5,
-      "open_km": 2.9,
+      "open_km": 1.6,
       "total_km": 5,
       "open_km_estimated": false
     },
@@ -84,11 +84,11 @@
       }
     ],
     "problems": [
-      "wet_snow"
+      "no_distanc_avalanche_problem"
     ],
-    "published_at": "2026-12-22T07:33:00+01:00",
-    "valid_from": "2026-12-22T07:33:00+01:00",
-    "valid_until": "2026-12-23T07:33:00+01:00"
+    "published_at": "2026-12-23T07:33:00+01:00",
+    "valid_from": "2026-12-23T07:33:00+01:00",
+    "valid_until": "2026-12-24T07:33:00+01:00"
   },
   "source_details": {
     "conditions": [

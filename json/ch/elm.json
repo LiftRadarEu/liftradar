@@ -14,7 +14,7 @@
   },
   "website": "https://www.elm.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.376654+01:00",
+  "fetched_at": "2026-12-23T08:21:46.879991+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -25,9 +25,9 @@
     "condition_type": "powder",
     "stations": [
       {
-        "name": "Elm",
-        "elevation_m": 1020,
-        "depth_cm": 5,
+        "name": "Schabell mountain station",
+        "elevation_m": 2036,
+        "depth_cm": 100,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -43,9 +43,9 @@
         "condition_type": null
       },
       {
-        "name": "Schabell mountain station",
-        "elevation_m": 2036,
-        "depth_cm": 100,
+        "name": "Elm",
+        "elevation_m": 1020,
+        "depth_cm": 5,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T08:53:00+01:00",
+  "lifts_updated_at": "2026-12-23T08:08:00+01:00",
   "details": "json/ch/elm.details.json",
   "lift_history": "history/ch/elm.lifts.json",
   "season": {
@@ -136,8 +136,8 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

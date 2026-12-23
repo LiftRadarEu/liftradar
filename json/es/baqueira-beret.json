@@ -16,11 +16,11 @@
   },
   "website": "https://www.baqueira.es",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.395716+01:00",
+  "fetched_at": "2026-12-23T08:21:46.901326+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 30,
-    "valley_cm": 50,
+    "mountain_cm": 90,
+    "valley_cm": 55,
     "fresh_cm": 30,
     "last_snowfall": null,
     "condition": null,
@@ -29,8 +29,8 @@
       {
         "name": "Baqueira 1800",
         "elevation_m": 1800,
-        "depth_cm": 30,
-        "fresh_cm": 20,
+        "depth_cm": 55,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,7 +38,7 @@
       {
         "name": "Baqueira 2500",
         "elevation_m": 2500,
-        "depth_cm": 60,
+        "depth_cm": 90,
         "fresh_cm": 30,
         "temperature_c": null,
         "condition": null,
@@ -47,8 +47,8 @@
       {
         "name": "Beret",
         "elevation_m": null,
-        "depth_cm": 30,
-        "fresh_cm": 20,
+        "depth_cm": 55,
+        "fresh_cm": 15,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -56,8 +56,8 @@
       {
         "name": "Baciver",
         "elevation_m": null,
-        "depth_cm": 60,
-        "fresh_cm": 30,
+        "depth_cm": 90,
+        "fresh_cm": 25,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -65,8 +65,8 @@
       {
         "name": "Bonaigua",
         "elevation_m": null,
-        "depth_cm": 50,
-        "fresh_cm": 30,
+        "depth_cm": 70,
+        "fresh_cm": 20,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -74,13 +74,13 @@
     ]
   },
   "lifts": {
-    "open": 19,
+    "open": 13,
     "total": 36
   },
   "slopes": {
-    "open": 54,
+    "open": 50,
     "total": 133,
-    "open_km": 71.5,
+    "open_km": 65.5,
     "total_km": 175,
     "open_km_estimated": true
   },
@@ -90,11 +90,11 @@
       "total": 8
     },
     "chairlift": {
-      "open": 10,
+      "open": 5,
       "total": 20
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 7
     },
     "gondola": {
@@ -104,14 +104,14 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 33,
+      "open": 30,
       "total": 55,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 19,
+      "open": 18,
       "total": 56,
       "open_km": null,
       "total_km": null,

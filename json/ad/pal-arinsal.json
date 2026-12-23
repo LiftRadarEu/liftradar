@@ -15,12 +15,12 @@
     "lon": 1.476
   },
   "website": "https://www.palarinsal.com/",
-  "status": "no_report",
-  "fetched_at": "2026-12-22T13:42:48.509604+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T08:21:46.902454+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 80,
+    "valley_cm": 50,
     "fresh_cm": null,
     "last_snowfall": null,
     "condition": null,
@@ -28,19 +28,59 @@
     "stations": []
   },
   "lifts": {
-    "open": 0,
-    "total": 31
+    "open": 24,
+    "total": 25
   },
   "slopes": {
-    "open": null,
-    "total": null,
-    "open_km": null,
+    "open": 30,
+    "total": 47,
+    "open_km": 43.3,
     "total_km": 63,
-    "open_km_estimated": false
+    "open_km_estimated": true
   },
-  "lifts_by_type": null,
-  "slopes_by_difficulty": null,
-  "lifts_updated_at": null,
+  "lifts_by_type": {
+    "carpet": {
+      "open": 9,
+      "total": 9
+    },
+    "chairlift": {
+      "open": 11,
+      "total": 11
+    },
+    "drag_lift": {
+      "open": 2,
+      "total": 3
+    },
+    "gondola": {
+      "open": 2,
+      "total": 2
+    }
+  },
+  "slopes_by_difficulty": {
+    "easy": {
+      "open": 19,
+      "total": 26,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "intermediate": {
+      "open": 10,
+      "total": 17,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    },
+    "difficult": {
+      "open": 1,
+      "total": 4,
+      "open_km": null,
+      "total_km": null,
+      "open_km_estimated": false
+    }
+  },
+  "lifts_updated_at": "2026-12-23T08:15:00+01:00",
+  "details": "json/ad/pal-arinsal.details.json",
   "lift_history": "history/ad/pal-arinsal.lifts.json",
   "season": {
     "opens": {
@@ -71,17 +111,17 @@
   "source_details": {
     "conditions": [
       {
+        "url": "https://www.palarinsal.com/",
+        "attribution_required": null
+      },
+      {
         "url": "https://www.meteo.ad/",
         "attribution_required": null
       }
     ],
     "resort_info": [
       {
-        "url": "https://openskimap.org/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.palarinsal.com/",
+        "url": "https://www.openstreetmap.org/copyright",
         "attribution_required": null
       }
     ]

@@ -14,7 +14,7 @@
   },
   "website": "https://www.melchsee-frutt.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.377195+01:00",
+  "fetched_at": "2026-12-23T08:21:46.880676+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 130,
@@ -25,9 +25,9 @@
     "condition_type": "hard",
     "stations": [
       {
-        "name": "Talstation Stöckalp",
-        "elevation_m": 1080,
-        "depth_cm": 10,
+        "name": "Balmeregghorn",
+        "elevation_m": 2225,
+        "depth_cm": 130,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -43,9 +43,9 @@
         "condition_type": null
       },
       {
-        "name": "Balmeregghorn",
-        "elevation_m": 2225,
-        "depth_cm": 130,
+        "name": "Talstation Stöckalp",
+        "elevation_m": 1080,
+        "depth_cm": 10,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -109,7 +109,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-23T08:15:00+01:00",
   "details": "json/ch/melchsee-frutt.details.json",
   "lift_history": "history/ch/melchsee-frutt.lifts.json",
   "season": {
@@ -136,8 +136,8 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

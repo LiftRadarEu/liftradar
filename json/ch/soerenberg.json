@@ -15,12 +15,12 @@
   },
   "website": "https://www.soerenberg.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.377466+01:00",
+  "fetched_at": "2026-12-23T08:21:46.880943+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 84,
-    "valley_cm": 2,
-    "fresh_cm": 1,
+    "mountain_cm": 81,
+    "valley_cm": null,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,17 +28,8 @@
       {
         "name": "Rotschalp (SLF)",
         "elevation_m": 1875,
-        "depth_cm": 84,
+        "depth_cm": 81,
         "fresh_cm": 0,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
-      {
-        "name": "Sörenberg (SLF)",
-        "elevation_m": 1150,
-        "depth_cm": 2,
-        "fresh_cm": 1,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -97,7 +88,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-23T08:15:00+01:00",
   "details": "json/ch/soerenberg.details.json",
   "lift_history": "history/ch/soerenberg.lifts.json",
   "season": null,
@@ -117,8 +108,8 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

@@ -14,52 +14,52 @@
     "lon": 11.2945
   },
   "website": "https://renaalpin.no",
-  "status": "closed",
-  "fetched_at": "2026-12-22T13:41:47.393346+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T08:21:46.898782+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 25,
     "valley_cm": null,
-    "fresh_cm": null,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "Variable forhold",
+    "condition_type": "variable",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 2,
     "total": 2
   },
   "slopes": {
-    "open": 0,
+    "open": 2,
     "total": 6,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 6,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "other": {
-      "open": 0,
+      "open": 2,
       "total": 2
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 1,
       "total": 2,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 4,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-18T23:21:34+01:00",
+  "lifts_updated_at": "2026-12-22T20:10:56+01:00",
   "details": "json/no/rena-birkenasen.details.json",
   "lift_history": "history/no/rena-birkenasen.lifts.json",
   "season": {

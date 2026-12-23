@@ -14,7 +14,7 @@
   },
   "website": "https://www.sonnenkopf.com",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.374766+01:00",
+  "fetched_at": "2026-12-23T08:21:46.877859+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 9,
+    "open": 10,
     "total": 10
   },
   "slopes": {
-    "open": 13,
+    "open": 16,
     "total": 22,
-    "open_km": 17.8,
+    "open_km": 21.0,
     "total_km": 31,
     "open_km_estimated": false
   },
@@ -42,7 +42,7 @@
       "total": 1
     },
     "chairlift": {
-      "open": 3,
+      "open": 4,
       "total": 4
     },
     "drag_lift": {
@@ -70,21 +70,21 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 8,
+      "open": 10,
       "total": 11,
-      "open_km": 9.3,
+      "open_km": 11.7,
       "total_km": 16,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 0,
+      "open": 1,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": 0.8,
       "total_km": 1,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T11:40:41+01:00",
+  "lifts_updated_at": "2026-12-23T07:56:53+01:00",
   "details": "json/at/sonnenkopf.details.json",
   "lift_history": "history/at/sonnenkopf.lifts.json",
   "season": null,

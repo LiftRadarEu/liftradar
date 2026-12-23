@@ -15,7 +15,7 @@
   },
   "website": "https://skiareal.com",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.381823+01:00",
+  "fetched_at": "2026-12-23T08:21:46.885718+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 70,
@@ -27,19 +27,19 @@
     "stations": []
   },
   "lifts": {
-    "open": 2,
+    "open": 3,
     "total": 5
   },
   "slopes": {
-    "open": 2,
+    "open": 3,
     "total": 7,
-    "open_km": 2.2,
+    "open_km": 4.5,
     "total_km": 8,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "chairlift": {
-      "open": 1,
+      "open": 2,
       "total": 2
     },
     "drag_lift": {
@@ -49,9 +49,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 2,
       "total": 2,
-      "open_km": 0.4,
+      "open_km": 2.6,
       "total_km": 3,
       "open_km_estimated": false
     },
@@ -88,11 +88,11 @@
       }
     ],
     "problems": [
-      "wet_snow"
+      "no_distanc_avalanche_problem"
     ],
-    "published_at": "2026-12-22T07:33:00+01:00",
-    "valid_from": "2026-12-22T07:33:00+01:00",
-    "valid_until": "2026-12-23T07:33:00+01:00"
+    "published_at": "2026-12-23T07:33:00+01:00",
+    "valid_from": "2026-12-23T07:33:00+01:00",
+    "valid_until": "2026-12-24T07:33:00+01:00"
   },
   "source_details": {
     "conditions": [

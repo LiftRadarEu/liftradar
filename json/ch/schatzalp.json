@@ -15,12 +15,12 @@
   },
   "website": "https://www.schatzalp.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.378013+01:00",
+  "fetched_at": "2026-12-23T08:21:46.881605+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 102,
-    "valley_cm": 110,
-    "fresh_cm": 5,
+    "mountain_cm": 98,
+    "valley_cm": null,
+    "fresh_cm": 0,
     "last_snowfall": null,
     "condition": null,
     "condition_type": null,
@@ -28,8 +28,8 @@
       {
         "name": "Weissfluhjoch (SLF)",
         "elevation_m": 2536,
-        "depth_cm": 102,
-        "fresh_cm": 5,
+        "depth_cm": 98,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -37,8 +37,8 @@
       {
         "name": "Weissfluhjoch (SLF)",
         "elevation_m": 2536,
-        "depth_cm": 110,
-        "fresh_cm": 5,
+        "depth_cm": 106,
+        "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -111,8 +111,8 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

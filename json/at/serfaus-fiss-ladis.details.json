@@ -2,7 +2,7 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "serfaus-fiss-ladis",
   "country": "at",
-  "fetched_at": "2026-12-22T13:43:54.344317+01:00",
+  "fetched_at": "2026-12-23T08:24:00.958115+01:00",
   "updated_at": null,
   "source": "https://www.serfaus-fiss-ladis.at/",
   "lifts": [
@@ -154,6 +154,21 @@
       "top_m": null,
       "map_bottom_m": 1446,
       "map_top_m": 1974,
+      "stations": null
+    },
+    {
+      "id": "lift-konigsleithebahn",
+      "ref": null,
+      "name": "Königsleithebahn",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 2100,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 1645,
+      "map_top_m": 2313,
       "stations": null
     },
     {
@@ -559,21 +574,6 @@
       "top_m": null,
       "map_bottom_m": 1817,
       "map_top_m": 2095,
-      "stations": null
-    },
-    {
-      "id": "lift-konigsleithebahn",
-      "ref": null,
-      "name": "Königsleithebahn",
-      "type": "chairlift",
-      "status": "closed",
-      "length_m": null,
-      "map_length_m": 2100,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 1645,
-      "map_top_m": 2313,
       "stations": null
     }
   ],

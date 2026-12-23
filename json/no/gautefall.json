@@ -14,67 +14,69 @@
     "lon": 8.7242
   },
   "website": "https://www.gautefall-skisenter.no/",
-  "status": "closed",
-  "fetched_at": "2026-12-22T13:41:47.392651+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T08:21:46.897955+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
+    "mountain_cm": 30,
     "valley_cm": null,
-    "fresh_cm": null,
+    "fresh_cm": 0,
     "last_snowfall": null,
-    "condition": null,
-    "condition_type": null,
+    "condition": "Våt snø",
+    "condition_type": "wet",
     "stations": []
   },
   "lifts": {
-    "open": 0,
+    "open": 4,
     "total": 4
   },
   "slopes": {
-    "open": 0,
+    "open": 4,
     "total": 9,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 8,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "carpet": {
-      "open": 0,
+      "open": 2,
       "total": 2
     },
     "chairlift": {
-      "open": 0,
+      "open": 1,
       "total": 1
     },
     "other": {
-      "open": 0,
+      "open": 1,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 0,
+      "open": 4,
       "total": 5,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
       "open": 0,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
       "open": 0,
       "total": 1,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-04-07T07:20:15+02:00",
+  "lifts_updated_at": "2026-12-23T08:00:19+01:00",
+  "details": "json/no/gautefall.details.json",
+  "lift_history": "history/no/gautefall.lifts.json",
   "season": {
     "opens": {
       "date": "2026-12-23",

@@ -15,10 +15,10 @@
   },
   "website": "https://www.titlis.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.377857+01:00",
+  "fetched_at": "2026-12-23T08:21:46.881418+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 88,
+    "mountain_cm": 85,
     "valley_cm": 0,
     "fresh_cm": 0,
     "last_snowfall": null,
@@ -28,7 +28,7 @@
       {
         "name": "Titlisboden (SLF)",
         "elevation_m": 2149,
-        "depth_cm": 88,
+        "depth_cm": 85,
         "fresh_cm": 0,
         "temperature_c": null,
         "condition": null,
@@ -50,9 +50,9 @@
     "total": 20
   },
   "slopes": {
-    "open": 18,
+    "open": 19,
     "total": 26,
-    "open_km": 58.9,
+    "open_km": 62.8,
     "total_km": 82,
     "open_km_estimated": true
   },
@@ -84,9 +84,9 @@
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 1,
+      "open": 2,
       "total": 4,
-      "open_km": 4.0,
+      "open_km": 8.0,
       "total_km": 14,
       "open_km_estimated": false
     },
@@ -132,8 +132,8 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

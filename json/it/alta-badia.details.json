@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "alta-badia",
   "country": "it",
-  "fetched_at": "2026-12-22T13:41:47.378075+01:00",
-  "updated_at": "2026-12-22T11:21:07.983872+01:00",
+  "fetched_at": "2026-12-23T08:21:46.881685+01:00",
+  "updated_at": "2026-12-22T21:20:35.087515+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -1751,7 +1751,7 @@
       "name": "Gran Risa",
       "difficulty": "difficult",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 2193,
       "map_length_m": null,
       "map_bottom_m": null,

@@ -2,14 +2,14 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "boi-taull",
   "country": "es",
-  "fetched_at": "2026-12-22T13:41:47.395862+01:00",
+  "fetched_at": "2026-12-23T08:21:46.901471+01:00",
   "updated_at": null,
   "source": "https://pirineu365.cat/",
   "lifts": [
     {
-      "id": "lift-cinta-neret",
+      "id": "lift-cinta-viuet",
       "ref": null,
-      "name": "Cinta Neret",
+      "name": "Cinta Viuet",
       "type": "carpet",
       "status": "open",
       "length_m": null,
@@ -22,9 +22,9 @@
       "stations": null
     },
     {
-      "id": "lift-cinta-viuet",
+      "id": "lift-cinta-neret",
       "ref": null,
-      "name": "Cinta Viuet",
+      "name": "Cinta Neret",
       "type": "carpet",
       "status": "open",
       "length_m": null,
@@ -49,21 +49,6 @@
       "top_m": null,
       "map_bottom_m": 2045,
       "map_top_m": 2064,
-      "stations": null
-    },
-    {
-      "id": "lift-telecadira-roies",
-      "ref": null,
-      "name": "Telecadira Roies",
-      "type": "chairlift",
-      "status": "open",
-      "length_m": null,
-      "map_length_m": 1160,
-      "capacity_per_hour": null,
-      "bottom_m": null,
-      "top_m": null,
-      "map_bottom_m": 2176,
-      "map_top_m": 2553,
       "stations": null
     },
     {
@@ -124,6 +109,21 @@
       "top_m": null,
       "map_bottom_m": 2048,
       "map_top_m": 2278,
+      "stations": null
+    },
+    {
+      "id": "lift-telecadira-roies",
+      "ref": null,
+      "name": "Telecadira Roies",
+      "type": "chairlift",
+      "status": "open",
+      "length_m": null,
+      "map_length_m": 1160,
+      "capacity_per_hour": null,
+      "bottom_m": null,
+      "top_m": null,
+      "map_bottom_m": 2176,
+      "map_top_m": 2553,
       "stations": null
     },
     {
@@ -224,7 +224,7 @@
       "name": "Tobogan",
       "difficulty": "easy",
       "colour": "green",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 840,
       "map_bottom_m": 2213,
@@ -272,7 +272,7 @@
       "name": "Llevata",
       "difficulty": "easy",
       "colour": "blue",
-      "status": "closed",
+      "status": "open",
       "length_m": null,
       "map_length_m": 900,
       "map_bottom_m": 2200,

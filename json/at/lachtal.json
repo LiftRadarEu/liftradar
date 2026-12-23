@@ -14,7 +14,7 @@
   },
   "website": "https://www.lachtal.at",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.374855+01:00",
+  "fetched_at": "2026-12-23T08:21:46.877963+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,13 +26,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 7,
+    "open": 8,
     "total": 10
   },
   "slopes": {
-    "open": 17,
+    "open": 18,
     "total": 24,
-    "open_km": 15.9,
+    "open_km": 18.2,
     "total_km": 26,
     "open_km_estimated": false
   },
@@ -46,7 +46,7 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 7
     }
   },
@@ -66,9 +66,9 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 8,
+      "open": 9,
       "total": 13,
-      "open_km": 8.2,
+      "open_km": 10.4,
       "total_km": 17,
       "open_km_estimated": false
     },
@@ -80,7 +80,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T11:35:35+01:00",
+  "lifts_updated_at": "2026-12-23T07:44:06+01:00",
   "details": "json/at/lachtal.details.json",
   "lift_history": "history/at/lachtal.lifts.json",
   "season": null,

@@ -16,11 +16,11 @@
   },
   "website": "https://www.hoernerdoerfer.de/skigebiet-berg-naturerlebnis-grasgehren-allgaeu",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.390653+01:00",
+  "fetched_at": "2026-12-23T08:21:46.895771+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 80,
-    "valley_cm": null,
+    "valley_cm": 40,
     "fresh_cm": 8,
     "last_snowfall": "2026-12-21",
     "condition": null,
@@ -34,17 +34,26 @@
         "temperature_c": null,
         "condition": null,
         "condition_type": null
+      },
+      {
+        "name": "Riedbergerhorn",
+        "elevation_m": null,
+        "depth_cm": 40,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 6,
+    "open": 7,
     "total": 11
   },
   "slopes": {
-    "open": 9,
+    "open": 10,
     "total": 19,
-    "open_km": 5.8,
+    "open_km": 6.4,
     "total_km": 11,
     "open_km_estimated": true
   },
@@ -58,13 +67,13 @@
       "total": 2
     },
     "drag_lift": {
-      "open": 4,
+      "open": 5,
       "total": 7
     }
   },
   "slopes_by_difficulty": {
     "other": {
-      "open": 9,
+      "open": 10,
       "total": 19,
       "open_km": null,
       "total_km": null,

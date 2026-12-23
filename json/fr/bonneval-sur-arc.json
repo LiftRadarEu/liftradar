@@ -12,12 +12,12 @@
   "website": "https://www.bonneval-sur-arc.com",
   "ski_region": "haute-maurienne-vanoise",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.384074+01:00",
+  "fetched_at": "2026-12-23T08:21:46.888430+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 120,
     "valley_cm": 50,
-    "fresh_cm": 10,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
     "condition_type": "fresh",
@@ -26,7 +26,7 @@
         "name": "Station Village",
         "elevation_m": 1800,
         "depth_cm": 50,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -35,7 +35,7 @@
         "name": "Sommet des Pistes",
         "elevation_m": 3000,
         "depth_cm": 120,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -47,9 +47,9 @@
     "total": 10
   },
   "slopes": {
-    "open": 20,
+    "open": 22,
     "total": 26,
-    "open_km": 26.0,
+    "open_km": 27.9,
     "total_km": 32,
     "open_km_estimated": true
   },
@@ -72,7 +72,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 4,
+      "open": 6,
       "total": 7,
       "open_km": null,
       "total_km": null,

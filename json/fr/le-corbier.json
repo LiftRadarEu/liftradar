@@ -14,12 +14,12 @@
   "website": "https://www.le-corbier.com",
   "linked_area": "les-sybelles",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.383912+01:00",
+  "fetched_at": "2026-12-23T08:21:46.888197+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
     "valley_cm": 18,
-    "fresh_cm": 30,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-21",
     "condition": "Fraîche",
     "condition_type": "fresh",
@@ -28,7 +28,7 @@
         "name": "L OUILLON",
         "elevation_m": 2431,
         "depth_cm": 100,
-        "fresh_cm": 30,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -37,7 +37,7 @@
         "name": "LE CORBIER",
         "elevation_m": 1550,
         "depth_cm": 18,
-        "fresh_cm": 20,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": "Fraîche",
         "condition_type": "fresh"
@@ -45,13 +45,13 @@
     ]
   },
   "lifts": {
-    "open": 16,
+    "open": 15,
     "total": 20
   },
   "slopes": {
-    "open": 31,
+    "open": 32,
     "total": 41,
-    "open_km": 30.5,
+    "open_km": 31.3,
     "total_km": 40,
     "open_km_estimated": true
   },
@@ -61,7 +61,7 @@
       "total": 3
     },
     "chairlift": {
-      "open": 7,
+      "open": 6,
       "total": 7
     },
     "drag_lift": {
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 8,
+      "open": 9,
       "total": 12,
       "open_km": null,
       "total_km": null,

@@ -14,7 +14,7 @@
   },
   "website": "https://www.eischoll.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.376637+01:00",
+  "fetched_at": "2026-12-23T08:21:46.879971+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 50,
@@ -25,18 +25,18 @@
     "condition_type": "hard",
     "stations": [
       {
-        "name": "Eischoll",
-        "elevation_m": 1219,
-        "depth_cm": 30,
+        "name": "Erez",
+        "elevation_m": 2135,
+        "depth_cm": 50,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
       },
       {
-        "name": "Erez",
-        "elevation_m": 2135,
-        "depth_cm": 50,
+        "name": "Eischoll",
+        "elevation_m": 1219,
+        "depth_cm": 30,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -92,7 +92,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T04:01:00+01:00",
+  "lifts_updated_at": "2026-12-23T04:01:00+01:00",
   "details": "json/ch/eischoll.details.json",
   "lift_history": "history/ch/eischoll.lifts.json",
   "season": {
@@ -124,8 +124,8 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

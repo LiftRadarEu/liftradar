@@ -13,26 +13,17 @@
     "lon": 9.3605
   },
   "website": "https://www.skilifte-tschappina.ch",
-  "status": "closed",
-  "fetched_at": "2026-12-22T13:41:47.377583+01:00",
+  "status": "open",
+  "fetched_at": "2026-12-23T08:21:46.881081+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": null,
-    "valley_cm": null,
+    "mountain_cm": 30,
+    "valley_cm": 10,
     "fresh_cm": null,
     "last_snowfall": "2026-12-08",
-    "condition": null,
-    "condition_type": null,
+    "condition": "mainly: wet / partially: hard",
+    "condition_type": "wet",
     "stations": [
-      {
-        "name": "Im Ort",
-        "elevation_m": 1420,
-        "depth_cm": 10,
-        "fresh_cm": null,
-        "temperature_c": null,
-        "condition": null,
-        "condition_type": null
-      },
       {
         "name": "Schneehöhe im Pistengebiet oben",
         "elevation_m": 2170,
@@ -41,23 +32,32 @@
         "temperature_c": null,
         "condition": null,
         "condition_type": null
+      },
+      {
+        "name": "Im Ort",
+        "elevation_m": 1420,
+        "depth_cm": 10,
+        "fresh_cm": null,
+        "temperature_c": null,
+        "condition": null,
+        "condition_type": null
       }
     ]
   },
   "lifts": {
-    "open": 0,
+    "open": 1,
     "total": 4
   },
   "slopes": {
-    "open": 0,
+    "open": 1,
     "total": 11,
-    "open_km": 0.0,
+    "open_km": null,
     "total_km": 25,
     "open_km_estimated": false
   },
   "lifts_by_type": {
     "drag_lift": {
-      "open": 0,
+      "open": 1,
       "total": 4
     }
   },
@@ -65,24 +65,24 @@
     "easy": {
       "open": 0,
       "total": 3,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 0,
+      "open": 1,
       "total": 8,
-      "open_km": 0.0,
+      "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T04:01:00+01:00",
+  "lifts_updated_at": "2026-12-23T07:41:00+01:00",
   "details": "json/ch/tschappina.details.json",
   "lift_history": "history/ch/tschappina.lifts.json",
   "season": {
     "opens": {
-      "date": "2026-12-19",
+      "date": "2026-12-23",
       "source": null,
       "checked": null
     },
@@ -108,8 +108,8 @@
     "problems": [
       "persistent_weak_layers"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

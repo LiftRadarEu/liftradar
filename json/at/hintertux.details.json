@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "hintertux",
   "country": "at",
-  "fetched_at": "2026-12-22T13:41:47.370911+01:00",
-  "updated_at": "2026-12-22T12:29:35+01:00",
+  "fetched_at": "2026-12-23T08:21:46.873107+01:00",
+  "updated_at": "2026-12-23T08:06:07+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -11,7 +11,7 @@
       "ref": null,
       "name": "8er Sommerberg",
       "type": "gondola",
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": 1460,
       "capacity_per_hour": 2400,
@@ -668,7 +668,7 @@
       "name": "6 Schlegeis",
       "difficulty": "difficult",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": null,
       "map_length_m": null,
       "map_bottom_m": null,

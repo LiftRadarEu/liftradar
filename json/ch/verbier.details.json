@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "verbier",
   "country": "ch",
-  "fetched_at": "2026-12-22T13:41:47.377659+01:00",
-  "updated_at": "2026-12-22T13:43:00+01:00",
+  "fetched_at": "2026-12-23T08:21:46.881171+01:00",
+  "updated_at": "2026-12-23T08:23:00+01:00",
   "source": "https://infosnow.ch/",
   "lifts": [
     {
@@ -533,7 +533,7 @@
       "name": "Vallon d'Arbi",
       "difficulty": "ski_route",
       "colour": "yellow",
-      "status": "open",
+      "status": "closed",
       "length_m": 11000,
       "map_length_m": 3680,
       "map_bottom_m": 1843,
@@ -581,7 +581,7 @@
       "name": "Col des Mines",
       "difficulty": "ski_route",
       "colour": "yellow",
-      "status": "open",
+      "status": "closed",
       "length_m": 3300,
       "map_length_m": 2950,
       "map_bottom_m": 1948,

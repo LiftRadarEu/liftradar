@@ -15,12 +15,12 @@
   "website": "https://www.aramon.com/cerler",
   "ski_region": "aramon",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.396110+01:00",
+  "fetched_at": "2026-12-23T08:21:46.901735+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 90,
     "valley_cm": 60,
-    "fresh_cm": 5,
+    "fresh_cm": 20,
     "last_snowfall": null,
     "condition": "Polvo",
     "condition_type": "powder",
@@ -118,7 +118,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T12:25:00+01:00",
+  "lifts_updated_at": "2026-12-22T16:33:00+01:00",
   "details": "json/es/cerler.details.json",
   "lift_history": "history/es/cerler.lifts.json",
   "season": null,

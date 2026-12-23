@@ -14,7 +14,7 @@
   "website": "https://www.vialattea.it/",
   "linked_area": "via-lattea",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.379059+01:00",
+  "fetched_at": "2026-12-23T08:21:46.882857+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -26,11 +26,11 @@
     "stations": []
   },
   "lifts": {
-    "open": 13,
+    "open": 1,
     "total": 19
   },
   "slopes": {
-    "open": 49,
+    "open": 54,
     "total": 83,
     "open_km": null,
     "total_km": 58,
@@ -38,43 +38,43 @@
   },
   "lifts_by_type": {
     "cable_car": {
-      "open": 1,
+      "open": 0,
       "total": 1
     },
     "carpet": {
-      "open": 5,
+      "open": 1,
       "total": 5
     },
     "chairlift": {
-      "open": 5,
+      "open": 0,
       "total": 7
     },
     "drag_lift": {
-      "open": 1,
+      "open": 0,
       "total": 5
     },
     "gondola": {
-      "open": 1,
+      "open": 0,
       "total": 1
     }
   },
   "slopes_by_difficulty": {
     "easy": {
-      "open": 24,
+      "open": 25,
       "total": 31,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 19,
+      "open": 22,
       "total": 38,
       "open_km": null,
       "total_km": null,
       "open_km_estimated": false
     },
     "difficult": {
-      "open": 6,
+      "open": 7,
       "total": 14,
       "open_km": null,
       "total_km": null,

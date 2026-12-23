@@ -15,21 +15,21 @@
   },
   "website": "https://www.valdanniviers.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.376803+01:00",
+  "fetched_at": "2026-12-23T08:21:46.880176+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 22,
-    "valley_cm": 70,
-    "fresh_cm": 10,
+    "mountain_cm": 70,
+    "valley_cm": 22,
+    "fresh_cm": null,
     "last_snowfall": "2026-12-21",
     "condition": null,
     "condition_type": null,
     "stations": [
       {
-        "name": "in place",
+        "name": "In the ski area above",
         "elevation_m": null,
-        "depth_cm": 22,
-        "fresh_cm": 10,
+        "depth_cm": 70,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -38,16 +38,16 @@
         "name": "In the ski area below",
         "elevation_m": null,
         "depth_cm": 22,
-        "fresh_cm": 10,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
       },
       {
-        "name": "In the ski area above",
+        "name": "in place",
         "elevation_m": null,
-        "depth_cm": 70,
-        "fresh_cm": 10,
+        "depth_cm": 22,
+        "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
         "condition_type": null
@@ -117,7 +117,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T13:36:00+01:00",
+  "lifts_updated_at": "2026-12-23T08:20:00+01:00",
   "details": "json/ch/grimentz-zinal.details.json",
   "lift_history": "history/ch/grimentz-zinal.lifts.json",
   "season": {
@@ -149,8 +149,8 @@
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

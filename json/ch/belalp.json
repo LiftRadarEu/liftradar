@@ -14,10 +14,10 @@
   },
   "website": "https://www.belalp.ch",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.376389+01:00",
+  "fetched_at": "2026-12-23T08:21:46.879692+01:00",
   "status_from": null,
   "snow": {
-    "mountain_cm": 95,
+    "mountain_cm": 92,
     "valley_cm": null,
     "fresh_cm": null,
     "last_snowfall": "2026-12-22",
@@ -27,7 +27,7 @@
       {
         "name": "Belalp",
         "elevation_m": 2554,
-        "depth_cm": 95,
+        "depth_cm": 92,
         "fresh_cm": null,
         "temperature_c": null,
         "condition": null,
@@ -105,7 +105,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-22T13:31:00+01:00",
+  "lifts_updated_at": "2026-12-23T08:15:00+01:00",
   "details": "json/ch/belalp.details.json",
   "lift_history": "history/ch/belalp.lifts.json",
   "season": {
@@ -136,8 +136,8 @@
     "problems": [
       "wind_slab"
     ],
-    "published_at": "2026-12-22T17:00:00+01:00",
-    "valid_from": "2026-12-22T17:00:00+01:00",
+    "published_at": "2026-12-23T08:00:00+01:00",
+    "valid_from": "2026-12-23T08:00:00+01:00",
     "valid_until": "2026-12-23T17:00:00+01:00"
   },
   "source_details": {

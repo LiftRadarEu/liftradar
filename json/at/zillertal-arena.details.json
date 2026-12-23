@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "zillertal-arena",
   "country": "at",
-  "fetched_at": "2026-12-22T13:43:33.697774+01:00",
-  "updated_at": "2026-12-22T13:26:24+01:00",
+  "fetched_at": "2026-12-23T08:23:38.172601+01:00",
+  "updated_at": "2026-12-22T17:01:00+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -1058,7 +1058,7 @@
       "name": "36 Krummbach Gerlos",
       "difficulty": "difficult",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 1610,
       "map_length_m": 1800,
       "map_bottom_m": 1364,
@@ -1250,7 +1250,7 @@
       "name": "13 Zell am Ziller",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 3160,
       "map_length_m": 5690,
       "map_bottom_m": 1306,

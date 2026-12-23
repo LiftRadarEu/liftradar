@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "san-martino-di-castrozza",
   "country": "it",
-  "fetched_at": "2026-12-22T13:41:47.378245+01:00",
-  "updated_at": "2026-12-22T11:00:23.992284+01:00",
+  "fetched_at": "2026-12-23T08:21:46.881885+01:00",
+  "updated_at": "2026-12-22T17:20:14.824896+01:00",
   "source": "https://opendatahub.com/",
   "lifts": [
     {
@@ -584,7 +584,7 @@
       "name": "Cima Tognola",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 1360,
       "map_length_m": 1640,
       "map_bottom_m": 1965,
@@ -704,7 +704,7 @@
       "name": "Fantasia2000",
       "difficulty": "intermediate",
       "colour": null,
-      "status": "closed",
+      "status": "open",
       "length_m": 5000,
       "map_length_m": null,
       "map_bottom_m": null,

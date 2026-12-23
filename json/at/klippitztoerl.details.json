@@ -2,8 +2,8 @@
   "$schema": "https://liftradar.eu/schema/resort-details.schema.json",
   "id": "klippitztoerl",
   "country": "at",
-  "fetched_at": "2026-12-22T13:41:47.375188+01:00",
-  "updated_at": "2026-12-19T08:11:20+01:00",
+  "fetched_at": "2026-12-23T08:21:46.878372+01:00",
+  "updated_at": "2026-12-22T15:06:32+01:00",
   "source": "https://www.intermaps.com/",
   "lifts": [
     {
@@ -236,7 +236,7 @@
       "name": "11 Weitenbacher Abfahrt",
       "difficulty": "easy",
       "colour": null,
-      "status": "open",
+      "status": "closed",
       "length_m": 2480,
       "map_length_m": 2180,
       "map_bottom_m": 1512,

@@ -15,7 +15,7 @@
   },
   "website": "https://www.koprivna.cz",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.382513+01:00",
+  "fetched_at": "2026-12-23T08:21:46.886560+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": 100,
@@ -71,34 +71,11 @@
   "details": "json/cz/mala-moravka-koprivna.details.json",
   "lift_history": "history/cz/mala-moravka-koprivna.lifts.json",
   "season": null,
-  "avalanche": {
-    "region_id": "CZ-06",
-    "region": "Jeseníky",
-    "danger_level": 1,
-    "danger": "low",
-    "ratings": [
-      {
-        "level": "low",
-        "lower_bound": null,
-        "upper_bound": null,
-        "period": "all_day"
-      }
-    ],
-    "problems": [
-      "no_distanc_avalanche_problem"
-    ],
-    "published_at": "2026-12-22T07:46:00+01:00",
-    "valid_from": "2026-12-22T07:46:00+01:00",
-    "valid_until": "2026-12-23T07:46:00+01:00"
-  },
+  "avalanche": null,
   "source_details": {
     "conditions": [
       {
         "url": "https://www.kudyznudy.cz/",
-        "attribution_required": null
-      },
-      {
-        "url": "https://www.horskasluzba.cz/",
         "attribution_required": null
       }
     ],

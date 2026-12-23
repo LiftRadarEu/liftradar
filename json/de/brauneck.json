@@ -15,7 +15,7 @@
   },
   "website": "https://www.brauneck-bergbahn.de",
   "status": "open",
-  "fetched_at": "2026-12-22T13:41:47.390314+01:00",
+  "fetched_at": "2026-12-23T08:21:46.895372+01:00",
   "status_from": null,
   "snow": {
     "mountain_cm": null,
@@ -27,13 +27,13 @@
     "stations": []
   },
   "lifts": {
-    "open": 15,
+    "open": 16,
     "total": 19
   },
   "slopes": {
-    "open": 14,
+    "open": 17,
     "total": 24,
-    "open_km": 19.6,
+    "open_km": 26.5,
     "total_km": 34,
     "open_km_estimated": true
   },
@@ -43,7 +43,7 @@
       "total": 4
     },
     "chairlift": {
-      "open": 3,
+      "open": 4,
       "total": 4
     },
     "drag_lift": {
@@ -64,7 +64,7 @@
       "open_km_estimated": false
     },
     "intermediate": {
-      "open": 8,
+      "open": 11,
       "total": 17,
       "open_km": null,
       "total_km": null,
@@ -78,7 +78,7 @@
       "open_km_estimated": false
     }
   },
-  "lifts_updated_at": "2026-12-21T14:34:39+01:00",
+  "lifts_updated_at": "2026-12-23T07:53:22+01:00",
   "details": "json/de/brauneck.details.json",
   "lift_history": "history/de/brauneck.lifts.json",
   "season": null,
