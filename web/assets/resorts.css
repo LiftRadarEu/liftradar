@@ -725,6 +725,10 @@ tr:hover a.name {
     flex-basis: 100%;
     max-width: none;
   }
+  /* Under 16px, Safari zooms in on the box when it's tapped, and cuts the page off at the right. */
+  input[type="search"] {
+    font-size: 16px;
+  }
   /* Country and region share a row; the order gets its own while the region shows. */
   #country,
   #region,
