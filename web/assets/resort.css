@@ -448,7 +448,7 @@ th {
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
-/* A lift's or slope's name in the lists that shows it on the map. */
+/* A lift's, slope's or sledge run's name that shows it on the map. */
 button.on-map {
   padding: 0;
   border: 0;

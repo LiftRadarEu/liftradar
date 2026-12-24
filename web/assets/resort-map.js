@@ -1,7 +1,7 @@
 // The resort page's map (resort.html, with resort.js): the resort's area, and the lists' lifts and slopes on it.
 
-// The resort map's lifts and pistes linked to the lists (their `item`), once drawn, and how to show one of them
-// there: null without a map or ski tiles.
+// The resort map's lifts, pistes and sledge runs linked to the lists (their `item` or `sled`), once drawn, and how to
+// show one of them there: null without a map or ski tiles.
 
 import * as maplibregl from "maplibre-gl";
 import { baseMap, cssColor, firstLabel } from "./basemap.js";
@@ -21,6 +21,19 @@ export const mapItems = new Promise((resolve) => {
   mapItemsReady = resolve;
 });
 
+/** @param {string} key an `item` or `sled` @returns {import("maplibre-gl").ExpressionFilterSpecification} */
+const keyed = (key) => ["any", ["==", ["get", "item"], key], ["==", ["get", "sled"], key]];
+
+/**
+ * A name as a button that shows it on the map, pressed again to stop.
+ * @param {NonNullable<MapItems>} onMap @param {string} key @param {string} name
+ */
+export function mapButton(onMap, key, name) {
+  const button = el("button", { type: "button", class: "on-map", "aria-pressed": "false" }, name);
+  button.addEventListener("click", () => onMap.show(key, button));
+  return button;
+}
+
 // A lift or piste picked in a list: a wide glowing band under its line, which pulses as it's picked, the line itself
 // drawn again over all the others in the accent colour (on a casing), its name by it, and the map moved onto it.
 // From the features of every tile loaded (skiLayers), not those the map has in view: one picked out of view
@@ -32,16 +45,20 @@ export const mapItems = new Promise((resolve) => {
  */
 const BAND_WIDTH = 18;
 const PULSE_MS = 1400;
+const NONE = keyed("");
 function pickOnMap(map, container, features) {
   if (!features) return null;
   const sources = ["ski-runs", "ski-lifts"].filter((id) => map.getSource(id));
-  const linked = () => [...features.lifts, ...features.runs].filter((f) => f.properties?.item);
-  const items = new Set(linked().map((f) => f.properties?.item));
+  const keys = (/** @type {import("geojson").Feature} */ f) =>
+    [f.properties?.item, f.properties?.sled].filter((key) => key);
+  const all = () => [...features.lifts, ...features.runs];
+  /** @type {Set<string>} */
+  const items = new Set(all().flatMap(keys));
   if (!items.size) return null;
   const accent = cssColor("--accent");
   const layers = [];
   for (const id of sources) {
-    const filter = ["==", ["get", "item"], ""];
+    const filter = NONE;
     const layout = { "line-cap": "round", "line-join": "round" };
     map.addLayer(
       {
@@ -100,8 +117,6 @@ function pickOnMap(map, container, features) {
   };
   /** @type {HTMLElement | null} */
   let picked = null;
-  /** @type {import("maplibre-gl").FilterSpecification} */
-  const none = ["==", ["get", "item"], ""];
   return {
     items,
     // How far a lift climbs on the map: from the lowest to the highest end of its lines. A lift with a middle
@@ -117,7 +132,7 @@ function pickOnMap(map, container, features) {
     clear() {
       picked?.setAttribute("aria-pressed", "false");
       picked = null;
-      setFilter(none);
+      setFilter(NONE);
       tag.remove();
     },
     show(key, button) {
@@ -125,13 +140,11 @@ function pickOnMap(map, container, features) {
       picked?.setAttribute("aria-pressed", "false");
       picked = off ? null : button;
       button.setAttribute("aria-pressed", String(!off));
-      /** @type {import("maplibre-gl").FilterSpecification} */
-      const filter = ["==", ["get", "item"], off ? "" : key];
-      setFilter(filter);
+      setFilter(off ? NONE : keyed(key));
       tag.remove();
       if (off) return;
       const bounds = new maplibregl.LngLatBounds();
-      const lines = linked().filter((f) => f.properties?.item === key);
+      const lines = all().filter((f) => keys(f).includes(key));
       for (const f of lines) bounds.extend(geometryBounds(f.geometry));
       if (bounds.isEmpty()) return;
       map.fitBounds(bounds, { padding: 60, maxZoom: 14 });

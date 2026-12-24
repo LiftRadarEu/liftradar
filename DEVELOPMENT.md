@@ -910,7 +910,8 @@ dashed, those without a known status thin and faint, and a green or red dot on e
 with `python3 ski-tiles/lift_links.py ../liftradar-data/json ski`.
 
 Sledge runs are matched by `ski-tiles/sled_links.py`, to the `sled_runs` of the resorts' own files, which `ski.yml`
-downloads too: by name without the words for a sledge run, number and length, or as the only run of both. It leaves out
+downloads too: by name without the words for a sledge run, number and length, or as the only run of both. A stretch two
+runs share is left out of both where each run's own line is nearer the length the resort gives. It leaves out
 what isn't clear: on 24.12.2026 it found about 80 of the 465 runs, and over a third have no line on the map at all. Where
 the resort gives a length too, the map's was within 20% for two in three (median 0.92). The map draws an open or closed
 one as it does the pistes, reading those resorts' files, and `lengths.json` has their lengths (`sled_runs`: {name: metres},
@@ -1089,7 +1090,8 @@ The modules several pages share:
 `format.js` and `status.js` make no elements: they're the place for what isn't about the page. The resort page's
 module, `resort.js`, shows the resort (its `show()` runs as it loads) with `resort-lists.js` (lifts by type, slopes by
 difficulty, every lift and slope), `resort-hours.js` (the lifts' hours and the sledge runs, as rows on a day's axis; the
-rows are made in `hours.js`, which needs no page), `resort-map.js`, `resort-weather.js` and `resort-timeline.js`, and `lifts.js` (the
+rows are made in `hours.js`, which needs no page), `resort-map.js` (its `mapButton` makes a lift's, slope's or sledge
+run's name show it on the map: night skiing's by the same name in the details file, a sledge run's by the tiles' `sled`), `resort-weather.js` and `resort-timeline.js`, and `lifts.js` (the
 lift types' icons and names, which the Today page imports too). A page the build draws (resort, area, country, home,
 sources, Today's days) exports its `prerender()`.
 
