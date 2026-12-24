@@ -22,6 +22,8 @@ node_modules/
 /_images
 # The ski tiles' Worker's folder (ski-tiles/wrangler.jsonc)
 /_tiles
+# The terrain packs' Worker's folder (terrain/wrangler.jsonc)
+/_terrain
 /.cache
 # Claude Code, per machine: other sessions' worktrees, dev server configs, local settings
 /.claude/worktrees/

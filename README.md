@@ -52,6 +52,7 @@ How the site is built, deployed and translated, and everything else you need to 
 Data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors; map tiles from
 [OpenFreeMap](https://openfreemap.org) © [OpenMapTiles](https://openmaptiles.org); relief from
 [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (Mapzen); the 3D terrain from Terrain Tiles with WebGPU,
-else from [Mapterhorn](https://mapterhorn.com/attribution/); ski areas, pistes and lifts from
+else from [Mapterhorn](https://mapterhorn.com/attribution/), as in the resorts drawn with their real land, whose forest
+is from [ESA WorldCover](https://esa-worldcover.org); ski areas, pistes and lifts from
 [OpenSkiData](https://openskidata.org) (ODbL). Each resort's sources are credited on its page and on
 [Sources](https://liftradar.eu/sources).

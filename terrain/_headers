@@ -1,0 +1,10 @@
+# Response headers of the terrain packs' Worker (wrangler.jsonc here).
+# Read by the site and apps, from other addresses: allow it from any origin.
+/terrain/*
+  Access-Control-Allow-Origin: *
+# A pack's files have a hash of what's in them in their names, so they never change; meta.json names them, and is
+# asked for again each time (a 304 when it's the same).
+/terrain/v1/*.gz
+  Cache-Control: public, max-age=31536000, immutable
+/terrain/v1/*/meta.json
+  Cache-Control: public, max-age=0, must-revalidate

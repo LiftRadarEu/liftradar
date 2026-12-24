@@ -978,6 +978,25 @@ Skimap.org, Who's On First, © Mapterhorn. The tiles are a derived database unde
 They aren't in `api.html` or `openapi.json`, though: they're made for the site's maps and our apps, and change with
 them.
 
+## Terrain packs
+
+A few resorts are drawn in 3D on their real land with their real forest (so far Hintertux, Kitzbühel and Špindlerův
+Mlýn): each has a pack, made by liftradar-engine's `tools/alpine/pack.py` (its `docs/alpine-plan.md` says how it works)
+from Mapterhorn's heights and ESA WorldCover. `assets/scene.js` gives the engine their address (`TERRAIN_URL` in
+`assets/data.js`), and the engine asks there for `<country>/<id>/meta.json`: a 404 (most resorts so far, so it shows in
+the browser's console) means the land as before, from Terrain Tiles. `onInfo` says which it was (`alpine`), for the credits.
+
+They're served from a Worker of their own, `liftradar-terrain` (`terrain/wrangler.jsonc`, headers in `terrain/_headers`),
+at `https://terrain.liftradar.eu/terrain/v1/` (the domain is attached in Cloudflare by hand: Workers & Pages →
+liftradar-terrain → Settings → Domains & Routes). A file's name has a hash of its content, so it's cached
+for good; only `meta.json` is asked for again. The packs aren't in git. To add one, or make one again, in liftradar-engine:
+
+1. `python tools/alpine/pack.py <country>/<id> --out <this repo>/_terrain/terrain/v1` (git-ignored). `_terrain/` must hold
+   every pack, as a deploy replaces them all: those there now are listed in `sources.html`.
+2. `cp terrain/_headers _terrain/ && npx wrangler deploy --config terrain/wrangler.jsonc`.
+3. Name the resort in `sources.html` ("Map", Mapterhorn), with any new survey its land comes from (Mapterhorn's
+   [attribution.json](https://download.mapterhorn.com/attribution.json)): their licences ask for it.
+
 ## Ski map style
 
 `assets/ski-style.json` is how the maps draw the ski tiles, on the site (`assets/ski.js`) and in the phone apps
@@ -1083,7 +1102,7 @@ module it imports, in `window.STRINGS`, before its module.
 
 `3d.html`'s module is `assets/scene.js`. Where the browser
 has WebGPU it draws the resort with liftradar-engine (see "3D engine"): the realistic map from the
-Terrain Tiles' elevation and this site's ski tiles, every lift as what it is, the villages round it with
+Terrain Tiles' elevation (or the resort's own terrain pack, [below](#terrain-packs)) and this site's ski tiles, every lift as what it is, the villages round it with
 their houses, roads and names, and the huts and restaurants along the pistes (OpenFreeMap's tiles, the engine
 fetches them; the page writes the names it gives, `onLabels`, a hut's after its mark, and credits OpenFreeMap when it
 drew them), a ball over each lift station, green where
