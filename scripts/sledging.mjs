@@ -12,7 +12,7 @@
 
 import { fileURLToPath } from "node:url";
 import { escaped, glued, translator } from "./countries.mjs";
-import { framed, readResorts, rowsFrom, subjectPages, writing } from "./subject.mjs";
+import { framed, fromEach, readResorts, rowsFrom, statusDay, subjectPages, writing } from "./subject.mjs";
 
 // The longest runs shown.
 const LONGEST = 10;
@@ -41,10 +41,13 @@ export const SLED_COUNTRIES = ["at", "ch", "de", "fr", "it"];
 export function readSleds(read) {
   const { today, updated, resorts } = readResorts(read);
   /** @type {Sled[]} */
-  const sleds = resorts.flatMap((r) =>
-    (r.sled_runs ?? []).map((run) => {
+  const sleds = fromEach(resorts, (r) =>
+    (r.sled_runs ?? []).map((given) => {
+      // Open or closed another day (a report kept from the last run, or not read yet this morning) says nothing of today.
+      const current = statusDay(r) === today;
+      const run = current ? given : { ...given, status: /** @type {const} */ ("unknown") };
       // Hours that are only the report's day's: not from an older report, nor of a run it says is closed.
-      const reported = r.fetched_at.slice(0, 10) === today && run.status !== "closed";
+      const reported = current && run.status !== "closed";
       const sessions = (run.sessions ?? []).filter((s) => reported || !s.report_day);
       const evenings = sessions.filter((s) => s.kind === "evening");
       return { r, run, rows: rowsFrom(sessions, today), evenings: rowsFrom(evenings, today) };

@@ -588,7 +588,8 @@ Night skiing:
 
 Toboggan runs:
 
-- Open or closed is only what the resort reports; a run without a status (`unknown`) has no mark and isn't counted as open.
+- Open or closed is only what the resort reports that day; a run without a status (`unknown`), or with another day's (a
+  report kept from the last run: `status_from`, or `fetched_at`), has no mark and isn't counted as open.
 - Hours that are only the report's day's (`report_day`, most of France's) are left out of an older report and for a
   closed run.
 - "In the evening" has the runs with lights or evening hours, and says that lights alone don't mean it's open. The longest
@@ -597,6 +598,8 @@ Toboggan runs:
 
 Both:
 
+- A resort's file that can't be read is left out with a warning, and the site goes out without these pages if they fail.
+- The days and hours read by hand end with their season (31 May) in the data itself, so nothing here checks their age.
 - The countries are listed by hand, not counted, so that a page's address stays: from 8 resorts up, and Poland for night
   skiing.
 - `indexed: false` keeps a language's pages from search engines, the sitemap and the country pages' links until

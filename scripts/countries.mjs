@@ -29,12 +29,28 @@ export const escaped = (text) =>
 export const glued = (text) => String(text).replace(/(\d) /g, "$1\u00a0");
 export const prefix = (language) => (language === "en" ? "" : `/${language}`);
 
+// English texts written for many, for a count of 1 (as ENGLISH_ONE in web/assets/i18n.js).
+/** @type {Record<string, string>} */
+const ENGLISH_ONE = {
+  "Who has it tonight and on the next evenings: {n} resorts, with their days and hours.":
+    "Who has it tonight and on the next evenings: {n} resort, with its days and hours.",
+  "Of the next {days} evenings, {date}: {n} resorts.": "Of the next {days} evenings, {date}: {n} resort.",
+  "Which are open, which are for the evening and the longest ones: {n} runs.":
+    "Whether it's open, its evening hours and its length: {n} run.",
+  "{country}, {date}: {n} toboggan runs at ski resorts. Reported open today: {open}.":
+    "{country}, {date}: {n} toboggan run at a ski resort. Reported open today: {open}.",
+  "{date}: {n} toboggan runs at ski resorts in Europe. Reported open today: {open}.":
+    "{date}: {n} toboggan run at a ski resort in Europe. Reported open today: {open}.",
+  "{n} runs, {open} open today": "{n} run, {open} open today",
+};
+
 // As t() in web/assets/i18n.js: the translation, its plural form chosen by {n}, with its {names} filled in.
 export function translator(language, strings, seen) {
   return (text, values = {}) => {
     seen?.used.add(text);
     if (language !== "en" && !(text in strings)) seen?.missing.add(text);
-    const found = (language === "en" ? null : strings[text]) ?? text.split("|")[0];
+    const one = language === "en" && values.n === 1 ? ENGLISH_ONE[text] : null;
+    const found = (language === "en" ? one : strings[text]) ?? text.split("|")[0];
     const chosen =
       typeof found === "string" ? found : (found[new Intl.PluralRules(language).select(values.n)] ?? found.other);
     return chosen.replace(/\{(\w+)\}/g, (_, name) => values[name]);

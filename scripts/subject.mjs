@@ -37,6 +37,24 @@ export function readResorts(read) {
   return { today, updated, resorts };
 }
 
+/** The day a resort's status is from: an earlier one than its file's when that run couldn't read it. @param {Resort} r */
+export const statusDay = (r) => (r.status_from ?? r.fetched_at).slice(0, 10);
+
+/**
+ * What `find` finds in each resort's file; one it can't read is left out, as the site must go out without it.
+ * @template Found
+ * @param {Resort[]} resorts @param {(r: Resort) => Found[]} find
+ */
+export const fromEach = (resorts, find) =>
+  resorts.flatMap((r) => {
+    try {
+      return find(r);
+    } catch (error) {
+      console.warn(`${r.country}/${r.id} left out: ${error instanceof Error ? error.message : error}`);
+      return [];
+    }
+  });
+
 /** The sessions' rows from today on. @param {readonly AnySession[]} sessions @param {string} today */
 export function rowsFrom(sessions, today) {
   const { now, later } = timetable(sessions, today);

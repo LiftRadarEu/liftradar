@@ -14,7 +14,7 @@
 import { fileURLToPath } from "node:url";
 import { hourOf, hoursOn } from "../web/assets/hours.js";
 import { escaped, glued, translator } from "./countries.mjs";
-import { addDays, framed, readResorts, rowsFrom, subjectPages, writing } from "./subject.mjs";
+import { addDays, framed, fromEach, readResorts, rowsFrom, subjectPages, writing } from "./subject.mjs";
 
 // The evenings shown, from the data's day.
 const EVENINGS = 7;
@@ -50,16 +50,23 @@ const isEvening = (s) => s.kind === "evening";
  */
 export function readNights(read) {
   const { today, updated, resorts } = readResorts(read);
-  const nights = resorts.flatMap((r) => {
-    const rows = r.hours ? rowsFrom(r.hours.sessions.filter(isEvening), today) : [];
-    if (!r.hours || !rows.length) return [];
+  const nights = fromEach(resorts, (r) => {
+    if (!r.hours) return [];
+    // Hours that are only the report's day's (`report_day`) say nothing of another day.
+    const reported = r.fetched_at.slice(0, 10);
+    const holds = (/** @type {AnySession} */ s, /** @type {string} */ date) => !s.report_day || date === reported;
     const hours = r.hours;
+    const rows = rowsFrom(
+      hours.sessions.filter((s) => isEvening(s) && holds(s, today)),
+      today,
+    );
+    if (!rows.length) return [];
     // Not the ones held only sometimes: nobody can count on them.
     const evenings = Array.from({ length: EVENINGS }, (_, i) => {
       const date = addDays(today, i);
       const inSeason =
         !(r.season?.opens && date < r.season.opens.date) && !(r.season?.closes && date > r.season.closes.date);
-      return inSeason ? (hoursOn(hours, date) ?? []).filter((s) => isEvening(s) && !s.varies) : [];
+      return inSeason ? (hoursOn(hours, date) ?? []).filter((s) => isEvening(s) && !s.varies && holds(s, date)) : [];
     });
     return [{ r, rows, evenings }];
   });
