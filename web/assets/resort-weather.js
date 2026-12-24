@@ -70,7 +70,7 @@ const POINT_NAMES = {
 const byHeight = (w) => [...w.points].sort((a, b) => b.elevation_m - a.elevation_m);
 // The point shown first: the middle, where most of the skiing is (large resorts have one), else the highest.
 /** @param {ResortWeather} w */
-export const defaultPoint = (w) => w.points.find((p) => /** @type {string} */ (p.name) === "middle") ?? byHeight(w)[0];
+export const defaultPoint = (w) => w.points.find((p) => p.name === "middle") ?? byHeight(w)[0];
 const HOUR_MS = 3_600_000;
 
 // The forecast for the hour we're in, from `hours` (the next 72 from the fetch's hour); a file without them (before

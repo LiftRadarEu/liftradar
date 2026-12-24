@@ -565,8 +565,8 @@
   "Weather data by Open-Meteo.com": "Datos meteorológicos de Open-Meteo.com",
   "Weather": "Tiempo",
   "about-weather": {
-    "text": "Las páginas de las estaciones muestran una previsión a 14 días de <a href=\"https://open-meteo.com/\">Open-Meteo</a>, leída tres veces al día tras las nuevas ejecuciones de los modelos meteorológicos, aparte de los partes: la previsión de un modelo para la cota alta y baja de la estación, o solo para su ubicación cuando no se conocen. No es el parte de la estación. Las condiciones actuales también son del modelo, para la hora en curso, con la isoterma de 0 °C cuando el modelo la da (no en Noruega, Suecia ni Finlandia); cada día muestra la isoterma más alta entre las 9:00 y las 17:00. Los días están en la zona horaria de la estación, y los de más de una semana vista son menos seguros. Se señalan las rachas de más de 60 km/h: con ellas pueden pararse los remontes de arriba.",
-    "en": "80f3fecc"
+    "text": "Las páginas de las estaciones muestran una previsión a 14 días de <a href=\"https://open-meteo.com/\">Open-Meteo</a>, leída tres veces al día tras las nuevas ejecuciones de los modelos meteorológicos, aparte de los partes: la previsión de un modelo para la cota alta y baja de la estación, y en las grandes también para su zona media, donde está la mayor parte del esquí (la mitad de los km de pistas queda más arriba y la otra mitad más abajo), o solo para su ubicación cuando no se conocen. No es el parte de la estación. Las condiciones actuales también son del modelo, para la hora en curso, con la isoterma de 0 °C cuando el modelo la da (no en Noruega, Suecia ni Finlandia); cada día muestra la isoterma más alta entre las 9:00 y las 17:00. Los días están en la zona horaria de la estación, y los de más de una semana vista son menos seguros. Se señalan las rachas de más de 60 km/h: con ellas pueden pararse los remontes de arriba.",
+    "en": "ca7f3592"
   },
   "Could not load the ski area ({message}).": "No se pudo cargar el dominio esquiable ({message}).",
   "No ski area given.": "No se ha indicado ningún dominio esquiable.",
@@ -915,7 +915,7 @@
     "en": "c8fdb787"
   },
   "Every lift and slope with its status": "Cada remonte y cada pista con su estado",
-  "The weather forecast at the bottom and top": "La previsión del tiempo en la cota baja y alta",
+  "The weather forecast at the bottom, middle and top": "La previsión del tiempo en la cota baja, media y alta",
   "When each lift opened and closed": "Cuándo abrió y cerró cada remonte",
   "What changed in every resort on a day": "Qué cambió en cada estación un día",
   "Every lift and slope": "Cada remonte y cada pista",
@@ -924,8 +924,8 @@
     "en": "c861cab7"
   },
   "api-weather": {
-    "text": "La previsión del modelo de Open-Meteo para la cota baja y alta de la estación (<code>points</code>: <code>bottom</code> y <code>top</code>, o un único punto <code>resort</code> cuando no conocemos ninguna), no el parte de la estación: <code>hours</code>, las próximas 72 horas (temperatura, código meteorológico WMO, viento e isoterma de 0 °C), y <code>days</code>, los próximos 14 (máxima y mínima, nevada, precipitación, rachas, sol, y la isoterma a partir de las horas: la más baja y la más alta entre las 9:00 y las 17:00, y la más baja de la noche siguiente). Se actualiza hacia las 06:00, 12:00 y 18:00 CET; una previsión de más de 24 horas no se publica. Bajo CC BY 4.0: cita a Open-Meteo, como indica <code>attribution</code>. <code>now</code> está obsoleto: toma la hora que necesites de <code>hours</code>.",
-    "en": "f046e3a4"
+    "text": "La previsión del modelo de Open-Meteo para la cota baja y alta de la estación (<code>points</code>: <code>bottom</code> y <code>top</code>, con <code>middle</code> entre ambos en las estaciones grandes, o un único punto <code>resort</code> cuando no conocemos ninguna), no el parte de la estación: <code>hours</code>, las próximas 72 horas (temperatura, código meteorológico WMO, viento e isoterma de 0 °C), y <code>days</code>, los próximos 14 (máxima y mínima, nevada, precipitación, rachas, sol, y la isoterma a partir de las horas: la más baja y la más alta entre las 9:00 y las 17:00, y la más baja de la noche siguiente). Se actualiza hacia las 06:00, 12:00 y 18:00 CET; una previsión de más de 24 horas no se publica. Bajo CC BY 4.0: cita a Open-Meteo, como indica <code>attribution</code>. <code>now</code> está obsoleto: toma la hora que necesites de <code>hours</code>. <code>middle</code> es un lugar en las pistas a su altitud mediana. Está cuando la cota alta queda al menos 700 m por encima de la baja y él a al menos 150 m de desnivel de ambas: busca los puntos por su <code>name</code>, no por su posición en la lista.",
+    "en": "be49b6b3"
   },
   "api-lift-history": {
     "text": "Cuándo abrió y cerró cada remonte, para las estaciones con <a href=\"#details\">archivo de detalles</a> (el <code>lift_history</code> del parte y del índice da entonces la dirección; una estación sin él no tiene ese archivo), en esta temporada y la anterior, desde el 21 de noviembre de 2026: <code>lifts</code> (el <code>id</code>, <code>ref</code>, <code>name</code>, <code>type</code> y <code>first_seen</code> de cada remonte, y <code>last_seen</code>, <code>null</code> mientras siga en la lista) y <code>changes</code>, una lista por valor como en el <a href=\"#history\">historial</a>: <code>time</code>, <code>lift</code> (su <code>id</code>) y <code>status</code> (<code>open</code>, <code>closed</code> o <code>preparation</code>), el estado de cada remonte cuando apareció por primera vez y después cada cambio.",

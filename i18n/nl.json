@@ -565,8 +565,8 @@
   "Weather data by Open-Meteo.com": "Weergegevens van Open-Meteo.com",
   "Weather": "Weer",
   "about-weather": {
-    "text": "Pagina's van skigebieden tonen een weersverwachting voor 14 dagen van <a href=\"https://open-meteo.com/\">Open-Meteo</a>, drie keer per dag gelezen na de nieuwe runs van de weermodellen, los van de berichten: de verwachting van een weermodel voor de top en de voet van het skigebied, of alleen voor de locatie als die niet bekend zijn. Het is niet het bericht van het skigebied. De huidige omstandigheden komen ook van het model, voor het uur waarin je bent, met de nulgradengrens waar het model die geeft (niet in Noorwegen, Zweden en Finland); elke dag toont de hoogste nulgradengrens tussen 9:00 en 17:00. De dagen zijn in de eigen tijdzone van het skigebied, en dagen meer dan een week vooruit zijn minder zeker. Windstoten boven 60 km/h worden gemarkeerd: liften op de top kunnen daarbij stoppen.",
-    "en": "80f3fecc"
+    "text": "Pagina's van skigebieden tonen een weersverwachting voor 14 dagen van <a href=\"https://open-meteo.com/\">Open-Meteo</a>, drie keer per dag gelezen na de nieuwe runs van de weermodellen, los van de berichten: de verwachting van een weermodel voor de top en de voet van het skigebied, en in grote skigebieden ook voor het midden, waar het meeste geskied wordt (de helft van de pistekilometers ligt hoger, de helft lager), of alleen voor de locatie als die niet bekend zijn. Het is niet het bericht van het skigebied. De huidige omstandigheden komen ook van het model, voor het uur waarin je bent, met de nulgradengrens waar het model die geeft (niet in Noorwegen, Zweden en Finland); elke dag toont de hoogste nulgradengrens tussen 9:00 en 17:00. De dagen zijn in de eigen tijdzone van het skigebied, en dagen meer dan een week vooruit zijn minder zeker. Windstoten boven 60 km/h worden gemarkeerd: liften op de top kunnen daarbij stoppen.",
+    "en": "ca7f3592"
   },
   "Could not load the ski area ({message}).": "Het skigebied kon niet geladen worden ({message}).",
   "No ski area given.": "Geen skigebied opgegeven.",
@@ -915,7 +915,7 @@
     "en": "c8fdb787"
   },
   "Every lift and slope with its status": "Elke lift en piste met de status",
-  "The weather forecast at the bottom and top": "De weersverwachting aan de voet en op de top",
+  "The weather forecast at the bottom, middle and top": "De weersverwachting aan de voet, in het midden en op de top",
   "When each lift opened and closed": "Wanneer elke lift openging en dichtging",
   "What changed in every resort on a day": "Wat er op een dag in elk skigebied veranderde",
   "Every lift and slope": "Elke lift en piste",
@@ -924,8 +924,8 @@
     "en": "c861cab7"
   },
   "api-weather": {
-    "text": "De modelverwachting van Open-Meteo voor de voet en de top van het skigebied (<code>points</code>: <code>bottom</code> en <code>top</code>, of één punt <code>resort</code> waar we geen van beide kennen), niet het bericht van het skigebied: <code>hours</code>, de komende 72 uur (temperatuur, WMO-weercode, wind en nulgradengrens), en <code>days</code>, de komende 14 dagen (maximum en minimum, sneeuwval, neerslag, windstoten, zonneschijn, en de nulgradengrens uit de uren: de laagste en hoogste tussen 9:00 en 17:00, en de laagste van de nacht erna). Bijgewerkt rond 06:00, 12:00 en 18:00 CET; een verwachting ouder dan 24 uur wordt niet gepubliceerd. Onder CC BY 4.0: vermeld Open-Meteo, zoals <code>attribution</code> zegt. <code>now</code> is verouderd: neem het uur dat je nodig hebt uit <code>hours</code>.",
-    "en": "f046e3a4"
+    "text": "De modelverwachting van Open-Meteo voor de voet en de top van het skigebied (<code>points</code>: <code>bottom</code> en <code>top</code>, in grote skigebieden met <code>middle</code> ertussen, of één punt <code>resort</code> waar we geen van beide kennen), niet het bericht van het skigebied: <code>hours</code>, de komende 72 uur (temperatuur, WMO-weercode, wind en nulgradengrens), en <code>days</code>, de komende 14 dagen (maximum en minimum, sneeuwval, neerslag, windstoten, zonneschijn, en de nulgradengrens uit de uren: de laagste en hoogste tussen 9:00 en 17:00, en de laagste van de nacht erna). Bijgewerkt rond 06:00, 12:00 en 18:00 CET; een verwachting ouder dan 24 uur wordt niet gepubliceerd. Onder CC BY 4.0: vermeld Open-Meteo, zoals <code>attribution</code> zegt. <code>now</code> is verouderd: neem het uur dat je nodig hebt uit <code>hours</code>. <code>middle</code> is een plek op de pistes op hun mediane hoogte. Het is er als de top minstens 700 m boven de voet ligt en het zelf minstens 150 hoogtemeters van beide af ligt: zoek de punten op hun <code>name</code>, niet op hun plaats in de lijst.",
+    "en": "be49b6b3"
   },
   "api-lift-history": {
     "text": "Wanneer elke lift openging en dichtging, voor de skigebieden met een <a href=\"#details\">detailbestand</a> (de <code>lift_history</code> van het bericht en van de index geeft dan het adres; een skigebied zonder heeft zo'n bestand niet), over dit seizoen en het vorige, sinds 21 november 2026: <code>lifts</code> (de <code>id</code>, <code>ref</code>, <code>name</code>, <code>type</code>, <code>first_seen</code> van elke lift, en <code>last_seen</code>, <code>null</code> zolang hij vermeld wordt) en <code>changes</code>, één lijst per waarde zoals in de <a href=\"#history\">geschiedenis</a>: <code>time</code>, <code>lift</code> (de <code>id</code> ervan) en <code>status</code> (<code>open</code>, <code>closed</code> of <code>preparation</code>), de status van elke lift toen hij voor het eerst vermeld werd en daarna elke wijziging.",
