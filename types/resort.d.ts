@@ -147,6 +147,10 @@ export type Name2 = string
 export type Status1 = ("open" | "closed" | "unknown")
 export type LengthM = (number | null)
 /**
+ * Its length on the map: its OpenStreetMap lines (OpenSkiData, © OpenStreetMap contributors, ODbL), measured by liftradar's weekly ski tiles, where they're matched to it and drawn without a gap. Often a little shorter than the resort's own
+ */
+export type MapLengthM = (number | null)
+/**
  * Whether it's lit; null when the source doesn't say
  */
 export type Lit = (boolean | null)
@@ -371,6 +375,7 @@ export interface SledRun {
 name: Name2
 status: Status1
 length_m: LengthM
+map_length_m: MapLengthM
 lit: Lit
 sessions: Sessions1
 checked: Checked2

@@ -4,7 +4,8 @@ Writes `<out>/v1/10/{x}/{y}.json` (XYZ tiles at zoom 10, only those with a lift 
 `<out>/v1/resorts.geojson` (each liftradar resort's outline and map point, made from its lifts
 and runs), `<out>/v1/meta.json` and `<out>/v1/tile.schema.json`. Each lift and run gets the
 liftradar resort it belongs to (`lr`, "<country>/<id>"), when there is one (ski_resorts.py), and
-the item of a details file it matches (`item`, experimental; lift_links.py).
+the item of a details file it matches (`item`, experimental; lift_links.py), and a sledge run its resort's
+(`sled`, experimental; sled_links.py).
 The format is in DEVELOPMENT.md, "Ski tiles".
 
     for f in lifts runs ski_areas; do
@@ -33,6 +34,7 @@ import ijson
 import lift_links
 import shapely
 import ski_resorts
+import sled_links
 from shapely.geometry import box, shape
 
 ZOOM = 10
@@ -351,6 +353,10 @@ def build(args) -> dict:
     item_lines = lift_links.item_lines(Path(args.index).parent, tile_lifts, tile_runs)
     map_lengths = lift_links.lengths(Path(args.index).parent, tile_lifts, tile_runs, measured, item_lines)
     print(lift_links.length_summary(map_lengths))
+    # And their sledge runs, from the resorts' files.
+    sled = sled_links.link(Path(args.index).parent, tile_lifts, tile_runs, measured)
+    print(sled_links.summary(Path(args.index).parent, sled))
+    sled_links.add_lengths(map_lengths, sled)
 
     def area_entry(a: str) -> dict:
         area = areas[a]
@@ -530,7 +536,7 @@ def main() -> None:
     parser.add_argument("lifts")
     parser.add_argument("runs")
     parser.add_argument(
-        "index", help="liftradar's json/index.json, with the resorts' details files (lift_links.py) beside it"
+        "index", help="liftradar's json/index.json, with the resorts' files and details files beside it"
     )
     parser.add_argument("out", help="output directory, e.g. ski")
     parser.add_argument("--previous", help="the last build's meta.json, to compare the counts with")

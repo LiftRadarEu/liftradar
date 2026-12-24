@@ -237,6 +237,12 @@
             "pattern": "^[a-z]{2}/[a-z0-9-]+/.+$",
             "x-experimental": true
           },
+          "sled": {
+            "description": "Experimental: the sledge run of a resort's file (its `sled_runs`) that this is, as <country>/<id>/<the run's name there>, for its status. Matched by name, number and length, so it can be wrong, and is missing where it isn't clear (ski-tiles/sled_links.py).",
+            "type": "string",
+            "pattern": "^[a-z]{2}/[a-z0-9-]+/.+$",
+            "x-experimental": true
+          },
           "areas": {
             "description": "Indexes in this tile's areas.",
             "type": "array",

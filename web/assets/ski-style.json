@@ -106,7 +106,7 @@
       "@off-piste",
       ["let", "difficulty", ["coalesce", ["get", "difficulty"], ""], "@pisteColor"]
     ],
-    "runDashed": ["any", "@offPiste", ["!", "@downhill"], "@tunnel", "@closed"],
+    "runDashed": ["any", "@offPiste", ["all", ["!", "@downhill"], ["!=", "@look", "open"]], "@tunnel", "@closed"],
     "runBase": ["*", "@fade", ["case", "@downhill", 0.9, 0.7], ["case", "@tunnel", 0.55, 1]],
     "runOpacity": ["*", "@runBase", "@lookOpacity"],
     "runWidth": ["*", ["case", "@downhill", 2.5, 1.5], "@lookWidth"],
@@ -123,7 +123,7 @@
   "sources": {
     "ski-areas": "resorts.geojson's outlines of the resorts shown: key (<country>/<id>), status (open, closed, no_report)",
     "ski-links": "each of those outlines' links, a MultiLineString, with the same properties",
-    "ski-runs": "the tiles' runs: use (downhill, nordic, skitour or sled, the first it has), and difficulty, conv, name, ref, lr, item, tunnel, shared as the tile has them; state",
+    "ski-runs": "the tiles' runs: use (downhill, nordic, skitour or sled, the first it has), and difficulty, conv, name, ref, lr, item, sled, tunnel, shared as the tile has them; state",
     "ski-lifts": "the tiles' lifts: type, name, ref, status, tunnel, lr, item as the tile has them; state",
     "ski-stations": "a point at each lift's start, and one at its end with top: true; the lift's properties"
   },
