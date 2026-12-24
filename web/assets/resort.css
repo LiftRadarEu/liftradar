@@ -477,6 +477,17 @@ button.on-map[aria-pressed="true"] {
   place-items: center;
   color: var(--fg);
 }
+#map:not(.pinned) .map-close,
+.pinned .map-reset {
+  display: none;
+}
+.pinned .maplibregl-ctrl-group[hidden],
+.pinned .map-close {
+  display: block;
+  color: var(--fg);
+  font-size: 1.4rem;
+  line-height: 1;
+}
 
 /* Every lift and slope (the experimental details file). */
 /* The pills to every lift and slope: a row at the bottom, each centred under its column, side by side once the
@@ -1100,8 +1111,11 @@ td .moon {
 .weather .credit a {
   color: inherit;
 }
-#map {
+.map-place {
   height: 360px;
+}
+#map {
+  height: 100%;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
@@ -1173,7 +1187,7 @@ td .moon {
   }
 }
 @media (max-width: 860px) {
-  #map {
+  .map-place {
     height: 280px;
   }
 }
@@ -1221,6 +1235,18 @@ td .moon {
   #map.loading::before {
     animation: none;
   }
+}
+/* Pinned to the top of a narrow screen while a lift or slope picked in a list is shown on it (pickOnMap). */
+#map.pinned {
+  position: fixed;
+  z-index: 1050;
+  inset: 0 0 auto;
+  height: min(240px, 45vh);
+  border-radius: 0 0 var(--radius) var(--radius);
+  box-shadow: 0 4px 24px rgb(10 30 60 / 0.3);
+}
+html:has(#map.pinned) {
+  scroll-padding-top: calc(min(240px, 45vh) + 40px);
 }
 .map-link {
   display: inline-block;

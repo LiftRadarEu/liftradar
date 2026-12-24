@@ -1103,7 +1103,8 @@ The modules several pages share:
 module, `resort.js`, shows the resort (its `show()` runs as it loads) with `resort-lists.js` (lifts by type, slopes by
 difficulty, every lift and slope), `resort-hours.js` (the lifts' hours and the sledge runs, as rows on a day's axis; the
 rows are made in `hours.js`, which needs no page), `resort-map.js` (its `mapButton` makes a lift's, slope's or sledge
-run's name show it on the map: night skiing's by the same name in the details file, a sledge run's by the tiles' `sled`), `resort-weather.js` and `resort-timeline.js`, and `lifts.js` (the
+run's name show it on the map: night skiing's by the same name in the details file, a sledge run's by the tiles' `sled`; up to 860 px wide, where the map comes after the lists, it's pinned to the top
+of the window until the name is pressed again or × is, except while the map's own place is in view), `resort-weather.js` and `resort-timeline.js`, and `lifts.js` (the
 lift types' icons and names, which the Today page imports too). A page the build draws (resort, area, country, home,
 sources, Today's days) exports its `prerender()`.
 

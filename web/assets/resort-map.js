@@ -45,6 +45,8 @@ export function mapButton(onMap, key, name) {
  */
 const BAND_WIDTH = 18;
 const PULSE_MS = 1400;
+// How much of the map's own place has to be in view for the map to be there rather than pinned.
+const PLACE_SEEN = 0.6;
 const NONE = keyed("");
 function pickOnMap(map, container, features) {
   if (!features) return null;
@@ -117,6 +119,22 @@ function pickOnMap(map, container, features) {
   };
   /** @type {HTMLElement | null} */
   let picked = null;
+  // On a narrow screen the map is after the lists: while something is picked it's pinned to the top of the window, over
+  // the list, except while its own place is in view. Beside the lists (a wide screen) it's always in sight.
+  const place = /** @type {HTMLElement} */ (container.parentElement);
+  let pinned = false;
+  const narrow = matchMedia("(max-width: 860px)");
+  const pin = () => {
+    const { top, bottom, height } = place.getBoundingClientRect();
+    const seen = Math.min(bottom, innerHeight) - Math.max(top, 0);
+    const on = picked !== null && narrow.matches && seen < height * PLACE_SEEN;
+    if (on === pinned) return;
+    pinned = on;
+    container.classList.toggle("pinned", on);
+    map.resize();
+  };
+  new IntersectionObserver(pin, { threshold: PLACE_SEEN }).observe(place);
+  narrow.addEventListener("change", pin);
   return {
     items,
     // How far a lift climbs on the map: from the lowest to the highest end of its lines. A lift with a middle
@@ -134,6 +152,7 @@ function pickOnMap(map, container, features) {
       picked = null;
       setFilter(NONE);
       tag.remove();
+      pin();
     },
     show(key, button) {
       const off = picked === button;
@@ -142,12 +161,13 @@ function pickOnMap(map, container, features) {
       button.setAttribute("aria-pressed", String(!off));
       setFilter(off ? NONE : keyed(key));
       tag.remove();
+      pin();
       if (off) return;
       const bounds = new maplibregl.LngLatBounds();
       const lines = all().filter((f) => keys(f).includes(key));
       for (const f of lines) bounds.extend(geometryBounds(f.geometry));
       if (bounds.isEmpty()) return;
-      map.fitBounds(bounds, { padding: 60, maxZoom: 14 });
+      map.fitBounds(bounds, { padding: pinned ? 45 : 60, maxZoom: 14 });
       // Its name at the middle of its longest line (a piste can be many pieces), once the map is there.
       const line = lines
         .filter((f) => f.geometry.type === "LineString")
@@ -162,7 +182,8 @@ function pickOnMap(map, container, features) {
           .setDOMContent(el("b", {}, p.name || p.ref || p.kind))
           .addTo(map);
       });
-      container.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      // Pinned, the name must not be under it (the page's scroll-padding).
+      (pinned ? button : container).scrollIntoView({ behavior: "smooth", block: "nearest" });
     },
   };
 }
@@ -189,7 +210,7 @@ export async function resortMap(r, container) {
     const icon = el("span", { class: "icon", "aria-hidden": "true" });
     icon.innerHTML =
       '<svg width="28" height="28" viewBox="0 0 24 24"><path fill="currentColor" opacity=".45" d="M2 15.5v2.5l10 5v-2.5z"/><path fill="currentColor" opacity=".7" d="M22 15.5v2.5l-10 5v-2.5z"/><path fill="currentColor" d="M2 15.5 7.5 9l3 3.2L14.5 5l4 6 3.5 4.5-10 5z"/><path fill="none" stroke="var(--accent)" stroke-width="1.2" stroke-linejoin="round" d="M14.5 5 13.5 11l2.4 2.6M7.5 9l.2 4.3"/></svg>';
-    container.before(
+    container.parentElement?.before(
       el(
         "a",
         { class: "map-3d", href: `3d.html?r=${resortKey(r)}` },
@@ -231,10 +252,15 @@ export async function resortMap(r, container) {
     ' stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
   const resetBox = el("div", { class: "maplibregl-ctrl maplibregl-ctrl-group", hidden: "" }, reset);
   map.addControl({ onAdd: () => resetBox, onRemove: () => resetBox.remove() }, "top-right");
-  reset.addEventListener("click", () => {
-    onMap?.clear();
-    map.easeTo(home);
-  });
+  // Pinned over a list, a × in its place: it lets go of the map, which goes back to its own place.
+  const close = el("button", { type: "button", class: "map-close", title: t("Close"), "aria-label": t("Close") }, "×");
+  resetBox.append(close);
+  for (const button of [reset, close]) {
+    button.addEventListener("click", () => {
+      onMap?.clear();
+      map.easeTo(home);
+    });
+  }
   map.on("moveend", () => {
     const off = map.project(home.center).dist(map.project(map.getCenter()));
     resetBox.hidden = Math.abs(map.getZoom() - home.zoom) < 0.05 && off < 20;

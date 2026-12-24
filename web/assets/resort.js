@@ -897,7 +897,7 @@ async function render(r, { details = null, weather = null, built = false } = {})
         el(
           "div",
           { class: "map-box" },
-          mapBox,
+          el("div", { class: "map-place" }, mapBox),
           el("a", { class: "map-link", href: resortOnMap(r) }, t("Map of all resorts →")),
         ),
         ...(kept ? kept.side : [groupsBox, ...(PRERENDERING ? [nearbyBox] : [])]),
