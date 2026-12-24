@@ -233,8 +233,12 @@ const runSessions = (run, today) =>
  * @param {string} day the report's
  */
 function sledRun(run, hours, now, day) {
+  // The resort's length, or else the one measured on the map, with "≈".
+  const metres = run.length_m ?? run.map_length_m;
   const facts = [
-    present(run.length_m) ? (run.length_m < 1000 ? `${run.length_m} m` : `${number(run.length_m / 1000)} km`) : null,
+    present(metres)
+      ? `${present(run.length_m) ? "" : "≈ "}${metres < 1000 ? `${metres} m` : `${number(metres / 1000)} km`}`
+      : null,
     run.lit ? t("lit|sledge run") : null,
   ].filter((fact) => fact !== null);
   const sessions = runSessions(run, now.date);

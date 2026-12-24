@@ -107,7 +107,15 @@ export function sledPage(language, code, strings, { today, updated, sleds }, { s
   };
   /** @param {Sled} x */
   const facts = ({ run }) =>
-    escaped([run.length_m ? length(run.length_m) : null, run.lit ? litText : null].filter(Boolean).join(" · "));
+    escaped(
+      [
+        // As on the resort page: the resort's length, or else the map's.
+        run.length_m ? length(run.length_m) : run.map_length_m ? `≈ ${length(run.map_length_m)}` : null,
+        run.lit ? litText : null,
+      ]
+        .filter(Boolean)
+        .join(" · "),
+    );
   /** @param {Sled[]} list @param {{ status?: boolean, region?: boolean }} [show] */
   const runs = (list, show) =>
     table(

@@ -130,6 +130,10 @@ lr?: string
  */
 item?: string
 /**
+ * Experimental: the sledge run of a resort's file (its `sled_runs`) that this is, as <country>/<id>/<the run's name there>, for its status. Matched by name, number and length, so it can be wrong, and is missing where it isn't clear (ski-tiles/sled_links.py).
+ */
+sled?: string
+/**
  * Indexes in this tile's areas.
  */
 areas: number[]

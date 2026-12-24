@@ -10,6 +10,8 @@ import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
 
+/** @typedef {NonNullable<Resort["sled_runs"]>[number]} SledRun */
+
 const SKI_ATTRIBUTION =
   '<a href="https://openskimap.org">OpenSkiData</a> (ODbL, © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors)';
 // How the maps draw the tiles, here and in the apps: colours, layers and what decides them (DEVELOPMENT.md "Ski map
@@ -129,7 +131,9 @@ function skiFeatures(tile, names) {
   const lifts = [];
   const stations = [];
   for (const run of tile.runs) {
-    const use = SKI_USES.find((u) => run.uses?.includes(u));
+    const first = SKI_USES.find((u) => run.uses?.includes(u));
+    // A trail that's also a resort's sledge run is drawn as that: it has a status.
+    const use = run.sled && first !== "downhill" ? "sled" : first;
     if (!use) continue;
     const kind =
       use === "downhill"
@@ -151,6 +155,7 @@ function skiFeatures(tile, names) {
         ref: run.ref,
         lr: run.lr,
         item: run.item,
+        sled: use === "sled" ? run.sled : null,
         tunnel: run.tunnel,
         shared: run.shared,
         kind: run.tunnel ? `${kind}, ${t("in a tunnel")}` : kind,
@@ -250,13 +255,22 @@ function skiLayers(
   const states = new Map(); // "<country>/<id>/<item id>" -> status
   /** @type {Map<string, DetailsLift | DetailsSlope>} */
   const items = new Map();
+  // The sledge runs linked to one of a resort's file (`sled`), by their status there.
+  /** @type {Map<string, SledRun>} */
+  const sledRuns = new Map(); // "<country>/<id>/<name>"
   const withStates = new Set(); // the resorts whose details are loaded
   const asked = new Set();
   const restyle = (f) => {
     const p = f.properties;
-    const state = states.get(p.item) ?? (withStates.has(p.lr) ? "unknown" : null);
+    const sled = sledRuns.get(p.sled);
+    const state =
+      (sled?.status === "unknown" ? null : sled?.status) ??
+      states.get(p.item) ??
+      (withStates.has(p.lr) ? "unknown" : null);
     if (state) p.state = state;
     else delete p.state;
+    if (sled?.length_m) p.length_m = sled.length_m;
+    else if (sled?.map_length_m) p.map_length_m = sled.map_length_m;
     const item = items.get(p.item);
     if (!item) return;
     if (item.length_m) p.length_m = item.length_m;
@@ -299,8 +313,27 @@ function skiLayers(
     }
   };
 
+  const askedSled = new Set();
+  /** @param {SkiTile} tile */
+  const loadSled = (tile) => {
+    for (const run of tile.runs) {
+      const resort = run.sled?.split("/").slice(0, 2).join("/");
+      if (!resort || askedSled.has(resort)) continue;
+      askedSled.add(resort);
+      fetch(`/json/${resort}.json`, { cache: "no-cache" })
+        .then((response) => (response.ok ? /** @type {Promise<Resort>} */ (response.json()) : null))
+        .then((report) => {
+          for (const sled of report?.sled_runs ?? []) sledRuns.set(`${resort}/${sled.name}`, sled);
+          data.runs.forEach(restyle);
+          draw("runs");
+        })
+        .catch(() => askedSled.delete(resort));
+    }
+  };
+
   const add = (tile) => {
     loadStates(tile);
+    loadSled(tile);
     for (const [key, list] of Object.entries(skiFeatures(tile, names))) {
       for (const f of list) {
         // A line crossing tiles is in each of them, whole. Its OSM id alone isn't enough:

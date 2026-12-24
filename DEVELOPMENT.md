@@ -877,7 +877,8 @@ once a day; its own vector tiles may not be used directly.
   share, numbered for both and as hard as the easier: the harder one's difficulty, whose colour edges it on the maps),
   `osm` (its way's, also when OpenSkiData lists a ski route relation first, as on every piste of Saalbach's "The
   Challenge"; not unique: OpenSkiData splits some ways into several runs), `lr`, `areas`, and `c`
-  (`[lon, lat]`) or, for a piste drawn as an area, `poly` (polygon rings). Empty values are left out.
+  (`[lon, lat]`) or, for a piste drawn as an area, `poly` (polygon rings). Empty values are left out. `sled`
+  (experimental): the sledge run of a resort's file that it is, `<country>/<id>/<its name there>`, for its status.
   OpenSkiData makes runs of a ski route relation's members, the lifts the route rides included (Saalbach's
   "The Challenge", the Sellaronda): a run made only from relations loses each segment lying along a lift
   (both ends and its middle within 10 m), and is split there.
@@ -908,7 +909,15 @@ and resort pages load the details of the resorts in view: open lifts and pistes 
 dashed, those without a known status thin and faint, and a green or red dot on each lift station ([Ski map style](#ski-map-style)); the map's options panel then shows a legend. Run it on built tiles
 with `python3 ski-tiles/lift_links.py ../liftradar-data/json ski`.
 
-It then measures them, for `lengths.json`: a lift is its OSM lines (its sections) along the slope; a slope its
+Sledge runs are matched by `ski-tiles/sled_links.py`, to the `sled_runs` of the resorts' own files, which `ski.yml`
+downloads too: by name without the words for a sledge run, number and length, or as the only run of both. It leaves out
+what isn't clear: on 24.12.2026 it found about 80 of the 465 runs, and over a third have no line on the map at all. Where
+the resort gives a length too, the map's was within 20% for two in three (median 0.92). The map draws an open or closed
+one as it does the pistes, reading those resorts' files, and `lengths.json` has their lengths (`sled_runs`: {name: metres},
+only of runs drawn without a gap), which liftradar-fetcher publishes as `map_length_m`. The number found isn't checked
+before publishing: outside the season the files list hardly any.
+
+It then measures the lifts and slopes, for `lengths.json`: a lift is its OSM lines (its sections) along the slope; a slope its
 linked segments, and those joined to them (ends within 25 m) that carry its number or one of their names in the
 same resort, as OpenSkiData cuts a piste into pieces named differently ("Hochalmkar", only "52", none, "42, 43, 40");
 pieces with a number only that slope of the resort has also join across gaps up to 400 m (Gerlos' 31, whose lines
@@ -1008,7 +1017,8 @@ look there and the apps follow, without a release of their own. It holds MapLibr
 its value, the theme's colours first, then adds the layers under the base map's labels (those with
 `metadata["above-labels"]` on top). `sources` lists the GeoJSON sources the client fills, and with which
 properties: the resorts' outlines and their links, and the tiles' runs, lifts and lift stations with their fields as
-the tiles have them, plus `state`, the status from the details file (`unknown` for the others of a resort with
+the tiles have them, plus `state`, the status from the details file, or for a sledge run (`sled`) from its resort's
+file, an open one drawn solid (`unknown` for the others of a resort with
 statuses; the site asks only for the details files the index names, its resorts' `details`). Two values come from the client as MapLibre's global state: `picked`, the resort hovered or tapped,
 and `highlight`, the resort of a resort page or 3D view (its lines strong, the others faded), or the resorts of a ski
 area's page as `|at/a|at/b|` (each found in it, so a single key works as before). `minZoom` is

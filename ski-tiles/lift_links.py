@@ -1078,10 +1078,12 @@ def length_summary(measured: dict) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("details", help="the data's json/ folder, with <country>/<id>.details.json")
+    parser.add_argument("details", help="the data's json/ folder, with <country>/<id>.json and .details.json")
     parser.add_argument("ski", help="built ski tiles, e.g. ski: their lifts and runs get `item`, in place")
     parser.add_argument("-v", "--verbose", action="store_true", help="the counts per resort")
     args = parser.parse_args()
+    import sled_links  # it uses this module
+
     out = Path(args.ski) / "v1"
     tiles = {path: json.loads(path.read_text(encoding="utf-8")) for path in sorted(out.glob("10/*/*.json"))}
     if not tiles:
@@ -1089,6 +1091,7 @@ def main() -> None:
     for tile in tiles.values():
         for f in tile["lifts"] + tile["runs"]:
             f.pop("item", None)
+            f.pop("sled", None)
     lifts = [f for t in tiles.values() for f in t["lifts"]]
     runs = [f for t in tiles.values() for f in t["runs"]]
     counts = link(Path(args.details), lifts, runs)
@@ -1102,11 +1105,19 @@ def main() -> None:
         [f for (k, *_), f in once.items() if k == "lifts"],
         [f for (k, *_), f in once.items() if k == "runs"],
     )
+    sled = sled_links.link(
+        Path(args.details),
+        [f for (k, *_), f in once.items() if k == "lifts"],
+        [f for (k, *_), f in once.items() if k == "runs"],
+    )
+    sled_links.add_lengths(measured, sled)
     # Its copies in the other tiles: the item `lengths` gave it.
     for f in runs:
         twin = once[("runs", f.get("osm"), json.dumps(f.get("c") or f.get("poly")))]
         if twin.get("item"):
             f.setdefault("item", twin["item"])
+        if twin.get("sled"):
+            f["sled"] = twin["sled"]
     meta_path = out / "meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
     digest = hashlib.sha256()
@@ -1123,6 +1134,7 @@ def main() -> None:
             print(f"{key:40} lifts {lm:3}/{lt:3}  slopes {sm:3}/{st:3}")
     print(summary(counts))
     print(length_summary(measured))
+    print(sled_links.summary(Path(args.details), sled))
 
 
 if __name__ == "__main__":
