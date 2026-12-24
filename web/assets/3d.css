@@ -108,6 +108,31 @@ h1 {
   height: 13px;
   flex: none;
 }
+/* A hut's or restaurant's: after a brown round mark, which stands alone from further off. */
+#map .names span.food {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-left: 2px;
+  font-weight: 600;
+}
+#map .names span.food.alone {
+  padding: 0;
+  background: none;
+}
+#map .names .food-mark {
+  display: grid;
+  place-items: center;
+  width: 17px;
+  height: 17px;
+  flex: none;
+  border-radius: 50%;
+  background: #8a4b1f;
+  color: #fff;
+  box-shadow:
+    0 0 0 1.5px #fff,
+    0 1px 3px rgba(0, 0, 0, 0.35);
+}
 #map .names .dot {
   width: 8px;
   height: 8px;
