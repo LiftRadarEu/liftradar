@@ -103,17 +103,36 @@
     <dd>The map's vector tiles and styles (Positron, and Fiord in dark mode), made from OpenStreetMap.</dd>
     <dt>MapLibre GL JS and maplibre-contour <a class="site" href="https://maplibre.org">maplibre.org</a> <a class="site" href="https://github.com/onthegomap/maplibre-contour">github.com</a></dt>
     <dd>The interactive map, and its contour lines.</dd>
-    <dt>Mapterhorn <a class="site" href="https://mapterhorn.com/attribution/">mapterhorn.com</a></dt>
-    <dd>The terrain of the 3D map in browsers without WebGPU, from the national elevation models (swisstopo's swissALTI3D, Austria's BEV and Länder, IGN's
+    <dt id="terrain">Mapterhorn <a class="site" href="https://mapterhorn.com/attribution/">mapterhorn.com</a></dt>
+    <dd>The terrain of the 3D map in browsers without WebGPU, and of the resorts drawn with their real land and forest, from the national elevation models (swisstopo's swissALTI3D, Austria's BEV and Länder, IGN's
       RGE ALTI and LiDAR HD, the Italian regions and INGV's Tinitaly, Copernicus GLO-30 and others; most under CC BY 4.0 or the
-      Licence Ouverte), as listed on its attribution page.</dd>
+      Licence Ouverte), as listed on its attribution page. The resorts with their real land and forest so far (Hintertux,
+      Kitzbühel and Špindlerův Mlýn) use these, which we changed (resampled, smoothed and packed):
+      <ul>
+        <li>Austria: <a href="https://www.bev.gv.at/Services/Produkte/Digitales-Gelaendehoehenmodell/ALS-Hoehenraster.html">BEV –
+          Bundesamt für Eich- und Vermessungswesen</a>, ALS-DGM; <a href="https://www.data.gv.at/katalog/dataset/093d4dec-8397-4faf-b690-b8cbe9a9dc31">Land
+          Salzburg</a>, DGM 1 m; <a href="https://www.data.gv.at/datasets/b5de6975-417b-4320-afdb-eb2a9e2a1dbf?locale=de">geoland.at</a>,
+          DEM Austria (all <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</li>
+        <li>Czechia: <a href="https://geoportal.cuzk.cz">ČÚZK, Land Survey Office</a>, DMR 4G
+          (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</li>
+        <li>Poland: <a href="https://www.geoportal.gov.pl/">GUGiK</a>, Numeryczny Model Terenu (National Geodetic and
+          Cartographic Resource, open data)</li>
+        <li>Everywhere else: Copernicus GLO-30, produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus
+          Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The
+          organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use
+          of the Copernicus WorldDEM-30.</li>
+      </ul></dd>
+    <dt>ESA WorldCover <a class="site" href="https://esa-worldcover.org">esa-worldcover.org</a></dt>
+    <dd>The forest, bare ground, ice and water of those resorts, resampled: © ESA WorldCover project 2021 / Contains modified
+      Copernicus Sentinel data (2021) processed by ESA WorldCover consortium
+      (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</dd>
     <dt>three.js <a class="site" href="https://threejs.org">threejs.org</a></dt>
     <dd>The lift models on the 3D map in browsers without WebGPU.</dd>
     <dt>Natural Earth <a class="site" href="https://www.naturalearthdata.com">naturalearthdata.com</a></dt>
     <dd>Country borders on the small map at the top of the table page (public domain).</dd>
     <dt>Terrain Tiles (Mapzen, on AWS Open Data) <a class="site" href="https://registry.opendata.aws/terrain-tiles/">registry.opendata.aws</a></dt>
-    <dd>Elevation for the map's hillshading and contour lines, the terrain of the 3D map where the browser has WebGPU (drawn by
-      TrailRider's engine, see the 3D map's credits), and the shaded relief of the small map on the table page.</dd>
+    <dd>Elevation for the map's hillshading and contour lines, the terrain of the 3D map of the other resorts where the browser has WebGPU (drawn by
+      liftradar-engine, see the 3D map's credits), and the shaded relief of the small map on the table page.</dd>
   </dl>
 
   </div>

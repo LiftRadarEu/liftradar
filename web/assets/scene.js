@@ -8,7 +8,7 @@
 import * as THREE from "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.module.min.js";
 import * as maplibregl from "maplibre-gl";
 import { baseMap, cssColor, DEMS, darkMode, firstLabel, MAP_FONT } from "./basemap.js";
-import { loadGroups, loadIndex, resortKey, SKI_URL } from "./data.js";
+import { loadGroups, loadIndex, resortKey, SKI_URL, TERRAIN_URL } from "./data.js";
 import { el } from "./dom.js";
 import { pair } from "./format.js";
 import { countryName, LANG, t } from "./i18n.js";
@@ -1218,8 +1218,10 @@ async function mountEngine(section, key, index) {
         base: new URL(SKI_URL, location.href).origin,
         onInfo: (info) => {
           engineTowns = info.towns;
+          engineAlpine = info.alpine;
           engineDaylight = info.daylight;
         },
+        alpine: TERRAIN_URL,
         labels: nameLayers(),
         onLabels: (labels) => names.replaceChildren(...labels.map(nameOverLand)),
         onPick: (picked) => {
@@ -1292,6 +1294,8 @@ function pickedCard(picked) {
 
 /** Whether the engine drew the villages, roads and huts round the resort (OpenFreeMap's), for their credit. */
 let engineTowns = false;
+/** Whether it's the resort's real land and forest, from its terrain pack, for their credit. */
+let engineAlpine = false;
 /** The local hours between which the sun is up at the resort today, as the engine says. */
 let engineDaylight = [8, 16];
 /** The sun's hour the engine's view starts at (its look's): half past eleven. */
@@ -1327,8 +1331,10 @@ function engineCredits() {
     { class: "maplibregl-ctrl-attrib-inner" },
     t("Terrain"),
     ": ",
-    link("https://registry.opendata.aws/terrain-tiles/", "Terrain Tiles"),
-    " (Mapzen) · ",
+    // A terrain pack's surveys, their licences and the sentences they ask for: sources.html.
+    ...(engineAlpine
+      ? [link("sources.html#terrain", "Mapterhorn, ESA WorldCover"), " · "]
+      : [link("https://registry.opendata.aws/terrain-tiles/", "Terrain Tiles"), " (Mapzen) · "]),
     t("Pistes and lifts"),
     ": ",
     link("https://openskimap.org", "OpenSkiData"),
