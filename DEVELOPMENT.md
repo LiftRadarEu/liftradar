@@ -1084,8 +1084,9 @@ module it imports, in `window.STRINGS`, before its module.
 `3d.html`'s module is `assets/scene.js`. Where the browser
 has WebGPU it draws the resort with liftradar-engine (see "3D engine"): the realistic map from the
 Terrain Tiles' elevation and this site's ski tiles, every lift as what it is, the villages round it with
-their houses, roads and names (OpenFreeMap's tiles, the engine fetches them; the page writes the names it
-gives, `onLabels`, and credits OpenFreeMap when it drew them), a ball over each lift station, green where
+their houses, roads and names, and the huts and restaurants along the pistes (OpenFreeMap's tiles, the engine
+fetches them; the page writes the names it gives, `onLabels`, a hut's after its mark, and credits OpenFreeMap when it
+drew them), a ball over each lift station, green where
 the lift runs and red where it doesn't (the page passes the details files of the resort and of its linked area's
 members, `details`, and which of them are closed, `closed`, whose lifts are all red and stand still, as the
 apps do), a card for a clicked lift or piste, and + and − and a compass. Elsewhere, or when the engine can't load or draw the resort, it draws a

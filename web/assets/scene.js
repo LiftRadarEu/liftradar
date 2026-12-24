@@ -1055,11 +1055,11 @@ function orbitControls(map) {
   target.addEventListener("pointercancel", end);
 }
 
-/** The names over the engine's land that are written (places', lifts', slopes'), as last chosen in this browser. */
+/** The names over the engine's land that are written (places', huts', lifts', slopes'), as last chosen in this browser. */
 const NAME_LAYERS = "liftradar.names";
 /** @returns {import("../../types/viewer").LabelLayers} */
 function nameLayers() {
-  const all = { places: true, lifts: true, pistes: true };
+  const all = { places: true, food: true, lifts: true, pistes: true };
   try {
     return { ...all, ...JSON.parse(localStorage.getItem(NAME_LAYERS) ?? "{}") };
   } catch {
@@ -1079,17 +1079,31 @@ function keepNameLayers(layers) {
 const LIFT_MARK =
   '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 6 L22 3"/><path d="M12 4.5 V8"/><rect x="6.5" y="8" width="11" height="12" rx="2.5"/><path d="M9.3 10.8 H14.7 V14.2 H9.3 Z" fill="currentColor" stroke="none"/></svg>';
 
+/** A place to eat's mark, before its name or alone from further off: a knife and fork, a cup where it's a café or a bar. */
+const foodMark = (/** @type {string | undefined} */ kind) =>
+  `<svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${
+    kind === "cafe" || kind === "bar"
+      ? '<path d="M4 7h10v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM14 8h1a2 2 0 0 1 0 5h-1M7 2v2M11 2v2"/>'
+      : '<path d="M5 2v5a2 2 0 0 0 4 0V2M7 9v9M14 2c-2 1-3 4-3 7h3zM14 9v9"/>'
+  }</svg>`;
+
 /** The settings button's mark: a gear. */
 const GEAR =
   '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
 
 /**
  * A name over the engine's land: a place's in a pale pill (larger for a village or bigger), a lift's
- * after a small gondola, a slope's after a dot in its colour on the signs.
+ * after a small gondola, a slope's after a dot in its colour on the signs, a hut's or restaurant's after its round
+ * mark (the mark alone from further off).
  * @param {import("../../types/viewer").MapLabel} label
  */
-function nameOverLand({ kind, name, x, y, major, colour }) {
+function nameOverLand({ kind, name, x, y, major, colour, food }) {
   const style = `left:${x}px;top:${y}px`;
+  if (kind === "food") {
+    const mark = el("i", { class: "food-mark" });
+    mark.insertAdjacentHTML("afterbegin", foodMark(food));
+    return el("span", { class: name ? "food" : "food alone", style }, mark, name);
+  }
   if (kind === "lift") {
     const node = el("span", { class: "lift", style }, name);
     node.insertAdjacentHTML("afterbegin", LIFT_MARK);
@@ -1276,7 +1290,7 @@ function pickedCard(picked) {
   ];
 }
 
-/** Whether the engine drew the villages and roads round the resort (OpenFreeMap's), for their credit. */
+/** Whether the engine drew the villages, roads and huts round the resort (OpenFreeMap's), for their credit. */
 let engineTowns = false;
 /** The local hours between which the sun is up at the resort today, as the engine says. */
 let engineDaylight = [8, 16];
@@ -1326,7 +1340,7 @@ function engineCredits() {
     ...(engineTowns
       ? [
           " · ",
-          t("Villages and roads"),
+          t("Villages, roads and huts"),
           ": ",
           link("https://openfreemap.org", "OpenFreeMap"),
           " (© ",
@@ -1452,6 +1466,8 @@ async function show() {
     };
     const lifts = layer("lifts", t("Lifts"));
     lifts.insertAdjacentHTML("afterbegin", LIFT_MARK);
+    const food = layer("food", t("Huts and restaurants"));
+    food.insertAdjacentHTML("afterbegin", foodMark("hut"));
     const toggle = el(
       "button",
       { type: "button", class: "settings-toggle", "aria-expanded": "false", "aria-label": t("Settings") },
@@ -1472,6 +1488,7 @@ async function show() {
           layer("places", t("Places")),
           lifts,
           layer("pistes", t("Slopes")),
+          food,
         ),
         sunSlider(engine),
       ),
