@@ -1,6 +1,7 @@
 // The resort page's weather card (resort.html, with resort.js): Open-Meteo's forecast.
 
-// Weather: Open-Meteo's forecast (json/<country>/<id>.weather.json, experimental), at the resort's top or bottom.
+// Weather: Open-Meteo's forecast (json/<country>/<id>.weather.json, experimental), at the resort's top, bottom and,
+// in large ones, middle.
 // WMO weather codes, as Open-Meteo gives them, grouped into what an icon can tell apart.
 
 import { weatherPath } from "./data.js";
@@ -57,7 +58,19 @@ const forecastDate = (date, options) =>
   dateFormat(LANG === "en" ? "en-GB" : DATE_LOCALE, { timeZone: "UTC", ...options }).format(
     new Date(`${date}T12:00:00Z`),
   );
-const POINT_NAMES = { top: () => t("Top"), bottom: () => t("Bottom"), resort: () => t("Resort") };
+/** @type {Record<string, () => string>} */
+const POINT_NAMES = {
+  top: () => t("Top"),
+  middle: () => t("Middle"),
+  bottom: () => t("Bottom"),
+  resort: () => t("Resort"),
+};
+// The points, the highest first.
+/** @param {ResortWeather} w */
+const byHeight = (w) => [...w.points].sort((a, b) => b.elevation_m - a.elevation_m);
+// The point shown first: the middle, where most of the skiing is (large resorts have one), else the highest.
+/** @param {ResortWeather} w */
+export const defaultPoint = (w) => w.points.find((p) => /** @type {string} */ (p.name) === "middle") ?? byHeight(w)[0];
 const HOUR_MS = 3_600_000;
 
 // The forecast for the hour we're in, from `hours` (the next 72 from the fetch's hour); a file without them (before
@@ -234,14 +247,16 @@ function dayList(days, most) {
   );
 }
 
-// The week in a sentence or two: the day with the most snow, and the windy days.
-/** @param {ReturnType<typeof dayFacts>[]} week */
-function weekSummary(week) {
+// The week in a sentence or two: the day with the most snow, and the days windy at the top, whichever point is shown:
+// that's where the lifts may stop. It says so, as the days' table has the shown point's gusts; atTop: false for a resort
+// with one point, whose top isn't known.
+/** @param {ReturnType<typeof dayFacts>[]} week @param {ReturnType<typeof dayFacts>[]} topWeek @param {boolean} atTop */
+function weekSummary(week, topWeek, atTop) {
   const when = (/** @type {ReturnType<typeof dayFacts>} */ f) =>
     // Mid-sentence, as the language writes it: "Mon" in English and German, "pon." in Polish.
     f.today ? t("today") : `${forecastDate(f.d.date, { weekday: "short" })} ${f.date}`;
   const snowiest = week.reduce((a, b) => (b.snow > a.snow ? b : a), week[0]);
-  const windy = week.filter((f) => f.windy);
+  const windy = topWeek.filter((f) => f.windy);
   return el(
     "p",
     { class: "fc-sum" },
@@ -251,19 +266,25 @@ function weekSummary(week) {
     ...(windy.length
       ? [
           el("br", {}),
-          t("Strong wind (gusts above {speed} km/h):", { speed: WINDY_KMH }),
+          atTop
+            ? t("Strong wind at the top (gusts above {speed} km/h):", { speed: WINDY_KMH })
+            : t("Strong wind (gusts above {speed} km/h):", { speed: WINDY_KMH }),
           " ",
           el("b", {}, new Intl.ListFormat(LANG).format(windy.map(when))),
-          ` – ${t("lifts at the top may stop")}`,
+          ` – ${atTop ? t("lifts there may stop") : t("lifts at the top may stop")}`,
         ]
       : []),
   );
 }
 
-/** @param {WeatherPoint} point */
-function forecastDays(point) {
-  const { today, days } = daysFromToday(point);
-  const facts = days.map((d) => dayFacts(d, today));
+/** @param {WeatherPoint} point @param {WeatherPoint} top */
+function forecastDays(point, top) {
+  /** @param {WeatherPoint} p */
+  const factsOf = (p) => {
+    const { today, days } = daysFromToday(p);
+    return days.map((d) => dayFacts(d, today));
+  };
+  const facts = factsOf(point);
   const week = facts.slice(0, SURE_DAYS);
   const later = facts.slice(SURE_DAYS);
   /** @param {ReturnType<typeof dayFacts>[]} shown */
@@ -271,7 +292,7 @@ function forecastDays(point) {
     const most = Math.max(1, ...shown.map((f) => f.snow));
     return [dayTable(shown, most), dayList(shown, most)];
   };
-  const parts = [weekSummary(week), ...block(week)];
+  const parts = [weekSummary(week, factsOf(top).slice(0, SURE_DAYS), top.name === "top"), ...block(week)];
   if (later.length) {
     const more = el(
       "div",
@@ -353,20 +374,20 @@ export async function weatherCard(r, card, given = null) {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     w = await response.json();
   }
-  // The top first: that's where the skiing is.
-  const points = [...w.points].sort((a, b) => b.elevation_m - a.elevation_m);
+  const points = byHeight(w);
+  const first = defaultPoint(w);
   const body = el("div", { class: "forecast" });
-  const choose = (point) => body.replaceChildren(forecastNow(point), forecastDays(point));
+  const choose = (point) => body.replaceChildren(forecastNow(point), forecastDays(point, points[0]));
   const tabs =
     points.length > 1
       ? el(
           "div",
           { class: "points", role: "tablist", "aria-label": t("Elevation") },
-          ...points.map((point, i) => {
+          ...points.map((point) => {
             const button = el(
               "button",
-              { type: "button", role: "tab", "aria-selected": String(i === 0) },
-              POINT_NAMES[point.name](),
+              { type: "button", role: "tab", "aria-selected": String(point === first) },
+              POINT_NAMES[point.name]?.() ?? "",
               el("small", {}, ` ${point.elevation_m} m`),
             );
             button.addEventListener("click", () => {
@@ -378,7 +399,7 @@ export async function weatherCard(r, card, given = null) {
           }),
         )
       : el("span", { class: "meta" }, `${points[0].elevation_m} m`);
-  choose(points[0]);
+  choose(first);
   card.replaceChildren(
     el("div", { class: "card-head" }, el("h2", {}, t("Weather forecast")), tabs),
     body,

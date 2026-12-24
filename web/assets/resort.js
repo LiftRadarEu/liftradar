@@ -13,7 +13,7 @@ import { hoursCard, sledCard } from "./resort-hours.js";
 import { breakdown, label, listsDrawn, stations } from "./resort-lists.js";
 import { mapItemsReady, resortMap } from "./resort-map.js";
 import { liftsCard, timelineCard } from "./resort-timeline.js";
-import { weatherCard, weekSnow } from "./resort-weather.js";
+import { defaultPoint, weatherCard, weekSnow } from "./resort-weather.js";
 import {
   dangerName,
   mainCountry,
@@ -812,13 +812,12 @@ function foldCounts(card) {
   card.replaceChildren(fold);
 }
 
-// A closed resort's card: the new snow the forecast gives for the week, at the top of the resort.
+// A closed resort's card: the new snow the forecast gives for the week, at the point the forecast's card shows first.
 /** @param {ResortWeather | undefined} w */
 function closedSnow(w) {
   const line = /** @type {HTMLElement | null} */ (page.querySelector("[data-part='closed-snow']"));
   if (!line || !w?.points.length) return;
-  const top = [...w.points].sort((a, b) => b.elevation_m - a.elevation_m)[0];
-  const cm = weekSnow(top);
+  const cm = weekSnow(defaultPoint(w));
   line.replaceChildren(
     cm ? t("Forecast: {cm} cm of new snow in 7 days", { cm }) : t("Forecast: no new snow in 7 days"),
   );
