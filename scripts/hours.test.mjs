@@ -148,6 +148,20 @@ test("evenings: a day's own hours only that day, special ones too, and a broken 
   assert.deepEqual(evenings({ special_days: [] }), []);
 });
 
+test("evenings: a day that ends at 19:00 or later is one, but not beside an evening of its own", () => {
+  const evenings = (...sessions) =>
+    readNights(
+      files({ fetched_at: "2026-12-24T08:20:00+01:00", hours: { sessions, special_days: [], checked: null } }),
+    ).nights.map((x) => x.evenings.map((held) => held.map((s) => `${s.from}-${s.to}`).join()));
+  // Białka: a short Christmas Eve, then long days.
+  const eve = session({ starts: "2026-12-24", ends: "2026-12-24" });
+  const long = session({ to: "22:00", starts: "2026-12-25" });
+  assert.deepEqual(evenings(eve, long), [["", ...Array(6).fill("09:00-22:00")]]);
+  assert.deepEqual(evenings(session({ to: "18:59" })), []);
+  const thursdays = session({ kind: "evening", days: ["thu"], from: "19:30", to: "21:30" });
+  assert.deepEqual(evenings(session({ to: "19:00" }), thursdays), [["19:30-21:30", ...Array(6).fill("09:00-19:00")]]);
+});
+
 test("English has its singular for one run", () => {
   const page = sledPage(
     "en",
