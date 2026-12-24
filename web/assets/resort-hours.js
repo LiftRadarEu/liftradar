@@ -3,7 +3,7 @@
 
 import { el } from "./dom.js";
 import { number, present } from "./format.js";
-import { axis, dayRuns, heldOn, hoursOn, localNow, seasonOf, span, timetable, WEEK } from "./hours.js";
+import { axis, dayRuns, heldToday, hoursOn, localNow, seasonOf, span, timetable, WEEK } from "./hours.js";
 import { dateFormat, LANG, t } from "./i18n.js";
 import { mapButton, mapItems } from "./resort-map.js";
 import { STATUS_LABELS, statusKey } from "./status.js";
@@ -49,10 +49,13 @@ const shortDate = (/** @type {string} */ date) =>
     new Date(`${date}T00:00:00Z`),
   );
 
-/** @param {Row} row @param {string | null} reportDay the report's date, for hours that are only that day's */
-function rowDays(row, reportDay) {
+/** @param {Row} row @param {string} today @param {string} reported the report's date, for hours that are only that day's */
+function rowDays(row, today, reported) {
   if (row.dates) return row.dates.map(shortDate).join(", ");
-  if (!row.days || row.days.length === 7) return reportDay && row.sessions[0].report_day ? reportDay : t("Every day");
+  if (!row.days || row.days.length === 7) {
+    if (!row.sessions[0].report_day) return t("Every day");
+    return reported === today ? t("Today") : shortDate(reported);
+  }
   return dayRuns(row.days)
     .map((run) => run.map(dayName).join("–"))
     .join(", ");
@@ -101,14 +104,19 @@ function scale(hours) {
   return el("div", { class: "row axis", "aria-hidden": "true" }, el("span"), marks, el("span"));
 }
 
-/** @param {Row} row @param {Axis} hours @param {{ date: string, hour: number }} now @param {string | null} reportedOn */
-function drawRow(row, hours, now, reportedOn) {
-  const today = row.dates ? row.dates.includes(now.date) : row.sessions.some((s) => heldOn(s, now.date));
+/** @param {Row} row @param {Axis} hours @param {{ date: string, hour: number }} now @param {string} reported the report's date */
+function drawRow(row, hours, now, reported) {
+  const today = row.dates ? row.dates.includes(now.date) : row.sessions.some((s) => heldToday(s, now.date, reported));
   const notes = [rowPeriod(row, now.date), row.varies ? t("only sometimes") : null].filter((note) => note !== null);
   return el(
     "li",
     { class: today ? "row today" : "row" },
-    el("div", { class: "days" }, rowDays(row, reportedOn), notes.length ? el("small", {}, notes.join(" · ")) : ""),
+    el(
+      "div",
+      { class: "days" },
+      rowDays(row, now.date, reported),
+      notes.length ? el("small", {}, notes.join(" · ")) : "",
+    ),
     track(row, hours, today ? now.hour : null),
     el("div", { class: "times" }, ...row.sessions.map(timesOf)),
   );
@@ -117,12 +125,12 @@ function drawRow(row, hours, now, reportedOn) {
 /**
  * The rows for now, and the ones later in the season folded under them.
  * @param {readonly AnySession[]} sessions @param {Axis} hours @param {{ date: string, hour: number }} now
- * @param {string | null} [reportedOn]
+ * @param {string} reported the report's date
  */
-function table(sessions, hours, now, reportedOn = null) {
+function table(sessions, hours, now, reported) {
   const rows = timetable(sessions, now.date);
   const list = (/** @type {Row[]} */ some) =>
-    el("ul", { class: "timetable" }, ...some.map((row) => drawRow(row, hours, now, reportedOn)));
+    el("ul", { class: "timetable" }, ...some.map((row) => drawRow(row, hours, now, reported)));
   return [
     list(rows.now),
     rows.later.length
@@ -150,11 +158,8 @@ const askResort = (r) =>
 const forSeason = (checked) =>
   checked ? ` ${t("From the resort's website, for the {season} season.", { season: seasonOf(checked) })}` : "";
 
-/** @param {Resort} r @param {string} today */
-function reportDay(r, today) {
-  const date = r.fetched_at.slice(0, 10);
-  return date === today ? t("Today") : shortDate(date);
-}
+/** @param {Resort} r */
+const reportDate = (r) => r.fetched_at.slice(0, 10);
 
 /** @param {Resort} r @returns {Promise<ResortDetails | null>} */
 const loadDetails = (r) =>
@@ -210,7 +215,10 @@ export function hoursCard(r, details = null) {
   // Today's hours in large, unless the one row below says the same.
   const special = hours.special_days.filter((day) => day.date >= now.date);
   const same = timetable(sessions, now.date).now.length === 1 && special[0]?.date !== now.date;
-  const today = statusKey(r) === "open" && !same ? hoursOn(hours, now.date) : null;
+  const held = /** @type {typeof hours.sessions} */ (
+    hours.sessions.filter((s) => heldToday(s, now.date, reportDate(r)))
+  );
+  const today = statusKey(r) === "open" && !same ? hoursOn({ ...hours, sessions: held }, now.date) : null;
   return el(
     "section",
     { class: "card hours", id: "hours" },
@@ -224,7 +232,7 @@ export function hoursCard(r, details = null) {
         )
       : "",
     scale(axis(sessions)),
-    ...table(sessions, axis(sessions), now, reportDay(r, now.date)),
+    ...table(sessions, axis(sessions), now, reportDate(r)),
     nightSkiing(r, sessions, details),
     special.length
       ? el(
@@ -301,9 +309,7 @@ export function sledCard(r) {
   // The ones we know the hours of first, under the axis; the open ones first among each.
   const rank = (/** @type {typeof runs[number]} */ run) =>
     (runSessions(run, now.date).length ? 0 : 3) + (run.status === "open" ? 0 : run.status === "unknown" ? 1 : 2);
-  const drawn = [...runs]
-    .sort((a, b) => rank(a) - rank(b))
-    .map((run) => sledRun(r, run, hours, now, reportDay(r, now.date)));
+  const drawn = [...runs].sort((a, b) => rank(a) - rank(b)).map((run) => sledRun(r, run, hours, now, reportDate(r)));
   const checked = runs.map((run) => run.checked).find((date) => date);
   return el(
     "section",
