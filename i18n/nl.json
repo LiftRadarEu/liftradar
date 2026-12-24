@@ -513,8 +513,12 @@
   },
   "Phone apps": "Telefoonapps",
   "privacy-apps": {
-    "text": "De apps vragen alleen om internettoegang. Ze hebben geen toegang tot je locatie, contacten, foto's of bestanden. De appwinkels (App Store, Google Play) kunnen onder hun eigen voorwaarden eigen gegevens over installaties en crashes verzamelen.",
-    "en": "91e10d8a"
+    "text": "De apps vragen om internettoegang en, als je het toestaat, om je locatie, die ze gebruiken voor navigatie: om te laten zien waar je op de kaart bent en de route naar een lift. Je locatie wordt alleen op je eigen apparaten gebruikt en nooit naar ons of iemand anders gestuurd; je kunt de toegang op elk moment uitzetten in de instellingen van je telefoon. De apps hebben geen toegang tot je contacten, foto's of bestanden. De appwinkels (App Store, Google Play) kunnen onder hun eigen voorwaarden eigen gegevens over installaties en crashes verzamelen.",
+    "en": "ca653e22"
+  },
+  "privacy-watch": {
+    "text": "Als je LiftRadar op een Wear OS-horloge gebruikt, sturen je telefoon en je horloge elkaar wat het horloge toont: het skigebied waar je bent of je eerste favoriet, de route naar een lift en, als je op het horloge om een nieuwe route vraagt, waar het horloge is. Dit gaat alleen tussen je eigen apparaten, via Wear OS van Google: via bluetooth of, als ze ver van elkaar zijn, via de servers van Google, end-to-end versleuteld. Wij ontvangen het niet. Het horloge gebruikt zijn locatie alleen terwijl het een route naar een lift volgt.",
+    "en": "101c81b0"
   },
   "Your rights": "Je rechten",
   "privacy-rights": {
@@ -1217,7 +1221,7 @@
   "Now · forecast for {time}": "Nu · verwachting voor {time}",
   "New snow in 7 days": "Nieuwe sneeuw in 7 dagen",
   "Vert.|short": "Verval",
-  "LiftRadar: the website liftradar.eu and the Android and iOS apps. Effective 15 December 2026.": "LiftRadar: de website liftradar.eu en de apps voor Android en iOS. Geldig vanaf 15 december 2026.",
+  "LiftRadar: the website liftradar.eu and the Android, Wear OS and iOS apps. Effective 24 December 2026.": "LiftRadar: de website liftradar.eu en de apps voor Android, Wear OS en iOS. Geldig vanaf 24 december 2026.",
   "Visit statistics": "Bezoekstatistieken",
   "privacy-statistics": {
     "text": "Om te weten welke pagina's gebruikt worden en hoe snel ze laden, gebruikt de website <a href=\"https://www.cloudflare.com/web-analytics/\">Cloudflare Web Analytics</a>. Op elke pagina die je opent, stuurt een script van Cloudflare het adres van de pagina, de pagina waar je vandaan kwam, je browser en type apparaat, je land en hoe lang het laden van de pagina duurde. Het gebruikt geen cookies en niets wat op je apparaat is opgeslagen, geeft je geen identificatie en volgt je niet naar andere websites. Wij zien alleen totalen, zoals bezoeken per pagina of per land. De rechtsgrond is ons gerechtvaardigd belang om te weten hoe de website gebruikt wordt (art. 6, lid 1, onder f AVG). Een contentblocker houdt het script tegen; de website werkt zonder het script precies hetzelfde. De apps hebben zulke statistieken niet.",

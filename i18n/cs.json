@@ -526,8 +526,12 @@
   },
   "Phone apps": "Aplikace",
   "privacy-apps": {
-    "text": "Aplikace žádají o přístup k internetu a, pokud to povolíte, k vaší poloze, kterou používají k navigaci: aby ukázaly, kde na mapě jste. Vaše poloha se používá jen ve vašem zařízení a nikdy se neposílá nám ani nikomu jinému; přístup můžete kdykoli vypnout v nastavení telefonu. Aplikace nemají přístup k vašim kontaktům, fotkám ani souborům. Obchody s aplikacemi (App Store, Google Play) mohou podle svých podmínek sbírat vlastní data o instalacích a pádech.",
-    "en": "b4bfe1c3"
+    "text": "Aplikace žádají o přístup k internetu a, pokud to povolíte, k vaší poloze, kterou používají k navigaci: aby ukázaly, kde na mapě jste, a cestu k vleku. Vaše poloha se používá jen ve vašich vlastních zařízeních a nikdy se neposílá nám ani nikomu jinému; přístup můžete kdykoli vypnout v nastavení telefonu. Aplikace nemají přístup k vašim kontaktům, fotkám ani souborům. Obchody s aplikacemi (App Store, Google Play) mohou podle svých podmínek sbírat vlastní data o instalacích a pádech.",
+    "en": "ca653e22"
+  },
+  "privacy-watch": {
+    "text": "Pokud používáte LiftRadar na hodinkách s Wear OS, telefon a hodinky si navzájem posílají to, co hodinky zobrazují: středisko, kde jste, nebo vaše první oblíbené, cestu k vleku a, když si na hodinkách vyžádáte novou cestu, polohu hodinek. Putuje to jen mezi vašimi vlastními zařízeními, přes systém Wear OS od Googlu: přes Bluetooth, nebo když jsou od sebe daleko, přes servery Googlu s koncovým šifrováním. My tato data nedostáváme. Hodinky používají svou polohu jen tehdy, když sledují cestu k vleku.",
+    "en": "101c81b0"
   },
   "Your rights": "Vaše práva",
   "privacy-rights": {
@@ -1268,7 +1272,7 @@
   "Now · forecast for {time}": "Teď · předpověď na {time}",
   "New snow in 7 days": "Nový sníh za 7 dní",
   "Vert.|short": "Převýš.",
-  "LiftRadar: the website liftradar.eu and the Android and iOS apps. Effective 17 December 2026.": "LiftRadar: web liftradar.eu a aplikace pro Android a iOS. Platné od 17. prosince 2026.",
+  "LiftRadar: the website liftradar.eu and the Android, Wear OS and iOS apps. Effective 24 December 2026.": "LiftRadar: web liftradar.eu a aplikace pro Android, Wear OS a iOS. Platné od 24. prosince 2026.",
   "Visit statistics": "Statistiky návštěv",
   "privacy-statistics": {
     "text": "Abychom věděli, které stránky se používají a jak rychle se načítají, web používá <a href=\"https://www.cloudflare.com/web-analytics/\">Cloudflare Web Analytics</a>. Na každé stránce, kterou otevřete, odešle skript od Cloudflare adresu stránky, stránku, ze které jste přišli, váš prohlížeč a typ zařízení, vaši zemi a jak dlouho se stránka načítala. Nepoužívá cookies ani nic uloženého ve vašem zařízení, nedává vám žádný identifikátor a nesleduje vás na jiných webech. Vidíme jen souhrny, např. návštěvy podle stránky nebo země. Právním základem je náš oprávněný zájem vědět, jak se web používá (čl. 6 odst. 1 písm. f GDPR). Blokovač obsahu skript zastaví; web bez něj funguje stejně. Aplikace takové statistiky nemají.",
