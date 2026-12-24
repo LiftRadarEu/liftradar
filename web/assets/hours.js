@@ -51,6 +51,12 @@ export const heldOn = (s, date) =>
   (!s.ends || date <= s.ends) &&
   (!s.days || /** @type {readonly string[]} */ (s.days).includes(weekday(date)));
 
+/**
+ * Whether a session is held today; the hours of the report's day alone (`report_day`) only when that's today.
+ * @param {AnySession} s @param {string} today @param {string} reported the report's date
+ */
+export const heldToday = (s, today, reported) => (!s.report_day || reported === today) && heldOn(s, today);
+
 // The hours a session's bar covers, from 0 to 30 (past midnight, it goes on after 24); an end the resort doesn't
 // give is null.
 /** @param {AnySession} s @returns {{ from: number | null, to: number | null }} */

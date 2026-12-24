@@ -1,7 +1,7 @@
 // The timetable of the lifts' and sledge runs' hours (web/assets/hours.js).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { axis, dayRuns, heldOn, hoursOn, localNow, seasonOf, span, timetable } from "../web/assets/hours.js";
+import { axis, dayRuns, heldOn, heldToday, hoursOn, localNow, seasonOf, span, timetable } from "../web/assets/hours.js";
 import { readNights } from "./evenings.mjs";
 import { readSleds, sledPage } from "./sledging.mjs";
 
@@ -27,6 +27,12 @@ test("days in a row become a run, over Sunday too", () => {
 test("a session is held on its days, between its dates", () => {
   const tuesdays = session({ days: ["tue"], starts: "2026-12-29", ends: "2027-03-12" });
   assert.ok(heldOn(tuesdays, "2026-12-29") && !heldOn(tuesdays, "2026-12-22") && !heldOn(tuesdays, "2026-12-30"));
+});
+
+test("the hours of the report's day alone aren't the next day's", () => {
+  const todays = session({ report_day: true });
+  assert.ok(heldToday(todays, TODAY, TODAY) && !heldToday(todays, "2026-12-24", TODAY));
+  assert.ok(heldToday(session({}), "2026-12-24", TODAY));
 });
 
 test("rows: past ones left out, the same days together, single dates in one, far ones later", () => {
