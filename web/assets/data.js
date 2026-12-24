@@ -14,7 +14,7 @@ export const SKI_URL = ["localhost", "127.0.0.1"].includes(location.hostname)
   : "https://tiles.liftradar.eu/ski/v1";
 
 /** The alpine 3D map's packs, a resort's real land and forest (DEVELOPMENT.md "Terrain packs"): few resorts have one yet. */
-export const TERRAIN_URL = "https://liftradar-terrain.liftradar.workers.dev/terrain/v1";
+export const TERRAIN_URL = "https://terrain.liftradar.eu/terrain/v1";
 
 /** @returns {Promise<Index>} */
 export async function loadIndex() {

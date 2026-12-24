@@ -987,7 +987,8 @@ from Mapterhorn's heights and ESA WorldCover. `assets/scene.js` gives the engine
 the browser's console) means the land as before, from Terrain Tiles. `onInfo` says which it was (`alpine`), for the credits.
 
 They're served from a Worker of their own, `liftradar-terrain` (`terrain/wrangler.jsonc`, headers in `terrain/_headers`),
-at `https://liftradar-terrain.liftradar.workers.dev/terrain/v1/`. A file's name has a hash of its content, so it's cached
+at `https://terrain.liftradar.eu/terrain/v1/` (the domain is attached in Cloudflare by hand: Workers & Pages →
+liftradar-terrain → Settings → Domains & Routes). A file's name has a hash of its content, so it's cached
 for good; only `meta.json` is asked for again. The packs aren't in git. To add one, or make one again, in liftradar-engine:
 
 1. `python tools/alpine/pack.py <country>/<id> --out <this repo>/_terrain/terrain/v1` (git-ignored). `_terrain/` must hold

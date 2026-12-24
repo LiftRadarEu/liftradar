@@ -1,11 +1,13 @@
-// Cloudflare: a Worker serving only the alpine 3D map's packs (a resort's heights and forest), at /terrain/v1/
+// Cloudflare: a Worker serving only the alpine 3D map's packs (a resort's heights and forest), at
+// terrain.liftradar.eu/terrain/v1/
 // (DEVELOPMENT.md "Terrain packs"), with its own 20,000 files, apart from the site's. No script: every address is a
 // file, and a resort without a pack is a 404. Deployed by hand so far, from a folder with every pack and
-// terrain/_headers: a deploy replaces all of them.
+// terrain/_headers: a deploy replaces all of them. The domain is attached in Cloudflare (Workers & Pages →
+// liftradar-terrain → Settings → Domains & Routes → Custom domain), not here: deploys leave it as it is.
 {
   "name": "liftradar-terrain",
   "compatibility_date": "2026-10-01",
-  "workers_dev": true, // liftradar-terrain.liftradar.workers.dev
+  "workers_dev": true, // liftradar-terrain.liftradar.workers.dev, to check a deploy
   "assets": {
     "directory": "../_terrain",
     "not_found_handling": "none"
