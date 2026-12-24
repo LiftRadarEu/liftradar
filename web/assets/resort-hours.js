@@ -3,8 +3,8 @@
 
 import { el } from "./dom.js";
 import { number, present } from "./format.js";
-import { axis, dayRuns, heldOn, hoursOn, localNow, span, timetable, WEEK } from "./hours.js";
-import { dateFormat, LANG, t, viennaTime } from "./i18n.js";
+import { axis, dayRuns, heldOn, hoursOn, localNow, seasonOf, span, timetable, WEEK } from "./hours.js";
+import { dateFormat, LANG, t } from "./i18n.js";
 import { STATUS_LABELS, statusKey } from "./status.js";
 
 /** @typedef {import("./hours.js").AnySession} AnySession */
@@ -143,11 +143,11 @@ const askResort = (r) =>
       : t("Check with the resort."),
   );
 
+// What we read by hand is the resort's for the whole season, and the data drops it after 31 May: the season says more
+// than the day we read it, which would make it look old.
 /** @param {string | null | undefined} checked */
-const readOn = (checked) =>
-  checked
-    ? ` ${t("Read on the resort's website on {date}.", { date: viennaTime(checked, { dateStyle: "medium" }) })}`
-    : "";
+const forSeason = (checked) =>
+  checked ? ` ${t("From the resort's website, for the {season} season.", { season: seasonOf(checked) })}` : "";
 
 /** @param {Resort} r @param {string} today */
 function reportDay(r, today) {
@@ -214,7 +214,12 @@ export function hoursCard(r) {
         )
       : "",
     sessions.some((s) => s.varies) ? askResort(r) : "",
-    el("p", { class: "meta" }, t("The resort's plan, not whether the lifts are running now."), readOn(hours.checked)),
+    el(
+      "p",
+      { class: "meta" },
+      t("The resort's plan, not whether the lifts are running now."),
+      forSeason(hours.checked),
+    ),
   );
 }
 
@@ -279,7 +284,7 @@ export function sledCard(r) {
       : "",
     sessions.some((s) => s.varies) ? askResort(r) : "",
     sessions.length || checked
-      ? el("p", { class: "meta" }, sessions.length ? t("The hours are the resort's plan.") : "", readOn(checked))
+      ? el("p", { class: "meta" }, sessions.length ? t("The hours are the resort's plan.") : "", forSeason(checked))
       : "",
   );
 }

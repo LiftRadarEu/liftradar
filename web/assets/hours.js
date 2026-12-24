@@ -39,6 +39,12 @@ const weekday = (date) => WEEK[(new Date(`${date}T00:00:00Z`).getUTCDay() + 6) %
 /** @param {string} date @param {number} days */
 const addDays = (date, days) => new Date(Date.parse(date) + days * DAY_MS).toISOString().slice(0, 10);
 
+/** The season a date is in, "2026/27": to 31 May, as the fetcher has it (core/hours.py). @param {string} date */
+export function seasonOf(date) {
+  const first = Number(date.slice(0, 4)) - (date.slice(5) <= "05-31" ? 1 : 0);
+  return `${first}/${String(first + 1).slice(2)}`;
+}
+
 /** Whether a session is held on a date. @param {AnySession} s @param {string} date */
 export const heldOn = (s, date) =>
   (!s.starts || s.starts <= date) &&
