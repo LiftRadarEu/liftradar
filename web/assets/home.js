@@ -1,6 +1,6 @@
 // The home page (index.html, "/"): a search that stays at hand, what's new on the slopes today (from the build's
-// day files, experimental/changes/, see DEVELOPMENT.md "Today page"), shortcuts to the map, the comparison, the
-// stats and the API, and the countries at a glance (json/index.json, with json/stats.json for each one's season so
+// day files, experimental/changes/, see DEVELOPMENT.md "Today page"), shortcuts to the map, the comparison and
+// the stats, and the countries at a glance (json/index.json, with json/stats.json for each one's season so
 // far). The build draws what's the same for everyone (drawPage(), by scripts/home.mjs); the browser then only adds
 // what's the visitor's own or needs the whole index: the favourites, the search's results and the small map.
 
@@ -29,7 +29,7 @@ const BIG_COUNTRIES = 8;
 // Days in the sparklines.
 const SPARK_DAYS = 30;
 // News rows shown.
-const NEWS_ROWS = 8;
+const NEWS_ROWS = 5;
 // Rows of one kind (openings, snow…) at most.
 const NEWS_PER_KIND = 4;
 
@@ -620,33 +620,8 @@ function showFavorites() {
         el("b", {}, pick.map((r) => r.name).join(" vs ")),
       );
   }
-  showApiSample(keys.length ? byKey.get(keys[0]) : pick[0]);
 }
 onFavoritesChange(showFavorites);
-
-// The API's card: a resort's file as the API gives it now, cut to its status and open lifts, for the first
-// favourite, else the biggest open ski area. Its address on a line of its own, cut short when it's long.
-/** @param {IndexResort | undefined} r */
-function showApiSample(r) {
-  const sample = /** @type {HTMLElement} */ (document.getElementById("api-sample"));
-  if (!r) return;
-  const key = (/** @type {string} */ name) => el("span", { class: "key" }, `"${name}"`);
-  sample.replaceChildren(
-    el("span", { class: "url" }, `/json/${r.country}/${r.id}.json`),
-    el(
-      "code",
-      {},
-      "{\n  ",
-      key("status"),
-      `: ${JSON.stringify(r.status)},\n  `,
-      key("lifts"),
-      ": {",
-      key("open"),
-      `: ${JSON.stringify(r.lifts?.open ?? null)}, …},\n  …\n}`,
-    ),
-  );
-  sample.hidden = false;
-}
 
 // ---- Loading ----
 
@@ -667,8 +642,8 @@ function useIndex(index) {
   for (const r of resorts) byKey.set(resortKey(r), r);
 }
 
-// What's the same for everyone: the update time, the day's news, the countries, the sparklines, and the comparison and
-// the API's sample for a visitor without favourites. Drawn at build time (prerender()), or here when the page wasn't.
+// What's the same for everyone: the update time, the day's news, the countries, the sparklines, and the comparison
+// for a visitor without favourites. Drawn at build time (prerender()), or here when the page wasn't.
 async function drawPage() {
   const [index, groups] = await Promise.all([theIndex(), loadGroups().catch(() => ({}))]);
   useIndex(index);
@@ -697,7 +672,7 @@ async function drawPage() {
 /** @type {Promise<void> | undefined} */
 let dataLoad;
 // In the browser: the whole index and the groups (the search's aliases), read once, then what's the visitor's own
-// (the favourites, the comparison and the API's sample from them) and the small map.
+// (the favourites and the comparison from them) and the small map.
 function loadData() {
   dataLoad ??= Promise.all([theIndex(), loadGroups().catch(() => ({}))]).then(([index, groups]) => {
     useIndex(index);

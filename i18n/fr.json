@@ -802,8 +802,6 @@
   "Map of resorts": "Carte des stations",
   "Lifts, slopes, elevations and the season so far, side by side.": "Remontées, pistes, altitudes et la saison jusqu'ici, côte à côte.",
   "Season in numbers": "La saison en chiffres",
-  "Data for developers": "Données pour les développeurs",
-  "Free JSON files, feeds and an MCP server for AI assistants. No key needed.": "Fichiers JSON gratuits, flux et un serveur MCP pour les assistants IA. Sans clé.",
   "How many resorts, lifts and slopes are open, day by day.": "Combien de stations, remontées et pistes sont ouvertes, jour après jour.",
   "Stats →": "Statistiques →",
   "All resorts in one table →": "Toutes les stations dans un tableau →",
@@ -1159,8 +1157,6 @@
   "Set by who's going: change what you like.": "Réglé selon qui part : changez ce que vous voulez.",
   "For a day or a week we pick the best days of the next two weeks from tomorrow, by the forecast; a weekend is the next one not yet begun.": "Pour une journée ou une semaine, nous choisissons les meilleurs jours des deux semaines à venir à partir de demain, selon les prévisions ; un week-end, c'est le prochain qui n'a pas encore commencé.",
   "Start over": "Recommencer",
-  "Not sure where to go yet?": "Vous ne savez pas encore où aller ?",
-  "Tell us when, for how long and who's skiing, and we rank the resorts for your trip.": "Dites-nous quand, pour combien de temps et qui skie, et nous classons les stations pour votre séjour.",
   "Beta": "Bêta",
   "Metro": "Métro",
   "Metros": "Métros",
@@ -1282,5 +1278,106 @@
     "many": "{n} autres pistes de luge",
     "other": "{n} autres pistes de luge"
   },
-  "Week by week, with the regions": "Semaine par semaine, avec les régions"
+  "Week by week, with the regions": "Semaine par semaine, avec les régions",
+  "Night skiing": "Ski nocturne",
+  "Who has it tonight and on the next evenings: {n} resorts, with their days and hours.": {
+    "one": "Où skier ce soir et les soirs suivants : {n} station, avec ses jours et ses horaires.",
+    "many": "Où skier ce soir et les soirs suivants : {n} stations, avec leurs jours et leurs horaires.",
+    "other": "Où skier ce soir et les soirs suivants : {n} stations, avec leurs jours et leurs horaires."
+  },
+  "closed today|resort": "fermée aujourd'hui",
+  "no report today": "pas de bulletin aujourd'hui",
+  "Night skiing: {country}, resorts, days and hours": "Ski nocturne : {country}, stations, jours et horaires",
+  "Night skiing in Europe: resorts, days and hours": "Ski nocturne en Europe : stations, jours et horaires",
+  "{country}, {date}: night skiing this evening in {open} of the {n} resorts we know to have it.": "{country}, {date} : ce soir, ski nocturne dans {open} des {n} stations dont nous savons qu'elles en proposent.",
+  "{date}: night skiing this evening in {open} of the {n} resorts in Europe we know to have it.": "{date} : ce soir, ski nocturne dans {open} des {n} stations d'Europe dont nous savons qu'elles en proposent.",
+  "None of the resorts we know has night skiing planned for this evening.": "Aucune des stations que nous connaissons ne prévoit de ski nocturne ce soir-là.",
+  "Evening|a day's": "Soirée",
+  "Night skiing by country": "Ski nocturne par pays",
+  "this evening {open} of {n}": "ce soir {open} sur {n}",
+  "Other resorts": "Autres stations",
+  "Which evening has the most night skiing?": "Quel soir y a-t-il le plus de ski nocturne ?",
+  "Of the next {days} evenings, {date}: {n} resorts.": {
+    "one": "Sur les {days} prochains soirs, le {date} : {n} station.",
+    "many": "Sur les {days} prochains soirs, le {date} : {n} stations.",
+    "other": "Sur les {days} prochains soirs, le {date} : {n} stations."
+  },
+  "Is every resort with night skiing here?": "Toutes les stations avec ski nocturne sont-elles ici ?",
+  "No: only those whose hours we have found, on their own websites or in the reports we read. A slope that has lights isn't enough: we list a resort only when it gives evening hours, or runs its lifts until 19:00 or later.": "Non : seulement celles dont nous avons trouvé les horaires, sur leur site ou dans les bulletins que nous lisons. Une piste éclairée ne suffit pas : une station n'est listée que si elle donne des horaires de soirée ou si ses remontées tournent jusqu'à 19:00 ou plus tard.",
+  "Will the lifts really run?": "Les remontées tourneront-elles vraiment ?",
+  "These hours are the resorts' plans. Wind, warm weather, too few skiers or a holiday can cancel an evening, and it often needs a separate ticket: check the resort's website before you go.": "Ces horaires sont ceux que les stations prévoient. Le vent, le redoux, le manque de skieurs ou un jour férié peuvent faire annuler une soirée, et il faut souvent un forfait à part : consultez le site de la station avant de partir.",
+  "Toboggan runs": "Pistes de luge",
+  "Which are open, which are for the evening and the longest ones: {n} runs.": {
+    "one": "Lesquelles sont ouvertes, lesquelles sont pour le soir et lesquelles sont les plus longues : {n} piste.",
+    "many": "Lesquelles sont ouvertes, lesquelles sont pour le soir et lesquelles sont les plus longues : {n} pistes.",
+    "other": "Lesquelles sont ouvertes, lesquelles sont pour le soir et lesquelles sont les plus longues : {n} pistes."
+  },
+  "With lights: {n}.|toboggan runs": "Éclairées : {n}.",
+  "Toboggan runs: {country}, open today and the longest": "Pistes de luge : {country}, ouvertes aujourd'hui et les plus longues",
+  "It has lights.|toboggan run": "Elle est éclairée.",
+  "open today|run": "ouverte aujourd'hui",
+  "closed today|run": "fermée aujourd'hui",
+  "has lights|run": "éclairée",
+  "Toboggan runs: {country}, open today and lit": "Pistes de luge : {country}, ouvertes et éclairées",
+  "Toboggan runs in Europe: open today, lit, the longest": "Pistes de luge en Europe : ouvertes et éclairées",
+  "{country}, {date}: {n} toboggan runs at ski resorts. Reported open today: {open}.": {
+    "one": "{country}, {date} : {n} piste de luge dans les stations de ski. Annoncées ouvertes aujourd'hui : {open}.",
+    "many": "{country}, {date} : {n} pistes de luge dans les stations de ski. Annoncées ouvertes aujourd'hui : {open}.",
+    "other": "{country}, {date} : {n} pistes de luge dans les stations de ski. Annoncées ouvertes aujourd'hui : {open}."
+  },
+  "{date}: {n} toboggan runs at ski resorts in Europe. Reported open today: {open}.": {
+    "one": "{date} : {n} piste de luge dans les stations de ski d'Europe. Annoncées ouvertes aujourd'hui : {open}.",
+    "many": "{date} : {n} pistes de luge dans les stations de ski d'Europe. Annoncées ouvertes aujourd'hui : {open}.",
+    "other": "{date} : {n} pistes de luge dans les stations de ski d'Europe. Annoncées ouvertes aujourd'hui : {open}."
+  },
+  "No resort reports an open toboggan run today.": "Aucune station n'annonce de piste de luge ouverte aujourd'hui.",
+  "Runs with lights or evening hours. Lights alone don't mean the run is open every evening.": "Pistes éclairées ou avec des horaires de soirée. L'éclairage seul ne veut pas dire que la piste est ouverte tous les soirs.",
+  "The longest toboggan runs": "Les plus longues pistes de luge",
+  "Toboggan runs by country": "Pistes de luge par pays",
+  "{n} runs, {open} open today": {
+    "one": "{n} piste, ouvertes aujourd'hui : {open}",
+    "many": "{n} pistes, ouvertes aujourd'hui : {open}",
+    "other": "{n} pistes, ouvertes aujourd'hui : {open}"
+  },
+  "Of those we know, {run}.": "Parmi celles que nous connaissons : {run}.",
+  "The longest with lights: {run}.": "La plus longue piste éclairée : {run}.",
+  "Which toboggan run is the longest?": "Quelle est la plus longue piste de luge ?",
+  "Is every toboggan run here?": "Toutes les pistes de luge sont-elles ici ?",
+  "No: only those the ski resorts list in their reports or on their websites. Many villages and mountain huts have a run of their own that isn't here.": "Non : seulement celles que les stations de ski mentionnent dans leurs bulletins ou sur leur site. Beaucoup de villages et de refuges ont leur propre piste, qui n'est pas ici.",
+  "Is the run really open?": "La piste est-elle vraiment ouverte ?",
+  "“Open today” is what the resort reported. Many resorts don't report their runs, and the hours are their plans: snow and weather can close a run at any time, so check with the resort before you go.": "« Ouverte aujourd'hui » est ce que la station a annoncé. Beaucoup de stations ne disent rien de leurs pistes de luge, et les horaires sont ceux qu'elles prévoient : la neige et la météo peuvent fermer une piste à tout moment, renseignez-vous auprès de la station avant de partir.",
+  "Night skiing in Europe": "Ski nocturne en Europe",
+  "Every resort, evening by evening": "Toutes les stations, soir par soir",
+  "For the evening|toboggan runs": "Pour le soir",
+  "From {length}|a run's": "À partir de {length}",
+  "All|toboggan runs": "Toutes",
+  "Drawings:|of the toboggan runs": "Tracés des pistes :",
+  "Toboggan runs in Europe": "Pistes de luge en Europe",
+  "Every toboggan run": "Toutes les pistes de luge",
+  "Open today|toboggan runs": "Ouvertes aujourd'hui",
+  "Other toboggan runs": "Autres",
+  "Night skiing: {country}": "Ski nocturne : {country}",
+  "Not sure where to go?": "Vous ne savez pas où aller ?",
+  "We rank the resorts for your trip.": "Nous classons les stations pour votre séjour.",
+  "{n} resorts to choose from": {
+    "one": "{n} station au choix",
+    "many": "{n} stations au choix",
+    "other": "{n} stations au choix"
+  },
+  "School winter holidays {year}|card": "Vacances d'hiver {year}",
+  "The dates, and where the most slopes are open now.": "Les dates et où le plus de pistes sont ouvertes.",
+  "{date} next start|holidays": "{date} prochain début",
+  "Where to ski tonight and on the next evenings.": "Où skier ce soir et les soirs suivants.",
+  "{n} resorts tonight": {
+    "one": "{n} station ce soir",
+    "many": "{n} stations ce soir",
+    "other": "{n} stations ce soir"
+  },
+  "The open, the lit and the longest ones.": "Ouvertes, éclairées et les plus longues.",
+  "{n} open today|toboggan runs": {
+    "one": "{n} ouverte aujourd'hui",
+    "many": "{n} ouvertes aujourd'hui",
+    "other": "{n} ouvertes aujourd'hui"
+  },
+  "The holidays' dates and the resorts with the most open slopes now, country by country.": "Les dates des vacances et les stations où le plus de pistes sont ouvertes, pays par pays."
 }

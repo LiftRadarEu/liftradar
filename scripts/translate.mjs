@@ -26,10 +26,12 @@ import { runInNewContext } from "node:vm";
 import { writeAreaPages } from "./areas.mjs";
 import { writeCountryPages } from "./countries.mjs";
 import { writeEveningPages } from "./evenings.mjs";
+import { SEASON } from "./holiday-dates.mjs";
 import { writeHolidayPages } from "./holidays.mjs";
 import { writeResortImages } from "./og.mjs";
 import { writeResortPages } from "./resorts.mjs";
 import { writeSledPages } from "./sledging.mjs";
+import { wayCards } from "./ways.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const web = join(root, "web");
@@ -240,6 +242,9 @@ async function collect(all) {
   // The night skiing and toboggan run pages' (evenings.mjs, sledging.mjs), likewise.
   writeEveningPages(null, null, { sample: true, seen });
   writeSledPages(null, null, { sample: true, seen });
+  // The cards the build adds to the home page (ways.mjs), on a day before the holidays.
+  const counts = { today: `${SEASON}-01-01`, resorts: 5, nights: 5, tonight: 5, sleds: 5, sledsOpen: 5 };
+  for (const { language, strings } of all) wayCards(language, strings, counts, seen[language]);
   // And the resort and area pages' (resorts.mjs, areas.mjs).
   await writeResortPages(null, null, { sample: true, seen });
   await writeAreaPages(null, null, { sample: true, seen });

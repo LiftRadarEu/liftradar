@@ -55,6 +55,14 @@ const lastDay = (language) =>
     .sort()
     .at(-1);
 
+/** The next day some of the language's holidays start, after today; null once the last ones have. @param {string} language @param {string} today */
+export const nextStart = (language, today) =>
+  HOLIDAY_PAGES[language].home
+    .flatMap((c) => HOLIDAYS[c]?.periods ?? [])
+    .map((p) => p.from)
+    .filter((from) => from > today)
+    .sort()[0] ?? null;
+
 /**
  * The link to the language's holiday page, from November before its holidays to their last day (today: the data's day,
  * "2026-12-21"), or null: its address and its words, translated (seen collects the strings, as translate.mjs does).

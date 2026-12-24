@@ -146,20 +146,21 @@ pages' (`.title-row` with `h1.page`, the update time on the right, and a `.lede`
 It has a search that stays at
 the top of the window as the page scrolls (the resorts by their names, aliases and groups as the table's, and the
 countries, to their pages; Enter opens the table with the search at its results, or the one result there is), quick
-searches (the table with its filters set), the day's news from the Today page's latest day file
+searches (the table with its filters set), cards for those without a resort in mind (the finder, the language's holiday
+page while its holidays are near, night skiing and the toboggan runs, each with a number from the data: `scripts/ways.mjs`
+adds all but the finder's at build time), the day's news from the Today page's latest day file
 (`experimental/changes/<day>.json`, see [Today page](#today-page)): its totals against the day before and a few of
 its notable events (`notable()` in `assets/changes.js`, at most four of a kind), the map, the comparison (the
-visitor's favourites, else the two biggest open areas), the stats and the API (a resort's file as it is now, cut
-short: the first favourite, else the biggest open area), and the biggest countries (each one's open
+visitor's favourites, else the two biggest open areas) and the stats, and the biggest countries (each one's open
 resorts, lifts and km, and its open resorts over the last 30 days from `json/stats.json`), the biggest resorts
 today (the most open km, then the biggest of the others when fewer are open), every ski region
 (a shared pass) from `json/groups.json` (each to its page, with how many of its resorts are open) and where the data comes from. On
-a phone it shows less: fewer news rows, tiles and big resorts, and the countries as rows without graphs. It draws the small map with
+a phone it shows less: fewer tiles and big resorts, and the countries as rows without graphs. It draws the small map with
 `miniMap()` in `assets/home.js`.
 
 The build draws it in each language (`scripts/home.mjs`, after `changes.mjs`, with `home.js` run as for the other
 drawn pages, [Resort pages](#resort-pages)): what's the same for everyone (`drawPage()`: the update time, the day's
-news, the countries and their graphs, the biggest resorts, the ski areas, the comparison and the API's sample for a
+news, the countries and their graphs, the biggest resorts, the ski areas, and the comparison for a
 visitor without favourites) is in
 the HTML, marked `main[data-built]`, with today's numbers in its description. In the browser `home.js` doesn't draw
 those again: it reads the index and the groups (`loadData()`) once the page is shown, or at once for a visitor with
@@ -562,7 +563,7 @@ slopes open (`SHOWN`).
 A new language's page goes in with `indexed: false` (`noindex`, out of the sitemap) until someone other than whoever
 wrote it has read its text through: search engines take machine-written translations no one has checked for spam.
 Until then nothing links to it and it has no alternates; the indexed pages are each other's alternates.
-`holidayLink()` is an indexed page's link that the home page (`home.mjs`, beside the trip finder's) and the pages of the
+`holidayLink()` is an indexed page's link that the home page (`ways.mjs`, a card beside the finder's) and the pages of the
 countries it shows (`countries.mjs`, above the other countries) carry from November until its holidays' last day: its
 words are translated once the page is indexed (`npm run check` asks for them then).
 `npm run dev` builds a page as it's asked for; `npm run check` builds them from made-up resorts, to validate them and
@@ -572,7 +573,7 @@ count their strings. The sitemap lists the indexed ones, with the data's day.
 
 Who has night skiing, tonight and on the next evenings: a page for all of Europe (`/night-skiing`, `/de/nachtskilauf`,
 `/pl/jazda-nocna`) and one for each country in `EVENING_COUNTRIES` (`/austria/night-skiing`,
-`/de/oesterreich/nachtskilauf`), in the languages of `EVENING_PAGES`, both in `scripts/evenings.mjs`. Toboggan runs have the
+`/de/oesterreich/nachtskilauf`), in every language (`EVENING_PAGES`), both in `scripts/evenings.mjs`. Toboggan runs have the
 same (`/toboggan-runs`, `/de/oesterreich/rodelbahnen`, `/pl/austria/tory-saneczkowe`): `SLED_PAGES` and `SLED_COUNTRIES` in
 `scripts/sledging.mjs`. What both share (addresses, head, frame, days and hours in words) is in `scripts/subject.mjs`. The build draws them
 with every data update, as plain HTML in the holiday pages' template (`scripts/holiday.html`, `assets/holidays.css`), from
@@ -616,13 +617,13 @@ Both:
 - The days and hours read by hand end with their season (31 May) in the data itself, so nothing here checks their age.
 - The countries are listed by hand, not counted, so that a page's address stays: from 8 resorts up, and Poland for night
   skiing.
-- English, German and Polish are indexed (24.12.2026). `indexed: false` keeps a new language's pages from search engines, the sitemap and the country pages' links until
+- Every language is indexed (24.12.2026); no speaker of Czech, Spanish, French, Italian or Dutch has read theirs yet. `indexed: false` keeps a new language's pages from search engines, the sitemap and the country pages' links until
   someone who speaks it has read them. To index a language: read its pages, set `indexed: true`, and add them to
   `llms.txt`. To add a language: its line in `EVENING_PAGES` or `SLED_PAGES`, then the strings `npm run check` names.
 - `lang.js` sends a visitor to their language's version by the `hreflang` links; a page that names some languages but
   not theirs stays in English.
 
-The plan for the rest (the other languages): `docs/night-sledging-pages-plan.md`.
+The plan they were made by: `docs/night-sledging-pages-plan.md`.
 
 ## Resort pages
 

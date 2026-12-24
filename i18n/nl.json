@@ -807,8 +807,6 @@
   "Map of resorts": "Kaart van skigebieden",
   "Lifts, slopes, elevations and the season so far, side by side.": "Liften, pistes, hoogtes en het seizoen tot nu toe, naast elkaar.",
   "Season in numbers": "Seizoen in cijfers",
-  "Data for developers": "Gegevens voor ontwikkelaars",
-  "Free JSON files, feeds and an MCP server for AI assistants. No key needed.": "Gratis JSON-bestanden, feeds en een MCP-server voor AI-assistenten. Geen sleutel nodig.",
   "How many resorts, lifts and slopes are open, day by day.": "Hoeveel skigebieden, liften en pistes open zijn, dag voor dag.",
   "Stats →": "Statistieken →",
   "All resorts in one table →": "Alle skigebieden in één tabel →",
@@ -1164,8 +1162,6 @@
   "Set by who's going: change what you like.": "Ingesteld naar wie er meegaat: verander wat je wilt.",
   "For a day or a week we pick the best days of the next two weeks from tomorrow, by the forecast; a weekend is the next one not yet begun.": "Voor een dag of een week kiezen we de beste dagen van de komende twee weken vanaf morgen, volgens de verwachting; een weekend is het eerstvolgende dat nog niet begonnen is.",
   "Start over": "Opnieuw beginnen",
-  "Not sure where to go yet?": "Weet je nog niet waar je heen gaat?",
-  "Tell us when, for how long and who's skiing, and we rank the resorts for your trip.": "Vertel ons wanneer, hoe lang en wie er skiet, en we rangschikken de skigebieden voor je reis.",
   "Beta": "Bèta",
   "Metro": "Metro",
   "Metros": "Metro's",
@@ -1286,5 +1282,97 @@
     "one": "Nog {n} rodelbaan",
     "other": "Nog {n} rodelbanen"
   },
-  "Week by week, with the regions": "Week voor week, met de regio's"
+  "Week by week, with the regions": "Week voor week, met de regio's",
+  "Night skiing": "Avondskiën",
+  "Who has it tonight and on the next evenings: {n} resorts, with their days and hours.": {
+    "one": "Waar je vanavond en de komende avonden kunt skiën: {n} skigebied, met dagen en tijden.",
+    "other": "Waar je vanavond en de komende avonden kunt skiën: {n} skigebieden, met dagen en tijden."
+  },
+  "closed today|resort": "vandaag gesloten",
+  "no report today": "vandaag geen bericht",
+  "Night skiing: {country}, resorts, days and hours": "Avondskiën: {country}, skigebieden, dagen en tijden",
+  "Night skiing in Europe: resorts, days and hours": "Avondskiën in Europa: skigebieden, dagen en tijden",
+  "{country}, {date}: night skiing this evening in {open} of the {n} resorts we know to have it.": "{country}, {date}: vanavond avondskiën in {open} van de {n} skigebieden waarvan we weten dat ze het aanbieden.",
+  "{date}: night skiing this evening in {open} of the {n} resorts in Europe we know to have it.": "{date}: vanavond avondskiën in {open} van de {n} skigebieden in Europa waarvan we weten dat ze het aanbieden.",
+  "None of the resorts we know has night skiing planned for this evening.": "Geen van de skigebieden die we kennen heeft voor deze avond avondskiën gepland.",
+  "Evening|a day's": "Avond",
+  "Night skiing by country": "Avondskiën per land",
+  "this evening {open} of {n}": "vanavond {open} van {n}",
+  "Other resorts": "Andere skigebieden",
+  "Which evening has the most night skiing?": "Op welke avond is er het meeste avondskiën?",
+  "Of the next {days} evenings, {date}: {n} resorts.": {
+    "one": "Van de komende {days} avonden: {date}, {n} skigebied.",
+    "other": "Van de komende {days} avonden: {date}, {n} skigebieden."
+  },
+  "Is every resort with night skiing here?": "Staan alle skigebieden met avondskiën hier?",
+  "No: only those whose hours we have found, on their own websites or in the reports we read. A slope that has lights isn't enough: we list a resort only when it gives evening hours, or runs its lifts until 19:00 or later.": "Nee, alleen die waarvan we de tijden hebben gevonden, op hun eigen website of in de berichten die we lezen. Een verlichte piste is niet genoeg: een skigebied staat hier pas als het avondtijden geeft of als de liften tot 19:00 uur of later draaien.",
+  "Will the lifts really run?": "Draaien de liften echt?",
+  "These hours are the resorts' plans. Wind, warm weather, too few skiers or a holiday can cancel an evening, and it often needs a separate ticket: check the resort's website before you go.": "Deze tijden zijn de planning van de skigebieden. Door wind, dooi, te weinig skiërs of een feestdag kan een avond uitvallen, en vaak heb je er een aparte skipas voor nodig: kijk op de website van het skigebied voordat je gaat.",
+  "Toboggan runs": "Rodelbanen",
+  "Which are open, which are for the evening and the longest ones: {n} runs.": {
+    "one": "Welke open zijn, welke voor de avond zijn en welke het langst zijn: {n} baan.",
+    "other": "Welke open zijn, welke voor de avond zijn en welke het langst zijn: {n} banen."
+  },
+  "With lights: {n}.|toboggan runs": "Verlicht: {n}.",
+  "Toboggan runs: {country}, open today and the longest": "Rodelbanen: {country}, vandaag open en de langste",
+  "It has lights.|toboggan run": "Hij is verlicht.",
+  "open today|run": "vandaag open",
+  "closed today|run": "vandaag gesloten",
+  "has lights|run": "verlicht",
+  "Toboggan runs: {country}, open today and lit": "Rodelbanen: {country}, vandaag open en verlicht",
+  "Toboggan runs in Europe: open today, lit, the longest": "Rodelbanen in Europa: open, verlicht, de langste",
+  "{country}, {date}: {n} toboggan runs at ski resorts. Reported open today: {open}.": {
+    "one": "{country}, {date}: {n} rodelbaan in skigebieden. Vandaag als open gemeld: {open}.",
+    "other": "{country}, {date}: {n} rodelbanen in skigebieden. Vandaag als open gemeld: {open}."
+  },
+  "{date}: {n} toboggan runs at ski resorts in Europe. Reported open today: {open}.": {
+    "one": "{date}: {n} rodelbaan in skigebieden in Europa. Vandaag als open gemeld: {open}.",
+    "other": "{date}: {n} rodelbanen in skigebieden in Europa. Vandaag als open gemeld: {open}."
+  },
+  "No resort reports an open toboggan run today.": "Geen enkel skigebied meldt vandaag een open rodelbaan.",
+  "Runs with lights or evening hours. Lights alone don't mean the run is open every evening.": "Rodelbanen met verlichting of avondtijden. Verlichting alleen betekent niet dat de baan elke avond open is.",
+  "The longest toboggan runs": "De langste rodelbanen",
+  "Toboggan runs by country": "Rodelbanen per land",
+  "{n} runs, {open} open today": {
+    "one": "{n} baan, vandaag open: {open}",
+    "other": "{n} banen, vandaag open: {open}"
+  },
+  "Of those we know, {run}.": "Van de banen die we kennen: {run}.",
+  "The longest with lights: {run}.": "De langste met verlichting: {run}.",
+  "Which toboggan run is the longest?": "Welke rodelbaan is de langste?",
+  "Is every toboggan run here?": "Staan alle rodelbanen hier?",
+  "No: only those the ski resorts list in their reports or on their websites. Many villages and mountain huts have a run of their own that isn't here.": "Nee, alleen die skigebieden in hun berichten of op hun website noemen. Veel dorpen en berghutten hebben een eigen rodelbaan die hier niet staat.",
+  "Is the run really open?": "Is de rodelbaan echt open?",
+  "“Open today” is what the resort reported. Many resorts don't report their runs, and the hours are their plans: snow and weather can close a run at any time, so check with the resort before you go.": "‘Vandaag open’ is wat het skigebied heeft gemeld. Veel skigebieden melden hun rodelbanen niet, en de tijden zijn hun planning: sneeuw en weer kunnen een baan op elk moment sluiten, dus vraag het na bij het skigebied voordat je gaat.",
+  "Night skiing in Europe": "Avondskiën in Europa",
+  "Every resort, evening by evening": "Alle skigebieden, avond voor avond",
+  "For the evening|toboggan runs": "Voor de avond",
+  "From {length}|a run's": "Vanaf {length}",
+  "All|toboggan runs": "Alle",
+  "Drawings:|of the toboggan runs": "Tekeningen van de banen:",
+  "Toboggan runs in Europe": "Rodelbanen in Europa",
+  "Every toboggan run": "Alle rodelbanen",
+  "Open today|toboggan runs": "Vandaag open",
+  "Other toboggan runs": "Overige",
+  "Night skiing: {country}": "Avondskiën: {country}",
+  "Not sure where to go?": "Weet je nog niet waarheen?",
+  "We rank the resorts for your trip.": "We rangschikken de skigebieden voor jouw reis.",
+  "{n} resorts to choose from": {
+    "one": "{n} skigebied om uit te kiezen",
+    "other": "{n} skigebieden om uit te kiezen"
+  },
+  "School winter holidays {year}|card": "Voorjaarsvakantie {year}",
+  "The dates, and where the most slopes are open now.": "De data en waar nu de meeste pistes open zijn.",
+  "{date} next start|holidays": "{date} eerstvolgende start",
+  "Where to ski tonight and on the next evenings.": "Waar je vanavond en de komende avonden kunt skiën.",
+  "{n} resorts tonight": {
+    "one": "{n} skigebied vanavond",
+    "other": "{n} skigebieden vanavond"
+  },
+  "The open, the lit and the longest ones.": "Open, verlicht en de langste.",
+  "{n} open today|toboggan runs": {
+    "one": "{n} vandaag open",
+    "other": "{n} vandaag open"
+  },
+  "The holidays' dates and the resorts with the most open slopes now, country by country.": "De vakantiedata en de skigebieden met nu de meeste open pistes, land voor land."
 }

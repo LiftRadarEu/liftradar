@@ -42,6 +42,7 @@ const ENGLISH_ONE = {
   "{date}: {n} toboggan runs at ski resorts in Europe. Reported open today: {open}.":
     "{date}: {n} toboggan run at a ski resort in Europe. Reported open today: {open}.",
   "{n} runs, {open} open today": "{n} run, {open} open today",
+  "{n} resorts tonight": "{n} resort tonight",
 };
 
 // As t() in web/assets/i18n.js: the translation, its plural form chosen by {n}, with its {names} filled in.

@@ -37,6 +37,11 @@ export const SLED_PAGES = {
   en: { slug: "toboggan-runs", indexed: true },
   de: { slug: "rodelbahnen", indexed: true },
   pl: { slug: "tory-saneczkowe", indexed: true },
+  cs: { slug: "sankarske-drahy", indexed: true },
+  es: { slug: "pistas-de-trineo", indexed: true },
+  fr: { slug: "pistes-de-luge", indexed: true },
+  it: { slug: "piste-da-slittino", indexed: true },
+  nl: { slug: "rodelbanen", indexed: true },
 };
 
 // The countries with a page of their own: those with 8 resorts or more. Listed rather than counted, so that a page's
@@ -119,10 +124,13 @@ function shapeOf(lines) {
     .join("");
 }
 
-/** Every resort's runs. @param {(path: string) => any} read */
-export function readSleds(read) {
+/**
+ * Every resort's runs; without their shapes where nothing draws them (the home page's count).
+ * @param {(path: string) => any} read @param {{ shapes?: boolean }} [options]
+ */
+export function readSleds(read, { shapes = true } = {}) {
   const { today, updated, resorts } = readResorts(read);
-  const lines = mapLines(read, resorts);
+  const lines = shapes ? mapLines(read, resorts) : new Map();
   /** @type {Sled[]} */
   const sleds = fromEach(resorts, (r) =>
     (r.sled_runs ?? []).map((given) => {
@@ -138,6 +146,9 @@ export function readSleds(read) {
   );
   return { today, updated, sleds };
 }
+
+/** Whether it's reported open today. @param {Sled} x */
+export const isRunOpen = (x) => x.run.status === "open";
 
 /**
  * The link to a country's page, for its country page: only where search engines may index it, and while it has runs.
@@ -164,8 +175,7 @@ export function sledPage(language, code, strings, { today, updated, sleds }, { s
   const byName = (/** @type {Sled} */ a, /** @type {Sled} */ b) =>
     a.r.name.localeCompare(b.r.name, language) || a.run.name.localeCompare(b.run.name, language, { numeric: true });
   const here = sleds.filter((x) => !code || x.r.country === code).sort(byName);
-  const isOpen = (/** @type {Sled} */ x) => x.run.status === "open";
-  const open = here.filter(isOpen);
+  const open = here.filter(isRunOpen);
   const lit = here.filter((x) => x.run.lit);
 
   const openText = t("open today|run");
@@ -179,7 +189,7 @@ export function sledPage(language, code, strings, { today, updated, sleds }, { s
 
   // The buttons, each with the runs it shows.
   const filters = [
-    { id: "open", text: t("Open today|toboggan runs"), fits: isOpen },
+    { id: "open", text: t("Open today|toboggan runs"), fits: isRunOpen },
     { id: "evening", text: t("For the evening|toboggan runs"), fits: forEvening },
     {
       id: "long",
@@ -296,7 +306,7 @@ export function sledPage(language, code, strings, { today, updated, sleds }, { s
           .map((c) => {
             const list = here.filter((x) => x.r.country === c);
             const href = SLED_COUNTRIES.includes(c) ? PATHS.path(language, c) : `#${c}`;
-            return `<li><a href="${href}">${flag(c)}<b>${escaped(countryName(c))}</b> <span class="muted">${escaped(t("{n} runs, {open} open today", { n: list.length, open: list.filter(isOpen).length }))}</span></a></li>`;
+            return `<li><a href="${href}">${flag(c)}<b>${escaped(countryName(c))}</b> <span class="muted">${escaped(t("{n} runs, {open} open today", { n: list.length, open: list.filter(isRunOpen).length }))}</span></a></li>`;
           })
           .join("")}</ul>`,
       ];

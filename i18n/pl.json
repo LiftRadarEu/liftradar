@@ -829,8 +829,6 @@
   "Map of resorts": "Mapa ośrodków",
   "Lifts, slopes, elevations and the season so far, side by side.": "Wyciągi, trasy, wysokości i dotychczasowy sezon, obok siebie.",
   "Season in numbers": "Sezon w liczbach",
-  "Data for developers": "Dane dla programistów",
-  "Free JSON files, feeds and an MCP server for AI assistants. No key needed.": "Darmowe pliki JSON, kanały RSS i serwer MCP dla asystentów AI. Bez klucza.",
   "How many resorts, lifts and slopes are open, day by day.": "Ile ośrodków, wyciągów i tras jest otwartych, dzień po dniu.",
   "Stats →": "Statystyki →",
   "All resorts in one table →": "Wszystkie ośrodki w jednej tabeli →",
@@ -1202,8 +1200,6 @@
   "Set by who's going: change what you like.": "Ustawione według tego, kto jedzie: zmień, co chcesz.",
   "For a day or a week we pick the best days of the next two weeks from tomorrow, by the forecast; a weekend is the next one not yet begun.": "Na dzień albo tydzień wybierzemy najlepsze dni w najbliższych dwóch tygodniach od jutra według prognozy; weekend to najbliższy, który się jeszcze nie zaczął.",
   "Start over": "Zacznij od nowa",
-  "Not sure where to go yet?": "Nie wiesz jeszcze, dokąd jechać?",
-  "Tell us when, for how long and who's skiing, and we rank the resorts for your trip.": "Powiedz nam kiedy, na ile i kto jeździ, a ułożymy ośrodki pod Twój wyjazd.",
   "Beta": "Beta",
   "Metro": "Metro",
   "Metros": "Metra",
@@ -1419,5 +1415,30 @@
   "Week by week, with the regions": "Tydzień po tygodniu, z regionami",
   "Open today|toboggan runs": "Otwarte dziś",
   "Other toboggan runs": "Pozostałe",
-  "Night skiing: {country}": "Nocna jazda na nartach: {country}"
+  "Night skiing: {country}": "Nocna jazda na nartach: {country}",
+  "Not sure where to go?": "Nie wiesz, dokąd jechać?",
+  "We rank the resorts for your trip.": "Ułożymy ośrodki pod Twój wyjazd.",
+  "{n} resorts to choose from": {
+    "one": "{n} ośrodek do wyboru",
+    "few": "{n} ośrodki do wyboru",
+    "many": "{n} ośrodków do wyboru",
+    "other": "{n} ośrodków do wyboru"
+  },
+  "School winter holidays {year}|card": "Ferie zimowe {year}",
+  "The dates, and where the most slopes are open now.": "Terminy i gdzie jest teraz najwięcej tras.",
+  "{date} next start|holidays": "{date} najbliższy termin",
+  "Where to ski tonight and on the next evenings.": "Gdzie pojeździsz dziś i w kolejne wieczory.",
+  "{n} resorts tonight": {
+    "one": "{n} ośrodek dziś",
+    "few": "{n} ośrodki dziś",
+    "many": "{n} ośrodków dziś",
+    "other": "{n} ośrodków dziś"
+  },
+  "The open, the lit and the longest ones.": "Otwarte, oświetlone, najdłuższe.",
+  "{n} open today|toboggan runs": {
+    "one": "{n} otwarty dziś",
+    "few": "{n} otwarte dziś",
+    "many": "{n} otwartych dziś",
+    "other": "{n} otwartych dziś"
+  }
 }
