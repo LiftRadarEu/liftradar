@@ -53,6 +53,10 @@ MIN_AREAS = 6000  # downhill areas, or with lifts: about 7,100 in November 2026
 # The lifts and runs given to a resort, without a previous build to compare with too (it couldn't be read, say).
 MIN_LIFTS_LR = 9000  # about 11,100 in November 2026
 MIN_RUNS_LR = 50000  # about 62,600 in November 2026
+# The lifts and slopes of the resorts' lists found on the map: none were on 23.12.2026, built without the lists. Low, and
+# not compared with the last build's, as the lists get shorter outside the season.
+MIN_LIFTS_LINKED = 1500  # about 7,000 in December 2026
+MIN_SLOPES_LINKED = 2500  # about 13,000 in December 2026
 M_PER_DEG = 111_320
 
 
@@ -413,6 +417,8 @@ def build(args) -> dict:
         "lifts_lr": len(lift_lr),
         "runs_lr": len(run_lr),
         "resorts_lr": len(features),
+        "lifts_linked": linked["lifts"][0],
+        "slopes_linked": linked["slopes"][0],
     }
     meta = {
         "$schema": "tile.schema.json",
@@ -506,6 +512,10 @@ def check(counts: dict, previous: str | None) -> list[str]:
         problems.append(f"{counts['lifts_lr']} lifts given to a resort, fewer than {MIN_LIFTS_LR}")
     if counts["runs_lr"] < MIN_RUNS_LR:
         problems.append(f"{counts['runs_lr']} runs given to a resort, fewer than {MIN_RUNS_LR}")
+    if counts["lifts_linked"] < MIN_LIFTS_LINKED:
+        problems.append(f"{counts['lifts_linked']} lifts of the resorts' lists found, fewer than {MIN_LIFTS_LINKED}")
+    if counts["slopes_linked"] < MIN_SLOPES_LINKED:
+        problems.append(f"{counts['slopes_linked']} slopes of the resorts' lists found, fewer than {MIN_SLOPES_LINKED}")
     if previous and Path(previous).exists():
         before = json.loads(Path(previous).read_text(encoding="utf-8"))["counts"]
         for key in ("lifts", "runs", "areas", "lifts_lr", "runs_lr"):
@@ -519,7 +529,9 @@ def main() -> None:
     parser.add_argument("ski_areas")
     parser.add_argument("lifts")
     parser.add_argument("runs")
-    parser.add_argument("index", help="liftradar's json/index.json")
+    parser.add_argument(
+        "index", help="liftradar's json/index.json, with the resorts' details files (lift_links.py) beside it"
+    )
     parser.add_argument("out", help="output directory, e.g. ski")
     parser.add_argument("--previous", help="the last build's meta.json, to compare the counts with")
     parser.add_argument("--data-time", help="when OpenSkiData built the files (their Last-Modified), ISO 8601")

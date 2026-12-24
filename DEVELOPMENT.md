@@ -885,7 +885,9 @@ once a day; its own vector tiles may not be used directly.
 
 Runs get `item` too. `ski-tiles/lift_links.py` sets it during the build: it matches the lifts and slopes of each
 `json/<country>/<id>.details.json` (experimental) to the lines in and around that resort by number, name, type
-and, for lifts, length and altitudes, as there's no shared id; about 82% of lifts and 72% of slopes match. Lifts
+and, for lifts, length and altitudes, as there's no shared id; about 82% of lifts and 72% of slopes match. `ski.yml`
+downloads those files from the site, the ones the index names, and a build that finds fewer than `MIN_LIFTS_LINKED` lifts
+or `MIN_SLOPES_LINKED` slopes isn't published (on 23.12.2026 two went out with none, built without the files). Lifts
 whose details have `stations` (Dolomiti Superski and South Tyrol's LTS, from the Open Data Hub) also go by those: an
 OSM lift with both ends within 100 m of them is the lift (unless its section differs: "Cherz II" isn't "Cherz 1",
 side by side), and one whose nearer end is over 1 km from both never is, whatever its name. By name, a section

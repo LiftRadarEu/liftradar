@@ -45,6 +45,14 @@ jobs:
       - name: Download the resort index
         run: curl -fsS --retry 3 --create-dirs -o data/json/index.json https://liftradar.eu/json/index.json
 
+      # Their lists of lifts and slopes, the ones the index names: lift_links.py finds them on the map. A file that
+      # can't be read fails the run, and the last tiles stay.
+      - name: Download the lift and slope lists
+        run: |
+          jq -r '.resorts[].details // empty | "url = https://liftradar.eu/\(.)\noutput = data/\(.)"' data/json/index.json > lists.txt
+          curl -fsS --retry 3 --create-dirs --parallel --parallel-max 20 --fail-early --config lists.txt
+          echo "$(find data/json -name '*.details.json' | wc -l) lists"
+
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       # At most one download a day, however often this runs: the day's files are cached.
