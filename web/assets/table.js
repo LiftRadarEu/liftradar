@@ -4,7 +4,7 @@
 
 import { COUNTRY_SLUGS } from "./countries.js";
 import { loadElevations, loadGroups, loadIndex, resortKey } from "./data.js";
-import { closeOnOutside, el } from "./dom.js";
+import { closeOnOutside, el, raiseOnFocus } from "./dom.js";
 import { favoriteButton, favorites, onFavoritesChange } from "./favorites.js";
 import {
   FILTER_PARAMS,
@@ -611,6 +611,7 @@ for (const button of document.querySelectorAll("th button")) {
   });
 }
 search.addEventListener("input", filter);
+raiseOnFocus(/** @type {HTMLInputElement} */ (search), /** @type {HTMLElement} */ (document.querySelector(".tools")));
 searchClear.addEventListener("click", () => {
   search.value = "";
   filter();

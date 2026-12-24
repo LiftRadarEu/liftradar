@@ -264,6 +264,15 @@ button.compare-toggle:focus-visible {
   margin-top: 12px;
   font-size: 0.9rem;
 }
+/* Searching on a phone (raiseOnFocus() in dom.js), only the box and the count stay over the results: the filters would
+   push them under the keyboard. */
+.tools.searching {
+  scroll-margin-top: 10px;
+}
+.tools.searching > :not(.search, #count, .outside),
+.tools.searching ~ .more-filters {
+  display: none;
+}
 .search {
   position: relative;
   flex: 1 1 16rem;
@@ -715,6 +724,10 @@ tr:hover a.name {
     order: -2;
     flex-basis: 100%;
     max-width: none;
+  }
+  /* Under 16px, Safari zooms in on the box when it's tapped, and cuts the page off at the right. */
+  input[type="search"] {
+    font-size: 16px;
   }
   /* Country and region share a row; the order gets its own while the region shows. */
   #country,

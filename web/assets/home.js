@@ -9,7 +9,7 @@
 import { changeText, notable } from "./changes.js";
 import { COUNTRY_SLUGS } from "./countries.js";
 import { loadGroups, loadIndex, resortKey } from "./data.js";
-import { closeOnOutside, el } from "./dom.js";
+import { closeOnOutside, el, raiseOnFocus } from "./dom.js";
 import { favorites, onFavoritesChange } from "./favorites.js";
 import { fold, matchedAlias, pair, present, resortSearchText } from "./format.js";
 import { homePlace, homePlaceOff, onHomePlaceChange, PIN_ICON, placeName } from "./home-place.js";
@@ -146,6 +146,7 @@ function move(step) {
 const searchNow = () => loadData().then(showResults, () => {});
 search.addEventListener("input", searchNow);
 search.addEventListener("focus", searchNow);
+raiseOnFocus(search, finder);
 search.addEventListener("keydown", (event) => {
   if (event.key === "ArrowDown" || event.key === "ArrowUp") {
     event.preventDefault();
