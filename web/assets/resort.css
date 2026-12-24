@@ -852,6 +852,18 @@ td .moon {
 .points button small {
   font-weight: 500;
 }
+/* Bottom, middle and top on a phone: the height under the name, for the three to fit. */
+@media (max-width: 560px) {
+  .points:has(button:nth-child(3)) button {
+    padding: 4px 10px;
+    border-radius: 14px;
+    line-height: 1.25;
+  }
+  .points:has(button:nth-child(3)) button small {
+    display: block;
+    white-space: nowrap;
+  }
+}
 .points button[aria-selected="true"] {
   background: var(--bg);
   color: var(--fg);

@@ -889,6 +889,7 @@ def elevations(lifts: list[dict]) -> dict:
 
 
 PROFILE_STEP_M = 25  # a line is weighed in steps of about this length
+MIDDLE_WITHIN_M = 50  # a resort's middle is looked for on its lines this close to their median elevation
 BAND_M = 500  # elevation bands of `km_by_band`
 ASPECTS = ["n", "ne", "e", "se", "s", "sw", "w", "nw"]
 FLAT = 0.03  # a stretch of piste dropping less than this (3%) has no aspect
@@ -949,6 +950,7 @@ class Profile:
     """The elevations along a resort's lifts or downhill runs, weighed by length (along the slope)."""
 
     def __init__(self) -> None:
+        self.lines: list[list] = []
         self.metres: dict[int, float] = defaultdict(float)  # elevation (m) -> metres of line at it
         self.low: list | None = None
         self.high: list | None = None
@@ -962,6 +964,7 @@ class Profile:
                 self.gradient[round(g)] += m
                 if difficulty:
                     self.by_difficulty[difficulty][round(g)] += m
+        self.lines.append(line)
         for p in line:
             if len(p) > 2 and p[2] is not None:
                 if self.low is None or p[2] < self.low[2]:
@@ -984,6 +987,29 @@ class Profile:
                 north = low[1] - high[1]
                 bearing = math.degrees(math.atan2(east, north)) % 360
                 self.aspect[ASPECTS[round(bearing / 45) % 8]] += along
+
+    def middle(self, median: int) -> list | None:
+        """Where the median elevation is, `[lon, lat, median]`: of the places on the lines within MIDDLE_WITHIN_M of it,
+        the one nearest to their centre, weighed by length. On a line, not between two."""
+        places: list[tuple[float, float, float]] = []  # lon, lat, metres of line there
+        for line in self.lines:
+            for a, b in itertools.pairwise(line):
+                if len(a) < 3 or len(b) < 3 or None in (a[2], b[2]):
+                    continue
+                if min(a[2], b[2]) > median + MIDDLE_WITHIN_M or max(a[2], b[2]) < median - MIDDLE_WITHIN_M:
+                    continue
+                along = math.hypot(metres(a, b), a[2] - b[2])
+                steps = max(1, math.ceil(along / PROFILE_STEP_M))
+                for k in range(steps):
+                    lon, lat, elevation = (a[i] + (b[i] - a[i]) * (k + 0.5) / steps for i in range(3))
+                    if abs(elevation - median) <= MIDDLE_WITHIN_M:
+                        places.append((lon, lat, along / steps))
+        total = sum(m for _, _, m in places)
+        if not total:
+            return None
+        centre = [sum(p[i] * p[2] for p in places) / total for i in range(2)]
+        lon, lat, _ = min(places, key=lambda p: metres(centre, p))
+        return [round(lon, 5), round(lat, 5), median]
 
     def summary(self) -> dict | None:
         total = sum(self.metres.values())
@@ -1030,7 +1056,8 @@ class Profile:
 
 def profiles(lifts: list[dict], runs: list[dict], full: dict[int, list]) -> dict:
     """Each resort's lifts and downhill runs (`lr`) by elevation, for elevations.json: the lowest and highest point,
-    the median and mean elevation along them, their km, km in each BAND_M band and, for the runs, km facing each way.
+    the median and mean elevation along them, their km, km in each BAND_M band and, for the runs, km facing each way;
+    and its `middle`, `[lon, lat, elevation]`: a place on its runs (else its lifts) at their median elevation.
     `full`: id() of a tile line -> its full geometry, before simplifying. The same lifts as `elevations`; runs drawn as
     lines only (not as areas), without those made from route relations, whose members are runs too."""
     found: dict[str, dict[str, Profile]] = defaultdict(lambda: {"lifts": Profile(), "runs": Profile()})
@@ -1043,7 +1070,9 @@ def profiles(lifts: list[dict], runs: list[dict], full: dict[int, list]) -> dict
     out = {}
     for key in sorted(found):
         parts = {kind: s for kind, p in found[key].items() if (s := p.summary())}
-        if parts:
+        if kind := next((k for k in ("runs", "lifts") if k in parts), None):
+            if middle := found[key][kind].middle(parts[kind]["median"]):
+                parts["middle"] = middle
             out[key] = parts
     return out
 
