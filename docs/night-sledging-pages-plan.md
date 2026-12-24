@@ -1,7 +1,7 @@
 # Plan: pages for night skiing and sledge runs
 
 23.12.2026. Status: the night skiing and the toboggan run pages are built in English, German and Polish,
-not indexed yet (`DEVELOPMENT.md` "Night skiing and toboggan pages"). For people who search for "Nachtskilauf Tirol", "jazda nocna na nartach",
+indexed from 24.12.2026 (`DEVELOPMENT.md` "Night skiing and toboggan pages"). For people who search for "Nachtskilauf Tirol", "jazda nocna na nartach",
 "Rodelbahn beleuchtet heute": the resort page answers it for one resort, no page answers it for a country.
 
 ## What we have
@@ -78,11 +78,12 @@ before going; a slope that only has lights isn't listed as night skiing.
 2. [x] Words per language, checked against what resorts and articles call it (web search, 23.12.2026): the ones above are
    in use. Not checked: how often each is searched for (Search Console).
 3. [x] Night skiing: Europe and the ten countries, in English, German and Polish.
-   [ ] Read through, then `indexed: true`, `llms.txt`, and a link from the resort page's hours card.
+   [x] `indexed: true` (all three languages, 24.12.2026) and `llms.txt`.
+   [ ] A link from the resort page's hours card.
 4. [ ] The other languages of both: cs, es, fr, it, nl.
 5. [x] Toboggan runs: Europe, at, ch, de, fr and it, in English, German and Polish.
-   [ ] Read through, then indexed as above, with a link from the resort page's toboggan card. More hours are worth
-   collecting (Switzerland has them for 21 of 72).
+   [x] Indexed as above.
+   [ ] A link from the resort page's toboggan card. More hours are worth collecting (Switzerland has them for 21 of 72).
 6. [ ] After a month: Search Console; regions or not.
 
 In summer the pages stay, but nearly empty: the data drops the days and hours read by hand on 1 June, until they're read

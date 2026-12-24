@@ -24,9 +24,9 @@ const LINK_TEXT = "Who has it tonight and on the next evenings: {n} resorts, wit
 
 /** @type {import("./subject.mjs").Pages} */
 export const EVENING_PAGES = {
-  en: { slug: "night-skiing", indexed: false },
-  de: { slug: "nachtskilauf", indexed: false },
-  pl: { slug: "jazda-nocna", indexed: false },
+  en: { slug: "night-skiing", indexed: true },
+  de: { slug: "nachtskilauf", indexed: true },
+  pl: { slug: "jazda-nocna", indexed: true },
 };
 
 // The countries with a page of their own: those with 8 resorts or more, and Poland, the site's home market. Listed

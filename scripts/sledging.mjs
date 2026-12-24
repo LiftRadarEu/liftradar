@@ -22,9 +22,9 @@ const LINK_TEXT = "Which are open, which are for the evening and the longest one
 
 /** @type {import("./subject.mjs").Pages} */
 export const SLED_PAGES = {
-  en: { slug: "toboggan-runs", indexed: false },
-  de: { slug: "rodelbahnen", indexed: false },
-  pl: { slug: "tory-saneczkowe", indexed: false },
+  en: { slug: "toboggan-runs", indexed: true },
+  de: { slug: "rodelbahnen", indexed: true },
+  pl: { slug: "tory-saneczkowe", indexed: true },
 };
 
 // The countries with a page of their own: those with 8 resorts or more. Listed rather than counted, so that a page's

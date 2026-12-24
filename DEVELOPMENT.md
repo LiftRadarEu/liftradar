@@ -293,7 +293,7 @@ is installed or updated, and then opens those links in the app without asking. A
 
 `scripts/sitemap.mjs` writes `sitemap.xml` on deploy, from the site as it goes out: every page in every language,
 each resort's own page (`/resort/<country>/<id>`; not its 3D map, whose canonical address is the resort's page), and each group's
-own page (`/area/<id>`), each day's page of the Today page (`/changes/<day>`), the holiday pages that may be indexed
+own page (`/area/<id>`), each day's page of the Today page (`/changes/<day>`), the holiday, night skiing and toboggan pages that may be indexed
 (with the data's day as `lastmod`; see [Holiday pages](#holiday-pages)), at the addresses without `.html`, the
 resort and area pages only where the build wrote them. A resort's page has a `lastmod`: the day of the last run whose
 status or numbers (open lifts, slopes, km, snow) differ from the run before, from its `history/` file, not the time
@@ -602,7 +602,7 @@ Both:
 - The days and hours read by hand end with their season (31 May) in the data itself, so nothing here checks their age.
 - The countries are listed by hand, not counted, so that a page's address stays: from 8 resorts up, and Poland for night
   skiing.
-- `indexed: false` keeps a language's pages from search engines, the sitemap and the country pages' links until
+- English, German and Polish are indexed (24.12.2026). `indexed: false` keeps a new language's pages from search engines, the sitemap and the country pages' links until
   someone who speaks it has read them. To index a language: read its pages, set `indexed: true`, and add them to
   `llms.txt`. To add a language: its line in `EVENING_PAGES` or `SLED_PAGES`, then the strings `npm run check` names.
 - `lang.js` sends a visitor to their language's version by the `hreflang` links; a page that names some languages but
