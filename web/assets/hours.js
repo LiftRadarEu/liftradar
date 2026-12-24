@@ -15,6 +15,8 @@ export const WEEK = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
 // How far ahead a session's first date is still worth showing at once; later ones are folded.
 const SOON_DAYS = 14;
 const DAY_MS = 864e5;
+// A session of its own that starts then or later is an evening, as the fetcher has it (core/hours.py).
+const EVENING = "15:30";
 
 // Countries an hour ahead of Central Europe: the hours are the resort's local time.
 const EASTERN = ["bg", "fi", "gr", "ro"];
@@ -136,6 +138,9 @@ export function hoursOn(hours, date) {
   const special = hours.special_days.find((day) => day.date === date);
   if (special && !(special.from && special.to)) return [];
   const held = hours.sessions.filter((s) => heldOn(s, date));
-  if (special) return [/** @type {AnySession} */ ({ ...hours.sessions[0], ...special, kind: "day", varies: false })];
+  if (special?.from) {
+    const kind = special.from >= EVENING ? "evening" : "day";
+    return [/** @type {AnySession} */ ({ ...hours.sessions[0], ...special, kind, varies: false, report_day: false })];
+  }
   return held.length ? held.sort((a, b) => start(a) - start(b)) : null;
 }

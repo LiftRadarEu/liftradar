@@ -85,7 +85,8 @@ before going; a slope that only has lights isn't listed as night skiing.
    collecting (Switzerland has them for 21 of 72).
 6. [ ] After a month: Search Console; regions or not.
 
-In summer the pages stay, with last season's days marked as such, until the catalogs are read again in autumn.
+In summer the pages stay, but nearly empty: the data drops the days and hours read by hand on 1 June, until they're read
+again in autumn.
 
 ## Open
 

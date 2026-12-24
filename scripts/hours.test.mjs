@@ -2,6 +2,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { axis, dayRuns, heldOn, hoursOn, localNow, span, timetable } from "../web/assets/hours.js";
+import { readNights } from "./evenings.mjs";
+import { readSleds, sledPage } from "./sledging.mjs";
 
 const TODAY = "2026-12-23"; // a Wednesday
 const session = (values) => ({
@@ -82,4 +84,76 @@ test("the time at the resort", () => {
   const at = new Date("2026-12-23T22:30:00Z");
   assert.deepEqual(localNow("at", at), { date: "2026-12-23", hour: 23.5 });
   assert.deepEqual(localNow("fi", at), { date: "2026-12-24", hour: 0.5 });
+});
+
+test("a special day from 15:30 on is an evening", () => {
+  const regular = [
+    session({ days: ["sat"], report_day: true }),
+    session({ kind: "evening", days: ["tue"], from: "17:30", to: "20:30" }),
+  ];
+  const special_days = [
+    { date: "2026-12-29", from: "17:30", to: "20:30" },
+    { date: "2026-12-30", from: "11:00", to: "16:00" },
+    { date: "2026-12-31", from: null, to: null },
+  ];
+  const on = (date) => hoursOn({ sessions: regular, special_days, checked: null }, date);
+  assert.deepEqual(
+    on("2026-12-29").map((s) => [s.kind, s.from, s.report_day]),
+    [["evening", "17:30", false]],
+  );
+  assert.deepEqual(
+    on("2026-12-30").map((s) => s.kind),
+    ["day"],
+  );
+  assert.deepEqual(on("2026-12-31"), []);
+});
+
+// The night skiing and toboggan run pages' data, from made-up files.
+const files = (resort) => (path) =>
+  path === "json/index.json"
+    ? { generated_at: "2026-12-24T08:20:00+01:00", resorts: [{ country: "at", id: "x" }] }
+    : { country: "at", id: "x", name: "X", status: "open", status_from: null, season: null, ...resort };
+const run = (values) => ({
+  name: "A",
+  status: "open",
+  length_m: null,
+  lit: null,
+  sessions: null,
+  checked: null,
+  ...values,
+});
+
+test("a run open another day isn't open today", () => {
+  const status = (resort) => readSleds(files({ sled_runs: [run({})], ...resort })).sleds[0].run.status;
+  const today = "2026-12-24T08:20:00+01:00";
+  const before = "2026-12-23T13:40:00+01:00";
+  assert.equal(status({ fetched_at: today }), "open");
+  assert.equal(status({ fetched_at: before }), "unknown");
+  assert.equal(status({ fetched_at: today, status_from: before }), "unknown");
+});
+
+test("evenings: a day's own hours only that day, special ones too, and a broken file left out", () => {
+  const evening = { kind: "evening", from: "17:00", to: "20:00" };
+  const evenings = (hours, fetched_at = "2026-12-24T08:20:00+01:00") =>
+    readNights(files({ fetched_at, hours })).nights.map((x) => x.evenings.map((held) => held.length));
+  const todays = { sessions: [session({ ...evening, report_day: true })], special_days: [], checked: null };
+  assert.deepEqual(evenings(todays), [[1, 0, 0, 0, 0, 0, 0]]);
+  assert.deepEqual(evenings(todays, "2026-12-23T13:40:00+01:00"), []);
+  const tuesdays = {
+    sessions: [session({ ...evening, days: ["tue"] })],
+    special_days: [{ date: "2026-12-27", from: "17:30", to: "20:30" }],
+    checked: null,
+  };
+  assert.deepEqual(evenings(tuesdays), [[0, 0, 0, 1, 0, 1, 0]]);
+  assert.deepEqual(evenings({ special_days: [] }), []);
+});
+
+test("English has its singular for one run", () => {
+  const page = sledPage(
+    "en",
+    "at",
+    {},
+    readSleds(files({ fetched_at: "2026-12-24T08:20:00+01:00", sled_runs: [run({})] })),
+  );
+  assert.match(page, /1 toboggan run at a ski resort\. Reported open today: 1\./);
 });
