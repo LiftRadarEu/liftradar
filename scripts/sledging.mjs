@@ -260,7 +260,7 @@ export function sledPage(language, code, strings, { today, updated, sleds }, { s
   const answer = lit.length ? `${sentence} ${litSentence}` : sentence;
 
   const byCountry = t("Toboggan runs by country");
-  const heading = code ? `${t("Toboggan runs")}: ${country}` : t("Toboggan runs in Europe");
+  const heading = code ? longTitle : t("Toboggan runs in Europe");
   const measured = here
     .filter((x) => x.run.length_m)
     .sort((a, b) => (b.run.length_m ?? 0) - (a.run.length_m ?? 0) || byName(a, b));

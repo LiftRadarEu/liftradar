@@ -131,7 +131,7 @@ export function eveningPage(language, code, strings, { today, updated, nights },
   const title = code
     ? t("Night skiing: {country}, resorts, days and hours", { country })
     : t("Night skiing in Europe: resorts, days and hours");
-  const heading = code ? `${t("Night skiing")}: ${country}` : t("Night skiing in Europe");
+  const heading = code ? t("Night skiing: {country}", { country }) : t("Night skiing in Europe");
   // The answer first, as a sentence with the numbers: what search engines and assistants quote. It names its day, so
   // that it stays true once the page is older.
   const counts = { date, open: counted(here, 0).length, n: here.length };
@@ -215,7 +215,7 @@ export function eveningPage(language, code, strings, { today, updated, nights },
       : countryRows(i);
     return [
       `<section class="evening evening-${i}" aria-labelledby="evening-title-${i}">`,
-      `<h2 class="sr-only" id="evening-title-${i}">${escaped(words.capital(long(evening.date)))}</h2>`,
+      `<h2 class="sr-only" id="evening-title-${i}">${escaped(`${t("Night skiing")}: ${long(evening.date)}`)}</h2>`,
       rows.length ? `${code ? scale : ""}<ul class="axis">${rows.join("")}</ul>` : `<p>${escaped(none)}</p>`,
       "</section>",
     ].join("\n");
