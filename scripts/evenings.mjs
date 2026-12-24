@@ -2,8 +2,8 @@
 // Builds the night skiing pages (DEVELOPMENT.md "Night skiing and toboggan pages"): one for all of Europe, /night-skiing,
 // /de/nachtskilauf…, and one for each country with enough resorts, /austria/night-skiing, /de/oesterreich/nachtskilauf…,
 // from the holiday pages' template (scripts/holiday.html) and the resorts' files: who has it tonight, on the next
-// evenings, and every resort's days, hours, slopes and lifts. Drawn here, in Node, as plain HTML: no script of its own,
-// nothing drawn in the browser.
+// evenings, on an axis of the evening's hours, and every resort's week. Drawn here, in Node, as plain HTML: no script of
+// its own (the evening is chosen by radio buttons and holidays.css), nothing drawn in the browser.
 //
 //   node scripts/evenings.mjs <site directory>            from <dir>/json/, in the build (build.mjs)
 //   node scripts/evenings.mjs <directory> --sample        from made-up resorts, for npm run check
@@ -12,14 +12,17 @@
 // country's page that the country pages (countries.mjs) show.
 
 import { fileURLToPath } from "node:url";
-import { hourOf, hoursOn } from "../web/assets/hours.js";
+import { hoursOn, span } from "../web/assets/hours.js";
 import { escaped, glued, translator } from "./countries.mjs";
+import { choices } from "./look.mjs";
 import { addDays, framed, fromEach, readResorts, rowsFrom, subjectPages, writing } from "./subject.mjs";
 
 // The evenings shown, from the data's day.
 const EVENINGS = 7;
-// A resort's slopes or lifts named in the tables; more are counted.
-const NAMED = 4;
+// A resort's slopes or lifts named beside its hours; more are counted.
+const NAMED = 3;
+// The hours an evening is drawn from and to, unless one starts earlier or ends later.
+const AXIS = [16, 24];
 const LINK_TEXT = "Who has it tonight and on the next evenings: {n} resorts, with their days and hours.";
 
 /** @type {import("./subject.mjs").Pages} */
@@ -37,8 +40,9 @@ export const EVENING_COUNTRIES = ["at", "ch", "cz", "de", "fr", "it", "no", "pl"
 /** @typedef {import("./subject.mjs").Row} Row */
 /** @typedef {import("./subject.mjs").AnySession} AnySession */
 /**
- * A resort with night skiing: its rows of the timetable, and its sessions on each of the next evenings.
- * @typedef {{ r: Resort, rows: Row[], evenings: AnySession[][] }} Night
+ * A resort with night skiing: its rows of the timetable, and its sessions on each of the next evenings: those it holds,
+ * and those it holds only sometimes.
+ * @typedef {{ r: Resort, rows: Row[], evenings: AnySession[][], maybe: AnySession[][] }} Night
  */
 
 /** @param {AnySession} s */
@@ -61,14 +65,15 @@ export function readNights(read) {
       today,
     );
     if (!rows.length) return [];
-    // Not the ones held only sometimes: nobody can count on them.
-    const evenings = Array.from({ length: EVENINGS }, (_, i) => {
+    const held = Array.from({ length: EVENINGS }, (_, i) => {
       const date = addDays(today, i);
       const inSeason =
         !(r.season?.opens && date < r.season.opens.date) && !(r.season?.closes && date > r.season.closes.date);
-      return inSeason ? (hoursOn(hours, date) ?? []).filter((s) => isEvening(s) && !s.varies && holds(s, date)) : [];
+      return inSeason ? (hoursOn(hours, date) ?? []).filter((s) => isEvening(s) && holds(s, date)) : [];
     });
-    return [{ r, rows, evenings }];
+    // The ones held only sometimes apart: nobody can count on them.
+    const evenings = held.map((sessions) => sessions.filter((s) => !s.varies));
+    return [{ r, rows, evenings, maybe: held.map((sessions) => sessions.filter((s) => s.varies)) }];
   });
   return { today, updated, nights };
 }
@@ -96,61 +101,37 @@ export function eveningLink(language, code, strings, n, seen = null) {
  */
 export function eveningPage(language, code, strings, { today, updated, nights }, { seen = null } = {}) {
   const words = writing(language, strings, seen, today);
-  const { t, countryName, flag, allTimes, long, card, table } = words;
+  const { t, countryName, flag, allTimes, long, card } = words;
 
   const byName = (/** @type {Night} */ a, /** @type {Night} */ b) => a.r.name.localeCompare(b.r.name, language);
   const here = nights.filter((x) => !code || x.r.country === code).sort(byName);
   // Held on an evening by the plan, and the ones of them to count: tonight the open ones, later any that isn't closed
   // now, as a closed one may not have started its season.
   const planned = (/** @type {Night[]} */ list, /** @type {number} */ i) => list.filter((x) => x.evenings[i].length);
+  const isCounted = (/** @type {Night} */ x, /** @type {number} */ i) =>
+    x.r.status === "open" || (i > 0 && x.r.status !== "closed");
   const counted = (/** @type {Night[]} */ list, /** @type {number} */ i) =>
-    planned(list, i).filter((x) => x.r.status === "open" || (i > 0 && x.r.status !== "closed"));
-  const starts = (/** @type {Night} */ x, /** @type {number} */ i) => {
-    const from = x.evenings[i][0].from;
-    return from ? hourOf(from) : 24;
-  };
+    planned(list, i).filter((x) => isCounted(x, i));
 
-  const resortLink = (/** @type {Resort} */ r) => `<a href="resort/${r.country}/${r.id}#hours">${escaped(r.name)}</a>`;
+  const resortHref = (/** @type {Resort} */ r) => `resort/${r.country}/${r.id}#hours`;
   /** The slopes or lifts the resort names. @param {Resort} r */
   const where = (r) => {
     const names = r.night_skiing?.slopes?.length ? r.night_skiing.slopes : (r.night_skiing?.lifts ?? []);
     const left = names.length - NAMED;
-    return (
-      escaped(names.slice(0, NAMED).join(", ")) + (left > 0 ? ` <span class="muted">${escaped(`+${left}`)}</span>` : "")
-    );
-  };
-  const labels = {
-    resort: t("Resort"),
-    hours: t("Hours"),
-    days: t("Days|of the week"),
-    where: t("Slopes or lifts"),
+    return names.slice(0, NAMED).join(", ") + (left > 0 ? ` +${left}` : "");
   };
   // What the plan doesn't say: that the resort is closed today, or sent no report.
   const closedText = t("closed today|resort");
   const silentText = t("no report today");
   const note = (/** @type {Resort} */ r) =>
     r.status === "open" ? "" : ` <span class="mark">${escaped(r.status === "closed" ? closedText : silentText)}</span>`;
-  const closedNow = (/** @type {Night} */ x) => Number(x.r.status === "closed");
-  const rowHead = (/** @type {Resort} */ r) =>
-    `<th scope="row">${code ? "" : flag(r.country)}${resortLink(r)}${note(r)}${r.region ? `<span class="meta">${escaped(r.region)}</span>` : ""}</th>`;
 
-  /** Every resort's days, hours and places. @param {Night[]} list */
-  const plans = (list) =>
-    table(
-      [labels.resort, labels.days, labels.where],
-      list.map(({ r, rows }) => `<tr>${rowHead(r)}<td>${words.plan(rows)}</td><td>${where(r)}</td></tr>`),
-    );
-
-  // Tonight's list: the open ones, then the ones that sent no report today, marked and not counted.
-  const silent = (/** @type {Night} */ x) => Number(x.r.status !== "open");
-  const tonight = planned(here, 0)
-    .filter((x) => x.r.status !== "closed")
-    .sort((a, b) => silent(a) - silent(b) || starts(a, 0) - starts(b, 0) || byName(a, b));
   const date = long(today);
   const country = code ? countryName(code) : "";
   const title = code
     ? t("Night skiing: {country}, resorts, days and hours", { country })
     : t("Night skiing in Europe: resorts, days and hours");
+  const heading = code ? `${t("Night skiing")}: ${country}` : t("Night skiing in Europe");
   // The answer first, as a sentence with the numbers: what search engines and assistants quote. It names its day, so
   // that it stays true once the page is older.
   const counts = { date, open: counted(here, 0).length, n: here.length };
@@ -160,101 +141,176 @@ export function eveningPage(language, code, strings, { today, updated, nights },
         ...counts,
       })
     : t("{date}: night skiing this evening in {open} of the {n} resorts in Europe we know to have it.", counts);
-
   const answer = words.capital(sentence);
-
-  // Each of the next evenings: on a country's page its resorts (tonight's are in the card above), on Europe's how many in each country.
-  const evenings = Array.from({ length: EVENINGS }, (_, i) => {
-    const held = counted(here, i);
-    const items = code
-      ? planned(here, i)
-          .sort((a, b) => closedNow(a) - closedNow(b) || byName(a, b))
-          .map(
-            (x) =>
-              `<li>${resortLink(x.r)} <span class="muted time">${escaped(allTimes(x.evenings[i]))}</span>${closedNow(x) ? note(x.r) : ""}</li>`,
-          )
-      : [...new Set(held.map((x) => x.r.country))]
-          .map((c) => ({ name: countryName(c), c, n: held.filter((x) => x.r.country === c).length }))
-          .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, language))
-          .map(({ name, c, n }) => `<li>${flag(c)}${escaped(name)} <b>${n}</b></li>`);
-    const cell = items.length ? `<ul>${items.join("")}</ul>` : `<span class="muted">${escaped(t("None"))}</span>`;
-    return {
-      n: held.length,
-      date: addDays(today, i),
-      row: `<tr><th scope="row">${escaped(long(addDays(today, i)))}</th><td>${cell}</td></tr>`,
-    };
-  });
-  const most = evenings.reduce((a, b) => (b.n > a.n ? b : a));
-
-  // The country page's cards: tonight, the next evenings, every resort by region.
   const none = t("None of the resorts we know has night skiing planned for this evening.");
-  const tonightCard = card(
-    "tonight",
-    escaped(t("This evening, {date}", { date })),
-    tonight.length
-      ? table(
-          [labels.resort, labels.hours, labels.where],
-          tonight.map(
-            (x) =>
-              `<tr>${rowHead(x.r)}<td><b>${escaped(glued(allTimes(x.evenings[0])))}</b></td><td>${where(x.r)}</td></tr>`,
-          ),
-        )
-      : `<p>${escaped(none)}</p>`,
-  );
-  const eveningsCard = card(
-    "evenings",
-    escaped(t("The next evenings")),
-    `<div class="table-wrap"><table class="stacked evenings"><thead><tr><th scope="col">${escaped(t("Evening|a day's"))}</th><th scope="col">${escaped(t("Resorts"))}</th></tr></thead><tbody>${evenings
-      .slice(code ? 1 : 0)
-      .map((e) => e.row)
-      .join("")}</tbody></table></div>`,
-  );
 
-  // The countries of the page for Europe: those with a page of their own as a list, the others' resorts here.
+  const evenings = Array.from({ length: EVENINGS }, (_, i) => ({
+    date: addDays(today, i),
+    n: counted(here, i).length,
+  }));
+  const most = evenings.reduce((a, b) => (b.n > a.n ? b : a));
+  const dayName = (/** @type {number} */ i) => (i ? words.weekday(evenings[i].date) : t("Today"));
+
+  // The hours of an evening's axis: from 16 to 24, further when a session needs it. An end the resort doesn't give is
+  // drawn as two hours after the start, fading out.
+  const bar = (/** @type {AnySession} */ s) => {
+    const { from, to } = span(s);
+    const start = from ?? AXIS[0];
+    return { from: start, to: to ?? start + 2, openEnd: to === null };
+  };
+  const bars = here.flatMap((x) => x.evenings.flat().map(bar));
+  const [first, last] = [
+    Math.floor(Math.min(AXIS[0], ...bars.map((b) => b.from))),
+    Math.ceil(Math.max(AXIS[1], ...bars.map((b) => b.to))),
+  ];
+  const at = (/** @type {number} */ hour) => `${Math.round(((hour - first) / (last - first)) * 1000) / 10}%`;
+  const ticks = Array.from({ length: last - first + 1 }, (_, k) => first + k).filter((hour) => hour % 2 === 0);
+  const scale = `<div class="axis-hours" aria-hidden="true"><span></span><div>${ticks
+    .map((hour) => `<span style="left: ${at(hour)}">${hour > 24 ? hour - 24 : hour}</span>`)
+    .join("")}</div></div>`;
+
+  /** A resort's evening as a row of the axis: the whole row is its link. @param {Night} x @param {number} i */
+  const axisRow = (x, i) => {
+    const text = glued(allTimes(x.evenings[i]));
+    const place = [x.r.region, where(x.r)].filter(Boolean).join(" · ");
+    const drawn = x.evenings[i]
+      .map((s) => {
+        const { from, to, openEnd } = bar(s);
+        return `<span class="axis-bar${openEnd ? " open-end" : ""}" style="left: ${at(from)}; width: ${Math.round(((to - from) / (last - first)) * 1000) / 10}%"><span>${escaped(allTimes([s]))}</span></span>`;
+      })
+      .join("");
+    return `<li${isCounted(x, i) ? "" : ' class="uncounted"'}><a href="${resortHref(x.r)}"><span class="axis-who"><b>${escaped(x.r.name)}</b>${note(x.r)}<span class="about-place">${escaped(place)}</span></span><b class="axis-when">${escaped(text)}</b><span class="axis-track" aria-hidden="true">${drawn}</span></a></li>`;
+  };
+  // The countries of the page for Europe: how many resorts each has on an evening, as bars.
   const codes = words.countriesOf(here.map((x) => x.r));
+  const countryRows = (/** @type {number} */ i) => {
+    const rows = codes
+      .map((c) => ({ c, n: counted(here, i).filter((x) => x.r.country === c).length }))
+      .filter(({ n }) => n)
+      .sort((a, b) => b.n - a.n || countryName(a.c).localeCompare(countryName(b.c), language));
+    const top = Math.max(
+      1,
+      ...evenings.map((_, k) =>
+        Math.max(...codes.map((c) => counted(here, k).filter((x) => x.r.country === c).length)),
+      ),
+    );
+    return rows.map(({ c, n }) => {
+      const text = t("{n} resorts", { n });
+      const href = EVENING_COUNTRIES.includes(c) ? PATHS.path(language, c) : `#${c}`;
+      return `<li><a href="${href}"><span class="axis-who">${flag(c)}<b>${escaped(countryName(c))}</b></span><b class="axis-when">${escaped(glued(text))}</b><span class="axis-track" aria-hidden="true"><span class="axis-bar" style="left: 0%; width: ${Math.round((n / top) * 100)}%"><span>${escaped(text)}</span></span></span></a></li>`;
+    });
+  };
+
+  // One evening at a time, chosen by its button; the earliest first, those not counted last.
+  const panels = evenings.map((evening, i) => {
+    const uncounted = (/** @type {Night} */ x) => Number(!isCounted(x, i));
+    const rows = code
+      ? planned(here, i)
+          .filter((x) => i > 0 || x.r.status !== "closed")
+          .sort(
+            (a, b) =>
+              uncounted(a) - uncounted(b) || bar(a.evenings[i][0]).from - bar(b.evenings[i][0]).from || byName(a, b),
+          )
+          .map((x) => axisRow(x, i))
+      : countryRows(i);
+    return [
+      `<section class="evening evening-${i}" aria-labelledby="evening-title-${i}">`,
+      `<h2 class="sr-only" id="evening-title-${i}">${escaped(words.capital(long(evening.date)))}</h2>`,
+      rows.length ? `${code ? scale : ""}<ul class="axis">${rows.join("")}</ul>` : `<p>${escaped(none)}</p>`,
+      "</section>",
+    ].join("\n");
+  });
+  const top = [
+    choices(
+      "evening",
+      t("Evening|a day's"),
+      evenings.map(({ date: on, n }, i) => ({
+        id: String(i),
+        html: `<span>${escaped(dayName(i))} ${escaped(words.numeric(on))}</span> <span class="n">${words.large(t("{n} resorts", { n }), n)}</span>`,
+      })),
+      "0",
+    ),
+    `<div class="evenings${code ? "" : " of-countries"}" style="--step: ${Math.round((2 / (last - first)) * 1000) / 10}%">`,
+    ...panels,
+    "</div>",
+  ];
+
+  // Every resort with its next evenings side by side; one with none of them has its days and hours in words.
+  const sometimes = t("only sometimes");
+  /** @param {Night[]} list @param {boolean} byRegion */
+  const week = (list, byRegion) => {
+    const cell = (/** @type {Night} */ x, /** @type {number} */ i) => {
+      const kind = x.evenings[i].length
+        ? x.r.status === "closed"
+          ? "closed"
+          : "held"
+        : x.maybe[i].length
+          ? "maybe"
+          : "";
+      const text = glued(allTimes(kind === "maybe" ? x.maybe[i] : x.evenings[i]));
+      const more = kind === "maybe" ? ` <span class="sr-only">(${escaped(sometimes)})</span>` : "";
+      return `<td${kind ? ` class="${kind}"><span>${escaped(text)}${more}</span>` : ">"}</td>`;
+    };
+    const row = (/** @type {Night} */ x) => {
+      const any = x.evenings.some((s) => s.length) || x.maybe.some((s) => s.length);
+      const plan = x.rows.map((r) => `${words.days(r)} ${glued(allTimes(r.sessions))}`).join("; ");
+      return `<tr><th scope="row"><a href="${resortHref(x.r)}">${escaped(x.r.name)}</a>${note(x.r)}${any ? "" : `<span class="meta">${escaped(plan)}</span>`}</th>${evenings.map((_, i) => cell(x, i)).join("")}</tr>`;
+    };
+    const regions = byRegion ? words.regionsOf(list.map((x) => x.r)) : [];
+    const groups =
+      regions.length > 1
+        ? regions.map(
+            (region) =>
+              `<tbody><tr class="region"><th scope="rowgroup" colspan="${EVENINGS + 1}">${escaped(region || noRegion)}</th></tr>${list
+                .filter((x) => (x.r.region ?? "") === region)
+                .map(row)
+                .join("")}</tbody>`,
+          )
+        : [`<tbody>${list.map(row).join("")}</tbody>`];
+    const heads = evenings.map(
+      ({ date: on }, i) =>
+        `<th scope="col"><span>${escaped(words.weekday(on).replace(/\.$/, ""))}</span> <span class="on">${escaped(words.numeric(on))}</span>${i ? "" : ` <span class="sr-only">(${escaped(t("Today"))})</span>`}</th>`,
+    );
+    return `<div class="table-wrap"><table class="week"><thead><tr><th scope="col">${escaped(t("Resort"))}</th>${heads.join("")}</tr></thead>${groups.join("")}</table></div>`;
+  };
+  const noRegion = t("Other resorts");
+  // What the cells' looks mean, for those there are.
+  const legend = (/** @type {Night[]} */ list) => {
+    const kinds = [
+      list.some((x) => x.r.status === "closed" && x.evenings.flat().length) ? ["closed", closedText] : null,
+      list.some((x) => x.maybe.some((s, i) => s.length && !x.evenings[i].length)) ? ["maybe", sometimes] : null,
+    ].filter((kind) => kind !== null);
+    return kinds.length
+      ? `<p class="legend">${kinds.map(([kind, text]) => `<span class="${kind}">${escaped(text)}</span>`).join("")}</p>`
+      : "";
+  };
+
   const allCountries = t("Night skiing by country");
-  const countriesCard = () =>
-    card(
-      "countries",
-      escaped(allCountries),
-      `<ul class="by-country">${codes
-        .filter((c) => EVENING_COUNTRIES.includes(c))
+  const everyResort = t("Every resort, evening by evening");
+  const cards = code
+    ? here.length
+      ? [card("resorts", escaped(everyResort), legend(here), week(here, true))]
+      : []
+    : codes
+        .filter((c) => !EVENING_COUNTRIES.includes(c))
         .map((c) => {
           const list = here.filter((x) => x.r.country === c);
-          return `<li><a href="${PATHS.path(language, c)}">${flag(c)}<b>${escaped(countryName(c))}</b></a> <span class="muted">${escaped(t("this evening {open} of {n}", { open: counted(list, 0).length, n: list.length }))}</span></li>`;
-        })
-        .join("")}</ul>`,
+          return card(c, `${flag(c)}${escaped(countryName(c))}`, legend(list), week(list, false));
+        });
+  if (!code)
+    cards.unshift(
+      card(
+        "countries",
+        escaped(allCountries),
+        `<ul class="by-country">${codes
+          .filter((c) => EVENING_COUNTRIES.includes(c))
+          .map((c) => {
+            const list = here.filter((x) => x.r.country === c);
+            return `<li><a href="${PATHS.path(language, c)}">${flag(c)}<b>${escaped(countryName(c))}</b> <span class="muted">${escaped(t("this evening {open} of {n}", { open: counted(list, 0).length, n: list.length }))}</span></a></li>`;
+          })
+          .join("")}</ul>`,
+      ),
     );
-  const noRegion = t("Other resorts");
-  const regions = words.regionsOf(here.map((x) => x.r));
-  const cards = code
-    ? [
-        tonightCard,
-        eveningsCard,
-        card(
-          "resorts",
-          escaped(t("Every resort: days, hours and slopes")),
-          ...(regions.length > 1
-            ? regions.map(
-                (region) =>
-                  `<h3>${escaped(region || noRegion)}</h3>\n${plans(here.filter((x) => (x.r.region ?? "") === region)).replace(/<span class="meta">[^<]*<\/span>/g, "")}`,
-              )
-            : [here.length ? plans(here) : `<p>${escaped(none)}</p>`]),
-        ),
-      ]
-    : [
-        countriesCard(),
-        eveningsCard,
-        ...codes
-          .filter((c) => !EVENING_COUNTRIES.includes(c))
-          .map((c) =>
-            card(
-              c,
-              `${flag(c)}${escaped(countryName(c))}`,
-              plans(here.filter((x) => x.r.country === c)).replaceAll(flag(c), ""),
-            ),
-          ),
-      ];
 
   const faq = [
     [
@@ -291,8 +347,11 @@ export function eveningPage(language, code, strings, { today, updated, nights },
     words,
     updated,
     name: t("Night skiing"),
+    heading,
     title,
     answer,
+    look: "night",
+    top,
     cards,
     faq,
     byCountry: allCountries,

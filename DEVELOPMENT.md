@@ -579,12 +579,20 @@ with every data update, as plain HTML in the holiday pages' template (`scripts/h
 each resort's own file: `hours.sessions` of the kind `evening` and `night_skiing` (its slopes or lifts), or `sled_runs`,
 which `json/index.json` doesn't have. The timetable is `assets/hours.js`'s, as on the resort page.
 
+The look (`scripts/look.mjs`, `assets/holidays.css`) is shared with the holiday pages: a heading across the window over
+ridges, dark for night skiing. There's no script: the evenings and the toboggan runs' buttons are radio buttons, and
+`:has()` shows what the chosen one names; a browser without it shows everything. A whole row or card is one link, to the
+resort's page. `holidays.css` comes after `style.css` and `resort.css`: check a new class name isn't in them.
+
 Night skiing:
 
 - A resort is listed only when it gives its evening hours; a slope that has lights (`lit`) isn't enough.
 - Tonight counts the resorts open today. One without a report today is listed, marked and not counted. On the next
   evenings a resort closed today is listed last, marked and not counted: its season may not have started. Evenings
-  outside `season`, on a special day and held only sometimes (`varies`) aren't listed there.
+  outside `season` and on a special day aren't listed there. Those held only sometimes (`varies`) aren't counted or
+  drawn on the axis: dashed in the week of every resort.
+- A resort with none of the next evenings has its days and hours in words in that week. An evening whose end the resort
+  doesn't give is drawn two hours long, fading out.
 
 Toboggan runs:
 
@@ -592,8 +600,12 @@ Toboggan runs:
   report kept from the last run: `status_from`, or `fetched_at`), has no mark and isn't counted as open.
 - Hours that are only the report's day's (`report_day`, most of France's) are left out of an older report and for a
   closed run.
-- "In the evening" has the runs with lights or evening hours, and says that lights alone don't mean it's open. The longest
-  are those from 500 m, so that children's areas aren't among them.
+- "For the evening" shows the runs with lights or evening hours, and says that lights alone don't mean it's open. The
+  buttons with no run to show are left out, and the first one left is chosen.
+- A run's shape is its line in the ski tiles (`sled`; [Ski tiles](#ski-tiles)), read at build time from the tiles around
+  the resort's point; only when its pieces join. The others are under "Others". Locally the shapes need `--data` with
+  `ski/v1/10/`, else no run has one. They come from OpenStreetMap, credited under the cards.
+- The longest runs (on the page for Europe) are those from 500 m by the resort's own length.
 - The countries without a page of their own are sections of the page for Europe.
 
 Both:

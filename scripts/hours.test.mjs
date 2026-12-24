@@ -161,3 +161,23 @@ test("English has its singular for one run", () => {
 test("the season of a date ends on 31 May", () => {
   assert.deepEqual(["2026-12-23", "2027-05-31", "2027-06-01"].map(seasonOf), ["2026/27", "2026/27", "2027/28"]);
 });
+
+test("a run's shape comes from the map, unless a piece of it is missing there", () => {
+  const line = (from) => Array.from({ length: 8 }, (_, i) => [11 + (from + i) / 1000, 47]);
+  const shape = (...lines) => {
+    const read = files({
+      fetched_at: "2026-12-24T08:20:00+01:00",
+      location: { lat: 47, lon: 11 },
+      sled_runs: [run({})],
+    });
+    const { r } = readSleds(read).sleds[0];
+    const runs = lines.map((c, i) => ({ sled: `${r.country}/${r.id}/${r.sled_runs[0].name}`, osm: i, c }));
+    // The same line in every tile it crosses is drawn once.
+    return readSleds((path) =>
+      path === "ski/v1/meta.json" ? {} : path.startsWith("ski/v1/10/") ? { runs } : read(path),
+    ).sleds[0].shape;
+  };
+  assert.equal(shape(), null);
+  assert.equal(shape(line(0), line(7))?.match(/M/g)?.length, 2);
+  assert.equal(shape(line(0), line(20)), null);
+});
