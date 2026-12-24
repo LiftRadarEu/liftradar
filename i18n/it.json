@@ -507,8 +507,12 @@
   },
   "Phone apps": "App",
   "privacy-apps": {
-    "text": "Le app chiedono l'accesso a internet e, se lo consenti, alla tua posizione, che usano per la navigazione: per mostrare dove sei sulla mappa. La tua posizione è usata solo sul tuo dispositivo e non viene mai inviata a noi né ad altri; puoi disattivare l'accesso in qualsiasi momento nelle impostazioni del telefono. Le app non hanno accesso ai tuoi contatti, foto o file. Gli store (App Store, Google Play) possono raccogliere propri dati su installazioni e arresti anomali secondo le proprie condizioni.",
-    "en": "b4bfe1c3"
+    "text": "Le app chiedono l'accesso a internet e, se lo consenti, alla tua posizione, che usano per la navigazione: per mostrare dove sei sulla mappa e il percorso verso un impianto. La tua posizione è usata solo sui tuoi dispositivi e non viene mai inviata a noi né ad altri; puoi disattivare l'accesso in qualsiasi momento nelle impostazioni del telefono. Le app non hanno accesso ai tuoi contatti, foto o file. Gli store (App Store, Google Play) possono raccogliere propri dati su installazioni e arresti anomali secondo le proprie condizioni.",
+    "en": "ca653e22"
+  },
+  "privacy-watch": {
+    "text": "Se usi LiftRadar su un orologio Wear OS, il telefono e l'orologio si inviano a vicenda ciò che l'orologio mostra: la località in cui ti trovi o la tua prima preferita, il percorso verso un impianto e, quando chiedi un nuovo percorso sull'orologio, la posizione dell'orologio. Tutto passa solo tra i tuoi dispositivi, tramite Wear OS di Google: via Bluetooth o, quando sono lontani, tramite i server di Google, con crittografia end-to-end. Noi non lo riceviamo. L'orologio usa la propria posizione solo mentre segue un percorso verso un impianto.",
+    "en": "101c81b0"
   },
   "Your rights": "I tuoi diritti",
   "privacy-rights": {
@@ -1211,7 +1215,7 @@
   "Now · forecast for {time}": "Ora · previsione per le {time}",
   "New snow in 7 days": "Neve fresca in 7 giorni",
   "Vert.|short": "Disl.",
-  "LiftRadar: the website liftradar.eu and the Android and iOS apps. Effective 17 December 2026.": "LiftRadar: il sito liftradar.eu e le app per Android e iOS. In vigore dal 17 dicembre 2026.",
+  "LiftRadar: the website liftradar.eu and the Android, Wear OS and iOS apps. Effective 24 December 2026.": "LiftRadar: il sito liftradar.eu e le app per Android, Wear OS e iOS. In vigore dal 24 dicembre 2026.",
   "Visit statistics": "Statistiche delle visite",
   "privacy-statistics": {
     "text": "Per sapere quali pagine vengono usate e quanto velocemente si caricano, il sito usa <a href=\"https://www.cloudflare.com/web-analytics/\">Cloudflare Web Analytics</a>. Su ogni pagina che apri, uno script di Cloudflare invia l'indirizzo della pagina, la pagina da cui arrivi, il tuo browser e il tipo di dispositivo, il tuo paese e quanto ha impiegato la pagina a caricarsi. Non usa cookie né nulla di salvato sul tuo dispositivo, non ti assegna alcun identificativo e non ti segue su altri siti. Vediamo solo totali, come le visite per pagina o per paese. La base giuridica è il nostro legittimo interesse a sapere come viene usato il sito (art. 6, par. 1, lett. f GDPR). Un blocco dei contenuti ferma lo script; il sito funziona allo stesso modo senza. Le app non hanno statistiche di questo tipo.",

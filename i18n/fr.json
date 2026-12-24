@@ -507,8 +507,12 @@
   },
   "Phone apps": "Applications",
   "privacy-apps": {
-    "text": "Les applications demandent l'accès à internet et, si vous l'autorisez, à votre position, qu'elles utilisent pour la navigation : pour montrer où vous êtes sur la carte. Votre position n'est utilisée que sur votre appareil et n'est jamais envoyée ni à nous ni à personne d'autre ; vous pouvez couper cet accès à tout moment dans les réglages de votre téléphone. Les applications n'ont pas accès à vos contacts, photos ou fichiers. Les magasins d'applications (App Store, Google Play) peuvent collecter leurs propres données sur les installations et les plantages selon leurs propres conditions.",
-    "en": "b4bfe1c3"
+    "text": "Les applications demandent l'accès à internet et, si vous l'autorisez, à votre position, qu'elles utilisent pour la navigation : pour montrer où vous êtes sur la carte et l'itinéraire vers une remontée. Votre position n'est utilisée que sur vos propres appareils et n'est jamais envoyée ni à nous ni à personne d'autre ; vous pouvez couper cet accès à tout moment dans les réglages de votre téléphone. Les applications n'ont pas accès à vos contacts, photos ou fichiers. Les magasins d'applications (App Store, Google Play) peuvent collecter leurs propres données sur les installations et les plantages selon leurs propres conditions.",
+    "en": "ca653e22"
+  },
+  "privacy-watch": {
+    "text": "Si vous utilisez LiftRadar sur une montre Wear OS, le téléphone et la montre s'envoient ce que la montre affiche : la station où vous êtes ou votre première favorite, l'itinéraire vers une remontée et, quand vous demandez un nouvel itinéraire sur la montre, la position de la montre. Ces données ne circulent qu'entre vos propres appareils, par Wear OS de Google : en Bluetooth ou, quand ils sont éloignés l'un de l'autre, par les serveurs de Google, avec un chiffrement de bout en bout. Nous ne les recevons pas. La montre n'utilise sa position que pendant qu'elle suit un itinéraire vers une remontée.",
+    "en": "101c81b0"
   },
   "Your rights": "Vos droits",
   "privacy-rights": {
@@ -1211,7 +1215,7 @@
   "Now · forecast for {time}": "Maintenant · prévision pour {time}",
   "New snow in 7 days": "Neige fraîche en 7 jours",
   "Vert.|short": "Dén.",
-  "LiftRadar: the website liftradar.eu and the Android and iOS apps. Effective 17 December 2026.": "LiftRadar : le site liftradar.eu et les applications Android et iOS. En vigueur depuis le 17 décembre 2026.",
+  "LiftRadar: the website liftradar.eu and the Android, Wear OS and iOS apps. Effective 24 December 2026.": "LiftRadar : le site liftradar.eu et les applications Android, Wear OS et iOS. En vigueur depuis le 24 décembre 2026.",
   "Visit statistics": "Statistiques de visite",
   "privacy-statistics": {
     "text": "Pour savoir quelles pages sont utilisées et à quelle vitesse elles se chargent, le site utilise <a href=\"https://www.cloudflare.com/web-analytics/\">Cloudflare Web Analytics</a>. Sur chaque page que vous ouvrez, un script de Cloudflare envoie l'adresse de la page, la page d'où vous venez, votre navigateur et votre type d'appareil, votre pays et le temps de chargement de la page. Il n'utilise ni cookies ni rien de stocké sur votre appareil, ne vous attribue aucun identifiant et ne vous suit pas sur d'autres sites. Nous ne voyons que des totaux, comme les visites par page ou par pays. La base légale est notre intérêt légitime à savoir comment le site est utilisé (art. 6, par. 1, point f du RGPD). Un bloqueur de contenu arrête le script ; le site fonctionne de la même façon sans lui. Les applications n'ont pas de telles statistiques.",
