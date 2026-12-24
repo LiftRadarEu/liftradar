@@ -34,6 +34,22 @@ export function mapButton(onMap, key, name) {
   return button;
 }
 
+/**
+ * The point halfway along a line, by its length (a lift can be its two ends alone), and that length in metres.
+ * @param {number[][]} line
+ */
+function halfway(line) {
+  const points = line.map(([lon, lat]) => new maplibregl.LngLat(lon, lat));
+  const steps = points.slice(1).map((point, i) => point.distanceTo(points[i]));
+  const length = steps.reduce((sum, step) => sum + step, 0);
+  let left = length / 2;
+  let i = 0;
+  while (i < steps.length - 1 && left > steps[i]) left -= steps[i++];
+  const [a, b] = [points[i], points[i + 1] ?? points[i]];
+  const share = steps[i] ? left / steps[i] : 0;
+  return { at: new maplibregl.LngLat(a.lng + (b.lng - a.lng) * share, a.lat + (b.lat - a.lat) * share), length };
+}
+
 // A lift or piste picked in a list: a wide glowing band under its line, which pulses as it's picked, the line itself
 // drawn again over all the others in the accent colour (on a casing), its name by it, and the map moved onto it.
 // From the features of every tile loaded (skiLayers), not those the map has in view: one picked out of view
@@ -47,6 +63,8 @@ const BAND_WIDTH = 18;
 const PULSE_MS = 1400;
 // How much of the map's own place has to be in view for the map to be there rather than pinned.
 const PLACE_SEEN = 0.6;
+// The map's buttons at its right edge, with their margins.
+const BUTTONS_WIDTH = 50;
 const NONE = keyed("");
 function pickOnMap(map, container, features) {
   if (!features) return null;
@@ -103,7 +121,14 @@ function pickOnMap(map, container, features) {
   const setFilter = (filter) => {
     for (const id of layers) map.setFilter(id, filter);
   };
-  const tag = new maplibregl.Popup({ closeButton: false, closeOnClick: false, className: "map-tip", offset: 10 });
+  const tag = new maplibregl.Popup({
+    closeButton: false,
+    closeOnClick: false,
+    className: "map-tip",
+    offset: 10,
+    // Clear of the map's buttons on the right.
+    padding: { top: 0, bottom: 0, left: 0, right: BUTTONS_WIDTH },
+  });
   // The band swells and settles twice as it's picked, so the eye finds it.
   let pulse = 0;
   const swell = () => {
@@ -167,18 +192,21 @@ function pickOnMap(map, container, features) {
       const lines = all().filter((f) => keys(f).includes(key));
       for (const f of lines) bounds.extend(geometryBounds(f.geometry));
       if (bounds.isEmpty()) return;
-      map.fitBounds(bounds, { padding: pinned ? 45 : 60, maxZoom: 14 });
+      const space = pinned ? 45 : 60;
+      const padding = { top: space, bottom: space, left: space, right: space + BUTTONS_WIDTH / 2 };
+      map.fitBounds(bounds, { padding, maxZoom: 14 });
       // Its name at the middle of its longest line (a piste can be many pieces), once the map is there.
-      const line = lines
-        .filter((f) => f.geometry.type === "LineString")
-        .sort((a, b) => b.geometry.coordinates.length - a.geometry.coordinates.length)[0];
+      const [line] = lines
+        .flatMap((f) =>
+          f.geometry.type === "LineString" ? [{ ...halfway(f.geometry.coordinates), p: f.properties }] : [],
+        )
+        .sort((a, b) => b.length - a.length);
+      // One drawn only as an area has no line: the middle of it all.
+      const p = line?.p ?? lines[0].properties ?? {};
       map.once("moveend", () => {
         swell();
-        if (!line) return;
-        const c = /** @type {import("geojson").LineString} */ (line.geometry).coordinates;
-        const p = line.properties ?? {};
         tag
-          .setLngLat(/** @type {[number, number]} */ (c[Math.floor(c.length / 2)].slice(0, 2)))
+          .setLngLat(line?.at ?? bounds.getCenter())
           .setDOMContent(el("b", {}, p.name || p.ref || p.kind))
           .addTo(map);
       });

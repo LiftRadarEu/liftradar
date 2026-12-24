@@ -179,7 +179,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
       ].join("");
       return p.to < today
         ? `<li class="over"><div>${about}</div></li>`
-        : `<li><a href="finder.html?from=${from}&amp;to=${to}&amp;country=${finderCountries}">${about}<span class="period-find">${escaped(t("Find a resort for these dates"))} →</span></a></li>`;
+        : `<li><a href="finder.html?from=${from}&amp;to=${to}&amp;country=${finderCountries}">${about}<span class="period-find">${escaped(t("Find a resort for these dates"))}&nbsp;→</span></a></li>`;
     });
     return [
       homes.length > 1 ? `<h3>${flag(code)}${escaped(countryName(code))}</h3>` : "",
@@ -319,7 +319,6 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
       "</section>",
     ),
     '<div class="stack">',
-    ...sections,
     '<section class="card crowds" id="crowds" aria-labelledby="crowds-title">',
     `<h2 id="crowds-title">${escaped(t("When the slopes are busiest: school holidays across Europe"))}</h2>`,
     `<p class="meta">${escaped(t("Week by week, whose schools are off. The Alps are busiest when several countries' holidays meet."))}</p>`,
@@ -330,6 +329,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
       ? `<p class="meta">${escaped(t("{countries}: only some regions; the others have other dates or no break then.", { countries: partial.join(", ") }))}</p>`
       : "",
     "</section>",
+    ...sections,
     '<section class="card faq" id="faq" aria-labelledby="faq-title">',
     `<h2 id="faq-title">${escaped(t("Questions"))}</h2>`,
     ...faq.map(([q, a]) => `<h3>${escaped(q)}</h3>\n<p>${escaped(a)}</p>`),
