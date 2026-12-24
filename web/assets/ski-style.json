@@ -12,6 +12,8 @@
       "piste-blue": "#1f6fd1",
       "piste-red": "#d62828",
       "piste-black": "#111",
+      "piste-black-edge": "#fff",
+      "piste-black-outline": "rgba(0, 0, 0, 0)",
       "piste-other": "#777",
       "off-piste": "#ef8a00",
       "nordic": "#7a5cc7",
@@ -32,7 +34,9 @@
       "piste-green": "#2e9e3f",
       "piste-blue": "#1f6fd1",
       "piste-red": "#d62828",
-      "piste-black": "#eee",
+      "piste-black": "#111",
+      "piste-black-edge": "rgba(255, 255, 255, 0.55)",
+      "piste-black-outline": "rgba(255, 255, 255, 0.55)",
       "piste-other": "#777",
       "off-piste": "#ef8a00",
       "nordic": "#7a5cc7",
@@ -106,6 +110,13 @@
       "@off-piste",
       ["let", "difficulty", ["coalesce", ["get", "difficulty"], ""], "@pisteColor"]
     ],
+    "blackPiste": [
+      "all",
+      "@downhill",
+      ["match", ["coalesce", ["get", "difficulty"], ""], ["advanced", "expert"], true, false]
+    ],
+    "sharedBlack": ["match", ["coalesce", ["get", "shared"], ""], ["advanced", "expert"], true, false],
+    "runCasing": ["case", "@blackPiste", "@piste-black-edge", "@casing"],
     "runDashed": ["any", "@offPiste", ["all", ["!", "@downhill"], ["!=", "@look", "open"]], "@tunnel", "@closed"],
     "runBase": ["*", "@fade", ["case", "@downhill", 0.9, 0.7], ["case", "@tunnel", 0.55, 1]],
     "runOpacity": ["*", "@runBase", "@lookOpacity"],
@@ -167,6 +178,26 @@
       "paint": { "fill-color": "@runColor", "fill-opacity": ["*", "@runOpacity", 0.2] }
     },
     {
+      "id": "ski-runs-black",
+      "type": "line",
+      "source": "ski-runs",
+      "minzoom": 11,
+      "filter": [
+        "all",
+        "@isLine",
+        "@downhill",
+        ["!", "@offPiste"],
+        ["!", "@unlisted"],
+        ["any", "@sharedBlack", ["all", "@blackPiste", ["!=", "@look", "open"]]]
+      ],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": {
+        "line-color": "@piste-black-outline",
+        "line-opacity": "@runOpacity",
+        "line-width": ["+", "@runWidth", ["case", "@sharedBlack", 5, 2]]
+      }
+    },
+    {
       "id": "ski-runs-shared",
       "type": "line",
       "source": "ski-runs",
@@ -186,7 +217,7 @@
       "minzoom": 11,
       "filter": ["all", "@isLine", ["==", "@look", "open"]],
       "layout": { "line-cap": "round", "line-join": "round" },
-      "paint": { "line-color": "@casing", "line-opacity": "@runBase", "line-width": ["+", "@runWidth", 3] }
+      "paint": { "line-color": "@runCasing", "line-opacity": "@runBase", "line-width": ["+", "@runWidth", 3] }
     },
     {
       "id": "ski-runs",
