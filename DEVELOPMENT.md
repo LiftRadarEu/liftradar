@@ -537,8 +537,8 @@ A language can have a page about its countries' school winter holidays (`/pl/fer
 `/nl/voorjaarsvakantie`, the Netherlands' and Belgium's; `/fr/vacances-d-hiver`, France's, Belgium's and
 Switzerland's; `/it/settimana-bianca`, Italy's Carnevale and Easter; `/es/semana-blanca`, Spain's semana blanca and
 Semana Santa; `/half-term-skiing`, the UK's half term, with dates as written there): when they
-are, region by region, and where the snow is for them now, in the countries its people go to ski, with every country's
-holidays week by week (when the slopes are busiest) and three questions answered. It's for the searches around the
+are, region by region, then every country's holidays week by week (when the slopes are busiest), where the snow is for
+them now, in the countries its people go to ski, and three questions answered. It's for the searches around the
 holidays ("ferie 2027 gdzie jest śnieg"), which a country page doesn't answer.
 
 `scripts/holiday-dates.mjs` holds what's set by hand: each country's holidays in the season (`HOLIDAYS`: the periods
@@ -579,8 +579,8 @@ with every data update, as plain HTML in the holiday pages' template (`scripts/h
 each resort's own file: `hours.sessions` of the kind `evening` and `night_skiing` (its slopes or lifts), or `sled_runs`,
 which `json/index.json` doesn't have. The timetable is `assets/hours.js`'s, as on the resort page.
 
-The look (`scripts/look.mjs`, `assets/holidays.css`) is shared with the holiday pages: a heading across the window over
-ridges, dark for night skiing. There's no script: the evenings and the toboggan runs' buttons are radio buttons, and
+The look (`scripts/look.mjs`, `assets/holidays.css`) is shared with the holiday pages: a heading across the window,
+dark for night skiing. There's no script: the evenings and the toboggan runs' buttons are radio buttons, and
 `:has()` shows what the chosen one names; a browser without it shows everything. A whole row or card is one link, to the
 resort's page. `holidays.css` comes after `style.css` and `resort.css`: check a new class name isn't in them.
 

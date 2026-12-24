@@ -95,6 +95,8 @@
 /* A period's state: on now, next, or over. */
 .state {
   display: inline-block;
+  /* resort.css has a narrow column of this name. */
+  width: auto;
   margin-left: 6px;
   padding: 1px 8px;
   border-radius: 999px;
@@ -162,8 +164,8 @@
   background: color-mix(in srgb, var(--accent) 5%, transparent);
 }
 
-/* The look the pages share (scripts/look.mjs): the heading across the whole window, over ridges at its foot; dark for
-   the night skiing pages (.night), a snowy sky for the others. The colours are set on what's in it, so that the site's
+/* The look the pages share (scripts/look.mjs): the heading across the whole window; dark for the
+   night skiing pages (.night), a snowy sky for the others. The colours are set on what's in it, so that the site's
    header and the links in it follow. */
 .look {
   --evening: #4b3f9e;
@@ -175,9 +177,6 @@
   --hero: #dbe8f6;
   --lamp: var(--accent);
   --on-lamp: var(--bg);
-  --ridge-1: #c6d9ee;
-  --ridge-2: #b0cbe8;
-  --ridge-3: #f8fbff;
 }
 @media (prefers-color-scheme: dark) {
   .look {
@@ -187,16 +186,10 @@
   }
   .snow {
     --hero: #1f3f66;
-    --ridge-1: #2b4e79;
-    --ridge-2: #375c89;
-    --ridge-3: #7896bb;
   }
 }
 .night {
   --hero: #14224a;
-  --ridge-1: #1d3063;
-  --ridge-2: #27407c;
-  --ridge-3: #34539a;
   --lamp: #ffd98a;
   --on-lamp: #14224a;
 }
@@ -232,34 +225,18 @@
 }
 .hero {
   position: relative;
-  padding-bottom: 96px;
+  padding-bottom: 28px;
 }
 /* The colour behind the heading, up over the site's header to the top of the page. */
-.hero::before,
-.hero .ridge {
+.hero::before {
+  content: "";
   position: absolute;
   z-index: -1;
   left: calc(50% - 50vw);
   width: 100vw;
-}
-.hero::before {
-  content: "";
   top: -400px;
   bottom: 0;
   background: var(--hero);
-}
-.hero .ridge {
-  bottom: 0;
-  height: 80px;
-}
-.ridge path:nth-child(1) {
-  fill: var(--ridge-1);
-}
-.ridge path:nth-child(2) {
-  fill: var(--ridge-2);
-}
-.ridge path:nth-child(3) {
-  fill: var(--ridge-3);
 }
 .hero h2 {
   margin-top: 28px;
@@ -917,9 +894,17 @@
   }
   .holidays .school-weeks tbody th {
     font-size: 0.8rem;
+    line-height: 1.2;
+    white-space: normal;
   }
-  .holidays .school-weeks thead th {
-    font-size: 0.6rem;
+  /* No room for every week's date: one in three, over the weeks after it. */
+  .holidays .school-weeks thead th:not(:first-child) {
+    font-size: 0.68rem;
+    text-align: left;
+    white-space: nowrap;
+  }
+  .holidays .school-weeks thead th:not(:first-child, :nth-child(3n + 2)) {
+    color: transparent;
   }
 }
 
