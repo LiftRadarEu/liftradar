@@ -1,6 +1,7 @@
 // The resort page's weather card (resort.html, with resort.js): Open-Meteo's forecast.
 
-// Weather: Open-Meteo's forecast (json/<country>/<id>.weather.json, experimental), at the resort's top or bottom.
+// Weather: Open-Meteo's forecast (json/<country>/<id>.weather.json, experimental), at the resort's top, bottom and,
+// in large ones, middle.
 // WMO weather codes, as Open-Meteo gives them, grouped into what an icon can tell apart.
 
 import { weatherPath } from "./data.js";
@@ -247,9 +248,10 @@ function dayList(days, most) {
 }
 
 // The week in a sentence or two: the day with the most snow, and the days windy at the top, whichever point is shown:
-// that's where the lifts may stop.
-/** @param {ReturnType<typeof dayFacts>[]} week @param {ReturnType<typeof dayFacts>[]} topWeek */
-function weekSummary(week, topWeek) {
+// that's where the lifts may stop. It says so, as the days' table has the shown point's gusts; atTop: false for a resort
+// with one point, whose top isn't known.
+/** @param {ReturnType<typeof dayFacts>[]} week @param {ReturnType<typeof dayFacts>[]} topWeek @param {boolean} atTop */
+function weekSummary(week, topWeek, atTop) {
   const when = (/** @type {ReturnType<typeof dayFacts>} */ f) =>
     // Mid-sentence, as the language writes it: "Mon" in English and German, "pon." in Polish.
     f.today ? t("today") : `${forecastDate(f.d.date, { weekday: "short" })} ${f.date}`;
@@ -264,10 +266,12 @@ function weekSummary(week, topWeek) {
     ...(windy.length
       ? [
           el("br", {}),
-          t("Strong wind (gusts above {speed} km/h):", { speed: WINDY_KMH }),
+          atTop
+            ? t("Strong wind at the top (gusts above {speed} km/h):", { speed: WINDY_KMH })
+            : t("Strong wind (gusts above {speed} km/h):", { speed: WINDY_KMH }),
           " ",
           el("b", {}, new Intl.ListFormat(LANG).format(windy.map(when))),
-          ` – ${t("lifts at the top may stop")}`,
+          ` – ${atTop ? t("lifts there may stop") : t("lifts at the top may stop")}`,
         ]
       : []),
   );
@@ -288,7 +292,7 @@ function forecastDays(point, top) {
     const most = Math.max(1, ...shown.map((f) => f.snow));
     return [dayTable(shown, most), dayList(shown, most)];
   };
-  const parts = [weekSummary(week, factsOf(top).slice(0, SURE_DAYS)), ...block(week)];
+  const parts = [weekSummary(week, factsOf(top).slice(0, SURE_DAYS), top.name === "top"), ...block(week)];
   if (later.length) {
     const more = el(
       "div",

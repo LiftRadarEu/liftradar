@@ -39,8 +39,8 @@ forecast is asked for that place, at the median elevation.
 ### What's shown
 
 - **`middle` is the default** where there is one; otherwise the top, as now. The order stays top, middle, bottom.
-- **The wind warning stays on the top's gusts**, whichever point is chosen: it says "lifts at the top may stop", and the
-  middle's weaker gusts would hide it. The gusts in the days' table are the chosen point's.
+- **The wind warning stays on the top's gusts**, whichever point is chosen, the bottom too: the lifts there may stop, and the
+  weaker gusts lower down would hide it. It says "at the top", as the gusts in the days' table are the chosen point's.
 - **The week's snow outside the forecast card** (a closed resort's card, the app's Overview) uses the default point too, so
   one page doesn't give two different numbers.
 - **The trip finder stays on the top** (and the bottom for kids): its scores and test cases don't change.

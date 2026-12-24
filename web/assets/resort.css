@@ -852,8 +852,9 @@ td .moon {
 .points button small {
   font-weight: 500;
 }
-/* Bottom, middle and top on a phone: the height under the name, for the three to fit. */
-@media (max-width: 560px) {
+/* Bottom, middle and top where the card is narrow, on a phone and in two columns just above 860px: the height under
+   the name, for the three to fit. */
+@media (max-width: 920px) {
   .points:has(button:nth-child(3)) button {
     padding: 4px 10px;
     border-radius: 14px;
