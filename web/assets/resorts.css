@@ -264,6 +264,15 @@ button.compare-toggle:focus-visible {
   margin-top: 12px;
   font-size: 0.9rem;
 }
+/* Searching on a phone (raiseOnFocus() in dom.js), only the box and the count stay over the results: the filters would
+   push them under the keyboard. */
+.tools.searching {
+  scroll-margin-top: 10px;
+}
+.tools.searching > :not(.search, #count, .outside),
+.tools.searching ~ .more-filters {
+  display: none;
+}
 .search {
   position: relative;
   flex: 1 1 16rem;

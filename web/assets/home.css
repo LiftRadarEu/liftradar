@@ -196,7 +196,8 @@ input[type="search"]:focus {
   left: 0;
   right: 0;
   top: calc(100% + 6px);
-  max-height: min(70vh, 480px);
+  /* On a phone, no lower than the keyboard (raiseOnFocus() in dom.js): 76px are the box above and a gap below. */
+  max-height: min(70vh, 480px, calc(var(--visible, 100vh) - 76px));
   overflow-y: auto;
   margin: 0;
   padding: 6px;

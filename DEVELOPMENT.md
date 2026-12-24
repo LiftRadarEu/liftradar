@@ -1089,7 +1089,9 @@ loads before its module. `npm run dev` serves the modules as they are; the build
 The modules several pages share:
 
 - `i18n.js`: the page's language, its translations (`t()`), dates (`viennaTime()`, `dateFormat()`), country names.
-- `dom.js`: `el()`, and `closeOnOutside()` for a popover.
+- `dom.js`: `el()`, `closeOnOutside()` for a popover, and `raiseOnFocus()` for the home page's and the table's search on
+  a phone: tapped, it goes to the top of the window, so the results show above the keyboard (the table's filters hide
+  meanwhile, and come back once the keyboard is put away).
 - `data.js`: the data's addresses and loading them (`loadIndex()`, `loadGroups()`, `loadElevations()`, `SKI_URL`), a
   resort's files and its key (`resortKey()`, "country/id").
 - `pages.js`: the site's own pages' addresses (`resortPage()`, `areaPage()`, `countryPagePath()`, ...), and the back
