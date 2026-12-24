@@ -17,6 +17,7 @@ for lengths.json, which liftradar-fetcher reads as `map_length_m`.
 """
 
 import json
+import math
 import re
 from collections import defaultdict
 from difflib import SequenceMatcher
@@ -95,6 +96,16 @@ def within(value: float, item: dict, limits: tuple[float, float]) -> bool:
     return not stated or limits[0] <= value / stated <= limits[1]
 
 
+def own_pieces(group: list[dict], item: dict) -> list[dict]:
+    """The pieces of a name without those it shares with another route ("Hexenritt, Mondrodelbahn"), when that's
+    nearer the resort's length: OpenSkiData draws a stretch of two runs over each run's own line."""
+    alone = [f for f in group if len(parts(f)) < 2]
+    if not (stated := item.get("length_m")) or not alone:
+        return group
+    off = lambda lines: abs(math.log(max(length(lines), 1) / stated))
+    return alone if off(alone) < off(group) else group
+
+
 def candidates(items: list[dict], lines: list[dict], place: set[str]) -> list[tuple[float, int, list[dict]]]:
     """(score, the item's index, its lines) of every pair that fits by name or number."""
     named = defaultdict(list)  # (number, name) -> the pieces
@@ -106,7 +117,8 @@ def candidates(items: list[dict], lines: list[dict], place: set[str]) -> list[tu
     found = []
     for i, item in enumerate(items):
         mine = leading_number(item["name"]) or ""
-        for (number, part), group in named.items():
+        for (number, part), pieces in named.items():
+            group = own_pieces(pieces, item)
             if mine and number and mine != number:
                 continue
             fit = name_fit(item["name"], part, place)

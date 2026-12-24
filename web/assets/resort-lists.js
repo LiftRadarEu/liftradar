@@ -6,7 +6,7 @@ import { dash, pair, present } from "./format.js";
 import { t } from "./i18n.js";
 import { LIFT_TYPE, liftIcon } from "./lifts.js";
 import { MOON } from "./resort-hours.js";
-import { mapItems } from "./resort-map.js";
+import { mapButton, mapItems } from "./resort-map.js";
 import { SLOPE_BLACK, snowCondition } from "./status.js";
 import { liftLoader, meter } from "./widgets.js";
 /** @import { MapItems } from "./resort-map.js" */
@@ -209,9 +209,7 @@ function itemName(d, item, ...before) {
   const key = `${d.country}/${d.id}/${item.id}`;
   mapItems.then((onMap) => {
     if (!onMap?.items.has(key)) return;
-    const button = el("button", { type: "button", class: "on-map", "aria-pressed": "false" }, item.name);
-    button.addEventListener("click", () => onMap.show(key, button));
-    cell.replaceChildren(...before, button, ...after);
+    cell.replaceChildren(...before, mapButton(onMap, key, item.name), ...after);
   });
   return cell;
 }

@@ -5,6 +5,7 @@ import { el } from "./dom.js";
 import { number, present } from "./format.js";
 import { axis, dayRuns, heldOn, hoursOn, localNow, seasonOf, span, timetable, WEEK } from "./hours.js";
 import { dateFormat, LANG, t } from "./i18n.js";
+import { mapButton, mapItems } from "./resort-map.js";
 import { STATUS_LABELS, statusKey } from "./status.js";
 
 /** @typedef {import("./hours.js").AnySession} AnySession */
@@ -155,25 +156,52 @@ function reportDay(r, today) {
   return date === today ? t("Today") : shortDate(date);
 }
 
+/** @param {Resort} r @returns {Promise<ResortDetails | null>} */
+const loadDetails = (r) =>
+  r.details
+    ? fetch(`/${r.details}`)
+        .then((response) => (response.ok ? response.json() : null))
+        .catch(() => null)
+    : Promise.resolve(null);
+
+// The night skiing's slopes or lifts as buttons that show them on the map, once it has drawn: those the resort's list
+// has by the same name, and the map too.
+/** @param {Resort} r @param {"slopes" | "lifts"} list @param {HTMLElement[]} places @param {ResortDetails | null} given */
+async function placesOnMap(r, list, places, given) {
+  const onMap = await mapItems;
+  if (!onMap) return;
+  const details = given ?? (await loadDetails(r));
+  for (const place of places) {
+    const name = place.textContent ?? "";
+    const key = (details?.[list] ?? [])
+      .filter((item) => item.name.toLowerCase() === name.toLowerCase())
+      .map((item) => `${r.country}/${r.id}/${item.id}`)
+      .find((id) => onMap.items.has(id));
+    if (key) place.replaceChildren(mapButton(onMap, key, name));
+  }
+}
+
 // Where the night skiing is, as the resort names it: its slopes, else its lifts.
-/** @param {Resort} r @param {readonly AnySession[]} sessions */
-function nightSkiing(r, sessions) {
+/** @param {Resort} r @param {readonly AnySession[]} sessions @param {ResortDetails | null} details */
+function nightSkiing(r, sessions, details) {
   const night = r.night_skiing;
   if (!night || !sessions.some((s) => s.kind === "evening")) return "";
   const slopes = night.slopes ?? [];
   const names = slopes.length ? slopes : (night.lifts ?? []);
+  const places = names.map((name) => el("span", { class: "place" }, name));
+  placesOnMap(r, slopes.length ? "slopes" : "lifts", places, details);
   const moon = el("span", { class: "moon", "aria-hidden": "true" });
   moon.innerHTML = MOON;
   return el(
     "p",
     { class: "special night" },
     el("b", {}, moon, slopes.length ? t("Night skiing on the slopes:") : t("Night skiing at the lifts:")),
-    ...names.map((name) => el("span", { class: "place" }, name)),
+    ...places,
   );
 }
 
-/** @param {Resort} r */
-export function hoursCard(r) {
+/** @param {Resort} r @param {ResortDetails | null} [details] the page's, when it was built with them */
+export function hoursCard(r, details = null) {
   const { hours } = r;
   if (!hours) return null;
   const now = localNow(r.country);
@@ -197,7 +225,7 @@ export function hoursCard(r) {
       : "",
     scale(axis(sessions)),
     ...table(sessions, axis(sessions), now, reportDay(r, now.date)),
-    nightSkiing(r, sessions),
+    nightSkiing(r, sessions, details),
     special.length
       ? el(
           "p",
@@ -229,10 +257,10 @@ const runSessions = (run, today) =>
   (run.sessions ?? []).filter((s) => (!s.ends || s.ends >= today) && !(run.status === "closed" && s.report_day));
 
 /**
- * @param {NonNullable<Resort["sled_runs"]>[number]} run @param {Axis} hours @param {{ date: string, hour: number }} now
+ * @param {Resort} r @param {NonNullable<Resort["sled_runs"]>[number]} run @param {Axis} hours @param {{ date: string, hour: number }} now
  * @param {string} day the report's
  */
-function sledRun(run, hours, now, day) {
+function sledRun(r, run, hours, now, day) {
   // The resort's length, or else the one measured on the map, with "≈".
   const metres = run.length_m ?? run.map_length_m;
   const facts = [
@@ -242,13 +270,18 @@ function sledRun(run, hours, now, day) {
     run.lit ? t("lit|sledge run") : null,
   ].filter((fact) => fact !== null);
   const sessions = runSessions(run, now.date);
+  const name = el("h3", {}, run.name);
+  mapItems.then((onMap) => {
+    const key = `${r.country}/${r.id}/${run.name}`;
+    if (onMap?.items.has(key)) name.replaceChildren(mapButton(onMap, key, run.name));
+  });
   return el(
     "article",
     { class: "sled-run" },
     el(
       "div",
       { class: "run-head" },
-      el("h3", {}, run.name),
+      name,
       facts.length ? el("span", { class: "run-facts" }, facts.join(" · ")) : "",
       run.status === "unknown"
         ? ""
@@ -270,7 +303,7 @@ export function sledCard(r) {
     (runSessions(run, now.date).length ? 0 : 3) + (run.status === "open" ? 0 : run.status === "unknown" ? 1 : 2);
   const drawn = [...runs]
     .sort((a, b) => rank(a) - rank(b))
-    .map((run) => sledRun(run, hours, now, reportDay(r, now.date)));
+    .map((run) => sledRun(r, run, hours, now, reportDay(r, now.date)));
   const checked = runs.map((run) => run.checked).find((date) => date);
   return el(
     "section",

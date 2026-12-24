@@ -866,7 +866,7 @@ async function render(r, { details = null, weather = null, built = false } = {})
     tiles(r),
     weatherBox,
     ...(counts ? [counts, ...lists] : []),
-    ...[hoursCard(r), sledCard(r)].filter((card) => card !== null),
+    ...[hoursCard(r, details), sledCard(r)].filter((card) => card !== null),
     ...[stations(r.snow.stations), avalanche(r.avalanche)].filter(Boolean),
     el(
       "section",
