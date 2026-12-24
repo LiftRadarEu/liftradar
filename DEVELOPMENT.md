@@ -991,21 +991,20 @@ them.
 
 ## Terrain packs
 
-A few resorts are drawn in 3D on their real land with their real forest (so far Hintertux, Kitzbühel and Špindlerův
-Mlýn): each has a pack, made by liftradar-engine's `tools/alpine/pack.py` (its `docs/alpine-plan.md` says how it works)
+The resorts are drawn in 3D on their real land with their real forest: each has a pack, made by liftradar-engine's `tools/alpine/pack.py` (its `docs/alpine-plan.md` says how it works)
 from Mapterhorn's heights and ESA WorldCover. `assets/scene.js` gives the engine their address (`TERRAIN_URL` in
-`assets/data.js`), and the engine asks there for `<country>/<id>/meta.json`: a 404 (most resorts so far, so it shows in
-the browser's console) means the land as before, from Terrain Tiles. `onInfo` says which it was (`alpine`), for the credits.
+`assets/data.js`), and the engine asks there for `<country>/<id>/meta.json`: a 404 (a resort without a pack) means the land as before, from Terrain Tiles. `onInfo` says which it was (`alpine`), for the credits.
 
 They're served from a Worker of their own, `liftradar-terrain` (`terrain/wrangler.jsonc`, headers in `terrain/_headers`),
 at `https://terrain.liftradar.eu/terrain/v1/` (the domain is attached in Cloudflare by hand: Workers & Pages →
 liftradar-terrain → Settings → Domains & Routes). A file's name has a hash of its content, so it's cached
-for good; only `meta.json` is asked for again. The packs aren't in git. To add one, or make one again, in liftradar-engine:
+for good; only `meta.json` is asked for again. The packs aren't in git. To make them, in liftradar-engine:
 
-1. `python tools/alpine/pack.py <country>/<id> --out <this repo>/_terrain/terrain/v1` (git-ignored). `_terrain/` must hold
-   every pack, as a deploy replaces them all: those there now are listed in `sources.html`.
+1. `python tools/alpine/pack.py --all --out <this repo>/_terrain/terrain/v1` (git-ignored; about 40 minutes for all of
+   them). It makes those that are missing or whose outline has moved, so with the last set there it's quick.
+   `_terrain/` must hold every pack, as a deploy replaces them all.
 2. `cp terrain/_headers _terrain/ && npx wrangler deploy --config terrain/wrangler.jsonc`.
-3. Name the resort in `sources.html` ("Map", Mapterhorn), with any new survey its land comes from (Mapterhorn's
+3. For a country not yet in `sources.html` ("Map", Mapterhorn), add the surveys its land comes from (Mapterhorn's
    [attribution.json](https://download.mapterhorn.com/attribution.json)): their licences ask for it.
 
 ## Ski map style
