@@ -1,7 +1,7 @@
 // The timetable of the lifts' and sledge runs' hours (web/assets/hours.js).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { axis, dayRuns, heldOn, hoursOn, localNow, span, timetable } from "../web/assets/hours.js";
+import { axis, dayRuns, heldOn, hoursOn, localNow, seasonOf, span, timetable } from "../web/assets/hours.js";
 import { readNights } from "./evenings.mjs";
 import { readSleds, sledPage } from "./sledging.mjs";
 
@@ -156,4 +156,8 @@ test("English has its singular for one run", () => {
     readSleds(files({ fetched_at: "2026-12-24T08:20:00+01:00", sled_runs: [run({})] })),
   );
   assert.match(page, /1 toboggan run at a ski resort\. Reported open today: 1\./);
+});
+
+test("the season of a date ends on 31 May", () => {
+  assert.deepEqual(["2026-12-23", "2027-05-31", "2027-06-01"].map(seasonOf), ["2026/27", "2026/27", "2027/28"]);
 });
