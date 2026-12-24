@@ -317,6 +317,12 @@ h1 {
 .pick .dot.black {
   background: #111;
 }
+/* Black stays black in dark mode, with a light edge to keep it apart from the card (as resort.css's .diff). */
+@media (prefers-color-scheme: dark) {
+  .pick .dot {
+    box-shadow: 0 0 0 1px rgb(255 255 255 / 55%);
+  }
+}
 .pick .dot.orange {
   background: #ef8a00;
 }

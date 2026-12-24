@@ -1041,6 +1041,10 @@ where the pistes and lifts start; the site's resort page draws them from further
 in: the lifts' from zoom 12.5 (bold), the downhill pistes' from 13 (not those of areas liftradar has no resort for),
 each its `ref` when it has no name.
 
+Piste colours mean the same in both themes: a black piste is black in dark mode too, with a light edge there that
+keeps it apart from the dark land (`piste-black-edge` in place of an open one's casing, `piste-black-outline`, the
+layer `ski-runs-black`, under the others and those shared with a black one).
+
 The apps put their own roads under the first layer whose id starts with `ski-` (and their town names between the
 ski style and the basemap's labels): keep that prefix on every layer. `node scripts/ski-style-check.mjs` (in `npm run check`) checks every name and that the result is a valid
 style. Keep to expressions MapLibre Native supports as well as MapLibre GL JS, and to the properties `sources`
