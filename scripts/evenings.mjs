@@ -23,6 +23,9 @@ const EVENINGS = 7;
 const NAMED = 3;
 // The hours an evening is drawn from and to, unless one starts earlier or ends later.
 const AXIS = [16, 24];
+// Many resorts give one session from the morning into the evening (Białka: 9:00-22:00): a day that ends then or later
+// has night skiing too.
+const LATE = 19;
 const LINK_TEXT = "Who has it tonight and on the next evenings: {n} resorts, with their days and hours.";
 
 /** @type {import("./subject.mjs").Pages} */
@@ -46,7 +49,14 @@ export const EVENING_COUNTRIES = ["at", "ch", "cz", "de", "fr", "it", "no", "pl"
  */
 
 /** @param {AnySession} s */
-const isEvening = (s) => s.kind === "evening";
+const isLongDay = (s) => s.kind === "day" && (span(s).to ?? 0) >= LATE;
+/** @param {AnySession} s */
+const isEvening = (s) => s.kind === "evening" || isLongDay(s);
+/** An evening's sessions: a long day only without an evening of its own. @param {AnySession[]} sessions */
+const eveningsOf = (sessions) => {
+  const own = sessions.filter((s) => s.kind === "evening");
+  return own.length ? own : sessions.filter(isLongDay);
+};
 
 /**
  * The resorts with evenings from today on, and today: the data's day.
@@ -69,7 +79,7 @@ export function readNights(read) {
       const date = addDays(today, i);
       const inSeason =
         !(r.season?.opens && date < r.season.opens.date) && !(r.season?.closes && date > r.season.closes.date);
-      return inSeason ? (hoursOn(hours, date) ?? []).filter((s) => isEvening(s) && holds(s, date)) : [];
+      return inSeason ? eveningsOf((hoursOn(hours, date) ?? []).filter((s) => holds(s, date))) : [];
     });
     // The ones held only sometimes apart: nobody can count on them.
     const evenings = held.map((sessions) => sessions.filter((s) => !s.varies));
@@ -152,10 +162,10 @@ export function eveningPage(language, code, strings, { today, updated, nights },
   const dayName = (/** @type {number} */ i) => (i ? words.weekday(evenings[i].date) : t("Today"));
 
   // The hours of an evening's axis: from 16 to 24, further when a session needs it. An end the resort doesn't give is
-  // drawn as two hours after the start, fading out.
+  // drawn as two hours after the start, fading out; a long day only from the axis's start.
   const bar = (/** @type {AnySession} */ s) => {
     const { from, to } = span(s);
-    const start = from ?? AXIS[0];
+    const start = isLongDay(s) ? Math.max(from ?? 0, AXIS[0]) : (from ?? AXIS[0]);
     return { from: start, to: to ?? start + 2, openEnd: to === null };
   };
   const bars = here.flatMap((x) => x.evenings.flat().map(bar));
@@ -326,7 +336,7 @@ export function eveningPage(language, code, strings, { today, updated, nights },
     [
       t("Is every resort with night skiing here?"),
       t(
-        "No: only those whose hours we have found, on their own websites or in the reports we read. A slope that has lights isn't enough: we list a resort only when it gives its evening hours.",
+        "No: only those whose hours we have found, on their own websites or in the reports we read. A slope that has lights isn't enough: we list a resort only when it gives evening hours, or runs its lifts until 19:00 or later.",
       ),
     ],
     [

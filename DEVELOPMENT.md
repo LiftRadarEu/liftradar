@@ -576,7 +576,7 @@ Who has night skiing, tonight and on the next evenings: a page for all of Europe
 same (`/toboggan-runs`, `/de/oesterreich/rodelbahnen`, `/pl/austria/tory-saneczkowe`): `SLED_PAGES` and `SLED_COUNTRIES` in
 `scripts/sledging.mjs`. What both share (addresses, head, frame, days and hours in words) is in `scripts/subject.mjs`. The build draws them
 with every data update, as plain HTML in the holiday pages' template (`scripts/holiday.html`, `assets/holidays.css`), from
-each resort's own file: `hours.sessions` of the kind `evening` and `night_skiing` (its slopes or lifts), or `sled_runs`,
+each resort's own file: `hours.sessions` (the evenings) and `night_skiing` (its slopes or lifts), or `sled_runs`,
 which `json/index.json` doesn't have. The timetable is `assets/hours.js`'s, as on the resort page.
 
 The look (`scripts/look.mjs`, `assets/holidays.css`) is shared with the holiday pages: a heading across the window,
@@ -586,7 +586,9 @@ resort's page. `holidays.css` comes after `style.css` and `resort.css`: check a 
 
 Night skiing:
 
-- A resort is listed only when it gives its evening hours; a slope that has lights (`lit`) isn't enough.
+- A resort is listed only when it gives its evening hours: a session of the kind `evening`, or a `day` one that ends at
+  19:00 or later (`LATE`; Białka: 9:00-22:00), on days without an evening session. A long day is written with its whole
+  hours and drawn from the axis's start. A slope that has lights (`lit`) isn't enough.
 - Tonight counts the resorts open today. One without a report today is listed, marked and not counted. On the next
   evenings a resort closed today is listed last, marked and not counted: its season may not have started. Evenings
   outside `season` and on a special day aren't listed there. Those held only sometimes (`varies`) aren't counted or
