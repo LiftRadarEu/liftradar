@@ -6,7 +6,7 @@
 /**
  * @typedef {{ from: string, to: string, regions: Record<string, string> }} Period
  * @typedef {{ periods: Period[], source: string | string[], checked: string, partial?: boolean }} CountryHolidays
- * @typedef {{ slug: string, home: string[], destinations: string[], indexed: boolean, title?: string, heading?: string }} HolidayPage
+ * @typedef {{ slug: string, home: string[], destinations: string[], indexed: boolean, title?: string, heading?: string, card?: string }} HolidayPage
  */
 
 // The season's year, as the pages' titles say it: the holidays of the winter that ends in it.
@@ -921,6 +921,7 @@ export const HOLIDAY_PAGES = {
     destinations: ["fr", "at", "it", "ch", "ad"],
     indexed: true,
     title: "Half term {year}: ski snow conditions and open resorts",
+    card: "Half term {year}",
     heading: "February half term {year} across the UK",
   },
 };

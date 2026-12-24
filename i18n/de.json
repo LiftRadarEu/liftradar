@@ -801,8 +801,6 @@
   "Map of resorts": "Karte der Skigebiete",
   "Lifts, slopes, elevations and the season so far, side by side.": "Lifte, Pisten, Höhenlagen und die bisherige Saison, nebeneinander.",
   "Season in numbers": "Die Saison in Zahlen",
-  "Data for developers": "Daten für Entwickler",
-  "Free JSON files, feeds and an MCP server for AI assistants. No key needed.": "Kostenlose JSON-Dateien, Feeds und ein MCP-Server für KI-Assistenten. Ohne Schlüssel.",
   "How many resorts, lifts and slopes are open, day by day.": "Wie viele Skigebiete, Lifte und Pisten offen sind, Tag für Tag.",
   "Stats →": "Statistik →",
   "All resorts in one table →": "Alle Skigebiete in einer Tabelle →",
@@ -1158,8 +1156,6 @@
   "Set by who's going: change what you like.": "Nach der Reisegruppe eingestellt: ändere, was du willst.",
   "For a day or a week we pick the best days of the next two weeks from tomorrow, by the forecast; a weekend is the next one not yet begun.": "Für einen Tag oder eine Woche wählen wir nach der Prognose die besten Tage der nächsten zwei Wochen ab morgen; ein Wochenende ist das nächste, das noch nicht begonnen hat.",
   "Start over": "Neu beginnen",
-  "Not sure where to go yet?": "Noch nicht sicher, wohin?",
-  "Tell us when, for how long and who's skiing, and we rank the resorts for your trip.": "Sag uns, wann, wie lange und wer fährt, und wir ordnen die Skigebiete für deine Reise.",
   "Beta": "Beta",
   "Metro": "U-Bahn",
   "Metros": "U-Bahnen",
@@ -1352,5 +1348,25 @@
   "Week by week, with the regions": "Woche für Woche, mit den Regionen",
   "Open today|toboggan runs": "Heute geöffnet",
   "Other toboggan runs": "Weitere",
-  "Night skiing: {country}": "Nachtskilauf: {country}"
+  "Night skiing: {country}": "Nachtskilauf: {country}",
+  "Not sure where to go?": "Noch kein Ziel?",
+  "We rank the resorts for your trip.": "Wir ordnen die Skigebiete für deine Reise.",
+  "{n} resorts to choose from": {
+    "one": "{n} Skigebiet zur Auswahl",
+    "other": "{n} Skigebiete zur Auswahl"
+  },
+  "School winter holidays {year}|card": "Winterferien {year}",
+  "The dates, and where the most slopes are open now.": "Die Termine und wo jetzt am meisten Pisten offen sind.",
+  "{date} next start|holidays": "{date} nächster Beginn",
+  "Where to ski tonight and on the next evenings.": "Wo du heute und an den nächsten Abenden fahren kannst.",
+  "{n} resorts tonight": {
+    "one": "{n} Skigebiet heute",
+    "other": "{n} Skigebiete heute"
+  },
+  "The open, the lit and the longest ones.": "Offen, beleuchtet und die längsten.",
+  "{n} open today|toboggan runs": {
+    "one": "{n} heute offen",
+    "other": "{n} heute offen"
+  },
+  "The holidays' dates and the resorts with the most open slopes now, country by country.": "Die Ferientermine und die Skigebiete mit den meisten offenen Pisten, Land für Land."
 }

@@ -33,6 +33,11 @@ export const EVENING_PAGES = {
   en: { slug: "night-skiing", indexed: true },
   de: { slug: "nachtskilauf", indexed: true },
   pl: { slug: "jazda-nocna", indexed: true },
+  cs: { slug: "vecerni-lyzovani", indexed: true },
+  es: { slug: "esqui-nocturno", indexed: true },
+  fr: { slug: "ski-nocturne", indexed: true },
+  it: { slug: "sci-notturno", indexed: true },
+  nl: { slug: "avondskien", indexed: true },
 };
 
 // The countries with a page of their own: those with 8 resorts or more, and Poland, the site's home market. Listed
@@ -87,6 +92,9 @@ export function readNights(read) {
   });
   return { today, updated, nights };
 }
+
+/** Those with night skiing this evening: open today, and not only sometimes. @param {Night[]} nights */
+export const tonight = (nights) => nights.filter((x) => x.r.status === "open" && x.evenings[0].length);
 
 /**
  * The link to a country's page, for its country page: only where search engines may index it, and while it has
@@ -225,7 +233,7 @@ export function eveningPage(language, code, strings, { today, updated, nights },
       : countryRows(i);
     return [
       `<section class="evening evening-${i}" aria-labelledby="evening-title-${i}">`,
-      `<h2 class="sr-only" id="evening-title-${i}">${escaped(`${t("Night skiing")}: ${long(evening.date)}`)}</h2>`,
+      `<h2 class="sr-only" id="evening-title-${i}">${escaped(t("Night skiing: {country}", { country: long(evening.date) }))}</h2>`,
       rows.length ? `${code ? scale : ""}<ul class="axis">${rows.join("")}</ul>` : `<p>${escaped(none)}</p>`,
       "</section>",
     ].join("\n");
