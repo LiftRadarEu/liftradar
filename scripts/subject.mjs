@@ -7,6 +7,7 @@ import { dirname, join } from "node:path";
 import { dayRuns, timetable, WEEK } from "../web/assets/hours.js";
 import { escaped, glued, prefix, translator } from "./countries.mjs";
 import { holidayTemplate } from "./holidays.mjs";
+import { hero, withLook } from "./look.mjs";
 import { absoluteLinks, reader, sampleReader } from "./prerender.mjs";
 import { countrySlugs, languages } from "./translate.mjs";
 
@@ -127,6 +128,7 @@ export function writing(language, strings, seen, today) {
   const longDay = dates({ weekday: "long", day: "numeric", month: "long" });
   const shortDay = dates({ day: "numeric", month: "short" });
   const weekdayName = dates({ weekday: "short" });
+  const numericDay = dates({ day: "numeric", month: "numeric" });
   const short = (/** @type {string} */ date) => glued(shortDay.format(day(date)));
   // 21 December 2026 was a Monday.
   const dayName = (/** @type {string} */ name) => weekdayName.format(day(addDays("2026-12-21", WEEK.indexOf(name))));
@@ -161,13 +163,16 @@ export function writing(language, strings, seen, today) {
     t,
     countryName,
     allTimes,
+    /** A row's days: "Wed, Fri · until 12 Mar". */
+    days,
+    /** "Wed" @param {string} date */
+    weekday: (date) => weekdayName.format(day(date)),
+    /** "23/12" @param {string} date */
+    numeric: (date) => numericDay.format(day(date)),
+    /** A number's words with the number large: "<b>12</b> resorts". @param {string} text @param {number} n */
+    large: (text, n) => escaped(text).replace(String(n), `<b>${n}</b>`),
     /** "Wednesday 23 December" @param {string} date */
     long: (date) => glued(longDay.format(day(date))),
-    /** A resort's or run's days and hours, a line a row. @param {Row[]} rows */
-    plan: (rows) =>
-      rows.length
-        ? `<ul class="plan">${rows.map((row) => `<li>${escaped(days(row))} <b>${escaped(glued(allTimes(row.sessions)))}</b></li>`).join("")}</ul>`
-        : "",
     flag: (/** @type {string} */ c) => `<span class="flag" data-country="${c}" aria-hidden="true"></span>`,
     /** A sentence that starts with the day has it in lower case in some languages. @param {string} text */
     capital: (text) => text[0].toLocaleUpperCase(language) + text.slice(1),
@@ -181,15 +186,6 @@ export function writing(language, strings, seen, today) {
       [...new Set(resorts.map((r) => r.region ?? ""))].sort(
         (a, b) => Number(!a) - Number(!b) || a.localeCompare(b, language),
       ),
-    // A table laid out anew on a phone (holidays.css .stacked).
-    /** @param {string[]} heads @param {string[]} rows */
-    table: (heads, rows) =>
-      [
-        '<div class="table-wrap"><table class="stacked nights">',
-        `<thead><tr>${heads.map((h) => `<th scope="col">${escaped(h)}</th>`).join("")}</tr></thead>`,
-        `<tbody>${rows.join("")}</tbody>`,
-        "</table></div>",
-      ].join(""),
     card: (/** @type {string} */ id, /** @type {string} */ heading, /** @type {string[]} */ ...inside) =>
       [
         `<section class="card" id="${id}" aria-labelledby="${id}-title">`,
@@ -205,8 +201,10 @@ export function writing(language, strings, seen, today) {
  * structured data, and the language menu.
  * @param {{ language: string, code: string | null, strings: Record<string, any>, seen: any, pages: Pages,
  *   path: (language: string, code: string | null) => string, words: ReturnType<typeof writing>, updated: string,
- *   name: string, title: string, answer: string, cards: string[], faq: string[][], byCountry: string,
- *   resorts: Resort[] }} page name: the subject's; byCountry: the name of the link to the page for Europe; resorts:
+ *   name: string, heading: string, title: string, answer: string, look: "night" | "snow", top: string[],
+ *   cards: string[], faq: string[][], byCountry: string,
+ *   resorts: Resort[] }} page name: the subject's; heading: the page's own, shorter than its title; top: what follows
+ *   the answer, over the look's background; byCountry: the name of the link to the page for Europe; resorts:
  *   those on the page, for its structured data
  */
 export function framed(page) {
@@ -216,10 +214,13 @@ export function framed(page) {
   const country = code ? words.countryName(code) : "";
   const europe = path(language, null);
   const content = [
-    '<header class="resort-head">',
-    `<div class="title-row"><h1>${escaped(title)}</h1></div>`,
-    `<p class="intro">${escaped(answer)}</p>`,
-    "</header>",
+    hero(
+      '<header class="resort-head">',
+      `<h1>${escaped(page.heading)}</h1>`,
+      `<p class="intro">${escaped(answer)}</p>`,
+      "</header>",
+      ...page.top,
+    ),
     '<div class="stack">',
     ...cards,
     '<section class="card faq" id="faq" aria-labelledby="faq-title">',
@@ -289,7 +290,7 @@ export function framed(page) {
     ),
   ].join("\n");
 
-  let html = holidayTemplate(language, strings, seen);
+  let html = withLook(holidayTemplate(language, strings, seen), page.look);
   // The language menu: the same page, else the country's page or the home page.
   for (const l of ["en", ...languages().map((x) => x.language)]) {
     const other = code ? `${prefix(l)}/${countrySlugs()[code][l]}` : `${prefix(l)}/`;

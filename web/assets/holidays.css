@@ -1,5 +1,6 @@
-/* The holiday pages' own styles (scripts/holiday.html, DEVELOPMENT.md "Holiday pages"), after style.css and resort.css,
-   whose heading and cards they share. */
+/* The styles of the pages in the holiday pages' template (scripts/holiday.html): the holiday pages, the night skiing
+   pages and the toboggan run pages (DEVELOPMENT.md "Holiday pages", "Night skiing and toboggan pages"), after style.css
+   and resort.css, whose heading and cards they share. */
 
 /* One column of cards at every width (resort.css lets .stack's cards flow into its layout on narrow screens). */
 .holidays .stack {
@@ -102,7 +103,7 @@
   font-size: 0.75rem;
   font-weight: 600;
 }
-.state.now {
+.state.current {
   background: var(--open-bg);
   color: var(--open);
 }
@@ -144,16 +145,6 @@
   margin: 0 0 8px;
 }
 
-/* The dates on one line with the period's state beside them, and the link to the trip finder on one line with its
-   arrow. */
-.holiday-dates tbody th,
-.holiday-dates td:last-child {
-  white-space: nowrap;
-}
-.holiday-dates .state {
-  vertical-align: 1px;
-}
-
 /* The resorts' numbers to the right, under headings to the right, so their digits line up. */
 .holidays table.resorts td,
 .holidays table.resorts thead th:not(:first-child) {
@@ -171,49 +162,397 @@
   background: color-mix(in srgb, var(--accent) 5%, transparent);
 }
 
-/* The night skiing pages (scripts/evenings.mjs): each resort's days and hours a line each, and the evenings with who
-   has it. */
-.nights .plan,
-.evenings ul,
-.by-country {
+/* The look the pages share (scripts/look.mjs): the heading across the whole window, over ridges at its foot; dark for
+   the night skiing pages (.night), a snowy sky for the others. The colours are set on what's in it, so that the site's
+   header and the links in it follow. */
+.look {
+  --evening: #4b3f9e;
+  --on-evening: #fff;
+  --evening-soft: #e4e1f3;
+  overflow-x: clip;
+}
+.snow {
+  --hero: #dbe8f6;
+  --lamp: var(--accent);
+  --on-lamp: var(--bg);
+  --ridge-1: #c6d9ee;
+  --ridge-2: #b0cbe8;
+  --ridge-3: #f8fbff;
+}
+@media (prefers-color-scheme: dark) {
+  .look {
+    --evening: #b9a9f5;
+    --on-evening: #1d1642;
+    --evening-soft: #46517f;
+  }
+  .snow {
+    --hero: #1f3f66;
+    --ridge-1: #2b4e79;
+    --ridge-2: #375c89;
+    --ridge-3: #7896bb;
+  }
+}
+.night {
+  --hero: #14224a;
+  --ridge-1: #1d3063;
+  --ridge-2: #27407c;
+  --ridge-3: #34539a;
+  --lamp: #ffd98a;
+  --on-lamp: #14224a;
+}
+.night .hero,
+.night .site-header {
+  --bg: #2c3960;
+  --fg: #f3f6ff;
+  --muted: #b9c6e8;
+  --accent: #ffd98a;
+  --line: rgb(174 191 230 / 0.2);
+  --chip: #3b4a78;
+  color: var(--fg);
+}
+.look h2 {
+  color: var(--fg);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+.look .card > h2 {
+  margin-bottom: 12px;
+}
+.run-list + .run-list {
+  margin-top: 14px;
+}
+.look h2 .flag {
+  margin-right: 0;
+}
+.look .site-header {
+  position: relative;
+  z-index: 2;
+}
+.hero {
+  position: relative;
+  padding-bottom: 96px;
+}
+/* The colour behind the heading, up over the site's header to the top of the page. */
+.hero::before,
+.hero .ridge {
+  position: absolute;
+  z-index: -1;
+  left: calc(50% - 50vw);
+  width: 100vw;
+}
+.hero::before {
+  content: "";
+  top: -400px;
+  bottom: 0;
+  background: var(--hero);
+}
+.hero .ridge {
+  bottom: 0;
+  height: 80px;
+}
+.ridge path:nth-child(1) {
+  fill: var(--ridge-1);
+}
+.ridge path:nth-child(2) {
+  fill: var(--ridge-2);
+}
+.ridge path:nth-child(3) {
+  fill: var(--ridge-3);
+}
+.hero h2 {
+  margin-top: 28px;
+}
+
+/* Radio buttons as buttons: the days, or which runs to show. */
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+  margin: 24px 0 0;
+  padding: 0;
+  border: 0;
+}
+.choices label {
+  position: relative;
+  cursor: pointer;
+}
+.choices label > span {
+  display: block;
+  box-sizing: border-box;
+  height: 100%;
+  padding: 11px 18px;
+  border-radius: 999px;
+  background: var(--bg);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.choices label:hover > span {
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+.choices input:checked + span {
+  background: var(--accent);
+  color: var(--bg);
+}
+.choices input:focus-visible + span {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* The night skiing pages: the days, then the chosen evening's resorts on an axis of its hours, or the countries. */
+.choices.by-evening {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.choices.by-evening label > span {
+  padding: 10px 14px;
+  border-radius: 16px;
+  font-size: 0.88rem;
+}
+.choices.by-evening .n {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+.choices.by-evening .n b {
+  display: block;
+  font-size: 1.65rem;
+  line-height: 1.15;
+}
+.night .choices input:checked + span {
+  background: var(--lamp);
+  color: var(--on-lamp);
+}
+.evenings {
+  margin-top: 24px;
+}
+@supports selector(:has(*)) {
+  .evening:is(section) {
+    display: none;
+  }
+  .hero:has(#evening-0:checked) .evening-0,
+  .hero:has(#evening-1:checked) .evening-1,
+  .hero:has(#evening-2:checked) .evening-2,
+  .hero:has(#evening-3:checked) .evening-3,
+  .hero:has(#evening-4:checked) .evening-4,
+  .hero:has(#evening-5:checked) .evening-5,
+  .hero:has(#evening-6:checked) .evening-6 {
+    display: block;
+  }
+}
+.axis,
+.runs,
+.periods {
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.nights td b,
-.evenings b {
-  font-weight: 600;
+.card.axis {
+  padding: 6px 20px;
 }
-.nights .plan b {
-  white-space: nowrap;
+.card.axis li:first-child {
+  border-top: 0;
 }
-.nights {
-  table-layout: fixed;
+.axis-hours,
+.axis a {
+  display: grid;
+  grid-template-columns: 330px minmax(0, 1fr);
+  gap: 24px;
 }
-.evenings .time {
-  white-space: nowrap;
+.axis-hours div {
+  position: relative;
+  height: 24px;
+  color: var(--muted);
+  font-size: 0.8rem;
 }
-/* The regions' tables have the same columns: named over the first. */
-.holidays h3 ~ h3 + .table-wrap .nights thead {
+.axis-hours div span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+.axis li {
+  border-top: 1px solid var(--line);
+}
+.axis a {
+  align-items: center;
+  color: inherit;
+  text-decoration: none;
+}
+.axis a:hover {
+  background: color-mix(in srgb, var(--fg) 5%, transparent);
+}
+.axis a:hover .axis-who b {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.look a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.axis .axis-who {
+  padding: 11px 0;
+  line-height: 1.35;
+}
+.axis .about-place {
+  display: block;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+/* The hours are written on the bar; for screen readers and phones, beside the name. */
+.axis .axis-when {
   position: absolute;
   width: 1px;
   height: 1px;
   overflow: hidden;
   clip-path: inset(50%);
 }
-.nights .flag,
-.evenings .flag,
-.by-country .flag {
+.axis li {
+  position: relative;
+}
+.axis-track {
+  position: relative;
+  display: block;
+  align-self: stretch;
+  min-height: 34px;
+}
+.evenings:not(.of-countries) .axis-track {
+  background: repeating-linear-gradient(to right, var(--line) 0 1px, transparent 1px var(--step));
+}
+.axis-bar {
+  position: absolute;
+  top: 50%;
+  box-sizing: border-box;
+  min-width: max-content;
+  height: 32px;
+  margin-top: -16px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--lamp);
+  color: var(--on-lamp);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 32px;
+  white-space: nowrap;
+}
+.axis-bar.open-end {
+  background: linear-gradient(to right, var(--lamp) 60%, color-mix(in srgb, var(--lamp) 25%, var(--hero)));
+}
+.uncounted .axis-bar {
+  background: #8c9ac4;
+}
+
+/* Every resort, a column an evening. Each row is a grid of its own, which its resort's link covers. */
+.holidays table.week tr,
+.holidays table.school-weeks tr {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+.holidays table.week tr {
+  grid-template-columns: minmax(0, 1fr) repeat(7, 92px);
+}
+.holidays table.week :is(th, td),
+.holidays table.school-weeks :is(th, td) {
+  padding: 0;
+  border: 0;
+}
+.holidays table.week tbody tr {
+  padding: 5px 0;
+}
+.week thead th:not(:first-child),
+.school-weeks thead th:not(:first-child) {
+  text-align: center;
+}
+.holidays .week thead th {
+  padding-bottom: 6px;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.holidays .week .region th {
+  grid-column: 1 / -1;
+  padding-top: 12px;
+  color: var(--evening);
+  font-size: 0.88rem;
+}
+.holidays table.week tbody th a,
+.holidays table.resorts tbody th a {
+  color: inherit;
+}
+.week tbody th a::after,
+.holidays table.resorts tbody th a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.holidays .week tbody tr.region:hover {
+  background: none;
+}
+.holidays table.week td {
+  height: 28px;
+  border-radius: 8px;
+  background: var(--chip);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 28px;
+  text-align: center;
+  white-space: nowrap;
+}
+.holidays table.week td.held {
+  background: var(--evening);
+  color: var(--on-evening);
+}
+.holidays table.week td.closed,
+.legend .closed::before {
+  background: var(--evening-soft);
+  color: var(--evening);
+}
+.holidays table.week td.maybe,
+.legend .maybe::before {
+  box-sizing: border-box;
+  border: 1.5px dashed var(--evening);
+  background: none;
+  color: var(--evening);
+}
+.holidays table.week td.maybe {
+  line-height: 25px;
+}
+/* Two sessions an evening don't fit on a line. */
+.holidays table.week td:has(span) {
+  height: auto;
+  min-height: 28px;
+  white-space: normal;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.legend span::before {
+  content: "";
+  display: inline-block;
+  width: 22px;
+  height: 12px;
+  margin-right: 7px;
+  border-radius: 4px;
+  vertical-align: -1px;
+}
+
+.look .flag {
   margin-right: 8px;
 }
 .mark {
   display: inline-block;
-  margin-left: 4px;
-  padding: 0 8px;
+  padding: 1px 9px;
   border-radius: 999px;
   background: var(--chip);
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -221,36 +560,373 @@
   background: var(--open-bg);
   color: var(--open);
 }
-@media (min-width: 641px) {
-  .evenings tbody th {
-    width: 24%;
-  }
-}
-.evenings ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 18px;
-}
-.holidays .evenings li a {
-  font-weight: 600;
+.mark.closed {
+  background: var(--closed-bg);
+  color: var(--closed);
 }
 .by-country {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 8px 24px;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.hero .by-country {
+  margin-top: 24px;
 }
 .by-country a {
-  color: var(--accent);
+  display: block;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--chip);
+  color: var(--fg);
   text-decoration: none;
 }
-.by-country a:hover b {
-  text-decoration: underline;
+.hero .by-country a {
+  background: var(--bg);
+}
+.by-country .muted {
+  display: block;
+}
+
+/* The toboggan runs: a card each, with the run's shape where the map has it; the others smaller. */
+.run-list > h2 {
+  margin-bottom: 14px;
+}
+.run-list > h3 {
+  margin: 30px 0 14px;
+  font-size: 1.25rem;
+}
+.runs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: 16px;
+}
+.runs.plain {
+  gap: 12px;
+}
+.run a,
+.periods li > * {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  color: var(--fg);
+  text-decoration: none;
+  transition:
+    transform 0.15s,
+    box-shadow 0.15s;
+}
+.run a:hover,
+.periods a:hover,
+.by-country a:hover {
+  box-shadow:
+    inset 0 0 0 1.5px var(--accent),
+    var(--shadow);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .run a:hover,
+  .periods a:hover {
+    transform: translateY(-2px);
+  }
+}
+.run svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--chip);
+}
+.run path {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.run.shut path {
+  stroke: var(--muted);
+  opacity: 0.6;
+}
+.run .run-about {
+  display: grid;
+  gap: 3px;
+  padding: 14px 18px 16px;
+}
+.run .run-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 3px;
+}
+.run .run-length {
+  font-size: 1.6rem;
+  line-height: 1.15;
+}
+.plain .run-length {
+  font-size: 1.2rem;
+}
+.run .run-name {
+  line-height: 1.3;
+}
+.run .about-place,
+.run .run-hours {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.run .run-hours {
+  position: relative;
+  padding-left: 20px;
+}
+.run .run-hours b {
+  font-weight: 600;
+}
+/* A sun or a moon before the hours. */
+.run .run-hours::before {
+  content: "";
+  position: absolute;
+  top: 0.3em;
+  left: 0;
+  width: 13px;
+  height: 13px;
+  background: currentColor;
+  mask:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='4.5'/%3E%3Cpath d='M12 1.5v3M12 19.5v3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M1.5 12h3M19.5 12h3M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+.run .run-hours.late {
+  color: var(--evening);
+}
+.run .run-hours.late::before {
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z'/%3E%3C/svg%3E");
+}
+.map-credit {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.map-credit.lights {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+}
+.look:not(:has(#runs-evening:checked)) .lights {
+  display: none;
+}
+.look:has(#runs-open:checked) .run-list > :not(.for-open, h2, ul),
+.look:has(#runs-open:checked) .run:not(.for-open),
+.look:has(#runs-evening:checked) .run-list > :not(.for-evening, .lights, h2, ul),
+.look:has(#runs-evening:checked) .run:not(.for-evening),
+.look:has(#runs-long:checked) .run-list > :not(.for-long, h2, ul),
+.look:has(#runs-long:checked) .run:not(.for-long) {
+  display: none;
+}
+
+/* The holiday pages: the periods as cards, how much of a resort is open as a bar, and the weeks as a calendar. */
+.periods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+.periods li > * {
+  display: block;
+  padding: 16px 18px;
+}
+.periods .over > * {
+  opacity: 0.7;
+}
+.periods .period-dates {
+  font-size: 1.25rem;
+}
+.periods .period-regions {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.9rem;
+}
+.periods .period-find {
+  display: block;
+  margin-top: 10px;
+  color: var(--accent);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+.open-share {
+  display: block;
+  height: 6px;
+  margin: 5px 0 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--chip);
+}
+.open-share span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+}
+.holidays table.school-weeks tr {
+  grid-template-columns: 170px;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 4px;
+  padding: 3px 0;
+}
+.holidays .school-weeks thead th {
+  font-size: 0.72rem;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.holidays table.school-weeks td {
+  height: 24px;
+  border-radius: 7px;
+  background: var(--chip);
+}
+.holidays table.school-weeks td.off {
+  background: color-mix(in srgb, var(--accent) 45%, var(--bg));
+}
+.holidays table.school-weeks .home td.off {
+  background: var(--accent);
+}
+.holidays .school-weeks .this-week {
+  color: var(--accent);
+}
+.crowds details {
+  margin: 14px 0 6px;
+}
+.crowds summary {
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+@media (min-width: 641px) {
+  .holidays table.resorts tr {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 170px 90px 110px 110px;
+    border-bottom: 1px solid var(--line);
+  }
+  .holidays table.resorts :is(th, td) {
+    border: 0;
+  }
+}
+@media (max-width: 860px) {
+  .axis-hours,
+  .axis a {
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 16px;
+  }
+  .holidays table.week tr {
+    grid-template-columns: minmax(0, 1fr) repeat(7, 74px);
+  }
+  .holidays table.week td {
+    font-size: 0.68rem;
+  }
+}
+/* On a phone: the hours beside the name with a thin bar under them, and the week in colours, its hours to hear. */
+@media (max-width: 640px) {
+  .choices.by-evening {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .choices.by-evening label > span {
+    padding: 9px 11px;
+    font-size: 0.8rem;
+  }
+  .choices.by-evening .n {
+    font-size: 0.74rem;
+  }
+  .by-country {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .by-country a {
+    padding: 10px 12px;
+  }
+  .axis-hours {
+    display: block;
+    margin: 0 6px;
+  }
+  .axis a {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 12px;
+    align-items: baseline;
+    padding: 10px 0 14px;
+  }
+  .axis .axis-who {
+    padding: 0;
+  }
+  .axis .axis-when {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    color: var(--lamp);
+  }
+  .axis-track {
+    grid-column: 1 / -1;
+    min-height: 10px;
+    margin-top: 8px;
+  }
+  .evenings:not(.of-countries) .axis-track,
+  .axis-track {
+    border-radius: 999px;
+    background: var(--line);
+  }
+  .axis-bar {
+    top: 0;
+    min-width: 10px;
+    height: 10px;
+    margin: 0;
+    padding: 0;
+  }
+  .axis-bar span {
+    display: none;
+  }
+  .holidays table.week tr {
+    grid-template-columns: minmax(0, 1fr) repeat(7, 25px);
+    gap: 4px;
+  }
+  .holidays .week tbody th {
+    font-size: 0.88rem;
+  }
+  .holidays table.week td,
+  .holidays table.week td:has(span) {
+    height: 25px;
+    min-height: 0;
+  }
+  .week td span,
+  .week thead .on {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .holidays .week thead th {
+    font-size: 0.6rem;
+  }
+  .holidays table.school-weeks tr {
+    grid-template-columns: 104px;
+    gap: 3px;
+  }
+  .holidays .school-weeks tbody th {
+    font-size: 0.8rem;
+  }
+  .holidays .school-weeks thead th {
+    font-size: 0.6rem;
+  }
 }
 
 /* On a phone the tables fit the card instead of scrolling: the dates and the weeks one row under the other, each
    row's heading above its cells; a resort's name over its four numbers, each number under its column's name. */
 @media (max-width: 640px) {
-  .holidays table thead {
+  .holidays table:not(.week, .school-weeks) thead {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -279,6 +955,7 @@
     display: none;
   }
   .holidays table.resorts tr {
+    position: relative;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 6px 8px;

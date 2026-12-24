@@ -16,6 +16,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { escaped, glued, prefix, translator } from "./countries.mjs";
 import { HOLIDAY_PAGES, HOLIDAYS, SEASON } from "./holiday-dates.mjs";
+import { hero, withLook } from "./look.mjs";
 import { reader, sampleReader } from "./prerender.mjs";
 import { countrySlugs, languages, translatePage } from "./translate.mjs";
 
@@ -156,49 +157,45 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     .join(" ");
   const description = `${title} ${answer}`;
 
-  // The home countries' holidays: a row a period, the one on now (or next) marked, each with the trip finder for it.
+  // The home countries' holidays: a card a period, the one on now (or next) marked, each a link to the trip finder for
+  // its dates.
   const finderCountries = page.destinations.join(",");
   const states = { over: t("over"), now: t("on now"), next: t("next") };
-  const homeTables = homes.map((code) => {
-    const holidays = HOLIDAYS[code];
+  const homePeriods = homes.map((code) => {
     let marked = false;
-    const rows = holidays.periods.map((p) => {
+    const items = HOLIDAYS[code].periods.map((p) => {
       let state = "";
-      if (p.to < today) state = `<span class="state over">${escaped(states.over)}</span>`;
-      else if (p.from <= today) {
-        state = `<span class="state now">${escaped(states.now)}</span>`;
-        marked = true;
-      } else if (!marked) {
-        state = `<span class="state next">${escaped(states.next)}</span>`;
-        marked = true;
-      }
+      if (p.to < today) state = "over";
+      else if (p.from <= today) state = "now";
+      else if (!marked) state = "next";
+      if (state === "now" || state === "next") marked = true;
       // The trip finder plans up to 14 days, from today at the earliest.
       const from = p.from < today ? today : p.from;
       const to = p.to < addDays(from, 13) ? p.to : addDays(from, 13);
-      const finder =
-        p.to < today
-          ? ""
-          : `<a href="finder.html?from=${from}&amp;to=${to}&amp;country=${finderCountries}">${escaped(t("Find a resort for these dates"))} →</a>`;
-      return [
-        "<tr>",
-        `<th scope="row">${escaped(glued(range(p.from, p.to)))} ${state}</th>`,
-        `<td>${escaped(regions(p.regions))}</td>`,
-        `<td>${finder}</td>`,
-        "</tr>",
+      const about = [
+        `<b class="period-dates">${escaped(glued(range(p.from, p.to)))}</b>`,
+        state ? ` <span class="state ${state === "now" ? "current" : state}">${escaped(states[state])}</span>` : "",
+        `<span class="period-regions">${escaped(regions(p.regions))}</span>`,
       ].join("");
+      return p.to < today
+        ? `<li class="over"><div>${about}</div></li>`
+        : `<li><a href="finder.html?from=${from}&amp;to=${to}&amp;country=${finderCountries}">${about}<span class="period-find">${escaped(t("Find a resort for these dates"))} →</span></a></li>`;
     });
     return [
       homes.length > 1 ? `<h3>${flag(code)}${escaped(countryName(code))}</h3>` : "",
-      '<div class="table-wrap"><table class="stacked">',
-      `<thead><tr><th scope="col">${escaped(t("Dates|holiday periods"))}</th><th scope="col">${escaped(t("Where|holiday regions"))}</th><th scope="col"><span class="sr-only">${escaped(t("Find a resort"))}</span></th></tr></thead>`,
-      `<tbody>${rows.join("")}</tbody>`,
-      "</table></div>",
+      `<ul class="periods">${items.join("")}</ul>`,
     ].join("\n");
   });
 
   // A section a destination: its open resorts with the most km of slopes open.
   const km = (/** @type {number | null | undefined} */ n) =>
     n === null || n === undefined ? "–" : glued(`${number.format(n)} km`);
+  // How much of the resort's slopes that is, as a bar.
+  const meter = (/** @type {IndexResort} */ r) => {
+    const { open_km: open, total_km: total } = r.slopes ?? {};
+    if (typeof open !== "number" || !total) return "";
+    return `<span class="open-share" aria-hidden="true"><span style="width: ${Math.min(100, Math.round((open / total) * 100))}%"></span></span>`;
+  };
   // Asked for here, so that the check counts it even when its made-up resorts are all open.
   const none = t("No resort there is open yet.");
   const sections = byCountry.map(({ code, here, open, ranked }) => {
@@ -209,7 +206,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
       [
         "<tr>",
         `<th scope="row"><a href="resort/${r.country}/${r.id}">${escaped(r.name)}</a>${r.region ? `<span class="meta">${escaped(r.region)}</span>` : ""}</th>`,
-        `<td data-label="${labels[0]}">${km(r.slopes?.open_km)}</td>`,
+        `<td data-label="${labels[0]}">${km(r.slopes?.open_km)}${meter(r)}</td>`,
         `<td data-label="${labels[1]}">${r.lifts ? `${r.lifts.open}/${r.lifts.total}` : "–"}</td>`,
         `<td data-label="${labels[2]}">${r.snow.mountain_cm === null ? "–" : glued(`${r.snow.mountain_cm} cm`)}</td>`,
         `<td data-label="${labels[3]}">${top(r) === null ? "–" : glued(`${number.format(top(r))} m`)}</td>`,
@@ -244,6 +241,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
       .at(-1) ?? first;
   let monday = addDays(first, -((day(first).getUTCDay() + 6) % 7));
   const weeks = [];
+  const mondays = [];
   while (monday <= last) {
     const sunday = addDays(monday, 6);
     const off = periods.filter((p) => p.from <= sunday && p.to >= monday);
@@ -254,8 +252,32 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     weeks.push(
       `<tr${today >= monday && today <= sunday ? ' class="this-week"' : ""}><th scope="row">${escaped(glued(range(monday, sunday)))}</th><td><ul>${items.join("")}</ul></td></tr>`,
     );
+    mondays.push(monday);
     monday = addDays(monday, 7);
   }
+  // The same as a calendar: a country a row, the page's own first, a week a column, coloured when its schools, or
+  // some of them, are off.
+  const monthDay = new Intl.DateTimeFormat(locale, { day: "numeric", month: "numeric", timeZone: "UTC" });
+  const isThisWeek = (/** @type {string} */ from) => today >= from && today <= addDays(from, 6);
+  const calendar = [
+    '<div class="table-wrap"><table class="school-weeks">',
+    `<thead><tr><th scope="col">${escaped(t("Country"))}</th>${mondays.map((m) => `<th scope="col"${isThisWeek(m) ? ' class="this-week"' : ""}>${escaped(monthDay.format(day(m)))}</th>`).join("")}</tr></thead>`,
+    "<tbody>",
+    ...Object.entries(HOLIDAYS)
+      .map(([code, h]) => ({ code, name: countryName(code), home: homes.includes(code), h }))
+      .sort((a, b) => Number(b.home) - Number(a.home) || a.name.localeCompare(b.name, language))
+      .map(({ code, name, home, h }) => {
+        const cells = mondays.map((m) => {
+          const off = h.periods.filter((p) => p.from <= addDays(m, 6) && p.to >= m);
+          const names = off.map((p) => regions(p.regions)).join("; ");
+          return off.length
+            ? `<td class="off" title="${escaped(names)}"><span class="sr-only">${escaped(names)}</span></td>`
+            : "<td></td>";
+        });
+        return `<tr${home ? ' class="home"' : ""}><th scope="row">${flag(code)}${escaped(name)}</th>${cells.join("")}</tr>`;
+      }),
+    "</tbody></table></div>",
+  ].join("");
   const partial = Object.entries(HOLIDAYS)
     .filter(([, h]) => h.partial)
     .map(([code]) => countryName(code));
@@ -280,26 +302,30 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
   ];
 
   const content = [
-    '<header class="resort-head">',
-    `<div class="title-row"><h1>${escaped(title)}</h1></div>`,
-    `<p class="intro">${escaped(glued(answer))}</p>`,
-    "</header>",
+    hero(
+      '<header class="resort-head">',
+      `<h1>${escaped(title)}</h1>`,
+      `<p class="intro">${escaped(glued(answer))}</p>`,
+      "</header>",
+      '<section id="dates" aria-labelledby="dates-title">',
+      `<h2 id="dates-title">${escaped(
+        page.heading
+          ? t(page.heading, { year })
+          : homes.length === 1
+            ? t("School winter holidays {year} in {country}", { year, country: countryName(homes[0]) })
+            : t("School winter holidays {year}", { year }),
+      )}</h2>`,
+      ...homePeriods,
+      "</section>",
+    ),
     '<div class="stack">',
-    '<section class="card holiday-dates" id="dates" aria-labelledby="dates-title">',
-    `<h2 id="dates-title">${escaped(
-      page.heading
-        ? t(page.heading, { year })
-        : homes.length === 1
-          ? t("School winter holidays {year} in {country}", { year, country: countryName(homes[0]) })
-          : t("School winter holidays {year}", { year }),
-    )}</h2>`,
-    ...homeTables,
-    "</section>",
     ...sections,
     '<section class="card crowds" id="crowds" aria-labelledby="crowds-title">',
     `<h2 id="crowds-title">${escaped(t("When the slopes are busiest: school holidays across Europe"))}</h2>`,
     `<p class="meta">${escaped(t("Week by week, whose schools are off. The Alps are busiest when several countries' holidays meet."))}</p>`,
-    `<div class="table-wrap"><table class="stacked"><thead><tr><th scope="col">${escaped(t("Week"))}</th><th scope="col">${escaped(t("Holidays"))}</th></tr></thead><tbody>${weeks.join("")}</tbody></table></div>`,
+    calendar,
+    `<details><summary>${escaped(t("Week by week, with the regions"))}</summary>`,
+    `<div class="table-wrap"><table class="stacked"><thead><tr><th scope="col">${escaped(t("Week"))}</th><th scope="col">${escaped(t("Holidays"))}</th></tr></thead><tbody>${weeks.join("")}</tbody></table></div></details>`,
     partial.length
       ? `<p class="meta">${escaped(t("{countries}: only some regions; the others have other dates or no break then.", { countries: partial.join(", ") }))}</p>`
       : "",
@@ -353,7 +379,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
     ),
   ].join("\n");
 
-  let html = holidayTemplate(language, strings, seen);
+  let html = withLook(holidayTemplate(language, strings, seen), "snow");
   // The language menu: each language's holiday page, or its home page where it has none.
   for (const l of ALL()) {
     html = html.replace(
@@ -361,7 +387,7 @@ export function holidayPage(language, strings, read, { seen = null } = {}) {
       `href="${HOLIDAY_PAGES[l] ? `${prefix(l)}/${HOLIDAY_PAGES[l].slug}` : `${prefix(l)}/`}"`,
     );
   }
-  return html.replace("<!--HEAD-->", head).replace("<!--PAGE-->", content);
+  return html.replace("<!--HEAD-->", () => head).replace("<!--PAGE-->", () => content);
 }
 
 // The template in the language (evenings.mjs draws its pages in it too).
