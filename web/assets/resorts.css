@@ -455,6 +455,17 @@ summary:focus-visible {
 .more-filters[hidden] {
   display: none;
 }
+/* Over the sliders: what the resort has, as chips. */
+.has-filters {
+  margin-bottom: 18px;
+}
+.has-title {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.has-filters .chip[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+}
 .filter-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));

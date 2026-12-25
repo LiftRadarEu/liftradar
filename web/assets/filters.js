@@ -4,12 +4,13 @@
 //   country=at,ch           whole countries
 //   region=it:Lombardia     a region, with its country; once for each (a country with some of its regions chosen is
 //                           only in region=)
+//   night=1&sledging=1      only those with night skiing, with sledge runs (HAS_FILTERS)
 //   km=100-&lifts=-30       a slider's range, from-to on its steps, either end left out when open (RANGE_FILTERS)
 // The table's older region=Tirol beside a single country=at reads as region=at:Tirol.
 
 import { present } from "./format.js";
 import { DATE_LOCALE, t } from "./i18n.js";
-export const FILTER_PARAMS = ["status", "country", "region"];
+export const FILTER_PARAMS = ["status", "country", "region", "night", "sledging"];
 // A slider with two handles for each value. They go by these steps rather than evenly (most resorts are small, and
 // most snow depths low), and their last place is "no upper limit". A resort that doesn't give a value is left out while
 // its filter is set. km, lifts and slopes are the whole area's; the highest point and the vertical drop are the ski
@@ -101,6 +102,28 @@ export const RANGE_FILTERS = [
   },
 ];
 
+// What a resort has, each a chip that keeps only those: a resort with every one chosen. "Has" as far as we know, not
+// "open today": the index doesn't say when (its own page does).
+/** @typedef {{ param: string, label: string, get: (r: IndexResort) => boolean }} HasFilter */
+/** @type {HasFilter[]} */
+const HAS_FILTERS = [
+  { param: "night", label: t("Night skiing"), get: (r) => r.has_night_skiing === true },
+  { param: "sledging", label: t("Sledge runs"), get: (r) => r.has_sled_runs === true },
+];
+// The ones the data can answer: data from before these fields has none, and a filter for them would leave nothing.
+/** @param {IndexResort[]} resorts */
+export const hasFilters = (resorts) => HAS_FILTERS.filter((f) => resorts.some(f.get));
+
+// The params of those chosen in the address, of `filters`.
+/** @param {HasFilter[]} filters @param {URLSearchParams} params */
+export const readHas = (filters, params) =>
+  new Set(filters.filter((f) => params.get(f.param) === "1").map((f) => f.param));
+
+// Whether a resort has everything chosen, leaving one out (`except`) for the count beside it.
+/** @param {Set<string>} chosen @param {IndexResort} r @param {string} [except] */
+export const hasChosen = (chosen, r, except = "") =>
+  HAS_FILTERS.every((f) => f.param === except || !chosen.has(f.param) || f.get(r));
+
 // "any", "50+ cm", "≤ 100 cm" or "50–100 cm".
 /** @param {RangeFilter} f @param {[number, number]} [range] */
 export function rangeText(f, [low, high] = [0, f.steps.length]) {
@@ -149,15 +172,16 @@ export function readPlaces(params) {
 /**
  * @param {URLSearchParams} params
  * @param {{ status: Iterable<string>, countries: Iterable<string>, regions: Iterable<string>,
- *   ranges: Map<string, [number, number]> }} filters
+ *   has: Set<string>, ranges: Map<string, [number, number]> }} filters
  */
-export function writeFilters(params, { status, countries, regions, ranges }) {
+export function writeFilters(params, { status, countries, regions, has, ranges }) {
   const set = (/** @type {string} */ name, /** @type {string[]} */ values) =>
     values.length ? params.set(name, values.join(",")) : params.delete(name);
   set("status", [...status]);
   set("country", [...countries]);
   params.delete("region");
   for (const region of regions) params.append("region", region);
+  for (const { param } of HAS_FILTERS) set(param, has.has(param) ? ["1"] : []);
   for (const f of RANGE_FILTERS) {
     const range = ranges.get(f.param);
     set(f.param, range ? [writeRange(f, range)] : []);

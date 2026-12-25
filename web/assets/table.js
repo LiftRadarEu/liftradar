@@ -9,9 +9,12 @@ import { favoriteButton, favorites, onFavoritesChange } from "./favorites.js";
 import {
   FILTER_PARAMS,
   filterQuery,
+  hasChosen,
+  hasFilters,
   inRange,
   RANGE_FILTERS,
   rangeText,
+  readHas,
   readPlaces,
   readRange,
   withFilters,
@@ -24,7 +27,7 @@ import { comparePage, countryPagePath, LIST_KEY, rememberBack, resortPage } from
 import { STATUS_LABELS, statusKey } from "./status.js";
 import { countryMenu, liftLoader, updatedText } from "./widgets.js";
 
-/** @import { EndElevations, RangeFilter } from "./filters.js" */
+/** @import { EndElevations, HasFilter, RangeFilter } from "./filters.js" */
 
 const tbody = document.querySelector("tbody");
 const search = document.getElementById("search");
@@ -98,6 +101,14 @@ const ADVANCED = RANGE_FILTERS;
 // Each slider's places [from, to], by param; a filter not set has none.
 /** @type {Map<string, [number, number]>} */
 const chosenAdvanced = new Map();
+// Over the sliders, a chip for each thing a resort can have (hasFilters() in filters.js): the ones chosen, by param,
+// and each chip's count.
+/** @type {HasFilter[]} */
+let has = [];
+/** @type {Set<string>} */
+let chosenHas = new Set();
+/** @type {Map<string, HTMLElement>} */
+const hasCounts = new Map();
 const moreToggle = /** @type {HTMLButtonElement} */ (document.getElementById("more-toggle"));
 const morePanel = /** @type {HTMLElement} */ (document.getElementById("more-filters"));
 const filtersCount = /** @type {HTMLElement} */ (document.getElementById("filters-count"));
@@ -106,8 +117,9 @@ const showResults = /** @type {HTMLButtonElement} */ (document.getElementById("s
 /** @type {(() => void)[]} */
 const advancedUpdates = [];
 
-/** @param {IndexResort} r */
-function matchesAdvanced(r) {
+/** @param {IndexResort} r @param {string} [except] a chip's param, left out for its count */
+function matchesAdvanced(r, except) {
+  if (!hasChosen(chosenHas, r, except)) return false;
   for (const f of ADVANCED) {
     const range = chosenAdvanced.get(f.param);
     if (range && !inRange(f, range, r, elevations)) return false;
@@ -167,7 +179,28 @@ function slider(f) {
   );
 }
 
-function fillAdvanced() {
+/** @param {HasFilter} f */
+function hasChip({ param, label }) {
+  const total = el("span", { class: "count" });
+  const chip = button("chip", "", () => {
+    chosenHas.has(param) ? chosenHas.delete(param) : chosenHas.add(param);
+    show();
+    filter();
+  });
+  chip.append(label, total);
+  hasCounts.set(param, total);
+  const show = () => chip.setAttribute("aria-pressed", String(chosenHas.has(param)));
+  advancedUpdates.push(show);
+  show();
+  return chip;
+}
+
+/** @param {IndexResort[]} resorts */
+function fillAdvanced(resorts) {
+  has = hasFilters(resorts);
+  chosenHas = readHas(has, saved);
+  document.getElementById("has")?.append(...has.map(hasChip));
+  /** @type {HTMLElement} */ (document.getElementById("has-filters")).hidden = !has.length;
   for (const f of ADVANCED) {
     const range = readRange(f, saved.get(f.param));
     if (range) chosenAdvanced.set(f.param, range);
@@ -220,6 +253,9 @@ function showActiveFilters() {
   const chips = ADVANCED.filter((f) => chosenAdvanced.has(f.param)).map((f) =>
     chip(`${f.label}: ${rangeText(f, chosenAdvanced.get(f.param))}`, () => chosenAdvanced.delete(f.param)),
   );
+  chips.unshift(
+    ...has.filter((f) => chosenHas.has(f.param)).map((f) => chip(f.label, () => chosenHas.delete(f.param))),
+  );
   if (otherPlaces) chips.unshift(chip(otherPlaceNames().join(", "), () => (otherPlaces = null)));
   box.replaceChildren(...chips);
   box.hidden = !chips.length;
@@ -236,6 +272,7 @@ function otherPlaceNames() {
 
 function clearAdvanced() {
   chosenAdvanced.clear();
+  chosenHas.clear();
   for (const update of advancedUpdates) update();
   filter();
 }
@@ -381,6 +418,8 @@ function filter() {
   const credited = new Map();
   // A chip counts the resorts the other filters leave, whichever statuses are chosen.
   const totals = {};
+  /** @type {Record<string, number>} */
+  const hasTotals = {};
   for (const tr of rows) {
     const v = values.get(tr);
     const inPlace = otherPlaces
@@ -394,6 +433,9 @@ function filter() {
     const matches = inPlace && others;
     if (query && !inPlace && others && statusOk) outsideShown++;
     if (query && inPlace && found && !(advancedOk && statusOk)) filteredOut++;
+    if (inPlace && found && statusOk)
+      for (const f of has)
+        if (f.get(r) && matchesAdvanced(r, f.param)) hasTotals[f.param] = (hasTotals[f.param] ?? 0) + 1;
     if (matches) totals[v.status] = (totals[v.status] ?? 0) + 1;
     tr.hidden = !matches || !statusOk;
     if (!tr.hidden) {
@@ -412,8 +454,9 @@ function filter() {
     }
   }
   for (const [status, node] of statusCounts) node.textContent = String(totals[status] ?? 0);
+  for (const [param, node] of hasCounts) node.textContent = String(hasTotals[param] ?? 0);
   searchClear.hidden = !search.value;
-  const advanced = chosenAdvanced.size;
+  const advanced = chosenAdvanced.size + chosenHas.size;
   filtersCount.hidden = !advanced;
   showActiveFilters();
   filtersCount.textContent = String(advanced);
@@ -461,6 +504,7 @@ function saveState() {
     status: shownStatuses,
     countries: otherPlaces?.countries ?? (country && !region ? [country] : []),
     regions: otherPlaces?.regions ?? (region ? [`${country}:${region}`] : []),
+    has: chosenHas,
     ranges: chosenAdvanced,
   });
   if (key !== DEFAULT_KEY || ascending !== DEFAULT_ASCENDING) params.set("sort", (ascending ? "" : "-") + key);
@@ -787,7 +831,7 @@ Promise.all([loadIndex(), loadGroups().catch(() => ({}))])
       key = savedSort.replace(/^-/, "");
       ascending = !savedSort.startsWith("-");
     }
-    fillAdvanced();
+    fillAdvanced(index.resorts);
     fillFilters(index.resorts);
     loadElevations()
       .then((loaded) => {

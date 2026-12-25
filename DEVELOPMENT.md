@@ -85,7 +85,7 @@ workers.dev and the addresses with filters aren't taken for duplicates.
 ## Filters
 
 The table (`resorts.html`, `assets/table.js`, `assets/resorts.css`) and the map (`map.html`, `assets/map.js`) have the same filters, as the
-apps do: status, country and region, and a slider with two handles for each of the ski area's size (km of slopes), all
+apps do: status, country and region, night skiing and sledge runs, and a slider with two handles for each of the ski area's size (km of slopes), all
 its lifts, all its slopes, its open lifts, its open km of slopes, the snow on the mountain, the fresh snow, its highest
 point and its vertical drop (`RANGE_FILTERS` in `assets/filters.js`; the table's "More filters", the map's "Size of the
 area" and "Today"). The sliders (`.range` in `style.css`) go by uneven steps, the last one "no upper limit", and a
@@ -103,6 +103,9 @@ under the filters.
 - `country=at,ch`: whole countries.
 - `region=it:Lombardia`: a region, with its country's code (`at:` alone is the resorts without a region), once for each
   region. A country with only some of its regions chosen is in `region=` only, not in `country=`.
+- `night=1&sledging=1`: only the resorts with night skiing, with sledge runs (`HAS_FILTERS`; both: those that have
+  both), from the index's `has_night_skiing` and `has_sled_runs`. They say that the resort has it, as far as we know,
+  not that it's on today. While no resort in the data has the field, its chip isn't shown and its param is ignored.
 - `km=100-&lifts=-30&snow=50-100`: a slider's range, from-to on its steps, either end left out when open. The names
   are `km`, `lifts`, `slopes`, `lifts_open`, `km_open`, `snow`, `fresh`, `top` and `drop`.
 
@@ -578,7 +581,7 @@ same (`/toboggan-runs`, `/de/oesterreich/rodelbahnen`, `/pl/austria/tory-saneczk
 `scripts/sledging.mjs`. What both share (addresses, head, frame, days and hours in words) is in `scripts/subject.mjs`. The build draws them
 with every data update, as plain HTML in the holiday pages' template (`scripts/holiday.html`, `assets/holidays.css`), from
 each resort's own file: `hours.sessions` (the evenings) and `night_skiing` (its slopes or lifts), or `sled_runs`,
-which `json/index.json` doesn't have. The timetable is `assets/hours.js`'s, as on the resort page.
+of which `json/index.json` has only whether there are any (`has_night_skiing`, `has_sled_runs`). The timetable is `assets/hours.js`'s, as on the resort page.
 
 The look (`scripts/look.mjs`, `assets/holidays.css`) is shared with the holiday pages: a heading across the window,
 dark for night skiing. There's no script: the evenings and the toboggan runs' buttons are radio buttons, and
@@ -588,11 +591,12 @@ resort's page. `holidays.css` comes after `style.css` and `resort.css`: check a 
 Night skiing:
 
 - A resort is listed only when it gives its evening hours: a session of the kind `evening`, or a `day` one that ends at
-  19:00 or later (`LATE`; Białka: 9:00-22:00), on days without an evening session. A long day is written with its whole
-  hours and drawn from the axis's start. A slope that has lights (`lit`) isn't enough.
+  19:00 or later (`LATE`; Białka: 9:00-22:00), on days without an evening session; also when it has them only on
+  special days (Hovden, in the holidays). The index's `has_night_skiing` goes by the same rule. A long day is written
+  with its whole hours and drawn from the axis's start. A slope that has lights (`lit`) isn't enough.
 - Tonight counts the resorts open today. One without a report today is listed, marked and not counted. On the next
   evenings a resort closed today is listed last, marked and not counted: its season may not have started. Evenings
-  outside `season` and on a special day aren't listed there. Those held only sometimes (`varies`) aren't counted or
+  outside `season` aren't listed there, and a special day has its own hours in place of the week's. Those held only sometimes (`varies`) aren't counted or
   drawn on the axis: dashed in the week of every resort.
 - A resort with none of the next evenings has its days and hours in words in that week. An evening whose end the resort
   doesn't give is drawn two hours long, fading out.
