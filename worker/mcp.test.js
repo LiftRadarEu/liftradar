@@ -95,6 +95,17 @@ const FILES = {
       { id: "s2", ref: "2", name: "Rettenbach", difficulty: "difficult", status: "closed", length_m: null },
     ],
   },
+  "/json/at/ankogel.json": { id: "ankogel", country: "at", name: "Ankogel" },
+  "/json/at/ankogel.details.json": {
+    id: "ankogel",
+    country: "at",
+    fetched_at: iso(now),
+    updated_at: null,
+    source: "https://www.openstreetmap.org/copyright",
+    lifts_from_map: true,
+    lifts: [{ id: "osm-way-1", ref: null, name: "Ankogelbahn 1", type: "cable_car", status: "unknown" }],
+    slopes: null,
+  },
   "/history/at/soelden.json": {
     name: "Sölden",
     runs: {
@@ -296,6 +307,11 @@ test("get_resort_lifts: every lift and slope, by status; an error without a list
   const noList = await call("get_resort_lifts", { country: "at", id: "hintertux" });
   assert.ok(noList.error);
   assert.match(noList.text, /get_resort/);
+  const fromMap = await call("get_resort_lifts", { country: "at", id: "ankogel" });
+  assert.deepEqual(
+    [fromMap.data.lifts_from_map, fromMap.data.lifts[0].status, fromMap.data.slopes],
+    [true, "unknown", null],
+  );
   const missing = await call("get_resort_lifts", { country: "at", id: "nowhere" });
   assert.match(missing.text, /search_resorts/);
 });

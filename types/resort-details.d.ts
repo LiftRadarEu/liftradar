@@ -13,7 +13,7 @@ export type UpdatedAt = (string | null)
  */
 export type Source = (string | null)
 /**
- * Null when the resort's sources don't list them, or this run couldn't read them
+ * Null when the resort's sources don't list them and the map has none (`lifts_from_map`), or this run couldn't read them
  */
 export type Lifts = (DetailsLift[] | null)
 /**
@@ -54,6 +54,10 @@ export type MapBottomM = (number | null)
 export type MapTopM = (number | null)
 export type Lat = number
 export type Lon = number
+/**
+ * True when the resort's sources don't list its lifts, and `lifts` are those with a name or number on the map instead (OpenSkiData, © OpenStreetMap contributors, ODbL): `unknown`, or `closed` while the resort is. There can be fewer or more than the resort counts
+ */
+export type LiftsFromMap = (true | null)
 /**
  * Null as `lifts`
  */
@@ -112,6 +116,7 @@ fetched_at: FetchedAt
 updated_at: UpdatedAt
 source: Source
 lifts: Lifts
+lifts_from_map: LiftsFromMap
 slopes: Slopes
 /**
  * The lowest point of the resort's lifts on the map: OpenSkiData's lines and elevations (© OpenStreetMap contributors, ODbL), from liftradar's weekly ski tiles. Null when the tiles have no lifts for the resort
