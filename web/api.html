@@ -405,7 +405,7 @@
     <tbody>
       <tr><td><a href="#details"><code>json/&lt;country&gt;/&lt;id&gt;.details.json</code></a></td><td data-i18n>Every lift and slope with its status</td>
         <td><a href="/schema/resort-details.schema.json"><code>resort-details</code></a></td></tr>
-      <tr><td><a href="#weather"><code>json/&lt;country&gt;/&lt;id&gt;.weather.json</code></a></td><td data-i18n>The weather forecast at the bottom and top</td>
+      <tr><td><a href="#weather"><code>json/&lt;country&gt;/&lt;id&gt;.weather.json</code></a></td><td data-i18n>The weather forecast at the bottom, middle and top</td>
         <td><a href="/schema/resort-weather.schema.json"><code>resort-weather</code></a></td></tr>
       <tr><td><a href="#lift-history"><code>history/&lt;country&gt;/&lt;id&gt;.lifts.json</code></a></td><td data-i18n>When each lift opened and closed</td>
         <td><a href="/schema/lift-history.schema.json"><code>lift-history</code></a></td></tr>
@@ -447,11 +447,13 @@
   <h3 id="weather"><span data-i18n>Weather forecast</span> <span class="may-change" data-i18n>may change</span></h3>
   <pre><code>GET https://liftradar.eu/json/&lt;country&gt;/&lt;id&gt;.weather.json</code></pre>
   <p data-i18n="api-weather">Open-Meteo's model forecast for the resort's bottom and top (<code>points</code>: <code>bottom</code> and
-    <code>top</code>, or a single <code>resort</code> point where we know neither), not the resort's report: <code>hours</code>, the next 72 hours (temperature, WMO weather code, wind and freezing level), and
+    <code>top</code>, with <code>middle</code> between them in a large resort, or a single <code>resort</code> point where we know neither), not the resort's report: <code>hours</code>, the next 72 hours (temperature, WMO weather code, wind and freezing level), and
     <code>days</code>, the next 14 (high and low, snowfall, precipitation, gusts, sunshine, and the freezing level from
     the hours: the lowest and highest between 9:00 and 17:00, and the lowest of the night after). Updated at about 06:00,
     12:00 and 18:00 CET; a forecast more than 24 hours old isn't published. Under CC BY 4.0: credit Open-Meteo, as
-    <code>attribution</code> says. <code>now</code> is deprecated: take the hour you need from <code>hours</code>.</p>
+    <code>attribution</code> says. <code>now</code> is deprecated: take the hour you need from <code>hours</code>. <code>middle</code> is a place on the slopes at their median elevation. It's
+    there when the top is at least 700 m above the bottom, and it's at least 150 m from both: look the points up by their
+    <code>name</code>, not their place in the list.</p>
   <p data-i18n="api-weather-direct">The file is made for this site's resort pages. For a forecast of your own, ask
     <a href="https://open-meteo.com/en/docs">Open-Meteo</a> directly: it's free for non-commercial use, with no key, and
     gives more values, more days and any point. The <code>lat</code>, <code>lon</code> and <code>elevation_m</code> of each

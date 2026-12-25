@@ -561,8 +561,8 @@
   "Weather data by Open-Meteo.com": "Wetterdaten von Open-Meteo.com",
   "Weather": "Wetter",
   "about-weather": {
-    "text": "Die Seiten der Skigebiete zeigen eine 14-Tage-Prognose von <a href=\"https://open-meteo.com/\">Open-Meteo</a>, dreimal täglich nach den neuen Läufen der Wettermodelle gelesen, getrennt von den Berichten: die Prognose eines Wettermodells für Berg und Tal des Skigebiets, oder nur für seinen Ort, wenn diese nicht bekannt sind. Sie ist nicht der Bericht des Skigebiets. Auch die aktuellen Werte stammen vom Modell, für die laufende Stunde, mit der Nullgradgrenze, wo das Modell eine angibt (nicht in Norwegen, Schweden und Finnland); jeder Tag zeigt die höchste Nullgradgrenze zwischen 9:00 und 17:00. Die Tage gelten in der Zeitzone des Skigebiets, und die mehr als eine Woche entfernten sind weniger sicher. Böen über 60 km/h sind hervorgehoben: Lifte am Berg können dann stillstehen.",
-    "en": "80f3fecc"
+    "text": "Die Seiten der Skigebiete zeigen eine 14-Tage-Prognose von <a href=\"https://open-meteo.com/\">Open-Meteo</a>, dreimal täglich nach den neuen Läufen der Wettermodelle gelesen, getrennt von den Berichten: die Prognose eines Wettermodells für Berg und Tal des Skigebiets, in großen Skigebieten auch für die Mitte, wo der größte Teil des Skifahrens stattfindet (die Hälfte der Pistenkilometer liegt höher, die Hälfte tiefer), oder nur für seinen Ort, wenn diese nicht bekannt sind. Sie ist nicht der Bericht des Skigebiets. Auch die aktuellen Werte stammen vom Modell, für die laufende Stunde, mit der Nullgradgrenze, wo das Modell eine angibt (nicht in Norwegen, Schweden und Finnland); jeder Tag zeigt die höchste Nullgradgrenze zwischen 9:00 und 17:00. Die Tage gelten in der Zeitzone des Skigebiets, und die mehr als eine Woche entfernten sind weniger sicher. Böen über 60 km/h sind hervorgehoben: Lifte am Berg können dann stillstehen.",
+    "en": "ca7f3592"
   },
   "Could not load the ski area ({message}).": "Skigebietsverbund konnte nicht geladen werden ({message}).",
   "No ski area given.": "Kein Skigebietsverbund angegeben.",
@@ -911,7 +911,7 @@
     "en": "c8fdb787"
   },
   "Every lift and slope with its status": "Jeder Lift und jede Piste mit ihrem Status",
-  "The weather forecast at the bottom and top": "Die Wettervorhersage im Tal und am Berg",
+  "The weather forecast at the bottom, middle and top": "Die Wettervorhersage im Tal, in der Mitte und am Berg",
   "When each lift opened and closed": "Wann jeder Lift geöffnet und geschlossen hat",
   "What changed in every resort on a day": "Was sich an einem Tag in jedem Skigebiet geändert hat",
   "Every lift and slope": "Jeder Lift und jede Piste",
@@ -920,8 +920,8 @@
     "en": "c861cab7"
   },
   "api-weather": {
-    "text": "Die Modellvorhersage von Open-Meteo für Tal und Berg des Skigebiets (<code>points</code>: <code>bottom</code> und <code>top</code>, oder ein einziger Punkt <code>resort</code>, wo wir keinen der beiden kennen), nicht der Bericht des Skigebiets: <code>hours</code>, die nächsten 72 Stunden (Temperatur, WMO-Wettercode, Wind und Nullgradgrenze), und <code>days</code>, die nächsten 14 Tage (Höchst- und Tiefstwert, Neuschnee, Niederschlag, Böen, Sonnenstunden und die Nullgradgrenze aus den Stunden: die niedrigste und höchste zwischen 9:00 und 17:00 und die niedrigste der folgenden Nacht). Aktualisiert gegen 06:00, 12:00 und 18:00 MEZ; eine Vorhersage, die älter als 24 Stunden ist, wird nicht veröffentlicht. Unter CC BY 4.0: Nenne Open-Meteo, wie <code>attribution</code> es angibt. <code>now</code> ist veraltet: Nimm die gewünschte Stunde aus <code>hours</code>.",
-    "en": "f046e3a4"
+    "text": "Die Modellvorhersage von Open-Meteo für Tal und Berg des Skigebiets (<code>points</code>: <code>bottom</code> und <code>top</code>, in großen Skigebieten dazwischen <code>middle</code>, oder ein einziger Punkt <code>resort</code>, wo wir keinen der beiden kennen), nicht der Bericht des Skigebiets: <code>hours</code>, die nächsten 72 Stunden (Temperatur, WMO-Wettercode, Wind und Nullgradgrenze), und <code>days</code>, die nächsten 14 Tage (Höchst- und Tiefstwert, Neuschnee, Niederschlag, Böen, Sonnenstunden und die Nullgradgrenze aus den Stunden: die niedrigste und höchste zwischen 9:00 und 17:00 und die niedrigste der folgenden Nacht). Aktualisiert gegen 06:00, 12:00 und 18:00 MEZ; eine Vorhersage, die älter als 24 Stunden ist, wird nicht veröffentlicht. Unter CC BY 4.0: Nenne Open-Meteo, wie <code>attribution</code> es angibt. <code>now</code> ist veraltet: Nimm die gewünschte Stunde aus <code>hours</code>. <code>middle</code> ist ein Ort auf den Pisten auf ihrer mittleren Höhe (Median). Es gibt ihn, wenn der Berg mindestens 700 m über dem Tal liegt und die Mitte von beiden mindestens 150 Höhenmeter entfernt ist: Suche die Punkte nach ihrem <code>name</code>, nicht nach ihrer Stelle in der Liste.",
+    "en": "be49b6b3"
   },
   "api-lift-history": {
     "text": "Wann jeder Lift geöffnet und geschlossen hat, für die Skigebiete mit einer <a href=\"#details\">Detaildatei</a> (dann gibt <code>lift_history</code> im Bericht und im Index die Adresse an; ein Skigebiet ohne es hat keine solche Datei), über diese und die letzte Saison, seit dem 21. November 2026: <code>lifts</code> (<code>id</code>, <code>ref</code>, <code>name</code>, <code>type</code>, <code>first_seen</code> und <code>last_seen</code> jedes Lifts, <code>null</code>, solange er aufgeführt wird) und <code>changes</code>, eine Liste pro Wert wie im <a href=\"#history\">Verlauf</a>: <code>time</code>, <code>lift</code> (seine <code>id</code>) und <code>status</code> (<code>open</code>, <code>closed</code> oder <code>preparation</code>): der Status jedes Lifts, als er zum ersten Mal aufgeführt wurde, und danach jede Änderung.",

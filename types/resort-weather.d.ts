@@ -7,10 +7,12 @@ export type FetchedAt = string
 export type Source = "https://open-meteo.com/"
 export type Attribution = "Weather data by Open-Meteo.com (CC BY 4.0)"
 /**
+ * From the lowest: `bottom`, `middle` (only in a large resort) and `top`; or `resort` alone
+ * 
  * @minItems 1
  */
 export type Points = [WeatherPoint, ...(WeatherPoint)[]]
-export type Name = ("bottom" | "top" | "resort")
+export type Name = ("bottom" | "middle" | "top" | "resort")
 /**
  * The point asked for
  */
@@ -62,8 +64,8 @@ export type FreezingLevelNightMinM = (number | null)
 export type Days = WeatherDay[]
 
 /**
- * Experimental: Open-Meteo's forecast for one resort, at its bottom and top. A model forecast, not the
- * resort's report. Weather data by Open-Meteo.com (https://open-meteo.com/), CC BY 4.0.
+ * Experimental: Open-Meteo's forecast for one resort, at its bottom and top, and in a large resort its
+ * middle. A model forecast, not the resort's report. Weather data by Open-Meteo.com (https://open-meteo.com/), CC BY 4.0.
  */
 export interface ExperimentalTheWeatherForecastForOneResort {
 $schema: $Schema
@@ -75,7 +77,8 @@ attribution: Attribution
 points: Points
 }
 /**
- * The forecast for one point of the resort: its bottom and top, or the resort's location alone when its
+ * The forecast for one point of the resort: its bottom and top, in a large resort its middle too (a place on
+ * its runs at their median elevation, where most of the skiing is), or the resort's location alone when its
  * elevations aren't known.
  */
 export interface WeatherPoint {

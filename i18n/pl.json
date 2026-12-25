@@ -575,8 +575,8 @@
   "Weather data by Open-Meteo.com": "Dane pogodowe: Open-Meteo.com",
   "Weather": "Pogoda",
   "about-weather": {
-    "text": "Strony ośrodków pokazują 14-dniową prognozę z <a href=\"https://open-meteo.com/\">Open-Meteo</a>, pobieraną trzy razy dziennie po nowych przebiegach modeli pogody, osobno od raportów: prognozę modelu pogody dla górnej i dolnej części ośrodka albo, gdy ich nie znamy, dla samego jego położenia. To nie jest raport ośrodka. Bieżące warunki też pochodzą z modelu, dla bieżącej godziny, z izotermą zerową tam, gdzie model ją podaje (nie w Norwegii, Szwecji i Finlandii); przy każdym dniu jest najwyższa izoterma zerowa między 9:00 a 17:00. Dni są liczone w strefie czasowej ośrodka, a te dalej niż tydzień naprzód są mniej pewne. Porywy wiatru powyżej 60 km/h są wyróżnione: wyciągi na górze mogą wtedy stać.",
-    "en": "80f3fecc"
+    "text": "Strony ośrodków pokazują 14-dniową prognozę z <a href=\"https://open-meteo.com/\">Open-Meteo</a>, pobieraną trzy razy dziennie po nowych przebiegach modeli pogody, osobno od raportów: prognozę modelu pogody dla górnej i dolnej części ośrodka, a w dużych ośrodkach też dla środka, gdzie jeździ się najwięcej (połowa kilometrów tras leży wyżej, połowa niżej), albo, gdy ich nie znamy, dla samego jego położenia. To nie jest raport ośrodka. Bieżące warunki też pochodzą z modelu, dla bieżącej godziny, z izotermą zerową tam, gdzie model ją podaje (nie w Norwegii, Szwecji i Finlandii); przy każdym dniu jest najwyższa izoterma zerowa między 9:00 a 17:00. Dni są liczone w strefie czasowej ośrodka, a te dalej niż tydzień naprzód są mniej pewne. Porywy wiatru powyżej 60 km/h są wyróżnione: wyciągi na górze mogą wtedy stać.",
+    "en": "ca7f3592"
   },
   "Could not load the ski area ({message}).": "Nie udało się wczytać terenu narciarskiego ({message}).",
   "No ski area given.": "Nie podano terenu narciarskiego.",
@@ -947,7 +947,7 @@
     "en": "c8fdb787"
   },
   "Every lift and slope with its status": "Każdy wyciąg i trasa z jego stanem",
-  "The weather forecast at the bottom and top": "Prognoza pogody na dole i na górze",
+  "The weather forecast at the bottom, middle and top": "Prognoza pogody na dole, w środku i na górze",
   "When each lift opened and closed": "Kiedy każdy wyciąg był otwierany i zamykany",
   "What changed in every resort on a day": "Co zmieniło się danego dnia w każdym ośrodku",
   "Every lift and slope": "Każdy wyciąg i trasa",
@@ -956,8 +956,8 @@
     "en": "c861cab7"
   },
   "api-weather": {
-    "text": "Modelowa prognoza Open-Meteo dla dołu i góry ośrodka (<code>points</code>: <code>bottom</code> i <code>top</code> albo jeden punkt <code>resort</code>, gdy nie znamy żadnego z nich), a nie raport ośrodka: <code>hours</code>, najbliższe 72 godziny (temperatura, kod pogody WMO, wiatr i poziom zamarzania), oraz <code>days</code>, najbliższe 14 dni (maksimum i minimum, opady śniegu, opady, porywy wiatru, nasłonecznienie i poziom zamarzania wyliczony z godzin: najniższy i najwyższy między 9:00 a 17:00 oraz najniższy w następującą noc). Aktualizowana około 06:00, 12:00 i 18:00 CET; prognoza starsza niż 24 godziny nie jest publikowana. Na licencji CC BY 4.0: podaj Open-Meteo jako źródło, tak jak mówi <code>attribution</code>. <code>now</code> jest przestarzałe: weź potrzebną godzinę z <code>hours</code>.",
-    "en": "f046e3a4"
+    "text": "Modelowa prognoza Open-Meteo dla dołu i góry ośrodka (<code>points</code>: <code>bottom</code> i <code>top</code>, w dużych ośrodkach z <code>middle</code> pomiędzy nimi, albo jeden punkt <code>resort</code>, gdy nie znamy żadnego z nich), a nie raport ośrodka: <code>hours</code>, najbliższe 72 godziny (temperatura, kod pogody WMO, wiatr i poziom zamarzania), oraz <code>days</code>, najbliższe 14 dni (maksimum i minimum, opady śniegu, opady, porywy wiatru, nasłonecznienie i poziom zamarzania wyliczony z godzin: najniższy i najwyższy między 9:00 a 17:00 oraz najniższy w następującą noc). Aktualizowana około 06:00, 12:00 i 18:00 CET; prognoza starsza niż 24 godziny nie jest publikowana. Na licencji CC BY 4.0: podaj Open-Meteo jako źródło, tak jak mówi <code>attribution</code>. <code>now</code> jest przestarzałe: weź potrzebną godzinę z <code>hours</code>. <code>middle</code> to miejsce na trasach na medianie ich wysokości. Jest wtedy, gdy góra leży co najmniej 700 m nad dołem, a środek co najmniej 150 m w pionie od obu: szukaj punktów po <code>name</code>, a nie po miejscu na liście.",
+    "en": "be49b6b3"
   },
   "api-lift-history": {
     "text": "Kiedy każdy wyciąg był otwierany i zamykany, w ośrodkach z <a href=\"#details\">plikiem szczegółów</a> (adres podaje wtedy <code>lift_history</code> w raporcie i w indeksie; ośrodek bez niego nie ma takiego pliku), w tym i poprzednim sezonie, od 21 listopada 2026: <code>lifts</code> (<code>id</code>, <code>ref</code>, <code>name</code>, <code>type</code>, <code>first_seen</code> i <code>last_seen</code> każdego wyciągu, <code>null</code>, dopóki jest wymieniany) oraz <code>changes</code>, jedna lista na wartość, jak w <a href=\"#history\">historii</a>: <code>time</code>, <code>lift</code> (jego <code>id</code>) i <code>status</code> (<code>open</code>, <code>closed</code> lub <code>preparation</code>): stan każdego wyciągu, gdy pojawił się po raz pierwszy, a potem każda zmiana.",

@@ -562,8 +562,8 @@
   "Weather data by Open-Meteo.com": "Dati meteo di Open-Meteo.com",
   "Weather": "Meteo",
   "about-weather": {
-    "text": "Le pagine delle stazioni mostrano una previsione a 14 giorni di <a href=\"https://open-meteo.com/\">Open-Meteo</a>, letta tre volte al giorno dopo le nuove corse dei modelli meteo, separatamente dai bollettini: la previsione di un modello meteo per la parte alta e bassa della stazione, o solo per la sua posizione quando non sono note. Non è il bollettino della stazione. Anche le condizioni attuali vengono dal modello, per l'ora in corso, con lo zero termico dove il modello lo fornisce (non in Norvegia, Svezia e Finlandia); ogni giorno mostra lo zero termico più alto tra le 9:00 e le 17:00. I giorni sono nel fuso orario della stazione, e quelli a più di una settimana sono meno sicuri. Le raffiche oltre 60 km/h sono evidenziate: gli impianti in quota possono fermarsi.",
-    "en": "80f3fecc"
+    "text": "Le pagine delle stazioni mostrano una previsione a 14 giorni di <a href=\"https://open-meteo.com/\">Open-Meteo</a>, letta tre volte al giorno dopo le nuove corse dei modelli meteo, separatamente dai bollettini: la previsione di un modello meteo per la parte alta e bassa della stazione, e in quelle grandi anche per la parte a metà, dove si scia di più (metà dei km di piste sta più in alto, metà più in basso), o solo per la sua posizione quando non sono note. Non è il bollettino della stazione. Anche le condizioni attuali vengono dal modello, per l'ora in corso, con lo zero termico dove il modello lo fornisce (non in Norvegia, Svezia e Finlandia); ogni giorno mostra lo zero termico più alto tra le 9:00 e le 17:00. I giorni sono nel fuso orario della stazione, e quelli a più di una settimana sono meno sicuri. Le raffiche oltre 60 km/h sono evidenziate: gli impianti in quota possono fermarsi.",
+    "en": "ca7f3592"
   },
   "Could not load the ski area ({message}).": "Impossibile caricare il comprensorio ({message}).",
   "No ski area given.": "Nessun comprensorio indicato.",
@@ -912,7 +912,7 @@
     "en": "c8fdb787"
   },
   "Every lift and slope with its status": "Ogni impianto e pista con il suo stato",
-  "The weather forecast at the bottom and top": "Le previsioni meteo a valle e in quota",
+  "The weather forecast at the bottom, middle and top": "Le previsioni meteo a valle, a metà e in quota",
   "When each lift opened and closed": "Quando ogni impianto ha aperto e chiuso",
   "What changed in every resort on a day": "Cosa è cambiato in un giorno in ogni stazione",
   "Every lift and slope": "Ogni impianto e pista",
@@ -921,8 +921,8 @@
     "en": "c861cab7"
   },
   "api-weather": {
-    "text": "La previsione del modello di Open-Meteo per la base e la cima della stazione (<code>points</code>: <code>bottom</code> e <code>top</code>, o un solo punto <code>resort</code> dove non conosciamo nessuno dei due), non il bollettino della stazione: <code>hours</code>, le prossime 72 ore (temperatura, codice meteo WMO, vento e zero termico), e <code>days</code>, i prossimi 14 giorni (massima e minima, neve, precipitazioni, raffiche, soleggiamento e lo zero termico ricavato dalle ore: il più basso e il più alto tra le 9:00 e le 17:00, e il più basso della notte seguente). Aggiornata verso le 06:00, 12:00 e 18:00 CET; una previsione più vecchia di 24 ore non viene pubblicata. Sotto CC BY 4.0: cita Open-Meteo, come dice <code>attribution</code>. <code>now</code> è deprecato: prendi l'ora che ti serve da <code>hours</code>.",
-    "en": "f046e3a4"
+    "text": "La previsione del modello di Open-Meteo per la base e la cima della stazione (<code>points</code>: <code>bottom</code> e <code>top</code>, con <code>middle</code> tra i due nelle stazioni grandi, o un solo punto <code>resort</code> dove non conosciamo nessuno dei due), non il bollettino della stazione: <code>hours</code>, le prossime 72 ore (temperatura, codice meteo WMO, vento e zero termico), e <code>days</code>, i prossimi 14 giorni (massima e minima, neve, precipitazioni, raffiche, soleggiamento e lo zero termico ricavato dalle ore: il più basso e il più alto tra le 9:00 e le 17:00, e il più basso della notte seguente). Aggiornata verso le 06:00, 12:00 e 18:00 CET; una previsione più vecchia di 24 ore non viene pubblicata. Sotto CC BY 4.0: cita Open-Meteo, come dice <code>attribution</code>. <code>now</code> è deprecato: prendi l'ora che ti serve da <code>hours</code>. <code>middle</code> è un punto sulle piste alla loro altitudine mediana. C'è quando la cima è almeno 700 m sopra la base e dista almeno 150 m di dislivello da entrambe: cerca i punti in base al loro <code>name</code>, non alla posizione nell'elenco.",
+    "en": "be49b6b3"
   },
   "api-lift-history": {
     "text": "Quando ogni impianto ha aperto e chiuso, per le stazioni con un <a href=\"#details\">file dei dettagli</a> (il <code>lift_history</code> del bollettino e dell'indice ne dà allora l'indirizzo; una stazione senza non ha questo file), in questa stagione e nella precedente, dal 21 novembre 2026: <code>lifts</code> (l'<code>id</code>, il <code>ref</code>, il <code>name</code>, il <code>type</code>, il <code>first_seen</code> e il <code>last_seen</code> di ogni impianto, <code>null</code> finché è elencato) e <code>changes</code>, una lista per valore come nello <a href=\"#history\">storico</a>: <code>time</code>, <code>lift</code> (il suo <code>id</code>) e <code>status</code> (<code>open</code>, <code>closed</code> o <code>preparation</code>): lo stato di ogni impianto quando è stato elencato la prima volta, e poi ogni cambiamento.",

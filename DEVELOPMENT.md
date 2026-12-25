@@ -862,8 +862,8 @@ once a day; its own vector tiles may not be used directly.
 - `ski/v1/elevations.json` (experimental): `data_time`, and `resorts`, `{"<country>/<id>": {"bottom": [lon, lat,
   elevation], "top": […]}}`, the lowest and highest point of the resort's lifts (`lr`, disused and abandoned ones
   and rack railways left out), from OpenSkiData's elevations. liftradar-fetcher reads it every run, for the details' `bottom` and
-  `top` and the weather forecast's points (only those two; its third point, from `middle`, is to come:
-  `docs/weather-middle-plan.md`). `middle` (`[lon, lat, elevation]`) is where most of the skiing is: a place on the
+  `top` and the weather forecast's points: `bottom`, `top` and, where they're at least 700 m apart and it's at least
+  150 m from both, `middle` (`docs/weather-middle-plan.md`). `middle` (`[lon, lat, elevation]`) is where most of the skiing is: a place on the
   resort's downhill runs (on its lifts, where the runs have no elevations) at their median elevation, below; of those
   within 50 m of it, the nearest to their centre. With them, `lifts` and `runs` (`lift_links.profiles`): the
   same lifts, and the resort's downhill runs drawn as lines (not those made from route relations), each by elevation

@@ -184,7 +184,7 @@
         "tags": ["Experimental"],
         "operationId": "getResortWeather",
         "summary": "Weather forecast of one resort",
-        "description": "Experimental: may change or go away without notice. Open-Meteo's model forecast for the resort's bottom and top, not the resort's report: the next 72 hours (`hours`) and 14 days (`days`). Updated at about 06:00, 12:00 and 18:00 CET; a forecast more than 24 hours old isn't published. Weather data by Open-Meteo.com (CC BY 4.0).",
+        "description": "Experimental: may change or go away without notice. Open-Meteo's model forecast for the resort's bottom and top, and in a large resort its `middle` (a place on the slopes at their median elevation), not the resort's report: the next 72 hours (`hours`) and 14 days (`days`). Updated at about 06:00, 12:00 and 18:00 CET; a forecast more than 24 hours old isn't published. Weather data by Open-Meteo.com (CC BY 4.0).",
         "parameters": [
           { "$ref": "#/components/parameters/Country" },
           { "$ref": "#/components/parameters/ResortId" },

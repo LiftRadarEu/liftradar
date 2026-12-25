@@ -580,8 +580,8 @@
   "Weather data by Open-Meteo.com": "Data o počasí: Open-Meteo.com",
   "Weather": "Počasí",
   "about-weather": {
-    "text": "Stránky středisek ukazují 14denní předpověď z <a href=\"https://open-meteo.com/\">Open-Meteo</a>, stahovanou třikrát denně po nových bězích meteorologických modelů, odděleně od hlášení: předpověď modelu pro horní a dolní část střediska, nebo, když je neznáme, pro samotnou jeho polohu. Není to hlášení střediska. Aktuální podmínky také pocházejí z modelu, pro aktuální hodinu, s nulovou izotermou tam, kde ji model uvádí (ne v Norsku, Švédsku a Finsku); u každého dne je nejvyšší nulová izoterma mezi 9:00 a 17:00. Dny se počítají v časovém pásmu střediska a ty, které jsou víc než týden dopředu, jsou méně jisté. Nárazy větru nad 60 km/h jsou zvýrazněné: vleky nahoře se při nich mohou zastavit.",
-    "en": "80f3fecc"
+    "text": "Stránky středisek ukazují 14denní předpověď z <a href=\"https://open-meteo.com/\">Open-Meteo</a>, stahovanou třikrát denně po nových bězích meteorologických modelů, odděleně od hlášení: předpověď modelu pro horní a dolní část střediska a u velkých středisek i pro jejich střed, kde se lyžuje nejvíc (polovina kilometrů sjezdovek leží výš, polovina níž), nebo, když je neznáme, pro samotnou jeho polohu. Není to hlášení střediska. Aktuální podmínky také pocházejí z modelu, pro aktuální hodinu, s nulovou izotermou tam, kde ji model uvádí (ne v Norsku, Švédsku a Finsku); u každého dne je nejvyšší nulová izoterma mezi 9:00 a 17:00. Dny se počítají v časovém pásmu střediska a ty, které jsou víc než týden dopředu, jsou méně jisté. Nárazy větru nad 60 km/h jsou zvýrazněné: vleky nahoře se při nich mohou zastavit.",
+    "en": "ca7f3592"
   },
   "Could not load the ski area ({message}).": "Lyžařskou oblast se nepodařilo načíst ({message}).",
   "No ski area given.": "Nebyla zadána lyžařská oblast.",
@@ -952,7 +952,7 @@
     "en": "c8fdb787"
   },
   "Every lift and slope with its status": "Každý vlek a sjezdovka s jeho stavem",
-  "The weather forecast at the bottom and top": "Předpověď počasí dole a nahoře",
+  "The weather forecast at the bottom, middle and top": "Předpověď počasí dole, uprostřed a nahoře",
   "When each lift opened and closed": "Kdy se který vlek otevřel a zavřel",
   "What changed in every resort on a day": "Co se v daný den změnilo v každém středisku",
   "Every lift and slope": "Každý vlek a sjezdovka",
@@ -961,8 +961,8 @@
     "en": "c861cab7"
   },
   "api-weather": {
-    "text": "Modelová předpověď Open-Meteo pro spodek a vrchol střediska (<code>points</code>: <code>bottom</code> a <code>top</code>, nebo jediný bod <code>resort</code>, když neznáme ani jeden), ne zpráva střediska: <code>hours</code>, příštích 72 hodin (teplota, kód počasí WMO, vítr a nulová izoterma), a <code>days</code>, příštích 14 dní (maximum a minimum, sněžení, srážky, nárazy větru, sluneční svit a nulová izoterma z hodin: nejnižší a nejvyšší mezi 9:00 a 17:00 a nejnižší v následující noci). Aktualizuje se kolem 06:00, 12:00 a 18:00 SEČ; předpověď starší než 24 hodin se nezveřejňuje. Pod licencí CC BY 4.0: uveďte Open-Meteo, jak říká <code>attribution</code>. <code>now</code> je zastaralé: potřebnou hodinu vezměte z <code>hours</code>.",
-    "en": "f046e3a4"
+    "text": "Modelová předpověď Open-Meteo pro spodek a vrchol střediska (<code>points</code>: <code>bottom</code> a <code>top</code>, u velkých středisek mezi nimi <code>middle</code>, nebo jediný bod <code>resort</code>, když neznáme ani jeden), ne zpráva střediska: <code>hours</code>, příštích 72 hodin (teplota, kód počasí WMO, vítr a nulová izoterma), a <code>days</code>, příštích 14 dní (maximum a minimum, sněžení, srážky, nárazy větru, sluneční svit a nulová izoterma z hodin: nejnižší a nejvyšší mezi 9:00 a 17:00 a nejnižší v následující noci). Aktualizuje se kolem 06:00, 12:00 a 18:00 SEČ; předpověď starší než 24 hodin se nezveřejňuje. Pod licencí CC BY 4.0: uveďte Open-Meteo, jak říká <code>attribution</code>. <code>now</code> je zastaralé: potřebnou hodinu vezměte z <code>hours</code>. <code>middle</code> je místo na sjezdovkách v jejich mediánové nadmořské výšce. Je tam, když vrchol leží aspoň 700 m nad spodkem a střed je od obou vzdálen aspoň 150 m výškových: hledejte body podle <code>name</code>, ne podle pořadí v seznamu.",
+    "en": "be49b6b3"
   },
   "api-lift-history": {
     "text": "Kdy se který vlek otevřel a zavřel, ve střediscích se <a href=\"#details\">souborem podrobností</a> (adresu pak dává <code>lift_history</code> ve zprávě a v indexu; středisko bez něj takový soubor nemá), za tuto a minulou sezónu, od 21. listopadu 2026: <code>lifts</code> (<code>id</code>, <code>ref</code>, <code>name</code>, <code>type</code>, <code>first_seen</code> a <code>last_seen</code> každého vleku, <code>null</code>, dokud je uváděn) a <code>changes</code>, jeden seznam na hodnotu jako v <a href=\"#history\">historii</a>: <code>time</code>, <code>lift</code> (jeho <code>id</code>) a <code>status</code> (<code>open</code>, <code>closed</code> nebo <code>preparation</code>): stav každého vleku, když se poprvé objevil, a pak každá změna.",

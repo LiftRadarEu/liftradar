@@ -1,6 +1,6 @@
 # Weather: a third forecast point, in the middle
 
-- **Status:** plan, made 2026-12-24. Step 1 built on `weather-middle` (not merged); steps 2 and 3 open.
+- **Status:** plan, made 2026-12-24. Steps 1 and 3 merged on 24 December (liftradar#300, fetcher#230); step 2 open.
 - **Repos:** liftradar (ski tiles, site), the mobile app, the fetcher.
 
 Large resorts get a third forecast point, where most of the skiing is, and it's the one shown first. Bottom and top
@@ -47,7 +47,7 @@ forecast is asked for that place, at the median elevation.
 
 ## Limits
 
-Open-Meteo's free plan, as noted on 2026-11-24 (check again before step 3); 1.1 calls a point, three runs a day:
+Open-Meteo's free plan, checked on 2026-12-24; 1.1 calls a point, three runs a day:
 
 |                                 | Now     | With the middle | Limit         |
 | ------------------------------- | ------- | --------------- | ------------- |
@@ -57,7 +57,7 @@ Open-Meteo's free plan, as noted on 2026-11-24 (check again before step 3); 1.1 
 | Calls a day with one full rerun | 7,718   | 9,517           | 10,000        |
 | Calls in 31 days                | 179,000 | 221,000         | 300,000       |
 
-The room for a rerun runs out about 50 resorts from now: then raise `MIN_MIDDLE_SPREAD_M` (1,000 m: 263 resorts before
+The room for a rerun runs out about 37 three-point resorts from now: then raise `MIN_MIDDLE_SPREAD_M` (1,000 m: 263 resorts before
 the gap rule).
 
 ## Steps
@@ -71,7 +71,7 @@ the gap rule).
       in `weekSummary()` from the top
 - [x] Three tabs on a phone: the height under the name
 - [x] `openapi.json` said 30 hours and 7 days: 72 and 14
-- [ ] After merging: run `ski.yml` by hand, or wait for Monday's build; look at `middle` in `elevations.json`
+- [x] Merged on 24 December (#300), which built the tiles: 1,013 of 1,014 resorts have `middle`, 409 of them by the rules
 
 The types and the public descriptions wait for step 3: `npm run check` compares the types with the fetcher's published
 schema, and `about.html` and `api.html` describe the data as it is.
@@ -88,27 +88,32 @@ schema, and `about.html` and `api.html` describe the data as it is.
 - [ ] Release both
 
 **Versions already installed** keep the top as the default and show the middle as "2373 m", with no name. Check them on a
-small iPhone with a three-point file: if the segments don't fit, step 3 waits until the new version is out.
+small iPhone with a three-point file.
+
+Checked on 24 December: on iPhones up to about 402 pt wide, in some languages, the Conditions tab shifts off the screen's
+edge; on narrow Android phones the text wraps. Published all the same (decided that day), so the new version is due soon.
 
 ### 3. The fetcher
 
 Last: the site has to know the name first, and the tiles have to publish `middle`.
 
-- [ ] `PointName` gets `"middle"` in `core/models/weather.py`; the schema
-- [ ] `enrich/elevations.py` reads `middle`; `points_of()` in `enrich/weather.py` adds it by the two rules; `order` gets
+- [x] `PointName` gets `"middle"` in `core/models/weather.py`; the schema
+- [x] `enrich/elevations.py` reads `middle`; `points_of()` in `enrich/weather.py` adds it by the two rules; `order` gets
       bottom, middle, top. No `middle` in the tiles: two points, as now
-- [ ] Tests: 699 and 700 m, 149 and 150 m from an end, no `middle`
-- [ ] README, `docs/sources/shared.md` (points, calls), `data/sources.json`
-- [ ] After merging: run `fetch.yml` (publishes the points), then `weather.yml`; look at its log for 429s and how long it
-      took (about 4 minutes expected, the job's limit is 10)
+- [x] Tests: 699 and 700 m, 149 and 150 m from an end, no `middle`
+- [x] README, `docs/sources/shared.md` (points, calls), `data/sources.json`
+- [ ] After merging: the 08:20 report run publishes the points, the 12:12 weather run fetches them. Look at its log for
+      about 2,163 points, 429s and how long it took (about 4 minutes expected, the job's limit is 10). No `fetch.yml` by
+      hand in the evening: many resorts then report their lifts closed
 
 A resort that a report run doesn't read keeps its two points until it's next read.
 
 Then, in liftradar:
 
-- [ ] `npm run types` with the new schema, and the cast in `defaultPoint()` goes
-- [ ] `about.html`, `api.html`, `openapi.json` and DEVELOPMENT.md "Ski tiles" say there's a middle; the 7 translations
+- [x] `npm run types` with the new schema, and the cast in `defaultPoint()` goes
+- [x] `about.html`, `api.html`, `openapi.json` and DEVELOPMENT.md "Ski tiles" say there's a middle; the 7 translations
 
 ## Undoing it
 
 Set `MIN_MIDDLE_SPREAD_M` out of reach and run `fetch.yml` and `weather.yml`: the site and the app go back to the top.
+Not in the evening, and don't revert the fetcher's code: its older models reject files with `middle`.
