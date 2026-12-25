@@ -7,7 +7,7 @@
   // The table of all resorts was the first page until it moved to /resorts: its addresses with filters or a place on
   // it (/?country=at, /pl/#filters, in bookmarks and links) go there, with them.
   (() => {
-    const TABLE = ["q", "country", "region", "status", "sort", "km", "km_open", "lifts", "lifts_open", "slopes", "snow", "fresh", "top", "drop"];
+    const TABLE = ["q", "country", "region", "status", "night", "sledging", "sort", "km", "km_open", "lifts", "lifts_open", "slopes", "snow", "fresh", "top", "drop"];
     const params = [...new URLSearchParams(location.search).keys()];
     if (params.some((p) => TABLE.includes(p)) || location.hash === "#filters" || location.hash === "#results")
       location.replace(`${location.pathname.replace(/index(\.html)?$/, "")}resorts${location.search}${location.hash}`);

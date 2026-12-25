@@ -38,6 +38,14 @@ export type OpenKmEstimated = boolean
 export type DangerLevel = (number | null)
 export type Danger = (("low" | "moderate" | "considerable" | "high" | "very_high") | null)
 /**
+ * Experimental, may change without notice: whether the resort's `hours` (in its own file) have an evening still to come: an evening session, or a day that ends at 19:00 or later. Not whether it's on tonight; false also when we don't know
+ */
+export type HasNightSkiing = boolean
+/**
+ * Experimental, may change without notice: whether the resort has sledge runs (`sled_runs` in its own file), open or not; false also when we don't know
+ */
+export type HasSledRuns = boolean
+/**
  * Deprecated: use `source_details`.
  */
 export type Sources = string[]
@@ -88,6 +96,8 @@ snow: IndexSnow
 lifts: (Counts | null)
 slopes: (SlopeCounts | null)
 avalanche: (IndexAvalanche | null)
+has_night_skiing: HasNightSkiing
+has_sled_runs: HasSledRuns
 sources: Sources
 source_details: SourceDetails
 details?: Details

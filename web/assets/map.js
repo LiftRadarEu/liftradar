@@ -13,7 +13,18 @@ import * as maplibregl from "maplibre-gl";
 import { baseMap, cssColor } from "./basemap.js";
 import { loadElevations, loadIndex, resortKey } from "./data.js";
 import { closeOnOutside, el } from "./dom.js";
-import { filterQuery, RANGE_FILTERS, rangeText, readPlaces, readRange, withFilters, writeFilters } from "./filters.js";
+import {
+  filterQuery,
+  hasChosen,
+  hasFilters,
+  RANGE_FILTERS,
+  rangeText,
+  readHas,
+  readPlaces,
+  readRange,
+  withFilters,
+  writeFilters,
+} from "./filters.js";
 import { capitalized, dash, fold, kmPair, pair } from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton } from "./home-place.js";
 import { countryName, LANG, t, viennaTime } from "./i18n.js";
@@ -399,7 +410,7 @@ function show(map, [index, ski]) {
 
   // The filters, from the address; a country or region asked for there is where the map opens
   // (unless ?r= asks for a resort).
-  const filter = readFilter();
+  const filter = readFilter(markers.map((m) => m.r));
   let lastPlaces = placesKey(filter);
   const applyFilter = (fit = false) => {
     const active = filterActive(filter);
@@ -447,7 +458,7 @@ function show(map, [index, ski]) {
 /**
  * @typedef {{ marker: import("maplibre-gl").Marker, element: HTMLElement, r: IndexResort, status: string,
  *   area: boolean, passes: boolean }} Marker
- * @typedef {{ status: Set<string>, countries: Set<string>, regions: Set<string>,
+ * @typedef {{ status: Set<string>, countries: Set<string>, regions: Set<string>, has: Set<string>,
  *   sizes: Record<string, [number, number]> }} MapFilter
  */
 
@@ -482,11 +493,12 @@ function filterActive(filter) {
     filter.status.size > 0 ||
     filter.countries.size > 0 ||
     filter.regions.size > 0 ||
+    filter.has.size > 0 ||
     Object.keys(SIZES).some((key) => sizeActive(filter, key))
   );
 }
 
-// Whether a resort passes the filters, leaving one of them out ("status", "place", a size's key or "sizes"): the
+// Whether a resort passes the filters, leaving one of them out ("status", "place", a size's key, "sizes" or what it has): the
 // counts beside each choice are of the resorts the other filters leave.
 /**
  * @param {MapFilter} filter
@@ -502,6 +514,7 @@ function passes(filter, { r, status }, except = "") {
     !filter.regions.has(regionKey(r))
   )
     return false;
+  if (!hasChosen(filter.has, r, except)) return false;
   for (const [key, { value, steps }] of Object.entries(SIZES)) {
     if (except === "sizes" || key === except || !sizeActive(filter, key)) continue;
     const v = value(r);
@@ -516,8 +529,8 @@ const sizeText = (key, range) => rangeText(SIZES[key].f, range);
 
 // The filters in the address, so a filtered map can be linked to, as the table's (FILTER_PARAMS in filters.js):
 // map.html?status=open&country=at,ch&region=it:Lombardia&lifts=10-40.
-/** @returns {MapFilter} */
-function readFilter() {
+/** @param {IndexResort[]} resorts @returns {MapFilter} */
+function readFilter(resorts) {
   const params = new URLSearchParams(location.search);
   // Without a place there, the visitor's region (home-place.js, "My region"); not when it opens on a resort (?r=).
   if (!WANTED) addHomePlace(params);
@@ -527,6 +540,7 @@ function readFilter() {
     status: new Set((params.get("status") ?? "").split(",").filter((s) => STATUS[s])),
     countries,
     regions,
+    has: readHas(hasFilters(resorts), params),
     sizes: {},
   };
   for (const [key, { f }] of Object.entries(SIZES)) filter.sizes[key] = readRange(f, params.get(key)) ?? anySize(key);
@@ -540,6 +554,7 @@ function writeFilter(filter) {
     status: filter.status,
     countries: filter.countries,
     regions: filter.regions,
+    has: filter.has,
     ranges: new Map(Object.keys(SIZES).flatMap((key) => (sizeActive(filter, key) ? [[key, filter.sizes[key]]] : []))),
   });
   const query = filterQuery(params);
@@ -591,6 +606,24 @@ function filterPanel(markers, filter, apply) {
     updates.push(() => {
       chip.setAttribute("aria-pressed", String(filter.status.has(status)));
       count.textContent = String(markers.filter((m) => m.status === status && passes(filter, m, "status")).length);
+    });
+  }
+
+  // What the resort has: night skiing, sledge runs.
+  const has = hasFilters(markers.map((m) => m.r));
+  const hasGroup = /** @type {HTMLElement} */ (document.getElementById("has"));
+  /** @type {HTMLElement} */ (document.getElementById("has-filters")).hidden = !has.length;
+  for (const { param, label, get } of has) {
+    const count = el("span", { class: "count" });
+    const chip = button("chip", "", () => {
+      filter.has.has(param) ? filter.has.delete(param) : filter.has.add(param);
+      apply();
+    });
+    chip.append(label, count);
+    hasGroup.append(chip);
+    updates.push(() => {
+      chip.setAttribute("aria-pressed", String(filter.has.has(param)));
+      count.textContent = String(markers.filter((m) => get(m.r) && passes(filter, m, param)).length);
     });
   }
 
@@ -786,6 +819,8 @@ function filterPanel(markers, filter, apply) {
       const [country, region] = [key.slice(0, key.indexOf(":")), key.slice(key.indexOf(":") + 1)];
       chips.push(removable(region, () => filter.regions.delete(key), country));
     }
+    for (const { param, label } of has)
+      if (filter.has.has(param)) chips.push(removable(label, () => filter.has.delete(param)));
     for (const key of Object.keys(SIZES))
       if (sizeActive(filter, key))
         chips.push(
@@ -812,6 +847,7 @@ function clearFilter(filter) {
   filter.status.clear();
   filter.countries.clear();
   filter.regions.clear();
+  filter.has.clear();
   for (const key of Object.keys(SIZES)) filter.sizes[key] = anySize(key);
 }
 
