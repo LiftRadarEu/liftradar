@@ -1124,7 +1124,10 @@ td .moon {
 .weather .credit a {
   color: inherit;
 }
-.map-place {
+/* The map's height: on its place, which keeps it while the map is pinned (the resort page), or on the map itself (the
+   country and group pages, which have no place around it). */
+.map-place,
+.map-box > #map {
   height: 360px;
 }
 #map {
@@ -1200,7 +1203,8 @@ td .moon {
   }
 }
 @media (max-width: 860px) {
-  .map-place {
+  .map-place,
+  .map-box > #map {
     height: 280px;
   }
 }
