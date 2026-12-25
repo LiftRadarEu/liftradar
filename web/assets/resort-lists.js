@@ -240,6 +240,9 @@ function liftTable(d, lifts, onMap) {
   /** @param {import("../../types/resort-details").DetailsLift} l */
   const rise = (l) => {
     if (l.bottom_m && l.top_m) return { m: Math.abs(l.top_m - l.bottom_m), map: false };
+    // The map's own lifts aren't linked to it by the ski tiles: the file has their heights.
+    if (d.lifts_from_map && l.map_bottom_m != null && l.map_top_m != null)
+      return { m: Math.abs(l.map_top_m - l.map_bottom_m), map: true };
     const m = onMap?.rise(`${d.country}/${d.id}/${l.id}`);
     return m === null || m === undefined ? null : { m, map: true };
   };
@@ -451,6 +454,30 @@ export function breakdown(r, given = null) {
       ),
     );
   }
+  const section = el("section", { class: "card breakdown" });
+  if (!r.lifts_by_type && r.details) {
+    // Lifts listed without counts by type: the map's, where the resort lists none (`lifts_from_map`), or those of a
+    // report too old for its counts. Shown once the file is in, if it has any (some list only slopes).
+    const note = el("p", { class: "meta" });
+    const part = el("div", { hidden: "" }, el("h2", {}, t("Lifts")), note);
+    more("all-lifts", t("All lifts"), t("Lifts"), liftList);
+    const button = /** @type {HTMLElement} */ (buttons.at(-1));
+    button.hidden = true;
+    section.hidden = !r.slopes_by_difficulty;
+    const listed = load()
+      .then((d) => {
+        if (!d.lifts?.length) return;
+        if (d.lifts_from_map)
+          note.append(
+            t("The resort doesn't list its lifts. These are the ones on OpenStreetMap, which doesn't say if they run."),
+          );
+        else note.remove();
+        part.hidden = button.hidden = section.hidden = false;
+      })
+      .catch(() => {});
+    if (given) listsDrawn.push(listed);
+    parts.push(part);
+  }
   if (r.slopes_by_difficulty) {
     /** @param {string} name @param {string} colour @param {SlopeCounts} c */
     const slopeRow = (name, colour, c) => {
@@ -505,5 +532,6 @@ export function breakdown(r, given = null) {
   }
   if (!parts.length) return [];
   const row = buttons.length ? [el("div", { class: "more-row", style: `--n:${parts.length}` }, ...buttons)] : [];
-  return [el("section", { class: "card breakdown" }, ...parts, ...row), ...panels];
+  section.append(...parts, ...row);
+  return [section, ...panels];
 }

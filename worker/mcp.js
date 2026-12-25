@@ -233,7 +233,8 @@ function createServer(env, origin) {
         "Every lift and slope of one resort, one by one, as its source lists them: name, status, lift type or slope " +
         "difficulty, and length, capacity and altitudes where the source gives them; map_length_m is the length on " +
         "the OpenStreetMap map where it's matched there (resorts' slopes often run longer than their map's). Only " +
-        "for resorts whose source lists them one by one; get_resort has the totals for all.",
+        "for resorts whose source lists them one by one; get_resort has the totals for all. lifts_from_map true: the " +
+        "source lists no lifts, and these are those with a name on OpenStreetMap, whose status isn't known.",
       inputSchema: {
         country,
         id: resortId,
@@ -247,7 +248,7 @@ function createServer(env, origin) {
     async ({ country, id, status }) => {
       const details = /** @type {Details | null} */ (await read(`/json/${country}/${id}.details.json`));
       // Every resort the ski tiles know has a details file, with lists only when its sources give them.
-      if (!details?.lifts || !details.slopes) {
+      if (!details?.lifts && !details?.slopes) {
         if (!(await read(`/json/${country}/${id}.json`))) return notFound(country, id);
         return {
           isError: true,
@@ -267,26 +268,29 @@ function createServer(env, origin) {
         fetched_at: details.fetched_at,
         updated_at: details.updated_at,
         source: details.source,
-        lifts: details.lifts.filter(shown).map((l) => ({
-          name: l.name,
-          ref: l.ref,
-          type: l.type,
-          status: l.status,
-          length_m: l.length_m,
-          map_length_m: l.map_length_m ?? null,
-          capacity_per_hour: l.capacity_per_hour,
-          bottom_m: l.bottom_m,
-          top_m: l.top_m,
-        })),
-        slopes: details.slopes.filter(shown).map((s) => ({
-          name: s.name,
-          ref: s.ref,
-          difficulty: s.difficulty,
-          colour: s.colour ?? null,
-          status: s.status,
-          length_m: s.length_m,
-          map_length_m: s.map_length_m ?? null,
-        })),
+        lifts_from_map: details.lifts_from_map ?? null,
+        lifts:
+          details.lifts?.filter(shown).map((l) => ({
+            name: l.name,
+            ref: l.ref,
+            type: l.type,
+            status: l.status,
+            length_m: l.length_m,
+            map_length_m: l.map_length_m ?? null,
+            capacity_per_hour: l.capacity_per_hour,
+            bottom_m: l.bottom_m,
+            top_m: l.top_m,
+          })) ?? null,
+        slopes:
+          details.slopes?.filter(shown).map((s) => ({
+            name: s.name,
+            ref: s.ref,
+            difficulty: s.difficulty,
+            colour: s.colour ?? null,
+            status: s.status,
+            length_m: s.length_m,
+            map_length_m: s.map_length_m ?? null,
+          })) ?? null,
         page: `${SITE}/resort/${country}/${id}`,
       });
     },
