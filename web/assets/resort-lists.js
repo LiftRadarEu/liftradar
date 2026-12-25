@@ -135,6 +135,10 @@ function itemLength(item) {
 }
 
 const BOTH_NOTE = () => t("≈ length and height difference on the OpenStreetMap map, where the resort gives none");
+const FROM_MAP_NOTE = () =>
+  t(
+    "The resort doesn't list its lifts. These are from OpenStreetMap: some may be missing, and it doesn't say if they run.",
+  );
 const HEIGHT_NOTE = () => t("≈ height difference on the OpenStreetMap map, where the resort gives none");
 // The table, with a note under it when some of its lengths or heights are from the map.
 /**
@@ -450,11 +454,16 @@ export function breakdown(r, given = null) {
         {},
         el("h2", {}, t("Lifts by type")),
         el("div", { class: "bars" }, ...rows),
-        ...more("all-lifts", t("All lifts"), t("Lifts"), liftList),
+        ...more("all-lifts", t("All lifts"), t("Lifts"), (d) =>
+          d.lifts_from_map ? el("div", {}, el("p", { class: "meta" }, FROM_MAP_NOTE()), liftList(d)) : liftList(d),
+        ),
       ),
     );
   }
   const section = el("section", { class: "card breakdown" });
+  const row = el("div", { class: "more-row" });
+  // The pills' columns: as many as the parts shown.
+  const columns = () => row.setAttribute("style", `--n:${parts.filter((p) => !p.hidden).length || 1}`);
   if (!r.lifts_by_type && r.details) {
     // Lifts listed without counts by type: the map's, where the resort lists none (`lifts_from_map`), or those of a
     // report too old for its counts. Shown once the file is in, if it has any (some list only slopes).
@@ -467,12 +476,10 @@ export function breakdown(r, given = null) {
     const listed = load()
       .then((d) => {
         if (!d.lifts?.length) return;
-        if (d.lifts_from_map)
-          note.append(
-            t("The resort doesn't list its lifts. These are the ones on OpenStreetMap, which doesn't say if they run."),
-          );
+        if (d.lifts_from_map) note.append(FROM_MAP_NOTE());
         else note.remove();
         part.hidden = button.hidden = section.hidden = false;
+        columns();
       })
       .catch(() => {});
     if (given) listsDrawn.push(listed);
@@ -531,7 +538,8 @@ export function breakdown(r, given = null) {
     );
   }
   if (!parts.length) return [];
-  const row = buttons.length ? [el("div", { class: "more-row", style: `--n:${parts.length}` }, ...buttons)] : [];
-  section.append(...parts, ...row);
+  row.append(...buttons);
+  columns();
+  section.append(...parts, ...(buttons.length ? [row] : []));
   return [section, ...panels];
 }
