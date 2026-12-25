@@ -23,6 +23,16 @@ export const COUNTRY_SLUGS = {
     nl: "oostenrijk",
     pl: "austria",
   },
+  ba: {
+    en: "bosnia-and-herzegovina",
+    cs: "bosna-a-hercegovina",
+    de: "bosnien-und-herzegowina",
+    es: "bosnia-y-herzegovina",
+    fr: "bosnie-herzegovine",
+    it: "bosnia-ed-erzegovina",
+    nl: "bosnie-en-herzegovina",
+    pl: "bosnia-i-hercegowina",
+  },
   bg: {
     en: "bulgaria",
     cs: "bulharsko",
@@ -112,6 +122,16 @@ export const COUNTRY_SLUGS = {
     it: "italia",
     nl: "italie",
     pl: "wlochy",
+  },
+  li: {
+    en: "liechtenstein",
+    cs: "lichtenstejnsko",
+    de: "liechtenstein",
+    es: "liechtenstein",
+    fr: "liechtenstein",
+    it: "liechtenstein",
+    nl: "liechtenstein",
+    pl: "liechtenstein",
   },
   no: {
     en: "norway",

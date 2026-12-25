@@ -89,7 +89,9 @@ export async function countryPage(
   const names = new Intl.DisplayNames([language], { type: "region" });
   const country = names.of(code.toUpperCase());
   const open = resorts.filter((r) => r.status === "open").length;
-  const title = `${t("{country}: ski resorts, open lifts and snow", { country })} – LiftRadar`;
+  // Without the site's name where a long country name ("Bosnien und Herzegowina") would take it over 70 characters.
+  const heading = t("{country}: ski resorts, open lifts and snow", { country });
+  const title = `${heading} – LiftRadar`.length > 70 ? heading : `${heading} – LiftRadar`;
   // The same sentence as under the page's heading (country.js).
   const intro = t(
     "{country}: {n} ski resorts, {open} of them open today. Open lifts and slopes, the records and every resort, region by region, updated three times a day.",
