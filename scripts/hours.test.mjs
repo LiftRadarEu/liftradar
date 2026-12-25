@@ -154,6 +154,23 @@ test("evenings: a day's own hours only that day, special ones too, and a broken 
   assert.deepEqual(evenings({ special_days: [] }), []);
 });
 
+test("evenings: only on dates with hours of their own", () => {
+  const nights = (...special_days) =>
+    readNights(
+      files({
+        fetched_at: "2026-12-24T08:20:00+01:00",
+        hours: { sessions: [session({ days: ["sat"] })], special_days, checked: null },
+      }),
+    ).nights.map((x) => [x.rows.map((r) => r.dates), x.evenings.map((held) => held.length)]);
+  assert.deepEqual(
+    nights({ date: "2026-12-26", from: "09:30", to: "21:00" }, { date: "2027-01-02", from: "09:30", to: "21:00" }),
+    [[[["2026-12-26", "2027-01-02"]], [0, 0, 1, 0, 0, 0, 0]]],
+  );
+  assert.deepEqual(nights({ date: "2026-12-26", from: "09:30", to: "16:00" }), []);
+  assert.deepEqual(nights({ date: "2026-12-23", from: "09:30", to: "21:00" }), []);
+  assert.deepEqual(nights({ date: "2026-12-26", from: null, to: null }), []);
+});
+
 test("evenings: a day that ends at 19:00 or later is one, but not beside an evening of its own", () => {
   const evenings = (...sessions) =>
     readNights(

@@ -591,11 +591,12 @@ resort's page. `holidays.css` comes after `style.css` and `resort.css`: check a 
 Night skiing:
 
 - A resort is listed only when it gives its evening hours: a session of the kind `evening`, or a `day` one that ends at
-  19:00 or later (`LATE`; Białka: 9:00-22:00), on days without an evening session. A long day is written with its whole
-  hours and drawn from the axis's start. A slope that has lights (`lit`) isn't enough.
+  19:00 or later (`LATE`; Białka: 9:00-22:00), on days without an evening session; also when it has them only on
+  special days (Hovden, in the holidays). The index's `has_night_skiing` goes by the same rule. A long day is written
+  with its whole hours and drawn from the axis's start. A slope that has lights (`lit`) isn't enough.
 - Tonight counts the resorts open today. One without a report today is listed, marked and not counted. On the next
   evenings a resort closed today is listed last, marked and not counted: its season may not have started. Evenings
-  outside `season` and on a special day aren't listed there. Those held only sometimes (`varies`) aren't counted or
+  outside `season` aren't listed there, and a special day has its own hours in place of the week's. Those held only sometimes (`varies`) aren't counted or
   drawn on the axis: dashed in the week of every resort.
 - A resort with none of the next evenings has its days and hours in words in that week. An evening whose end the resort
   doesn't give is drawn two hours long, fading out.

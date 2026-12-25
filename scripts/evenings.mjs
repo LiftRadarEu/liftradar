@@ -75,8 +75,12 @@ export function readNights(read) {
     const reported = r.fetched_at.slice(0, 10);
     const holds = (/** @type {AnySession} */ s, /** @type {string} */ date) => !s.report_day || date === reported;
     const hours = r.hours;
+    // A resort can have evenings only on dates with hours of their own (Hovden: to 21:00 in the holidays).
+    const special = hours.special_days
+      .filter((day) => day.date >= today)
+      .flatMap(({ date }) => (hoursOn(hours, date) ?? []).map((s) => ({ ...s, days: null, starts: date, ends: date })));
     const rows = rowsFrom(
-      hours.sessions.filter((s) => isEvening(s) && holds(s, today)),
+      [...hours.sessions, ...special].filter((s) => isEvening(s) && holds(s, today)),
       today,
     );
     if (!rows.length) return [];
