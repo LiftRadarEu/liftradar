@@ -694,7 +694,7 @@ same page for each day of the season, with links to the day before and after and
   happened, without words), so both pages say the same. A day is Vienna's calendar day, its events from each resort's run with the
   most open; the morning's runs (08:20, 09:40) write the day and the 13:40 one writes it again. An event the
   morning's runs (before noon) didn't give has `pm` (the page marks it 13:40). A resort whose report the fetcher left
-  as it was (closed at 08:20, the same at 09:40) has no run then in its history, so a day has one to three. The
+  as it was (closed at 08:20; until 26.12.2026 also the same at 09:40) has no run then in its history, so a day has one to three. The
   day's totals (the home page's tiles too) count each resort by its last run up to the end of the day, by the same rule
   as `json/stats.json`, so they agree with `/stats`: a resort open in the morning and closed at 13:40 isn't open in
   them, and one without a run that day counts as its run before, so the morning's totals aren't short of the closed
