@@ -469,7 +469,7 @@ section {
   text-decoration: none;
 }
 
-/* Shortcuts: the map, the comparison and the stats. */
+/* Shortcuts: the map, the comparison, the stats and the API. */
 /* A heading of its own and more room above, so the shortcuts don't read as more of the day's news. */
 .explore {
   margin-top: 44px;
@@ -479,7 +479,7 @@ section {
 }
 .shortcuts {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
 }
 .shortcut-card {
@@ -528,6 +528,40 @@ section {
 .map-card {
   justify-content: flex-end;
   padding: 10px;
+}
+/* The API's card: what a resort's file says now, as the API gives it (home.js). */
+.api-sample {
+  margin-top: auto;
+  padding: 8px;
+  border-radius: 8px;
+  background: var(--chip);
+  color: var(--fg);
+  font:
+    0.7rem / 1.45 ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+}
+.api-sample[hidden] {
+  display: none;
+}
+.api-sample .url {
+  display: block;
+  overflow: hidden;
+  color: var(--accent);
+  font-weight: 650;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.api-sample code {
+  display: block;
+  overflow: hidden;
+  font: inherit;
+  white-space: pre;
+}
+.api-sample .key {
+  color: var(--muted);
 }
 #mini-map {
   position: absolute;
@@ -820,9 +854,6 @@ section {
   .way:last-child:nth-child(odd) {
     grid-column: 1 / -1;
   }
-  .map-card {
-    grid-column: 1 / -1;
-  }
   .ranking {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -866,6 +897,7 @@ section {
   .news-lifts,
   .shortcut-card .muted,
   .shortcut-card .suggest,
+  .api-sample,
   .shortcut-card .spark,
   .country-card .spark,
   .country-card .cc-numbers {
