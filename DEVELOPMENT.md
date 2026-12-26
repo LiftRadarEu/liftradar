@@ -928,7 +928,9 @@ status) gets only those left unlinked, and only its items with a known status. A
 and number are split where they lie over 1 km apart, as villages that number their slopes each from 1 (Hochzillertal
 and Hochfügen) give OpenSkiData several "13"s; where a resort has two slopes with one number, one named after a lift
 ("13 8er Jet Berg zu Tal") takes only lines within 800 m of that lift. Between equally good matches, the one whose
-length is nearer the slope's wins. The map
+length is nearer the slope's wins. A slope's number counts from its name too where OSM gives another as its `ref`
+("10-Issental", ref 5), besides the ref, as "2-Länder-Piste" is the Kanzelwand's 12 (since 26.12.2026: 4 more slopes, in 3
+resorts, none lost). The map
 and resort pages load the details of the resorts in view: open lifts and pistes wide on a light edge, closed ones thin and
 dashed, those without a known status thin and faint, and a green or red dot on each lift station ([Ski map style](#ski-map-style)); the map's options panel then shows a legend. Run it on built tiles
 with `python3 ski-tiles/lift_links.py ../liftradar-data/json ski`.

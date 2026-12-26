@@ -294,9 +294,22 @@ def osm_refs(feature: dict) -> set[str]:
     return refs
 
 
+NAME_NUMBER = re.compile(r"\s*(\d{1,3}[a-z]?)\s*[-–]\s*(?=[^\W\d])", re.IGNORECASE)
+
+
+def name_number(feature: dict) -> set[str]:
+    """The number a slope's name starts with, before a dash, when OSM gives it another as its `ref` ("10-Issental",
+    ref 5: Ehrwalder Alm's, 26.12.2026). It counts besides the ref, not instead of it: "2-Länder-Piste" is the
+    Kanzelwand's slope 12."""
+    m = NAME_NUMBER.match(feature.get("name") or "")
+    return {m.group(1).lower()} if m and feature.get("ref") else set()
+
+
 def score(item: dict, feature: dict, kind: str) -> float | None:
     """How well a details item fits an OSM lift or run (higher is better), or None when it doesn't."""
     refs, theirs = refs_of(item), osm_refs(feature)
+    if kind == "slopes":
+        theirs |= name_number(feature)
     ref = bool(refs & theirs)
     # A ski road has its own numbers (Bansko's "Ski Road 1" isn't its slope 1).
     greek_or_cyrillic = bool(NON_LATIN.search(item["name"]))
