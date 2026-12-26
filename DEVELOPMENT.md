@@ -742,12 +742,17 @@ tools read the same files through the assets binding (`env.ASSETS`), so they alw
 
 - `search_resorts`: `json/index.json`, filtered by country, status, name (also its `aliases`, its region's, and its
   linked ski area's and ski region's from `json/groups.json`, as the site's search: `resortSearchText` in
-  `format.js`), snow, open lifts or distance from a point, and sorted. A resort found by an alias alone says which
+  `format.js`), snow, open lifts, night skiing, sledge runs (the index's `has_night_skiing` and `has_sled_runs`, whose
+  false may be unknown: the tool gives true or null) or distance from a point, and sorted. A resort found by an alias alone says which
   (`matched_alias`).
 - `get_resort`: `json/<country>/<id>.json`.
 - `get_resort_lifts`: `json/<country>/<id>.details.json` (only resorts whose source lists every lift and slope),
   with its fields copied one by one, so that the tool's output stays the same when that file changes:
   `api.html` lists the file as experimental, so only the tool is stable.
+- `get_resort_weather`: `json/<country>/<id>.weather.json`, the days from today and, on request, the hours from now,
+  copied field by field too. Its credit (`source`, `attribution`, `license`, `changes`) is what Open-Meteo's
+  [CC BY 4.0](https://open-meteo.com/en/licence) asks for: keep it in the answer. Our free use of their API is for
+  [non-commercial use](https://open-meteo.com/en/terms) only: no ads or subscriptions.
 - `get_resort_history`: `history/<country>/<id>.json`, as rows, for the last days, and where there's one, the lift
   history (`history/<country>/<id>.lifts.json`) as `lift_changes`: each lift's status when first listed and each
   change, in those days.
@@ -768,6 +773,10 @@ server, `eu.liftradar/liftradar`), which MCP clients' catalogues read. It's publ
 [`mcp-publisher`](https://modelcontextprotocol.io/registry/quickstart), signed in for the domain by a DNS TXT record
 on liftradar.eu (`mcp-publisher login dns`); after a change to the tools that's worth announcing, raise its
 `version` and publish again (`mcp-publisher publish`). The private key stays out of the repo.
+
+It's also in Claude's connectors directory, whose listing is edited by hand at
+[claude.ai/directory/manage](https://claude.ai/directory/manage) and reviewed before it's live: `docs/mcp-listing.md` has
+its texts, and the words its search has to find it by.
 
 To try it locally, on a build as in [Running locally](#running-locally):
 

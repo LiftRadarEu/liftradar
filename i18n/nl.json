@@ -404,8 +404,8 @@
   "All the data is free to read as JSON: the files, their format and how to poll them are on <a href=\"api.html\">API</a>.": "Alle gegevens zijn vrij te lezen als JSON: de bestanden, hun formaat en hoe je ze opvraagt, staan op <a href=\"api.html\">API</a>.",
   "For code generators and API tools, every file is described in <a href=\"/openapi.json\">OpenAPI 3.1</a>.": "Voor codegeneratoren en API-tools is elk bestand beschreven in <a href=\"/openapi.json\">OpenAPI 3.1</a>.",
   "api-mcp": {
-    "text": "Voor AI-assistenten zijn dezelfde gegevens een <a href=\"https://modelcontextprotocol.io\">MCP</a>-server, zonder sleutel: voeg het adres hierboven toe als externe server (Streamable HTTP) in Claude, Cursor of een andere MCP-client. De tools vinden skigebieden op naam (of een andere naam waaronder ze bekend zijn), land, status, sneeuw, open liften of afstand tot een punt, en lezen het bericht van één skigebied, de liften en pistes een voor een, de geschiedenis (lift voor lift, waar de bron ze vermeldt), de dagelijkse statistieken, en wat er op een willekeurige dag veranderde (experimenteel).",
-    "en": "bdec6b09"
+    "text": "Voor AI-assistenten zijn dezelfde gegevens een <a href=\"https://modelcontextprotocol.io\">MCP</a>-server, zonder sleutel: voeg het adres hierboven toe als externe server (Streamable HTTP) in Claude, Cursor of een andere MCP-client. De tools vinden skigebieden op naam (of een andere naam waaronder ze bekend zijn), land, status, sneeuw, open liften, avondskiën, rodelbanen of afstand tot een punt, en lezen het bericht van één skigebied, de liften en pistes een voor een, de weersverwachting, de geschiedenis (lift voor lift, waar de bron ze vermeldt), de dagelijkse statistieken, en wat er op een willekeurige dag veranderde (experimenteel).",
+    "en": "2bf2ea58"
   },
   "Feeds": "Feeds",
   "Each country's changes day by day, as an Atom feed in English: an entry per day, updated by the afternoon's read.": "De wijzigingen van elk land dag voor dag, als Atom-feed in het Engels: een item per dag, bijgewerkt door de lezing van de middag.",

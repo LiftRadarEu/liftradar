@@ -8,6 +8,9 @@ import worker from "./mcp.js";
 const DAY = 864e5;
 const now = Date.now();
 const iso = (ms) => new Date(ms).toISOString();
+const HOUR = 36e5;
+// The same moment with the Central European offset, as in the weather files.
+const local = (ms) => iso(ms + HOUR).replace(/\.\d+Z$/, "+01:00");
 
 const resort = (country, id, name, region, status, lat, lon, snow, lifts) => ({
   country,
@@ -31,10 +34,14 @@ const FILES = {
       {
         ...resort("at", "hintertux", "Hintertuxer Gletscher", "Tirol", "open", 47.06, 11.66, 65, 16),
         ski_region: "zillertal",
+        has_night_skiing: false,
+        has_sled_runs: true,
       },
       {
         ...resort("pl", "kotelnica", "Kotelnica Białczańska", "Małopolska", "closed", 49.4, 20.1, null, 0),
         aliases: ["Białka Tatrzańska"],
+        has_night_skiing: true,
+        has_sled_runs: false,
       },
       { ...resort("fr", "tignes", "Tignes", null, "no_report", 45.47, 6.9, null, null), linked_area: "espace-killy" },
     ],
@@ -91,6 +98,8 @@ const FILES = {
         colour: "blue",
         status: "open",
         length_m: null,
+        lit: true,
+        map_lit: null,
       },
       { id: "s2", ref: "2", name: "Rettenbach", difficulty: "difficult", status: "closed", length_m: null },
     ],
@@ -105,6 +114,41 @@ const FILES = {
     lifts_from_map: true,
     lifts: [{ id: "osm-way-1", ref: null, name: "Ankogelbahn 1", type: "cable_car", status: "unknown" }],
     slopes: null,
+  },
+  "/json/at/soelden.weather.json": {
+    id: "soelden",
+    country: "at",
+    fetched_at: local(now - 5 * HOUR),
+    source: "https://open-meteo.com/",
+    attribution: "Weather data by Open-Meteo.com (CC BY 4.0)",
+    points: ["bottom", "top"].map((name, i) => ({
+      name,
+      lat: 46.97,
+      lon: 11,
+      elevation_m: 1350 + i * 1900,
+      now: { time: local(now), temperature_c: 1, weather_code: 0, wind_kmh: 5 },
+      hours: Array.from({ length: 72 }, (_, h) => ({
+        time: local(Math.floor(now / HOUR) * HOUR + (h - 5) * HOUR),
+        temperature_c: h,
+        weather_code: 71,
+        wind_kmh: 5,
+        freezing_level_m: null,
+      })),
+      // From yesterday, as in a file fetched before midnight.
+      days: Array.from({ length: 14 }, (_, d) => ({
+        date: local(now + (d - 1) * DAY).slice(0, 10),
+        weather_code: 71,
+        temperature_max_c: d,
+        temperature_min_c: -5,
+        snowfall_cm: 12,
+        precipitation_mm: 10,
+        wind_gusts_max_kmh: 40,
+        sunshine_h: 2,
+        freezing_level_day_min_m: 900,
+        freezing_level_day_max_m: 1200,
+        freezing_level_night_min_m: 800,
+      })),
+    })),
   },
   "/history/at/soelden.json": {
     name: "Sölden",
@@ -268,6 +312,15 @@ test("search_resorts: filters, the default order by snow (unknown last), and lim
   assert.equal(one.data.shown, 1);
 });
 
+test("search_resorts: night skiing and sledge runs; false leaves nothing out, as it may be unknown", async () => {
+  const night = await call("search_resorts", { night_skiing: true });
+  assert.deepEqual(ids(night), ["kotelnica"]);
+  assert.deepEqual([night.data.resorts[0].night_skiing, night.data.resorts[0].sled_runs], [true, null]);
+  assert.deepEqual(ids(await call("search_resorts", { sled_runs: true })), ["hintertux"]);
+  assert.equal((await call("search_resorts", { night_skiing: true, sled_runs: true })).data.matches, 0);
+  assert.equal((await call("search_resorts", { night_skiing: false, sled_runs: false })).data.matches, 4);
+});
+
 test("search_resorts: near a point, closest first, within the radius", async () => {
   // Innsbruck: Hintertux about 30 km, Sölden about 45 km, Tignes and Kotelnica far.
   const { data } = await call("search_resorts", { near: { lat: 47.27, lon: 11.39, radius_km: 80 } });
@@ -288,6 +341,34 @@ test("get_resort: the report with its page, or an error naming the way to find o
   assert.match(missing.text, /search_resorts/);
 });
 
+test("get_resort_weather: the days from today, the hours from now, with the credit; an error without a forecast", async () => {
+  const { data } = await call("get_resort_weather", { country: "at", id: "soelden" });
+  assert.deepEqual(
+    [data.source, data.attribution],
+    ["https://open-meteo.com/", "Weather data by Open-Meteo.com (CC BY 4.0)"],
+  );
+  assert.match(data.license, /creativecommons/);
+  assert.deepEqual(
+    data.points.map((p) => [p.name, p.elevation_m, p.days.length, p.hours]),
+    [
+      ["bottom", 1350, 7, undefined],
+      ["top", 3250, 7, undefined],
+    ],
+  );
+  assert.deepEqual([data.points[0].days[0].date, data.points[0].days[0].snowfall_cm], [local(now).slice(0, 10), 12]);
+  const hourly = await call("get_resort_weather", { country: "at", id: "soelden", days: 1, hours: 3 });
+  assert.deepEqual([hourly.data.points[1].days.length, hourly.data.points[1].now], [1, undefined]);
+  assert.deepEqual(
+    hourly.data.points[1].hours.map((h) => h.temperature_c),
+    [5, 6, 7],
+  );
+  const none = await call("get_resort_weather", { country: "at", id: "hintertux" });
+  assert.ok(none.error);
+  assert.match(none.text, /no current weather forecast/);
+  const missing = await call("get_resort_weather", { country: "at", id: "nowhere" });
+  assert.match(missing.text, /search_resorts/);
+});
+
 test("get_resort_lifts: every lift and slope, by status; an error without a list or a resort", async () => {
   const all = await call("get_resort_lifts", { country: "at", id: "soelden" });
   assert.deepEqual(
@@ -300,6 +381,13 @@ test("get_resort_lifts: every lift and slope, by status; an error without a list
   assert.deepEqual(
     [all.data.slopes[0].difficulty, all.data.slopes[0].colour, all.data.slopes[1].colour],
     ["intermediate", "blue", null],
+  );
+  assert.deepEqual(
+    all.data.slopes.map((s) => [s.lit, s.map_lit]),
+    [
+      [true, null],
+      [null, null],
+    ],
   );
   assert.equal(all.data.lifts[0].id, undefined);
   const open = await call("get_resort_lifts", { country: "at", id: "soelden", status: "open" });

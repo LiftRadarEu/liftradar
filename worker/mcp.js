@@ -18,14 +18,16 @@ import { changeEntry, handleDispatch } from "./webhooks.js";
 /** @typedef {import("../types/stats").DailyTotalsPerCountryAndRegion} Stats */
 /** @typedef {import("../types/groups").GroupsOfResortsListedSeparately} Groups */
 /** @typedef {import("../types/resort-details").ExperimentalEveryLiftAndSlopeOfOneResort} Details */
+/** @typedef {import("../types/resort-weather").ExperimentalTheWeatherForecastForOneResort} Weather */
 /** @typedef {import("../types/lift-history").ExperimentalWhenEachLiftOfOneResortOpenedAndClosed} LiftHistory */
 /** @typedef {import("../types/changes-day").ChangesDay} ChangesDay */
 /** @typedef {import("../types/changes-day").ChangesEvent} ChangesEvent */
 /** @typedef {import("../types/changes-days").ChangesDays} ChangesDays */
 
-const INSTRUCTIONS = `LiftRadar: the status of ski resorts across Europe, from the resorts' own reports, updated three times a day \
-(about 08:20, 09:40 and 13:40 CET; avalanche bulletins also about 19:10). null means the source doesn't publish the value; status is open, closed or \
-no_report. Times are ISO 8601 with the Central European offset (+01:00, +02:00 in summer). LiftRadar is not an official source: reports can be late or \
+const INSTRUCTIONS = `LiftRadar: ski and snowboard conditions at ski resorts across Europe (which are open, ski lifts and slopes \
+running, the snow report, avalanche danger), from the resorts' own reports, updated three times a day \
+(about 08:20, 09:40 and 13:40 CET; avalanche bulletins also about 19:10), and Open-Meteo's weather forecast for each (get_resort_weather). null means the source doesn't publish the value; status is open, closed or \
+no_report. Times are ISO 8601 with the Central European offset (+01:00, +02:00 in summer), the forecast's with the resort's own. LiftRadar is not an official source: reports can be late or \
 wrong, so tell users to check the resort's own website before they go. What the values mean: \
 https://liftradar.eu/about.html. Start with search_resorts: its country and id address a resort in the other tools.`;
 
@@ -111,8 +113,9 @@ function createServer(env, origin) {
     {
       title: "Search ski resorts",
       description:
-        "Find ski resorts by country, status, snow depth, open lifts, name or distance from a point, with their main values: " +
-        "status, snow depths, open lifts and slopes, avalanche danger. Sorted by distance when near is given, otherwise " +
+        "Find where to go skiing or snowboarding in Europe: ski resorts by country, status, snow depth, open ski lifts, " +
+        "night skiing, sledge (toboggan) runs, name or distance from a point, with their current ski conditions: status, snow depths, open lifts and slopes " +
+        "(pistes), avalanche danger, and whether they have night skiing and sledge runs (null: not known). Sorted by distance when near is given, otherwise " +
         "by mountain snow depth. Returns country and id for the other tools.",
       inputSchema: {
         country: country.optional(),
@@ -126,6 +129,18 @@ function createServer(env, origin) {
           ),
         min_snow_cm: z.number().min(0).optional().describe("Minimum snow depth on the mountain, in cm"),
         min_lifts_open: z.number().int().min(0).optional(),
+        night_skiing: z
+          .boolean()
+          .optional()
+          .describe(
+            "true: only resorts known to have night skiing (evening sessions still to come this season, not necessarily tonight: get_resort has their days and hours)",
+          ),
+        sled_runs: z
+          .boolean()
+          .optional()
+          .describe(
+            "true: only resorts known to have sledge (toboggan) runs, open or not: get_resort has each run's status, length and hours",
+          ),
         near: z
           .object({
             lat: z.number().min(-90).max(90),
@@ -139,7 +154,7 @@ function createServer(env, origin) {
       },
       annotations: READ_ONLY,
     },
-    async ({ country, status, name, min_snow_cm, min_lifts_open, near, sort, limit }) => {
+    async ({ country, status, name, min_snow_cm, min_lifts_open, night_skiing, sled_runs, near, sort, limit }) => {
       const index = /** @type {Index} */ (await read("/json/index.json"));
       const words = name && fold(name);
       // As the site's search (resortSearchText in web/assets/format.js): its aliases and the names of its linked ski
@@ -165,6 +180,9 @@ function createServer(env, origin) {
         .filter((r) => !words || fold(searched(r)).includes(words))
         .filter((r) => min_snow_cm === undefined || (r.snow.mountain_cm ?? -1) >= min_snow_cm)
         .filter((r) => min_lifts_open === undefined || (r.lifts?.open ?? -1) >= min_lifts_open)
+        // The index's false is also "we don't know", so false here leaves nothing out.
+        .filter((r) => !night_skiing || r.has_night_skiing)
+        .filter((r) => !sled_runs || r.has_sled_runs)
         .map((r) => ({ r, km: near && r.location ? distanceKm(near, r.location) : null }))
         .filter(({ km }) => !near || (km !== null && km <= near.radius_km));
       const by = sort ?? (near ? "distance" : "snow");
@@ -200,6 +218,9 @@ function createServer(env, origin) {
           lifts: r.lifts,
           slopes: r.slopes,
           avalanche: r.avalanche,
+          // True or null, as false in the index is also "we don't know".
+          night_skiing: r.has_night_skiing || null,
+          sled_runs: r.has_sled_runs || null,
           location: r.location,
           checked_at: r.checked_at,
           page: `${SITE}/resort/${r.country}/${r.id}`,
@@ -213,8 +234,8 @@ function createServer(env, origin) {
     {
       title: "One ski resort's report",
       description:
-        "One resort's full report: status, snow depths and snow stations, lifts by type, slopes by difficulty, the " +
-        "avalanche bulletin, the resort's website and the reports it was built from.",
+        "One ski resort's full snow report: status, snow depths and snow stations, ski lifts by type, slopes (pistes) by " +
+        "difficulty, opening hours, night skiing and sledge (toboggan) runs where known, the avalanche bulletin, the resort's website and the reports it was built from.",
       inputSchema: { country, id: resortId },
       annotations: READ_ONLY,
     },
@@ -230,9 +251,9 @@ function createServer(env, origin) {
     {
       title: "One ski resort's lifts and slopes",
       description:
-        "Every lift and slope of one resort, one by one, as its source lists them: name, status, lift type or slope " +
+        "Every ski lift (gondola, chairlift, drag lift) and slope (piste) of one ski resort, one by one, as its source lists them: name, status, lift type or slope " +
         "difficulty, and length, capacity and altitudes where the source gives them; map_length_m is the length on " +
-        "the OpenStreetMap map where it's matched there (resorts' slopes often run longer than their map's). Only " +
+        "the OpenStreetMap map where it's matched there (resorts' slopes often run longer than their map's). A slope's lit is true when the resort says it has lights, map_lit when OpenStreetMap does (null: not known; neither means it's open tonight). Only " +
         "for resorts whose source lists them one by one; get_resort has the totals for all. lifts_from_map true: the " +
         "source lists no lifts, and these are those with a name on OpenStreetMap, whose status isn't known.",
       inputSchema: {
@@ -290,7 +311,97 @@ function createServer(env, origin) {
             status: s.status,
             length_m: s.length_m,
             map_length_m: s.map_length_m ?? null,
+            lit: s.lit ?? null,
+            map_lit: s.map_lit ?? null,
           })) ?? null,
+        page: `${SITE}/resort/${country}/${id}`,
+      });
+    },
+  );
+
+  server.registerTool(
+    "get_resort_weather",
+    {
+      title: "One ski resort's weather forecast",
+      description:
+        "The weather forecast for one ski resort, at its bottom and top (and middle, in a large one), each at its " +
+        "elevation: day by day the high and low, snowfall, precipitation, gusts, sunshine and freezing level, and on " +
+        "request hour by hour temperature, wind and freezing level. weather_code is a WMO code. Open-Meteo's model " +
+        "forecast, updated about 06:00, 12:00 and 18:00 CET, not the resort's report: get_resort has the snow measured " +
+        "there. The result's attribution is the credit its licence asks for wherever the forecast is shown.",
+      inputSchema: {
+        country,
+        id: resortId,
+        days: z.number().int().min(1).max(14).default(7).describe("How many days, from today"),
+        hours: z
+          .number()
+          .int()
+          .min(0)
+          .max(72)
+          .default(0)
+          .describe("How many hours one by one, from now; 0: only the days"),
+      },
+      annotations: READ_ONLY,
+    },
+    async ({ country, id, days, hours }) => {
+      const weather = /** @type {Weather | null} */ (await read(`/json/${country}/${id}.weather.json`));
+      if (!weather) {
+        if (!(await read(`/json/${country}/${id}.json`))) return notFound(country, id);
+        return {
+          isError: true,
+          content: [
+            { type: /** @type {const} */ ("text"), text: `There's no current weather forecast for ${country}/${id}.` },
+          ],
+        };
+      }
+      // The file can be hours old: the hours that are over, and yesterday, are left out. Its times are local to the resort,
+      // and so is today, by the offset they have.
+      const now = Date.now();
+      /** @param {string} date */
+      const over = (date) =>
+        Date.parse(`${date}T24:00:00${weather.fetched_at.match(/[+-]\d\d:\d\d$/)?.[0] ?? "Z"}`) <= now;
+      return json({
+        country,
+        id,
+        fetched_at: weather.fetched_at,
+        source: weather.source,
+        attribution: weather.attribution,
+        license: "https://creativecommons.org/licenses/by/4.0/",
+        changes: "Selected values; the days' freezing levels are LiftRadar's, from the hourly forecast.",
+        points: weather.points.map((p) => ({
+          name: p.name,
+          lat: p.lat,
+          lon: p.lon,
+          elevation_m: p.elevation_m,
+          days: p.days
+            .filter((d) => !over(d.date))
+            .slice(0, days)
+            .map((d) => ({
+              date: d.date,
+              weather_code: d.weather_code,
+              temperature_max_c: d.temperature_max_c,
+              temperature_min_c: d.temperature_min_c,
+              snowfall_cm: d.snowfall_cm,
+              precipitation_mm: d.precipitation_mm,
+              wind_gusts_max_kmh: d.wind_gusts_max_kmh,
+              sunshine_h: d.sunshine_h,
+              freezing_level_day_min_m: d.freezing_level_day_min_m,
+              freezing_level_day_max_m: d.freezing_level_day_max_m,
+              freezing_level_night_min_m: d.freezing_level_night_min_m,
+            })),
+          ...(hours > 0 && {
+            hours: p.hours
+              .filter((h) => Date.parse(h.time) + 36e5 > now)
+              .slice(0, hours)
+              .map((h) => ({
+                time: h.time,
+                temperature_c: h.temperature_c,
+                weather_code: h.weather_code,
+                wind_kmh: h.wind_kmh,
+                freezing_level_m: h.freezing_level_m,
+              })),
+          }),
+        })),
         page: `${SITE}/resort/${country}/${id}`,
       });
     },
@@ -301,7 +412,7 @@ function createServer(env, origin) {
     {
       title: "One ski resort's history",
       description:
-        "The key numbers of one resort over the last days, one row per run (up to three a day): status, open and total " +
+        "The key numbers of one ski resort over the last days, one row per run (up to three a day): status, open and total " +
         "lifts and slopes, open km (slopes_open_km_estimated: our estimate from the slopes' lengths on the map) and " +
         "snow depths. Collected since 24 October 2026. Where its source lists the " +
         "lifts one by one (since 21 November 2026), lift_changes has each lift's openings and closings in those " +
@@ -361,7 +472,7 @@ function createServer(env, origin) {
     {
       title: "What changed on a day",
       description:
-        "Experimental: what changed at the resorts on one day (Vienna's calendar day) against the day before, as on " +
+        "Experimental: what changed at the ski resorts on one day (Vienna's calendar day) against the day before, as on " +
         "https://liftradar.eu/today: what is season (opened for the season), reopen, closed, closed_day (closed for " +
         "a day between open days), change (more or fewer open lifts and slopes: change, and best when it's the " +
         "season's most), list (the resort lists more or fewer lifts or slopes), snow (cm of fresh snow, from 10 cm), " +
@@ -431,7 +542,7 @@ function createServer(env, origin) {
     {
       title: "Daily totals per country and region",
       description:
-        "Daily totals over the last days, per country and region: resorts tracked and open, and their open lifts, " +
+        "Daily totals over the last days, per country and region: ski resorts tracked and open, and their open lifts, " +
         "slopes and km. One row per region, with one value per day in the order of days.",
       inputSchema: {
         country: country.optional(),
