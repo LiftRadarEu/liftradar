@@ -154,7 +154,8 @@ page while its holidays are near, night skiing and the toboggan runs, each with 
 adds all but the finder's at build time), the day's news from the Today page's latest day file
 (`experimental/changes/<day>.json`, see [Today page](#today-page)): its totals against the day before and a few of
 its notable events (`notable()` in `assets/changes.js`, at most four of a kind), the map, the comparison (the
-visitor's favourites, else the two biggest open areas) and the stats, and the biggest countries (each one's open
+visitor's favourites, else the two biggest open areas), the stats and the API (a resort's file as it is now, cut
+short: the first favourite, else the biggest open area), and the biggest countries (each one's open
 resorts, lifts and km, and its open resorts over the last 30 days from `json/stats.json`), the biggest resorts
 today (the most open km, then the biggest of the others when fewer are open), every ski region
 (a shared pass) from `json/groups.json` (each to its page, with how many of its resorts are open) and where the data comes from. On
@@ -163,7 +164,7 @@ a phone it shows less: fewer tiles and big resorts, and the countries as rows wi
 
 The build draws it in each language (`scripts/home.mjs`, after `changes.mjs`, with `home.js` run as for the other
 drawn pages, [Resort pages](#resort-pages)): what's the same for everyone (`drawPage()`: the update time, the day's
-news, the countries and their graphs, the biggest resorts, the ski areas, and the comparison for a
+news, the countries and their graphs, the biggest resorts, the ski areas, the comparison and the API's sample for a
 visitor without favourites) is in
 the HTML, marked `main[data-built]`, with today's numbers in its description. In the browser `home.js` doesn't draw
 those again: it reads the index and the groups (`loadData()`) once the page is shown, or at once for a visitor with
