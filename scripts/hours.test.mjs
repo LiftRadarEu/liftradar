@@ -90,6 +90,7 @@ test("the time at the resort", () => {
   const at = new Date("2026-12-23T22:30:00Z");
   assert.deepEqual(localNow("at", at), { date: "2026-12-23", hour: 23.5 });
   assert.deepEqual(localNow("fi", at), { date: "2026-12-24", hour: 0.5 });
+  assert.deepEqual(localNow("gb", at), { date: "2026-12-23", hour: 22.5 });
 });
 
 test("a special day from 15:30 on is an evening", () => {
