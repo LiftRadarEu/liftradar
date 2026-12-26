@@ -99,7 +99,7 @@
   "Active filters": "Filtros activos",
   "Search a country or region": "Buscar un país o una región",
   "any": "cualquiera",
-  "Regions of {country}": "Regiones de {country}",
+  "Regions of {country}": "Regiones: {country}",
   "{name}, from": "{name}, desde",
   "{name}, up to": "{name}, hasta",
   "{n} resorts without this value hidden": {
@@ -337,8 +337,8 @@
   "A single skier is likely to trigger an avalanche on many steep slopes. In some cases, many large and often very large natural avalanches are to be expected.": "Es probable que un solo esquiador desencadene un alud en muchas laderas empinadas. En algunos casos cabe esperar muchos aludes espontáneos grandes y a menudo muy grandes.",
   "Many very large and often extremely large natural avalanches are expected, even on moderately steep terrain.": "Se esperan muchos aludes espontáneos muy grandes y a menudo extremadamente grandes, incluso en terreno moderadamente inclinado.",
   "about-avalanche-missing": {
-    "text": "Falta fuera de temporada, cuando no hay ningún boletín vigente, y donde no tenemos ninguno que leer: Finlandia, la mayor parte de Suecia, Bulgaria, Grecia, Rumanía, Serbia, Bosnia y Herzegovina, Sicilia, los Apeninos y sierras más bajas de otros lugares, como las montañas medias de Alemania, los Vosgos o el Pohorje esloveno.",
-    "en": "cb4634f9"
+    "text": "Falta fuera de temporada, cuando no hay ningún boletín vigente, y donde no tenemos ninguno que leer: Finlandia, la mayor parte de Suecia, Bulgaria, Grecia, Rumanía, Serbia, Bosnia y Herzegovina, Escocia, Sicilia, los Apeninos y sierras más bajas de otros lugares, como las montañas medias de Alemania, los Vosgos o el Pohorje esloveno.",
+    "en": "a7f7ae23"
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Cada estación es un punto, que marca el dominio, no una estación de remonte. Su región es aquella en la que está ese punto, así que un dominio que cruza una frontera figura en uno de los lados.",
   "about-map-outlines": {
@@ -760,7 +760,7 @@
   "Lift by lift": "Remonte por remonte",
   "{opened} resorts opened, {closed} closed, {snow} with fresh snow.": "{opened} estaciones abrieron, {closed} cerraron, {snow} con nieve nueva.",
   "Latest changes": "Últimos cambios",
-  "Every change in {country} →": "Todos los cambios en {country} →",
+  "Every change: {country} →": "Todos los cambios: {country} →",
   "Every resort's changes today →": "Cambios de hoy en todas las estaciones →",
   "Atom feed": "Feed Atom",
   "{names} and {n} more": "{names} y {n} más",

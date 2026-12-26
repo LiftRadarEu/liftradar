@@ -539,7 +539,7 @@ async function draw(code) {
           recent &&
             recentCard(recent.events.filter(notable), new Map(resorts.map((r) => [resortKey(r), r])), {
               link: `today.html?${new URLSearchParams({ country: code })}`,
-              linkText: t("Every change in {country} →", { country: countryName(code) }),
+              linkText: t("Every change: {country} →", { country: countryName(code) }),
               feed: `/changes/${code}.xml`,
             }),
         ].filter((card) => card !== null && card !== undefined),

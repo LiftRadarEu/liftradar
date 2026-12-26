@@ -400,7 +400,7 @@ export function feeds(days, files, index) {
         '<?xml version="1.0" encoding="utf-8"?>',
         '<feed xmlns="http://www.w3.org/2005/Atom">',
         `  <title>${xmlText(`LiftRadar: ${country}, day by day`)}</title>`,
-        `  <subtitle>${xmlText(`What changed at the ski resorts of ${country}: openings, closings, more lifts, fresh snow.`)}</subtitle>`,
+        `  <subtitle>${xmlText(`${country}: what changed at the ski resorts. Openings, closings, more lifts, fresh snow.`)}</subtitle>`,
         `  <id>tag:liftradar.eu,2026:changes/${c}</id>`,
         `  <link rel="self" type="application/atom+xml" href="${SITE}/changes/${c}.xml"/>`,
         `  <link rel="alternate" type="text/html" href="${SITE}/today?country=${c}"/>`,
