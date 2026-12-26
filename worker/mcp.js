@@ -23,7 +23,8 @@ import { changeEntry, handleDispatch } from "./webhooks.js";
 /** @typedef {import("../types/changes-day").ChangesEvent} ChangesEvent */
 /** @typedef {import("../types/changes-days").ChangesDays} ChangesDays */
 
-const INSTRUCTIONS = `LiftRadar: the status of ski resorts across Europe, from the resorts' own reports, updated three times a day \
+const INSTRUCTIONS = `LiftRadar: ski and snowboard conditions at ski resorts across Europe (which are open, ski lifts and slopes \
+running, the snow report, avalanche danger), from the resorts' own reports, updated three times a day \
 (about 08:20, 09:40 and 13:40 CET; avalanche bulletins also about 19:10). null means the source doesn't publish the value; status is open, closed or \
 no_report. Times are ISO 8601 with the Central European offset (+01:00, +02:00 in summer). LiftRadar is not an official source: reports can be late or \
 wrong, so tell users to check the resort's own website before they go. What the values mean: \
@@ -111,8 +112,9 @@ function createServer(env, origin) {
     {
       title: "Search ski resorts",
       description:
-        "Find ski resorts by country, status, snow depth, open lifts, name or distance from a point, with their main values: " +
-        "status, snow depths, open lifts and slopes, avalanche danger. Sorted by distance when near is given, otherwise " +
+        "Find where to go skiing or snowboarding in Europe: ski resorts by country, status, snow depth, open ski lifts, " +
+        "name or distance from a point, with their current ski conditions: status, snow depths, open lifts and slopes " +
+        "(pistes), avalanche danger. Sorted by distance when near is given, otherwise " +
         "by mountain snow depth. Returns country and id for the other tools.",
       inputSchema: {
         country: country.optional(),
@@ -213,8 +215,8 @@ function createServer(env, origin) {
     {
       title: "One ski resort's report",
       description:
-        "One resort's full report: status, snow depths and snow stations, lifts by type, slopes by difficulty, the " +
-        "avalanche bulletin, the resort's website and the reports it was built from.",
+        "One ski resort's full snow report: status, snow depths and snow stations, ski lifts by type, slopes (pistes) by " +
+        "difficulty, opening hours, night skiing and sledge (toboggan) runs where known, the avalanche bulletin, the resort's website and the reports it was built from.",
       inputSchema: { country, id: resortId },
       annotations: READ_ONLY,
     },
@@ -230,7 +232,7 @@ function createServer(env, origin) {
     {
       title: "One ski resort's lifts and slopes",
       description:
-        "Every lift and slope of one resort, one by one, as its source lists them: name, status, lift type or slope " +
+        "Every ski lift (gondola, chairlift, drag lift) and slope (piste) of one ski resort, one by one, as its source lists them: name, status, lift type or slope " +
         "difficulty, and length, capacity and altitudes where the source gives them; map_length_m is the length on " +
         "the OpenStreetMap map where it's matched there (resorts' slopes often run longer than their map's). Only " +
         "for resorts whose source lists them one by one; get_resort has the totals for all. lifts_from_map true: the " +
@@ -301,7 +303,7 @@ function createServer(env, origin) {
     {
       title: "One ski resort's history",
       description:
-        "The key numbers of one resort over the last days, one row per run (up to three a day): status, open and total " +
+        "The key numbers of one ski resort over the last days, one row per run (up to three a day): status, open and total " +
         "lifts and slopes, open km (slopes_open_km_estimated: our estimate from the slopes' lengths on the map) and " +
         "snow depths. Collected since 24 October 2026. Where its source lists the " +
         "lifts one by one (since 21 November 2026), lift_changes has each lift's openings and closings in those " +
@@ -361,7 +363,7 @@ function createServer(env, origin) {
     {
       title: "What changed on a day",
       description:
-        "Experimental: what changed at the resorts on one day (Vienna's calendar day) against the day before, as on " +
+        "Experimental: what changed at the ski resorts on one day (Vienna's calendar day) against the day before, as on " +
         "https://liftradar.eu/today: what is season (opened for the season), reopen, closed, closed_day (closed for " +
         "a day between open days), change (more or fewer open lifts and slopes: change, and best when it's the " +
         "season's most), list (the resort lists more or fewer lifts or slopes), snow (cm of fresh snow, from 10 cm), " +
@@ -431,7 +433,7 @@ function createServer(env, origin) {
     {
       title: "Daily totals per country and region",
       description:
-        "Daily totals over the last days, per country and region: resorts tracked and open, and their open lifts, " +
+        "Daily totals over the last days, per country and region: ski resorts tracked and open, and their open lifts, " +
         "slopes and km. One row per region, with one value per day in the order of days.",
       inputSchema: {
         country: country.optional(),

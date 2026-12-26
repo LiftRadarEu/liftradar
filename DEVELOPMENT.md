@@ -769,6 +769,10 @@ server, `eu.liftradar/liftradar`), which MCP clients' catalogues read. It's publ
 on liftradar.eu (`mcp-publisher login dns`); after a change to the tools that's worth announcing, raise its
 `version` and publish again (`mcp-publisher publish`). The private key stays out of the repo.
 
+It's also in Claude's connectors directory, whose listing is edited by hand at
+[claude.ai/directory/manage](https://claude.ai/directory/manage) and reviewed before it's live: `docs/mcp-listing.md` has
+its texts, and the words its search has to find it by.
+
 To try it locally, on a build as in [Running locally](#running-locally):
 
 ```sh
