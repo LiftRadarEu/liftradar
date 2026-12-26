@@ -191,6 +191,11 @@ input[type="search"]:focus {
 .finder.stuck input[type="search"] {
   height: 44px;
 }
+/* The 10px the box loses, given back under it: a bar that changed height would move the page, which unsticks it,
+   which moves the page back, and so on (the box shook on Android when tapped). */
+.finder.stuck {
+  padding-bottom: 20px;
+}
 #results {
   position: absolute;
   left: 0;
