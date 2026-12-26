@@ -49,7 +49,7 @@ GENERIC = re.compile(
     r"cb|ss|sesselbahn|sessellift|sessel|gondelbahn|gondel|kabinenbahn|seilbahn|luftseilbahn|pendelbahn|"
     r"standseilbahn|schlepplift|schlepper|tellerlift|zauberteppich|forderband|forderbander|teppich|kombibahn|"
     r"seggiovia|cabinovia|funivia|sciovia|skilift|tapis|telesiege|telecabine|teleski|chairlift|chair|gondola|"
-    r"lift|t-bar|express|bahn|tilekampina|anavatiras|sektion|section|tronco|nur fur skischulbetrieb|piste|abfahrt|pista|talabfahrt|"
+    r"lift|t-bar|sidro|express|bahn|tilekampina|anavatiras|sektion|section|tronco|nur fur skischulbetrieb|piste|abfahrt|pista|talabfahrt|"
     r"skiroute|ski route|route|nr|no|verbindung|verbindungspiste|skiweg|schiweg|umfahrung|ubungshang|"
     r"ubungsgelande|ubungslift|uebungslift|variante|pisten|skipiste|mountain|valley|station|berg|tal|mitte)\b"
 )
@@ -305,11 +305,23 @@ def name_number(feature: dict) -> set[str]:
     return {m.group(1).lower()} if m and feature.get("ref") else set()
 
 
+LIFT_CODE = re.compile(r"\s*([a-z]{1,2})[- ]?(\d{1,3}[a-z]?)\s*(?:$|[-–]\s)", re.IGNORECASE)
+
+
+def lift_code(name: str | None) -> set[str]:
+    """The code, letters and a number, that is a lift's whole name or starts it before a dash: "BX-1" is "BX1" and "K1 -
+    Koljevka" is "K1" (Bjelašnica's, 26.12.2026)."""
+    m = LIFT_CODE.match(name or "")
+    return {(m.group(1) + m.group(2)).lower()} if m and not TYPE_CODE.match(name or "") else set()
+
+
 def score(item: dict, feature: dict, kind: str) -> float | None:
     """How well a details item fits an OSM lift or run (higher is better), or None when it doesn't."""
     refs, theirs = refs_of(item), osm_refs(feature)
     if kind == "slopes":
         theirs |= name_number(feature)
+    else:
+        refs, theirs = refs | lift_code(item["name"]), theirs | lift_code(feature.get("name"))
     ref = bool(refs & theirs)
     # A ski road has its own numbers (Bansko's "Ski Road 1" isn't its slope 1).
     greek_or_cyrillic = bool(NON_LATIN.search(item["name"]))
