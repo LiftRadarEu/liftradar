@@ -17,7 +17,7 @@
 // its totals from each one's last run (as json/stats.json and json/index.json): the morning's runs
 // (08:20 and 09:40) write the day and the 13:40 one writes it again, so a day's entries can change in the afternoon.
 // An entry the morning's runs (before noon) didn't have yet has `pm`. A resort has no run in the history where the
-// fetcher left its report as it was (closed at 08:20, the same at 09:40), so a day can have one to three of them. Where a resort has its lift history (history/<c>/<id>.lifts.json), an entry with
+// fetcher left its report as it was (closed at 08:20; until 26.12.2026 also the same at 09:40), so a day can have one to three of them. Where a resort has its lift history (history/<c>/<id>.lifts.json), an entry with
 // `what: "lifts"` lists the lifts that started and stopped that day.
 
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
