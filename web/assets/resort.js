@@ -780,6 +780,7 @@ async function nearbyCard(r, container) {
   const closest = index.resorts
     .filter((x) => x.location && resortKey(x) !== resortKey(r))
     .map((x) => ({ x, d: km(/** @type {{ lat: number, lon: number }} */ (x.location)) }))
+    .filter(({ d }) => d <= NEARBY_KM)
     .sort((a, b) => a.d - b.d)
     .slice(0, NEARBY);
   if (!closest.length) return container.remove();
@@ -801,6 +802,8 @@ async function nearbyCard(r, container) {
   container.hidden = false;
 }
 const NEARBY = 8;
+// Farther than this isn't nearby: Scotland's resorts are up to 116 km apart, and Norway's start at 590 km.
+const NEARBY_KM = 150;
 
 // The counts of a closed resort's lifts and slopes, behind their title: a <details> in the card.
 /** @param {HTMLElement} card */
