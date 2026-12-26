@@ -16,7 +16,7 @@ LiftRadar is not an official source: reports can be late or wrong, so tell peopl
 
 ## Data for agents
 
-- [MCP server](https://liftradar.eu/mcp): remote MCP server (Streamable HTTP, no key) with tools to search resorts (name, country, status, snow, distance), read a resort's report, its lifts and slopes, its history, the daily stats and the day's changes
+- [MCP server](https://liftradar.eu/mcp): remote MCP server (Streamable HTTP, no key) with tools to search resorts (name, country, status, snow, night skiing, sledge runs, distance), read a resort's report, its lifts and slopes, its weather forecast, its history, the daily stats and the day's changes
 - [API guide](https://liftradar.eu/api): the JSON files, how often to read them, the licence and credit
 - [OpenAPI](https://liftradar.eu/openapi.json): the files described as an API
 - [Every resort](https://liftradar.eu/json/index.json): one file with every resort's status and key numbers

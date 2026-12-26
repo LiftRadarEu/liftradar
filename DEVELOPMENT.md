@@ -749,6 +749,10 @@ tools read the same files through the assets binding (`env.ASSETS`), so they alw
 - `get_resort_lifts`: `json/<country>/<id>.details.json` (only resorts whose source lists every lift and slope),
   with its fields copied one by one, so that the tool's output stays the same when that file changes:
   `api.html` lists the file as experimental, so only the tool is stable.
+- `get_resort_weather`: `json/<country>/<id>.weather.json`, the days from today and, on request, the hours from now,
+  copied field by field too. Its credit (`source`, `attribution`, `license`, `changes`) is what Open-Meteo's
+  [CC BY 4.0](https://open-meteo.com/en/licence) asks for: keep it in the answer. Our free use of their API is for
+  [non-commercial use](https://open-meteo.com/en/terms) only: no ads or subscriptions.
 - `get_resort_history`: `history/<country>/<id>.json`, as rows, for the last days, and where there's one, the lift
   history (`history/<country>/<id>.lifts.json`) as `lift_changes`: each lift's status when first listed and each
   change, in those days.

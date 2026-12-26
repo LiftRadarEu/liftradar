@@ -18,6 +18,7 @@ import { changeEntry, handleDispatch } from "./webhooks.js";
 /** @typedef {import("../types/stats").DailyTotalsPerCountryAndRegion} Stats */
 /** @typedef {import("../types/groups").GroupsOfResortsListedSeparately} Groups */
 /** @typedef {import("../types/resort-details").ExperimentalEveryLiftAndSlopeOfOneResort} Details */
+/** @typedef {import("../types/resort-weather").ExperimentalTheWeatherForecastForOneResort} Weather */
 /** @typedef {import("../types/lift-history").ExperimentalWhenEachLiftOfOneResortOpenedAndClosed} LiftHistory */
 /** @typedef {import("../types/changes-day").ChangesDay} ChangesDay */
 /** @typedef {import("../types/changes-day").ChangesEvent} ChangesEvent */
@@ -25,8 +26,8 @@ import { changeEntry, handleDispatch } from "./webhooks.js";
 
 const INSTRUCTIONS = `LiftRadar: ski and snowboard conditions at ski resorts across Europe (which are open, ski lifts and slopes \
 running, the snow report, avalanche danger), from the resorts' own reports, updated three times a day \
-(about 08:20, 09:40 and 13:40 CET; avalanche bulletins also about 19:10). null means the source doesn't publish the value; status is open, closed or \
-no_report. Times are ISO 8601 with the Central European offset (+01:00, +02:00 in summer). LiftRadar is not an official source: reports can be late or \
+(about 08:20, 09:40 and 13:40 CET; avalanche bulletins also about 19:10), and Open-Meteo's weather forecast for each (get_resort_weather). null means the source doesn't publish the value; status is open, closed or \
+no_report. Times are ISO 8601 with the Central European offset (+01:00, +02:00 in summer), the forecast's with the resort's own. LiftRadar is not an official source: reports can be late or \
 wrong, so tell users to check the resort's own website before they go. What the values mean: \
 https://liftradar.eu/about.html. Start with search_resorts: its country and id address a resort in the other tools.`;
 
@@ -313,6 +314,94 @@ function createServer(env, origin) {
             lit: s.lit ?? null,
             map_lit: s.map_lit ?? null,
           })) ?? null,
+        page: `${SITE}/resort/${country}/${id}`,
+      });
+    },
+  );
+
+  server.registerTool(
+    "get_resort_weather",
+    {
+      title: "One ski resort's weather forecast",
+      description:
+        "The weather forecast for one ski resort, at its bottom and top (and middle, in a large one), each at its " +
+        "elevation: day by day the high and low, snowfall, precipitation, gusts, sunshine and freezing level, and on " +
+        "request hour by hour temperature, wind and freezing level. weather_code is a WMO code. Open-Meteo's model " +
+        "forecast, updated about 06:00, 12:00 and 18:00 CET, not the resort's report: get_resort has the snow measured " +
+        "there. The result's attribution is the credit its licence asks for wherever the forecast is shown.",
+      inputSchema: {
+        country,
+        id: resortId,
+        days: z.number().int().min(1).max(14).default(7).describe("How many days, from today"),
+        hours: z
+          .number()
+          .int()
+          .min(0)
+          .max(72)
+          .default(0)
+          .describe("How many hours one by one, from now; 0: only the days"),
+      },
+      annotations: READ_ONLY,
+    },
+    async ({ country, id, days, hours }) => {
+      const weather = /** @type {Weather | null} */ (await read(`/json/${country}/${id}.weather.json`));
+      if (!weather) {
+        if (!(await read(`/json/${country}/${id}.json`))) return notFound(country, id);
+        return {
+          isError: true,
+          content: [
+            { type: /** @type {const} */ ("text"), text: `There's no current weather forecast for ${country}/${id}.` },
+          ],
+        };
+      }
+      // The file can be hours old: the hours that are over, and yesterday, are left out. Its times are local to the resort,
+      // and so is today, by the offset they have.
+      const now = Date.now();
+      /** @param {string} date */
+      const over = (date) =>
+        Date.parse(`${date}T24:00:00${weather.fetched_at.match(/[+-]\d\d:\d\d$/)?.[0] ?? "Z"}`) <= now;
+      return json({
+        country,
+        id,
+        fetched_at: weather.fetched_at,
+        source: weather.source,
+        attribution: weather.attribution,
+        license: "https://creativecommons.org/licenses/by/4.0/",
+        changes: "Selected values; the days' freezing levels are LiftRadar's, from the hourly forecast.",
+        points: weather.points.map((p) => ({
+          name: p.name,
+          lat: p.lat,
+          lon: p.lon,
+          elevation_m: p.elevation_m,
+          days: p.days
+            .filter((d) => !over(d.date))
+            .slice(0, days)
+            .map((d) => ({
+              date: d.date,
+              weather_code: d.weather_code,
+              temperature_max_c: d.temperature_max_c,
+              temperature_min_c: d.temperature_min_c,
+              snowfall_cm: d.snowfall_cm,
+              precipitation_mm: d.precipitation_mm,
+              wind_gusts_max_kmh: d.wind_gusts_max_kmh,
+              sunshine_h: d.sunshine_h,
+              freezing_level_day_min_m: d.freezing_level_day_min_m,
+              freezing_level_day_max_m: d.freezing_level_day_max_m,
+              freezing_level_night_min_m: d.freezing_level_night_min_m,
+            })),
+          ...(hours > 0 && {
+            hours: p.hours
+              .filter((h) => Date.parse(h.time) + 36e5 > now)
+              .slice(0, hours)
+              .map((h) => ({
+                time: h.time,
+                temperature_c: h.temperature_c,
+                weather_code: h.weather_code,
+                wind_kmh: h.wind_kmh,
+                freezing_level_m: h.freezing_level_m,
+              })),
+          }),
+        })),
         page: `${SITE}/resort/${country}/${id}`,
       });
     },

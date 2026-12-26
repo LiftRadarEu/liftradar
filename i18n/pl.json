@@ -410,8 +410,8 @@
   "All the data is free to read as JSON: the files, their format and how to poll them are on <a href=\"api.html\">API</a>.": "Wszystkie dane są dostępne bezpłatnie w formacie JSON: pliki, ich format i sposób odpytywania opisuje strona <a href=\"api.html\">API</a>.",
   "For code generators and API tools, every file is described in <a href=\"/openapi.json\">OpenAPI 3.1</a>.": "Dla generatorów kodu i narzędzi do API każdy plik jest opisany w <a href=\"/openapi.json\">OpenAPI 3.1</a>.",
   "api-mcp": {
-    "text": "Dla asystentów AI te same dane są dostępne jako serwer <a href=\"https://modelcontextprotocol.io\">MCP</a>, bez klucza: dodaj powyższy adres jako serwer zdalny (Streamable HTTP) w Claude, Cursor lub innym kliencie MCP. Jego narzędzia wyszukują ośrodki według nazwy (także innej, pod którą są znane), kraju, statusu, śniegu, otwartych wyciągów, nocnej jazdy, torów saneczkowych lub odległości od punktu oraz odczytują raport ośrodka, jego wyciągi i trasy pojedynczo, jego historię (wyciąg po wyciągu, gdzie źródło je wymienia), dzienne statystyki i to, co zmieniło się danego dnia (eksperymentalnie).",
-    "en": "b6c02401"
+    "text": "Dla asystentów AI te same dane są dostępne jako serwer <a href=\"https://modelcontextprotocol.io\">MCP</a>, bez klucza: dodaj powyższy adres jako serwer zdalny (Streamable HTTP) w Claude, Cursor lub innym kliencie MCP. Jego narzędzia wyszukują ośrodki według nazwy (także innej, pod którą są znane), kraju, statusu, śniegu, otwartych wyciągów, nocnej jazdy, torów saneczkowych lub odległości od punktu oraz odczytują raport ośrodka, jego wyciągi i trasy pojedynczo, prognozę pogody, jego historię (wyciąg po wyciągu, gdzie źródło je wymienia), dzienne statystyki i to, co zmieniło się danego dnia (eksperymentalnie).",
+    "en": "2bf2ea58"
   },
   "Feeds": "Kanały",
   "Each country's changes day by day, as an Atom feed in English: an entry per day, updated by the afternoon's read.": "Zmiany w każdym kraju dzień po dniu jako kanał Atom po angielsku: jeden wpis na dzień, aktualizowany przez popołudniowy odczyt.",

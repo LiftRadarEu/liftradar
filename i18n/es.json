@@ -404,8 +404,8 @@
   "All the data is free to read as JSON: the files, their format and how to poll them are on <a href=\"api.html\">API</a>.": "Todos los datos se pueden leer gratis como JSON: los archivos, su formato y cómo consultarlos periódicamente están en <a href=\"api.html\">API</a>.",
   "For code generators and API tools, every file is described in <a href=\"/openapi.json\">OpenAPI 3.1</a>.": "Para generadores de código y herramientas de API, cada archivo está descrito en <a href=\"/openapi.json\">OpenAPI 3.1</a>.",
   "api-mcp": {
-    "text": "Para asistentes de IA, los mismos datos están en un servidor <a href=\"https://modelcontextprotocol.io\">MCP</a>, sin clave: añade la dirección de arriba como servidor remoto (Streamable HTTP) en Claude, Cursor o cualquier otro cliente MCP. Sus herramientas buscan estaciones por nombre (u otro nombre por el que se las conozca), país, estado, nieve, remontes abiertos, esquí nocturno, pistas de trineo o distancia a un punto, y leen el parte de una estación, sus remontes y pistas uno a uno, su historial (remonte por remonte, cuando la fuente los enumera), las estadísticas diarias y lo que cambió cualquier día (experimental).",
-    "en": "b6c02401"
+    "text": "Para asistentes de IA, los mismos datos están en un servidor <a href=\"https://modelcontextprotocol.io\">MCP</a>, sin clave: añade la dirección de arriba como servidor remoto (Streamable HTTP) en Claude, Cursor o cualquier otro cliente MCP. Sus herramientas buscan estaciones por nombre (u otro nombre por el que se las conozca), país, estado, nieve, remontes abiertos, esquí nocturno, pistas de trineo o distancia a un punto, y leen el parte de una estación, sus remontes y pistas uno a uno, su previsión meteorológica, su historial (remonte por remonte, cuando la fuente los enumera), las estadísticas diarias y lo que cambió cualquier día (experimental).",
+    "en": "2bf2ea58"
   },
   "Feeds": "Feeds",
   "Each country's changes day by day, as an Atom feed in English: an entry per day, updated by the afternoon's read.": "Los cambios de cada país día a día, como feed Atom en inglés: una entrada por día, actualizada con la lectura de la tarde.",
