@@ -18,10 +18,11 @@ const DAY_MS = 864e5;
 // A session of its own that starts then or later is an evening, as the fetcher has it (core/hours.py).
 const EVENING = "15:30";
 
-// Countries an hour ahead of Central Europe: the hours are the resort's local time.
+// Countries an hour ahead of Central Europe, and the United Kingdom, an hour behind: the hours are the resort's local time.
 const EASTERN = ["bg", "fi", "gr", "ro"];
 /** @param {string} country */
-export const timeZone = (country) => (EASTERN.includes(country) ? "Europe/Helsinki" : "Europe/Vienna");
+export const timeZone = (country) =>
+  country === "gb" ? "Europe/London" : EASTERN.includes(country) ? "Europe/Helsinki" : "Europe/Vienna";
 
 // The date and the hour (13.5 for 13:30) at the resort.
 /** @param {string} country @param {Date} [at] */
