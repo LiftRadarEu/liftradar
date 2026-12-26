@@ -154,6 +154,16 @@ def name_similarity(a: str | None, b: str | None) -> float:
     return max((one_name_similarity(a, part) for part in parts), default=0.0)
 
 
+def part_similarity(a: str, part: str) -> float:
+    """`name_similarity` with one of a line's comma-separated names: 0 when both have numbers and none in common
+    (Białka's "Wyciąg orczykowy 12" isn't "Wyciąg 8, T-bar 8"), and a little less than the same whole name gets
+    (Porté-Puymorens' rope tow "Vignole" next to its "Vignole, La Vinyola")."""
+    mine, theirs = (set(re.findall(r"\d+", name)) for name in (a, part))
+    if mine and theirs and not mine & theirs:
+        return 0.0
+    return max(0.0, name_similarity(a, part) - 0.02)
+
+
 def other_variant(mine: str | None, name: str | None) -> bool:
     """Whether a line's name is another variant than the item's (`mine`): another letter, or a lettered number ("Ski
     Road 1a") where the item has none."""
@@ -297,6 +307,10 @@ def score(item: dict, feature: dict, kind: str) -> float | None:
     if kind == "slopes" and refs and theirs and not ref and any(r[0].isdigit() for r in refs | theirs):
         return None  # both numbered, differently
     names = name_similarity(item["name"], feature.get("name"))
+    if kind == "lifts" and "," in (feature.get("name") or ""):
+        # A lift's names in two languages, each by itself too ("Eagle 1, Iolaire 1", "Wren, Dreathan-donn": The Lecht's,
+        # 26.12.2026). Not a slope's: those are often several pistes' names.
+        names = max(names, *(part_similarity(item["name"], part) for part in feature["name"].split(",")))
     if kind == "slopes":
         a, b = categories(item["name"]), categories(feature.get("name"))
         if a and b and not a & b:
@@ -567,6 +581,29 @@ def link_items(
                     f["item"] = item
 
 
+def link_funicular(items: list[dict], features: list[dict], key: str, done: set[int]) -> None:
+    """Link a resort's only funicular to its line on the map when that's in pieces (track, tunnel, passing loop), each
+    too short to be it: Cairngorm's, in ten (26.12.2026). Only when all its funicular lines join up, none is linked and
+    one has its name (Leysin's "Le Bag" isn't the "SHMS Skytrain")."""
+    mine = [a for a, item in enumerate(items) if item.get("type") == "funicular"]
+    lines = [f for f in features if f.get("lr") == key and f.get("type") == "funicular"]
+    if len(mine) != 1 or mine[0] in done or not lines or any(f.get("item") for f in lines):
+        return
+    if max(name_similarity(items[mine[0]]["name"], f.get("name")) for f in lines) < 0.6:
+        return
+    joined, todo = {0}, [0]
+    while todo:
+        a = lines[todo.pop()]["c"]
+        for j, f in enumerate(lines):
+            if j not in joined and any(metres(p, q) < TOUCH_M for p in (a[0], a[-1]) for q in (f["c"][0], f["c"][-1])):
+                joined.add(j)
+                todo.append(j)
+    if len(joined) == len(lines):
+        done.add(mine[0])
+        for f in lines:
+            f["item"] = f"{key}/{items[mine[0]]['id']}"
+
+
 def load_details(details_dir: Path) -> list[dict]:
     """The details files that list lifts and slopes: the others only have the resort's bottom and top."""
     files = (json.loads(p.read_text(encoding="utf-8")) for p in sorted(Path(details_dir).glob("*/*.details.json")))
@@ -585,6 +622,8 @@ def link(details_dir: Path, lifts: list[dict], runs: list[dict]) -> dict:
         for details in files:
             key = f"{details['country']}/{details['id']}"
             link_items(details["lifts"], lifts, "lifts", key, listed, neighbours, done[key][0])
+            if not neighbours:
+                link_funicular(details["lifts"], lifts, key, done[key][0])
         places = lift_places(files, lifts)
         for details in files:
             key = f"{details['country']}/{details['id']}"

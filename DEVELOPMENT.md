@@ -908,7 +908,7 @@ once a day; its own vector tiles may not be used directly.
 
 Runs get `item` too. `ski-tiles/lift_links.py` sets it during the build: it matches the lifts and slopes of each
 `json/<country>/<id>.details.json` (experimental) to the lines in and around that resort by number, name, type
-and, for lifts, length and altitudes, as there's no shared id; about 82% of lifts and 72% of slopes match. `ski.yml`
+and, for lifts, length and altitudes, as there's no shared id; about 82% of lifts and 73% of slopes match. `ski.yml`
 downloads those files from the site, the ones the index names, and a build that finds fewer than `MIN_LIFTS_LINKED` lifts
 or `MIN_SLOPES_LINKED` slopes isn't published (on 23.12.2026 two went out with none, built without the files). Lifts
 whose details have `stations` (Dolomiti Superski and South Tyrol's LTS, from the Open Data Hub) also go by those: an
@@ -920,7 +920,9 @@ numeral goes with the words before it: "Jandri T2" (a French tronçon) is "Jandr
 than to a later one, and the same numeral fits better than one on one side only (all since 13.12.2026: of the 500
 lifts linked around Zermatt and Les 2 Alpes, 11 changed, Zermatt's and Les 2 Alpes' put right). 387 of Dolomiti Superski's
 415 lifts and 43 of LTS's 48 match so (3.12.2026; by name alone 377 and 37), and the misses are mostly lifts whose
-points the fetcher left out as wrong. A resort's
+points the fetcher left out as wrong. A lift with names in several languages ("Eagle 1, Iolaire 1") is compared by each of
+them too, unless the numbers differ, and a resort's only funicular takes all its pieces on the map when they join up and
+one has its name (both since 26.12.2026: 69 more lifts, in 18 resorts, none lost). A resort's
 own lines go to its own list first, and a neighbour's list (SkiWelt's map also shows KitzSki's lifts, without a
 status) gets only those left unlinked, and only its items with a known status. A slope's OSM segments with one name
 and number are split where they lie over 1 km apart, as villages that number their slopes each from 1 (Hochzillertal
