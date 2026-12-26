@@ -103,6 +103,16 @@ export const COUNTRY_SLUGS = {
     nl: "frankrijk",
     pl: "francja",
   },
+  gb: {
+    en: "united-kingdom",
+    cs: "spojene-kralovstvi",
+    de: "vereinigtes-koenigreich",
+    es: "reino-unido",
+    fr: "royaume-uni",
+    it: "regno-unito",
+    nl: "verenigd-koninkrijk",
+    pl: "wielka-brytania",
+  },
   gr: {
     en: "greece",
     cs: "recko",
