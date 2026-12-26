@@ -415,8 +415,8 @@
   "All the data is free to read as JSON: the files, their format and how to poll them are on <a href=\"api.html\">API</a>.": "Všechna data jsou volně k dispozici ve formátu JSON: soubory, jejich formát a způsob dotazování popisuje stránka <a href=\"api.html\">API</a>.",
   "For code generators and API tools, every file is described in <a href=\"/openapi.json\">OpenAPI 3.1</a>.": "Pro generátory kódu a nástroje pro API je každý soubor popsán v <a href=\"/openapi.json\">OpenAPI 3.1</a>.",
   "api-mcp": {
-    "text": "Pro AI asistenty jsou stejná data dostupná jako server <a href=\"https://modelcontextprotocol.io\">MCP</a>, bez klíče: přidejte adresu výše jako vzdálený server (Streamable HTTP) v Claude, Cursoru nebo jiném klientovi MCP. Jeho nástroje vyhledávají střediska podle názvu (i jiného, pod kterým jsou známá), země, stavu, sněhu, otevřených vleků nebo vzdálenosti od bodu a načítají hlášení střediska, jeho vleky a sjezdovky jednotlivě, jeho historii (vlek po vleku, kde je zdroj uvádí), denní statistiky a to, co se v daný den změnilo (experimentálně).",
-    "en": "bdec6b09"
+    "text": "Pro AI asistenty jsou stejná data dostupná jako server <a href=\"https://modelcontextprotocol.io\">MCP</a>, bez klíče: přidejte adresu výše jako vzdálený server (Streamable HTTP) v Claude, Cursoru nebo jiném klientovi MCP. Jeho nástroje vyhledávají střediska podle názvu (i jiného, pod kterým jsou známá), země, stavu, sněhu, otevřených vleků, večerního lyžování, sáňkařských drah nebo vzdálenosti od bodu a načítají hlášení střediska, jeho vleky a sjezdovky jednotlivě, jeho historii (vlek po vleku, kde je zdroj uvádí), denní statistiky a to, co se v daný den změnilo (experimentálně).",
+    "en": "b6c02401"
   },
   "Feeds": "Kanály",
   "Each country's changes day by day, as an Atom feed in English: an entry per day, updated by the afternoon's read.": "Změny v každé zemi den po dni jako kanál Atom v angličtině: jeden záznam za den, aktualizovaný odpoledním načtením.",

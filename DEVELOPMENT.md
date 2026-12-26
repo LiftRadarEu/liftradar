@@ -742,7 +742,8 @@ tools read the same files through the assets binding (`env.ASSETS`), so they alw
 
 - `search_resorts`: `json/index.json`, filtered by country, status, name (also its `aliases`, its region's, and its
   linked ski area's and ski region's from `json/groups.json`, as the site's search: `resortSearchText` in
-  `format.js`), snow, open lifts or distance from a point, and sorted. A resort found by an alias alone says which
+  `format.js`), snow, open lifts, night skiing, sledge runs (the index's `has_night_skiing` and `has_sled_runs`, whose
+  false may be unknown: the tool gives true or null) or distance from a point, and sorted. A resort found by an alias alone says which
   (`matched_alias`).
 - `get_resort`: `json/<country>/<id>.json`.
 - `get_resort_lifts`: `json/<country>/<id>.details.json` (only resorts whose source lists every lift and slope),

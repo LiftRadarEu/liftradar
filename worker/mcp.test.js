@@ -31,10 +31,14 @@ const FILES = {
       {
         ...resort("at", "hintertux", "Hintertuxer Gletscher", "Tirol", "open", 47.06, 11.66, 65, 16),
         ski_region: "zillertal",
+        has_night_skiing: false,
+        has_sled_runs: true,
       },
       {
         ...resort("pl", "kotelnica", "Kotelnica Białczańska", "Małopolska", "closed", 49.4, 20.1, null, 0),
         aliases: ["Białka Tatrzańska"],
+        has_night_skiing: true,
+        has_sled_runs: false,
       },
       { ...resort("fr", "tignes", "Tignes", null, "no_report", 45.47, 6.9, null, null), linked_area: "espace-killy" },
     ],
@@ -91,6 +95,8 @@ const FILES = {
         colour: "blue",
         status: "open",
         length_m: null,
+        lit: true,
+        map_lit: null,
       },
       { id: "s2", ref: "2", name: "Rettenbach", difficulty: "difficult", status: "closed", length_m: null },
     ],
@@ -268,6 +274,15 @@ test("search_resorts: filters, the default order by snow (unknown last), and lim
   assert.equal(one.data.shown, 1);
 });
 
+test("search_resorts: night skiing and sledge runs; false leaves nothing out, as it may be unknown", async () => {
+  const night = await call("search_resorts", { night_skiing: true });
+  assert.deepEqual(ids(night), ["kotelnica"]);
+  assert.deepEqual([night.data.resorts[0].night_skiing, night.data.resorts[0].sled_runs], [true, null]);
+  assert.deepEqual(ids(await call("search_resorts", { sled_runs: true })), ["hintertux"]);
+  assert.equal((await call("search_resorts", { night_skiing: true, sled_runs: true })).data.matches, 0);
+  assert.equal((await call("search_resorts", { night_skiing: false, sled_runs: false })).data.matches, 4);
+});
+
 test("search_resorts: near a point, closest first, within the radius", async () => {
   // Innsbruck: Hintertux about 30 km, Sölden about 45 km, Tignes and Kotelnica far.
   const { data } = await call("search_resorts", { near: { lat: 47.27, lon: 11.39, radius_km: 80 } });
@@ -300,6 +315,13 @@ test("get_resort_lifts: every lift and slope, by status; an error without a list
   assert.deepEqual(
     [all.data.slopes[0].difficulty, all.data.slopes[0].colour, all.data.slopes[1].colour],
     ["intermediate", "blue", null],
+  );
+  assert.deepEqual(
+    all.data.slopes.map((s) => [s.lit, s.map_lit]),
+    [
+      [true, null],
+      [null, null],
+    ],
   );
   assert.equal(all.data.lifts[0].id, undefined);
   const open = await call("get_resort_lifts", { country: "at", id: "soelden", status: "open" });

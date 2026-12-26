@@ -113,8 +113,8 @@ function createServer(env, origin) {
       title: "Search ski resorts",
       description:
         "Find where to go skiing or snowboarding in Europe: ski resorts by country, status, snow depth, open ski lifts, " +
-        "name or distance from a point, with their current ski conditions: status, snow depths, open lifts and slopes " +
-        "(pistes), avalanche danger. Sorted by distance when near is given, otherwise " +
+        "night skiing, sledge (toboggan) runs, name or distance from a point, with their current ski conditions: status, snow depths, open lifts and slopes " +
+        "(pistes), avalanche danger, and whether they have night skiing and sledge runs (null: not known). Sorted by distance when near is given, otherwise " +
         "by mountain snow depth. Returns country and id for the other tools.",
       inputSchema: {
         country: country.optional(),
@@ -128,6 +128,18 @@ function createServer(env, origin) {
           ),
         min_snow_cm: z.number().min(0).optional().describe("Minimum snow depth on the mountain, in cm"),
         min_lifts_open: z.number().int().min(0).optional(),
+        night_skiing: z
+          .boolean()
+          .optional()
+          .describe(
+            "true: only resorts known to have night skiing (evening sessions still to come this season, not necessarily tonight: get_resort has their days and hours)",
+          ),
+        sled_runs: z
+          .boolean()
+          .optional()
+          .describe(
+            "true: only resorts known to have sledge (toboggan) runs, open or not: get_resort has each run's status, length and hours",
+          ),
         near: z
           .object({
             lat: z.number().min(-90).max(90),
@@ -141,7 +153,7 @@ function createServer(env, origin) {
       },
       annotations: READ_ONLY,
     },
-    async ({ country, status, name, min_snow_cm, min_lifts_open, near, sort, limit }) => {
+    async ({ country, status, name, min_snow_cm, min_lifts_open, night_skiing, sled_runs, near, sort, limit }) => {
       const index = /** @type {Index} */ (await read("/json/index.json"));
       const words = name && fold(name);
       // As the site's search (resortSearchText in web/assets/format.js): its aliases and the names of its linked ski
@@ -167,6 +179,9 @@ function createServer(env, origin) {
         .filter((r) => !words || fold(searched(r)).includes(words))
         .filter((r) => min_snow_cm === undefined || (r.snow.mountain_cm ?? -1) >= min_snow_cm)
         .filter((r) => min_lifts_open === undefined || (r.lifts?.open ?? -1) >= min_lifts_open)
+        // The index's false is also "we don't know", so false here leaves nothing out.
+        .filter((r) => !night_skiing || r.has_night_skiing)
+        .filter((r) => !sled_runs || r.has_sled_runs)
         .map((r) => ({ r, km: near && r.location ? distanceKm(near, r.location) : null }))
         .filter(({ km }) => !near || (km !== null && km <= near.radius_km));
       const by = sort ?? (near ? "distance" : "snow");
@@ -202,6 +217,9 @@ function createServer(env, origin) {
           lifts: r.lifts,
           slopes: r.slopes,
           avalanche: r.avalanche,
+          // True or null, as false in the index is also "we don't know".
+          night_skiing: r.has_night_skiing || null,
+          sled_runs: r.has_sled_runs || null,
           location: r.location,
           checked_at: r.checked_at,
           page: `${SITE}/resort/${r.country}/${r.id}`,
@@ -234,7 +252,7 @@ function createServer(env, origin) {
       description:
         "Every ski lift (gondola, chairlift, drag lift) and slope (piste) of one ski resort, one by one, as its source lists them: name, status, lift type or slope " +
         "difficulty, and length, capacity and altitudes where the source gives them; map_length_m is the length on " +
-        "the OpenStreetMap map where it's matched there (resorts' slopes often run longer than their map's). Only " +
+        "the OpenStreetMap map where it's matched there (resorts' slopes often run longer than their map's). A slope's lit is true when the resort says it has lights, map_lit when OpenStreetMap does (null: not known; neither means it's open tonight). Only " +
         "for resorts whose source lists them one by one; get_resort has the totals for all. lifts_from_map true: the " +
         "source lists no lifts, and these are those with a name on OpenStreetMap, whose status isn't known.",
       inputSchema: {
@@ -292,6 +310,8 @@ function createServer(env, origin) {
             status: s.status,
             length_m: s.length_m,
             map_length_m: s.map_length_m ?? null,
+            lit: s.lit ?? null,
+            map_lit: s.map_lit ?? null,
           })) ?? null,
         page: `${SITE}/resort/${country}/${id}`,
       });
