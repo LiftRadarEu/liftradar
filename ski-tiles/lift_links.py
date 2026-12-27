@@ -17,8 +17,9 @@ slopes match, nearly all correctly (docs/plans/2026-11-13-lift-details.md in lif
 
 `lengths` then measures the linked lifts and slopes on the map, for lengths.json, which liftradar-fetcher reads as the
 details' `map_length_m` (DEVELOPMENT.md "Ski tiles"); a slope's segments it measures get its `item` too.
+`area_items` then gives a piste drawn as an area the `item` of the line along it.
 
-ski_tiles.py calls `link` and `lengths` while it builds the tiles. To link tiles that are already built (e.g. to try it out):
+ski_tiles.py calls all three while it builds the tiles. To link tiles that are already built (e.g. to try it out):
 
     python3 ski-tiles/lift_links.py ../liftradar-data/json ski
 
@@ -841,6 +842,79 @@ def item_lines(details_dir: Path, lifts: list[dict], runs: list[dict]) -> dict[s
     return found
 
 
+AREA_STEP_M = 20  # a line is looked for inside an area in steps of about this length
+AREA_SHARE = 2 / 3  # of the metres of piste lines in an area, at least this much is of the slope the area is
+AREA_ALONG = 0.5  # and it runs along the area: at least this much of the area's extent, rather than across it
+
+
+def inside(p: list, rings: list[list]) -> bool:
+    """Whether a point is in a polygon, and not in one of its holes (even-odd rule)."""
+    x, y = p[0], p[1]
+    odd = False
+    for ring in rings:
+        for a, b in itertools.pairwise(ring):
+            if (a[1] > y) != (b[1] > y) and x < a[0] + (y - a[1]) / (b[1] - a[1]) * (b[0] - a[0]):
+                odd = not odd
+    return odd
+
+
+def metres_inside(c: list, rings: list[list]) -> float:
+    """How much of a line is in a polygon."""
+    total = 0.0
+    for a, b in itertools.pairwise(c):
+        length = metres(a, b)
+        n = max(1, math.ceil(length / AREA_STEP_M))
+        for k in range(n):
+            t = (k + 0.5) / n
+            if inside([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t], rings):
+                total += length / n
+    return total
+
+
+def box_of(points: list) -> tuple[float, float, float, float]:
+    xs, ys = [p[0] for p in points], [p[1] for p in points]
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def area_items(runs: list[dict]) -> int:
+    """Give a piste drawn as an area the `item` of the line along it, so both are drawn by one status: OSM often has
+    a piste as both, with the name and number on the line only. The line is of the area's resort and difficulty, and
+    clearly its piste: a bowl with several pistes across it keeps none. Last, after the measuring, which is of what
+    `link` found. Returns how many areas got one."""
+    lines = defaultdict(list)  # by resort
+    areas = []
+    for f in runs:
+        if not f.get("lr") or "downhill" not in (f.get("uses") or []):
+            continue
+        if f.get("c"):
+            if not from_relation(f):  # its members are runs too
+                lines[f["lr"]].append((box_of(f["c"]), f))
+        elif f.get("poly") and not f.get("item"):
+            areas.append(f)
+    given = {}
+    for i, area in enumerate(areas):
+        west, south, east, north = box_of(area["poly"][0])
+        found: dict[str | None, float] = defaultdict(float)
+        seen = set()  # a line crossing tiles is in each of them, when they're read back
+        for (w, s, e, n), line in lines[area["lr"]]:
+            if w > east or e < west or s > north or n < south or (key := str(line["c"])) in seen:
+                continue
+            seen.add(key)
+            if length := metres_inside(line["c"], area["poly"]):
+                same = line.get("difficulty") == area.get("difficulty")
+                found[line.get("item") if same else None] += length
+        item = max((k for k in found if k), key=lambda k: found[k], default=None)
+        if (
+            item
+            and found[item] >= AREA_SHARE * sum(found.values())
+            and found[item] >= AREA_ALONG * metres([west, south], [east, north])
+        ):
+            given[i] = item
+    for i, item in given.items():
+        areas[i]["item"] = item
+    return len(given)
+
+
 def by_resort(values: dict[str, dict], keep) -> dict:
     """{kind: {"<country>/<id>/<item id>": value}} as {"<country>/<id>": {kind: {item id: kept value}}}, without
     the values `keep` gives None for."""
@@ -1211,6 +1285,7 @@ def main() -> None:
             f.setdefault("item", twin["item"])
         if twin.get("sled"):
             f["sled"] = twin["sled"]
+    of_lines = area_items(runs)
     meta_path = out / "meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
     digest = hashlib.sha256()
@@ -1227,6 +1302,7 @@ def main() -> None:
             print(f"{key:40} lifts {lm:3}/{lt:3}  slopes {sm:3}/{st:3}")
     print(summary(counts))
     print(length_summary(measured))
+    print(f"{of_lines} pistes drawn as areas got the item of the line along them")
     print(sled_links.summary(Path(args.details), sled))
 
 

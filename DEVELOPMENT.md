@@ -943,8 +943,14 @@ length is nearer the slope's wins. A slope's number counts from its name too whe
 ("10-Issental", ref 5), besides the ref, as "2-Länder-Piste" is the Kanzelwand's 12 (since 26.12.2026: 4 more slopes, in 3
 resorts, none lost). The map
 and resort pages load the details of the resorts in view: open lifts and pistes wide on a light edge, closed ones thin and
-dashed, those without a known status thin and faint, and a green or red dot on each lift station ([Ski map style](#ski-map-style)); the map's options panel then shows a legend. Run it on built tiles
+dashed, lines without a known status thin and faint, and a green or red dot on each lift station ([Ski map style](#ski-map-style)); the map's options panel then shows a legend. Run it on built tiles
 with `python3 ski-tiles/lift_links.py ../liftradar-data/json ski`.
+
+A piste drawn as an area as well as a line in OSM often has its name and number on the line only. `area_items` gives
+the area the `item` of the line along it, so both have one status: a line of the same resort and difficulty, with at
+least two thirds of the metres of piste lines in the area and half as long there as the area is, so one with several pistes
+(Lech has a dozen in one, open and closed) keeps none. On 27.12.2026 that gave 3,411 more areas an item (1,951 of 8,656 had one); of those `link` had
+matched by name, it finds the same item for 95% of the ones it gives any.
 
 Sledge runs are matched by `ski-tiles/sled_links.py`, to the `sled_runs` of the resorts' own files, which `ski.yml`
 downloads too: by name without the words for a sledge run, number and length, or as the only run of both. A stretch two
@@ -1067,9 +1073,11 @@ Piste colours mean the same in both themes: a black piste is black in dark mode 
 keeps it apart from the dark land (`piste-black-edge` in place of an open one's casing, `piste-black-outline`, the
 layer `ski-runs-black`, under the others and those shared with a black one).
 
-A piste drawn as an area (`poly`) is filled in its colour under the lines (`ski-run-areas`), with a thin edge
-(`ski-run-area-edges`; a black one's is light in dark mode, `piste-black-area-edge`). Most areas have no status of
-their own, so one without isn't faded as a line without is (`areaFill`, `areaLine`).
+A piste drawn as an area (`poly`) is filled in its colour under the lines (`ski-run-areas`), more from further in, and
+has a thin edge from zoom 13 (`ski-run-area-edges`; a black one's is light in dark mode, `piste-black-area-edge`):
+further out the two would make a closed piste's dashes look like a solid line. A closed one is paler, as is
+one without a status in a resort with statuses, and an off-piste one is half as strong. Its status is mostly that of the line
+along it (`area_items`, [Ski tiles](#ski-tiles)).
 
 The apps put their own roads under the first layer whose id starts with `ski-` (and their town names between the
 ski style and the basemap's labels): keep that prefix on every layer. `node scripts/ski-style-check.mjs` (in `npm run check`) checks every name and that the result is a valid

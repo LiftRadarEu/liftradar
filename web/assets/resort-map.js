@@ -184,29 +184,31 @@ function pickOnMap(map, container, features) {
       picked?.setAttribute("aria-pressed", "false");
       picked = off ? null : button;
       button.setAttribute("aria-pressed", String(!off));
-      setFilter(off ? NONE : keyed(key));
+      const lines = all().filter((f) => keys(f).includes(key));
+      // Its areas (`poly`) have the item of the line along them: only the line is drawn over, if it has one.
+      const line = lines.some((f) => f.geometry.type === "LineString");
+      setFilter(off ? NONE : line ? ["all", keyed(key), ["==", ["geometry-type"], "LineString"]] : keyed(key));
       tag.remove();
       pin();
       if (off) return;
       const bounds = new maplibregl.LngLatBounds();
-      const lines = all().filter((f) => keys(f).includes(key));
       for (const f of lines) bounds.extend(geometryBounds(f.geometry));
       if (bounds.isEmpty()) return;
       const space = pinned ? 45 : 60;
       const padding = { top: space, bottom: space, left: space, right: space + BUTTONS_WIDTH / 2 };
       map.fitBounds(bounds, { padding, maxZoom: 14 });
       // Its name at the middle of its longest line (a piste can be many pieces), once the map is there.
-      const [line] = lines
+      const [longest] = lines
         .flatMap((f) =>
           f.geometry.type === "LineString" ? [{ ...halfway(f.geometry.coordinates), p: f.properties }] : [],
         )
         .sort((a, b) => b.length - a.length);
       // One drawn only as an area has no line: the middle of it all.
-      const p = line?.p ?? lines[0].properties ?? {};
+      const p = longest?.p ?? lines[0].properties ?? {};
       map.once("moveend", () => {
         swell();
         tag
-          .setLngLat(line?.at ?? bounds.getCenter())
+          .setLngLat(longest?.at ?? bounds.getCenter())
           .setDOMContent(el("b", {}, p.name || p.ref || p.kind))
           .addTo(map);
       });

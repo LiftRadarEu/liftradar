@@ -357,6 +357,7 @@ def build(args) -> dict:
     sled = sled_links.link(Path(args.index).parent, tile_lifts, tile_runs, measured)
     print(sled_links.summary(Path(args.index).parent, sled))
     sled_links.add_lengths(map_lengths, sled)
+    print(f"{lift_links.area_items(tile_runs)} pistes drawn as areas got the item of the line along them")
 
     def area_entry(a: str) -> dict:
         area = areas[a]

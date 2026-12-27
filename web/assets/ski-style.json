@@ -120,8 +120,8 @@
     "sharedBlack": ["match", ["coalesce", ["get", "shared"], ""], ["advanced", "expert"], true, false],
     "runCasing": ["case", "@blackPiste", "@piste-black-edge", "@casing"],
     "areaEdge": ["case", ["all", "@blackPiste", ["!", "@unlisted"]], "@piste-black-area-edge", "@runColor"],
-    "areaFill": ["match", "@look", "open", 0.45, "closed", 0.25, 0.4],
-    "areaLine": ["match", "@look", "open", 1, "closed", 0.6, 0.8],
+    "areaFill": ["*", "@runBase", ["match", "@look", "open", 0.45, "closed", 0.15, "unknown", 0.2, 0.4], ["case", "@offPiste", 0.5, 1]],
+    "areaLine": ["match", "@look", "open", 1, "closed", 0.6, "unknown", 0.5, 0.8],
     "runDashed": ["any", "@offPiste", ["all", ["!", "@downhill"], ["!=", "@look", "open"]], "@tunnel", "@closed"],
     "runBase": ["*", "@fade", ["case", "@downhill", 0.9, 0.7], ["case", "@tunnel", 0.55, 1]],
     "runOpacity": ["*", "@runBase", "@lookOpacity"],
@@ -180,19 +180,19 @@
       "source": "ski-runs",
       "minzoom": 11,
       "filter": ["==", ["geometry-type"], "Polygon"],
-      "paint": { "fill-color": "@runColor", "fill-opacity": ["*", "@runBase", "@areaFill"] }
+      "paint": { "fill-color": "@runColor", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 11, ["*", 0.5, "@areaFill"], 13.5, "@areaFill"] }
     },
     {
       "id": "ski-run-area-edges",
       "type": "line",
       "source": "ski-runs",
-      "minzoom": 11,
+      "minzoom": 13,
       "filter": ["==", ["geometry-type"], "Polygon"],
       "layout": { "line-join": "round" },
       "paint": {
         "line-color": "@areaEdge",
         "line-opacity": ["*", "@runBase", "@areaLine"],
-        "line-width": ["interpolate", ["linear"], ["zoom"], 11, 0.5, 14, 1.5]
+        "line-width": ["interpolate", ["linear"], ["zoom"], 13, 0.75, 14, 1.5]
       }
     },
     {
