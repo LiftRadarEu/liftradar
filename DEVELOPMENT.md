@@ -1067,6 +1067,10 @@ Piste colours mean the same in both themes: a black piste is black in dark mode 
 keeps it apart from the dark land (`piste-black-edge` in place of an open one's casing, `piste-black-outline`, the
 layer `ski-runs-black`, under the others and those shared with a black one).
 
+A piste drawn as an area (`poly`) is filled in its colour under the lines (`ski-run-areas`), with a thin edge
+(`ski-run-area-edges`; a black one's is light in dark mode, `piste-black-area-edge`). Most areas have no status of
+their own, so one without isn't faded as a line without is (`areaFill`, `areaLine`).
+
 The apps put their own roads under the first layer whose id starts with `ski-` (and their town names between the
 ski style and the basemap's labels): keep that prefix on every layer. `node scripts/ski-style-check.mjs` (in `npm run check`) checks every name and that the result is a valid
 style. Keep to expressions MapLibre Native supports as well as MapLibre GL JS, and to the properties `sources`

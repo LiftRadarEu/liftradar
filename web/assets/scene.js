@@ -1663,10 +1663,12 @@ async function show() {
   /** @type {Expression} */
   const ground = ["!", ["in", ["get", "type"], ["literal", AERIAL]]];
   // Every line and dot of the ski style (assets/ski-style.json), the open ones' edges included.
+  const areaLayers = ["ski-run-areas", "ski-run-area-edges"];
   const skiLines = map
     .getStyle()
     .layers.filter(
-      (l) => "source" in l && ["ski-runs", "ski-lifts", "ski-stations"].includes(l.source) && l.id !== "ski-run-areas",
+      (l) =>
+        "source" in l && ["ski-runs", "ski-lifts", "ski-stations"].includes(l.source) && !areaLayers.includes(l.id),
     )
     .map((l) => l.id);
   for (const id of skiLines) {
@@ -1680,11 +1682,9 @@ async function show() {
     map.setFilter(id, filter ? ["all", filter, extra] : extra);
   }
   // Pistes drawn as areas: "within" only takes points and lines, so by resort alone.
-  map.setFilter("ski-run-areas", [
-    "all",
-    /** @type {Expression} */ (map.getFilter("ski-run-areas")),
-    ["==", ["get", "lr"], KEY],
-  ]);
+  for (const id of areaLayers) {
+    map.setFilter(id, ["all", /** @type {Expression} */ (map.getFilter(id)), ["==", ["get", "lr"], KEY]]);
+  }
   const layer = liftLayer(map, shown, middle, await elevation, tunnels);
   map.addLayer(layer, firstLabel(map));
   animate.addEventListener("change", () => {
