@@ -392,19 +392,27 @@ th {
 #breakdown {
   container-type: inline-size;
 }
-/* The two side by side, each opening its list under them (on a phone, under itself). A press anywhere on one does. */
+/* The lifts' card and the slopes' side by side, one under the other once a list is open. A press anywhere on one opens
+   its list, and on its title folds it back. */
 .board {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-auto-flow: dense;
-  gap: 18px 24px;
+  gap: 16px;
 }
 .board .part {
   position: relative;
+  container-type: inline-size;
   scroll-margin-top: 16px;
 }
 .board .part h2 {
+  position: static;
   margin-bottom: 10px;
+}
+.board .part:has(> .all:not([hidden])) > h2 {
+  position: relative;
+}
+.part:has(> .all:not([hidden])) > .bars {
+  display: none;
 }
 .unfold {
   display: flex;
@@ -425,6 +433,10 @@ th {
 .unfold::after {
   content: "";
   position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+}
+.unfold[aria-expanded="true"]::after {
   inset: -10px;
   border-radius: 14px;
 }
@@ -449,15 +461,8 @@ th {
 [aria-expanded="true"] > .chevron svg {
   transform: rotate(90deg);
 }
-.board .all {
-  grid-column: 1 / -1;
-}
-.board .all h3 {
-  margin: 0 0 10px;
-  font-size: 1.05rem;
-}
 @container (width >= 520px) {
-  .board:has(> .part + .part, > .part ~ .part) {
+  .board:has(> .part + .part):not(:has(.all:not([hidden]))) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -561,7 +566,6 @@ button.on-map[aria-pressed="true"] {
 .board .n {
   font-variant-numeric: tabular-nums;
 }
-.board h3 .n,
 .board h4 .n {
   margin-left: 4px;
   color: var(--muted);
@@ -574,11 +578,23 @@ button.on-map[aria-pressed="true"] {
 .tools {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
   gap: 10px;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
+}
+.tools h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+}
+.tools h3 span {
+  font-size: 0.95rem;
+  font-weight: 600;
 }
 .tools input {
-  flex: 1 1 200px;
+  flex: 1 0 100%;
+  box-sizing: border-box;
   min-width: 0;
   min-height: 40px;
   padding: 0 16px;
@@ -594,10 +610,10 @@ button.on-map[aria-pressed="true"] {
   border-radius: 999px;
   background: var(--chip);
 }
-.filter button {
-  flex: 1 1 auto;
-  min-height: 40px;
-  padding: 0 13px;
+.filter button,
+.chips button {
+  min-height: 36px;
+  padding: 0 14px;
   border: 0;
   border-radius: 999px;
   background: none;
@@ -608,21 +624,62 @@ button.on-map[aria-pressed="true"] {
   white-space: nowrap;
   cursor: pointer;
 }
-.filter button .n {
-  font-weight: 400;
-}
-.filter button[aria-pressed="true"] {
+.filter button[aria-pressed="true"],
+.chips button[aria-pressed="true"] {
   background: var(--fg);
   color: var(--bg);
 }
-/* A phone: the filter as wide as the card, its texts closer together. */
-@container (width < 400px) {
-  .tools .filter {
-    width: 100%;
+/* A chip for each type or difficulty: in rows, or on a phone in one that scrolls. */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.chips button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 12px;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.chips .n {
+  font-weight: 400;
+  opacity: 0.7;
+}
+.chips .diff {
+  margin: 0;
+}
+.chips .moon {
+  display: inline-flex;
+}
+.chips [aria-pressed="true"] .lift-icon {
+  color: inherit;
+}
+@container (width < 520px) {
+  .tools h3 {
+    font-size: 1.25rem;
+  }
+  .tools h3 span {
+    font-size: 0.85rem;
   }
   .filter button {
-    padding: 0 6px;
-    font-size: 0.84rem;
+    padding: 0 9px;
+  }
+  .chips {
+    flex-wrap: nowrap;
+    margin-inline: -20px;
+    padding: 1px 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+}
+@media (pointer: coarse) {
+  .filter button,
+  .chips button {
+    min-height: 40px;
   }
 }
 /* A linked area's resort, folded: its name and count, and so by type in columns that line up from one to the next. */
@@ -676,7 +733,7 @@ button.on-map[aria-pressed="true"] {
 .of-resort .cells .diff {
   margin: 0;
 }
-@container (width >= 560px) {
+@container (width >= 520px) {
   .of-resort .cells {
     display: grid;
     grid-template-columns: repeat(7, minmax(0, 1fr));
@@ -694,6 +751,9 @@ button.on-map[aria-pressed="true"] {
 .of-type {
   margin-bottom: 14px;
 }
+.of-type h4 .diff {
+  margin: 0;
+}
 .of-type h4 {
   display: flex;
   align-items: center;
@@ -701,33 +761,38 @@ button.on-map[aria-pressed="true"] {
   margin: 0 0 4px;
   font-size: 0.9rem;
 }
+.of-type .none-open {
+  margin: 6px 0;
+}
 .of-type .lift-icon,
 .of-resort .lift-icon {
   color: var(--accent);
 }
-/* The names, in as many columns as fit. A picked one's facts take a row of their own on a narrow screen, and the names
-   after it fill the one before. */
+/* The rows, in two columns, or one on a phone. A picked one's facts take a row of their own under it, and the rows after
+   it fill the one before. */
 .items {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(max(135px, 30%), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   grid-auto-flow: dense;
-  gap: 0 8px;
+  gap: 0 16px;
   margin: 0 -8px;
   padding: 0;
   list-style: none;
 }
-.items.long {
-  grid-template-columns: repeat(auto-fill, minmax(max(240px, 40%), 1fr));
+@container (width >= 520px) {
+  .items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 .items li {
   min-width: 0;
 }
 .item {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 9px;
   width: 100%;
-  min-height: 34px;
+  min-height: 38px;
   padding: 6px 8px;
   border: 0;
   border-radius: 9px;
@@ -739,26 +804,57 @@ button.on-map[aria-pressed="true"] {
   overflow-wrap: anywhere;
   cursor: pointer;
 }
+.item:disabled {
+  cursor: default;
+}
+.item .name {
+  flex: 1;
+  min-width: 0;
+}
+.item .diff {
+  flex: none;
+  margin: 0;
+}
+.item .length {
+  flex: none;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.item .act {
+  display: inline-flex;
+  flex: none;
+  justify-content: center;
+  width: 16px;
+  color: var(--muted);
+}
+.item .act .chevron svg {
+  width: 14px;
+  height: 14px;
+}
+.item[aria-expanded="true"] .chevron svg {
+  transform: rotate(90deg);
+}
 @media (pointer: coarse) {
   .item {
     min-height: 40px;
     padding-block: 9px;
   }
 }
-.item:hover {
+.item:enabled:hover {
   background: var(--chip);
 }
-.item[aria-pressed="true"] {
+.item[aria-pressed="true"],
+.item[aria-expanded="true"] {
   background: color-mix(in srgb, var(--accent) 18%, var(--bg));
   font-weight: 600;
 }
 .closed > .item {
   color: var(--muted);
 }
-.item .meta {
-  display: block;
-  font-size: 0.82rem;
-  font-weight: 400;
+.item[aria-pressed="true"] .act {
+  color: var(--accent);
 }
 .item .ref,
 .picked .ref {
@@ -772,30 +868,22 @@ button.on-map[aria-pressed="true"] {
   height: 10px;
   border: 2px solid var(--c);
   border-radius: 50%;
-  background: var(--fill, var(--c)) border-box;
-}
-.mark.square {
-  border-radius: 2px;
+  background: var(--c);
 }
 .mark.closed {
   background: none;
 }
-.mark.closed:not(.square) {
+.mark.closed {
   --c: var(--closed);
 }
-.mark.unknown:not(.square) {
+.mark.unknown {
   --c: var(--none);
 }
 .mark.preparation {
   animation: preparing 1.2s ease-in-out infinite alternate;
 }
-/* Black stays black in dark mode, with a light edge to keep it apart from the card (as .diff). */
-@media (prefers-color-scheme: dark) {
-  .mark.square {
-    box-shadow: 0 0 0 1px rgb(255 255 255 / 55%);
-  }
-}
-/* What's said of the one pressed: under the map beside the lists, or under its name on a narrow screen, with the map. */
+/* What's said of the one pressed: under the map beside the lists, or under its row: on a narrow screen with the
+   map, and wherever it isn't on it. */
 .picked {
   padding: 12px 14px;
   border-radius: var(--radius);
@@ -1675,7 +1763,7 @@ a.external::after {
   padding: 0;
   list-style: none;
 }
-.area-strip li a {
+.area-strip .part {
   position: relative;
   display: flex;
   flex-direction: column;
@@ -1690,7 +1778,7 @@ a.external::after {
 .area-strip li a:hover {
   background: var(--row-hover);
 }
-.area-strip li a[aria-current] {
+.area-strip [aria-current] {
   background: var(--chip);
   box-shadow: inset 0 0 0 2px var(--accent);
 }
@@ -1735,7 +1823,7 @@ a.external::after {
   .area-strip ul {
     grid-template-columns: minmax(0, 1fr);
   }
-  .area-strip li a {
+  .area-strip .part {
     flex-flow: row wrap;
     gap: 0 10px;
   }
@@ -2185,6 +2273,12 @@ a.external::after {
 }
 .counts-fold .board {
   margin-top: 14px;
+}
+.counts-fold .part {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
 }
 /* Phones: the measuring points without their fresh snow and condition, so the table fits. */
 @media (max-width: 560px) {

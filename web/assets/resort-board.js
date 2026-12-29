@@ -1,12 +1,13 @@
 // Every lift and slope of a resort, or of a linked area's resorts (the experimental details files), on the resort's and
-// the area's pages: resort-lists.js puts them under the counts by type and difficulty, folded until those are pressed. A
-// few are listed with their type, length and vertical; many as names in columns by type, a linked area's by resort, each folded, with a
-// search and a filter. A name pressed shows it on the page's map with its length and vertical: beside the lists, or on a
-// narrow screen under the name, where the map itself moves meanwhile. The lists are the same built (scripts/resorts.mjs
-// and areas.mjs) and drawn in the browser; wireBoard() makes either work.
+// the area's pages, as in the apps: resort-lists.js puts each list in its card, folded until the card's counts are
+// pressed. A section for each type or difficulty (a linked area's by resort first, each folded), narrowed by Open / All,
+// a chip for each type or difficulty and one for the slopes with lights, and in a long one a search. A row with a pin is
+// on the page's map, which it shows it on: beside the lists, or on a narrow screen under the row, where the map itself
+// moves meanwhile. One with an arrow isn't, and opens what the resort says of it under the row. The lists are the same
+// built (scripts/resorts.mjs and areas.mjs) and drawn in the browser; wireBoard() makes either work.
 
 import { el } from "./dom.js";
-import { fold, number, pair } from "./format.js";
+import { fold, number, pair, present } from "./format.js";
 import { t } from "./i18n.js";
 import { LIFT_TYPE, liftIcon } from "./lifts.js";
 import { tidyName } from "./names.js";
@@ -14,6 +15,7 @@ import { resortPage } from "./pages.js";
 import { MOON } from "./resort-hours.js";
 import { mapItems } from "./resort-map.js";
 import { SLOPE_BLACK } from "./status.js";
+import { chevron } from "./widgets.js";
 /** @import { MapItems } from "./resort-map.js" */
 /** @import { DetailsLift } from "../../types/resort-details" */
 
@@ -109,15 +111,18 @@ function slopeColours(s) {
 const swatch = ([a, b]) =>
   el("span", { class: "diff", style: `--c:${b ? `linear-gradient(135deg, ${a} 50%, ${b} 50%)` : a}` });
 
-// Before a name: a lift's dot in its status's colour, a slope's square in its own; a closed one's hollow.
+/** @param {string} group a difficulty, or GREEN */
+const groupSwatch = (group) =>
+  swatch([group === GREEN ? SLOPE_COLOURS.green[1] : (DIFFICULTIES[group]?.[1] ?? "var(--muted)")]);
+/** @param {What} what @param {string} group */
+const groupIcon = (what, group) => (what === "lifts" ? liftIcon(group) : groupSwatch(group));
+
+// Before a name: a dot in its status's colour, and a slope's own colour where the source gives one.
 /** @param {DetailsLift | DetailsSlope} item */
-function mark(item) {
-  const attributes = { class: `mark ${item.status}`, "aria-hidden": "true" };
-  if ("type" in item) return el("span", attributes);
-  const [a, b] = slopeColours(item);
-  const fill = b ? `;--fill:linear-gradient(135deg, ${a} 50%, ${b} 50%)` : "";
-  return el("span", { ...attributes, class: `${attributes.class} square`, style: `--c:${a}${fill}` });
-}
+const mark = (item) => [
+  el("span", { class: `mark ${item.status}`, "aria-hidden": "true" }),
+  ...("colour" in item && item.colour ? [swatch(slopeColours(item))] : []),
+];
 
 // The number the resort's map gives a lift or slope ("7a", "C30"), before its name, unless the name starts with it
 // ("35 - Rot").
@@ -162,29 +167,43 @@ const FROM_MAP_NOTE = () =>
     "The resort doesn't list its lifts. These are from OpenStreetMap: some may be missing, and it doesn't say if they run.",
   );
 
-// A lift or slope: a button that shows it on the map, with what the map's facts say of it as its data. `long`: its type,
-// length and vertical under its name.
-/** @param {ResortDetails} d @param {DetailsLift | DetailsSlope} item @param {What} what @param {boolean} long @param {string} of its resort, in an area */
-function entry(d, item, what, long, of) {
+// What only a press shows of a lift: how many it carries, and its stations' heights.
+/** @param {DetailsLift | DetailsSlope} item */
+function more(item) {
+  if (!("type" in item)) return [];
+  const { capacity_per_hour: capacity, bottom_m: bottom, top_m: top } = item;
+  return [
+    capacity ? t("{n} people/h", { n: number(capacity) }) : null,
+    present(bottom) && present(top) ? `${number(bottom)} → ${number(top)} m` : null,
+  ].filter((fact) => fact !== null);
+}
+
+const isLit = (/** @type {DetailsLift | DetailsSlope} */ item) =>
+  !("type" in item) && Boolean(item.lit || item.map_lit);
+
+// A lift or slope: a button with what's said of it once pressed as its data, and a place at its end for the pin or the
+// arrow, which wireBoard() puts there once the map says what's on it.
+/** @param {ResortDetails} d @param {DetailsLift | DetailsSlope} item @param {What} what @param {string} of its resort, in an area */
+function entry(d, item, what, of) {
   const { length, rise } = measures(item);
   const kind = "type" in item ? (LIFT_TYPE[item.type] ?? label(item.type)) : groupName(what, groupOf(item));
   const status = statusName(item.status, what);
+  const facts = more(item).join(" · ");
   const data = {
     "data-key": `${d.country}/${d.id}/${item.id}`,
     "data-kind": of ? `${kind} · ${of}` : kind,
     "data-status": status,
     ...(length ? { "data-length": length } : {}),
     ...(rise ? { "data-rise": rise } : {}),
+    ...(facts ? { "data-more": facts } : {}),
   };
-  const shown = item.status === "closed" || item.status === "preparation" ? status : null;
-  const facts = [kind, length, rise && `↑ ${rise}`, shown].filter((fact) => fact);
   return el(
     "li",
-    { class: item.status },
+    { class: isLit(item) ? `${item.status} lit` : item.status },
     el(
       "button",
-      { type: "button", class: "item", "aria-pressed": "false", title: status, ...data },
-      mark(item),
+      { type: "button", class: "item", title: status, ...data },
+      ...mark(item),
       el(
         "span",
         { class: "name" },
@@ -192,19 +211,16 @@ function entry(d, item, what, long, of) {
         tidyName(item.name),
         ...("type" in item ? [] : lights(item)),
         el("span", { class: "sr-only" }, ` (${status})`),
-        long ? el("span", { class: "meta" }, facts.join(" · ")) : "",
       ),
+      length ? el("span", { class: "length" }, length) : "",
+      el("span", { class: "act", "aria-hidden": "true" }),
     ),
   );
 }
 
-/** @param {ResortDetails} d @param {(DetailsLift | DetailsSlope)[]} items @param {What} what @param {boolean} long @param {string} of */
-const list = (d, items, what, long, of = "") =>
-  el(
-    "ul",
-    { class: long ? "items long" : "items" },
-    ...sorted(items, what).map((item) => entry(d, item, what, long, of)),
-  );
+/** @param {ResortDetails} d @param {(DetailsLift | DetailsSlope)[]} items @param {What} what @param {string} of */
+const list = (d, items, what, of) =>
+  el("ul", { class: "items" }, ...sorted(items, what).map((item) => entry(d, item, what, of)));
 
 // Whether the resort says which run: a list from the map, or a source without them, has no status to count or filter by.
 const said = (/** @type {{ status: string }[]} */ items) => items.some((i) => i.status !== "unknown");
@@ -229,16 +245,10 @@ const byGroup = (d, what, of = "") =>
   grouped(itemsOf(d, what), what).map(([group, items]) =>
     el(
       "section",
-      { class: "of-type" },
-      el(
-        "h4",
-        {},
-        what === "lifts" ? liftIcon(group) : "",
-        groupName(what, group),
-        " ",
-        el("span", { class: "n" }, count(items)),
-      ),
-      list(d, items, what, false, of),
+      { class: "of-type", "data-group": group },
+      el("h4", {}, groupIcon(what, group), groupName(what, group), " ", el("span", { class: "n" }, count(items))),
+      list(d, items, what, of),
+      el("p", { class: "meta none-open", hidden: "" }, t("None open|list")),
     ),
   );
 
@@ -254,9 +264,7 @@ function resortFold({ resort, details }, what, groups) {
     return el(
       "span",
       { title: groupName(what, group) },
-      what === "lifts"
-        ? liftIcon(group)
-        : swatch([group === GREEN ? SLOPE_COLOURS.green[1] : (DIFFICULTIES[group]?.[1] ?? "var(--muted)")]),
+      groupIcon(what, group),
       el("span", { class: "sr-only" }, `${groupName(what, group)} `),
       count(of),
     );
@@ -277,91 +285,113 @@ function resortFold({ resort, details }, what, groups) {
   );
 }
 
-// More than these are names in columns, with a search; fewer are listed with their length and vertical.
-const FEW = { lifts: 15, slopes: 30 };
-/** @param {ResortDetails} d */
-export const isBig = (d) => itemsOf(d, "lifts").length > FEW.lifts || itemsOf(d, "slopes").length > FEW.slopes;
-
 /** @param {ResortDetails[]} ds @param {What} what */
 export const has = (ds, what) => ds.some((d) => itemsOf(d, what).length > 0);
 
 /** @param {(DetailsLift | DetailsSlope)[]} items */
 const mapNote = (items) =>
-  items.some((i) => Object.values(measures(i)).some((m) => m?.startsWith("≈")))
-    ? el("p", { class: "meta note" }, FROM_MAP())
-    : "";
+  items.some((i) => measures(i).length?.startsWith("≈")) ? el("p", { class: "meta note" }, FROM_MAP()) : "";
 
-/** @param {ResortDetails[]} ds @param {What} what @param {string} title */
-export const listTitle = (ds, what, title) =>
-  el("h3", {}, title, " ", el("span", { class: "n" }, count(ds.flatMap((d) => itemsOf(d, what)))));
+/** A button of the filters. @param {string} name data-status-filter, or data-group-filter @param {string} value
+ * @param {boolean} on @param {(HTMLElement | string)[]} content */
+const filterButton = (name, value, on, ...content) =>
+  el("button", { type: "button", [name]: value, "aria-pressed": String(on) }, ...content);
 
-// A small resort's lifts or slopes, all of them.
-/** @param {ResortDetails} d @param {What} what */
-export const shortList = (d, what) => [
-  what === "lifts" && d.lifts_from_map ? el("p", { class: "meta" }, FROM_MAP_NOTE()) : "",
-  list(d, itemsOf(d, what), what, true),
-  mapNote(itemsOf(d, what)),
-];
+// The chip of the slopes with lights, among those of the difficulties.
+const LIT = "lit";
+// With more than this in a list, a search over it.
+const FEW = 15;
 
-// A big resort's or a linked area's, with a search, and a filter where the resorts say what's open.
-/** @param {ResortDetails[]} ds @param {Member[] | null} members @param {What} what */
-export function longList(ds, members, what) {
+/** Every lift or slope, with its filters. @param {ResortDetails[]} ds @param {Member[] | null} members @param {What} what */
+export function fullList(ds, members, what) {
   const items = ds.flatMap((d) => itemsOf(d, what));
-  const of = (/** @type {string} */ status) => items.filter((i) => i.status === status).length;
+  const groups = grouped(items, what);
+  const lit = items.filter(isLit).length;
   const find = what === "lifts" ? t("Find a lift") : t("Find a slope");
-  /** @type {[string, string, number][]} */
-  const filters = [
-    ["", t("All|list"), items.length],
-    ["open", t("Open|list"), of("open")],
-    ["closed", t("Closed|list"), of("closed")],
-  ];
-  const groups = grouped(items, what).map(([group]) => group);
+  // The open ones first of all; everything where none is.
+  const open = items.some((i) => i.status === "open");
+  const n = (/** @type {number} */ of) => el("span", { class: "n" }, String(of));
+  const moon = el("span", { class: "moon" });
+  moon.innerHTML = MOON;
   return [
     el(
       "div",
       { class: "tools" },
-      el("input", { type: "search", placeholder: find, "aria-label": find, autocomplete: "off" }),
+      el("h3", {}, count(items), " ", el("span", {}, what === "lifts" ? t("Lifts") : t("Slopes"))),
       said(items)
         ? el(
             "div",
             { class: "filter", role: "group", "aria-label": t("Status") },
-            ...filters.map(([status, name, n]) =>
-              el(
-                "button",
-                { type: "button", "data-filter": status, "aria-pressed": String(!status) },
-                name,
-                " ",
-                el("span", { class: "n" }, String(n)),
-              ),
-            ),
+            filterButton("data-status-filter", "open", open, t("Open|list")),
+            filterButton("data-status-filter", "", !open, t("All|list")),
           )
         : "",
+      items.length > FEW
+        ? el("input", { type: "search", placeholder: find, "aria-label": find, autocomplete: "off" })
+        : "",
     ),
+    groups.length > 1 || lit
+      ? el(
+          "div",
+          {
+            class: "chips",
+            role: "group",
+            "aria-label": what === "lifts" ? t("Lifts by type") : t("Slopes by difficulty"),
+          },
+          filterButton("data-group-filter", "", true, t("All|list"), n(items.length)),
+          lit ? filterButton("data-group-filter", LIT, false, moon, t("Lit|list"), n(lit)) : "",
+          ...groups.map(([group, of]) =>
+            filterButton(
+              "data-group-filter",
+              group,
+              false,
+              groupIcon(what, group),
+              groupName(what, group),
+              n(of.length),
+            ),
+          ),
+        )
+      : "",
     ...(members
-      ? members.filter(({ details }) => has([details], what)).map((m) => resortFold(m, what, groups))
+      ? members
+          .filter(({ details }) => has([details], what))
+          .map((m) =>
+            resortFold(
+              m,
+              what,
+              groups.map(([group]) => group),
+            ),
+          )
       : [
           what === "lifts" && ds[0].lifts_from_map ? el("p", { class: "meta" }, FROM_MAP_NOTE()) : "",
           ...byGroup(ds[0], what),
         ]),
     el("p", { class: "empty", hidden: "" }, t("Nothing matches.")),
+    mapNote(items),
   ];
 }
+
+const PIN =
+  '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13' +
+  'c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>';
 
 // Narrow: the map comes after the lists (resort.css), so what's pressed shows it under the name.
 const NARROW = "(max-width: 860px)";
 
-// What the page says of the lift or slope pressed, with a place for the map in it on a narrow screen.
-/** @param {HTMLElement} button */
-function factsOf(button) {
-  const { kind, status, length, rise } = button.dataset;
+// What the page says of the lift or slope pressed: under its row with a place for the map on a narrow screen, or without
+// the map (`off`: it isn't on it); else under the map beside the lists.
+/** @param {HTMLElement} button @param {boolean} off @param {boolean} hasMap */
+function factsOf(button, off, hasMap) {
+  const { kind, status, length, rise, more } = button.dataset;
   const name = /** @type {HTMLElement} */ (button.querySelector(".name")?.cloneNode(true));
-  for (const extra of name.querySelectorAll(".sr-only, .meta")) extra.remove();
+  name.querySelector(".sr-only")?.remove();
+  const lit = name.querySelector(".moon")?.getAttribute("title");
   const measure = (/** @type {string} */ title, /** @type {string | undefined} */ value) =>
     value ? [el("div", {}, el("dt", {}, title), el("dd", {}, value))] : [];
   return el(
-    matchMedia(NARROW).matches ? "li" : "div",
+    off || matchMedia(NARROW).matches ? "li" : "div",
     { class: "picked" },
-    el("div", { class: "map-slot" }),
+    off ? "" : el("div", { class: "map-slot" }),
     el(
       "div",
       { class: "head" },
@@ -369,9 +399,11 @@ function factsOf(button) {
       el("b", {}, ...name.childNodes),
       el("span", { class: "said" }, status ?? ""),
     ),
-    el("div", { class: "meta" }, kind ?? ""),
+    el("div", { class: "meta" }, [kind, more].filter(Boolean).join(" · ")),
+    lit ? el("div", { class: "meta" }, lit) : "",
     length || rise ? el("dl", {}, ...measure(t("Length"), length), ...measure(t("Vertical"), rise)) : "",
     [length, rise].some((m) => m?.startsWith("≈")) ? el("p", { class: "meta note" }, FROM_MAP()) : "",
+    off && hasMap ? el("p", { class: "meta note" }, t("We don't have it on the map")) : "",
   );
 }
 
@@ -387,22 +419,39 @@ export function wireBoard(board) {
   let facts = null;
   /** @type {MapItems} */
   let onMap = null;
+  // Whether the map has said what's on it: until then nothing is known not to be.
+  let known = false;
+  const isOff = (/** @type {HTMLElement} */ button) => known && !onMap?.items.has(button.dataset.key ?? "");
+  // Pressed on the map, or its facts unfolded under it.
+  const turn = (/** @type {HTMLElement} */ button, /** @type {boolean} */ on) =>
+    button.setAttribute(isOff(button) ? "aria-expanded" : "aria-pressed", String(on));
   const drop = () => {
-    current?.setAttribute("aria-pressed", "false");
+    if (current) turn(current, false);
     facts?.remove();
     current = facts = null;
   };
   const show = () => {
     const key = current?.dataset.key ?? "";
-    if (!current || !facts || !onMap?.items.has(key)) return;
-    onMap.show(key, current, {
-      slot: /** @type {HTMLElement} */ (facts.querySelector(".map-slot")),
-      gone: drop,
-    });
+    const slot = /** @type {HTMLElement | null | undefined} */ (facts?.querySelector(".map-slot"));
+    if (current && slot && onMap?.items.has(key)) onMap.show(key, current, { slot, gone: drop });
   };
+  // A pin on what's on the map; an arrow on what isn't but has more to say; the rest can't be pressed.
   mapItems.then((ready) => {
+    const pressed = current;
+    drop();
     onMap = ready;
-    show();
+    known = true;
+    for (const button of /** @type {HTMLButtonElement[]} */ (all(".item"))) {
+      const act = /** @type {HTMLElement} */ (button.querySelector(".act"));
+      if (!isOff(button)) act.innerHTML = PIN;
+      else if (button.dataset.more || button.querySelector(".moon")) act.append(chevron());
+      else {
+        button.disabled = true;
+        continue;
+      }
+      turn(button, false);
+    }
+    if (pressed && !(/** @type {HTMLButtonElement} */ (pressed).disabled)) pick(pressed);
   });
   /** @param {HTMLElement} button */
   const pick = (button) => {
@@ -411,8 +460,8 @@ export function wireBoard(board) {
     drop();
     if (again) return;
     current = button;
-    button.setAttribute("aria-pressed", "true");
-    const said = factsOf(button);
+    turn(button, true);
+    const said = factsOf(button, isOff(button), Boolean(onMap));
     facts = said;
     if (said.localName === "li") button.parentElement?.after(said);
     else document.querySelector(".map-box .map-place")?.after(said);
@@ -434,29 +483,43 @@ export function wireBoard(board) {
     dropHidden();
   };
 
-  // What's left of a list by its search and filter. While it's searched, or only the closed are shown, the resorts with
-  // any are unfolded, and folded back after as they were.
+  // What's left of a list by its search and filters. While it's searched, or one type is shown, a linked area's resorts
+  // with any are unfolded, and folded back after as they were.
   /** @param {HTMLElement} list */
   const narrow = (list) => {
-    const query = fold(/** @type {HTMLInputElement} */ (list.querySelector("input")).value.trim());
-    const status = list.querySelector(".filter [aria-pressed='true']")?.getAttribute("data-filter") ?? "";
+    const input = /** @type {HTMLInputElement | null} */ (list.querySelector("input"));
+    const query = fold(input?.value.trim() ?? "");
+    const open = Boolean(list.querySelector("[data-status-filter='open'][aria-pressed='true']"));
+    const only =
+      list.querySelector("[data-group-filter][aria-pressed='true']")?.getAttribute("data-group-filter") ?? "";
     let any = false;
     for (const group of all(".of-type", list)) {
+      const resort = group.closest(".of-resort");
+      const wanted = !only || only === LIT || group.dataset.group === only;
       let left = 0;
       for (const item of all("li:not(.picked)", group)) {
         // Without its status, there for screen readers.
         const own = item.querySelector(".name")?.textContent?.replace(/\([^(]*\)$/, "") ?? "";
         // In an area by the resort's name too: all of its own.
-        const name = `${own}\n${group.closest(".of-resort")?.querySelector(".who")?.textContent ?? ""}`;
-        item.hidden = Boolean((status && !item.classList.contains(status)) || (query && !fold(name).includes(query)));
+        const name = `${own}\n${resort?.querySelector(".who")?.textContent ?? ""}`;
+        item.hidden =
+          !wanted ||
+          (open && !item.matches(".open, .preparation")) ||
+          (only === LIT && !item.matches(".lit")) ||
+          Boolean(query && !fold(name).includes(query));
         if (!item.hidden) left++;
       }
-      group.hidden = !left;
-      any ||= left > 0;
+      // A type with none open says so, where its resort is the page's.
+      const none = !left && wanted && open && !query && only !== LIT && !resort;
+      /** @type {HTMLElement} */ (group.querySelector(".none-open")).hidden = !none;
+      group.hidden = !left && !none;
+      any ||= !group.hidden;
     }
-    const search = Boolean(query) || status === "closed";
+    const search = Boolean(query || only);
     for (const resort of /** @type {HTMLDetailsElement[]} */ (all(".of-resort", list))) {
-      resort.hidden = !resort.querySelector(".of-type:not([hidden])");
+      // With none open it stays, to be seen by its counts.
+      resort.hidden = search && !resort.querySelector(".of-type:not([hidden])");
+      any ||= !resort.hidden;
       if (search) {
         resort.dataset.was ??= String(resort.open);
         resort.open = true;
@@ -468,6 +531,7 @@ export function wireBoard(board) {
     /** @type {HTMLElement} */ (list.querySelector(".empty")).hidden = any;
     dropHidden();
   };
+  for (const list of all(".all")) narrow(list);
 
   board.addEventListener("click", (event) => {
     const button = /** @type {HTMLElement | null} */ (/** @type {HTMLElement} */ (event.target).closest("button"));
@@ -475,7 +539,7 @@ export function wireBoard(board) {
     if (button.matches(".item")) pick(button);
     else if (button.matches(".unfold"))
       unfold(button.getAttribute("aria-controls") === "all-lifts" ? "lifts" : "slopes");
-    else if (button.dataset.filter !== undefined) {
+    else if (button.matches("[data-status-filter], [data-group-filter]")) {
       for (const other of all("button", button.parentElement ?? board))
         other.setAttribute("aria-pressed", String(other === button));
       narrow(/** @type {HTMLElement} */ (button.closest(".all")));

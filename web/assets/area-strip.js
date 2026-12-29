@@ -25,16 +25,17 @@ function memberFacts(r) {
   ].filter((fact) => fact !== null);
 }
 
+// An area's open km of all, where enough of its resorts give theirs.
+/** @param {ReturnType<typeof openTotals>} s */
+export const areaKm = (s) =>
+  s.kmFull && s.km ? `${kmApprox(s, 0)}${pair(number(Math.round(s.kmOpen)), number(Math.round(s.km)))} km` : null;
+
 /** @param {IndexResort[]} members */
 function areaFacts(members) {
   const s = openTotals(members);
   return [
     s.lifts ? t("{n} lifts", { n: pair(s.liftsOpen, s.lifts) }) : null,
-    s.kmFull && s.km
-      ? `${kmApprox(s, 0)}${pair(number(Math.round(s.kmOpen)), number(Math.round(s.km)))} km`
-      : s.slopes
-        ? t("{n} slopes", { n: pair(s.slopesOpen, s.slopes) })
-        : null,
+    areaKm(s) ?? (s.slopes ? t("{n} slopes", { n: pair(s.slopesOpen, s.slopes) }) : null),
   ].filter((fact) => fact !== null);
 }
 
@@ -51,8 +52,9 @@ export function areaStrip(id, group, resorts, current = null) {
       "li",
       {},
       el(
-        "a",
-        { href, ...(here ? { "aria-current": "page" } : {}) },
+        // Where the visitor is leads nowhere.
+        here ? "div" : "a",
+        here ? { class: "part", "aria-current": "page" } : { class: "part", href },
         el("span", { class: "name" }, ...name),
         here ? "" : chevron(),
         ...facts.map((fact) => el("span", { class: "fact" }, fact)),

@@ -92,7 +92,8 @@ point and its vertical drop (`RANGE_FILTERS` in `assets/filters.js`; the table's
 area" and "Today"). The sliders (`.range` in `style.css`) go by uneven steps, the last one "no upper limit", and a
 resort without the value is left out while its filter is set. The highest point and the vertical drop are its highest
 and lowest lift or slope from the ski tiles' `elevations.json` (see [Ski tiles](#ski-tiles)), loaded after the page;
-without the tiles, those two filters leave nothing. The table also searches by name (`q`) and keeps its order
+without the tiles, those two filters leave nothing. The table also searches by name (`q`), with the
+linked ski areas of that name over the resorts (`areaRow()`: their resorts added up), and keeps its order
 (`sort`); the map keeps its markers' number in `localStorage`, not in the address.
 
 Both keep the filters in the address in the same form (`readPlaces()`, `writeFilters()` and `withFilters()` in
@@ -673,7 +674,8 @@ as it is and draws those two, and a linked area's forecast (one resort's at a ti
 and slopes work as built (`wireLists()`): what the page says of one pressed is in its button's data.
 A linked area's resorts stand side by side over its page and over each of theirs, the page it's on marked: the same
 strip, `areaStrip()` in `assets/area-strip.js` (a pass's stay a card beside the resort's map). The home page's search
-lists the areas and passes whose name matches over the resorts, the linked areas first (`matchedGroups()`), and before them the regions (Tirol, Savoie: `matchedRegions()`), each to the table of its resorts; `area?g=…` sends the visitor to the group's page. The country pages are drawn the same way
+lists the areas and passes whose name matches over the resorts, the linked areas first (`matchedGroups()`), and before them the
+regions (Tirol, Savoie: `matchedRegions()`), each to the table of its resorts; `area?g=…` sends the visitor to the group's page. The country pages are drawn the same way
 (see [Country pages](#country-pages)). The shared part, running a page's scripts on a DOM, is
 `scripts/prerender.mjs`, with the made-up data `npm run check` draws the sample pages from.
 
@@ -1149,10 +1151,10 @@ The modules several pages share:
 
 `format.js` and `status.js` make no elements: they're the place for what isn't about the page. The resort page's
 module, `resort.js`, shows the resort (its `show()` runs as it loads) with `resort-lists.js` (lifts by type, slopes by
-difficulty) and `resort-board.js` under them (every lift and slope, folded until the
-counts by type or by difficulty are pressed: up to 15 lifts and 30 slopes with their
-length and vertical; more, or a linked area's, as names in columns by type, with a search and
-a filter, an area's resorts folded in `<details>`; the names tidied by `names.js`, capitals and full stops), `resort-hours.js` (the lifts' hours and the sledge runs, as rows on a day's axis; the
+difficulty) and `resort-board.js` in the same two cards (every lift and slope, in place of the counts
+once those are pressed, as in the apps: a section for each type or difficulty, in two columns or on a phone one; filters
+for Open / All, the types or difficulties and the slopes with lights, and over 15 a search; an area's resorts folded in
+`<details>`; a pin on the rows the map has, an arrow on those it lacks that have more to say; the names tidied by `names.js`, capitals and full stops), `resort-hours.js` (the lifts' hours and the sledge runs, as rows on a day's axis; the
 rows are made in `hours.js`, which needs no page), `resort-map.js` (its `mapButton` makes a lift's, slope's or sledge
 run's name show it on the map: night skiing's by the same name in the details file, a sledge run's by the tiles' `sled`; up to 860 px wide, where the map comes after the lists, it moves under a lift's or slope's name pressed, and for the others it's pinned to the top
 of the window until the name is pressed again or × is, except while the map's own place is in view), `resort-weather.js` and `resort-timeline.js`, and `lifts.js` (the

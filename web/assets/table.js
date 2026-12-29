@@ -2,6 +2,7 @@
 // country, region and status filters and the sliders of "More filters" (the map's, in the same address params: see
 // FILTER_PARAMS in filters.js), and sortable columns. Rows start with the most open slopes first.
 
+import { areaKm } from "./area-strip.js";
 import { COUNTRY_SLUGS } from "./countries.js";
 import { loadElevations, loadGroups, loadIndex, resortKey } from "./data.js";
 import { closeOnOutside, el, raiseOnFocus } from "./dom.js";
@@ -20,12 +21,12 @@ import {
   withFilters,
   writeFilters,
 } from "./filters.js";
-import { capitalized, dash, fold, kmPair, matchedAlias, pair, resortSearchText } from "./format.js";
+import { capitalized, dash, fold, kmPair, matchedAlias, pair, present, resortSearchText } from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton, placeName } from "./home-place.js";
 import { countryName, DATE_LOCALE, LANG, t } from "./i18n.js";
-import { comparePage, countryPagePath, LIST_KEY, rememberBack, resortPage } from "./pages.js";
-import { STATUS_LABELS, statusKey } from "./status.js";
-import { countryMenu, liftLoader, updatedText } from "./widgets.js";
+import { areaPage, comparePage, countryPagePath, LIST_KEY, rememberBack, resortPage } from "./pages.js";
+import { openTotals, STATUS_LABELS, statusKey } from "./status.js";
+import { chevron, countryMenu, liftLoader, updatedText } from "./widgets.js";
 
 /** @import { EndElevations, HasFilter, RangeFilter } from "./filters.js" */
 
@@ -407,6 +408,103 @@ function row(r) {
   return tr;
 }
 
+// The linked ski areas a search finds by their name, over the resorts' rows: added up, in the same columns.
+const areaRows = el("tbody", { class: "areas", hidden: "" });
+tbody?.before(areaRows);
+/** @type {Groups["groups"]} */
+let areas = {};
+
+/** @param {string} id @param {Groups["groups"][string]} group @param {IndexResort[]} members */
+function areaRow(id, group, members) {
+  const s = openTotals(members);
+  const active = s.open > 0;
+  const most = (/** @type {(r: IndexResort) => number | null | undefined} */ of) => {
+    const values = members.map(of).filter(present);
+    return values.length ? Math.max(...values) : null;
+  };
+  const [mountain, valley, fresh] = [
+    most((r) => r.snow.mountain_cm),
+    most((r) => r.snow.valley_cm),
+    most((r) => r.snow.fresh_cm),
+  ];
+  const status = active ? "open" : "closed";
+  const { label, color } = STATUS[status];
+  const km = areaKm(s);
+  const slopes = value(t("Slopes"), pair(s.slopesOpen, s.slopes), openMeter(s.slopesOpen, s.slopes, active));
+  if (km) slopes.append(el("div", { class: "sub-line" }, km));
+  const countries = [...new Set(members.map((r) => r.country))];
+  const tr = el(
+    "tr",
+    { class: active ? "" : "inactive" },
+    el(
+      "td",
+      {},
+      el(
+        "div",
+        { class: "resort" },
+        el("span", { class: "dot", style: `--c:${color}`, title: label }),
+        el(
+          "div",
+          {},
+          el("a", { class: "name", href: areaPage(id) }, group.name),
+          " ",
+          el("span", { class: "status-pill status-badge", "data-status": status }, label),
+          el(
+            "div",
+            { class: "sub-line area-line" },
+            `${t("Linked ski area")} · ${t("{n} resorts", { n: members.length })}`,
+          ),
+        ),
+      ),
+    ),
+    el(
+      "td",
+      { class: "c-region" },
+      [...new Set(members.map((r) => r.region).filter(Boolean))].join(", "),
+      el(
+        "div",
+        { class: "sub-line" },
+        ...countries.flatMap((code, i) => [
+          i ? ", " : "",
+          el("span", { class: "flag", "data-country": code, "aria-hidden": "true" }),
+          countryName(code),
+        ]),
+      ),
+    ),
+    value(t("Mountain"), dash(mountain, " cm"), el("span", { class: mountain ? "big" : "" }, dash(mountain, " cm"))),
+    value(t("Valley"), dash(valley, " cm")),
+    value(t("Fresh"), dash(fresh, " cm"), fresh ? el("span", { class: "fresh" }, `+${fresh} cm`) : dash(fresh, " cm")),
+    value(t("Lifts"), pair(s.liftsOpen, s.lifts), openMeter(s.liftsOpen, s.lifts, active)),
+    slopes,
+    el("td", { class: "c-compare" }, chevron()),
+  );
+  tr.addEventListener("click", (event) => {
+    if (!(/** @type {Element} */ (event.target).closest("a")) && !getSelection()?.toString())
+      location.href = areaPage(id);
+  });
+  return tr;
+}
+
+// Those with a resort the filters leave.
+/** @param {string} query folded @param {Set<string>} shown the resorts' keys */
+function showAreas(query, shown) {
+  const found = query
+    ? Object.entries(areas).filter(
+        ([, g]) => g.kind === "linked" && fold(g.name).includes(query) && g.members.some((key) => shown.has(key)),
+      )
+    : [];
+  areaRows.replaceChildren(
+    ...found.map(([id, g]) =>
+      areaRow(
+        id,
+        g,
+        g.members.flatMap((key) => byKey.get(key) ?? []),
+      ),
+    ),
+  );
+  areaRows.hidden = !found.length;
+}
+
 function filter() {
   const query = fold(search.value.trim());
   const region = regionSelect.value;
@@ -453,6 +551,7 @@ function filter() {
       line.textContent = alias ? t("also known as {alias}", { alias }) : "";
     }
   }
+  showAreas(query, new Set(rows.filter((tr) => !tr.hidden).map((tr) => tr.dataset.key ?? "")));
   for (const [status, node] of statusCounts) node.textContent = String(totals[status] ?? 0);
   for (const [param, node] of hasCounts) node.textContent = String(hasTotals[param] ?? 0);
   searchClear.hidden = !search.value;
@@ -816,6 +915,7 @@ Promise.all([loadIndex(), loadGroups().catch(() => ({}))])
   .then(([index, groups]) => {
     document.getElementById("updated").textContent = updatedText(index);
     for (const r of index.resorts) byKey.set(resortKey(r), r);
+    areas = groups;
     showFavorites();
     showCompared();
     rows = index.resorts.map((r) => {

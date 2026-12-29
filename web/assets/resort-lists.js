@@ -5,19 +5,7 @@ import { el } from "./dom.js";
 import { dash, pair, present } from "./format.js";
 import { t } from "./i18n.js";
 import { liftIcon } from "./lifts.js";
-import {
-  DIFFICULTIES,
-  has,
-  isBig,
-  LIFT_TYPES,
-  label,
-  listTitle,
-  longList,
-  rank,
-  SLOPE_COLOURS,
-  shortList,
-  wireBoard,
-} from "./resort-board.js";
+import { DIFFICULTIES, fullList, has, LIFT_TYPES, label, rank, SLOPE_COLOURS, wireBoard } from "./resort-board.js";
 import { snowCondition } from "./status.js";
 import { chevron, liftLoader, meter } from "./widgets.js";
 
@@ -135,8 +123,8 @@ function slopeRows(counts, ds) {
     });
 }
 
-// The counts by type and by difficulty side by side; once their files are there, each opens its list of every lift or
-// slope, folded at first, under them.
+// The counts by type and by difficulty, a card each, side by side; once their files are there, each opens its list of
+// every lift or slope in their place, folded at first.
 /** @param {Counted} r @param {ResortDetails[]} ds @param {Member[] | null} members */
 function content(r, ds, members) {
   /** @type {["lifts" | "slopes", string, string, HTMLElement[]][]} */
@@ -149,7 +137,6 @@ function content(r, ds, members) {
       slopeRows(r.slopes_by_difficulty, ds),
     ],
   ];
-  const long = Boolean(members) || ds.some(isBig);
   return every.flatMap(([what, title, all, rows]) => {
     const listed = has(ds, what);
     if (!rows.length && !listed) return [];
@@ -162,24 +149,13 @@ function content(r, ds, members) {
           chevron(),
         )
       : title;
-    return [
-      el(
-        "div",
-        { class: listed ? "part listed" : "part", ...(what === "slopes" ? { id: "slopes" } : {}) },
-        el("h2", {}, head),
-        rows.length ? el("div", { class: "bars" }, ...rows) : "",
-      ),
-      ...(listed
-        ? [
-            el(
-              "div",
-              { class: "all", id, hidden: "" },
-              listTitle(ds, what, all),
-              ...(long ? longList(ds, members, what) : shortList(ds[0], what)),
-            ),
-          ]
-        : []),
-    ];
+    return el(
+      "div",
+      { class: listed ? "card part listed" : "card part", ...(what === "slopes" ? { id: "slopes" } : {}) },
+      el("h2", {}, head),
+      rows.length ? el("div", { class: "bars" }, ...rows) : "",
+      listed ? el("div", { class: "all", id, hidden: "" }, ...fullList(ds, members, what)) : "",
+    );
   });
 }
 
@@ -190,7 +166,7 @@ export function wireLists(page) {
   if (board) wireBoard(board);
 }
 
-// The card of the lifts by type and slopes by difficulty, with every lift and slope for a resort with a `details` file:
+// The cards of the lifts by type and slopes by difficulty, with every lift and slope for a resort with a `details` file:
 // `given` (a built page has it), or else read now; without it, the counts stand. For a linked area, r is its resorts'
 // counts added up, and `members` their files: the lists are then by resort. Null when there's nothing to show.
 /** @param {Counted} r @param {ResortDetails | null} [given] @param {Member[] | null} [members] */
@@ -210,5 +186,5 @@ export function breakdown(r, given = null, members = null) {
       .catch(() => loader.replaceWith(el("p", { class: "empty" }, t("The list could not load."))));
   } else if (ready.length) wireBoard(board);
   if (!board.childNodes.length) return null;
-  return el("section", { class: "card", id: "breakdown" }, board);
+  return el("section", { id: "breakdown" }, board);
 }
