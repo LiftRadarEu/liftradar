@@ -14,21 +14,6 @@
   color: var(--fg);
 }
 
-/* The lists of every lift and slope, by resort. */
-.of-resort + .of-resort {
-  margin-top: 22px;
-}
-.of-resort h3 {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  margin: 0 0 6px;
-  font-size: 1.05rem;
-}
-.of-resort h3 .meta {
-  font-weight: 400;
-}
-
 /* The resorts' snow, forecast and hours. */
 .area-snow .scroll {
   overflow-x: auto;

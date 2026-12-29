@@ -16,7 +16,7 @@ import { capitalized, kmPair, number, pair, present } from "./format.js";
 import { hoursOn } from "./hours.js";
 import { countryName, LANG, t } from "./i18n.js";
 import { areaPage, backLink, comparePage, countryPagePath, moveTo, rememberBack, resortPage } from "./pages.js";
-import { breakdown, listsDrawn, wireLists } from "./resort-lists.js";
+import { breakdown, wireLists } from "./resort-lists.js";
 import { mapItemsReady, pickFromLists } from "./resort-map.js";
 import { defaultPoint, weatherCard, weekSnow } from "./resort-weather.js";
 import { addPistes, geometryBounds, loadSki, SKI_MIN_ZOOM, skiPoint } from "./ski.js";
@@ -31,11 +31,11 @@ import {
   STATUS_LABELS,
   statusKey,
 } from "./status.js";
-import { LEDE_TIME, lede, liftLoader, map3dLink, meter, sourceItem, tile, updatedPill } from "./widgets.js";
+import { LEDE_TIME, lede, liftLoader, linkedTile, map3dLink, meter, sourceItem, tile, updatedPill } from "./widgets.js";
 // The header's pin ("My region"), on every page.
 import "./home-place.js";
 
-/** @import { Member } from "./resort-lists.js" */
+/** @import { Member } from "./resort-board.js" */
 
 const page = /** @type {HTMLElement} */ (document.getElementById("page"));
 
@@ -68,11 +68,11 @@ function tiles(id, group, members) {
   const dangerOf = members.find((r) => r.avalanche?.danger_level === danger)?.avalanche;
   // As the resort page's, to the counts by type and difficulty.
   /** @param {string} text */
-  const to = (text) =>
+  const to = (text, hash = "breakdown") =>
     group.kind === "linked"
       ? el(
           "a",
-          { class: "tile-link", href: `${areaPage(id)}#breakdown` },
+          { class: "tile-link", href: `${areaPage(id)}#${hash}` },
           text,
           el("span", { "aria-hidden": "true" }, " ↓"),
         )
@@ -83,20 +83,24 @@ function tiles(id, group, members) {
     km ? [kmApprox(s, 0) + pair(s.kmOpen, km), el("small", {}, " km")] : pair(s.slopesOpen, s.slopes),
     s.open ? meter(km ? s.kmOpen : s.slopesOpen, km ?? s.slopes) : null,
     share(km ? s.kmOpen : s.slopesOpen, km ?? s.slopes),
-    to(t("By difficulty")),
   );
   const lifts = tile(
     t("Lifts"),
     pair(s.liftsOpen, s.lifts),
     s.open ? meter(s.liftsOpen, s.lifts) : null,
     share(s.liftsOpen, s.lifts),
-    to(t("By type")),
   );
   const resorts = tile(t("Resorts open"), pair(s.open, members.length));
   return el(
     "div",
     { class: "summary" },
-    el("div", { class: "tiles key" }, ...(group.kind === "linked" ? [slopes, lifts] : [resorts, slopes])),
+    el(
+      "div",
+      { class: "tiles key" },
+      ...(group.kind === "linked"
+        ? [linkedTile(slopes, to(t("By difficulty"), "slopes")), linkedTile(lifts, to(t("By type")))]
+        : [resorts, slopes]),
+    ),
     el(
       "div",
       { class: "tiles" },
@@ -657,9 +661,9 @@ async function draw(id) {
   }
 
   // Its lifts and slopes as a resort's, after the forecast; a pass's are only counted, after its changes.
-  const [byType, ...lists] = breakdown(counts(reports), null, details);
-  if (byType) byType.id = "breakdown";
-  await Promise.all(listsDrawn);
+  const s = openTotals(members);
+  const totals = { lifts: { open: s.liftsOpen, total: s.lifts }, slopes: { open: s.slopesOpen, total: s.slopes } };
+  const byType = breakdown({ ...counts(reports), ...totals }, null, details);
   const mapBox = el("div", { id: "map", role: "region", "aria-label": t("Map of {name}", { name: group.name }) });
   const chartsBox = el("div", { class: "charts" }, liftLoader({ small: true }));
   page.replaceChildren(
@@ -673,7 +677,7 @@ async function draw(id) {
         { class: "stack" },
         tiles(id, group, members),
         ...(linked
-          ? [el("section", { class: "card area-weather", hidden: "" }), ...(byType ? [byType, ...lists] : [])]
+          ? [el("section", { class: "card area-weather", hidden: "" }), ...(byType ? [byType] : [])]
           : [memberCard(group, resorts)]
         ).filter((card) => card !== null),
         ...[
@@ -684,7 +688,7 @@ async function draw(id) {
               { link: "today.html", linkText: t("Every resort's changes today →") },
             ),
         ].filter((card) => card !== null && card !== undefined),
-        ...[linked ? null : (byType ?? null), linked ? snowCard(ordered, reports, weather) : null].filter(
+        ...[linked ? null : byType, linked ? snowCard(ordered, reports, weather) : null].filter(
           (card) => card !== null,
         ),
         el("section", { class: "card" }, el("h2", {}, t("This season")), chartsBox),
@@ -759,7 +763,7 @@ async function show() {
     page.querySelector(".pill.back")?.replaceWith(backLink());
     const menu = page.querySelector(".updated-menu");
     if (menu) closeOnOutside(/** @type {HTMLDetailsElement} */ (menu));
-    if (built.group.kind === "linked") wireLists(page, () => readDetails(inOrder(built)));
+    if (built.group.kind === "linked") wireLists(page);
     const mapBox = /** @type {HTMLElement} */ (page.querySelector("#map"));
     const chartsBox = /** @type {HTMLElement} */ (page.querySelector(".charts"));
     return drawLive(built, mapBox, chartsBox);

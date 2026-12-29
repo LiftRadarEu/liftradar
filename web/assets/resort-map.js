@@ -8,11 +8,13 @@ import { baseMap, cssColor, firstLabel } from "./basemap.js";
 import { resortKey } from "./data.js";
 import { el } from "./dom.js";
 import { t } from "./i18n.js";
-import { addPistes, geometryBounds, liftEnds, loadSki, SKI_MIN_ZOOM } from "./ski.js";
+import { addPistes, geometryBounds, loadSki, SKI_MIN_ZOOM } from "./ski.js";
 import { liftLoader, map3dLink } from "./widgets.js";
 /**
- * @typedef {{ items: Set<string>, show: (key: string, button: HTMLElement) => void, clear: () => void,
- *   rise: (key: string) => number | null } | null} MapItems
+ * In show(), `slot`: where the map goes on a narrow screen while it's shown, rather than pinned; `gone`: called once it's
+ * no longer shown.
+ * @typedef {{ items: Set<string>, clear: () => void,
+ *   show: (key: string, button: HTMLElement, inList?: { slot: HTMLElement, gone: () => void }) => void } | null} MapItems
  */
 /** @type {(value: MapItems) => void} */
 export let mapItemsReady = () => {};
@@ -148,53 +150,66 @@ function pickOnMap(map, container, features) {
   // the list, except while its own place is in view. Beside the lists (a wide screen) it's always in sight.
   const place = /** @type {HTMLElement} */ (container.parentElement);
   let pinned = false;
+  // Or, for a list with a place for it by the name (resort-board.js), moved there meanwhile.
+  let moved = false;
+  /** @type {(() => void) | undefined} */
+  let gone;
+  const home = () => {
+    if (!moved) return;
+    moved = false;
+    place.append(container);
+    map.resize();
+  };
   const narrow = matchMedia("(max-width: 860px)");
   const pin = () => {
     const { top, bottom, height } = place.getBoundingClientRect();
     const seen = Math.min(bottom, innerHeight) - Math.max(top, 0);
-    const on = picked !== null && narrow.matches && seen < height * PLACE_SEEN;
+    const on = picked !== null && !moved && narrow.matches && seen < height * PLACE_SEEN;
     if (on === pinned) return;
     pinned = on;
     container.classList.toggle("pinned", on);
     map.resize();
   };
   new IntersectionObserver(pin, { threshold: PLACE_SEEN }).observe(place);
-  narrow.addEventListener("change", pin);
+  narrow.addEventListener("change", () => {
+    if (moved) clear();
+    pin();
+  });
+  const clear = () => {
+    picked?.setAttribute("aria-pressed", "false");
+    picked = null;
+    home();
+    setFilter(NONE);
+    tag.remove();
+    pin();
+    const told = gone;
+    gone = undefined;
+    told?.();
+  };
   return {
     items,
-    // How far a lift climbs on the map: from the lowest to the highest end of its lines. A lift with a middle
-    // station can be two lines (its sections) linked to the one item, as its length is their sum.
-    rise(key) {
-      const ends = features.lifts
-        .filter((f) => f.properties?.item === key && f.geometry.type === "LineString")
-        .map((f) => liftEnds(/** @type {import("geojson").LineString} */ (f.geometry).coordinates))
-        .filter((e) => e !== null);
-      if (!ends.length) return null;
-      return Math.max(...ends.map((e) => e[1])) - Math.min(...ends.map((e) => e[0]));
-    },
-    clear() {
-      picked?.setAttribute("aria-pressed", "false");
-      picked = null;
-      setFilter(NONE);
-      tag.remove();
-      pin();
-    },
-    show(key, button) {
+    clear,
+    show(key, button, inList) {
       const off = picked === button;
-      picked?.setAttribute("aria-pressed", "false");
-      picked = off ? null : button;
-      button.setAttribute("aria-pressed", String(!off));
+      clear();
+      if (off) return;
+      picked = button;
+      button.setAttribute("aria-pressed", "true");
+      gone = inList?.gone;
+      if (inList && narrow.matches) {
+        moved = true;
+        inList.slot.append(container);
+        map.resize();
+      }
       const lines = all().filter((f) => keys(f).includes(key));
       // Its areas (`poly`) have the item of the line along them: only the line is drawn over, if it has one.
       const line = lines.some((f) => f.geometry.type === "LineString");
-      setFilter(off ? NONE : line ? ["all", keyed(key), ["==", ["geometry-type"], "LineString"]] : keyed(key));
-      tag.remove();
+      setFilter(line ? ["all", keyed(key), ["==", ["geometry-type"], "LineString"]] : keyed(key));
       pin();
-      if (off) return;
       const bounds = new maplibregl.LngLatBounds();
       for (const f of lines) bounds.extend(geometryBounds(f.geometry));
       if (bounds.isEmpty()) return;
-      const space = pinned ? 45 : 60;
+      const space = pinned || moved ? 45 : 60;
       const padding = { top: space, bottom: space, left: space, right: space + BUTTONS_WIDTH / 2 };
       map.fitBounds(bounds, { padding, maxZoom: 14 });
       // Its name at the middle of its longest line (a piste can be many pieces), once the map is there.

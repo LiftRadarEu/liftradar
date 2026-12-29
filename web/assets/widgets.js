@@ -236,3 +236,12 @@ export function lede(text, iso) {
   const [before, after = ""] = text.split(LEDE_TIME);
   return el("p", { class: "lede" }, before, time, after);
 }
+
+// A tile whose whole is a link.
+/** @param {HTMLElement} tile @param {HTMLElement | null} link */
+export function linkedTile(tile, link) {
+  if (!link) return tile;
+  tile.classList.add("linked");
+  tile.prepend(link);
+  return tile;
+}
