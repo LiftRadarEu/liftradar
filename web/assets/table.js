@@ -51,8 +51,8 @@ const favoriteCards = document.getElementById("fav-cards");
 const compareFavorites = /** @type {HTMLAnchorElement} */ (document.getElementById("compare-favs"));
 let rows = [];
 const values = new Map();
-// What the search looks in for each row (resortSearchText: the name, the aliases and the groups' names), so
-// "planai", "3 Vallées" or "Dolomiti Superski" finds their resorts. Folded, as the query is.
+// What the search looks in for each row (resortSearchText: the name, the aliases and the groups' names; and its region
+// and country), so "planai", "3 Vallées", "Dolomiti Superski" or "Tirol" finds their resorts. Folded, as the query is.
 /** @type {Map<HTMLElement, string>} */
 const searchText = new Map();
 // Each row's resort, and the line under its name that shows the alias a search found it by.
@@ -821,7 +821,7 @@ Promise.all([loadIndex(), loadGroups().catch(() => ({}))])
     rows = index.resorts.map((r) => {
       const tr = row(r);
       values.set(tr, sortValues(r));
-      searchText.set(tr, resortSearchText(r, groups));
+      searchText.set(tr, `${resortSearchText(r, groups)}\n${fold(`${r.region ?? ""} ${countryName(r.country)}`)}`);
       resortOf.set(tr, r);
       aliasLines.set(tr, /** @type {HTMLElement} */ (tr.querySelector(".alias-line")));
       return tr;

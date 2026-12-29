@@ -31,7 +31,18 @@ import {
   STATUS_LABELS,
   statusKey,
 } from "./status.js";
-import { LEDE_TIME, lede, liftLoader, linkedTile, map3dLink, meter, sourceItem, tile, updatedPill } from "./widgets.js";
+import {
+  chevron,
+  LEDE_TIME,
+  lede,
+  liftLoader,
+  linkedTile,
+  map3dLink,
+  meter,
+  sourceItem,
+  tile,
+  updatedPill,
+} from "./widgets.js";
 // The header's pin ("My region"), on every page.
 import "./home-place.js";
 
@@ -73,8 +84,8 @@ function tiles(id, group, members) {
       ? el(
           "a",
           { class: "tile-link", href: `${areaPage(id)}#${hash}` },
-          text,
-          el("span", { "aria-hidden": "true" }, " ↓"),
+          el("span", { class: "sr-only" }, text),
+          chevron(),
         )
       : null;
   // A linked area leads with its km, as it sells itself; a pass with how many of its resorts are open.

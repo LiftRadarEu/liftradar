@@ -389,10 +389,77 @@ th {
 }
 
 /* Lifts by type and slopes by difficulty. */
-.breakdown {
+#breakdown {
+  container-type: inline-size;
+}
+/* The two side by side, each opening its list under them (on a phone, under itself). A press anywhere on one does. */
+.board {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-flow: dense;
+  gap: 18px 24px;
+}
+.board .part {
+  position: relative;
+  scroll-margin-top: 16px;
+}
+.board .part h2 {
+  margin-bottom: 10px;
+}
+.unfold {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  text-transform: inherit;
+  cursor: pointer;
+}
+.unfold::after {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  border-radius: 14px;
+}
+.unfold:focus-visible {
+  outline: 0;
+}
+.unfold:focus-visible::after {
+  outline: 2px solid var(--accent);
+}
+.part.listed:hover .chevron,
+.tile.linked:hover .chevron {
+  color: var(--accent);
+}
+.chevron {
+  display: inline-flex;
+  flex: none;
+  color: var(--muted);
+}
+.chevron svg {
+  transition: transform 0.15s;
+}
+[aria-expanded="true"] > .chevron svg {
+  transform: rotate(90deg);
+}
+.board .all {
+  grid-column: 1 / -1;
+}
+.board .all h3 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+}
+@container (width >= 520px) {
+  .board:has(> .part + .part, > .part ~ .part) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 .bars {
   display: grid;
@@ -488,24 +555,13 @@ button.on-map[aria-pressed="true"] {
 }
 
 /* Every lift and slope (the experimental details file). */
-.breakdown {
-  container-type: inline-size;
-}
-/* A few: the counts, then all of them at once. Many: a tab for the lifts and one for the slopes, each with its counts, a
-   search, a filter and the names in columns (resort-board.js). */
-.board {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 18px;
-  container-type: inline-size;
-}
 .board [hidden] {
   display: none;
 }
 .board .n {
   font-variant-numeric: tabular-nums;
 }
-.board h2 .n,
+.board h3 .n,
 .board h4 .n {
   margin-left: 4px;
   color: var(--muted);
@@ -514,52 +570,6 @@ button.on-map[aria-pressed="true"] {
 .board .note {
   margin: 10px 0 0;
   font-size: 0.8rem;
-}
-.tabs {
-  display: grid;
-  grid-auto-columns: minmax(0, 1fr);
-  grid-auto-flow: column;
-  gap: 10px;
-}
-.tabs button {
-  padding: 12px 16px;
-  border: 0;
-  border-radius: 14px;
-  background: var(--chip);
-  color: var(--fg);
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
-}
-.tabs button[aria-pressed="true"] {
-  background: var(--accent);
-  color: var(--bg);
-}
-.tabs .label {
-  display: block;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-.tabs .value {
-  font-size: 1.6rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.2;
-}
-[data-panel] {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 18px;
-}
-@container (width >= 560px) {
-  [data-panel] > .bars {
-    grid-template-columns: repeat(2, minmax(0, 1fr) auto 56px);
-  }
-  [data-panel] > .bars > :nth-child(6n + 4) {
-    padding-left: 14px;
-  }
 }
 .tools {
   display: flex;
@@ -1666,6 +1676,7 @@ a.external::after {
   list-style: none;
 }
 .area-strip li a {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 2px;
@@ -1688,7 +1699,17 @@ a.external::after {
   outline-offset: 2px;
 }
 .area-strip .name {
+  padding-right: 18px;
   font-weight: 700;
+}
+.area-strip .chevron {
+  position: absolute;
+  top: 11px;
+  right: 8px;
+}
+.area-strip .chevron svg {
+  width: 14px;
+  height: 14px;
 }
 .area-strip .dot {
   display: inline-block;
@@ -2126,8 +2147,6 @@ a.external::after {
   float: right;
   margin-left: 8px;
   color: var(--accent);
-  font-size: 0.8rem;
-  font-weight: 600;
   text-decoration: none;
 }
 .tile-link::after {
@@ -2135,17 +2154,6 @@ a.external::after {
   position: absolute;
   inset: 0;
   border-radius: inherit;
-}
-@media (max-width: 560px) {
-  .tile.linked {
-    display: flex;
-    flex-direction: column;
-  }
-  .tile-link {
-    order: 1;
-    float: none;
-    margin: 6px 0 0;
-  }
 }
 #breakdown,
 #slopes {

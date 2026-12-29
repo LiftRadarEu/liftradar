@@ -11,6 +11,7 @@ import {
   isBig,
   LIFT_TYPES,
   label,
+  listTitle,
   longList,
   rank,
   SLOPE_COLOURS,
@@ -18,7 +19,7 @@ import {
   wireBoard,
 } from "./resort-board.js";
 import { snowCondition } from "./status.js";
-import { liftLoader, meter } from "./widgets.js";
+import { chevron, liftLoader, meter } from "./widgets.js";
 
 /** @import { Member } from "./resort-board.js" */
 
@@ -134,66 +135,52 @@ function slopeRows(counts, ds) {
     });
 }
 
-// The counts, and under them every lift and slope once their files are there: a few of them all at once, many (or a
-// linked area's) a tab for the lifts and one for the slopes.
+// The counts by type and by difficulty side by side; once their files are there, each opens its list of every lift or
+// slope, folded at first, under them.
 /** @param {Counted} r @param {ResortDetails[]} ds @param {Member[] | null} members */
 function content(r, ds, members) {
-  const lifts = liftRows(r.lifts_by_type);
-  const slopes = slopeRows(r.slopes_by_difficulty, ds);
-  const bars = (/** @type {HTMLElement[]} */ rows) => el("div", { class: "bars" }, ...rows);
-  const listed = { lifts: has(ds, "lifts"), slopes: has(ds, "slopes") };
-  if (!(members ? ds.length : ds.some(isBig))) {
-    const part = (/** @type {string} */ title, /** @type {HTMLElement[]} */ rows) =>
-      rows.length ? [el("div", {}, el("h2", {}, title), bars(rows))] : [];
-    const parts = [...part(t("Lifts by type"), lifts), ...part(t("Slopes by difficulty"), slopes)];
-    return [
-      ...(parts.length ? [el("div", { class: "breakdown" }, ...parts)] : []),
-      ...(listed.lifts ? [shortList(ds[0], "lifts")] : []),
-      ...(listed.slopes ? [shortList(ds[0], "slopes")] : []),
-    ];
-  }
-  /** @type {["lifts" | "slopes", string, HTMLElement[]][]} */
+  /** @type {["lifts" | "slopes", string, string, HTMLElement[]][]} */
   const every = [
-    ["lifts", t("Lifts"), lifts],
-    ["slopes", t("Slopes"), slopes],
+    ["lifts", r.lifts_by_type ? t("Lifts by type") : t("Lifts"), t("All lifts"), liftRows(r.lifts_by_type)],
+    [
+      "slopes",
+      r.slopes_by_difficulty ? t("Slopes by difficulty") : t("Slopes"),
+      t("All slopes"),
+      slopeRows(r.slopes_by_difficulty, ds),
+    ],
   ];
-  const tabs = every.filter(([what, , rows]) => rows.length || listed[what]);
-  const total = (/** @type {"lifts" | "slopes"} */ what) => {
-    const c = r[what];
-    return present(c?.total) ? pair(c?.open, c?.total) : String(ds.reduce((n, d) => n + (d[what]?.length ?? 0), 0));
-  };
-  const [[only, title]] = tabs;
-  return [
-    // One alone has nothing to switch to.
-    tabs.length === 1
-      ? el("h2", {}, title, " ", el("span", { class: "n" }, total(only)))
-      : el(
-          "div",
-          { class: "tabs", role: "group", "aria-label": t("Lifts and slopes") },
-          ...tabs.map(([what, title], i) =>
-            el(
-              "button",
-              {
-                type: "button",
-                "data-tab": what,
-                "aria-pressed": String(i === 0),
-                ...(what === "slopes" ? { id: "slopes" } : {}),
-              },
-              el("span", { class: "label" }, title),
-              " ",
-              el("span", { class: "value" }, total(what)),
-            ),
-          ),
-        ),
-    ...tabs.map(([what, , rows], i) =>
+  const long = Boolean(members) || ds.some(isBig);
+  return every.flatMap(([what, title, all, rows]) => {
+    const listed = has(ds, what);
+    if (!rows.length && !listed) return [];
+    const id = `all-${what}`;
+    const head = listed
+      ? el(
+          "button",
+          { type: "button", class: "unfold", "aria-expanded": "false", "aria-controls": id, title: all },
+          title,
+          chevron(),
+        )
+      : title;
+    return [
       el(
         "div",
-        { "data-panel": what, ...(i ? { hidden: "" } : {}) },
-        rows.length ? bars(rows) : "",
-        listed[what] ? longList(ds, members, what) : "",
+        { class: listed ? "part listed" : "part", ...(what === "slopes" ? { id: "slopes" } : {}) },
+        el("h2", {}, head),
+        rows.length ? el("div", { class: "bars" }, ...rows) : "",
       ),
-    ),
-  ];
+      ...(listed
+        ? [
+            el(
+              "div",
+              { class: "all", id, hidden: "" },
+              listTitle(ds, what, all),
+              ...(long ? longList(ds, members, what) : shortList(ds[0], what)),
+            ),
+          ]
+        : []),
+    ];
+  });
 }
 
 // The page built for a linked area has its lists: only what they do in a browser.

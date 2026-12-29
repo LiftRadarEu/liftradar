@@ -26,6 +26,7 @@ import {
   statusKey,
 } from "./status.js";
 import {
+  chevron,
   compareLink,
   fnuggCredit,
   LEDE_TIME,
@@ -119,7 +120,7 @@ function elevationFallback(root, details) {
 // whole tile is the link, this its text. By the page's own address: the page's <base> is its language's folder.
 /** @param {Resort} r @param {string} text @param {string} [to] */
 const toBreakdown = (r, text, to = "breakdown") =>
-  el("a", { class: "tile-link", href: `${resortPage(r)}#${to}` }, text, el("span", { "aria-hidden": "true" }, " ↓"));
+  el("a", { class: "tile-link", href: `${resortPage(r)}#${to}` }, el("span", { class: "sr-only" }, text), chevron());
 
 // Filled with the change since yesterday once the history is in (sinceYesterday()).
 /** @param {"lifts" | "slopes"} key */

@@ -49,6 +49,8 @@ const byKey = new Map();
 let searchGroups = {};
 // Of them, how many the search shows, over the resorts.
 const GROUP_RESULTS = 3;
+// And regions.
+const REGION_RESULTS = 3;
 
 const flag = (/** @type {string} */ code) => el("span", { class: "flag", "data-country": code, "aria-hidden": "true" });
 const dot = (/** @type {IndexResort} */ r) => el("span", { class: "dot", "data-status": statusKey(r) });
@@ -95,6 +97,22 @@ function matchedGroups(query) {
     .slice(0, GROUP_RESULTS);
 }
 
+// The regions within countries (Tirol, Savoie) whose name has the query at the start of a word, those with the most
+// resorts first.
+/** @param {string} query folded @returns {{ country: string, region: string, n: number }[]} */
+function matchedRegions(query) {
+  /** @type {Map<string, { country: string, region: string, n: number }>} */
+  const found = new Map();
+  for (const { country, region } of resorts) {
+    if (!region || !` ${fold(region).replaceAll("-", " ")}`.includes(` ${query.replaceAll("-", " ")}`)) continue;
+    const key = `${country}/${region}`;
+    const entry = found.get(key) ?? { country, region, n: 0 };
+    entry.n++;
+    found.set(key, entry);
+  }
+  return [...found.values()].sort((a, b) => b.n - a.n).slice(0, REGION_RESULTS);
+}
+
 function showResults() {
   const raw = search.value.trim();
   const query = fold(raw);
@@ -106,7 +124,9 @@ function showResults() {
   }
   const countries = Object.keys(COUNTRY_SLUGS).filter((c) => fold(countryName(c)).startsWith(query));
   const groups = matchedGroups(query);
+  const regions = matchedRegions(query);
   const found = matches(query);
+  const over = groups.length + regions.length;
   for (const c of countries) {
     results.append(
       el(
@@ -118,6 +138,21 @@ function showResults() {
           flag(c),
           el("span", { class: "r-name" }, countryName(c)),
           el("span", { class: "r-meta" }, t("Country page")),
+        ),
+      ),
+    );
+  }
+  for (const { country, region, n } of regions) {
+    results.append(
+      el(
+        "li",
+        { class: "opt" },
+        el(
+          "a",
+          { href: everywhere(`resorts.html?${new URLSearchParams({ country, region })}`) },
+          flag(country),
+          el("span", { class: "r-name" }, region),
+          el("span", { class: "r-meta" }, `${countryName(country)} · ${t("{n} resorts", { n })}`),
         ),
       ),
     );
@@ -144,7 +179,7 @@ function showResults() {
       ),
     );
   }
-  for (const r of found.slice(0, RESULTS - groups.length)) {
+  for (const r of found.slice(0, RESULTS - over)) {
     const alias = matchedAlias(r, query);
     results.append(
       el(
@@ -161,7 +196,7 @@ function showResults() {
       ),
     );
   }
-  if (!countries.length && !groups.length && !found.length)
+  if (!countries.length && !regions.length && !groups.length && !found.length)
     results.append(el("li", { class: "r-empty" }, t("No resorts match.")));
   if (found.length) {
     results.append(
@@ -171,7 +206,7 @@ function showResults() {
         el(
           "a",
           { href: everywhere(`resorts.html?${new URLSearchParams({ q: raw })}#results`) },
-          found.length > RESULTS - groups.length
+          found.length > RESULTS - over
             ? t("Show all {n} in the table →", { n: found.length })
             : t("In the table, with more filters →"),
         ),

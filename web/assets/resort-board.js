@@ -1,6 +1,6 @@
 // Every lift and slope of a resort, or of a linked area's resorts (the experimental details files), on the resort's and
-// the area's pages (resort-lists.js puts them under the counts by type and difficulty). A few are listed at once with
-// their type, length and vertical; many as names in columns by type, a linked area's by resort, each folded, with a
+// the area's pages: resort-lists.js puts them under the counts by type and difficulty, folded until those are pressed. A
+// few are listed with their type, length and vertical; many as names in columns by type, a linked area's by resort, each folded, with a
 // search and a filter. A name pressed shows it on the page's map with its length and vertical: beside the lists, or on a
 // narrow screen under the name, where the map itself moves meanwhile. The lists are the same built (scripts/resorts.mjs
 // and areas.mjs) and drawn in the browser; wireBoard() makes either work.
@@ -277,7 +277,7 @@ function resortFold({ resort, details }, what, groups) {
   );
 }
 
-// More than these make the big board (names in columns, a tab for each, a search); fewer are listed at once.
+// More than these are names in columns, with a search; fewer are listed with their length and vertical.
 const FEW = { lifts: 15, slopes: 30 };
 /** @param {ResortDetails} d */
 export const isBig = (d) => itemsOf(d, "lifts").length > FEW.lifts || itemsOf(d, "slopes").length > FEW.slopes;
@@ -291,19 +291,17 @@ const mapNote = (items) =>
     ? el("p", { class: "meta note" }, FROM_MAP())
     : "";
 
+/** @param {ResortDetails[]} ds @param {What} what @param {string} title */
+export const listTitle = (ds, what, title) =>
+  el("h3", {}, title, " ", el("span", { class: "n" }, count(ds.flatMap((d) => itemsOf(d, what)))));
+
 // A small resort's lifts or slopes, all of them.
 /** @param {ResortDetails} d @param {What} what */
-export function shortList(d, what) {
-  const items = itemsOf(d, what);
-  return el(
-    "section",
-    { class: "all" },
-    el("h2", {}, what === "lifts" ? t("Lifts") : t("Slopes"), " ", el("span", { class: "n" }, count(items))),
-    what === "lifts" && d.lifts_from_map ? el("p", { class: "meta" }, FROM_MAP_NOTE()) : "",
-    list(d, items, what, true),
-    mapNote(items),
-  );
-}
+export const shortList = (d, what) => [
+  what === "lifts" && d.lifts_from_map ? el("p", { class: "meta" }, FROM_MAP_NOTE()) : "",
+  list(d, itemsOf(d, what), what, true),
+  mapNote(itemsOf(d, what)),
+];
 
 // A big resort's or a linked area's, with a search, and a filter where the resorts say what's open.
 /** @param {ResortDetails[]} ds @param {Member[] | null} members @param {What} what */
@@ -318,9 +316,7 @@ export function longList(ds, members, what) {
     ["closed", t("Closed|list"), of("closed")],
   ];
   const groups = grouped(items, what).map(([group]) => group);
-  return el(
-    "div",
-    { class: "all" },
+  return [
     el(
       "div",
       { class: "tools" },
@@ -348,7 +344,7 @@ export function longList(ds, members, what) {
           ...byGroup(ds[0], what),
         ]),
     el("p", { class: "empty", hidden: "" }, t("Nothing matches.")),
-  );
+  ];
 }
 
 // Narrow: the map comes after the lists (resort.css), so what's pressed shows it under the name.
@@ -423,10 +419,19 @@ export function wireBoard(board) {
     show();
   };
 
-  /** @param {HTMLElement} tab */
-  const open = (tab) => {
-    for (const other of all("[data-tab]")) other.setAttribute("aria-pressed", String(other === tab));
-    for (const panel of all("[data-panel]")) panel.hidden = panel.dataset.panel !== tab.dataset.tab;
+  // Nothing stays picked in a list folded or narrowed away.
+  const dropHidden = () => {
+    if (!current || current.checkVisibility()) return;
+    onMap?.clear();
+    drop();
+  };
+  /** @param {What} what @param {boolean} [open] turned over when left out */
+  const unfold = (what, open) => {
+    const list = all(`#all-${what}`)[0];
+    if (!list) return;
+    list.hidden = open === undefined ? !list.hidden : !open;
+    all(`[aria-controls="${list.id}"]`)[0]?.setAttribute("aria-expanded", String(!list.hidden));
+    dropHidden();
   };
 
   // What's left of a list by its search and filter. While it's searched, or only the closed are shown, the resorts with
@@ -440,17 +445,19 @@ export function wireBoard(board) {
       let left = 0;
       for (const item of all("li:not(.picked)", group)) {
         // Without its status, there for screen readers.
-        const name = item.querySelector(".name")?.textContent?.replace(/\([^(]*\)$/, "") ?? "";
+        const own = item.querySelector(".name")?.textContent?.replace(/\([^(]*\)$/, "") ?? "";
+        // In an area by the resort's name too: all of its own.
+        const name = `${own}\n${group.closest(".of-resort")?.querySelector(".who")?.textContent ?? ""}`;
         item.hidden = Boolean((status && !item.classList.contains(status)) || (query && !fold(name).includes(query)));
         if (!item.hidden) left++;
       }
       group.hidden = !left;
       any ||= left > 0;
     }
-    const unfold = Boolean(query) || status === "closed";
+    const search = Boolean(query) || status === "closed";
     for (const resort of /** @type {HTMLDetailsElement[]} */ (all(".of-resort", list))) {
       resort.hidden = !resort.querySelector(".of-type:not([hidden])");
-      if (unfold) {
+      if (search) {
         resort.dataset.was ??= String(resort.open);
         resort.open = true;
       } else if (resort.dataset.was) {
@@ -459,17 +466,15 @@ export function wireBoard(board) {
       }
     }
     /** @type {HTMLElement} */ (list.querySelector(".empty")).hidden = any;
-    if (current && !current.checkVisibility()) {
-      onMap?.clear();
-      drop();
-    }
+    dropHidden();
   };
 
   board.addEventListener("click", (event) => {
     const button = /** @type {HTMLElement | null} */ (/** @type {HTMLElement} */ (event.target).closest("button"));
     if (!button) return;
     if (button.matches(".item")) pick(button);
-    else if (button.dataset.tab) open(button);
+    else if (button.matches(".unfold"))
+      unfold(button.getAttribute("aria-controls") === "all-lifts" ? "lifts" : "slopes");
     else if (button.dataset.filter !== undefined) {
       for (const other of all("button", button.parentElement ?? board))
         other.setAttribute("aria-pressed", String(other === button));
@@ -479,13 +484,10 @@ export function wireBoard(board) {
   board.addEventListener("input", (event) =>
     narrow(/** @type {HTMLElement} */ (/** @type {HTMLElement} */ (event.target).closest(".all"))),
   );
-  // The page's tile of the slopes leads to their tab (its address ends with the tab's id), as does the address.
-  const slopes = all("[data-tab='slopes']")[0];
-  if (!slopes) return;
-  if (location.hash === "#slopes") open(slopes);
+  // The page's tiles of the lifts and slopes lead here, to their lists unfolded, as does an address to the slopes.
+  if (location.hash === "#slopes") unfold("slopes", true);
   document.addEventListener("click", (event) => {
     const link = /** @type {HTMLElement} */ (event.target).closest?.("a.tile-link");
-    if (!link) return;
-    open(link.getAttribute("href")?.endsWith("#slopes") ? slopes : all("[data-tab='lifts']")[0]);
+    if (link) unfold(link.getAttribute("href")?.endsWith("#slopes") ? "slopes" : "lifts", true);
   });
 }

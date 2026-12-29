@@ -8,6 +8,7 @@ import { kmPair, number, pair, present } from "./format.js";
 import { t } from "./i18n.js";
 import { areaPage, resortPage } from "./pages.js";
 import { kmApprox, openTotals, orderedMembers, STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
+import { chevron } from "./widgets.js";
 
 /** @param {IndexResort} r the resort's lifts, slopes and snow while it's open, else its status */
 function memberFacts(r) {
@@ -53,6 +54,7 @@ export function areaStrip(id, group, resorts, current = null) {
         "a",
         { href, ...(here ? { "aria-current": "page" } : {}) },
         el("span", { class: "name" }, ...name),
+        here ? "" : chevron(),
         ...facts.map((fact) => el("span", { class: "fact" }, fact)),
       ),
     );
