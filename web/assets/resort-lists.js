@@ -5,6 +5,7 @@ import { el } from "./dom.js";
 import { dash, pair, present } from "./format.js";
 import { t } from "./i18n.js";
 import { LIFT_TYPE, liftIcon } from "./lifts.js";
+import { resortPage } from "./pages.js";
 import { MOON } from "./resort-hours.js";
 import { mapButton, mapItems } from "./resort-map.js";
 import { SLOPE_BLACK, snowCondition } from "./status.js";
@@ -156,12 +157,6 @@ function withMapNote(items, table, heightsFromMap = false) {
 // Where key comes in order (the keys of a list of labels), unknown keys last.
 /** @param {string} key @param {string[]} order */
 const rank = (key, order) => (order.includes(key) ? order.indexOf(key) : order.length);
-
-/** @template {{ status: string }} T @param {T[]} list */
-function byStatus(list) {
-  const order = Object.keys(ITEM_STATUS);
-  return list.toSorted((a, b) => order.indexOf(a.status) - order.indexOf(b.status));
-}
 
 // The status as a dot alone, its name on hover, and as hidden text for screen readers and for what reads the page
 // as text (an AI assistant gets "open", not a coloured dot); in preparation, a blinking green.
@@ -374,36 +369,111 @@ function colourCount(slopes) {
 /** @type {Promise<unknown>[]} */
 export const listsDrawn = [];
 
+/** One of several resorts' details, with what the index says of it: a linked area's lists.
+ * @typedef {{ resort: IndexResort, details: ResortDetails }} Member */
+
+/** @param {ResortDetails} d */
+const allLifts = (d) =>
+  d.lifts_from_map ? el("div", {}, el("p", { class: "meta" }, FROM_MAP_NOTE()), liftList(d)) : liftList(d);
+
+// A linked area's lists: each resort's own under its name and how many are open.
+/** @param {Member[]} members @param {"lifts" | "slopes"} what */
+function byResort(members, what) {
+  const parts = members
+    .filter(({ details }) => details[what]?.length)
+    .map(({ resort, details }) => {
+      const count = resort[what];
+      return el(
+        "div",
+        { class: "of-resort" },
+        el(
+          "h3",
+          {},
+          el("a", { href: resortPage(resort) }, resort.name),
+          count?.total && !(what === "lifts" && details.lifts_from_map)
+            ? el("span", { class: "meta" }, pair(count.open, count.total))
+            : "",
+        ),
+        what === "lifts" ? allLifts(details) : slopeList(details),
+      );
+    });
+  return el("div", { class: "by-resort" }, ...parts);
+}
+
+// A press on a list's pill: its card opened or closed, and the other closed. True when it's now open.
+/** @param {HTMLElement[]} panels @param {HTMLElement[]} buttons @param {HTMLElement} panel */
+function toggle(panels, buttons, panel) {
+  const open = panel.hidden;
+  for (const [i, other] of panels.entries()) {
+    other.hidden = !(open && other === panel);
+    buttons[i].setAttribute("aria-expanded", String(open && other === panel));
+  }
+  return open;
+}
+
+// The pills of a linked area's page built with its lists: they open the lists as built, which are drawn again once
+// the details files are in, linked to the map.
+/** @param {HTMLElement} page @param {() => Promise<Member[]>} load */
+export function wireLists(page, load) {
+  const buttons = /** @type {HTMLElement[]} */ ([...page.querySelectorAll(".breakdown .more")]);
+  const panels = buttons.map(
+    (b) => /** @type {HTMLElement} */ (document.getElementById(b.getAttribute("aria-controls") ?? "")),
+  );
+  let drawn = false;
+  const redraw = () =>
+    load().then((members) => {
+      for (const panel of panels)
+        panel
+          .querySelector(".by-resort")
+          ?.replaceWith(byResort(members, panel.id === "all-lifts" ? "lifts" : "slopes"));
+    });
+  for (const [i, button] of buttons.entries()) {
+    button.addEventListener("click", () => {
+      if (!toggle(panels, buttons, panels[i]) || drawn) return;
+      drawn = true;
+      redraw().catch(() => {
+        drawn = false;
+      });
+    });
+  }
+}
+
 // The lifts by type and slopes by difficulty, then, for a resort with a `details` file, a card for each list that
 // its "Details" button opens. The file is read once for both, on the first click (or for the very easy slopes, below);
 // without it, the counts stand, and a failed read is tried again on the next click. Given the file (the page built
-// for the resort has it), the lists are drawn at once, still closed.
-/** @param {Resort} r @param {ResortDetails | null} [given] @returns {HTMLElement[]} */
-export function breakdown(r, given = null) {
+// for the resort has it), the lists are drawn at once, still closed. For a linked area, r is its resorts' counts added
+// up, and `members` their files: the lists are then by resort.
+/**
+ * @param {Pick<Resort, "lifts_by_type" | "slopes_by_difficulty"> & { details?: string | null }} r
+ * @param {ResortDetails | null} [given] @param {Member[] | null} [members] @returns {HTMLElement[]}
+ */
+export function breakdown(r, given = null, members = null) {
   const parts = [];
   /** @type {HTMLElement[]} */
   const panels = [];
-  /** @type {Promise<ResortDetails> | undefined} */
-  let details = given ? Promise.resolve(given) : undefined;
+  const ready = members ? members.map((m) => m.details) : given ? [given] : null;
+  /** @type {Promise<ResortDetails[]> | undefined} */
+  let details = ready ? Promise.resolve(ready) : undefined;
   const load = () =>
     (details ??= fetch(`/${r.details}`, { cache: "no-cache" })
-      .then((response) => {
+      .then(async (response) => {
         if (!response.ok) throw new Error(response.statusText);
-        return response.json();
+        return [await response.json()];
       })
       .catch((error) => {
         details = undefined;
         throw error;
       }));
+  const listed = members ? members.length > 0 : Boolean(r.details);
   /** @type {HTMLElement[]} */
   const buttons = [];
   // A pill at the bottom of the card, under its column, that opens its list in a card of its own, closing the other.
-  /**
-   * @param {string} id @param {string} text @param {string} title
-   * @param {(d: ResortDetails) => HTMLElement | Promise<HTMLElement>} list
-   */
-  const more = (id, text, title, list) => {
-    if (!r.details) return [];
+  /** @param {"lifts" | "slopes"} what @param {string} text @param {string} title */
+  const more = (what, text, title) => {
+    if (!listed) return [];
+    const id = `all-${what}`;
+    /** @param {ResortDetails[]} ds */
+    const list = (ds) => (members ? byResort(members, what) : what === "lifts" ? allLifts(ds[0]) : slopeList(ds[0]));
     const panel = el("section", { class: "card", id, hidden: "" }, el("h2", {}, title));
     const button = el("button", { type: "button", class: "pill more", "aria-expanded": "false", "aria-controls": id });
     button.innerHTML =
@@ -413,24 +483,18 @@ export function breakdown(r, given = null) {
     panels.push(panel);
     buttons.push(button);
     let filled = false;
-    if (given) {
+    if (ready) {
       filled = true;
-      listsDrawn.push(Promise.resolve(list(given)).then((node) => panel.append(node)));
+      panel.append(list(ready));
     }
     button.addEventListener("click", () => {
-      const open = panel.hidden;
-      for (const [i, other] of panels.entries()) {
-        other.hidden = !(open && other === panel);
-        buttons[i].setAttribute("aria-expanded", String(open && other === panel));
-      }
-      if (!open || filled) return;
+      if (!toggle(panels, buttons, panel) || filled) return;
       filled = true;
       panel.querySelector(".failed")?.remove();
       const loader = liftLoader({ small: true });
       panel.append(loader);
       load()
-        .then((d) => list(d))
-        .then((node) => loader.replaceWith(node))
+        .then((ds) => loader.replaceWith(list(ds)))
         .catch(() => {
           filled = false;
           loader.replaceWith(el("p", { class: "empty failed" }, t("The list could not load.")));
@@ -454,9 +518,7 @@ export function breakdown(r, given = null) {
         {},
         el("h2", {}, t("Lifts by type")),
         el("div", { class: "bars" }, ...rows),
-        ...more("all-lifts", t("All lifts"), t("Lifts"), (d) =>
-          d.lifts_from_map ? el("div", {}, el("p", { class: "meta" }, FROM_MAP_NOTE()), liftList(d)) : liftList(d),
-        ),
+        ...more("lifts", t("All lifts"), t("Lifts")),
       ),
     );
   }
@@ -464,25 +526,25 @@ export function breakdown(r, given = null) {
   const row = el("div", { class: "more-row" });
   // The pills' columns: as many as the parts shown.
   const columns = () => row.setAttribute("style", `--n:${parts.filter((p) => !p.hidden).length || 1}`);
-  if (!r.lifts_by_type && r.details) {
+  if (!r.lifts_by_type && listed) {
     // Lifts listed without counts by type: the map's, where the resort lists none (`lifts_from_map`), or those of a
     // report too old for its counts. Shown once the file is in, if it has any (some list only slopes).
     const note = el("p", { class: "meta" });
     const part = el("div", { hidden: "" }, el("h2", {}, t("Lifts")), note);
-    more("all-lifts", t("All lifts"), t("Lifts"), liftList);
+    more("lifts", t("All lifts"), t("Lifts"));
     const button = /** @type {HTMLElement} */ (buttons.at(-1));
     button.hidden = true;
     section.hidden = !r.slopes_by_difficulty;
-    const listed = load()
-      .then((d) => {
-        if (!d.lifts?.length) return;
-        if (d.lifts_from_map) note.append(FROM_MAP_NOTE());
+    const shown = load()
+      .then((ds) => {
+        if (!ds.some((d) => d.lifts?.length)) return;
+        if (!members && ds[0].lifts_from_map) note.append(FROM_MAP_NOTE());
         else note.remove();
         part.hidden = button.hidden = section.hidden = false;
         columns();
       })
       .catch(() => {});
-    if (given) listsDrawn.push(listed);
+    if (ready) listsDrawn.push(shown);
     parts.push(part);
   }
   if (r.slopes_by_difficulty) {
@@ -509,10 +571,12 @@ export function breakdown(r, given = null) {
     // Where the source marks the very easy slopes green (France, Spain, Andorra, the Nordic countries), the easy
     // ones split into green and blue, counted from the details file: only when its counts match the resort's.
     const easy = r.slopes_by_difficulty.easy;
-    if (easy && byDifficulty.easy && r.details) {
+    if (easy && byDifficulty.easy && listed) {
       const split = load()
-        .then((d) => {
-          const listed = (d.slopes ?? []).filter((s) => s.difficulty === "easy" && s.status !== "unknown");
+        .then((ds) => {
+          const listed = ds
+            .flatMap((d) => d.slopes ?? [])
+            .filter((s) => s.difficulty === "easy" && s.status !== "unknown");
           const green = listed.filter((s) => s.colour === "green");
           const blue = listed.filter((s) => s.colour !== "green");
           if (!green.length || listed.length !== easy.total) return;
@@ -525,7 +589,7 @@ export function breakdown(r, given = null) {
           for (const e of others) e.remove();
         })
         .catch(() => {});
-      if (given) listsDrawn.push(split);
+      if (ready) listsDrawn.push(split);
     }
     parts.push(
       el(
@@ -533,7 +597,7 @@ export function breakdown(r, given = null) {
         {},
         el("h2", {}, t("Slopes by difficulty")),
         el("div", { class: "bars" }, ...rows),
-        ...more("all-slopes", t("All slopes"), t("Slopes"), slopeList),
+        ...more("slopes", t("All slopes"), t("Slopes")),
       ),
     );
   }

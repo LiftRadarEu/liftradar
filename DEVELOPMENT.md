@@ -39,7 +39,7 @@ and the short way to run it, is in the [README](README.md).
   [Resort pages](#resort-pages); the old `resort.html?r=<country>/<resort>` sends the visitor there),
   `/area/<group>` (built the same way; `area.html?g=<group>` sends the visitor there: a linked ski area or a pass from `json/groups.json`: its totals, its
   resorts ranked and on the map, its lifts and slopes, and its season so far, summed from the members' files; a linked area's
-  also what isn't running today, each resort's snow, hours and forecast, and the way to its 3D map),
+  also every lift and slope by resort, as on a resort's page, each resort's snow, hours and forecast, and the way to its 3D map),
   each country's page (`/austria`, `/de/oesterreich`…, a country at a glance; see [Country pages](#country-pages)),
   each language's holiday page where it has one (`/pl/ferie-zimowe`: its country's school winter holidays and where the
   snow is for them; see [Holiday pages](#holiday-pages)),
@@ -669,7 +669,9 @@ Each linked ski area and pass (`json/groups.json`) has one too, at `/area/<id>` 
 `scripts/areas.mjs` builds them the same way from `web/area.html`, drawn by `assets/area.js`, with their head (the
 title, a description with the kind, the resorts and what's open, breadcrumbs). They carry only what the map and the
 charts need (the group, its resorts from the index, the index's time: `id="area-data"`), and `area.js` keeps the page
-as it is and draws those two, and a linked area's forecast (one resort's at a time, `weatherCard()` as on its page).
+as it is and draws those two, and a linked area's forecast (one resort's at a time, `weatherCard()` as on its page). The lists of its lifts
+and slopes open as built, and are drawn again from the details files on the first click (`wireLists()`), when their
+names show them on the map.
 A linked area's resorts stand side by side over its page and over each of theirs, the page it's on marked: the same
 strip, `areaStrip()` in `assets/area-strip.js` (a pass's stay a card beside the resort's map). The home page's search
 lists the areas and passes whose name matches over the resorts, the linked areas first (`matchedGroups()`); `area?g=…` sends the visitor to the group's page. The country pages are drawn the same way

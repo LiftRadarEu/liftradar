@@ -218,6 +218,41 @@ function pickOnMap(map, container, features) {
   };
 }
 
+// The lists' lifts and slopes on a map, the resort's or a linked area's, and its buttons: back to where it opened, and
+// the × while it's pinned. Called with the map as it opened; what it returns, with the lifts and pistes once drawn.
+/** @param {import("maplibre-gl").Map} map @param {HTMLElement} container @param {string} label the way back's */
+export function pickFromLists(map, container, label) {
+  /** @type {MapItems} */
+  let onMap = null;
+  // Back to the view the map opened at, once it has moved (zoomed, dragged, or onto a lift picked in a list),
+  // and nothing picked.
+  const home = { center: map.getCenter(), zoom: map.getZoom() };
+  const reset = el("button", { type: "button", class: "map-reset", title: label, "aria-label": label });
+  reset.innerHTML =
+    '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"' +
+    ' stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+  const resetBox = el("div", { class: "maplibregl-ctrl maplibregl-ctrl-group", hidden: "" }, reset);
+  map.addControl({ onAdd: () => resetBox, onRemove: () => resetBox.remove() }, "top-right");
+  // Pinned over a list, a × in its place: it lets go of the map, which goes back to its own place.
+  const close = el("button", { type: "button", class: "map-close", title: t("Close"), "aria-label": t("Close") }, "×");
+  resetBox.append(close);
+  for (const button of [reset, close]) {
+    button.addEventListener("click", () => {
+      onMap?.clear();
+      map.easeTo(home);
+    });
+  }
+  map.on("moveend", () => {
+    const off = map.project(home.center).dist(map.project(map.getCenter()));
+    resetBox.hidden = Math.abs(map.getZoom() - home.zoom) < 0.05 && off < 20;
+  });
+  /** @param {Parameters<typeof pickOnMap>[2]} features */
+  return (features) => {
+    onMap = pickOnMap(map, container, features);
+    mapItemsReady(onMap);
+  };
+}
+
 // Resort map: only this resort's area (or point), with its pistes and lifts strong and the
 // neighbours' faded; "Map of all resorts" shows the other resorts. The wheel zooms it only
 // once it has been clicked, so the page scrolls past it. Shown once it has drawn the base map, the
@@ -252,31 +287,7 @@ export async function resortMap(r, container) {
     loading,
   ]);
   map.once("click", () => map.scrollZoom.enable());
-  /** @type {MapItems} */
-  let onMap = null;
-  // Back to the view the map opened at, once it has moved (zoomed, dragged, or onto a lift picked in a list),
-  // and nothing picked.
-  const home = { center: map.getCenter(), zoom: map.getZoom() };
-  const label = t("Show the whole resort");
-  const reset = el("button", { type: "button", class: "map-reset", title: label, "aria-label": label });
-  reset.innerHTML =
-    '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"' +
-    ' stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
-  const resetBox = el("div", { class: "maplibregl-ctrl maplibregl-ctrl-group", hidden: "" }, reset);
-  map.addControl({ onAdd: () => resetBox, onRemove: () => resetBox.remove() }, "top-right");
-  // Pinned over a list, a × in its place: it lets go of the map, which goes back to its own place.
-  const close = el("button", { type: "button", class: "map-close", title: t("Close"), "aria-label": t("Close") }, "×");
-  resetBox.append(close);
-  for (const button of [reset, close]) {
-    button.addEventListener("click", () => {
-      onMap?.clear();
-      map.easeTo(home);
-    });
-  }
-  map.on("moveend", () => {
-    const off = map.project(home.center).dist(map.project(map.getCenter()));
-    resetBox.hidden = Math.abs(map.getZoom() - home.zoom) < 0.05 && off < 20;
-  });
+  const picking = pickFromLists(map, container, t("Show the whole resort"));
   const area = ski?.resorts.get(resortKey(r));
   if (area) {
     map.addSource("area", { type: "geojson", data: area });
@@ -298,10 +309,7 @@ export async function resortMap(r, container) {
     minZoom: Math.min(SKI_MIN_ZOOM, Math.floor(map.getZoom())),
   });
   const drawn = pistes.then(() => !map.loaded() && new Promise((resolve) => map.once("idle", resolve)));
-  Promise.all([pistes, drawn]).then(([features]) => {
-    onMap = pickOnMap(map, container, features);
-    mapItemsReady(onMap);
-  });
+  Promise.all([pistes, drawn]).then(([features]) => picking(features));
   await Promise.race([drawn, new Promise((resolve) => setTimeout(resolve, 4000))]);
   container.classList.remove("loading");
   loader.remove();

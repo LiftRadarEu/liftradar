@@ -14,55 +14,19 @@
   color: var(--fg);
 }
 
-/* What isn't running today: the lifts, and the slopes folded, by resort. */
-.not-running details + details {
-  margin-top: 12px;
-  padding-top: 12px;
-  border-top: 1px solid var(--line);
+/* The lists of every lift and slope, by resort. */
+.of-resort + .of-resort {
+  margin-top: 22px;
 }
-.not-running summary {
-  font-weight: 600;
-  cursor: pointer;
-}
-.not-running .count {
-  padding: 1px 9px;
-  border-radius: 999px;
-  background: var(--chip);
-  font-size: 0.85rem;
-  font-variant-numeric: tabular-nums;
-}
-.not-running ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.by-resort > li {
-  display: grid;
-  grid-template-columns: 9.5rem minmax(0, 1fr);
-  gap: 4px 16px;
-  padding: 8px 0;
-}
-.by-resort .who a {
-  font-weight: 600;
-  text-decoration: none;
-}
-.by-resort .meta {
-  margin: 0;
-  white-space: nowrap;
-}
-.by-resort .off {
+.of-resort h3 {
   display: flex;
-  flex-wrap: wrap;
-  gap: 4px 14px;
-  font-size: 0.9rem;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 6px;
+  font-size: 1.05rem;
 }
-.by-resort small {
-  color: var(--muted);
-}
-@media (max-width: 560px) {
-  .by-resort > li {
-    grid-template-columns: minmax(0, 1fr);
-  }
+.of-resort h3 .meta {
+  font-weight: 400;
 }
 
 /* The resorts' snow, forecast and hours. */
@@ -196,9 +160,6 @@
   .layout .group-members,
   .layout .area-weather {
     order: 1;
-  }
-  .layout .not-running {
-    order: 2;
   }
 }
 /* The key numbers carry their unit ("≈1,234/3,456 km"): their size follows the tile's width (cqi), so they stay on
