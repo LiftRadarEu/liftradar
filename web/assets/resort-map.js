@@ -9,7 +9,7 @@ import { resortKey } from "./data.js";
 import { el } from "./dom.js";
 import { t } from "./i18n.js";
 import { addPistes, geometryBounds, liftEnds, loadSki, SKI_MIN_ZOOM } from "./ski.js";
-import { liftLoader } from "./widgets.js";
+import { liftLoader, map3dLink } from "./widgets.js";
 /**
  * @typedef {{ items: Set<string>, show: (key: string, button: HTMLElement) => void, clear: () => void,
  *   rise: (key: string) => number | null } | null} MapItems
@@ -235,25 +235,7 @@ export async function resortMap(r, container) {
   // without one lack), rather than once the map has drawn.
   loading.then((ski) => {
     if (!ski?.resorts.has(resortKey(r))) return;
-    // A block of land cut out with its peaks, seen from above at an angle: the 3D map's diorama. The block's
-    // sides in two shades, the ridges in the accent.
-    const icon = el("span", { class: "icon", "aria-hidden": "true" });
-    icon.innerHTML =
-      '<svg width="28" height="28" viewBox="0 0 24 24"><path fill="currentColor" opacity=".45" d="M2 15.5v2.5l10 5v-2.5z"/><path fill="currentColor" opacity=".7" d="M22 15.5v2.5l-10 5v-2.5z"/><path fill="currentColor" d="M2 15.5 7.5 9l3 3.2L14.5 5l4 6 3.5 4.5-10 5z"/><path fill="none" stroke="var(--accent)" stroke-width="1.2" stroke-linejoin="round" d="M14.5 5 13.5 11l2.4 2.6M7.5 9l.2 4.3"/></svg>';
-    container.parentElement?.before(
-      el(
-        "a",
-        { class: "map-3d", href: `3d.html?r=${resortKey(r)}` },
-        icon,
-        el(
-          "span",
-          { class: "text" },
-          el("b", {}, t("See the resort in 3D")),
-          t("Every lift and piste on the real terrain"),
-        ),
-        el("span", { class: "go", "aria-hidden": "true" }, "→"),
-      ),
-    );
+    container.parentElement?.before(map3dLink(`3d.html?r=${resortKey(r)}`, t("See the resort in 3D")));
   });
   // Opened on the area when there is one, rather than moving there once it's known.
   const view = loading.then((ski) => {

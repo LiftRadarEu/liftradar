@@ -38,7 +38,8 @@ and the short way to run it, is in the [README](README.md).
   its history, as graphs and as a timeline of what changed; a page built for each resort, see
   [Resort pages](#resort-pages); the old `resort.html?r=<country>/<resort>` sends the visitor there),
   `/area/<group>` (built the same way; `area.html?g=<group>` sends the visitor there: a linked ski area or a pass from `json/groups.json`: its totals, its
-  resorts ranked and on the map, its lifts and slopes, and its season so far, summed from the members' files),
+  resorts ranked and on the map, its lifts and slopes, and its season so far, summed from the members' files; a linked area's
+  also what isn't running today, each resort's snow, hours and forecast, and the way to its 3D map),
   each country's page (`/austria`, `/de/oesterreich`…, a country at a glance; see [Country pages](#country-pages)),
   each language's holiday page where it has one (`/pl/ferie-zimowe`: its country's school winter holidays and where the
   snow is for them; see [Holiday pages](#holiday-pages)),
@@ -668,7 +669,10 @@ Each linked ski area and pass (`json/groups.json`) has one too, at `/area/<id>` 
 `scripts/areas.mjs` builds them the same way from `web/area.html`, drawn by `assets/area.js`, with their head (the
 title, a description with the kind, the resorts and what's open, breadcrumbs). They carry only what the map and the
 charts need (the group, its resorts from the index, the index's time: `id="area-data"`), and `area.js` keeps the page
-as it is and draws those two; `area?g=…` sends the visitor to the group's page. The country pages are drawn the same way
+as it is and draws those two, and a linked area's forecast (one resort's at a time, `weatherCard()` as on its page).
+A linked area's resorts stand side by side over its page and over each of theirs, the page it's on marked: the same
+strip, `areaStrip()` in `assets/area-strip.js` (a pass's stay a card beside the resort's map). The home page's search
+lists the areas and passes whose name matches over the resorts, the linked areas first (`matchedGroups()`); `area?g=…` sends the visitor to the group's page. The country pages are drawn the same way
 (see [Country pages](#country-pages)). The shared part, running a page's scripts on a DOM, is
 `scripts/prerender.mjs`, with the made-up data `npm run check` draws the sample pages from.
 
@@ -1169,7 +1173,9 @@ of the pages in Node (`prerender.mjs`, and `changes.mjs` for the change history'
 one classic script (`scripts/bundle.mjs`), without MapLibre. `translate.mjs` gives a page the translations of every
 module it imports, in `window.STRINGS`, before its module.
 
-`3d.html`'s module is `assets/scene.js`. Where the browser
+`3d.html`'s module is `assets/scene.js`. `3d.html?g=<group>` is a linked ski area as one, every lift and slope of its
+resorts, by the engine alone (its `area`, from 0.10.0): a browser without WebGPU gets the links to the resorts' own 3D
+maps instead of a diorama. `3d.html?r=<country>/<resort>` is one resort. Where the browser
 has WebGPU it draws the resort with liftradar-engine (see "3D engine"): the realistic map from the
 Terrain Tiles' elevation (or the resort's own terrain pack, [below](#terrain-packs)) and this site's ski tiles, every lift as what it is, the villages round it with
 their houses, roads and names, and the huts and restaurants along the pistes (OpenFreeMap's tiles, the engine

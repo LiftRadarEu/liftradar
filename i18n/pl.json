@@ -211,7 +211,6 @@
   "Map of all resorts →": "Mapa wszystkich ośrodków →",
   "Official website": "Oficjalna strona",
   "Linked ski area": "Połączony teren narciarski",
-  "Linked resorts": "Połączone ośrodki",
   "Ski region": "Region narciarski",
   "Other resorts in the region": "Inne ośrodki w regionie",
   "{n} lifts": {
@@ -583,9 +582,7 @@
   "No ski area given.": "Nie podano terenu narciarskiego.",
   "One ski area: its resorts are linked by lifts and runs, and sold as one.": "Jeden teren narciarski: jego ośrodki łączą wyciągi i trasy, a karnet jest wspólny.",
   "Open slopes (km)": "Otwarte trasy (km)",
-  "Open slopes by resort": "Otwarte trasy według ośrodka",
   "Related areas": "Powiązane tereny",
-  "Resorts in the area": "Ośrodki na tym terenie",
   "Resorts open": "Otwarte ośrodki",
   "Resorts that share a ski pass or an operator, but aren't linked by lifts.": "Ośrodki ze wspólnym karnetem lub operatorem, ale niepołączone wyciągami.",
   "There's no such ski area.": "Nie ma takiego terenu narciarskiego.",
@@ -1448,5 +1445,17 @@
     "few": "{n} otwarte dziś",
     "many": "{n} otwartych dziś",
     "other": "{n} otwartych dziś"
-  }
+  },
+  "Area page": "Strona terenu",
+  "This browser can't draw the whole area in 3D. Its resorts one by one:": "Ta przeglądarka nie pokaże całego terenu w 3D. Ośrodki po kolei:",
+  "All running": "Wszystko działa",
+  "Not running today": "Co dziś nie działa",
+  "Forecast, 7 days": "Prognoza, 7 dni",
+  "Lifts today": "Wyciągi dziś",
+  "Snow and hours by resort": "Śnieg i godziny w ośrodkach",
+  "See the whole area in 3D": "Zobacz cały teren w 3D",
+  "{cm} cm of snow": "{cm} cm śniegu",
+  "Part of the linked ski area": "Część połączonego terenu narciarskiego",
+  "The whole area": "Cały teren",
+  "As of {time}, {name}: {facts}.": "Stan na {time}, {name}: {facts}."
 }

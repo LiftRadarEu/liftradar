@@ -467,3 +467,11 @@ h1 {
     white-space: nowrap;
   }
 }
+
+/* A linked area's resorts (?g=): the way to each one's page, or to its own 3D map. */
+.area-members {
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+  line-height: 1.7;
+}

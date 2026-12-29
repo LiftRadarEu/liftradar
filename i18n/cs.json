@@ -216,7 +216,6 @@
   "Map of all resorts →": "Mapa všech středisek →",
   "Official website": "Oficiální web",
   "Linked ski area": "Propojená lyžařská oblast",
-  "Linked resorts": "Propojená střediska",
   "Ski region": "Lyžařský region",
   "Other resorts in the region": "Další střediska v regionu",
   "{n} lifts": {
@@ -588,9 +587,7 @@
   "No ski area given.": "Nebyla zadána lyžařská oblast.",
   "One ski area: its resorts are linked by lifts and runs, and sold as one.": "Jedna lyžařská oblast: její střediska propojují vleky a sjezdovky a skipas je společný.",
   "Open slopes (km)": "Otevřené sjezdovky (km)",
-  "Open slopes by resort": "Otevřené sjezdovky podle střediska",
   "Related areas": "Související oblasti",
-  "Resorts in the area": "Střediska v oblasti",
   "Resorts open": "Otevřená střediska",
   "Resorts that share a ski pass or an operator, but aren't linked by lifts.": "Střediska se společným skipasem nebo provozovatelem, ale nepropojená vleky.",
   "There's no such ski area.": "Taková lyžařská oblast neexistuje.",
@@ -1453,5 +1450,17 @@
     "many": "{n} dnes otevřených",
     "other": "{n} dnes otevřených"
   },
-  "The holidays' dates and the resorts with the most open slopes now, country by country.": "Termíny prázdnin a střediska, kde je teď otevřeno nejvíc sjezdovek, zemi po zemi."
+  "The holidays' dates and the resorts with the most open slopes now, country by country.": "Termíny prázdnin a střediska, kde je teď otevřeno nejvíc sjezdovek, zemi po zemi.",
+  "Area page": "Stránka oblasti",
+  "This browser can't draw the whole area in 3D. Its resorts one by one:": "Tento prohlížeč neumí zobrazit celou oblast ve 3D. Její střediska jednotlivě:",
+  "All running": "Vše v provozu",
+  "Not running today": "Dnes mimo provoz",
+  "Forecast, 7 days": "Předpověď, 7 dní",
+  "Lifts today": "Vleky a lanovky dnes",
+  "Snow and hours by resort": "Sníh a provozní doba podle středisek",
+  "See the whole area in 3D": "Zobrazit celou oblast ve 3D",
+  "{cm} cm of snow": "{cm} cm sněhu",
+  "Part of the linked ski area": "Součást propojené lyžařské oblasti",
+  "The whole area": "Celá oblast",
+  "As of {time}, {name}: {facts}.": "Stav k {time}, {name}: {facts}."
 }

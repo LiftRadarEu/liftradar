@@ -44,6 +44,11 @@ let resorts = [];
 const searchTexts = new Map();
 /** @type {Map<string, IndexResort>} */
 const byKey = new Map();
+// The linked ski areas and passes, for the search.
+/** @type {Groups["groups"]} */
+let searchGroups = {};
+// Of them, how many the search shows, over the resorts.
+const GROUP_RESULTS = 3;
 
 const flag = (/** @type {string} */ code) => el("span", { class: "flag", "data-country": code, "aria-hidden": "true" });
 const dot = (/** @type {IndexResort} */ r) => el("span", { class: "dot", "data-status": statusKey(r) });
@@ -70,6 +75,26 @@ function matches(query) {
     .map(({ r }) => r);
 }
 
+// The linked areas and passes whose name has the query at the start of a word (or anywhere, from 3 letters): the
+// linked areas first, as one goes there to ski, a pass is only bought.
+/** @param {string} query folded */
+function matchedGroups(query) {
+  return Object.entries(searchGroups)
+    .map(([id, g]) => {
+      const name = fold(g.name);
+      const where = name.startsWith(query) ? 0 : name.includes(` ${query}`) ? 1 : 2;
+      return { id, g, found: name.includes(query) && (where < 2 || query.length > 2), where };
+    })
+    .filter(({ found }) => found)
+    .sort(
+      (a, b) =>
+        Number(a.g.kind !== "linked") - Number(b.g.kind !== "linked") ||
+        a.where - b.where ||
+        a.g.name.localeCompare(b.g.name, LANG),
+    )
+    .slice(0, GROUP_RESULTS);
+}
+
 function showResults() {
   const raw = search.value.trim();
   const query = fold(raw);
@@ -80,6 +105,7 @@ function showResults() {
     return;
   }
   const countries = Object.keys(COUNTRY_SLUGS).filter((c) => fold(countryName(c)).startsWith(query));
+  const groups = matchedGroups(query);
   const found = matches(query);
   for (const c of countries) {
     results.append(
@@ -96,7 +122,29 @@ function showResults() {
       ),
     );
   }
-  for (const r of found.slice(0, RESULTS)) {
+  for (const { id, g } of groups) {
+    const members = g.members.map((key) => byKey.get(key)).filter((r) => r !== undefined);
+    const s = openTotals(members);
+    results.append(
+      el(
+        "li",
+        { class: "opt" },
+        el(
+          "a",
+          { href: areaPage(id) },
+          el("span", { class: "dot", "data-status": s.open ? "open" : "closed" }),
+          el("span", { class: "r-name" }, g.name),
+          el(
+            "span",
+            { class: "r-meta" },
+            `${g.kind === "linked" ? t("Linked ski area") : t("Ski region")} · ${t("{n} resorts", { n: members.length })}`,
+          ),
+          el("span", { class: "r-lifts" }, s.open ? pair(s.liftsOpen, s.lifts) : ""),
+        ),
+      ),
+    );
+  }
+  for (const r of found.slice(0, RESULTS - groups.length)) {
     const alias = matchedAlias(r, query);
     results.append(
       el(
@@ -113,7 +161,8 @@ function showResults() {
       ),
     );
   }
-  if (!countries.length && !found.length) results.append(el("li", { class: "r-empty" }, t("No resorts match.")));
+  if (!countries.length && !groups.length && !found.length)
+    results.append(el("li", { class: "r-empty" }, t("No resorts match.")));
   if (found.length) {
     results.append(
       el(
@@ -122,7 +171,7 @@ function showResults() {
         el(
           "a",
           { href: everywhere(`resorts.html?${new URLSearchParams({ q: raw })}#results`) },
-          found.length > RESULTS
+          found.length > RESULTS - groups.length
             ? t("Show all {n} in the table →", { n: found.length })
             : t("In the table, with more filters →"),
         ),
@@ -702,6 +751,7 @@ let dataLoad;
 function loadData() {
   dataLoad ??= Promise.all([theIndex(), loadGroups().catch(() => ({}))]).then(([index, groups]) => {
     useIndex(index);
+    searchGroups = groups;
     for (const r of resorts) searchTexts.set(r, resortSearchText(r, groups));
     showFavorites();
     showRegion();

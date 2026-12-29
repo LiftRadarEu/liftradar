@@ -207,7 +207,6 @@
   "Map of all resorts →": "Karte aller Skigebiete →",
   "Official website": "Offizielle Website",
   "Linked ski area": "Verbundenes Skigebiet",
-  "Linked resorts": "Verbundene Skigebiete",
   "Ski region": "Skiregion",
   "Other resorts in the region": "Weitere Skigebiete der Region",
   "{n} lifts": {
@@ -569,9 +568,7 @@
   "No ski area given.": "Kein Skigebietsverbund angegeben.",
   "One ski area: its resorts are linked by lifts and runs, and sold as one.": "Ein Skigebiet: Seine Orte sind durch Lifte und Pisten verbunden und werden mit einem Skipass verkauft.",
   "Open slopes (km)": "Offene Pisten (km)",
-  "Open slopes by resort": "Offene Pisten nach Skigebiet",
   "Related areas": "Verwandte Gebiete",
-  "Resorts in the area": "Skigebiete im Verbund",
   "Resorts open": "Offene Skigebiete",
   "Resorts that share a ski pass or an operator, but aren't linked by lifts.": "Skigebiete mit gemeinsamem Skipass oder Betreiber, aber nicht durch Lifte verbunden.",
   "There's no such ski area.": "Diesen Skigebietsverbund gibt es nicht.",
@@ -1376,5 +1373,17 @@
     "one": "{n} heute offen",
     "other": "{n} heute offen"
   },
-  "The holidays' dates and the resorts with the most open slopes now, country by country.": "Die Ferientermine und die Skigebiete mit den meisten offenen Pisten, Land für Land."
+  "The holidays' dates and the resorts with the most open slopes now, country by country.": "Die Ferientermine und die Skigebiete mit den meisten offenen Pisten, Land für Land.",
+  "Area page": "Seite des Gebiets",
+  "This browser can't draw the whole area in 3D. Its resorts one by one:": "Dieser Browser kann das ganze Gebiet nicht in 3D zeigen. Die Skiorte einzeln:",
+  "All running": "Alles in Betrieb",
+  "Not running today": "Heute nicht in Betrieb",
+  "Forecast, 7 days": "Prognose, 7 Tage",
+  "Lifts today": "Lifte heute",
+  "Snow and hours by resort": "Schnee und Betriebszeiten je Skiort",
+  "See the whole area in 3D": "Das ganze Gebiet in 3D ansehen",
+  "{cm} cm of snow": "{cm} cm Schnee",
+  "Part of the linked ski area": "Teil des verbundenen Skigebiets",
+  "The whole area": "Das ganze Gebiet",
+  "As of {time}, {name}: {facts}.": "Stand {time}, {name}: {facts}."
 }

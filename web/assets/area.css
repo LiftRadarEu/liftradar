@@ -14,27 +14,113 @@
   color: var(--fg);
 }
 
-/* A linked area as one bar: a part for each resort, as wide as its slopes, filled as far as they're open. */
-.area-bar {
+/* What isn't running today: the lifts, and the slopes folded, by resort. */
+.not-running details + details {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.not-running summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+.not-running .count {
+  padding: 1px 9px;
+  border-radius: 999px;
+  background: var(--chip);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+.not-running ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.by-resort > li {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 4px 16px;
+  padding: 8px 0;
+}
+.by-resort .who a {
+  font-weight: 600;
+  text-decoration: none;
+}
+.by-resort .meta {
+  margin: 0;
+  white-space: nowrap;
+}
+.by-resort .off {
   display: flex;
-  height: 14px;
-  margin: 4px 0 14px;
-  border-radius: 7px;
-  overflow: hidden;
-  background: var(--line);
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 0.9rem;
 }
-.area-bar span {
-  position: relative;
-  min-width: 4px;
-  border-right: 2px solid var(--bg);
+.by-resort small {
+  color: var(--muted);
 }
-.area-bar span:last-child {
-  border-right: 0;
+@media (max-width: 560px) {
+  .by-resort > li {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
-.area-bar i {
-  position: absolute;
-  inset: 0 auto 0 0;
-  background: var(--open);
+
+/* The resorts' snow, forecast and hours. */
+.area-snow .scroll {
+  overflow-x: auto;
+}
+.area-snow table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.area-snow th,
+.area-snow td {
+  padding: 7px 10px 7px 0;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  white-space: nowrap;
+}
+.area-snow thead th {
+  border-top: 0;
+}
+.area-snow tbody th {
+  color: var(--fg);
+  font-size: inherit;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.area-snow .credit {
+  margin: 10px 0 0;
+  font-size: 0.78rem;
+}
+.area-snow .credit a {
+  color: inherit;
+}
+
+/* The forecast: whose, then as on the resort's page. */
+.area-weather .choose {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.area-weather .choose button {
+  padding: 5px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--chip);
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.area-weather .choose button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--bg);
 }
 
 /* The resorts, the most open first. */
@@ -107,8 +193,12 @@
   border-radius: 4px;
 }
 @media (max-width: 860px) {
-  .layout .group-members {
+  .layout .group-members,
+  .layout .area-weather {
     order: 1;
+  }
+  .layout .not-running {
+    order: 2;
   }
 }
 /* The key numbers carry their unit ("≈1,234/3,456 km"): their size follows the tile's width (cqi), so they stay on

@@ -210,7 +210,6 @@
   "Map of all resorts →": "Kaart van alle skigebieden →",
   "Official website": "Officiële website",
   "Linked ski area": "Verbonden skigebied",
-  "Linked resorts": "Verbonden skigebieden",
   "Ski region": "Skiregio",
   "Other resorts in the region": "Andere skigebieden in de regio",
   "{n} lifts": {
@@ -575,9 +574,7 @@
   "No ski area given.": "Geen skigebied opgegeven.",
   "One ski area: its resorts are linked by lifts and runs, and sold as one.": "Eén skigebied: de delen zijn verbonden door liften en pistes, en worden samen verkocht.",
   "Open slopes (km)": "Open pistes (km)",
-  "Open slopes by resort": "Open pistes per skigebied",
   "Related areas": "Verwante gebieden",
-  "Resorts in the area": "Skigebieden in het gebied",
   "Resorts open": "Skigebieden open",
   "Resorts that share a ski pass or an operator, but aren't linked by lifts.": "Skigebieden die een skipas of exploitant delen, maar niet door liften verbonden zijn.",
   "There's no such ski area.": "Zo'n skigebied bestaat niet.",
@@ -1382,5 +1379,17 @@
     "one": "{n} vandaag open",
     "other": "{n} vandaag open"
   },
-  "The holidays' dates and the resorts with the most open slopes now, country by country.": "De vakantiedata en de skigebieden met nu de meeste open pistes, land voor land."
+  "The holidays' dates and the resorts with the most open slopes now, country by country.": "De vakantiedata en de skigebieden met nu de meeste open pistes, land voor land.",
+  "Area page": "Pagina van het gebied",
+  "This browser can't draw the whole area in 3D. Its resorts one by one:": "Deze browser kan het hele gebied niet in 3D tonen. De skioorden een voor een:",
+  "All running": "Alles in bedrijf",
+  "Not running today": "Vandaag niet in bedrijf",
+  "Forecast, 7 days": "Verwachting, 7 dagen",
+  "Lifts today": "Liften vandaag",
+  "Snow and hours by resort": "Sneeuw en openingstijden per skioord",
+  "See the whole area in 3D": "Bekijk het hele gebied in 3D",
+  "{cm} cm of snow": "{cm} cm sneeuw",
+  "Part of the linked ski area": "Onderdeel van het verbonden skigebied",
+  "The whole area": "Het hele gebied",
+  "As of {time}, {name}: {facts}.": "Stand op {time}, {name}: {facts}."
 }

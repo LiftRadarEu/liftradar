@@ -210,7 +210,6 @@
   "Map of all resorts →": "Mapa de todas las estaciones →",
   "Official website": "Web oficial",
   "Linked ski area": "Dominio esquiable conectado",
-  "Linked resorts": "Estaciones conectadas",
   "Ski region": "Región de esquí",
   "Other resorts in the region": "Otras estaciones de la región",
   "{n} lifts": {
@@ -575,9 +574,7 @@
   "No ski area given.": "No se ha indicado ningún dominio esquiable.",
   "One ski area: its resorts are linked by lifts and runs, and sold as one.": "Un solo dominio esquiable: sus estaciones están conectadas por remontes y pistas, y se venden como una.",
   "Open slopes (km)": "Pistas abiertas (km)",
-  "Open slopes by resort": "Pistas abiertas por estación",
   "Related areas": "Dominios relacionados",
-  "Resorts in the area": "Estaciones del dominio",
   "Resorts open": "Estaciones abiertas",
   "Resorts that share a ski pass or an operator, but aren't linked by lifts.": "Estaciones que comparten forfait u operador, pero no están conectadas por remontes.",
   "There's no such ski area.": "No existe ese dominio esquiable.",
@@ -1392,5 +1389,17 @@
     "many": "{n} abiertas hoy",
     "other": "{n} abiertas hoy"
   },
-  "The holidays' dates and the resorts with the most open slopes now, country by country.": "Las fechas de las vacaciones y las estaciones con más pistas abiertas ahora, país por país."
+  "The holidays' dates and the resorts with the most open slopes now, country by country.": "Las fechas de las vacaciones y las estaciones con más pistas abiertas ahora, país por país.",
+  "Area page": "Página del dominio",
+  "This browser can't draw the whole area in 3D. Its resorts one by one:": "Este navegador no puede mostrar todo el dominio en 3D. Sus estaciones una a una:",
+  "All running": "Todo en funcionamiento",
+  "Not running today": "Hoy no funciona",
+  "Forecast, 7 days": "Previsión, 7 días",
+  "Lifts today": "Remontes hoy",
+  "Snow and hours by resort": "Nieve y horarios por estación",
+  "See the whole area in 3D": "Ver todo el dominio en 3D",
+  "{cm} cm of snow": "{cm} cm de nieve",
+  "Part of the linked ski area": "Parte del dominio esquiable conectado",
+  "The whole area": "Todo el dominio",
+  "As of {time}, {name}: {facts}.": "A {time}, {name}: {facts}."
 }
