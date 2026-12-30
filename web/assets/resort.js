@@ -467,7 +467,7 @@ function header(r) {
                 )
               : "",
             favoriteButton(r, true),
-            compareLink(r),
+            compareLink(resortKey(r)),
           ),
         ),
         // The other names it's searched by: a search for "Planai" that found Schladming says why.

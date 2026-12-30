@@ -7,6 +7,7 @@
 
 import * as maplibregl from "maplibre-gl";
 import { areaStrip } from "./area-strip.js";
+import { addedCounts } from "./area-totals.js";
 import { baseMap, cssColor, firstLabel } from "./basemap.js";
 import { loadRecent, recentCard } from "./changes.js";
 import { chart } from "./chart.js";
@@ -15,7 +16,16 @@ import { closeOnOutside, el } from "./dom.js";
 import { capitalized, kmPair, number, pair, present } from "./format.js";
 import { hoursOn } from "./hours.js";
 import { countryName, LANG, t } from "./i18n.js";
-import { areaPage, backLink, comparePage, countryPagePath, moveTo, rememberBack, resortPage } from "./pages.js";
+import {
+  areaKey,
+  areaPage,
+  backLink,
+  comparePage,
+  countryPagePath,
+  moveTo,
+  rememberBack,
+  resortPage,
+} from "./pages.js";
 import { breakdown, wireLists } from "./resort-lists.js";
 import { mapItemsReady, pickFromLists } from "./resort-map.js";
 import { defaultPoint, weatherCard, weekSnow } from "./resort-weather.js";
@@ -33,6 +43,7 @@ import {
 } from "./status.js";
 import {
   chevron,
+  compareLink,
   LEDE_TIME,
   lede,
   liftLoader,
@@ -156,8 +167,8 @@ function places(members) {
   ].flatMap((link, i) => (i ? [" · ", link] : [link]));
 }
 
-/** @param {Groups["groups"][string]} group @param {IndexResort[]} members @param {Index} index */
-function header(group, members, index) {
+/** @param {string} id @param {Groups["groups"][string]} group @param {IndexResort[]} members @param {Index} index */
+function header(id, group, members, index) {
   const kind = group.kind === "linked" ? t("Linked ski area") : t("Ski region");
   return el(
     "header",
@@ -171,6 +182,7 @@ function header(group, members, index) {
       el("span", {}, t("{n} resorts", { n: group.members.length })),
       el("span", {}, ...places(members)),
     ),
+    group.kind === "linked" ? el("div", { class: "actions" }, compareLink(areaKey(id))) : "",
     group.kind === "linked" ? areaLede(group, members, index.generated_at) : "",
     el(
       "p",
@@ -382,32 +394,6 @@ function memberCard(group, resorts) {
         )
       : "",
   );
-}
-
-// Lifts by type and slopes by difficulty across the group, from the reports that give them, as one resort's counts; the
-// km only when every resort that has such slopes gives theirs.
-/** @param {Map<string, Resort>} reports @returns {Pick<Resort, "lifts_by_type" | "slopes_by_difficulty">} */
-function counts(reports) {
-  /** @param {(r: Resort) => Record<string, any> | null | undefined} of */
-  const add = (of) => {
-    /** @type {Record<string, any>} */
-    const sums = {};
-    for (const r of reports.values()) {
-      const open = statusKey(r) === "open";
-      for (const [key, c] of Object.entries(of(r) ?? {})) {
-        sums[key] ??= { open: 0, total: 0, open_km: 0, total_km: 0, open_km_estimated: false };
-        const s = sums[key];
-        s.open += open ? (c.open ?? 0) : 0;
-        s.total += c.total ?? 0;
-        const km = open ? c.open_km : 0;
-        s.open_km = present(s.open_km) && present(km) ? Math.round((s.open_km + km) * 10) / 10 : null;
-        s.total_km = present(s.total_km) && present(c.total_km) ? s.total_km + c.total_km : null;
-        s.open_km_estimated ||= Boolean(c.open_km_estimated);
-      }
-    }
-    return Object.keys(sums).length ? sums : null;
-  };
-  return { lifts_by_type: add((r) => r.lifts_by_type), slopes_by_difficulty: add((r) => r.slopes_by_difficulty) };
 }
 
 // The resorts' files with every lift and slope; a missing one is left out.
@@ -674,11 +660,11 @@ async function draw(id) {
   // Its lifts and slopes as a resort's, after the forecast; a pass's are only counted, after its changes.
   const s = openTotals(members);
   const totals = { lifts: { open: s.liftsOpen, total: s.lifts }, slopes: { open: s.slopesOpen, total: s.slopes } };
-  const byType = breakdown({ ...counts(reports), ...totals }, null, details);
+  const byType = breakdown({ ...addedCounts(reports.values()), ...totals }, null, details);
   const mapBox = el("div", { id: "map", role: "region", "aria-label": t("Map of {name}", { name: group.name }) });
   const chartsBox = el("div", { class: "charts" }, liftLoader({ small: true }));
   page.replaceChildren(
-    header(group, members, index),
+    header(id, group, members, index),
     el(
       "div",
       { class: "layout" },

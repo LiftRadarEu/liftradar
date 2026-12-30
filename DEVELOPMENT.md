@@ -45,10 +45,11 @@ and the short way to run it, is in the [README](README.md).
   snow is for them; see [Holiday pages](#holiday-pages)),
   `/today` (`today.html`: what changed since the day before in every resort, and `/changes/<day>` for each earlier day;
   see [Today page](#today-page)),
-  `compare.html?r=<country>/<resort>,…` (two to four resorts side by side, `assets/compare.js`, drawn in the browser
+  `compare.html?r=<country>/<resort>,area/<group>,…` (two to four resorts or linked ski areas side by side, an area's
+  resorts added up as one by `assets/area-totals.js`; `assets/compare.js`, drawn in the browser
   only: today's numbers from `json/index.json`, then each resort's file and history and the ski tiles' `elevations.json`
   for its lifts by type, slopes by difficulty, elevations, steepness and season so far; linked from the resort page's
-  "Compare", the area page's resorts, the table's favourites and the table's "Compare" column: its toggles choose up to
+  and the linked area page's "Compare", the area page's resorts, the table's favourites and the table's "Compare" column: its toggles choose up to
   four resorts, kept in `localStorage` (`compare`) like the favourites, and while any are chosen a bar held at the
   bottom of the window names them, each a link to its page with a × to take it out, and opens the comparison),
   `3d.html?r=<country>/<resort>` (the resort in 3D, as a diorama), `api.html` (the JSON files, for developers: each file, its main fields and an example, then the experimental files
@@ -894,8 +895,11 @@ once a day; its own vector tiles may not be used directly.
   aspects under 50 m are left out; a resort without elevations on either has no entry for it. And `items`: the
   bottom and top (m) of each lift and slope of its details file linked to the map (below), `{"lifts": {<item id>:
   [bottom, top]}, "slopes": {…}}`, on the same lines as `lengths.json`; liftradar-fetcher reads them as the details'
-  `map_bottom_m` and `map_top_m`, apart from the source's `bottom_m` and `top_m`. The comparison page
-  (`assets/compare.js`) reads `lifts` and `runs`; the site doesn't read `items` yet.
+  `map_bottom_m` and `map_top_m`, apart from the source's `bottom_m` and `top_m`. Beside `resorts`, `areas` has the
+  `lifts` and `runs` of each linked ski area by its id, from all its resorts' lines together (`Profile.pool`): their
+  medians can't be had from the resorts' own. The comparison page
+  (`assets/compare.js`) reads `lifts` and `runs`, and until the tiles have an area's, adds up its resorts' without the
+  medians; the site doesn't read `items` yet.
 - `ski/v1/resorts.geojson`: a feature per liftradar resort with lifts there, `id` `<country>/<id>`:
   its outline (the geometry), `point` (`[lon, lat]`, its marker), and `lifts`, `runs` (downhill),
   `km` (of downhill runs drawn as lines) and `areas` (the OpenSkiData areas' names) as OpenSkiData

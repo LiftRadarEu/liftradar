@@ -184,10 +184,10 @@ export function tile(title, value, ...notes) {
   );
 }
 
-// A link to compare the resort with others: the comparison starts with it, and suggests the rest.
-/** @param {{ country: string, id: string }} r */
-export function compareLink(r) {
-  const link = el("a", { class: "pill compare-link", href: comparePage([resortKey(r)]) });
+// A link to compare the resort or linked area with others: the comparison starts with it, and suggests the rest.
+/** @param {string} key resortKey() or areaKey() */
+export function compareLink(key) {
+  const link = el("a", { class: "pill compare-link", href: comparePage([key]) });
   // Two arrows meeting: one to the right above, one to the left below.
   link.innerHTML =
     '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" stroke="currentColor"' +

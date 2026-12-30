@@ -40,7 +40,8 @@ h1 {
   gap: 10px 16px;
   margin-bottom: 4px;
 }
-.title .actions {
+.title .actions,
+.resort-head > .actions {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;

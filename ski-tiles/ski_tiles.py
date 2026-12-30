@@ -405,14 +405,18 @@ def build(args) -> dict:
     digest.update(lift_links.write_lengths(new, map_lengths, args.data_time).encode())
     resort_elevations = lift_links.elevations(tile_lifts)
     print(f"bottom and top of {len(resort_elevations)} resorts")
-    resort_profiles = lift_links.profiles(tile_lifts, tile_runs, full)
+    area_members: dict[str, list[str]] = {}
+    for r in resorts:
+        if r.get("linked_area"):
+            area_members.setdefault(r["linked_area"], []).append(f"{r['country']}/{r['id']}")
+    resort_profiles, area_profiles = lift_links.profiles(tile_lifts, tile_runs, full, area_members)
     print(lift_links.profile_summary(resort_profiles))
     for key, parts in resort_profiles.items():
         resort_elevations.setdefault(key, {}).update(parts)
     for key, items in lift_links.item_ends(item_lines, full).items():
         resort_elevations.setdefault(key, {})["items"] = items
     resort_elevations = dict(sorted(resort_elevations.items()))
-    digest.update(lift_links.write_elevations(new, resort_elevations, args.data_time).encode())
+    digest.update(lift_links.write_elevations(new, resort_elevations, area_profiles, args.data_time).encode())
     # The schema and the attribution go out with the tiles too: a change to either is a new build.
     digest.update(SCHEMA.read_bytes() + ATTRIBUTION.encode())
 

@@ -24,9 +24,18 @@ import {
 import { capitalized, dash, fold, kmPair, matchedAlias, pair, present, resortSearchText } from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton, placeName } from "./home-place.js";
 import { countryName, DATE_LOCALE, LANG, t } from "./i18n.js";
-import { areaPage, comparePage, countryPagePath, LIST_KEY, rememberBack, resortPage } from "./pages.js";
+import {
+  areaKey,
+  areaOf,
+  areaPage,
+  comparePage,
+  countryPagePath,
+  LIST_KEY,
+  rememberBack,
+  resortPage,
+} from "./pages.js";
 import { openTotals, STATUS_LABELS, statusKey } from "./status.js";
-import { chevron, countryMenu, liftLoader, updatedText } from "./widgets.js";
+import { countryMenu, liftLoader, updatedText } from "./widgets.js";
 
 /** @import { EndElevations, HasFilter, RangeFilter } from "./filters.js" */
 
@@ -397,7 +406,7 @@ function row(r) {
     value(t("Fresh"), dash(fresh, " cm"), fresh ? el("span", { class: "fresh" }, `+${fresh} cm`) : dash(fresh, " cm")),
     value(t("Lifts"), pair(r.lifts?.open, r.lifts?.total), openMeter(r.lifts?.open, r.lifts?.total, active)),
     slopesCell(r.slopes, active),
-    el("td", { class: "c-compare" }, compareButton(r)),
+    el("td", { class: "c-compare" }, compareButton(resortKey(r))),
   );
   // The whole row opens the resort's page; the name is the link for keyboards and new tabs. The star and the
   // compare button don't.
@@ -476,10 +485,10 @@ function areaRow(id, group, members) {
     value(t("Fresh"), dash(fresh, " cm"), fresh ? el("span", { class: "fresh" }, `+${fresh} cm`) : dash(fresh, " cm")),
     value(t("Lifts"), pair(s.liftsOpen, s.lifts), openMeter(s.liftsOpen, s.lifts, active)),
     slopes,
-    el("td", { class: "c-compare" }, chevron()),
+    el("td", { class: "c-compare" }, compareButton(areaKey(id))),
   );
   tr.addEventListener("click", (event) => {
-    if (!(/** @type {Element} */ (event.target).closest("a")) && !getSelection()?.toString())
+    if (!(/** @type {Element} */ (event.target).closest("a, button")) && !getSelection()?.toString())
       location.href = areaPage(id);
   });
   return tr;
@@ -811,7 +820,7 @@ onFavoritesChange(() => {
 });
 
 // The resorts chosen to compare, with the list's last column: kept only in this browser like the favourites
-// (localStorage, shared by every language), as "country/id" keys in the order chosen, at most COMPARE_MAX as
+// (localStorage, shared by every language), as "country/id" keys ("area/id" a linked area's) in the order chosen, at most COMPARE_MAX as
 // compare.html takes. While there are any, a bar at the bottom of the window names them, each a link to its page
 // with a × to take it out, and opens compare.html with them.
 const COMPARE_KEY = "compare";
@@ -844,9 +853,8 @@ function toggleCompared(key) {
 
 // The column's button: two arrows meeting, as the resort page's "Compare"; filled while the resort is chosen, and
 // unusable for the others once COMPARE_MAX are.
-/** @param {IndexResort} r */
-function compareButton(r) {
-  const key = resortKey(r);
+/** @param {string} key resortKey() or areaKey() */
+function compareButton(key) {
   const button = el("button", { type: "button", class: "compare-toggle", "data-key": key });
   button.innerHTML =
     '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" stroke="currentColor"' +
@@ -884,7 +892,9 @@ function showCompared() {
   compareChosen.replaceChildren(
     ...keys.map((key) => {
       const r = byKey.get(key);
-      const name = r?.name ?? key;
+      const area = areaOf(key);
+      const name = (area ? areas[area]?.name : r?.name) ?? key;
+      const href = area ? areaPage(area) : r && resortPage(r);
       const remove = el("button", {
         type: "button",
         class: "remove",
@@ -895,7 +905,7 @@ function showCompared() {
         '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 1l8 8M9 1l-8 8" ' +
         'stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
       remove.addEventListener("click", () => toggleCompared(key));
-      return el("li", {}, r ? el("a", { href: resortPage(r) }, name) : el("span", {}, name), remove);
+      return el("li", {}, href ? el("a", { href }, name) : el("span", {}, name), remove);
     }),
   );
   compareBar.hidden = keys.length === 0;
