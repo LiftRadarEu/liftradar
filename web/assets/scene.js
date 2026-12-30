@@ -1773,10 +1773,13 @@ async function diorama({
       firstLabel(map),
     );
   }
+  // Lines at every zoom: over terrain MapLibre takes layers by another zoom than the map's, so where the shapes start
+  // there would be neither.
   addPistes(map, ski, {
     highlight: keys,
     names,
     index,
+    shapes: false,
     minZoom: 0,
     within: new maplibregl.LngLatBounds([box[0], box[1]], [box[2], box[3]]),
   });

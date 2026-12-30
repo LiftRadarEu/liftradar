@@ -479,6 +479,7 @@ h1 {
   display: grid;
   gap: 4px;
   --edge: #fff;
+  --piste: #1f6fd1;
 }
 .legend li {
   display: flex;
@@ -493,6 +494,7 @@ h1 {
 @media (prefers-color-scheme: dark) {
   .legend {
     --edge: #111;
+    --piste: #5b96e0;
   }
 }
 .pin {
@@ -600,6 +602,10 @@ h1 {
   gap: 10px 8px;
   margin-top: 12px;
   font-variant-numeric: tabular-nums;
+}
+/* A lift's or piste's, whose names are longer. */
+.popup .values.wide {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .popup .label {
   margin-bottom: 2px;
