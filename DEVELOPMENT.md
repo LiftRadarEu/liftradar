@@ -943,7 +943,8 @@ length is nearer the slope's wins. A slope's number counts from its name too whe
 ("10-Issental", ref 5), besides the ref, as "2-Länder-Piste" is the Kanzelwand's 12 (since 26.12.2026: 4 more slopes, in 3
 resorts, none lost). The map
 and resort pages load the details of the resorts in view: open lifts and pistes wide on a light edge, closed ones thin and
-dashed, lines without a known status thin and faint, and a green or red dot on each lift station ([Ski map style](#ski-map-style)); the map's options panel then shows a legend. Run it on built tiles
+dashed, lines without a known status thin and faint, and a green or red dot on each lift station ([Ski map style](#ski-map-style)), and from
+zoom 13 the pistes as shapes ([Pistes from close up](#pistes-from-close-up)); the map's options panel then shows a legend. Run it on built tiles
 with `python3 ski-tiles/lift_links.py ../liftradar-data/json ski`.
 
 A piste drawn as an area as well as a line in OSM often has its name and number on the line only. `area_items` gives
@@ -1078,6 +1079,21 @@ has a thin edge from zoom 13 (`ski-run-area-edges`; a black one's is light in da
 further out the two would make a closed piste's dashes look like a solid line. A closed one is paler, as is
 one without a status in a resort with statuses, and an off-piste one is half as strong. Its status is mostly that of the line
 along it (`area_items`, [Ski tiles](#ski-tiles)).
+
+### Pistes from close up
+
+From zoom 13 the site (`assets/ski-wide.js`, not the apps) draws the downhill pistes as shapes instead of lines: a
+piste's area, or a band 30 m wide along its line where it has none. Open ones are filled, closed ones striped, those
+without a known status pale. A line isn't drawn inside an area that is the same piste (its `item` and difficulty); in
+an area of several pistes, which has no status, each is a band on it. Off-piste runs, tunnels and other trails stay
+lines, in copies of the style's layers named `-near`. The 3D page without WebGPU keeps the lines (`shapes: false`).
+
+The shapes are opaque and lie under the hillshading and contours, so the land shows on them while two that overlap stay
+one colour. The base map's paths and small roads go under them, with faint copies above. They are made in the browser
+from the tiles' runs, once the map is near zoom 13. The apps would need the same shapes, and the stripes' images, in
+a version of their own: `ski-style.json` has no place for either.
+
+### The apps and the checks
 
 The apps put their own roads under the first layer whose id starts with `ski-` (and their town names between the
 ski style and the basemap's labels): keep that prefix on every layer. `node scripts/ski-style-check.mjs` (in `npm run check`) checks every name and that the result is a valid

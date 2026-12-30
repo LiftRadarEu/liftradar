@@ -1658,7 +1658,9 @@ async function show() {
       firstLabel(map),
     );
   }
-  addPistes(map, ski, { highlight: KEY, names: new Map([[KEY, r.name]]), index });
+  // Lines at every zoom: over terrain MapLibre takes layers by another zoom than the map's, so where the shapes start
+  // there would be neither.
+  addPistes(map, ski, { highlight: KEY, names: new Map([[KEY, r.name]]), index, shapes: false });
   // The lifts the models draw aren't also lines on the ground; nothing outside the box.
   /** @type {Expression} */
   const ground = ["!", ["in", ["get", "type"], ["literal", AERIAL]]];

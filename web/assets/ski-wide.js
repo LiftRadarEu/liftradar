@@ -1,24 +1,19 @@
-// A PROTOTYPE, only with ?wide=stripes or ?wide=hollow in the page's address: from zoom 13 the pistes without
-// lines, each as its area on the map or, where it has none, as a band about as wide as a piste. Filled when open; when
-// closed striped (`stripes`) or only outlined (`hollow`); pale without a known status. Further out, the lines as ever.
-// Off-piste runs, tunnels and the trails that aren't pistes stay lines.
+// The pistes from zoom 13 (DEVELOPMENT.md "Pistes from close up"): not lines, but each as its area on the map or, where
+// it has none, as a band about as wide as a piste. Filled when open, striped when closed, pale without a known status.
+// Further out, and for off-piste runs, tunnels and the trails that aren't pistes, the lines of assets/ski-style.json. The
+// phone apps read only that file, so they draw lines at every zoom.
 
-const FROM_ZOOM = 13;
+export const FROM_ZOOM = 13;
 const BAND_M = 30;
 const STEP_M = 10; // a line is cut where it enters an area in steps of this length
 const MIN_PIECE_M = 40; // what's left of a line outside its area, when shorter, isn't drawn
 const M_PER_DEG = 111_320;
 
-/** @returns {"stripes" | "hollow" | null} */
-export function wideVariant() {
-  const wide = new URLSearchParams(location.search).get("wide");
-  return wide === "stripes" || wide === "hollow" ? wide : null;
-}
-
 const WIDE = ["all", "@downhill", ["!", "@offPiste"], ["!", "@tunnel"]];
 const FAR_LINES = ["ski-runs-black", "ski-runs-shared", "ski-runs-open", "ski-runs", "ski-runs-dashed"];
 const AREAS = ["ski-run-areas", "ski-run-area-edges"];
-export const WIDE_HOVER = ["ski-wide-pale", "ski-wide-closed", "ski-wide-open"];
+// What the pointer finds, besides the style's own layers: the shapes (open first) and the lines among them.
+export const WIDE_HIT = ["ski-runs-near", "ski-runs-dashed-near", "ski-wide-open", "ski-wide-closed", "ski-wide-pale"];
 
 const edge = { "line-join": "round", "line-cap": "round" };
 const is = (look) => ["==", "@look", look];
@@ -33,11 +28,11 @@ const OPEN_LAND = { light: 0.14, dark: 0 }; // a black one unmixed, or it would 
 const STRIPES_LIGHTER = { light: 0, dark: 0.35 };
 const stripes = (theme, resolved) => `stripes-${theme}-${resolved}`;
 
-/** The style with the prototype's layers in it (assets/ski-style.json's form, its "@names" still in it). */
-export function wideStyle(style, variant, theme) {
+/** The style with the shapes' layers in it (assets/ski-style.json's form, its "@names" still in it). */
+export function wideStyle(style, theme) {
   const layers = [];
   for (const layer of style.layers) {
-    if (layer.id === "ski-lifts-open") layers.push(...wideLayers(variant, theme, style.colors[theme]));
+    if (layer.id === "ski-lifts-open") layers.push(...wideLayers(theme, style.colors[theme]));
     if (![...FAR_LINES, ...AREAS].includes(layer.id)) {
       layers.push(layer);
       continue;
@@ -54,12 +49,12 @@ export function wideStyle(style, variant, theme) {
   return { ...style, layers };
 }
 
-function wideLayers(variant, theme, colors) {
+function wideLayers(theme, colors) {
   const base = { source: "ski-wide", minzoom: FROM_ZOOM, metadata: { "under-relief": true } };
   const colour = "@runColor";
-  // A closed black piste is drawn light in dark mode, as its edge is.
-  /** @type {any[]} */
-  const layers = [
+  // The stripes of each colour; a closed black piste's are light in dark mode, as its edge is.
+  const images = COLOURS.flatMap((c) => [colors[c], stripes(theme, c === "piste-black" ? "piste-black-area-edge" : c)]);
+  return [
     {
       ...base,
       id: "ski-wide-pale",
@@ -77,38 +72,29 @@ function wideLayers(variant, theme, colors) {
       filter: "@closed",
       paint: {
         "fill-color": onLand(theme, "@areaEdge", 0.85),
-        "fill-opacity": ["*", "@fade", variant === "stripes" ? 1 : 0.01],
+        "fill-opacity": "@fade",
       },
     },
-  ];
-  if (variant === "stripes") {
-    const names = COLOURS.flatMap((c) => {
-      const drawn = c === "piste-black" ? "piste-black-area-edge" : c;
-      return [colors[c], stripes(theme, drawn)];
-    });
-    layers.push({
+    {
       ...base,
       id: "ski-wide-stripes",
       type: "fill",
       filter: "@closed",
       paint: {
-        "fill-pattern": ["match", ["to-string", ["to-color", colour]], ...keyed(names), stripes(theme, "piste-other")],
+        "fill-pattern": ["match", ["to-string", ["to-color", colour]], ...keyed(images), stripes(theme, "piste-other")],
         "fill-opacity": "@fade",
       },
-    });
-  }
-  layers.push(
+    },
     {
       ...base,
       id: "ski-wide-closed-edge",
       type: "line",
       filter: "@closed",
-      layout: variant === "stripes" ? edge : { "line-join": "round" },
+      layout: edge,
       paint: {
         "line-color": mixed("@areaEdge", STRIPES_LIGHTER[theme]),
-        "line-opacity": ["*", "@fade", variant === "stripes" ? 0.65 : 0.9],
-        "line-width": variant === "stripes" ? 1 : 1.4,
-        ...(variant === "hollow" && { "line-dasharray": [3, 2] }),
+        "line-opacity": ["*", "@fade", 0.65],
+        "line-width": 1,
       },
     },
     // The open ones' edges under all their fills, so that pistes that meet run into each other.
@@ -148,8 +134,7 @@ function wideLayers(variant, theme, colors) {
       layout: edge,
       paint: { "line-color": "@runCasing", "line-opacity": ["*", "@fade", 0.75], "line-width": 1 },
     },
-  );
-  return layers;
+  ];
 }
 
 // "#1f6fd1" as the style's to-string gives a colour, "rgba(31,111,209,1)", each once.
@@ -286,6 +271,11 @@ function band(line, k) {
   return [...left, ...right.reverse(), left[0]];
 }
 
+// Each line's bands, by how many areas were loaded that could cover it: they are asked for again with every tile and
+// every resort's statuses.
+/** @type {WeakMap<object, { areas: number, rings: number[][][] }>} */
+const bands = new WeakMap();
+
 /**
  * The pistes as shapes. A line isn't drawn inside an area that is the same piste (its `item` and difficulty); one in an
  * area of several pistes, which has no status, is a band on it.
@@ -312,10 +302,13 @@ export function wideFeatures(runs) {
     const covering = (areas.get(same(f)) ?? [])
       .filter(({ box: b }) => b[0] < box[2] && b[2] > box[0] && b[1] < box[3] && b[3] > box[1])
       .map(({ rings }) => rings);
-    const rings = outside(line, covering, k)
-      .map((piece) => band(piece, k))
-      .filter((ring) => ring !== null);
-    for (const ring of rings) {
+    let known = bands.get(f);
+    if (!known || known.areas !== covering.length) {
+      const rings = outside(line, covering, k).map((piece) => band(piece, k));
+      known = { areas: covering.length, rings: rings.filter((ring) => ring !== null) };
+      bands.set(f, known);
+    }
+    for (const ring of known.rings) {
       out.push({
         ...f,
         properties: { ...f.properties, band: true },

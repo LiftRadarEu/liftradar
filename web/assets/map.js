@@ -30,6 +30,7 @@ import { addHomePlace, chosePlace, homePlaceButton } from "./home-place.js";
 import { countryName, LANG, t, viennaTime } from "./i18n.js";
 import { rememberBack, resortPage } from "./pages.js";
 import { addPistes, geometryBounds, loadSki, SKI_MIN_ZOOM, SKI_STATES, skiPoint } from "./ski.js";
+import { WIDE_HIT } from "./ski-wide.js";
 import { dangerName, STATUS_LABELS, statusKey } from "./status.js";
 import { fnuggCredit, updatedText } from "./widgets.js";
 
@@ -280,6 +281,7 @@ function show(map, [index, ski]) {
         "ski-run-names",
         "ski-runs",
         "ski-runs-dashed",
+        ...WIDE_HIT,
       ]
     : [];
   /** @param {import("maplibre-gl").Point} point */

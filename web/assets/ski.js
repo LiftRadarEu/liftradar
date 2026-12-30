@@ -9,7 +9,7 @@ import { loadIndex, resortKey, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
-import { addStripes, dimRoads, WIDE_HOVER, wideFeatures, wideStyle, wideVariant } from "./ski-wide.js";
+import { addStripes, dimRoads, FROM_ZOOM, WIDE_HIT, wideFeatures, wideStyle } from "./ski-wide.js";
 
 /** @typedef {NonNullable<Resort["sled_runs"]>[number]} SledRun */
 
@@ -215,6 +215,7 @@ function skiLabel({ properties: p }) {
 // Resolves once the tiles of the first view are drawn, with the features of every tile loaded (it grows as more load).
 // onStates: called when the statuses of a resort in view have loaded (for a legend). index: the page's, when it has
 // it (otherwise it's loaded here), for which resorts have a details file to ask for.
+// shapes: false for lines at every zoom, without ski-wide.js.
 function skiLayers(
   map,
   ski,
@@ -225,6 +226,7 @@ function skiLayers(
     tips = true,
     onStates = /** @type {(() => void) | null} */ (null),
     index = /** @type {Index | Promise<Index> | null} */ (null),
+    shapes = true,
   } = {},
 ) {
   const empty = { type: "FeatureCollection", features: [] };
@@ -238,22 +240,21 @@ function skiLayers(
   );
   map.setGlobalStateProperty("picked", "");
   const before = firstLabel(map);
-  // The prototype (ski-wide.js), with ?wide= only.
-  const wide = wideVariant();
+  // From close up the pistes are shapes (ski-wide.js), under the map's relief.
   const theme = darkMode() ? "dark" : "light";
-  if (wide) {
+  if (shapes) {
     map.addSource("ski-wide", { type: "geojson", data: empty });
     addStripes(map, ski.style, theme);
     dimRoads(map);
   }
-  for (const layer of skiStyleLayers(wide ? wideStyle(ski.style, wide, theme) : ski.style, minZoom)) {
+  for (const layer of skiStyleLayers(shapes ? wideStyle(ski.style, theme) : ski.style, minZoom)) {
     const relief = layer.metadata?.["under-relief"] && map.getLayer("hillshade") ? "hillshade" : null;
     map.addLayer(layer, relief ?? (layer.metadata?.["above-labels"] ? undefined : before));
   }
   if (tips)
     hoverTip(
       map,
-      ["ski-runs", "ski-runs-dashed", "ski-run-areas", "ski-lifts", "ski-lifts-dashed", ...(wide ? WIDE_HOVER : [])],
+      ["ski-runs", "ski-runs-dashed", "ski-run-areas", "ski-lifts", "ski-lifts-dashed", ...(shapes ? WIDE_HIT : [])],
       skiLabel,
     );
 
@@ -263,9 +264,23 @@ function skiLayers(
   const drawn = new Set();
   const draw = (key) => {
     map.getSource(sources[key]).setData({ type: "FeatureCollection", features: data[key] });
-    if (wide && key === "runs")
-      map.getSource("ski-wide").setData({ type: "FeatureCollection", features: wideFeatures(data.runs) });
+    if (shapes && key === "runs") {
+      shapesOld = true;
+      drawShapes();
+    }
   };
+  // The shapes, only once the map is about where they show, and once for what comes in together.
+  let shapesOld = false;
+  let shapesSoon = 0;
+  const drawShapes = () => {
+    if (!shapesOld || shapesSoon || map.getZoom() < FROM_ZOOM - 0.5) return;
+    shapesSoon = window.setTimeout(() => {
+      shapesSoon = 0;
+      shapesOld = false;
+      map.getSource("ski-wide")?.setData({ type: "FeatureCollection", features: wideFeatures(data.runs) });
+    }, 50);
+  };
+  map.on("zoom", drawShapes);
 
   // Experimental: lifts and pistes linked to a resort's details file get its status (`state`), and the
   // others of a resort with statuses "unknown"; the style draws each by it. They also get its length (`length_m`,
