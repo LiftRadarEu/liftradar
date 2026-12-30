@@ -246,7 +246,8 @@ function skiLayers(
     addStripes(map, ski.style, theme);
   }
   for (const layer of skiStyleLayers(wide ? wideStyle(ski.style, wide, theme) : ski.style, minZoom)) {
-    map.addLayer(layer, layer.metadata?.["above-labels"] ? undefined : before);
+    const relief = layer.metadata?.["under-relief"] && map.getLayer("hillshade") ? "hillshade" : null;
+    map.addLayer(layer, relief ?? (layer.metadata?.["above-labels"] ? undefined : before));
   }
   if (tips)
     hoverTip(

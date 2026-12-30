@@ -23,10 +23,13 @@ export const WIDE_HOVER = ["ski-wide-pale", "ski-wide-closed", "ski-wide-open"];
 const edge = { "line-join": "round", "line-cap": "round" };
 const is = (look) => ["==", "@look", look];
 const COLOURS = ["grey", "piste-green", "piste-blue", "piste-red", "piste-black", "piste-other"];
-// An open piste's fill: its colour, a little lighter, and opaque, as see-through ones add up to a darker colour where
-// two pistes overlap. And a closed one's stripes and edge in dark mode, lighter to stand out from the land.
+// The shapes look see-through but aren't, as see-through ones add up to a darker colour where two pistes overlap: they
+// are opaque, in their colour mixed with the land's, and lie under the map's relief (`under-relief`), whose shading and
+// contours show on them. And a closed one's stripes and edge in dark mode, lighter to stand out from the land.
 const mixed = (colour, share) => ["interpolate", ["linear"], ["*", share, 1], 0, colour, 1, "#fff"];
-const OPEN_LIGHTER = { light: 0.2, dark: 0.06 };
+const LAND = { light: "#f1f2ee", dark: "#3b4562" };
+const onLand = (theme, colour, share) => ["interpolate", ["linear"], ["*", share, 1], 0, colour, 1, LAND[theme]];
+const OPEN_LAND = { light: 0.14, dark: 0 }; // a black one unmixed, or it would be grey
 const STRIPES_LIGHTER = { light: 0, dark: 0.35 };
 const stripes = (theme, resolved) => `stripes-${theme}-${resolved}`;
 
@@ -52,7 +55,7 @@ export function wideStyle(style, variant, theme) {
 }
 
 function wideLayers(variant, theme, colors) {
-  const base = { source: "ski-wide", minzoom: FROM_ZOOM };
+  const base = { source: "ski-wide", minzoom: FROM_ZOOM, metadata: { "under-relief": true } };
   const colour = "@runColor";
   // A closed black piste is drawn light in dark mode, as its edge is.
   /** @type {any[]} */
@@ -62,14 +65,20 @@ function wideLayers(variant, theme, colors) {
       id: "ski-wide-pale",
       type: "fill",
       filter: ["any", is("unknown"), is("")],
-      paint: { "fill-color": colour, "fill-opacity": ["*", "@fade", ["case", is("unknown"), 0.28, 0.6]] },
+      paint: {
+        "fill-color": onLand(theme, colour, ["case", is("unknown"), 0.7, 0.45]),
+        "fill-opacity": "@fade",
+      },
     },
     {
       ...base,
       id: "ski-wide-closed",
       type: "fill",
       filter: "@closed",
-      paint: { "fill-color": "@areaEdge", "fill-opacity": ["*", "@fade", variant === "stripes" ? 0.12 : 0.01] },
+      paint: {
+        "fill-color": onLand(theme, "@areaEdge", 0.85),
+        "fill-opacity": ["*", "@fade", variant === "stripes" ? 1 : 0.01],
+      },
     },
   ];
   if (variant === "stripes") {
@@ -84,7 +93,7 @@ function wideLayers(variant, theme, colors) {
       filter: "@closed",
       paint: {
         "fill-pattern": ["match", ["to-string", ["to-color", colour]], ...keyed(names), stripes(theme, "piste-other")],
-        "fill-opacity": ["*", "@fade", theme === "dark" ? 1 : 0.8],
+        "fill-opacity": "@fade",
       },
     });
   }
@@ -125,7 +134,10 @@ function wideLayers(variant, theme, colors) {
       id: "ski-wide-open",
       type: "fill",
       filter: is("open"),
-      paint: { "fill-color": mixed(colour, OPEN_LIGHTER[theme]), "fill-opacity": "@fade" },
+      paint: {
+        "fill-color": onLand(theme, colour, ["case", "@blackPiste", 0, OPEN_LAND[theme]]),
+        "fill-opacity": "@fade",
+      },
     },
     // Where two areas meet, a thin line between them; not round the bands, which cross each other at every junction.
     {
