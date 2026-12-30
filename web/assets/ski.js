@@ -79,6 +79,56 @@ export const SKI_DIFFICULTIES = {
 // A run's use on the map, the first of these it has; runs with none of them aren't drawn.
 const SKI_USES = ["downhill", "nordic", "skitour", "sled"];
 
+// The length of a line on the map, in metres.
+/** @param {number[][]} c */
+const lineLength = (c) =>
+  c.slice(1).reduce((sum, [lon, lat], i) => {
+    const x = (lon - c[i][0]) * Math.cos((lat * Math.PI) / 180);
+    return sum + Math.hypot(x, lat - c[i][1]) * 111_320;
+  }, 0);
+
+// Whether a lift's or piste's status is one the map could say, and it isn't known (a trail's or a touring route's
+// nobody reports, and a lift out of service says so itself).
+export const statusUnknown = (p) =>
+  !SKI_STATES[p.state] && (p.type ? !p.status || p.status === "operating" : ["downhill", "sled"].includes(p.use));
+
+// What's known of a lift or piste besides its status: `values`, each a name and its value, and `notes`. Its length as
+// the resort gives it, or with "≈" as measured on the map; the rest from OpenStreetMap (`osm`: whether any is). Its
+// odd values (a ride of 18 hours) are left out.
+/** @returns {{ values: [string, string][], notes: string[], osm: boolean }} */
+export function skiFacts(p) {
+  /** @type {[string, string][]} */
+  const values = [];
+  const measured = p.map_length_m ?? p.osm_length_m;
+  if (p.length_m) values.push([t("Length"), `${p.length_m} m`]);
+  else if (measured) values.push([t("Length"), `≈ ${measured} m`]);
+  if (p.bottom != null && p.top != null) values.push([t("Vertical"), `${p.top - p.bottom} m`]);
+  const before = values.length;
+  const within = (v, from, to) => v >= from && v <= to;
+  if (within(p.duration, 20, 3600)) {
+    values.push([t("Ride time"), p.duration < 90 ? `${p.duration} s` : `${Math.round(p.duration / 60)} min`]);
+  }
+  if (within(p.capacity, 50, 10_000)) values.push([t("Capacity"), t("{n} people/h", { n: p.capacity })]);
+  if (SEATED.includes(p.type) && within(p.occupancy, 1, 250)) values.push([t("Seats"), String(p.occupancy)]);
+  const notes = [
+    p.use === "downhill" && GROOMING[p.grooming],
+    p.lit && t("Lit|a piste"),
+    p.heating && t("Heated seats"),
+    p.bubble && t("Weather bubble"),
+  ].filter(Boolean);
+  const osm = values.length > before || notes.length > 0 || Boolean(!p.length_m && !p.map_length_m && p.osm_length_m);
+  return { values, notes, osm };
+}
+const SEATED = ["chair_lift", "gondola", "cable_car", "mixed_lift"];
+const GROOMING = {
+  classic: t("Groomed"),
+  "classic+skating": t("Groomed"),
+  skating: t("Groomed"),
+  scooter: t("Groomed"),
+  mogul: t("Moguls"),
+  backcountry: t("Not groomed"),
+};
+
 // The style's layers with its names ("@ink", "@runColor") replaced by the theme's colours and its
 // definitions, the minZoom of those that start with the pistes (the style's minZoom) set to minZoom.
 function skiStyleLayers(style, minZoom) {
@@ -159,6 +209,8 @@ function skiFeatures(tile, names) {
         sled: use === "sled" ? run.sled : null,
         tunnel: run.tunnel,
         shared: run.shared,
+        grooming: run.grooming,
+        lit: run.lit,
         kind: run.tunnel ? `${kind}, ${t("in a tunnel")}` : kind,
         resort: run.lr && names.get(run.lr),
       }),
@@ -174,6 +226,12 @@ function skiFeatures(tile, names) {
       tunnel: lift.tunnel,
       lr: lift.lr,
       item: lift.item,
+      osm_length_m: Math.round(lineLength(lift.c) / 10) * 10,
+      duration: lift.duration,
+      capacity: lift.capacity,
+      occupancy: lift.occupancy,
+      heating: lift.heating,
+      bubble: lift.bubble,
       kind: [
         SKI_LIFT_TYPES[lift.type] ?? t("Lift"),
         gone ? t("out of service") : "",
@@ -202,6 +260,11 @@ function skiLabel({ properties: p }) {
   if (p.name) box.append(el("div", {}, p.kind));
   if (p.heights) box.append(el("div", {}, p.heights));
   if (SKI_STATES[p.state]) box.append(el("div", {}, capitalized(SKI_STATES[p.state])));
+  else if (statusUnknown(p)) box.append(el("div", {}, t("Status not known")));
+  // Its vertical is in its heights.
+  const { values, notes } = skiFacts(p);
+  const facts = [...values.filter(([name]) => name !== t("Vertical")).map(([name, v]) => `${name}: ${v}`), ...notes];
+  for (const fact of facts) box.append(el("div", {}, fact));
   if (p.resort) box.append(el("div", { class: "sub" }, p.resort));
   return box;
 }
@@ -240,7 +303,7 @@ function skiLayers(
   );
   map.setGlobalStateProperty("picked", "");
   const before = firstLabel(map);
-  // From close up the pistes are shapes (ski-wide.js), under the map's relief.
+  // The pistes are shapes (ski-wide.js), under the map's relief.
   const theme = darkMode() ? "dark" : "light";
   if (shapes) {
     map.addSource("ski-wide", { type: "geojson", data: empty });
@@ -258,6 +321,7 @@ function skiLayers(
       skiLabel,
     );
 
+  /** @type {Record<"runs" | "lifts" | "stations", any[]>} */
   const data = { runs: [], lifts: [], stations: [] };
   const sources = { runs: "ski-runs", lifts: "ski-lifts", stations: "ski-stations" };
   const loaded = new Set();
@@ -365,6 +429,23 @@ function skiLayers(
     }
   };
 
+  // The pistes' lengths on the map (`osm_length_m`), for those whose resort gives none: of all the runs OpenSkiData split
+  // a way into (they share its id), and an area's of the lines of the same name in its resort.
+  const measure = () => {
+    const named = ({ properties: p }) =>
+      p.lr && (p.name || p.ref) ? `${p.lr}|${p.name}|${p.ref}|${p.difficulty}` : null;
+    const sums = new Map();
+    for (const f of data.runs) {
+      if (f.geometry.type !== "LineString") continue;
+      f.metres ??= lineLength(f.geometry.coordinates);
+      for (const key of [f.id, named(f)]) if (key) sums.set(key, (sums.get(key) ?? 0) + f.metres);
+    }
+    for (const f of data.runs) {
+      const metres = sums.get(f.geometry.type === "LineString" ? f.id : named(f));
+      if (metres) f.properties.osm_length_m = Math.round(metres / 10) * 10;
+    }
+  };
+
   const add = (tile) => {
     loadStates(tile);
     loadSled(tile);
@@ -379,6 +460,7 @@ function skiLayers(
         restyle(f);
         data[key].push(f);
       }
+      if (key === "runs") measure();
       draw(key);
     }
   };

@@ -1,7 +1,8 @@
-// The pistes from zoom 13 (DEVELOPMENT.md "Pistes from close up"): not lines, but each as its area on the map or, where
-// it has none, as a band about as wide as a piste. Filled when open, striped when closed, pale without a known status.
-// Further out, and for off-piste runs, tunnels and the trails that aren't pistes, the lines of assets/ski-style.json. The
-// phone apps read only that file, so they draw lines at every zoom.
+// The pistes as shapes (DEVELOPMENT.md "Pistes as shapes"): each as its area on the map or, where it has none, as a
+// band about as wide as a piste. Filled when open, striped when closed, pale without a known status. Further out than
+// zoom 13, where such a band is a few pixels or less, a line of about that width in the same colours, dashed across when
+// closed. Off-piste runs, tunnels and the trails that aren't pistes stay the lines of assets/ski-style.json. The phone
+// apps read only that file, so they draw lines at every zoom.
 
 export const FROM_ZOOM = 13;
 const BAND_M = 30;
@@ -10,10 +11,12 @@ const MIN_PIECE_M = 40; // what's left of a line outside its area, when shorter,
 const M_PER_DEG = 111_320;
 
 const WIDE = ["all", "@downhill", ["!", "@offPiste"], ["!", "@tunnel"]];
-const FAR_LINES = ["ski-runs-black", "ski-runs-shared", "ski-runs-open", "ski-runs", "ski-runs-dashed"];
+const LINES = ["ski-runs-black", "ski-runs-shared", "ski-runs-open", "ski-runs", "ski-runs-dashed"];
 const AREAS = ["ski-run-areas", "ski-run-area-edges"];
 // What the pointer finds, besides the style's own layers: the shapes (open first) and the lines among them.
-export const WIDE_HIT = ["ski-runs-near", "ski-runs-dashed-near", "ski-wide-open", "ski-wide-closed", "ski-wide-pale"];
+export const WIDE_HIT = [
+  ...["open", "closed", "pale"].flatMap((look) => [`ski-wide-${look}`, `ski-far-${look}`, `ski-far-${look}-line`]),
+];
 
 const edge = { "line-join": "round", "line-cap": "round" };
 const is = (look) => ["==", "@look", look];
@@ -32,21 +35,63 @@ const stripes = (theme, resolved) => `stripes-${theme}-${resolved}`;
 export function wideStyle(style, theme) {
   const layers = [];
   for (const layer of style.layers) {
-    if (layer.id === "ski-lifts-open") layers.push(...wideLayers(theme, style.colors[theme]));
-    if (![...FAR_LINES, ...AREAS].includes(layer.id)) {
-      layers.push(layer);
-      continue;
+    if (layer.id === "ski-lifts-open") {
+      const colors = style.colors[theme];
+      layers.push(...farLayers(theme, colors, style.minZoom), ...wideLayers(theme, colors));
     }
-    // Further out as it is; from FROM_ZOOM only what isn't drawn wide.
-    if ((layer.minzoom ?? 0) < FROM_ZOOM) layers.push({ ...layer, maxzoom: FROM_ZOOM });
-    layers.push({
-      ...layer,
-      id: `${layer.id}-near`,
-      minzoom: FROM_ZOOM,
-      filter: ["all", layer.filter, ["!", WIDE]],
-    });
+    // The style's own lines and areas only for what isn't drawn as shapes.
+    const others = [...LINES, ...AREAS].includes(layer.id);
+    layers.push(others ? { ...layer, filter: ["all", layer.filter, ["!", WIDE]] } : layer);
   }
   return { ...style, layers };
+}
+
+// Further out: the areas as from close up, and the lines about as wide as the bands are at FROM_ZOOM, thinner from
+// further away. The areas of a look over its lines, as most areas have a line in them.
+function farLayers(theme, colors, minZoom) {
+  const base = { source: "ski-runs", minzoom: minZoom, maxzoom: FROM_ZOOM, metadata: { "under-relief": true } };
+  /** @param {number | any[]} extra wider by this */
+  const width = (extra = 0) => {
+    const at = (w) => ["+", w, extra];
+    return ["interpolate", ["linear"], ["zoom"], 9, at(2.8), 11, at(3.3), 12, at(3.8), FROM_ZOOM, at(4.6)];
+  };
+  const wide = Object.fromEntries(wideLayers(theme, colors).map((layer) => [layer.id.replace("ski-wide-", ""), layer]));
+  const area = (name) => ({
+    ...wide[name],
+    ...base,
+    id: `ski-far-${name}`,
+    filter: ["all", wide[name].filter, WIDE, ["!", "@isLine"]],
+  });
+  const line = (name, filter, paint, cap = "round") => ({
+    ...base,
+    id: `ski-far-${name}`,
+    type: "line",
+    filter: ["all", filter, WIDE, "@isLine"],
+    layout: { "line-join": "round", "line-cap": cap },
+    paint: { "line-opacity": "@fade", "line-width": width(), ...paint },
+  });
+  const colour = (name) => wide[name].paint["fill-color"];
+  return [
+    line("pale-line", wide.pale.filter, { "line-color": colour("pale") }),
+    area("pale"),
+    line("closed-line", "@closed", { "line-color": colour("closed") }),
+    line(
+      "closed-dashes",
+      "@closed",
+      { "line-color": mixed("@areaEdge", STRIPES_LIGHTER[theme]), "line-dasharray": [0.6, 0.9] },
+      "butt",
+    ),
+    area("closed"),
+    area("stripes"),
+    area("closed-edge"),
+    area("open-edge"),
+    line("open-line-edge", is("open"), {
+      "line-color": wide["open-edge"].paint["line-color"],
+      "line-width": width(["case", ["has", "shared"], 3, 1.6]),
+    }),
+    line("open-line", is("open"), { "line-color": colour("open") }),
+    area("open"),
+  ];
 }
 
 function wideLayers(theme, colors) {

@@ -603,6 +603,10 @@ h1 {
   margin-top: 12px;
   font-variant-numeric: tabular-nums;
 }
+/* A lift's or piste's, whose names are longer. */
+.popup .values.wide {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
 .popup .label {
   margin-bottom: 2px;
   color: var(--muted);

@@ -29,7 +29,16 @@ import { capitalized, dash, fold, kmPair, pair } from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton } from "./home-place.js";
 import { countryName, LANG, t, viennaTime } from "./i18n.js";
 import { rememberBack, resortPage } from "./pages.js";
-import { addPistes, geometryBounds, loadSki, SKI_MIN_ZOOM, SKI_STATES, skiPoint } from "./ski.js";
+import {
+  addPistes,
+  geometryBounds,
+  loadSki,
+  SKI_MIN_ZOOM,
+  SKI_STATES,
+  skiFacts,
+  skiPoint,
+  statusUnknown,
+} from "./ski.js";
 import { WIDE_HIT } from "./ski-wide.js";
 import { dangerName, STATUS_LABELS, statusKey } from "./status.js";
 import { fnuggCredit, updatedText } from "./widgets.js";
@@ -189,27 +198,25 @@ function skiPopup(p, r, openResort) {
     head.append(
       el("span", { class: "status-pill status-badge", "data-status": state }, capitalized(SKI_STATES[p.state])),
     );
+  } else if (statusUnknown(p)) {
+    head.append(el("span", { class: "status-pill status-badge", "data-status": "no_report" }, t("Status not known")));
   }
   const content = el("div", { class: "popup" }, head);
   const what = [p.name && p.ref !== p.name ? p.ref : "", p.kind].filter(Boolean).join(" · ");
   content.append(el("div", { class: "where" }, what));
-  // Its length as the resort gives it, or with "≈" as measured on the map; its vertical from the map's elevations.
-  const values = [];
-  const length = p.length_m ? `${p.length_m} m` : p.map_length_m ? `≈ ${p.map_length_m} m` : "";
-  if (length) values.push([t("Length"), length]);
-  if (p.bottom != null && p.top != null) {
-    values.push([t("Vertical"), `${p.top - p.bottom} m`]);
-    content.append(el("div", { class: "where" }, `${p.bottom} → ${p.top} m`));
-  }
+  if (p.bottom != null && p.top != null) content.append(el("div", { class: "where" }, `${p.bottom} → ${p.top} m`));
+  const { values, notes, osm } = skiFacts(p);
+  if (notes.length) content.append(el("div", { class: "where" }, notes.join(" · ")));
   if (values.length) {
     content.append(
       el(
         "div",
-        { class: "values" },
+        { class: "values wide" },
         ...values.map(([label, value]) => el("div", {}, el("div", { class: "label" }, label), el("b", {}, value))),
       ),
     );
   }
+  if (osm) content.append(el("div", { class: "foot" }, t("Details from OpenStreetMap")));
   if (r) {
     const resort = el("button", { class: "action", type: "button" }, r.name);
     resort.addEventListener("click", () => openResort(r));
