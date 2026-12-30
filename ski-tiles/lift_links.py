@@ -907,11 +907,11 @@ def area_items(runs: list[dict]) -> int:
         item = max((k for k in found if k), key=lambda k: found[k], default=None)
         if (
             item
+            and item != area.get("item")
             and found[item] >= AREA_SHARE * sum(found.values())
             and found[item] >= AREA_ALONG * metres([west, south], [east, north])
         ):
-            if item != area.get("item"):
-                given[i] = item
+            given[i] = item
     for i, item in given.items():
         areas[i]["item"] = item
     return len(given)
