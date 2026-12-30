@@ -9,6 +9,7 @@ import { loadIndex, resortKey, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
+import { addStripes, WIDE_HOVER, wideFeatures, wideStyle, wideVariant } from "./ski-wide.js";
 
 /** @typedef {NonNullable<Resort["sled_runs"]>[number]} SledRun */
 
@@ -237,16 +238,32 @@ function skiLayers(
   );
   map.setGlobalStateProperty("picked", "");
   const before = firstLabel(map);
-  for (const layer of skiStyleLayers(ski.style, minZoom)) {
+  // The prototype (ski-wide.js), with ?wide= only.
+  const wide = wideVariant();
+  const theme = darkMode() ? "dark" : "light";
+  if (wide) {
+    map.addSource("ski-wide", { type: "geojson", data: empty });
+    addStripes(map, ski.style, theme);
+  }
+  for (const layer of skiStyleLayers(wide ? wideStyle(ski.style, wide, theme) : ski.style, minZoom)) {
     map.addLayer(layer, layer.metadata?.["above-labels"] ? undefined : before);
   }
-  if (tips) hoverTip(map, ["ski-runs", "ski-runs-dashed", "ski-run-areas", "ski-lifts", "ski-lifts-dashed"], skiLabel);
+  if (tips)
+    hoverTip(
+      map,
+      ["ski-runs", "ski-runs-dashed", "ski-run-areas", "ski-lifts", "ski-lifts-dashed", ...(wide ? WIDE_HOVER : [])],
+      skiLabel,
+    );
 
   const data = { runs: [], lifts: [], stations: [] };
   const sources = { runs: "ski-runs", lifts: "ski-lifts", stations: "ski-stations" };
   const loaded = new Set();
   const drawn = new Set();
-  const draw = (key) => map.getSource(sources[key]).setData({ type: "FeatureCollection", features: data[key] });
+  const draw = (key) => {
+    map.getSource(sources[key]).setData({ type: "FeatureCollection", features: data[key] });
+    if (wide && key === "runs")
+      map.getSource("ski-wide").setData({ type: "FeatureCollection", features: wideFeatures(data.runs) });
+  };
 
   // Experimental: lifts and pistes linked to a resort's details file get its status (`state`), and the
   // others of a resort with statuses "unknown"; the style draws each by it. They also get its length (`length_m`,
