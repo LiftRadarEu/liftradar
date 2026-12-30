@@ -213,7 +213,8 @@ function skiLabel({ properties: p }) {
 // outlines go in the source "ski-areas" and their links in "ski-links" (the map page fills them).
 // Resolves once the tiles of the first view are drawn, with the features of every tile loaded (it grows as more load).
 // onStates: called when the statuses of a resort in view have loaded (for a legend). index: the page's, when it has
-// it (otherwise it's loaded here), for which resorts have a details file to ask for.
+// it (otherwise it's loaded here), for which resorts have a details file to ask for. within: the tiles of these bounds,
+// all at once, whatever the zoom and the view (the 3D page's diorama, seen whole from afar).
 function skiLayers(
   map,
   ski,
@@ -224,6 +225,7 @@ function skiLayers(
     tips = true,
     onStates = /** @type {(() => void) | null} */ (null),
     index = /** @type {Index | Promise<Index> | null} */ (null),
+    within = /** @type {import("maplibre-gl").LngLatBounds | null} */ (null),
   } = {},
 ) {
   const empty = { type: "FeatureCollection", features: [] };
@@ -350,11 +352,11 @@ function skiLayers(
   };
   const update = () => {
     const fetches = [];
-    if (map.getZoom() < minZoom) return fetches;
-    const bounds = map.getBounds();
+    if (!within && map.getZoom() < minZoom) return fetches;
+    const bounds = within ?? map.getBounds();
     const [x0, y0] = tileOf([bounds.getWest(), bounds.getNorth()]);
     const [x1, y1] = tileOf([bounds.getEast(), bounds.getSouth()]);
-    if ((x1 - x0 + 1) * (y1 - y0 + 1) > 16) return fetches;
+    if (!within && (x1 - x0 + 1) * (y1 - y0 + 1) > 16) return fetches;
     for (let x = x0; x <= x1; x++) {
       for (let y = y0; y <= y1; y++) {
         const path = `${x}/${y}`;
