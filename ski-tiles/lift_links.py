@@ -879,8 +879,9 @@ def box_of(points: list) -> tuple[float, float, float, float]:
 def area_items(runs: list[dict]) -> int:
     """Give a piste drawn as an area the `item` of the line along it, so both are drawn by one status: OSM often has
     a piste as both, with the name and number on the line only. The line is of the area's resort and difficulty, and
-    clearly its piste: a bowl with several pistes across it keeps none. Last, after the measuring, which is of what
-    `link` found. Returns how many areas got one."""
+    clearly its piste: a bowl with several pistes across it gets none. It goes before the item `link` found by the
+    area's own name, which can be a neighbour's piste with that number (Kotelnica's closed 2c was drawn open). Last, after the measuring, which is of what
+    `link` found. Returns how many areas got one, or another."""
     lines = defaultdict(list)  # by resort
     areas = []
     for f in runs:
@@ -889,7 +890,7 @@ def area_items(runs: list[dict]) -> int:
         if f.get("c"):
             if not from_relation(f):  # its members are runs too
                 lines[f["lr"]].append((box_of(f["c"]), f))
-        elif f.get("poly") and not f.get("item"):
+        elif f.get("poly"):
             areas.append(f)
     given = {}
     for i, area in enumerate(areas):
@@ -906,6 +907,7 @@ def area_items(runs: list[dict]) -> int:
         item = max((k for k in found if k), key=lambda k: found[k], default=None)
         if (
             item
+            and item != area.get("item")
             and found[item] >= AREA_SHARE * sum(found.values())
             and found[item] >= AREA_ALONG * metres([west, south], [east, north])
         ):
