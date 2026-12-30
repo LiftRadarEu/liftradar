@@ -1,5 +1,4 @@
-// 3d.html?r=<country>/<id>: the resort in 3D; ?g=<group>: a linked ski area (json/groups.json) as one, by the engine
-// alone. Drawn by liftradar-engine (DEVELOPMENT.md "3D engine",
+// 3d.html?r=<country>/<id>: the resort in 3D; ?g=<group>: a linked ski area (json/groups.json) as one. Drawn by liftradar-engine (DEVELOPMENT.md "3D engine",
 // docs/3d-engine-plan.md) where the browser has WebGPU: the realistic map, every lift as what it is.
 // Elsewhere, or when the engine can't load, as a diorama: a box around it cut out of Mapterhorn's
 // terrain and floating on the page's background, with its own pistes draped on it, and the lifts as simple models drawn by three.js
@@ -820,7 +819,7 @@ function carrierModel(kind, seats, lift) {
 }
 
 // three.js in MapLibre's WebGL context, sharing its depth with the terrain.
-function liftLayer(map, lifts, origin, elevation, tunnels = []) {
+function liftLayer(map, lifts, origin, elevation, tunnels = [], carriersFrom = 0) {
   let scene;
   let camera;
   let renderer;
@@ -948,13 +947,16 @@ function liftLayer(map, lifts, origin, elevation, tunnels = []) {
       }
     },
     render(_, args) {
-      if (animate.on) this.place(performance.now() / 1000);
+      const near = map.getZoom() >= carriersFrom;
+      for (const { mesh } of moving) mesh.visible = near;
+      const move = animate.on && near;
+      if (move) this.place(performance.now() / 1000);
       camera.projectionMatrix = new THREE.Matrix4()
         .fromArray(args.defaultProjectionData.mainMatrix)
         .multiply(transform);
       renderer.resetState();
       renderer.render(scene, camera);
-      if (animate.on) map.triggerRepaint();
+      if (move) map.triggerRepaint();
     },
     onRemove() {
       moving = [];
@@ -1498,8 +1500,8 @@ const engineHints = () => [
 ];
 
 /**
- * A linked ski area as one, all its resorts' lifts and slopes. By the engine alone: where it can't be drawn, the ways
- * to its resorts' own 3D maps, which can.
+ * A linked ski area as one, all its resorts' lifts and slopes: by the engine, or as a diorama; where neither can be
+ * drawn, the ways to its resorts' own 3D maps.
  * @param {string} id
  */
 async function showArea(id) {
@@ -1520,19 +1522,66 @@ async function showArea(id) {
     el("ul", { class: "area-members" }, ...members.map((r) => el("li", {}, el("a", { href: path(r) }, r.name))));
   const key = resortKey(members[0]);
   const engine = await mountEngine(section, key, index, { name: group.name, resorts: group.members });
-  sceneLoader.remove();
   if (!engine) {
-    showInfo(
-      liftCount,
-      el("p", {}, t("This browser can't draw the whole area in 3D. Its resorts one by one:")),
-      list((r) => `3d.html?r=${resortKey(r)}`),
-      links,
-    );
+    try {
+      const ski = await loadSki();
+      const outlines = members.flatMap((r) => ski?.resorts.get(resortKey(r)) ?? []);
+      if (!ski || !outlines.length) throw new Error(id);
+      const { lifts, tunnels } = await liftsAround(ski, outlines);
+      const { animate, reset, hints } = dioramaControls(false);
+      showInfo(liftCount, list(resortPage), ...hints, links);
+      // On a phone the panel, longer than a resort's, would cover the model: folded to its title.
+      const panel = /** @type {HTMLDetailsElement} */ (document.getElementById("panel"));
+      if (matchMedia("(max-width: 600px)").matches) panel.open = false;
+      const names = new Map(members.map((r) => [resortKey(r), r.name]));
+      await diorama({ ski, index, names, outlines, lifts, tunnels, animate, reset, carriersFrom: AREA_CARRIERS_ZOOM });
+    } catch (error) {
+      console.warn("Diorama:", error);
+      sceneLoader.remove();
+      showInfo(
+        liftCount,
+        el("p", {}, t("This browser can't draw the whole area in 3D. Its resorts one by one:")),
+        list((r) => `3d.html?r=${resortKey(r)}`),
+        links,
+      );
+    }
     return;
   }
+  sceneLoader.remove();
   engineControls(section, engine);
   showInfo(liftCount, list(resortPage), ...engineHints(), links);
   section.append(engineCreditsControl(section));
+}
+
+/** The zoom from which a linked area's cabins and chairs are drawn: thousands of them, specks from further out. */
+const AREA_CARRIERS_ZOOM = 12.5;
+
+/** The box round resorts' outlines. @param {{ geometry: any }[]} outlines */
+function outlineBounds(outlines) {
+  const bounds = new maplibregl.LngLatBounds();
+  for (const { geometry } of outlines) bounds.extend(geometryBounds(geometry));
+  return bounds;
+}
+
+/** The lifts and tunnels round resorts' outlines, with a margin for the lifts that leave them, and the neighbours. */
+function liftsAround(ski, outlines, bounds = outlineBounds(outlines)) {
+  const sw = bounds.getSouthWest();
+  const ne = bounds.getNorthEast();
+  return liftsIn(ski, new maplibregl.LngLatBounds([sw.lng - 0.03, sw.lat - 0.02], [ne.lng + 0.03, ne.lat + 0.02]));
+}
+
+/** The diorama's controls and how to turn it, for the info box. @param {boolean} moving whether its lifts move at first */
+function dioramaControls(moving) {
+  const animate = el("input", { type: "checkbox", ...(moving ? { checked: "" } : {}) });
+  const reset = el("button", { type: "button", class: "reset" }, t("Back to the start view"));
+  const hint = t(
+    "Drag to turn the model; right-drag or Shift-drag to move it; scroll or pinch to zoom. On a phone: one finger turns it, two move and zoom it.",
+  );
+  return {
+    animate,
+    reset,
+    hints: [el("p", { class: "hint" }, hint), el("label", {}, animate, t("Moving lifts")), reset],
+  };
 }
 
 async function show() {
@@ -1548,13 +1597,12 @@ async function show() {
   if (!r || !ski) throw new Error(KEY);
   const area = ski.resorts.get(KEY);
   const center = skiPoint(r, ski);
-  const bounds = area ? geometryBounds(area.geometry) : new maplibregl.LngLatBounds(center, center);
-  // A margin for the lifts that leave the outline, and the neighbours around it.
-  const sw = bounds.getSouthWest();
-  const ne = bounds.getNorthEast();
-  const margin = new maplibregl.LngLatBounds([sw.lng - 0.03, sw.lat - 0.02], [ne.lng + 0.03, ne.lat + 0.02]);
-  const { lifts, tunnels: allTunnels } = await liftsIn(ski, margin);
-  const own = lifts.filter((l) => l.lr === KEY);
+  const outlines = area ? [area] : [];
+  const { lifts, tunnels } = await liftsAround(
+    ski,
+    outlines,
+    area ? undefined : new maplibregl.LngLatBounds(center, center),
+  );
 
   document.getElementById("updated").textContent = updatedText(index);
   document.getElementById("title").textContent = r.name;
@@ -1583,28 +1631,44 @@ async function show() {
     section.append(engineCreditsControl(section));
     return;
   }
-  const animate = el("input", { type: "checkbox", checked: "" });
-  const reset = el("button", { type: "button", class: "reset" }, t("Back to the start view"));
-  showInfo(
-    summary(),
-    liftCount(),
-    el(
-      "p",
-      { class: "hint" },
-      t(
-        "Drag to turn the model; right-drag or Shift-drag to move it; scroll or pinch to zoom. On a phone: one finger turns it, two move and zoom it.",
-      ),
-    ),
-    el("label", {}, animate, t("Moving lifts")),
-    reset,
-    links(),
-  );
+  const { animate, reset, hints } = dioramaControls(true);
+  showInfo(summary(), liftCount(), ...hints, links());
+  await diorama({ ski, index, names: new Map([[KEY, r.name]]), outlines, lifts, tunnels, center, animate, reset });
+}
 
+/**
+ * The diorama of one resort, or of a linked area's: the box round them on their terrain, their pistes and lifts.
+ * @param {object} o
+ * @param {any} o.ski loadSki's
+ * @param {Index} o.index
+ * @param {Map<string, string>} o.names the resorts' names, by key
+ * @param {any[]} o.outlines their features in the ski tiles
+ * @param {any[]} o.lifts round them, the neighbours' too
+ * @param {any[]} o.tunnels
+ * @param {[number, number]} [o.center] for a resort without an outline or lifts
+ * @param {HTMLInputElement} o.animate
+ * @param {HTMLElement} o.reset
+ * @param {number} [o.carriersFrom] the zoom from which the cabins and chairs are drawn
+ */
+async function diorama({
+  ski,
+  index,
+  names,
+  outlines,
+  lifts,
+  tunnels: allTunnels,
+  center,
+  animate,
+  reset,
+  carriersFrom,
+}) {
+  const keys = [...names.keys()];
+  const own = lifts.filter((l) => names.has(l.lr));
   // Centred on the area (or the lifts), not on the resort's point at its bottom station.
   const extent = new maplibregl.LngLatBounds();
-  if (area) extent.extend(bounds);
+  if (outlines.length) extent.extend(outlineBounds(outlines));
   for (const lift of own.length ? own : lifts) for (const c of lift.c) extent.extend([c[0], c[1]]);
-  if (extent.isEmpty()) extent.extend(center);
+  if (extent.isEmpty() && center) extent.extend(center);
   const middle = extent.getCenter().toArray();
   // The diorama's box: the area with a margin, its base well under the lowest station.
   const padLon = Math.max(0.008, (extent.getEast() - extent.getWest()) * 0.12);
@@ -1616,11 +1680,11 @@ async function show() {
     extent.getNorth() + padLat,
   ];
   const inBox = ([lon, lat]) => lon >= box[0] && lon <= box[2] && lat >= box[1] && lat <= box[3];
-  // Only this resort's lifts and pistes: the neighbours' would stand on the edge, or in the air.
-  const shown = lifts.filter((lift) => lift.lr === KEY && lift.c.every(inBox));
+  // Only their own lifts and pistes: the neighbours' would stand on the edge, or in the air.
+  const shown = own.filter((lift) => lift.c.every(inBox));
   const lowest = Math.min(...shown.flatMap((lift) => lift.c.map((c) => c[2] ?? Infinity)));
   registerDiorama(box, Math.max(0, (Number.isFinite(lowest) ? lowest : 1000) - 400));
-  const tunnels = allTunnels.filter((run) => run.lr === KEY && run.c.every(inBox));
+  const tunnels = allTunnels.filter((run) => names.has(run.lr) && run.c.every(inBox));
   const elevation = groundAlong([...shown, ...tunnels]);
   const corners = [
     [box[0], box[1]],
@@ -1697,8 +1761,8 @@ async function show() {
       "text-halo-width": 1.2,
     },
   });
-  if (area) {
-    map.addSource("area", { type: "geojson", data: area });
+  if (outlines.length) {
+    map.addSource("area", { type: "geojson", data: { type: "FeatureCollection", features: outlines } });
     map.addLayer(
       {
         id: "area",
@@ -1711,7 +1775,16 @@ async function show() {
   }
   // Lines at every zoom: over terrain MapLibre takes layers by another zoom than the map's, so where the shapes start
   // there would be neither.
-  addPistes(map, ski, { highlight: KEY, names: new Map([[KEY, r.name]]), index, shapes: false });
+  addPistes(map, ski, {
+    highlight: keys,
+    names,
+    index,
+    shapes: false,
+    minZoom: 0,
+    within: new maplibregl.LngLatBounds([box[0], box[1]], [box[2], box[3]]),
+  });
+  /** @type {Expression} */
+  const theirs = ["in", ["get", "lr"], ["literal", keys]];
   // The lifts the models draw aren't also lines on the ground; nothing outside the box.
   /** @type {Expression} */
   const ground = ["!", ["in", ["get", "type"], ["literal", AERIAL]]];
@@ -1729,16 +1802,17 @@ async function show() {
     const filter = /** @type {Expression | undefined} */ (map.getFilter(id));
     const lift = map.getLayer(id)?.source !== "ski-runs";
     /** @type {Expression} */
-    const mine = ["all", ["==", ["get", "lr"], KEY], within];
+    const mine = ["all", theirs, within];
     /** @type {Expression} */
     const extra = lift && id !== "ski-lift-names" ? ["all", ground, mine] : mine;
     map.setFilter(id, filter ? ["all", filter, extra] : extra);
   }
   // Pistes drawn as areas: "within" only takes points and lines, so by resort alone.
   for (const id of areaLayers) {
-    map.setFilter(id, ["all", /** @type {Expression} */ (map.getFilter(id)), ["==", ["get", "lr"], KEY]]);
+    map.setFilter(id, ["all", /** @type {Expression} */ (map.getFilter(id)), theirs]);
   }
-  const layer = liftLayer(map, shown, middle, await elevation, tunnels);
+  const layer = liftLayer(map, shown, middle, await elevation, tunnels, carriersFrom);
+  layer.animate.on = animate.checked;
   map.addLayer(layer, firstLabel(map));
   animate.addEventListener("change", () => {
     layer.animate.on = animate.checked;

@@ -1209,8 +1209,9 @@ one classic script (`scripts/bundle.mjs`), without MapLibre. `translate.mjs` giv
 module it imports, in `window.STRINGS`, before its module.
 
 `3d.html`'s module is `assets/scene.js`. `3d.html?g=<group>` is a linked ski area as one, every lift and slope of its
-resorts, by the engine alone (its `area`, from 0.10.0): a browser without WebGPU gets the links to the resorts' own 3D
-maps instead of a diorama. `3d.html?r=<country>/<resort>` is one resort. Where the browser
+resorts, by the engine (its `area`, from 0.10.0) or as one diorama, whose cabins and chairs are drawn from zoom 12.5 only
+and stand still at first (there are thousands of them); where neither can be drawn, it links the resorts' own 3D
+maps. `3d.html?r=<country>/<resort>` is one resort. Where the browser
 has WebGPU it draws the resort with liftradar-engine (see "3D engine"): the realistic map from the
 Terrain Tiles' elevation (or the resort's own terrain pack, [below](#terrain-packs)) and this site's ski tiles, every lift as what it is, the villages round it with
 their houses, roads and names, and the huts and restaurants along the pistes (OpenFreeMap's tiles, the engine
