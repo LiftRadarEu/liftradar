@@ -2,15 +2,16 @@
 // map (with the resorts around it) and its history (key numbers of past runs), with resort-hours.js, resort-lists.js,
 // resort-map.js, resort-weather.js and resort-timeline.js; this file shows the resort (show(), at the end).
 
+import { areaStrip } from "./area-strip.js";
 import { chart } from "./chart.js";
 import { historyPath, loadGroups, loadIndex, resortKey, resortPath } from "./data.js";
 import { closeOnOutside, el } from "./dom.js";
 import { favoriteButton } from "./favorites.js";
 import { kmPair, number, pair, present } from "./format.js";
-import { countryName, DATE_LOCALE, dateFormat, LANG, t, viennaTime } from "./i18n.js";
+import { countryName, DATE_LOCALE, LANG, t, viennaTime } from "./i18n.js";
 import { areaPage, backLink, countryPagePath, moveTo, resortOnMap, resortPage } from "./pages.js";
 import { hoursCard, sledCard } from "./resort-hours.js";
-import { breakdown, label, listsDrawn, stations } from "./resort-lists.js";
+import { breakdown, label, stations } from "./resort-lists.js";
 import { mapItemsReady, resortMap } from "./resort-map.js";
 import { liftsCard, timelineCard } from "./resort-timeline.js";
 import { defaultPoint, weatherCard, weekSnow } from "./resort-weather.js";
@@ -24,7 +25,19 @@ import {
   snowCondition,
   statusKey,
 } from "./status.js";
-import { compareLink, fnuggCredit, liftLoader, memberSummary, meter, sourceItem, tile } from "./widgets.js";
+import {
+  chevron,
+  compareLink,
+  fnuggCredit,
+  LEDE_TIME,
+  lede,
+  liftLoader,
+  linkedTile,
+  memberSummary,
+  meter,
+  sourceItem,
+  tile,
+} from "./widgets.js";
 // The header's pin ("My region"), on every page.
 import "./home-place.js";
 
@@ -105,18 +118,20 @@ function elevationFallback(root, details) {
 
 // The lifts' and slopes' tiles lead to their counts by type and difficulty (the breakdown card, id="breakdown"): the
 // whole tile is the link, this its text. By the page's own address: the page's <base> is its language's folder.
-/** @param {Resort} r @param {string} text */
-const toBreakdown = (r, text) =>
-  el(
-    "a",
-    { class: "tile-link", href: `${resortPage(r)}#breakdown` },
-    text,
-    el("span", { "aria-hidden": "true" }, " ↓"),
-  );
+/** @param {Resort} r @param {string} text @param {string} [to] */
+const toBreakdown = (r, text, to = "breakdown") =>
+  el("a", { class: "tile-link", href: `${resortPage(r)}#${to}` }, el("span", { class: "sr-only" }, text), chevron());
 
 // Filled with the change since yesterday once the history is in (sinceYesterday()).
 /** @param {"lifts" | "slopes"} key */
 const deltaSlot = (key) => el("span", { class: "delta", "data-delta": key });
+
+// A tile's note with the change since yesterday after it (empty until the history is in).
+/** @param {string | null} text @param {HTMLElement | null} slot */
+function noteWith(text, slot) {
+  if (!slot) return text;
+  return el("div", { class: "note" }, text ?? "", slot);
+}
 
 /** @param {Resort} r */
 function tiles(r) {
@@ -151,7 +166,7 @@ function tiles(r) {
     el(
       "div",
       { class: "tiles key", style: `--chars:${Math.max(liftsText.length, slopesText.length)}` },
-      linked(
+      linkedTile(
         tile(
           t("Lifts"),
           liftsText,
@@ -160,7 +175,7 @@ function tiles(r) {
         ),
         r.lifts_by_type ? toBreakdown(r, t("By type")) : null,
       ),
-      linked(
+      linkedTile(
         tile(
           t("Slopes"),
           slopesText,
@@ -174,7 +189,7 @@ function tiles(r) {
             active ? deltaSlot("slopes") : null,
           ),
         ),
-        r.slopes_by_difficulty ? toBreakdown(r, t("By difficulty")) : null,
+        r.slopes_by_difficulty ? toBreakdown(r, t("By difficulty"), "slopes") : null,
       ),
     ),
     el(
@@ -190,20 +205,6 @@ function tiles(r) {
       tile(t("Avalanche danger"), danger, avalanche?.region),
     ),
   );
-}
-
-// A tile's note with the change since yesterday after it (empty until the history is in).
-/** @param {string | null} text @param {HTMLElement | null} slot */
-function noteWith(text, slot) {
-  if (!slot) return text;
-  return el("div", { class: "note" }, text ?? "", slot);
-}
-/** @param {HTMLElement} tile @param {HTMLElement | null} link */
-function linked(tile, link) {
-  if (!link) return tile;
-  tile.classList.add("linked");
-  tile.prepend(link);
-  return tile;
 }
 
 // A closed resort: rather than tiles of dashes and zeros (no depths are shown for it, its counts are 0), what's
@@ -388,7 +389,7 @@ function summary(r, checked) {
           snow?.fresh_cm ? t("{cm} cm of fresh snow", { cm: snow.fresh_cm }) : null,
         ].filter((f) => f !== null)
       : [];
-  const values = { time: "\u0001", name: r.name, facts: new Intl.ListFormat(LANG).format(facts) };
+  const values = { time: LEDE_TIME, name: r.name, facts: new Intl.ListFormat(LANG).format(facts) };
   const text =
     status === "open"
       ? facts.length
@@ -397,22 +398,7 @@ function summary(r, checked) {
       : status === "closed"
         ? t("As of {time}, {name} is closed.", values)
         : t("As of {time}, {name} has no current report.", values);
-  // The time in words, in the page's language (English as in Britain), with its time zone.
-  const time = el(
-    "time",
-    { datetime: checked },
-    dateFormat(LANG === "en" ? "en-GB" : LANG, {
-      timeZone: "Europe/Vienna",
-      day: "numeric",
-      month: "long",
-      year: "numeric",
-      hour: "2-digit",
-      minute: "2-digit",
-      timeZoneName: "short",
-    }).format(new Date(checked)),
-  );
-  const [before, after = ""] = text.split("\u0001");
-  return el("p", { class: "lede" }, before, time, after);
+  return lede(text, checked);
 }
 
 /** @param {Resort} r */
@@ -481,7 +467,7 @@ function header(r) {
                 )
               : "",
             favoriteButton(r, true),
-            compareLink(r),
+            compareLink(resortKey(r)),
           ),
         ),
         // The other names it's searched by: a search for "Planai" that found Schladming says why.
@@ -636,24 +622,26 @@ function sources(r) {
   return parts.length ? el("section", { class: "card data" }, el("h2", {}, t("Sources")), ...parts) : null;
 }
 
-// The groups the resort is in, from its linked_area and ski_region: a card for each, under the map, with the
-// group's name and the other members, by name, status and the line of numbers from the index, each to its own
+// The groups the resort is in, from its linked_area and ski_region. The linked area: its resorts side by side over the
+// page (area-strip.js), in stripBox. The ski region: a card under the map, with the group's name and the other members, by name, status and the line of numbers from the index, each to its own
 // page, with its flag when it is in another country than most of the group; the open ones first.
-// Resolves to how many cards it drew.
-/** @param {Resort} r @param {HTMLElement} container @returns {Promise<number>} */
-async function groupCards(r, container) {
+// Resolves to how many of them it drew.
+/** @param {Resort} r @param {HTMLElement} container @param {HTMLElement} stripBox @returns {Promise<number>} */
+async function groupCards(r, container, stripBox) {
   if (!r.linked_area && !r.ski_region) {
     container.remove();
+    stripBox.remove();
     return 0;
   }
   const [groups, index] = await Promise.all([loadGroups(), loadIndex().catch(() => null)]);
   /** @type {Map<string, IndexResort>} */
   const resorts = new Map((index?.resorts ?? []).map((x) => [resortKey(x), x]));
+  const area = r.linked_area ? groups[r.linked_area] : undefined;
+  if (area && r.linked_area && resorts.size)
+    stripBox.replaceWith(areaStrip(r.linked_area, area, resorts, resortKey(r)));
+  else stripBox.remove();
   /** @type {[string | undefined, string, string][]} */
-  const wanted = [
-    [r.linked_area, t("Linked ski area"), t("Linked resorts")],
-    [r.ski_region, t("Ski region"), t("Other resorts in the region")],
-  ];
+  const wanted = [[r.ski_region, t("Ski region"), t("Other resorts in the region")]];
   const cards = wanted.flatMap(([id, title, membersTitle]) => {
     const group = id ? groups[id] : undefined;
     if (!group) return [];
@@ -706,7 +694,7 @@ async function groupCards(r, container) {
     ];
   });
   container.replaceWith(...cards);
-  return cards.length;
+  return cards.length + (area ? 1 : 0);
 }
 
 // History: the latest HISTORY_DAYS of runs, from the resort's history file (one list per value, an entry per run),
@@ -809,8 +797,7 @@ const NEARBY_KM = 150;
 /** @param {HTMLElement} card */
 function foldCounts(card) {
   const fold = el("details", { class: "fold" }, el("summary", {}, t("Lifts and slopes")));
-  const inner = el("div", { class: "breakdown" }, ...card.childNodes);
-  fold.append(inner);
+  fold.append(...card.childNodes);
   card.className = "card counts-fold";
   card.replaceChildren(fold);
 }
@@ -838,6 +825,7 @@ function closedSnow(w) {
 async function render(r, { details = null, weather = null, built = false } = {}) {
   const kept = built
     ? {
+        strip: /** @type {HTMLElement | null} */ (page.querySelector(".area-strip")),
         side: [...page.querySelectorAll(".side > .card.group, .side > [data-part='nearby']")],
         timeline: /** @type {HTMLElement | null} */ (page.querySelector("[data-part='timeline']")),
         lifts: /** @type {HTMLElement | null} */ (page.querySelector("[data-part='lift-season']")),
@@ -848,6 +836,7 @@ async function render(r, { details = null, weather = null, built = false } = {})
   const collected = el("p", { class: "meta", style: "margin:10px 0 0", hidden: "" });
   // Replaced by the cards of the resort's groups once json/groups.json is in; nothing without groups.
   const groupsBox = el("div", { hidden: "" });
+  const stripBox = el("div", { hidden: "" });
   // Filled with the closest resorts, on the resort's own page.
   const nearbyBox = el("section", { class: "card group", "data-part": "nearby", hidden: "" });
   // Filled by weatherCard once the forecast is in.
@@ -856,18 +845,15 @@ async function render(r, { details = null, weather = null, built = false } = {})
   const timelineBox = kept?.timeline ?? el("section", { class: "card", "data-part": "timeline", hidden: "" });
   // Filled by liftsCard once the lift history is in, where there is one.
   const liftsBox = kept?.lifts ?? el("section", { class: "card", "data-part": "lift-season", hidden: "" });
-  const [counts, ...lists] = breakdown(r, details);
-  if (counts) {
-    counts.id = "breakdown";
-    // A closed resort's counts are all 0: what lifts and slopes it has, folded.
-    if (r.status === "closed") foldCounts(counts);
-  }
+  const counts = breakdown(r, details);
+  // A closed resort's counts are all 0: what lifts and slopes it has, folded.
+  if (counts && r.status === "closed") foldCounts(counts);
   const main = el(
     "div",
     { class: "stack" },
     tiles(r),
     weatherBox,
-    ...(counts ? [counts, ...lists] : []),
+    ...(counts ? [counts] : []),
     ...[hoursCard(r, details), sledCard(r)].filter((card) => card !== null),
     ...[stations(r.snow.stations), avalanche(r.avalanche)].filter(Boolean),
     el(
@@ -892,6 +878,7 @@ async function render(r, { details = null, weather = null, built = false } = {})
     el(
       "div",
       { class: "layout" },
+      ...(kept ? (kept.strip ? [kept.strip] : []) : [stripBox]),
       main,
       el(
         "aside",
@@ -933,14 +920,14 @@ async function render(r, { details = null, weather = null, built = false } = {})
         liftsBox.remove();
         historyBox.replaceChildren(el("p", { class: "empty" }, t("No history ({message}).", error)));
       }),
-    ...listsDrawn.splice(0),
   ];
   // The nearby resorts only without a group's card.
   if (!kept) {
     tasks.push(
-      groupCards(r, groupsBox)
+      groupCards(r, groupsBox, stripBox)
         .catch(() => {
           groupsBox.remove();
+          stripBox.remove();
           return 0;
         })
         .then((cards) =>

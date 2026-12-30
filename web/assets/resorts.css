@@ -548,7 +548,7 @@ summary:focus-visible {
   box-shadow: var(--shadow);
   overflow-x: auto;
 }
-tbody tr:last-child td {
+tbody:last-child tr:last-child td {
   border-bottom: 0;
 }
 @media (min-width: 1000px) {
@@ -680,6 +680,10 @@ tr.inactive .name {
   color: var(--muted);
   font-weight: 400;
 }
+/* The linked ski areas a search finds, over the resorts. */
+.areas td {
+  background: var(--chip);
+}
 .big {
   font-weight: 600;
 }
@@ -770,8 +774,21 @@ tr:hover a.name {
     padding: 14px 0;
     border-bottom: 1px solid var(--line);
   }
-  tbody tr:last-child {
+  tbody:last-child tr:last-child {
     border-bottom: 0;
+  }
+  .areas tr {
+    margin: 0 -10px;
+    padding-inline: 10px;
+    border-radius: 12px;
+    background: var(--chip);
+  }
+  .areas td,
+  .areas tr:hover td {
+    background: none;
+  }
+  .area-line {
+    flex: 1 0 100%;
   }
   .resort .dot,
   .status-line {

@@ -4,7 +4,7 @@
 import { resortKey } from "./data.js";
 import { closeOnOutside, el } from "./dom.js";
 import { capitalized, present } from "./format.js";
-import { countryName, DATE_LOCALE, t } from "./i18n.js";
+import { countryName, DATE_LOCALE, dateFormat, LANG, t } from "./i18n.js";
 import { comparePage } from "./pages.js";
 import { liftsAndSlopes, STATUS_LABELS, statusKey } from "./status.js";
 
@@ -184,10 +184,10 @@ export function tile(title, value, ...notes) {
   );
 }
 
-// A link to compare the resort with others: the comparison starts with it, and suggests the rest.
-/** @param {{ country: string, id: string }} r */
-export function compareLink(r) {
-  const link = el("a", { class: "pill compare-link", href: comparePage([resortKey(r)]) });
+// A link to compare the resort or linked area with others: the comparison starts with it, and suggests the rest.
+/** @param {string} key resortKey() or areaKey() */
+export function compareLink(key) {
+  const link = el("a", { class: "pill compare-link", href: comparePage([key]) });
   // Two arrows meeting: one to the right above, one to the left below.
   link.innerHTML =
     '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" stroke="currentColor"' +
@@ -195,4 +195,62 @@ export function compareLink(r) {
     '<path d="M22 15h-7.5v-3l-5 5 5 5v-3H22z"/></svg>';
   link.append(t("Compare"));
   return link;
+}
+
+// The way to a 3D map (3d.html) above a page's map: the resort's, or a linked area's.
+/** @param {string} href @param {string} title */
+export function map3dLink(href, title) {
+  // A block of land cut out with its peaks, seen from above at an angle: the 3D map's diorama. The block's
+  // sides in two shades, the ridges in the accent.
+  const icon = el("span", { class: "icon", "aria-hidden": "true" });
+  icon.innerHTML =
+    '<svg width="28" height="28" viewBox="0 0 24 24"><path fill="currentColor" opacity=".45" d="M2 15.5v2.5l10 5v-2.5z"/><path fill="currentColor" opacity=".7" d="M22 15.5v2.5l-10 5v-2.5z"/><path fill="currentColor" d="M2 15.5 7.5 9l3 3.2L14.5 5l4 6 3.5 4.5-10 5z"/><path fill="none" stroke="var(--accent)" stroke-width="1.2" stroke-linejoin="round" d="M14.5 5 13.5 11l2.4 2.6M7.5 9l.2 4.3"/></svg>';
+  return el(
+    "a",
+    { class: "map-3d", href },
+    icon,
+    el("span", { class: "text" }, el("b", {}, title), t("Every lift and piste on the real terrain")),
+    el("span", { class: "go", "aria-hidden": "true" }, "→"),
+  );
+}
+
+// Where a sentence for lede() has its time.
+export const LEDE_TIME = "\u0001";
+// The sentence under a page's name, with when it was read (`text` has LEDE_TIME for it) in words, in the page's
+// language (English as in Britain), with its time zone.
+/** @param {string} text @param {string} iso */
+export function lede(text, iso) {
+  const time = el(
+    "time",
+    { datetime: iso },
+    dateFormat(LANG === "en" ? "en-GB" : LANG, {
+      timeZone: "Europe/Vienna",
+      day: "numeric",
+      month: "long",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      timeZoneName: "short",
+    }).format(new Date(iso)),
+  );
+  const [before, after = ""] = text.split(LEDE_TIME);
+  return el("p", { class: "lede" }, before, time, after);
+}
+
+// A tile whose whole is a link.
+/** @param {HTMLElement} tile @param {HTMLElement | null} link */
+export function linkedTile(tile, link) {
+  if (!link) return tile;
+  tile.classList.add("linked");
+  tile.prepend(link);
+  return tile;
+}
+
+// The arrow of what can be pressed, as the apps' tiles have: to a page or a part of this one, or, turned down, unfolded.
+export function chevron() {
+  const icon = el("span", { class: "chevron", "aria-hidden": "true" });
+  icon.innerHTML =
+    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"' +
+    ' stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
+  return icon;
 }

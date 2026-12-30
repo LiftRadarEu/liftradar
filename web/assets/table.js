@@ -2,6 +2,7 @@
 // country, region and status filters and the sliders of "More filters" (the map's, in the same address params: see
 // FILTER_PARAMS in filters.js), and sortable columns. Rows start with the most open slopes first.
 
+import { areaKm } from "./area-strip.js";
 import { COUNTRY_SLUGS } from "./countries.js";
 import { loadElevations, loadGroups, loadIndex, resortKey } from "./data.js";
 import { closeOnOutside, el, raiseOnFocus } from "./dom.js";
@@ -20,11 +21,20 @@ import {
   withFilters,
   writeFilters,
 } from "./filters.js";
-import { capitalized, dash, fold, kmPair, matchedAlias, pair, resortSearchText } from "./format.js";
+import { capitalized, dash, fold, kmPair, matchedAlias, pair, present, resortSearchText } from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton, placeName } from "./home-place.js";
 import { countryName, DATE_LOCALE, LANG, t } from "./i18n.js";
-import { comparePage, countryPagePath, LIST_KEY, rememberBack, resortPage } from "./pages.js";
-import { STATUS_LABELS, statusKey } from "./status.js";
+import {
+  areaKey,
+  areaOf,
+  areaPage,
+  comparePage,
+  countryPagePath,
+  LIST_KEY,
+  rememberBack,
+  resortPage,
+} from "./pages.js";
+import { areaStatus, openTotals, STATUS_LABELS, statusKey } from "./status.js";
 import { countryMenu, liftLoader, updatedText } from "./widgets.js";
 
 /** @import { EndElevations, HasFilter, RangeFilter } from "./filters.js" */
@@ -51,8 +61,8 @@ const favoriteCards = document.getElementById("fav-cards");
 const compareFavorites = /** @type {HTMLAnchorElement} */ (document.getElementById("compare-favs"));
 let rows = [];
 const values = new Map();
-// What the search looks in for each row (resortSearchText: the name, the aliases and the groups' names), so
-// "planai", "3 Vallées" or "Dolomiti Superski" finds their resorts. Folded, as the query is.
+// What the search looks in for each row (resortSearchText: the name, the aliases and the groups' names; and its region
+// and country), so "planai", "3 Vallées", "Dolomiti Superski" or "Tirol" finds their resorts. Folded, as the query is.
 /** @type {Map<HTMLElement, string>} */
 const searchText = new Map();
 // Each row's resort, and the line under its name that shows the alias a search found it by.
@@ -396,7 +406,7 @@ function row(r) {
     value(t("Fresh"), dash(fresh, " cm"), fresh ? el("span", { class: "fresh" }, `+${fresh} cm`) : dash(fresh, " cm")),
     value(t("Lifts"), pair(r.lifts?.open, r.lifts?.total), openMeter(r.lifts?.open, r.lifts?.total, active)),
     slopesCell(r.slopes, active),
-    el("td", { class: "c-compare" }, compareButton(r)),
+    el("td", { class: "c-compare" }, compareButton(resortKey(r))),
   );
   // The whole row opens the resort's page; the name is the link for keyboards and new tabs. The star and the
   // compare button don't.
@@ -405,6 +415,103 @@ function row(r) {
       location.href = resortPage(r);
   });
   return tr;
+}
+
+// The linked ski areas a search finds by their name, over the resorts' rows: added up, in the same columns.
+const areaRows = el("tbody", { class: "areas", hidden: "" });
+tbody?.before(areaRows);
+/** @type {Groups["groups"]} */
+let areas = {};
+
+/** @param {string} id @param {Groups["groups"][string]} group @param {IndexResort[]} members */
+function areaRow(id, group, members) {
+  const s = openTotals(members);
+  const active = s.open > 0;
+  const most = (/** @type {(r: IndexResort) => number | null | undefined} */ of) => {
+    const values = members.map(of).filter(present);
+    return values.length ? Math.max(...values) : null;
+  };
+  const [mountain, valley, fresh] = [
+    most((r) => r.snow.mountain_cm),
+    most((r) => r.snow.valley_cm),
+    most((r) => r.snow.fresh_cm),
+  ];
+  const status = areaStatus(members);
+  const { label, color } = STATUS[status];
+  const km = areaKm(s);
+  const slopes = value(t("Slopes"), pair(s.slopesOpen, s.slopes), openMeter(s.slopesOpen, s.slopes, active));
+  if (km) slopes.append(el("div", { class: "sub-line" }, km));
+  const countries = [...new Set(members.map((r) => r.country))];
+  const tr = el(
+    "tr",
+    { class: active ? "" : "inactive" },
+    el(
+      "td",
+      {},
+      el(
+        "div",
+        { class: "resort" },
+        el("span", { class: "dot", style: `--c:${color}`, title: label }),
+        el(
+          "div",
+          {},
+          el("a", { class: "name", href: areaPage(id) }, group.name),
+          " ",
+          el("span", { class: "status-pill status-badge", "data-status": status }, label),
+          el(
+            "div",
+            { class: "sub-line area-line" },
+            `${t("Linked ski area")} · ${t("{n} resorts", { n: members.length })}`,
+          ),
+        ),
+      ),
+    ),
+    el(
+      "td",
+      { class: "c-region" },
+      [...new Set(members.map((r) => r.region).filter(Boolean))].join(", "),
+      el(
+        "div",
+        { class: "sub-line" },
+        ...countries.flatMap((code, i) => [
+          i ? ", " : "",
+          el("span", { class: "flag", "data-country": code, "aria-hidden": "true" }),
+          countryName(code),
+        ]),
+      ),
+    ),
+    value(t("Mountain"), dash(mountain, " cm"), el("span", { class: mountain ? "big" : "" }, dash(mountain, " cm"))),
+    value(t("Valley"), dash(valley, " cm")),
+    value(t("Fresh"), dash(fresh, " cm"), fresh ? el("span", { class: "fresh" }, `+${fresh} cm`) : dash(fresh, " cm")),
+    value(t("Lifts"), pair(s.liftsOpen, s.lifts), openMeter(s.liftsOpen, s.lifts, active)),
+    slopes,
+    el("td", { class: "c-compare" }, compareButton(areaKey(id))),
+  );
+  tr.addEventListener("click", (event) => {
+    if (!(/** @type {Element} */ (event.target).closest("a, button")) && !getSelection()?.toString())
+      location.href = areaPage(id);
+  });
+  return tr;
+}
+
+// Those with a resort the filters leave.
+/** @param {string} query folded @param {Set<string>} shown the resorts' keys */
+function showAreas(query, shown) {
+  const found = query
+    ? Object.entries(areas).filter(
+        ([, g]) => g.kind === "linked" && fold(g.name).includes(query) && g.members.some((key) => shown.has(key)),
+      )
+    : [];
+  areaRows.replaceChildren(
+    ...found.map(([id, g]) =>
+      areaRow(
+        id,
+        g,
+        g.members.flatMap((key) => byKey.get(key) ?? []),
+      ),
+    ),
+  );
+  areaRows.hidden = !found.length;
 }
 
 function filter() {
@@ -453,6 +560,7 @@ function filter() {
       line.textContent = alias ? t("also known as {alias}", { alias }) : "";
     }
   }
+  showAreas(query, new Set(rows.filter((tr) => !tr.hidden).map((tr) => tr.dataset.key ?? "")));
   for (const [status, node] of statusCounts) node.textContent = String(totals[status] ?? 0);
   for (const [param, node] of hasCounts) node.textContent = String(hasTotals[param] ?? 0);
   searchClear.hidden = !search.value;
@@ -712,7 +820,7 @@ onFavoritesChange(() => {
 });
 
 // The resorts chosen to compare, with the list's last column: kept only in this browser like the favourites
-// (localStorage, shared by every language), as "country/id" keys in the order chosen, at most COMPARE_MAX as
+// (localStorage, shared by every language), as "country/id" keys ("area/id" a linked area's) in the order chosen, at most COMPARE_MAX as
 // compare.html takes. While there are any, a bar at the bottom of the window names them, each a link to its page
 // with a × to take it out, and opens compare.html with them.
 const COMPARE_KEY = "compare";
@@ -745,9 +853,8 @@ function toggleCompared(key) {
 
 // The column's button: two arrows meeting, as the resort page's "Compare"; filled while the resort is chosen, and
 // unusable for the others once COMPARE_MAX are.
-/** @param {IndexResort} r */
-function compareButton(r) {
-  const key = resortKey(r);
+/** @param {string} key resortKey() or areaKey() */
+function compareButton(key) {
   const button = el("button", { type: "button", class: "compare-toggle", "data-key": key });
   button.innerHTML =
     '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" stroke="currentColor"' +
@@ -785,7 +892,9 @@ function showCompared() {
   compareChosen.replaceChildren(
     ...keys.map((key) => {
       const r = byKey.get(key);
-      const name = r?.name ?? key;
+      const area = areaOf(key);
+      const name = (area ? areas[area]?.name : r?.name) ?? key;
+      const href = area ? areaPage(area) : r && resortPage(r);
       const remove = el("button", {
         type: "button",
         class: "remove",
@@ -796,7 +905,7 @@ function showCompared() {
         '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 1l8 8M9 1l-8 8" ' +
         'stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
       remove.addEventListener("click", () => toggleCompared(key));
-      return el("li", {}, r ? el("a", { href: resortPage(r) }, name) : el("span", {}, name), remove);
+      return el("li", {}, href ? el("a", { href }, name) : el("span", {}, name), remove);
     }),
   );
   compareBar.hidden = keys.length === 0;
@@ -816,12 +925,13 @@ Promise.all([loadIndex(), loadGroups().catch(() => ({}))])
   .then(([index, groups]) => {
     document.getElementById("updated").textContent = updatedText(index);
     for (const r of index.resorts) byKey.set(resortKey(r), r);
+    areas = groups;
     showFavorites();
     showCompared();
     rows = index.resorts.map((r) => {
       const tr = row(r);
       values.set(tr, sortValues(r));
-      searchText.set(tr, resortSearchText(r, groups));
+      searchText.set(tr, `${resortSearchText(r, groups)}\n${fold(`${r.region ?? ""} ${countryName(r.country)}`)}`);
       resortOf.set(tr, r);
       aliasLines.set(tr, /** @type {HTMLElement} */ (tr.querySelector(".alias-line")));
       return tr;

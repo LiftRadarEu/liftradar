@@ -879,8 +879,9 @@ def box_of(points: list) -> tuple[float, float, float, float]:
 def area_items(runs: list[dict]) -> int:
     """Give a piste drawn as an area the `item` of the line along it, so both are drawn by one status: OSM often has
     a piste as both, with the name and number on the line only. The line is of the area's resort and difficulty, and
-    clearly its piste: a bowl with several pistes across it keeps none. Last, after the measuring, which is of what
-    `link` found. Returns how many areas got one."""
+    clearly its piste: a bowl with several pistes across it gets none. It goes before the item `link` found by the
+    area's own name, which can be a neighbour's piste with that number (Kotelnica's closed 2c was drawn open). Last, after the measuring, which is of what
+    `link` found. Returns how many areas got one, or another."""
     lines = defaultdict(list)  # by resort
     areas = []
     for f in runs:
@@ -889,7 +890,7 @@ def area_items(runs: list[dict]) -> int:
         if f.get("c"):
             if not from_relation(f):  # its members are runs too
                 lines[f["lr"]].append((box_of(f["c"]), f))
-        elif f.get("poly") and not f.get("item"):
+        elif f.get("poly"):
             areas.append(f)
     given = {}
     for i, area in enumerate(areas):
@@ -906,6 +907,7 @@ def area_items(runs: list[dict]) -> int:
         item = max((k for k in found if k), key=lambda k: found[k], default=None)
         if (
             item
+            and item != area.get("item")
             and found[item] >= AREA_SHARE * sum(found.values())
             and found[item] >= AREA_ALONG * metres([west, south], [east, north])
         ):
@@ -1126,6 +1128,23 @@ class Profile:
                 bearing = math.degrees(math.atan2(east, north)) % 360
                 self.aspect[ASPECTS[round(bearing / 45) % 8]] += along
 
+    def pool(self, other: "Profile") -> None:
+        """Add another resort's lines, for an area's profile: the medians are then of all its km, which can't be had
+        from its resorts' own medians."""
+        self.lines += other.lines
+        for mine, theirs in (
+            (self.metres, other.metres),
+            (self.aspect, other.aspect),
+            (self.gradient, other.gradient),
+            *((self.by_difficulty[d], w) for d, w in other.by_difficulty.items()),
+        ):
+            for value, m in theirs.items():
+                mine[value] += m
+        if other.low is not None and (self.low is None or other.low[2] < self.low[2]):
+            self.low = other.low
+        if other.high is not None and (self.high is None or other.high[2] > self.high[2]):
+            self.high = other.high
+
     def middle(self, median: int) -> list | None:
         """Where the median elevation is, `[lon, lat, median]`: of the places on the lines within MIDDLE_WITHIN_M of it,
         the one nearest to their centre, weighed by length. On a line, not between two."""
@@ -1192,12 +1211,15 @@ class Profile:
         return out
 
 
-def profiles(lifts: list[dict], runs: list[dict], full: dict[int, list]) -> dict:
+def profiles(
+    lifts: list[dict], runs: list[dict], full: dict[int, list], areas: dict[str, list[str]] | None = None
+) -> tuple[dict, dict]:
     """Each resort's lifts and downhill runs (`lr`) by elevation, for elevations.json: the lowest and highest point,
     the median and mean elevation along them, their km, km in each BAND_M band and, for the runs, km facing each way;
     and its `middle`, `[lon, lat, elevation]`: a place on its runs (else its lifts) at their median elevation.
     `full`: id() of a tile line -> its full geometry, before simplifying. The same lifts as `elevations`; runs drawn as
-    lines only (not as areas), without those made from route relations, whose members are runs too."""
+    lines only (not as areas), without those made from route relations, whose members are runs too.
+    And the same, without `middle`, of each linked ski area: `areas`, its id -> its resorts' keys."""
     found: dict[str, dict[str, Profile]] = defaultdict(lambda: {"lifts": Profile(), "runs": Profile()})
     for lift in lifts:
         if (key := lift.get("lr")) and lift.get("status") not in GONE and lift.get("type") not in NOT_COUNTED:
@@ -1212,12 +1234,20 @@ def profiles(lifts: list[dict], runs: list[dict], full: dict[int, list]) -> dict
             if middle := found[key][kind].middle(parts[kind]["median"]):
                 parts["middle"] = middle
             out[key] = parts
-    return out
+    pooled = {}
+    for area, members in sorted((areas or {}).items()):
+        whole = {"lifts": Profile(), "runs": Profile()}
+        for key in members:
+            for kind, profile in found[key].items() if key in found else ():
+                whole[kind].pool(profile)
+        if parts := {kind: s for kind, p in whole.items() if (s := p.summary())}:
+            pooled[area] = parts
+    return out, pooled
 
 
-def write_elevations(out: Path, found: dict, data_time: str | None) -> str:
+def write_elevations(out: Path, found: dict, areas: dict, data_time: str | None) -> str:
     """Write elevations.json next to the tiles (DEVELOPMENT.md "Ski tiles"); returns its text."""
-    body = {"data_time": data_time, "resorts": found}
+    body = {"data_time": data_time, "resorts": found, "areas": areas}
     text = json.dumps(body, ensure_ascii=False, separators=(",", ":")) + "\n"
     (out / ELEVATIONS_FILE).write_text(text, encoding="utf-8")
     return text

@@ -67,8 +67,13 @@ export function rememberBack(label) {
   addEventListener("pagehide", keep);
 }
 
-// Resorts side by side (compare.html), e.g. compare.html?r=at/soelden,ch/zermatt.
-/** @param {string[]} keys "country/id" */
+// A linked ski area where a resort's "country/id" goes in a comparison: "area/sella-ronda".
+export const areaKey = (/** @type {string} */ id) => `area/${id}`;
+/** The area's id, or null for a resort's key. @param {string} key */
+export const areaOf = (key) => (key.startsWith("area/") ? key.slice("area/".length) : null);
+
+// Resorts and linked areas side by side (compare.html), e.g. compare.html?r=at/soelden,area/sella-ronda.
+/** @param {string[]} keys "country/id", or areaKey() */
 export const comparePage = (keys) => `compare.html?r=${keys.join(",")}`;
 
 // The map zoomed in on the resort (map.html), e.g. map.html?r=at/soelden.

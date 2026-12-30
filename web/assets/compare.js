@@ -1,13 +1,15 @@
-// compare.html?r=at/soelden,ch/zermatt: two to four resorts side by side, a column each and a row for each value,
+// compare.html?r=at/soelden,area/sella-ronda: two to four resorts or linked ski areas side by side (an area's resorts
+// added up as one: area-totals.js), a column each and a row for each value,
 // the best of a row marked where more is plainly better. Drawn in the browser only (the resorts are any of them):
 // first from json/index.json, then again once each resort's file and history and the ski tiles' elevations are in.
 
+import { addedCounts, addedElevations, addedHistory, areaAsResort } from "./area-totals.js";
 import { historyPath, loadGroups, loadIndex, resortKey, resortPath, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { favoriteButton, favorites } from "./favorites.js";
 import { capitalized, dash, fold, kmPair, matchedAlias, pair, present, resortSearchText } from "./format.js";
 import { countryName, DATE_LOCALE, dateFormat, t, viennaTime } from "./i18n.js";
-import { areaPage, backLink, countryPagePath, resortPage } from "./pages.js";
+import { areaKey, areaOf, areaPage, backLink, countryPagePath, resortPage } from "./pages.js";
 import { dangerName, SLOPE_BLACK, STATUS_LABELS, statusKey } from "./status.js";
 import { fnuggCredit, liftLoader, meter } from "./widgets.js";
 // The header's pin ("My region"), on every page.
@@ -16,18 +18,23 @@ import "./home-place.js";
 const MAX_RESORTS = 4;
 const page = /** @type {HTMLElement} */ (document.getElementById("page"));
 
+/** What a column reads of a resort's own file, or of an area's resorts'.
+ * @typedef {Pick<Resort, "lifts_by_type" | "slopes_by_difficulty" | "website"> & {
+ *   snow: { last_snowfall?: string | null } }} Report */
+
 /**
  * The ski tiles' elevations of a resort's lifts or downhill runs (ski/v1/elevations.json, DEVELOPMENT.md "Ski tiles").
  * @typedef {{
- *   min: number[], max: number[], median: number, mean: number, km: number, km_by_band: Record<string, number>,
+ *   min: number[], max: number[], median?: number, mean: number, km: number, km_by_band: Record<string, number>,
  *   km_by_aspect?: Record<string, number>,
- *   gradient?: { median: number, mean: number, p90: number, max: number, km_by_band: Record<string, number> },
+ *   gradient?: { median?: number, mean?: number, p90?: number, max: number, km_by_band: Record<string, number> },
  *   gradient_by_difficulty?: Record<string, { median: number, p90: number, km: number }>
  * }} Profile
  * @typedef {{ bottom?: number[], top?: number[], lifts?: Profile, runs?: Profile }} Elevations
  * @typedef {{ opened: string | null, days: number, mostLifts: number | null }} Season
  * @typedef {{
- *   key: string, r: IndexResort | undefined, report?: Resort | null, elevations?: Elevations | null,
+ *   key: string, r: IndexResort | undefined, area?: { id: string, members: IndexResort[] },
+ *   report?: Report | null, elevations?: Elevations | null,
  *   season?: Season | null, distance?: number | null
  * }} Column
  * @typedef {{
@@ -36,12 +43,12 @@ const page = /** @type {HTMLElement} */ (document.getElementById("page"));
  * }} Row
  */
 
-/** The resorts asked for, as "country/id" keys: at most MAX_RESORTS, each once. @returns {string[]} */
+/** The resorts and linked areas asked for, as "country/id" and "area/id" keys: at most MAX_RESORTS, each once. @returns {string[]} */
 function requested() {
   const keys = (new URLSearchParams(location.search).get("r") ?? "")
     .split(",")
     .map((key) => key.trim())
-    .filter((key) => /^[a-z]{2}\/[a-z0-9-]+$/.test(key));
+    .filter((key) => /^([a-z]{2}|area)\/[a-z0-9-]+$/.test(key));
   return [...new Set(keys)].slice(0, MAX_RESORTS);
 }
 
@@ -67,15 +74,15 @@ async function json(url) {
   return response.ok ? response.json() : null;
 }
 
-// The ski tiles' elevations, "<country>/<id>" to its entry; empty without the tiles.
-/** @returns {Promise<Record<string, Elevations>>} */
+// The ski tiles' elevations: "<country>/<id>" to its entry, and a linked area's id to its own; empty without the tiles.
+/** @returns {Promise<{ resorts: Record<string, Elevations>, areas: Record<string, Elevations> }>} */
 async function loadElevations() {
   try {
     const meta = await json(`${SKI_URL}/meta.json`);
     const data = meta && (await (await fetch(`${SKI_URL}/${meta.elevations}?b=${meta.build}`)).json());
-    return data?.resorts ?? {};
+    return { resorts: data?.resorts ?? {}, areas: data?.areas ?? {} };
   } catch {
-    return {};
+    return { resorts: {}, areas: {} };
   }
 }
 
@@ -84,7 +91,7 @@ const VIENNA_DAY = { timeZone: "Europe/Vienna", year: "numeric", month: "2-digit
 
 // The season so far, from 1 September: the first day the resort was open (with a lift running, where the report
 // gives lifts), how many days it has been open, and the most lifts it had open. A day counts by any of its runs.
-/** @param {ResortHistory | null} h @param {string} until @returns {Season | null} */
+/** @param {ReturnType<typeof addedHistory>} h @param {string} until @returns {Season | null} */
 function seasonOf(h, until) {
   if (!h) return null;
   const end = new Date(until);
@@ -506,7 +513,10 @@ function sections(columns) {
           cell: (c) =>
             c.r
               ? [
-                  el("a", { href: countryPagePath(c.r.country) }, countryName(c.r.country)),
+                  ...countriesOf(c).flatMap((code, i) => [
+                    i ? ", " : "",
+                    el("a", { href: countryPagePath(code) }, countryName(code)),
+                  ]),
                   c.r.region ? `, ${c.r.region}` : "",
                 ]
               : "–",
@@ -584,14 +594,16 @@ function profileChart(c, columns) {
   if (r) {
     parts.push(
       `<rect x="26" width="34" rx="4" y="${y(r.max[2])}" height="${Math.max(2, y(r.min[2]) - y(r.max[2]))}" class="runs"/>`,
-      `<line x1="22" x2="64" y1="${y(r.median)}" y2="${y(r.median)}" class="median"/>`,
     );
+    if (present(r.median)) parts.push(`<line x1="22" x2="64" y1="${y(r.median)}" y2="${y(r.median)}" class="median"/>`);
   }
   const svg = el("span", {
     class: "profile",
     role: "img",
     "aria-label": [
-      r ? t("Slopes {low}–{high} m, median {median} m", { low: r.min[2], high: r.max[2], median: r.median }) : "",
+      r
+        ? t("Slopes {low}–{high} m, median {median} m", { low: r.min[2], high: r.max[2], median: r.median ?? "–" })
+        : "",
       l ? t("Lifts {low}–{high} m", { low: l.min[2], high: l.max[2] }) : "",
     ]
       .filter(Boolean)
@@ -606,6 +618,18 @@ function profileChart(c, columns) {
 /** @type {Map<string, string>} */
 const groupNames = new Map();
 
+/** The countries of a column's resort or area. @param {Column} c */
+const countriesOf = (c) => {
+  if (c.area) return [...new Set(c.area.members.map((r) => r.country))];
+  return areaOf(c.key) ? [] : [c.key.split("/")[0]];
+};
+/** @param {Column} c */
+function pageOf(c) {
+  const area = areaOf(c.key);
+  const [country, id] = c.key.split("/");
+  return area ? areaPage(area) : resortPage({ country, id });
+}
+
 /** @param {Column[]} columns @param {string[]} keys */
 function table(columns, keys) {
   // The roles a table has anyway, given outright: on a phone compare.css lays its rows out as grids, which can lose them.
@@ -614,7 +638,7 @@ function table(columns, keys) {
     { role: "row" },
     el("th", { scope: "col", class: "corner", role: "columnheader" }, ""),
     ...columns.map((c) => {
-      const [country, id] = c.key.split("/");
+      const id = c.key.split("/")[1];
       const remove = el(
         "button",
         {
@@ -632,9 +656,11 @@ function table(columns, keys) {
         el(
           "div",
           { class: "resort" },
-          el("span", { class: "flag", "data-country": country, role: "img", "aria-label": countryName(country) }),
-          el("a", { href: resortPage({ country, id }) }, c.r?.name ?? id),
-          ...(c.r ? [favoriteButton(c.r)] : []),
+          ...countriesOf(c).map((code) =>
+            el("span", { class: "flag", "data-country": code, role: "img", "aria-label": countryName(code) }),
+          ),
+          el("a", { href: pageOf(c) }, c.r?.name ?? id),
+          ...(c.r && !c.area ? [favoriteButton(c.r)] : []),
           remove,
         ),
       );
@@ -696,18 +722,40 @@ function table(columns, keys) {
   return scroll;
 }
 
-// Resorts to add: the favourites, the resorts of the first one's ski area and pass, and the nearest to it.
-/** @param {IndexResort[]} resorts @param {string[]} keys @param {Groups["groups"]} groups */
-function suggestions(resorts, keys, groups) {
-  const byKey = new Map(resorts.map((r) => [resortKey(r), r]));
-  const first = byKey.get(keys[0] ?? "");
+/** One to add: a resort, or a linked area by its key, name and countries.
+ * @typedef {{ key: string, name: string, countries: string[], r?: IndexResort, about?: string }} Choice */
+/** @param {IndexResort} r @returns {Choice} */
+const resortChoice = (r) => ({ key: resortKey(r), name: r.name, countries: [r.country], r });
+/** The linked areas with resorts in the index. @param {IndexResort[]} resorts @param {Groups["groups"]} groups */
+function areaChoices(resorts, groups) {
+  return Object.entries(groups).flatMap(([id, g]) => {
+    const members = resorts.filter((r) => r.linked_area === id);
+    if (g.kind !== "linked" || !members.length) return [];
+    const countries = [...new Set(members.map((r) => r.country))];
+    const about = `${t("Linked ski area")} · ${t("{n} resorts", { n: members.length })}`;
+    return [/** @type {Choice} */ ({ key: areaKey(id), name: g.name, countries, about })];
+  });
+}
+
+// To add: the favourites, the first one's linked area whole, the resorts of that and of its pass, and the nearest to it.
+/** @param {IndexResort[]} resorts @param {string[]} keys @param {Groups["groups"]} groups
+ * @param {Column | undefined} column the first @returns {Choice[]} */
+function suggestions(resorts, keys, groups, column) {
+  const byKey = new Map(
+    [...resorts.map(resortChoice), ...areaChoices(resorts, groups)].map((choice) => [choice.key, choice]),
+  );
+  const first = column?.r;
+  const own = new Set(column?.area?.members.map(resortKey) ?? keys.slice(0, 1));
   const groupMembers = first
-    ? [first.linked_area, first.ski_region].filter(present).flatMap((id) => groups[id]?.members ?? [])
+    ? [
+        ...(first.linked_area ? [areaKey(first.linked_area)] : []),
+        ...[first.linked_area, first.ski_region].filter(present).flatMap((id) => groups[id]?.members ?? []),
+      ]
     : [];
   const location = first?.location;
   const nearest = location
     ? resorts
-        .filter((r) => r.location && resortKey(r) !== resortKey(first))
+        .filter((r) => r.location && !own.has(resortKey(r)))
         .map((r) => ({
           key: resortKey(r),
           km: kmBetween(location, /** @type {{lat: number, lon: number}} */ (r.location)),
@@ -717,14 +765,14 @@ function suggestions(resorts, keys, groups) {
         .map((x) => x.key)
     : [];
   return [...new Set([...favorites(), ...groupMembers, ...nearest])]
-    .filter((key) => !keys.includes(key) && byKey.has(key))
+    .filter((key) => !keys.includes(key) && !own.has(key) && byKey.has(key))
     .slice(0, 8)
-    .map((key) => /** @type {IndexResort} */ (byKey.get(key)));
+    .map((key) => /** @type {Choice} */ (byKey.get(key)));
 }
 
-// The search: resorts whose name, region or country matches, to add as a column.
-/** @param {IndexResort[]} resorts @param {string[]} keys @param {Groups["groups"]} groups */
-function picker(resorts, keys, groups) {
+// The search: linked areas by their name, then resorts whose name, region or country matches, to add as a column.
+/** @param {IndexResort[]} resorts @param {string[]} keys @param {Groups["groups"]} groups @param {Column | undefined} first */
+function picker(resorts, keys, groups, first) {
   const full = keys.length >= MAX_RESORTS;
   const input = el("input", {
     type: "search",
@@ -734,17 +782,14 @@ function picker(resorts, keys, groups) {
   });
   if (full) input.setAttribute("disabled", "");
   const list = el("ul", { class: "matches", hidden: "" });
-  /** @param {IndexResort} r */
-  const add = (r) => setKeys([...keys, resortKey(r)]);
-  /** @param {IndexResort} r */
-  const chip = (r) => {
-    const button = el(
-      "button",
-      { type: "button", class: "pill add" },
-      el("span", { class: "flag", "data-country": r.country, "aria-hidden": "true" }),
-      `+ ${r.name}`,
-    );
-    button.addEventListener("click", () => add(r));
+  const flags = (/** @type {Choice} */ c) =>
+    c.countries.map((code) => el("span", { class: "flag", "data-country": code, "aria-hidden": "true" }));
+  /** @param {Choice} c */
+  const add = (c) => setKeys([...keys, c.key]);
+  /** @param {Choice} c */
+  const chip = (c) => {
+    const button = el("button", { type: "button", class: "pill add" }, ...flags(c), `+ ${c.name}`);
+    button.addEventListener("click", () => add(c));
     return button;
   };
   input.addEventListener("input", () => {
@@ -753,28 +798,32 @@ function picker(resorts, keys, groups) {
       list.hidden = true;
       return;
     }
-    const found = resorts
+    const areas = areaChoices(resorts, groups).filter((c) => !keys.includes(c.key) && fold(c.name).includes(query));
+    const matched = resorts
       .filter((r) => !keys.includes(resortKey(r)))
       .filter((r) =>
         `${resortSearchText(r, groups)}\n${fold(`${r.region ?? ""} ${countryName(r.country)}`)}`.includes(query),
       )
       .sort((a, b) => Number(!fold(a.name).startsWith(query)) - Number(!fold(b.name).startsWith(query)))
-      .slice(0, 8);
+      .map(resortChoice);
+    const found = [...areas.slice(0, 3), ...matched].slice(0, 8);
     list.replaceChildren(
       ...(found.length
-        ? found.map((r) => {
+        ? found.map((c) => {
             const button = el(
               "button",
               { type: "button" },
-              el("span", { class: "flag", "data-country": r.country, "aria-hidden": "true" }),
-              r.name,
+              ...flags(c),
+              c.name,
               el(
                 "span",
                 { class: "muted" },
-                [matchedAlias(r, query), r.region, countryName(r.country)].filter(Boolean).join(", "),
+                c.r
+                  ? [matchedAlias(c.r, query), c.r.region, countryName(c.r.country)].filter(Boolean).join(", ")
+                  : (c.about ?? ""),
               ),
             );
-            button.addEventListener("click", () => add(r));
+            button.addEventListener("click", () => add(c));
             return el("li", {}, button);
           })
         : [el("li", { class: "muted" }, t("No resort found"))]),
@@ -785,7 +834,7 @@ function picker(resorts, keys, groups) {
     if (event.key === "Enter") list.querySelector("button")?.click();
     if (event.key === "Escape") list.hidden = true;
   });
-  const ideas = full ? [] : suggestions(resorts, keys, groups);
+  const ideas = full ? [] : suggestions(resorts, keys, groups, first);
   return el(
     "section",
     { class: "card picker" },
@@ -797,6 +846,19 @@ function picker(resorts, keys, groups) {
         : "",
   );
 }
+
+/** Its resorts' files as one's. @param {Resort[]} reports @param {string | null | undefined} website @returns {Report} */
+const areaReport = (reports, website) => ({
+  ...addedCounts(reports),
+  website: website ?? null,
+  snow: {
+    last_snowfall:
+      reports
+        .flatMap((r) => r.snow.last_snowfall ?? [])
+        .toSorted()
+        .at(-1) ?? null,
+  },
+});
 
 let drawing = 0;
 
@@ -826,8 +888,10 @@ function headTitle(columns) {
               title: capitalized(STATUS_LABELS[statusKey(c.r)]),
             })
           : "",
-        c.r ? el("a", { href: resortPage(c.r) }, name) : name,
-        c.r ? el("span", { class: "flag", "data-country": c.r.country, title: countryName(c.r.country) }) : "",
+        c.r ? el("a", { href: pageOf(c) }, name) : name,
+        ...(c.r
+          ? countriesOf(c).map((code) => el("span", { class: "flag", "data-country": code, title: countryName(code) }))
+          : []),
       ),
       " ",
     );
@@ -845,7 +909,14 @@ async function show() {
   for (const [id, g] of Object.entries(groups)) groupNames.set(id, g.name);
   const byKey = new Map(index.resorts.map((r) => [resortKey(r), r]));
   /** @type {Column[]} */
-  const columns = keys.map((key) => ({ key, r: byKey.get(key) }));
+  const columns = keys.map((key) => {
+    const id = areaOf(key);
+    const group = id ? groups[id] : null;
+    const members = group?.kind === "linked" ? group.members.flatMap((member) => byKey.get(member) ?? []) : [];
+    return id && group && members.length
+      ? { key, r: areaAsResort(id, group.name, members), area: { id, members } }
+      : { key, r: byKey.get(key) };
+  });
   const firstLocation = columns[0]?.r?.location;
   for (const c of columns) c.distance = firstLocation && c.r?.location ? kmBetween(firstLocation, c.r.location) : null;
   const names = columns.map((c) => c.r?.name ?? c.key);
@@ -885,7 +956,7 @@ async function show() {
         ),
       ),
     ),
-    picker(index.resorts, keys, groups),
+    picker(index.resorts, keys, groups, columns[0]),
     tableBox,
   );
   if (!columns.length) return;
@@ -894,16 +965,20 @@ async function show() {
   const [elevations] = await Promise.all([
     loadElevations(),
     ...columns.map(async (c) => {
-      const [country, id] = c.key.split("/");
-      const [report, history] = await Promise.all([
-        json(resortPath({ country, id })).catch(() => null),
-        json(historyPath({ country, id })).catch(() => null),
-      ]);
-      c.report = report;
-      c.season = seasonOf(history, index.generated_at);
+      if (!c.r) return;
+      const read = (/** @type {(r: IndexResort) => string} */ path) =>
+        Promise.all(
+          (c.area?.members ?? [/** @type {IndexResort} */ (c.r)]).map((r) => json(path(r)).catch(() => null)),
+        );
+      const [reports, histories] = await Promise.all([read(resortPath), read(historyPath)]);
+      c.report = c.area ? areaReport(reports.filter(Boolean), groups[c.area.id].website) : reports[0];
+      c.season = seasonOf(c.area ? addedHistory(histories) : histories[0], index.generated_at);
     }),
   ]);
-  for (const c of columns) c.elevations = elevations[c.key] ?? null;
+  for (const c of columns)
+    c.elevations = c.area
+      ? (elevations.areas[c.area.id] ?? addedElevations(c.area.members.map((r) => elevations.resorts[resortKey(r)])))
+      : (elevations.resorts[c.key] ?? null);
   draw();
 }
 

@@ -40,7 +40,8 @@ h1 {
   gap: 10px 16px;
   margin-bottom: 4px;
 }
-.title .actions {
+.title .actions,
+.resort-head > .actions {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -247,8 +248,6 @@ h2 {
     order: 1;
   }
   .layout #breakdown,
-  .layout #all-lifts,
-  .layout #all-slopes,
   .layout #sledging,
   .map-box {
     order: 2;
@@ -391,10 +390,82 @@ th {
 }
 
 /* Lifts by type and slopes by difficulty. */
-.breakdown {
+#breakdown {
+  container-type: inline-size;
+}
+/* The lifts' card and the slopes' side by side, one under the other once a list is open. A press anywhere on one opens
+   its list, and on its title folds it back. */
+.board {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
+}
+.board .part {
+  position: relative;
+  container-type: inline-size;
+  scroll-margin-top: 16px;
+}
+.board .part h2 {
+  position: static;
+  margin-bottom: 10px;
+}
+.board .part:has(> .all:not([hidden])) > h2 {
+  position: relative;
+}
+.part:has(> .all:not([hidden])) > .bars {
+  display: none;
+}
+.unfold {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  text-transform: inherit;
+  cursor: pointer;
+}
+.unfold::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+}
+.unfold[aria-expanded="true"]::after {
+  inset: -10px;
+  border-radius: 14px;
+}
+.unfold:focus-visible {
+  outline: 0;
+}
+.unfold:focus-visible::after {
+  outline: 2px solid var(--accent);
+}
+.part.listed:hover .chevron,
+.tile.linked:hover .chevron {
+  color: var(--accent);
+}
+.chevron {
+  display: inline-flex;
+  flex: none;
+  color: var(--muted);
+}
+.chevron svg {
+  transition: transform 0.15s;
+}
+[aria-expanded="true"] > .chevron svg {
+  transform: rotate(90deg);
+}
+@container (width >= 520px) {
+  .board:has(> .part + .part):not(:has(.all:not([hidden]))) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 .bars {
   display: grid;
@@ -490,61 +561,372 @@ button.on-map[aria-pressed="true"] {
 }
 
 /* Every lift and slope (the experimental details file). */
-/* The pills to every lift and slope: a row at the bottom, each centred under its column, side by side once the
-   columns stack (two of 240px and the 16px gap no longer fit). */
-.breakdown {
-  container-type: inline-size;
-}
-/* The lifts without counts by type, until their file is in. */
-.breakdown[hidden],
-.breakdown .more[hidden] {
+.board [hidden] {
   display: none;
 }
-.breakdown .more-row {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: repeat(var(--n), 1fr);
-  gap: 16px;
-  justify-items: center;
+.board .n {
+  font-variant-numeric: tabular-nums;
 }
-@container (width < 496px) {
-  .breakdown .more-row {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
-  }
+.board h4 .n {
+  margin-left: 4px;
+  color: var(--muted);
+  font-weight: 400;
 }
-.breakdown .more {
-  font-family: inherit;
+.board .note {
+  margin: 10px 0 0;
+  font-size: 0.8rem;
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.tools h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+}
+.tools h3 span {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.tools input {
+  flex: 1 0 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--chip);
+  color: var(--fg);
+  font: inherit;
+  font-size: 1rem;
+}
+.tools .filter {
+  display: flex;
+  border-radius: 999px;
+  background: var(--chip);
+}
+.filter button,
+.chips button {
+  min-height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
   cursor: pointer;
 }
-.breakdown .more svg {
+.filter button[aria-pressed="true"],
+.chips button[aria-pressed="true"] {
+  background: var(--fg);
+  color: var(--bg);
+}
+/* A chip for each type or difficulty: in rows, or on a phone in one that scrolls. */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.chips button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 12px;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.chips .n {
+  font-weight: 400;
+  opacity: 0.7;
+}
+.chips .diff {
+  margin: 0;
+}
+.chips .moon {
+  display: inline-flex;
+}
+.chips [aria-pressed="true"] .lift-icon {
+  color: inherit;
+}
+@container (width < 520px) {
+  .tools h3 {
+    font-size: 1.25rem;
+  }
+  .tools h3 span {
+    font-size: 0.85rem;
+  }
+  .filter button {
+    padding: 0 9px;
+  }
+  .chips {
+    flex-wrap: nowrap;
+    margin-inline: -20px;
+    padding: 1px 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+}
+@media (pointer: coarse) {
+  .filter button,
+  .chips button {
+    min-height: 40px;
+  }
+}
+/* A linked area's resort, folded: its name and count, and so by type in columns that line up from one to the next. */
+.of-resort {
+  border-top: 1px solid var(--line);
+}
+.of-resort > summary {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  gap: 6px 10px;
+  align-items: center;
+  padding: 12px 0;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+.of-resort > summary::-webkit-details-marker {
+  display: none;
+}
+.of-resort > summary::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-left: 4px;
+  border: solid var(--accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
   transition: transform 0.15s;
 }
-.breakdown .more[aria-expanded="true"] {
+.of-resort[open] > summary::before {
+  transform: rotate(45deg);
+}
+.of-resort .cells {
+  grid-column: 2 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 0.88rem;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.of-resort .cells > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.of-resort .cells .none {
+  display: none;
+}
+.of-resort .cells .diff {
+  margin: 0;
+}
+@container (width >= 520px) {
+  .of-resort .cells {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px 8px;
+  }
+  .of-resort .cells .none {
+    display: block;
+  }
+}
+.of-resort .to-resort {
+  display: inline-block;
+  margin: 4px 0 16px;
+  font-size: 0.9rem;
+}
+.of-type {
+  margin-bottom: 14px;
+}
+.of-type h4 .diff {
+  margin: 0;
+}
+.of-type h4 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 4px;
+  font-size: 0.9rem;
+}
+.of-type .none-open {
+  margin: 6px 0;
+}
+.of-type .lift-icon,
+.of-resort .lift-icon {
   color: var(--accent);
-  box-shadow:
-    inset 0 0 0 1.5px var(--accent),
-    var(--shadow);
 }
-.breakdown .more[aria-expanded="true"] svg {
-  transform: rotate(180deg);
+/* The rows, in two columns, or one on a phone. A picked one's facts take a row of their own under it, and the rows after
+   it fill the one before. */
+.items {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-flow: dense;
+  gap: 0 16px;
+  margin: 0 -8px;
+  padding: 0;
+  list-style: none;
 }
-.state {
-  width: 1%;
+@container (width >= 520px) {
+  .items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
-.state .dot {
-  display: block;
+.items li {
+  min-width: 0;
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 38px;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 9px;
+  background: none;
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.92rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.item:disabled {
+  cursor: default;
+}
+.item .name {
+  flex: 1;
+  min-width: 0;
+}
+.item .diff {
+  flex: none;
+  margin: 0;
+}
+.item .length {
+  flex: none;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.item .act {
+  display: inline-flex;
+  flex: none;
+  justify-content: center;
+  width: 16px;
+  color: var(--muted);
+}
+.item .act .chevron svg {
+  width: 14px;
+  height: 14px;
+}
+.item[aria-expanded="true"] .chevron svg {
+  transform: rotate(90deg);
+}
+@media (pointer: coarse) {
+  .item {
+    min-height: 40px;
+    padding-block: 9px;
+  }
+}
+.item:enabled:hover {
+  background: var(--chip);
+}
+.item[aria-pressed="true"],
+.item[aria-expanded="true"] {
+  background: color-mix(in srgb, var(--accent) 18%, var(--bg));
+  font-weight: 600;
+}
+.closed > .item {
+  color: var(--muted);
+}
+.item[aria-pressed="true"] .act {
+  color: var(--accent);
+}
+.item .ref,
+.picked .ref {
+  min-width: 0;
+}
+.mark {
+  --c: var(--open);
+  flex: none;
+  box-sizing: border-box;
   width: 10px;
   height: 10px;
-  margin: 0 auto;
+  border: 2px solid var(--c);
   border-radius: 50%;
   background: var(--c);
 }
-.state .dot.preparing {
-  background: var(--open);
+.mark.closed {
+  background: none;
+}
+.mark.closed {
+  --c: var(--closed);
+}
+.mark.unknown {
+  --c: var(--none);
+}
+.mark.preparation {
   animation: preparing 1.2s ease-in-out infinite alternate;
+}
+/* What's said of the one pressed: under the map beside the lists, or under its row: on a narrow screen with the
+   map, and wherever it isn't on it. */
+.picked {
+  padding: 12px 14px;
+  border-radius: var(--radius);
+  background: var(--bg);
+  box-shadow: var(--shadow);
+}
+.map-box .picked {
+  margin-top: 10px;
+}
+li.picked {
+  grid-column: 1 / -1;
+  margin: 4px 0 10px;
+  background: var(--chip);
+  box-shadow: none;
+}
+.map-slot:not(:empty) {
+  height: 220px;
+  margin-bottom: 12px;
+}
+.picked .head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.picked .said {
+  margin-left: auto;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.picked dl {
+  display: flex;
+  gap: 28px;
+  margin: 8px 0 0;
+}
+.picked dt {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.picked dd {
+  margin: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
 }
 @keyframes preparing {
   to {
@@ -552,7 +934,7 @@ button.on-map[aria-pressed="true"] {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .state .dot.preparing {
+  .mark.preparation {
     animation: none;
     opacity: 0.5;
   }
@@ -1361,7 +1743,97 @@ a.external::after {
   font-size: 0.9rem;
   margin: 0;
 }
-/* The resort's linked ski area and ski region, with their other members. */
+/* A linked ski area's resorts side by side, the whole area first, over its page and theirs (area-strip.js): the page
+   it's on marked. On a phone a list, under the key numbers. */
+.area-strip {
+  grid-column: 1 / -1;
+  padding: 10px;
+}
+.area-strip .part-of {
+  margin: 4px 10px 8px;
+  font-size: 0.95rem;
+}
+.area-strip .part-of a {
+  font-weight: 700;
+}
+.area-strip ul {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.area-strip .part {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  box-sizing: border-box;
+  height: 100%;
+  padding: 8px 10px;
+  border-radius: 12px;
+  color: var(--fg);
+  text-decoration: none;
+}
+.area-strip li a:hover {
+  background: var(--row-hover);
+}
+.area-strip [aria-current] {
+  background: var(--chip);
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.area-strip li a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.area-strip .name {
+  padding-right: 18px;
+  font-weight: 700;
+}
+.area-strip .chevron {
+  position: absolute;
+  top: 11px;
+  right: 8px;
+}
+.area-strip .chevron svg {
+  width: 14px;
+  height: 14px;
+}
+.area-strip .dot {
+  display: inline-block;
+  margin-right: 6px;
+}
+.area-strip .fact {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 860px) {
+  .layout .area-strip {
+    order: 1;
+  }
+  .layout:has(> .area-strip) .summary {
+    order: 0;
+  }
+  .area-strip ul {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .area-strip ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .area-strip .part {
+    flex-flow: row wrap;
+    gap: 0 10px;
+  }
+  .area-strip .name {
+    flex: 1 0 100%;
+  }
+}
+
+/* The resort's ski region, with its other members. */
 .group .group-name {
   display: block;
   margin-bottom: 10px;
@@ -1764,8 +2236,6 @@ a.external::after {
   float: right;
   margin-left: 8px;
   color: var(--accent);
-  font-size: 0.8rem;
-  font-weight: 600;
   text-decoration: none;
 }
 .tile-link::after {
@@ -1774,18 +2244,8 @@ a.external::after {
   inset: 0;
   border-radius: inherit;
 }
-@media (max-width: 560px) {
-  .tile.linked {
-    display: flex;
-    flex-direction: column;
-  }
-  .tile-link {
-    order: 1;
-    float: none;
-    margin: 6px 0 0;
-  }
-}
-#breakdown {
+#breakdown,
+#slopes {
   scroll-margin-top: 16px;
 }
 /* A closed resort's card, in place of the tiles: its size, opening day, avalanche danger and the week's new snow. */
@@ -1812,8 +2272,14 @@ a.external::after {
   cursor: pointer;
   font-weight: 600;
 }
-.counts-fold .breakdown {
+.counts-fold .board {
   margin-top: 14px;
+}
+.counts-fold .part {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
 }
 /* Phones: the measuring points without their fresh snow and condition, so the table fits. */
 @media (max-width: 560px) {
@@ -1826,35 +2292,5 @@ a.external::after {
   .stations th:nth-child(6),
   .stations td:nth-child(6) {
     display: none;
-  }
-}
-.head-short {
-  display: none;
-}
-/* Phones: in the list of every lift, the type as its icon alone (its name kept for screen readers, and on hover);
-   the lists' cells closer together and their heads smaller, so the numbers fit. */
-@media (max-width: 560px) {
-  #all-lifts th,
-  #all-lifts td,
-  #all-slopes th,
-  #all-slopes td {
-    padding-inline: 4px;
-  }
-  #all-lifts th,
-  #all-slopes th {
-    font-size: 0.62rem;
-    letter-spacing: 0;
-  }
-  .head-short {
-    display: inline;
-  }
-  .type-name,
-  .head-long {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
   }
 }

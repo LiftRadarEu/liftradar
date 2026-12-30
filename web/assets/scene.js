@@ -1,4 +1,5 @@
-// 3d.html?r=<country>/<id>: the resort in 3D. Drawn by liftradar-engine (DEVELOPMENT.md "3D engine",
+// 3d.html?r=<country>/<id>: the resort in 3D; ?g=<group>: a linked ski area (json/groups.json) as one, by the engine
+// alone. Drawn by liftradar-engine (DEVELOPMENT.md "3D engine",
 // docs/3d-engine-plan.md) where the browser has WebGPU: the realistic map, every lift as what it is.
 // Elsewhere, or when the engine can't load, as a diorama: a box around it cut out of Mapterhorn's
 // terrain and floating on the page's background, with its own pistes draped on it, and the lifts as simple models drawn by three.js
@@ -12,15 +13,16 @@ import { loadGroups, loadIndex, resortKey, SKI_URL, TERRAIN_URL } from "./data.j
 import { el } from "./dom.js";
 import { pair } from "./format.js";
 import { countryName, LANG, t } from "./i18n.js";
-import { canonicalTo, resortPage } from "./pages.js";
+import { areaPage, canonicalTo, resortPage } from "./pages.js";
 import { addPistes, geometryBounds, loadSki, SKI_DIFFICULTIES, SKI_LIFT_TYPES, skiPoint, tileOf } from "./ski.js";
-import { STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
+import { openTotals, STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
 import { liftLoader, updatedText } from "./widgets.js";
 // The header's pin ("My region"), on every page.
 import "./home-place.js";
 
 const params = new URLSearchParams(location.search);
 const KEY = params.get("r");
+const AREA = params.get("g");
 const DEM = "mapterhorn";
 
 // Per lift type: pylon height and the longest span (m), the clearance the cable keeps over the
@@ -1125,8 +1127,8 @@ function nameOverLand({ kind, name, x, y, major, colour, food }) {
  */
 async function liftStatus(key, index) {
   try {
-    const resort = await (await fetch(`/json/${key}.json`)).json();
-    const members = resort.linked_area ? ((await loadGroups())[resort.linked_area]?.members ?? []) : [];
+    const linked = index.resorts.find((r) => resortKey(r) === key)?.linked_area;
+    const members = linked ? ((await loadGroups())[linked]?.members ?? []) : [];
     const keys = [...new Set([key, ...members])];
     const texts = await Promise.all(
       keys.map(async (k) => {
@@ -1148,9 +1150,10 @@ async function liftStatus(key, index) {
  * @param {HTMLElement} section
  * @param {string} key
  * @param {Index} index
+ * @param {{ name: string, resorts: string[] }} [area] the linked area to draw as one, `key` one of its resorts
  * @returns {Promise<import("../../types/viewer").MountedResort | null>}
  */
-async function mountEngine(section, key, index) {
+async function mountEngine(section, key, index, area) {
   try {
     const status = liftStatus(key, index);
     const pin = await (await fetch("/engine.json")).json();
@@ -1212,6 +1215,7 @@ async function mountEngine(section, key, index) {
     return await new Promise((resolve) => {
       const mounted = viewer.mountResort(canvas, {
         resort: key,
+        ...(area ? { area } : {}),
         details,
         closed: closedResorts,
         // The ski tiles' site (SKI_URL in data.js): tiles.liftradar.eu, or this one locally.
@@ -1412,7 +1416,127 @@ function engineCreditsControl(section) {
 // The gondolas over the map till the resort is drawn (by the engine, or the diorama once it's idle).
 const sceneLoader = liftLoader();
 
+/**
+ * The engine's settings on the map.
+ * @param {HTMLElement} section
+ * @param {import("../../types/viewer").MountedResort} engine
+ */
+function engineControls(section, engine) {
+  // The map's settings, behind one button by the resort's panel (under the map's buttons on a small
+  // screen): which names are written over the land, as pills that turn each on and off (each layer shows
+  // by the zoom: the places' from afar, every lift's closer, every slope's closer still; the choice kept
+  // in this browser), and the sun's hour.
+  const layers = nameLayers();
+  /** @param {keyof import("../../types/viewer").LabelLayers} key @param {string} label */
+  const layer = (key, label) => {
+    const pill = el("button", { type: "button", "aria-pressed": String(layers[key]) }, label);
+    pill.addEventListener("click", () => {
+      layers[key] = !layers[key];
+      pill.setAttribute("aria-pressed", String(layers[key]));
+      keepNameLayers(layers);
+      engine.setLabels({ ...layers });
+    });
+    return pill;
+  };
+  const lifts = layer("lifts", t("Lifts"));
+  lifts.insertAdjacentHTML("afterbegin", LIFT_MARK);
+  const food = layer("food", t("Huts and restaurants"));
+  food.insertAdjacentHTML("afterbegin", foodMark("hut"));
+  const toggle = el(
+    "button",
+    { type: "button", class: "settings-toggle", "aria-expanded": "false", "aria-label": t("Settings") },
+    el("span", {}, t("Settings")),
+  );
+  toggle.insertAdjacentHTML("afterbegin", GEAR);
+  const settings = el(
+    "div",
+    { class: "map-settings" },
+    toggle,
+    el(
+      "div",
+      { class: "settings-menu" },
+      el("h2", {}, t("Names on the map")),
+      el(
+        "div",
+        { class: "name-layers", role: "group", "aria-label": t("Names on the map") },
+        layer("places", t("Places")),
+        lifts,
+        layer("pistes", t("Slopes")),
+        food,
+      ),
+      sunSlider(engine),
+    ),
+  );
+  /** @param {boolean} open */
+  const unfold = (open) => {
+    settings.classList.toggle("open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+  };
+  toggle.addEventListener("click", () => unfold(!settings.classList.contains("open")));
+  document.addEventListener("pointerdown", (event) => {
+    if (!settings.contains(/** @type {Node} */ (event.target))) unfold(false);
+  });
+  document.addEventListener("keydown", (event) => event.key === "Escape" && unfold(false));
+  section.append(settings);
+  // Beside the resort's panel, however wide it is as it opens and closes.
+  const panel = document.getElementById("panel");
+  if (panel) {
+    const beside = () => settings.style.setProperty("--beside", `${panel.offsetWidth}px`);
+    new ResizeObserver(beside).observe(panel);
+    beside();
+  }
+}
+
+const engineHints = () => [
+  // How to move it: with a mouse, or (where the screen is touched: pointer coarse, 3d.html) with fingers.
+  el(
+    "p",
+    { class: "hint mouse" },
+    t("Drag to move it, right-drag (or with Ctrl) to turn and tilt it, scroll to zoom."),
+  ),
+  el("p", { class: "hint touch" }, t("One finger moves it, two zoom, turn and tilt it.")),
+];
+
+/**
+ * A linked ski area as one, all its resorts' lifts and slopes. By the engine alone: where it can't be drawn, the ways
+ * to its resorts' own 3D maps, which can.
+ * @param {string} id
+ */
+async function showArea(id) {
+  const section = /** @type {HTMLElement} */ (document.getElementById("map"));
+  section.append(sceneLoader);
+  const [index, groups] = await Promise.all([loadIndex(), loadGroups()]);
+  const group = groups[id];
+  const members = index.resorts.filter((r) => group?.members.includes(resortKey(r)));
+  if (group?.kind !== "linked" || !members.length) throw new Error(id);
+  document.getElementById("updated").textContent = updatedText(index);
+  document.getElementById("title").textContent = group.name;
+  document.title = `${group.name} – ${t("3D map")} – LiftRadar`;
+  canonicalTo(areaPage(id));
+  const s = openTotals(members);
+  const liftCount = el("p", {}, t("Lifts"), ": ", pair(s.liftsOpen, s.lifts));
+  const links = el("div", { class: "links" }, el("a", { href: areaPage(id) }, t("Area page")));
+  const list = (/** @type {(r: IndexResort) => string} */ path) =>
+    el("ul", { class: "area-members" }, ...members.map((r) => el("li", {}, el("a", { href: path(r) }, r.name))));
+  const key = resortKey(members[0]);
+  const engine = await mountEngine(section, key, index, { name: group.name, resorts: group.members });
+  sceneLoader.remove();
+  if (!engine) {
+    showInfo(
+      liftCount,
+      el("p", {}, t("This browser can't draw the whole area in 3D. Its resorts one by one:")),
+      list((r) => `3d.html?r=${resortKey(r)}`),
+      links,
+    );
+    return;
+  }
+  engineControls(section, engine);
+  showInfo(liftCount, list(resortPage), ...engineHints(), links);
+  section.append(engineCreditsControl(section));
+}
+
 async function show() {
+  if (AREA) return showArea(AREA);
   if (!KEY) {
     showInfo(el("p", {}, t("Open a resort from the map, then its 3D map.")), el("a", { href: "map.html" }, t("Map")));
     return;
@@ -1454,81 +1578,8 @@ async function show() {
   const engine = await mountEngine(section, KEY, index);
   if (engine) {
     sceneLoader.remove();
-    // The map's settings, behind one button by the resort's panel (under the map's buttons on a small
-    // screen): which names are written over the land, as pills that turn each on and off (each layer shows
-    // by the zoom: the places' from afar, every lift's closer, every slope's closer still; the choice kept
-    // in this browser), and the sun's hour.
-    const layers = nameLayers();
-    /** @param {keyof import("../../types/viewer").LabelLayers} key @param {string} label */
-    const layer = (key, label) => {
-      const pill = el("button", { type: "button", "aria-pressed": String(layers[key]) }, label);
-      pill.addEventListener("click", () => {
-        layers[key] = !layers[key];
-        pill.setAttribute("aria-pressed", String(layers[key]));
-        keepNameLayers(layers);
-        engine.setLabels({ ...layers });
-      });
-      return pill;
-    };
-    const lifts = layer("lifts", t("Lifts"));
-    lifts.insertAdjacentHTML("afterbegin", LIFT_MARK);
-    const food = layer("food", t("Huts and restaurants"));
-    food.insertAdjacentHTML("afterbegin", foodMark("hut"));
-    const toggle = el(
-      "button",
-      { type: "button", class: "settings-toggle", "aria-expanded": "false", "aria-label": t("Settings") },
-      el("span", {}, t("Settings")),
-    );
-    toggle.insertAdjacentHTML("afterbegin", GEAR);
-    const settings = el(
-      "div",
-      { class: "map-settings" },
-      toggle,
-      el(
-        "div",
-        { class: "settings-menu" },
-        el("h2", {}, t("Names on the map")),
-        el(
-          "div",
-          { class: "name-layers", role: "group", "aria-label": t("Names on the map") },
-          layer("places", t("Places")),
-          lifts,
-          layer("pistes", t("Slopes")),
-          food,
-        ),
-        sunSlider(engine),
-      ),
-    );
-    /** @param {boolean} open */
-    const unfold = (open) => {
-      settings.classList.toggle("open", open);
-      toggle.setAttribute("aria-expanded", String(open));
-    };
-    toggle.addEventListener("click", () => unfold(!settings.classList.contains("open")));
-    document.addEventListener("pointerdown", (event) => {
-      if (!settings.contains(/** @type {Node} */ (event.target))) unfold(false);
-    });
-    document.addEventListener("keydown", (event) => event.key === "Escape" && unfold(false));
-    section.append(settings);
-    // Beside the resort's panel, however wide it is as it opens and closes.
-    const panel = document.getElementById("panel");
-    if (panel) {
-      const beside = () => settings.style.setProperty("--beside", `${panel.offsetWidth}px`);
-      new ResizeObserver(beside).observe(panel);
-      beside();
-    }
-    showInfo(
-      summary(),
-      liftCount(),
-      // How to move it: with a mouse, or (where the screen is touched: pointer coarse, 3d.html) with fingers.
-      el(
-        "p",
-        { class: "hint mouse" },
-        t("Drag to move it, right-drag (or with Ctrl) to turn and tilt it, scroll to zoom."),
-      ),
-      el("p", { class: "hint touch" }, t("One finger moves it, two zoom, turn and tilt it.")),
-      links(),
-    );
+    engineControls(section, engine);
+    showInfo(summary(), liftCount(), ...engineHints(), links());
     section.append(engineCreditsControl(section));
     return;
   }
