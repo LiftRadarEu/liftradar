@@ -23,6 +23,11 @@ export const WIDE_HOVER = ["ski-wide-pale", "ski-wide-closed", "ski-wide-open"];
 const edge = { "line-join": "round", "line-cap": "round" };
 const is = (look) => ["==", "@look", look];
 const COLOURS = ["grey", "piste-green", "piste-blue", "piste-red", "piste-black", "piste-other"];
+// An open piste's fill: its colour, a little lighter, and opaque, as see-through ones add up to a darker colour where
+// two pistes overlap. And a closed one's stripes and edge in dark mode, lighter to stand out from the land.
+const mixed = (colour, share) => ["interpolate", ["linear"], ["*", share, 1], 0, colour, 1, "#fff"];
+const OPEN_LIGHTER = { light: 0.2, dark: 0.06 };
+const STRIPES_LIGHTER = { light: 0, dark: 0.35 };
 const stripes = (theme, resolved) => `stripes-${theme}-${resolved}`;
 
 /** The style with the prototype's layers in it (assets/ski-style.json's form, its "@names" still in it). */
@@ -79,7 +84,7 @@ function wideLayers(variant, theme, colors) {
       filter: "@closed",
       paint: {
         "fill-pattern": ["match", ["to-string", ["to-color", colour]], ...keyed(names), stripes(theme, "piste-other")],
-        "fill-opacity": ["*", "@fade", 0.8],
+        "fill-opacity": ["*", "@fade", theme === "dark" ? 1 : 0.8],
       },
     });
   }
@@ -91,7 +96,7 @@ function wideLayers(variant, theme, colors) {
       filter: "@closed",
       layout: variant === "stripes" ? edge : { "line-join": "round" },
       paint: {
-        "line-color": "@areaEdge",
+        "line-color": mixed("@areaEdge", STRIPES_LIGHTER[theme]),
         "line-opacity": ["*", "@fade", variant === "stripes" ? 0.65 : 0.9],
         "line-width": variant === "stripes" ? 1 : 1.4,
         ...(variant === "hollow" && { "line-dasharray": [3, 2] }),
@@ -120,7 +125,16 @@ function wideLayers(variant, theme, colors) {
       id: "ski-wide-open",
       type: "fill",
       filter: is("open"),
-      paint: { "fill-color": colour, "fill-opacity": ["*", "@fade", 0.88] },
+      paint: { "fill-color": mixed(colour, OPEN_LIGHTER[theme]), "fill-opacity": "@fade" },
+    },
+    // Where two areas meet, a thin line between them; not round the bands, which cross each other at every junction.
+    {
+      ...base,
+      id: "ski-wide-open-between",
+      type: "line",
+      filter: ["all", is("open"), ["!", ["has", "band"]]],
+      layout: edge,
+      paint: { "line-color": "@runCasing", "line-opacity": ["*", "@fade", 0.75], "line-width": 1 },
     },
   );
   return layers;
@@ -149,14 +163,19 @@ export function addStripes(map, style, theme) {
     const canvas = document.createElement("canvas");
     canvas.width = canvas.height = size;
     const ctx = /** @type {CanvasRenderingContext2D} */ (canvas.getContext("2d"));
-    ctx.strokeStyle = style.colors[theme][name];
     ctx.lineWidth = 2 * ratio;
-    for (const x of [-size, 0, size]) {
-      ctx.beginPath();
-      ctx.moveTo(x - size / 2, size * 1.5);
-      ctx.lineTo(x + size * 1.5, -size / 2);
-      ctx.stroke();
-    }
+    const draw = (colour, share) => {
+      ctx.strokeStyle = colour;
+      ctx.globalAlpha = share;
+      for (const x of [-size, 0, size]) {
+        ctx.beginPath();
+        ctx.moveTo(x - size / 2, size * 1.5);
+        ctx.lineTo(x + size * 1.5, -size / 2);
+        ctx.stroke();
+      }
+    };
+    draw(style.colors[theme][name], 1);
+    draw("#fff", STRIPES_LIGHTER[theme]);
     map.addImage(stripes(theme, name), ctx.getImageData(0, 0, size, size), { pixelRatio: ratio });
   }
 }
@@ -267,7 +286,13 @@ export function wideFeatures(runs) {
     const rings = outside(line, covering, k)
       .map((piece) => band(piece, k))
       .filter((ring) => ring !== null);
-    for (const ring of rings) out.push({ ...f, geometry: { type: "Polygon", coordinates: [ring] } });
+    for (const ring of rings) {
+      out.push({
+        ...f,
+        properties: { ...f.properties, band: true },
+        geometry: { type: "Polygon", coordinates: [ring] },
+      });
+    }
   }
   return out;
 }
