@@ -960,8 +960,10 @@ with `python3 ski-tiles/lift_links.py ../liftradar-data/json ski`.
 A piste drawn as an area as well as a line in OSM often has its name and number on the line only. `area_items` gives
 the area the `item` of the line along it, so both have one status: a line of the same resort and difficulty, with at
 least two thirds of the metres of piste lines in the area and half as long there as the area is, so one with several pistes
-(Lech has a dozen in one, open and closed) keeps none. On 27.12.2026 that gave 3,411 more areas an item (1,951 of 8,656 had one); of those `link` had
-matched by name, it finds the same item for 95% of the ones it gives any.
+(Lech has a dozen in one, open and closed) gets none. The line's item goes before one `link` found by the area's own
+name or number, which can be a neighbouring resort's piste (Kotelnica's closed 2c was drawn open). On
+27.12.2026 that gave 3,411 more areas an item (1,951 of 8,656 had one) and another to 79, 20 of them with another
+status.
 
 Sledge runs are matched by `ski-tiles/sled_links.py`, to the `sled_runs` of the resorts' own files, which `ski.yml`
 downloads too: by name without the words for a sledge run, number and length, or as the only run of both. A stretch two
