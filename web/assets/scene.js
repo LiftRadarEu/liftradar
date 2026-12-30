@@ -1532,6 +1532,7 @@ async function showArea(id) {
   }
   engineControls(section, engine);
   showInfo(liftCount, list(resortPage), ...engineHints(), links);
+  section.append(engineCreditsControl(section));
 }
 
 async function show() {

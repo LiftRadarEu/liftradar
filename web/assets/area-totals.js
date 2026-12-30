@@ -2,7 +2,7 @@
 // column of the comparison (compare.js).
 
 import { present } from "./format.js";
-import { kmApprox, openTotals, statusKey } from "./status.js";
+import { areaStatus, kmApprox, openTotals, statusKey } from "./status.js";
 
 /** @import { Elevations, Profile } from "./compare.js" */
 
@@ -55,7 +55,7 @@ export function areaAsResort(id, name, members) {
     name,
     aliases: [],
     region: [...new Set(members.map((r) => r.region).filter(Boolean))].join(", "),
-    status: s.open ? "open" : members.some((r) => statusKey(r) === "closed") ? "closed" : "no_report",
+    status: areaStatus(members),
     checked_at: members.map((r) => r.checked_at).toSorted((a, b) => Date.parse(a) - Date.parse(b))[0],
     location: places.length ? { ...places[0], lat: middle("lat"), lon: middle("lon") } : null,
     lifts: s.lifts ? { ...members[0].lifts, open: s.liftsOpen, total: s.lifts } : null,

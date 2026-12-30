@@ -14,6 +14,12 @@ test("abbreviations and names already written so stay", () => {
     assert.equal(tidyName(name), name);
 });
 
+test("a lift's type before its name stays in capitals", () => {
+  assert.equal(tidyName("TSF SERRIOU"), "TSF Serriou");
+  assert.equal(tidyName("TC DE L'ESSERT"), "TC de L'Essert");
+  assert.equal(tidyName("SC FRAITEVE SX"), "SC Fraiteve SX");
+});
+
 test("the full stop after a name goes", () => {
   assert.equal(tidyName("Ariondaz."), "Ariondaz");
   assert.equal(tidyName("Plein Sud."), "Plein Sud");

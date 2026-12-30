@@ -34,7 +34,7 @@ import {
   rememberBack,
   resortPage,
 } from "./pages.js";
-import { openTotals, STATUS_LABELS, statusKey } from "./status.js";
+import { areaStatus, openTotals, STATUS_LABELS, statusKey } from "./status.js";
 import { countryMenu, liftLoader, updatedText } from "./widgets.js";
 
 /** @import { EndElevations, HasFilter, RangeFilter } from "./filters.js" */
@@ -436,7 +436,7 @@ function areaRow(id, group, members) {
     most((r) => r.snow.valley_cm),
     most((r) => r.snow.fresh_cm),
   ];
-  const status = active ? "open" : "closed";
+  const status = areaStatus(members);
   const { label, color } = STATUS[status];
   const km = areaKm(s);
   const slopes = value(t("Slopes"), pair(s.slopesOpen, s.slopes), openMeter(s.slopesOpen, s.slopes, active));

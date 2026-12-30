@@ -15,7 +15,7 @@ import { fold, matchedAlias, pair, present, resortSearchText } from "./format.js
 import { homePlace, homePlaceOff, onHomePlaceChange, PIN_ICON, placeName } from "./home-place.js";
 import { countryName, DATE_LOCALE, dateFormat, LANG, t } from "./i18n.js";
 import { areaPage, comparePage, countryPagePath, rememberBack, resortPage } from "./pages.js";
-import { highest, kmApprox, openTotals, STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
+import { areaStatus, highest, kmApprox, openTotals, STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
 import { meter, tile, updatedPill } from "./widgets.js";
 
 /** @import { RecentChange } from "./changes.js" */
@@ -167,7 +167,7 @@ function showResults() {
         el(
           "a",
           { href: areaPage(id) },
-          el("span", { class: "dot", "data-status": s.open ? "open" : "closed" }),
+          el("span", { class: "dot", "data-status": areaStatus(members) }),
           el("span", { class: "r-name" }, g.name),
           el(
             "span",

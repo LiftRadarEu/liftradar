@@ -150,6 +150,15 @@ export function openTotals(resorts) {
   };
 }
 
+/**
+ * An area's status: open while any of its resorts is, no report only when none of them has one.
+ * @param {IndexResort[]} resorts
+ */
+export function areaStatus(resorts) {
+  const has = (/** @type {string} */ status) => resorts.some((r) => statusKey(r) === status);
+  return has("open") ? "open" : has("closed") ? "closed" : "no_report";
+}
+
 // The resort with the highest value, and the value; only among the open ones when `onlyOpen` (a closed resort's
 // snow is often last season's).
 /**

@@ -31,6 +31,7 @@ import { mapItemsReady, pickFromLists } from "./resort-map.js";
 import { defaultPoint, weatherCard, weekSnow } from "./resort-weather.js";
 import { addPistes, geometryBounds, loadSki, SKI_MIN_ZOOM, skiPoint } from "./ski.js";
 import {
+  areaStatus,
   dangerName,
   highest,
   kmApprox,
@@ -208,7 +209,7 @@ function areaLede(group, members, time) {
       }),
       time,
     );
-  if (!s.open) return say([STATUS_LABELS[members.some((r) => statusKey(r) === "closed") ? "closed" : "no_report"]]);
+  if (!s.open) return say([STATUS_LABELS[areaStatus(members)]]);
   const facts = [
     s.lifts ? t("{open} of {total} lifts", { open: s.liftsOpen, total: s.lifts }) : null,
     s.kmFull && s.km
@@ -303,7 +304,8 @@ async function forecasts(members, card) {
   const choose = async (r) => {
     const mine = ++asked;
     const drawn = el("section", { class: "weather" });
-    await weatherCard(r, drawn);
+    // Its forecast alone missing, not the others'.
+    await weatherCard(r, drawn).catch(() => drawn.replaceChildren(el("p", { class: "empty" }, "–")));
     // Another resort chosen meanwhile.
     if (mine === asked) body.replaceChildren(...drawn.childNodes);
   };
@@ -311,7 +313,7 @@ async function forecasts(members, card) {
     const button = el("button", { type: "button", "aria-pressed": "false" }, r.name);
     button.addEventListener("click", () => {
       for (const other of buttons) other.setAttribute("aria-pressed", String(other === button));
-      choose(r).catch(() => body.replaceChildren(el("p", { class: "empty" }, "–")));
+      choose(r);
     });
     return button;
   });

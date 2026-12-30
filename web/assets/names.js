@@ -8,12 +8,14 @@ const SMALL = new Set(
   ),
 );
 const ROMAN = /^[IVX]+$/;
+// A lift's type before its name ("TSF SERRIOU", "SL HOCHLEITEN"), or which side ("SC FRAITEVE SX"): never a word.
+const ABBREVIATIONS = new Set("TK TS TSF TSD TC TCD TP TPH TMX TBD TLC TR SL SC CS DX SX".split(" "));
 // Shorter words can be an abbreviation (COS, FIS, TSF): in a name of only such words the capitals stay.
 const LONG = 5;
 
 /** @param {string} word in capitals @param {boolean} first */
 function lower(word, first) {
-  if (ROMAN.test(word)) return word;
+  if (ROMAN.test(word) || ABBREVIATIONS.has(word)) return word;
   const small = word.toLocaleLowerCase();
   if (!first && SMALL.has(small)) return small;
   // A letter after the start or an apostrophe: "L'ÉTALE" as "L'Étale".
