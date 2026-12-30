@@ -9,7 +9,7 @@ import { loadIndex, resortKey, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
-import { addStripes, WIDE_HOVER, wideFeatures, wideStyle, wideVariant } from "./ski-wide.js";
+import { addStripes, dimRoads, WIDE_HOVER, wideFeatures, wideStyle, wideVariant } from "./ski-wide.js";
 
 /** @typedef {NonNullable<Resort["sled_runs"]>[number]} SledRun */
 
@@ -244,6 +244,7 @@ function skiLayers(
   if (wide) {
     map.addSource("ski-wide", { type: "geojson", data: empty });
     addStripes(map, ski.style, theme);
+    dimRoads(map);
   }
   for (const layer of skiStyleLayers(wide ? wideStyle(ski.style, wide, theme) : ski.style, minZoom)) {
     const relief = layer.metadata?.["under-relief"] && map.getLayer("hillshade") ? "hillshade" : null;

@@ -192,6 +192,23 @@ export function addStripes(map, style, theme) {
   }
 }
 
+// The base map's paths, tracks and small roads, faint on the pistes and only a little fainter elsewhere: the layers go under the
+// pistes (before these are added), and faint copies of them stay where they were.
+const ROADS = ["highway_path", "highway_minor"];
+const ROADS_ON_PISTES = 0.5;
+export function dimRoads(map) {
+  if (!map.getLayer("hillshade")) return;
+  const layers = map.getStyle().layers;
+  for (const id of ROADS) {
+    const at = layers.findIndex((l) => l.id === id);
+    if (at < 0) continue;
+    const layer = layers[at];
+    const copy = { ...layer, id: `${id}-faint`, paint: { ...layer.paint, "line-opacity": ROADS_ON_PISTES } };
+    map.addLayer(copy, id);
+    map.moveLayer(id, "hillshade");
+  }
+}
+
 /** @param {number[]} point @param {number[][][]} rings */
 function inside([x, y], rings) {
   let odd = false;
