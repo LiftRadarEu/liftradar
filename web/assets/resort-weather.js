@@ -364,7 +364,7 @@ function forecastNow(point) {
 
 // The card, filled once the file is in (or from the file given: the page built for the resort has it); removed when
 // the resort has none (no location, or no forecast for a day).
-/** @param {Resort} r @param {HTMLElement} card @param {ResortWeather | null} [given] @returns {Promise<ResortWeather>} */
+/** @param {{ country: string, id: string }} r @param {HTMLElement} card @param {ResortWeather | null} [given] @returns {Promise<ResortWeather>} */
 export async function weatherCard(r, card, given = null) {
   /** @type {ResortWeather} */
   let w;

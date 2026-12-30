@@ -1,58 +1,66 @@
 // area.html?g=<group>: a group of resorts from json/groups.json as one place. A linked ski area (kind "linked",
 // Les 3 Vallées) is one ski area sold as one: how much of it is open, and what each resort adds. A pass or regional
 // operator (kind "region", Zillertal) is resorts that share a pass: which of them is the most open today. Both: the
-// key numbers across the group, its resorts on the map, its lifts and slopes, and its season so far.
-
-// Lift types and slope difficulties, as on the resort page.
+// key numbers across the group, its resorts on the map, its lifts and slopes, and its season so far. A linked area's
+// also has its resorts side by side (area-strip.js, as on their pages), every lift and slope by resort (as
+// on theirs, shown on the map from the list), their snow, hours and forecasts, and its 3D map.
 
 import * as maplibregl from "maplibre-gl";
+import { areaStrip } from "./area-strip.js";
+import { addedCounts } from "./area-totals.js";
 import { baseMap, cssColor, firstLabel } from "./basemap.js";
 import { loadRecent, recentCard } from "./changes.js";
 import { chart } from "./chart.js";
-import { historyPath, loadGroups, loadIndex, resortKey, resortPath } from "./data.js";
+import { historyPath, loadGroups, loadIndex, resortKey, resortPath, weatherPath } from "./data.js";
 import { closeOnOutside, el } from "./dom.js";
-import { capitalized, kmPair, pair, present } from "./format.js";
-import { countryName, t } from "./i18n.js";
-import { areaPage, backLink, comparePage, countryPagePath, moveTo, rememberBack, resortPage } from "./pages.js";
+import { capitalized, kmPair, number, pair, present } from "./format.js";
+import { hoursOn } from "./hours.js";
+import { countryName, LANG, t } from "./i18n.js";
+import {
+  areaKey,
+  areaPage,
+  backLink,
+  comparePage,
+  countryPagePath,
+  moveTo,
+  rememberBack,
+  resortPage,
+} from "./pages.js";
+import { breakdown, wireLists } from "./resort-lists.js";
+import { mapItemsReady, pickFromLists } from "./resort-map.js";
+import { defaultPoint, weatherCard, weekSnow } from "./resort-weather.js";
 import { addPistes, geometryBounds, loadSki, SKI_MIN_ZOOM, skiPoint } from "./ski.js";
 import {
+  areaStatus,
   dangerName,
   highest,
   kmApprox,
   mainCountry,
   openTotals,
   orderedMembers,
-  SLOPE_BLACK,
   STATUS_COLORS,
   STATUS_LABELS,
   statusKey,
-  statusLine,
 } from "./status.js";
-import { liftLoader, meter, sourceItem, tile, updatedPill } from "./widgets.js";
+import {
+  chevron,
+  compareLink,
+  LEDE_TIME,
+  lede,
+  liftLoader,
+  linkedTile,
+  map3dLink,
+  meter,
+  sourceItem,
+  tile,
+  updatedPill,
+} from "./widgets.js";
 // The header's pin ("My region"), on every page.
 import "./home-place.js";
 
-const LIFT_TYPES = {
-  gondola: t("Gondolas"),
-  cable_car: t("Cable cars"),
-  chairlift: t("Chairlifts"),
-  drag_lift: t("Drag lifts"),
-  carpet: t("Carpets"),
-  funicular: t("Funiculars"),
-  metro: t("Metros"),
-  railway: t("Railways"),
-  other: t("Other"),
-};
-const DIFFICULTIES = {
-  easy: [t("Easy"), "#2a6fdb"],
-  intermediate: [t("Intermediate"), "#d62828"],
-  difficult: [t("Difficult"), SLOPE_BLACK],
-  ski_route: [t("Ski routes"), "#f2b705"],
-  other: [t("Other"), "var(--muted)"],
-};
+/** @import { Member } from "./resort-board.js" */
 
 const page = /** @type {HTMLElement} */ (document.getElementById("page"));
-const label = (text) => text.replaceAll("_", " ");
 
 /** @param {string} message */
 function fail(message) {
@@ -70,8 +78,8 @@ function requested() {
   return /^[a-z0-9][a-z0-9-]*$/.test(id) ? id : null;
 }
 
-/** @param {Groups["groups"][string]} group @param {IndexResort[]} members */
-function tiles(group, members) {
+/** @param {string} id @param {Groups["groups"][string]} group @param {IndexResort[]} members */
+function tiles(id, group, members) {
   const s = openTotals(members);
   // The number of slopes when under 55% of the open resorts give their km open.
   const km = s.kmFull ? s.km : null;
@@ -81,6 +89,17 @@ function tiles(group, members) {
   const fresh = highest(members, (r) => r.snow.fresh_cm, true);
   const danger = members.reduce((most, r) => Math.max(most, r.avalanche?.danger_level ?? 0), 0);
   const dangerOf = members.find((r) => r.avalanche?.danger_level === danger)?.avalanche;
+  // As the resort page's, to the counts by type and difficulty.
+  /** @param {string} text */
+  const to = (text, hash = "breakdown") =>
+    group.kind === "linked"
+      ? el(
+          "a",
+          { class: "tile-link", href: `${areaPage(id)}#${hash}` },
+          el("span", { class: "sr-only" }, text),
+          chevron(),
+        )
+      : null;
   // A linked area leads with its km, as it sells itself; a pass with how many of its resorts are open.
   const slopes = tile(
     t("Slopes"),
@@ -98,7 +117,13 @@ function tiles(group, members) {
   return el(
     "div",
     { class: "summary" },
-    el("div", { class: "tiles key" }, ...(group.kind === "linked" ? [slopes, lifts] : [resorts, slopes])),
+    el(
+      "div",
+      { class: "tiles key" },
+      ...(group.kind === "linked"
+        ? [linkedTile(slopes, to(t("By difficulty"), "slopes")), linkedTile(lifts, to(t("By type")))]
+        : [resorts, slopes]),
+    ),
     el(
       "div",
       { class: "tiles" },
@@ -143,8 +168,8 @@ function places(members) {
   ].flatMap((link, i) => (i ? [" · ", link] : [link]));
 }
 
-/** @param {Groups["groups"][string]} group @param {IndexResort[]} members @param {Index} index */
-function header(group, members, index) {
+/** @param {string} id @param {Groups["groups"][string]} group @param {IndexResort[]} members @param {Index} index */
+function header(id, group, members, index) {
   const kind = group.kind === "linked" ? t("Linked ski area") : t("Ski region");
   return el(
     "header",
@@ -158,6 +183,8 @@ function header(group, members, index) {
       el("span", {}, t("{n} resorts", { n: group.members.length })),
       el("span", {}, ...places(members)),
     ),
+    group.kind === "linked" ? el("div", { class: "actions" }, compareLink(areaKey(id))) : "",
+    group.kind === "linked" ? areaLede(group, members, index.generated_at) : "",
     el(
       "p",
       { class: "meta" },
@@ -166,6 +193,134 @@ function header(group, members, index) {
         : t("Resorts that share a ski pass or an operator, but aren't linked by lifts."),
     ),
   );
+}
+
+// The linked area's state in one sentence, as a resort's page has its own.
+/** @param {Groups["groups"][string]} group @param {IndexResort[]} members @param {string} time */
+function areaLede(group, members, time) {
+  const s = openTotals(members);
+  /** @param {string[]} facts */
+  const say = (facts) =>
+    lede(
+      t("As of {time}, {name}: {facts}.", {
+        time: LEDE_TIME,
+        name: group.name,
+        facts: new Intl.ListFormat(LANG).format(facts),
+      }),
+      time,
+    );
+  if (!s.open) return say([STATUS_LABELS[areaStatus(members)]]);
+  const facts = [
+    s.lifts ? t("{open} of {total} lifts", { open: s.liftsOpen, total: s.lifts }) : null,
+    s.kmFull && s.km
+      ? t("{open} of {total} km of slopes", {
+          open: kmApprox(s, 0) + number(Math.round(s.kmOpen)),
+          total: number(Math.round(s.km)),
+        })
+      : s.slopes
+        ? t("{open} of {total} slopes", { open: s.slopesOpen, total: s.slopes })
+        : null,
+  ].filter((fact) => fact !== null);
+  return say(facts.length ? facts : [STATUS_LABELS.open]);
+}
+
+// The resorts' snow, the forecast's new snow and the lifts' hours, a row each, the most snow first.
+/** @param {IndexResort[]} members @param {Map<string, Resort>} reports @param {Map<string, ResortWeather>} weather */
+function snowCard(members, reports, weather) {
+  const open = members.filter((r) => statusKey(r) === "open");
+  if (!open.length) return null;
+  const cm = (/** @type {number | null | undefined} */ v) => (present(v) ? `${v} cm` : "–");
+  /** @param {IndexResort} r */
+  const hours = (r) => {
+    const report = reports.get(resortKey(r));
+    // On the day of the report: its hours can be for that day alone.
+    const held = report?.hours ? hoursOn(report.hours, report.fetched_at.slice(0, 10)) : null;
+    return (held ?? []).flatMap((s) => (s.from && s.to ? `${s.from}–${s.to}` : [])).join(", ") || "–";
+  };
+  /** @param {IndexResort} r */
+  const week = (r) => {
+    const w = weather.get(resortKey(r));
+    return w?.points.length ? cm(weekSnow(defaultPoint(w))) : "–";
+  };
+  /** @type {[string, (r: IndexResort) => HTMLElement | string][]} */
+  const columns = [
+    [t("Mountain"), (r) => cm(r.snow.mountain_cm)],
+    [t("Valley"), (r) => cm(r.snow.valley_cm)],
+    [t("Fresh"), (r) => (r.snow.fresh_cm ? el("span", { class: "fresh" }, `+${r.snow.fresh_cm} cm`) : "–")],
+    [t("Forecast, 7 days"), week],
+    [t("Lifts today"), hours],
+  ];
+  const rows = [...open].sort((a, b) => (b.snow.mountain_cm ?? -1) - (a.snow.mountain_cm ?? -1));
+  return el(
+    "section",
+    { class: "card area-snow" },
+    el("h2", {}, t("Snow and hours by resort")),
+    el(
+      "div",
+      { class: "scroll" },
+      el(
+        "table",
+        {},
+        el(
+          "thead",
+          {},
+          el(
+            "tr",
+            {},
+            el("th", { scope: "col" }, t("Resort")),
+            ...columns.map(([title]) => el("th", { scope: "col" }, title)),
+          ),
+        ),
+        el(
+          "tbody",
+          {},
+          ...rows.map((r) =>
+            el(
+              "tr",
+              {},
+              el("th", { scope: "row" }, el("a", { href: resortPage(r) }, r.name)),
+              ...columns.map(([, value]) => el("td", {}, value(r))),
+            ),
+          ),
+        ),
+      ),
+    ),
+    weather.size
+      ? el(
+          "p",
+          { class: "meta credit" },
+          el("a", { href: "https://open-meteo.com/", rel: "noopener" }, t("Weather data by Open-Meteo.com")),
+        )
+      : "",
+  );
+}
+
+// The forecast of one of the area's resorts, as on its page, and a button for each to see its own.
+/** @param {IndexResort[]} members in order @param {HTMLElement} card */
+async function forecasts(members, card) {
+  const body = el("section", { class: "weather" });
+  let asked = 0;
+  /** @param {IndexResort} r */
+  const choose = async (r) => {
+    const mine = ++asked;
+    const drawn = el("section", { class: "weather" });
+    // Its forecast alone missing, not the others'.
+    await weatherCard(r, drawn).catch(() => drawn.replaceChildren(el("p", { class: "empty" }, "–")));
+    // Another resort chosen meanwhile.
+    if (mine === asked) body.replaceChildren(...drawn.childNodes);
+  };
+  const buttons = members.map((r) => {
+    const button = el("button", { type: "button", "aria-pressed": "false" }, r.name);
+    button.addEventListener("click", () => {
+      for (const other of buttons) other.setAttribute("aria-pressed", String(other === button));
+      choose(r);
+    });
+    return button;
+  });
+  await choose(members[0]);
+  buttons[0].setAttribute("aria-pressed", "true");
+  card.replaceChildren(el("div", { class: "choose", role: "group", "aria-label": t("Resort") }, ...buttons), body);
+  card.hidden = false;
 }
 
 // A resort's lifts and slopes in the list, each over a bar of how much of it is open (empty unless the resort is):
@@ -193,36 +348,12 @@ function memberStats(r) {
   ];
 }
 
-// The resorts, the open ones first and the most open slopes first (as the resort page's group cards and the apps).
-// A linked area first shows a bar of the whole area, a part for each resort as wide as its slopes, filled as far as
-// they are open.
+// A pass's resorts, the open ones first and the most open slopes first (as the resort page's group cards and the apps).
 /** @param {Groups["groups"][string]} group @param {Map<string, IndexResort>} resorts */
 function memberCard(group, resorts) {
   const ordered = orderedMembers(group.members, resorts);
   const main = mainCountry(group.members, ordered[0]?.split("/")[0] ?? "");
-  const size = (/** @type {IndexResort} */ r) => r.slopes?.total_km ?? r.lifts?.total ?? 0;
   const known = ordered.map((key) => resorts.get(key)).filter((r) => r !== undefined);
-  const bar =
-    group.kind === "linked" && known.every((r) => size(r) > 0)
-      ? el(
-          "div",
-          {
-            class: "area-bar",
-            role: "img",
-            // What the bar shows, in words: each resort's line, as in the list under it.
-            "aria-label": `${t("Open slopes by resort")}: ${known.map((r) => `${r.name}, ${statusLine(r)}`).join("; ")}`,
-          },
-          ...known.map((r) => {
-            const open = statusKey(r) === "open" ? (r.slopes?.total_km ? r.slopes.open_km : r.lifts?.open) : 0;
-            const part = el(
-              "span",
-              { style: `flex:${size(r)}`, title: `${r.name}: ${statusLine(r)}` },
-              el("i", { style: `width:${Math.min(100, (100 * (open ?? 0)) / size(r))}%` }),
-            );
-            return part;
-          }),
-        )
-      : "";
   const items = ordered.map((key) => {
     const [country, id] = key.split("/");
     const r = resorts.get(key);
@@ -254,10 +385,9 @@ function memberCard(group, resorts) {
   return el(
     "section",
     { class: "card group-members" },
-    el("h2", {}, group.kind === "linked" ? t("Resorts in the area") : t("Where to ski today")),
-    bar,
-    // A pass's resorts are a ranking, the most open first.
-    el(group.kind === "region" ? "ol" : "ul", { class: "members" }, ...items),
+    el("h2", {}, t("Where to ski today")),
+    // A ranking, the most open first.
+    el("ol", { class: "members" }, ...items),
     known.length > 1
       ? el(
           "a",
@@ -268,61 +398,22 @@ function memberCard(group, resorts) {
   );
 }
 
-// Lifts by type and slopes by difficulty across the group, from the reports that give them.
-/** @param {Map<string, Resort>} reports */
-function breakdown(reports) {
-  /**
-   * @param {(r: Resort) => Record<string, { open?: number | null, total?: number | null }> | null | undefined} of
-   * @returns {Map<string, { open: number, total: number }>}
-   */
-  const add = (of) => {
-    const sums = new Map();
-    for (const r of reports.values()) {
-      const counts = of(r);
-      if (!counts) continue;
-      const open = statusKey(r) === "open";
-      for (const [key, c] of Object.entries(counts)) {
-        const s = sums.get(key) ?? { open: 0, total: 0 };
-        s.open += open ? (c.open ?? 0) : 0;
-        s.total += c.total ?? 0;
-        sums.set(key, s);
-      }
-    }
-    return sums;
-  };
-  const parts = [];
-  const lifts = add((r) => r.lifts_by_type);
-  if (lifts.size) {
-    const rows = [...lifts]
-      .sort((a, b) => b[1].total - a[1].total)
-      .flatMap(([type, c]) => [
-        el("span", {}, LIFT_TYPES[type] ?? label(type)),
-        el("span", { class: "n" }, pair(c.open, c.total)),
-        meter(c.open, c.total),
-      ]);
-    parts.push(el("div", {}, el("h2", {}, t("Lifts by type")), el("div", { class: "bars" }, ...rows)));
-  }
-  const slopes = add((r) => r.slopes_by_difficulty);
-  if (slopes.size) {
-    const order = Object.keys(DIFFICULTIES);
-    const rank = (key) => (order.includes(key) ? order.indexOf(key) : order.length);
-    const rows = [...slopes]
-      .sort((a, b) => rank(a[0]) - rank(b[0]))
-      .flatMap(([difficulty, c]) => {
-        const [name, colour] = DIFFICULTIES[difficulty] ?? [label(difficulty), "var(--muted)"];
-        return [
-          el("span", {}, el("span", { class: "diff", style: `--c:${colour}` }), name),
-          el("span", { class: "n" }, pair(c.open, c.total)),
-          meter(c.open, c.total),
-        ];
-      });
-    parts.push(el("div", {}, el("h2", {}, t("Slopes by difficulty")), el("div", { class: "bars" }, ...rows)));
-  }
-  return parts.length ? el("section", { class: "card breakdown" }, ...parts) : null;
+// The resorts' files with every lift and slope; a missing one is left out.
+/** @param {IndexResort[]} members @returns {Promise<Member[]>} */
+async function readDetails(members) {
+  const read = await Promise.all(
+    members.map(async (resort) => {
+      if (!resort.details) return null;
+      const response = await fetch(`/${resort.details}`, { cache: "no-cache" }).catch(() => null);
+      return response?.ok ? { resort, details: /** @type {ResortDetails} */ (await response.json()) } : null;
+    }),
+  );
+  return read.filter((member) => member !== null);
 }
 
 // The season so far: open lifts and km across the group, a point a day, from the members' history files. Each resort
-// counts by its day's last run, or its last before that (a run missed); its open lifts and km only while open.
+// counts by its day's run with the most lifts open (one in the evening finds them stopped), or its last day's before
+// that (a run missed); its open lifts and km only while open.
 // The season starts on 1 September (glaciers open in the autumn), and ends with the day of the latest run.
 /** @param {Groups["groups"][string]} group @param {HTMLElement} container @param {string} until the latest run */
 async function seasonCharts(group, container, until) {
@@ -343,14 +434,16 @@ async function seasonCharts(group, container, until) {
   const days = [];
   // By date, not time: the morning run (07:40 UTC) is before the 12:00 these days are counted at.
   for (let d = start; day(d) <= day(now); d = new Date(d.getTime() + 864e5)) days.push(day(d));
-  // Per resort, its values by day (the day's last run).
+  // Per resort, its values by day (the day's run with the most lifts open, the later of two as many).
   const byDay = histories.map((runs) => {
     /** @type {Map<string, { lifts: number, km: number | null }>} */
     const values = new Map();
     runs.time.forEach((time, i) => {
       const open = runs.status[i] === "open";
+      const lifts = open ? (runs.lifts_open[i] ?? 0) : 0;
+      if (lifts < (values.get(day(time))?.lifts ?? 0)) return;
       values.set(day(time), {
-        lifts: open ? (runs.lifts_open[i] ?? 0) : 0,
+        lifts,
         km: open ? (runs.slopes_open_km[i] ?? null) : 0,
       });
     });
@@ -380,8 +473,8 @@ async function seasonCharts(group, container, until) {
 }
 
 // The group's resorts on the map: their areas' outlines and pistes, and a dot in each resort's colour, to its page.
-/** @param {IndexResort[]} members @param {HTMLElement} container */
-async function areaMap(members, container) {
+/** @param {IndexResort[]} members @param {HTMLElement} container @param {boolean} linked */
+async function areaMap(members, container, linked) {
   container.classList.add("loading");
   const loader = liftLoader();
   container.append(loader);
@@ -407,6 +500,7 @@ async function areaMap(members, container) {
     loading,
   ]);
   map.once("click", () => map.scrollZoom.enable());
+  const picking = linked ? pickFromLists(map, container, t("Show the whole area")) : null;
   const areas = members.map((r) => ski?.resorts.get(resortKey(r))).filter((area) => area !== undefined);
   if (areas.length) {
     map.addSource("areas", { type: "geojson", data: { type: "FeatureCollection", features: areas } });
@@ -425,7 +519,8 @@ async function areaMap(members, container) {
     highlight: members.map(resortKey),
     names: new Map(members.map((r) => [resortKey(r), r.name])),
     // From the zoom the map opens at, down to 10: a large pass's whole map would be many tiles.
-    minZoom: Math.max(10, Math.min(SKI_MIN_ZOOM, Math.floor(map.getZoom()))),
+    // A linked area is small enough for 8.
+    minZoom: Math.max(linked ? 8 : 10, Math.min(SKI_MIN_ZOOM, Math.floor(map.getZoom()))),
   });
   for (const r of members) {
     const point = skiPoint(r, ski);
@@ -448,6 +543,7 @@ async function areaMap(members, container) {
     marker.setAttribute("aria-label", `${r.name}: ${STATUS_LABELS[status]}`);
   }
   const drawn = pistes.then(() => !map.loaded() && new Promise((resolve) => map.once("idle", resolve)));
+  if (picking) Promise.all([pistes, drawn]).then(([features]) => picking(features));
   await Promise.race([drawn, new Promise((resolve) => setTimeout(resolve, 4000))]);
   container.classList.remove("loading");
   loader.remove();
@@ -550,18 +646,39 @@ async function draw(id) {
     ).filter((entry) => entry !== null),
   );
 
+  const linked = group.kind === "linked";
+  const ordered = orderedMembers(group.members, resorts).flatMap((key) => resorts.get(key) ?? []);
+  const details = linked ? await readDetails(ordered) : null;
+  /** @type {Map<string, ResortWeather>} */
+  const weather = new Map();
+  if (linked) {
+    const read = async (/** @type {string} */ path) => {
+      const response = await fetch(path, { cache: "no-cache" }).catch(() => null);
+      return response?.ok ? await response.json() : null;
+    };
+    await Promise.all(ordered.map((r) => read(weatherPath(r)).then((w) => w && weather.set(resortKey(r), w))));
+  }
+
+  // Its lifts and slopes as a resort's, after the forecast; a pass's are only counted, after its changes.
+  const s = openTotals(members);
+  const totals = { lifts: { open: s.liftsOpen, total: s.lifts }, slopes: { open: s.slopesOpen, total: s.slopes } };
+  const byType = breakdown({ ...addedCounts(reports.values()), ...totals }, null, details);
   const mapBox = el("div", { id: "map", role: "region", "aria-label": t("Map of {name}", { name: group.name }) });
   const chartsBox = el("div", { class: "charts" }, liftLoader({ small: true }));
   page.replaceChildren(
-    header(group, members, index),
+    header(id, group, members, index),
     el(
       "div",
       { class: "layout" },
+      linked ? areaStrip(id, group, resorts) : "",
       el(
         "div",
         { class: "stack" },
-        tiles(group, members),
-        memberCard(group, resorts),
+        tiles(id, group, members),
+        ...(linked
+          ? [el("section", { class: "card area-weather", hidden: "" }), ...(byType ? [byType] : [])]
+          : [memberCard(group, resorts)]
+        ).filter((card) => card !== null),
         ...[
           recent &&
             recentCard(
@@ -570,7 +687,9 @@ async function draw(id) {
               { link: "today.html", linkText: t("Every resort's changes today →") },
             ),
         ].filter((card) => card !== null && card !== undefined),
-        ...[breakdown(reports)].filter((card) => card !== null),
+        ...[linked ? null : byType, linked ? snowCard(ordered, reports, weather) : null].filter(
+          (card) => card !== null,
+        ),
         el("section", { class: "card" }, el("h2", {}, t("This season")), chartsBox),
       ),
       el(
@@ -579,7 +698,8 @@ async function draw(id) {
         el(
           "div",
           { class: "map-box" },
-          mapBox,
+          linked ? map3dLink(`3d.html?g=${id}`, t("See the whole area in 3D")) : "",
+          el("div", { class: "map-place" }, mapBox),
           el("a", { class: "map-link", href: "map.html" }, t("Map of all resorts →")),
         ),
         ...[relatedCard(id, groups)].filter((card) => card !== null),
@@ -593,13 +713,17 @@ async function draw(id) {
               ),
             ]
           : []),
-        ...[sourcesCard(orderedMembers(group.members, resorts).flatMap((key) => resorts.get(key) ?? []))].filter(
-          (card) => card !== null,
-        ),
+        ...[sourcesCard(ordered)].filter((card) => card !== null),
       ),
     ),
   );
   return { id, group, members, generated_at: index.generated_at, mapBox, chartsBox };
+}
+
+/** @param {{ group: Groups["groups"][string], members: IndexResort[] }} data */
+function inOrder({ group, members }) {
+  const resorts = new Map(members.map((r) => [resortKey(r), r]));
+  return orderedMembers(group.members, resorts).flatMap((key) => resorts.get(key) ?? []);
 }
 
 // The map and the charts, in their boxes on the page.
@@ -608,10 +732,15 @@ async function draw(id) {
  * @param {HTMLElement} mapBox @param {HTMLElement} chartsBox
  */
 function drawLive({ group, members, generated_at }, mapBox, chartsBox) {
-  areaMap(members, mapBox).catch(() => {
+  areaMap(members, mapBox, group.kind === "linked").catch(() => {
+    mapItemsReady(null);
     mapBox.classList.remove("loading");
     mapBox.replaceChildren(el("p", { class: "empty" }, t("The map could not load.")));
   });
+  const weatherBox = /** @type {HTMLElement | null} */ (page.querySelector(".area-weather"));
+  if (weatherBox) {
+    forecasts(inOrder({ group, members }), weatherBox).catch(() => weatherBox.remove());
+  }
   seasonCharts(group, chartsBox, generated_at).catch((error) =>
     chartsBox.replaceChildren(el("p", { class: "empty" }, t("No history ({message}).", error))),
   );
@@ -633,6 +762,7 @@ async function show() {
     page.querySelector(".pill.back")?.replaceWith(backLink());
     const menu = page.querySelector(".updated-menu");
     if (menu) closeOnOutside(/** @type {HTMLDetailsElement} */ (menu));
+    if (built.group.kind === "linked") wireLists(page);
     const mapBox = /** @type {HTMLElement} */ (page.querySelector("#map"));
     const chartsBox = /** @type {HTMLElement} */ (page.querySelector(".charts"));
     return drawLive(built, mapBox, chartsBox);

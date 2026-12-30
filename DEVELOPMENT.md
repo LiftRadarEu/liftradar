@@ -38,16 +38,18 @@ and the short way to run it, is in the [README](README.md).
   its history, as graphs and as a timeline of what changed; a page built for each resort, see
   [Resort pages](#resort-pages); the old `resort.html?r=<country>/<resort>` sends the visitor there),
   `/area/<group>` (built the same way; `area.html?g=<group>` sends the visitor there: a linked ski area or a pass from `json/groups.json`: its totals, its
-  resorts ranked and on the map, its lifts and slopes, and its season so far, summed from the members' files),
+  resorts ranked and on the map, its lifts and slopes, and its season so far, summed from the members' files; a linked area's
+  also every lift and slope by resort, as on a resort's page, each resort's snow, hours and forecast, and the way to its 3D map),
   each country's page (`/austria`, `/de/oesterreich`…, a country at a glance; see [Country pages](#country-pages)),
   each language's holiday page where it has one (`/pl/ferie-zimowe`: its country's school winter holidays and where the
   snow is for them; see [Holiday pages](#holiday-pages)),
   `/today` (`today.html`: what changed since the day before in every resort, and `/changes/<day>` for each earlier day;
   see [Today page](#today-page)),
-  `compare.html?r=<country>/<resort>,…` (two to four resorts side by side, `assets/compare.js`, drawn in the browser
+  `compare.html?r=<country>/<resort>,area/<group>,…` (two to four resorts or linked ski areas side by side, an area's
+  resorts added up as one by `assets/area-totals.js`; `assets/compare.js`, drawn in the browser
   only: today's numbers from `json/index.json`, then each resort's file and history and the ski tiles' `elevations.json`
   for its lifts by type, slopes by difficulty, elevations, steepness and season so far; linked from the resort page's
-  "Compare", the area page's resorts, the table's favourites and the table's "Compare" column: its toggles choose up to
+  and the linked area page's "Compare", the area page's resorts, the table's favourites and the table's "Compare" column: its toggles choose up to
   four resorts, kept in `localStorage` (`compare`) like the favourites, and while any are chosen a bar held at the
   bottom of the window names them, each a link to its page with a × to take it out, and opens the comparison),
   `3d.html?r=<country>/<resort>` (the resort in 3D, as a diorama), `api.html` (the JSON files, for developers: each file, its main fields and an example, then the experimental files
@@ -91,7 +93,8 @@ point and its vertical drop (`RANGE_FILTERS` in `assets/filters.js`; the table's
 area" and "Today"). The sliders (`.range` in `style.css`) go by uneven steps, the last one "no upper limit", and a
 resort without the value is left out while its filter is set. The highest point and the vertical drop are its highest
 and lowest lift or slope from the ski tiles' `elevations.json` (see [Ski tiles](#ski-tiles)), loaded after the page;
-without the tiles, those two filters leave nothing. The table also searches by name (`q`) and keeps its order
+without the tiles, those two filters leave nothing. The table also searches by name (`q`), with the
+linked ski areas of that name over the resorts (`areaRow()`: their resorts added up), and keeps its order
 (`sort`); the map keeps its markers' number in `localStorage`, not in the address.
 
 Both keep the filters in the address in the same form (`readPlaces()`, `writeFilters()` and `withFilters()` in
@@ -668,7 +671,12 @@ Each linked ski area and pass (`json/groups.json`) has one too, at `/area/<id>` 
 `scripts/areas.mjs` builds them the same way from `web/area.html`, drawn by `assets/area.js`, with their head (the
 title, a description with the kind, the resorts and what's open, breadcrumbs). They carry only what the map and the
 charts need (the group, its resorts from the index, the index's time: `id="area-data"`), and `area.js` keeps the page
-as it is and draws those two; `area?g=…` sends the visitor to the group's page. The country pages are drawn the same way
+as it is and draws those two, and a linked area's forecast (one resort's at a time, `weatherCard()` as on its page). The lists of its lifts
+and slopes work as built (`wireLists()`): what the page says of one pressed is in its button's data.
+A linked area's resorts stand side by side over its page and over each of theirs, the page it's on marked: the same
+strip, `areaStrip()` in `assets/area-strip.js` (a pass's stay a card beside the resort's map). The home page's search
+lists the areas and passes whose name matches over the resorts, the linked areas first (`matchedGroups()`), and before them the
+regions (Tirol, Savoie: `matchedRegions()`), each to the table of its resorts; `area?g=…` sends the visitor to the group's page. The country pages are drawn the same way
 (see [Country pages](#country-pages)). The shared part, running a page's scripts on a DOM, is
 `scripts/prerender.mjs`, with the made-up data `npm run check` draws the sample pages from.
 
@@ -887,8 +895,11 @@ once a day; its own vector tiles may not be used directly.
   aspects under 50 m are left out; a resort without elevations on either has no entry for it. And `items`: the
   bottom and top (m) of each lift and slope of its details file linked to the map (below), `{"lifts": {<item id>:
   [bottom, top]}, "slopes": {…}}`, on the same lines as `lengths.json`; liftradar-fetcher reads them as the details'
-  `map_bottom_m` and `map_top_m`, apart from the source's `bottom_m` and `top_m`. The comparison page
-  (`assets/compare.js`) reads `lifts` and `runs`; the site doesn't read `items` yet.
+  `map_bottom_m` and `map_top_m`, apart from the source's `bottom_m` and `top_m`. Beside `resorts`, `areas` has the
+  `lifts` and `runs` of each linked ski area by its id, from all its resorts' lines together (`Profile.pool`): their
+  medians can't be had from the resorts' own. The comparison page
+  (`assets/compare.js`) reads `lifts` and `runs`, and until the tiles have an area's, adds up its resorts' without the
+  medians; the site doesn't read `items` yet.
 - `ski/v1/resorts.geojson`: a feature per liftradar resort with lifts there, `id` `<country>/<id>`:
   its outline (the geometry), `point` (`[lon, lat]`, its marker), and `lifts`, `runs` (downhill),
   `km` (of downhill runs drawn as lines) and `areas` (the OpenSkiData areas' names) as OpenSkiData
@@ -1146,9 +1157,12 @@ The modules several pages share:
 
 `format.js` and `status.js` make no elements: they're the place for what isn't about the page. The resort page's
 module, `resort.js`, shows the resort (its `show()` runs as it loads) with `resort-lists.js` (lifts by type, slopes by
-difficulty, every lift and slope), `resort-hours.js` (the lifts' hours and the sledge runs, as rows on a day's axis; the
+difficulty) and `resort-board.js` in the same two cards (every lift and slope, in place of the counts
+once those are pressed, as in the apps: a section for each type or difficulty, in two columns or on a phone one; filters
+for Open / All, the types or difficulties and the slopes with lights, and over 15 a search; an area's resorts folded in
+`<details>`; a pin on the rows the map has, an arrow on those it lacks that have more to say; the names tidied by `names.js`, capitals and full stops), `resort-hours.js` (the lifts' hours and the sledge runs, as rows on a day's axis; the
 rows are made in `hours.js`, which needs no page), `resort-map.js` (its `mapButton` makes a lift's, slope's or sledge
-run's name show it on the map: night skiing's by the same name in the details file, a sledge run's by the tiles' `sled`; up to 860 px wide, where the map comes after the lists, it's pinned to the top
+run's name show it on the map: night skiing's by the same name in the details file, a sledge run's by the tiles' `sled`; up to 860 px wide, where the map comes after the lists, it moves under a lift's or slope's name pressed, and for the others it's pinned to the top
 of the window until the name is pressed again or × is, except while the map's own place is in view), `resort-weather.js` and `resort-timeline.js`, and `lifts.js` (the
 lift types' icons and names, which the Today page imports too). A page the build draws (resort, area, country, home,
 sources, Today's days) exports its `prerender()`.
@@ -1171,7 +1185,9 @@ of the pages in Node (`prerender.mjs`, and `changes.mjs` for the change history'
 one classic script (`scripts/bundle.mjs`), without MapLibre. `translate.mjs` gives a page the translations of every
 module it imports, in `window.STRINGS`, before its module.
 
-`3d.html`'s module is `assets/scene.js`. Where the browser
+`3d.html`'s module is `assets/scene.js`. `3d.html?g=<group>` is a linked ski area as one, every lift and slope of its
+resorts, by the engine alone (its `area`, from 0.10.0): a browser without WebGPU gets the links to the resorts' own 3D
+maps instead of a diorama. `3d.html?r=<country>/<resort>` is one resort. Where the browser
 has WebGPU it draws the resort with liftradar-engine (see "3D engine"): the realistic map from the
 Terrain Tiles' elevation (or the resort's own terrain pack, [below](#terrain-packs)) and this site's ski tiles, every lift as what it is, the villages round it with
 their houses, roads and names, and the huts and restaurants along the pistes (OpenFreeMap's tiles, the engine
