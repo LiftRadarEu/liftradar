@@ -28,6 +28,10 @@ const mixed = (colour, share) => ["interpolate", ["linear"], ["*", share, 1], 0,
 const LAND = { light: "#f1f2ee", dark: "#3b4562" };
 const onLand = (theme, colour, share) => ["interpolate", ["linear"], ["*", share, 1], 0, colour, 1, LAND[theme]];
 const OPEN_LAND = { light: 0.14, dark: 0 }; // a black one unmixed, or it would be grey
+// An open black piste's edge: in dark mode light, to keep it apart from the land, and solid, as the relief's shading over
+// it darkens it. The style's own is half see-through, for lines over the relief.
+const BLACK_EDGE = { light: "@piste-black-edge", dark: "#eef1f7" };
+const openEdge = (theme) => ["case", ["all", "@blackPiste", ["!", "@unlisted"]], BLACK_EDGE[theme], "@casing"];
 const STRIPES_LIGHTER = { light: 0, dark: 0.35 };
 const stripes = (theme, resolved) => `stripes-${theme}-${resolved}`;
 
@@ -106,7 +110,7 @@ function wideLayers(theme, colors) {
       type: "fill",
       filter: ["any", is("unknown"), is("")],
       paint: {
-        "fill-color": onLand(theme, colour, ["case", is("unknown"), 0.7, 0.45]),
+        "fill-color": onLand(theme, "@areaEdge", ["case", is("unknown"), 0.7, 0.45]),
         "fill-opacity": "@fade",
       },
     },
@@ -154,7 +158,7 @@ function wideLayers(theme, colors) {
           "case",
           ["has", "shared"],
           ["let", "difficulty", ["get", "shared"], "@pisteColor"],
-          "@runCasing",
+          openEdge(theme),
         ],
         "line-opacity": "@fade",
         "line-width": ["case", ["has", "shared"], 5, 3],
@@ -177,7 +181,7 @@ function wideLayers(theme, colors) {
       type: "line",
       filter: ["all", is("open"), ["!", ["has", "band"]]],
       layout: edge,
-      paint: { "line-color": "@runCasing", "line-opacity": ["*", "@fade", 0.75], "line-width": 1 },
+      paint: { "line-color": openEdge(theme), "line-opacity": ["*", "@fade", 0.75], "line-width": 1 },
     },
   ];
 }
