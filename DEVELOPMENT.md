@@ -1104,9 +1104,19 @@ lines. The 3D page without WebGPU keeps the lines for all (`shapes: false`).
 The tiles' lines are simplified to corners, so a band follows a curve through their points, and an area's corners are
 cut round, but not those it shares with another. A band that comes out of another piste starts at that one's edge, or runs
 into it when the two look the same; one that goes on as its piste's own area gets as narrow as that. A line
-shorter than a band is wide isn't drawn, unless it joins two that look the same. `wideFeatures` keeps
+shorter than a band is wide isn't drawn, unless it joins two that look the same. `wideFeatures` (`assets/ski-shapes.js`) keeps
 what it made of each piste, as it is asked again with every tile and every resort's statuses; its cases are in
 `scripts/ski-wide.test.mjs`.
+
+Working them out takes seconds in a big area on a phone, so a worker does it (`assets/ski-worker.js`, started and asked by
+`assets/ski-thread.js`), and it does the chevrons with them. It's sent each run once and after that only the properties
+that change (a status, mostly), as it keeps what it made by the run. One ask at a time: of those that come meanwhile the last waits, and an
+answer that's out of date by then isn't drawn. Shapes and chevrons are drawn together. MapLibre copies what it's
+given on the page's own thread, which took as long as the sums, so the worker only answers with what's round the view
+(`around` in `ski.js`), and the map asks again when it leaves that; the chevrons come as one feature for each shape and rank. Where
+the worker doesn't start or fails, the same is worked out on the page's thread. Neither `ski-shapes.js` nor
+`ski-chevrons.js` may use the page (`document`), as the worker loads them. `scripts/ski-thread.test.mjs` has the
+order of asks and answers.
 
 Further out than zoom 13 a band would be a few pixels or less, so there the pistes are lines about as wide (the layers
 `ski-far-*`), in the same colours, with dashes across a closed one, and the areas over them.
@@ -1116,7 +1126,7 @@ one colour. The base map's paths and small roads go under them, with faint copie
 browser from the tiles' runs, once the map is near zoom 13. On the same maps a lift's edge says its status, green or red (`liftEdge`;
 the apps' stays white, and only an open one's), and from zoom 12 small arrows say which way each goes (`assets/ski-arrows.js`): a piste's
 chevrons the way its line is drawn, as OpenStreetMap has it, and where it's drawn as a shape across all of it, in a shade of its colour
-(`arrowFeatures`), a lift's arrowheads up, its line turned by its stations' heights where
+(`arrowFeatures` in `assets/ski-chevrons.js`), a lift's arrowheads up, its line turned by its stations' heights where
 it's drawn down. The apps would need the same shapes, and the stripes'
 images, in a version of their own: `ski-style.json` has no place for either.
 
@@ -1217,7 +1227,8 @@ hashes, from cdnjs's page of the file or
 
 The build (`scripts/build.mjs`) bundles each page's module with esbuild into one file in its place, minified, and
 what several pages import into chunks of their own (`assets/chunk-<hash>.js`, cached once for all of them); MapLibre
-and three.js stay on their CDN. The modules no page loads itself are then left out of the site. The build's own runs
+and three.js stay on their CDN. The one worker (`ski-worker.js`) is bundled on its own first, as `assets/ski-worker-<hash>.js`, and that name
+put where `ski-thread.js` starts it. The modules no page loads itself are then left out of the site. The build's own runs
 of the pages in Node (`prerender.mjs`, and `changes.mjs` for the change history's rules) bundle them the same way, as
 one classic script (`scripts/bundle.mjs`), without MapLibre. `translate.mjs` gives a page the translations of every
 module it imports, in `window.STRINGS`, before its module.

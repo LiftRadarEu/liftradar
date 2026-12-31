@@ -1,7 +1,13 @@
-// The chevrons across a piste's shape (web/assets/ski-arrows.js).
+// The chevrons across a piste's shape (web/assets/ski-chevrons.js).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { arrowFeatures } from "../web/assets/ski-arrows.js";
+import { arrowFeatures as features } from "../web/assets/ski-chevrons.js";
+
+// Each chevron on its own, from the lowest rank up: they come as one feature for each rank.
+const arrowFeatures = (runs, shapes) =>
+  features(runs, shapes).flatMap((f) =>
+    f.geometry.coordinates.map((coordinates) => ({ ...f, geometry: { type: "Polygon", coordinates } })),
+  );
 
 const DEG = 111_320;
 const piste = (type, coordinates, more = {}) => ({

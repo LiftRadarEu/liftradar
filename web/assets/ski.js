@@ -9,8 +9,10 @@ import { loadIndex, resortKey, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
-import { addArrows, arrowFeatures, withArrows } from "./ski-arrows.js";
-import { addStripes, dimRoads, FROM_ZOOM, WIDE_HIT, wideFeatures, wideStyle } from "./ski-wide.js";
+import { addArrows, withArrows } from "./ski-arrows.js";
+import { isPiste } from "./ski-shapes.js";
+import { shapeThread } from "./ski-thread.js";
+import { addStripes, dimRoads, FROM_ZOOM, WIDE_HIT, wideStyle } from "./ski-wide.js";
 
 /** @typedef {NonNullable<Resort["sled_runs"]>[number]} SledRun */
 
@@ -278,6 +280,23 @@ function skiLabel({ properties: p }) {
   return box;
 }
 
+const SHAPES_ZOOM = FROM_ZOOM - 0.5; // from here on the shapes are worked out, a little before they show
+
+// The box the shapes are asked for: half as much again each way as the map shows at SHAPES_ZOOM, so that zooming out or
+// a short way along finds them there.
+/** @returns {import("./ski-chevrons.js").Box} */
+function around(map) {
+  const bounds = map.getBounds();
+  const [w, s, e, n] = [bounds.getWest(), bounds.getSouth(), bounds.getEast(), bounds.getNorth()];
+  const more = (1.5 * 2 ** Math.max(0, map.getZoom() - SHAPES_ZOOM)) / 2;
+  const [x, y] = [(w + e) / 2, (s + n) / 2];
+  return [x - (e - w) * more, y - (n - s) * more, x + (e - w) * more, y + (n - s) * more];
+}
+
+/** @param {number[]} box @param {import("maplibre-gl").LngLatBounds} bounds */
+const holds = ([w, s, e, n], bounds) =>
+  bounds.getWest() >= w && bounds.getSouth() >= s && bounds.getEast() <= e && bounds.getNorth() <= n;
+
 // The ski style's sources and layers (assets/ski-style.json), under the labels, and the pistes and lifts
 // of the tiles in view in them. With highlight (a resort's key, or several, as a ski area's page has), those
 // resorts' are drawn strong and the others faded, and without, those of areas liftradar has no resort for are grey; names maps resort keys
@@ -351,20 +370,36 @@ function skiLayers(
       drawShapes();
     }
   };
-  // The shapes, only once the map is about where they show, and once for what comes in together.
+  // The shapes, only once the map is about where they show, once for what comes in together, and only those round the
+  // view: more of them when the map leaves where they are (`shapesIn`).
   let shapesOld = false;
   let shapesSoon = 0;
+  /** @type {import("./ski-chevrons.js").Box | null} */
+  let shapesIn = null;
+  /** @type {any[]} */
+  const pistes = [];
+  let seen = 0;
+  const thread = shapeThread(({ wide, arrows }) => {
+    map.getSource("ski-wide")?.setData({ type: "FeatureCollection", features: wide });
+    map.getSource("ski-wide-arrows")?.setData({ type: "FeatureCollection", features: arrows });
+  });
   const drawShapes = () => {
-    if (!shapesOld || shapesSoon || map.getZoom() < FROM_ZOOM - 0.5) return;
+    if (!shapes || shapesSoon || map.getZoom() < SHAPES_ZOOM) return;
+    if (!shapesOld && (!shapesIn || holds(shapesIn, map.getBounds()))) return;
     shapesSoon = window.setTimeout(() => {
       shapesSoon = 0;
       shapesOld = false;
-      const wide = wideFeatures(data.runs);
-      map.getSource("ski-wide")?.setData({ type: "FeatureCollection", features: wide });
-      const arrows = arrowFeatures(data.runs, wide);
-      map.getSource("ski-wide-arrows")?.setData({ type: "FeatureCollection", features: arrows });
+      for (; seen < data.runs.length; seen++) if (isPiste(data.runs[seen])) pistes.push(data.runs[seen]);
+      shapesIn = around(map);
+      thread.ask(pistes, shapesIn);
     }, 50);
   };
+  map.on("remove", () => {
+    window.clearTimeout(shapesSoon);
+    shapesSoon = -1;
+    thread.stop();
+  });
+  map.on("moveend", drawShapes);
   map.on("zoom", drawShapes);
 
   // Experimental: lifts and pistes linked to a resort's details file get its status (`state`), and the
