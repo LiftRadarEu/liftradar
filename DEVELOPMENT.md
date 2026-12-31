@@ -1097,8 +1097,9 @@ Snow parks (a tile's runs with `snow_park` in `uses`, fun slopes and boardercros
 has them) are drawn as the pistes are, in turquoise (`snow-park`, chosen to be apart from the pistes' colours for the
 colour-blind too). By `state` as the pistes; no source of their status is read yet, so all are drawn as unknown. A run
 that's a piste too (`downhill` in its `uses`) stays a piste. The site draws them as shapes with arrows, worked out apart
-from the pistes' (`parkFeatures`) and in copies of their layers (`ski-park-wide-*`, `ski-park-far-*`) over them all, as
-many parks lie on a piste. However short, one keeps its band. The apps up to now leave out runs that are only parks, so
+from the pistes' (`parkFeatures`) and in copies of their layers (`ski-park-wide-*`, `ski-park-far-*`) over them, as
+many parks lie on a piste; one without a known status goes under the pistes that have theirs, and a click there finds the
+piste first. However short, one keeps its band. The apps up to now leave out runs that are only parks, so
 nothing changes there until an app gives them `use` `snow_park`.
 
 ### Pistes as shapes

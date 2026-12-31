@@ -5,7 +5,7 @@ import { test } from "node:test";
 import { featureFilter } from "@maplibre/maplibre-gl-style-spec";
 import { withArrows } from "../web/assets/ski-arrows.js";
 import { isPiste, parkFeatures, wideFeatures } from "../web/assets/ski-shapes.js";
-import { wideStyle } from "../web/assets/ski-wide.js";
+import { WIDE_HIT, wideStyle } from "../web/assets/ski-wide.js";
 
 // Metres east and north of a place on the equator, where a degree is as long both ways.
 const DEG = 111_320;
@@ -201,7 +201,7 @@ function drawnBy(layers, source, properties, type, zoom = 14) {
     .map((l) => l.id);
 }
 
-test("a snow park is drawn as a piste is, in layers over the pistes'", () => {
+test("a snow park is drawn as a piste is, over the pistes when its status is known", () => {
   const { layers } = withArrows(wideStyle(style, "light"), "light");
   const piste = { use: "downhill", lr: "at/x", difficulty: "easy", rank: 0 };
   const park = { ...piste, use: "snow_park" };
@@ -224,5 +224,13 @@ test("a snow park is drawn as a piste is, in layers over the pistes'", () => {
   }
   const ids = layers.map((l) => l.id);
   assert.equal(new Set(ids).size, ids.length);
-  assert.ok(ids.indexOf("ski-wide-arrows-open") < ids.indexOf("ski-park-wide-pale"));
+  // One without a known status hides no piste's, nor its place under the pointer, which finds the one on top.
+  const inOrder = (...some) =>
+    assert.deepEqual(
+      some,
+      ids.filter((id) => some.includes(id)),
+    );
+  inOrder("ski-wide-arrows-pale", "ski-park-wide-pale", "ski-wide-closed", "ski-wide-open", "ski-park-wide-closed");
+  inOrder("ski-far-pale-line", "ski-park-far-pale-line", "ski-far-closed-line", "ski-park-far-closed-line");
+  assert.ok(WIDE_HIT.every((id) => ids.includes(id)));
 });

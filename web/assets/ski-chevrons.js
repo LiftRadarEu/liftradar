@@ -1,7 +1,7 @@
 // The chevrons across the pistes' shapes (ski-shapes.js), worked out: ski-arrows.js draws them. Like the shapes, in a
 // worker (ski-worker.js).
 
-import { boxOf, inside, isPark, isPiste, parkFeatures, wideFeatures } from "./ski-shapes.js";
+import { boxOf, inside, isPark, isPiste, parkFeatures, same, wideFeatures } from "./ski-shapes.js";
 
 const M_PER_DEG = 111_320;
 const EVERY_M = 70; // from FROM_ZOOM every fourth, a zoom on every other
@@ -64,7 +64,6 @@ function toEdge(from, way, edges) {
  * @param {(f: any) => boolean} which the runs to make them for
  */
 export function arrowFeatures(runs, shapes, which = isPiste) {
-  const same = ({ properties: p }) => `${p.lr}|${p.item}|${p.difficulty}`;
   // An area before a band, and the one drawn on top before the others.
   const onTop = ({ properties: p }) => (p.band ? 0 : 10) + (p.state === "open" ? 2 : p.item ? 1 : 0);
   // In metres, as if all were at one latitude: near enough for what one map shows.

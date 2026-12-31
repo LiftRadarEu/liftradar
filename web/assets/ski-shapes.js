@@ -320,6 +320,10 @@ export const isPiste = ({ properties: p }) =>
 /** Whether a run is a snow park. */
 export const isPark = ({ properties: p }) => p.use === "snow_park";
 
+/** What the lines and areas of one piste share. A park has no `item`: its name, so that a named line in another's stays. */
+export const same = (/** @type {any} */ f) =>
+  `${f.properties.lr}|${isPark(f) ? f.properties.name : f.properties.item}|${f.properties.difficulty}`;
+
 /**
  * The snow parks as shapes, as the pistes, apart from them so that neither changes the other's.
  * @param {any[]} runs the ski-runs source's features
@@ -334,9 +338,6 @@ export const parkFeatures = (runs) => wideFeatures(runs, isPark);
  */
 export function wideFeatures(runs, which = isPiste) {
   const pistes = runs.filter(which);
-  // A park has no `item`: by its name, so that a named line in another park's area stays.
-  const same = (/** @type {any} */ f) =>
-    `${f.properties.lr}|${isPark(f) ? f.properties.name : f.properties.item}|${f.properties.difficulty}`;
   const looks = ({ properties: p }) => `${p.state}|${p.difficulty}|${p.conv}|${!p.lr}`;
   const scale = (line) => Math.cos((line[0][1] * Math.PI) / 180);
   // How many areas have each corner, and how many of the same piste.
