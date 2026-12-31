@@ -279,7 +279,7 @@ export function dimRoads(map) {
 }
 
 /** @param {number[]} point @param {number[][][]} rings */
-function inside([x, y], rings) {
+export function inside([x, y], rings) {
   let odd = false;
   for (const ring of rings) {
     for (let i = 1; i < ring.length; i++) {
@@ -290,7 +290,7 @@ function inside([x, y], rings) {
   return odd;
 }
 
-const boxOf = (points) => {
+export const boxOf = (points) => {
   const box = [Infinity, Infinity, -Infinity, -Infinity];
   for (const [x, y] of points) {
     box[0] = Math.min(box[0], x);

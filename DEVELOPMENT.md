@@ -1115,7 +1115,8 @@ All are opaque and lie under the hillshading and contours, so the land shows on 
 one colour. The base map's paths and small roads go under them, with faint copies above. The bands are made in the
 browser from the tiles' runs, once the map is near zoom 13. On the same maps a lift's edge says its status, green or red (`liftEdge`;
 the apps' stays white, and only an open one's), and from zoom 12 small arrows say which way each goes (`assets/ski-arrows.js`): a piste's
-chevrons the way its line is drawn, as OpenStreetMap has it, a lift's arrowheads up, its line turned by its stations' heights where
+chevrons the way its line is drawn, as OpenStreetMap has it, and where it's drawn as a shape across all of it, in a shade of its colour
+(`arrowFeatures`), a lift's arrowheads up, its line turned by its stations' heights where
 it's drawn down. The apps would need the same shapes, and the stripes'
 images, in a version of their own: `ski-style.json` has no place for either.
 

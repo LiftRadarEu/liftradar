@@ -9,7 +9,7 @@ import { loadIndex, resortKey, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
-import { addArrows, withArrows } from "./ski-arrows.js";
+import { addArrows, arrowFeatures, withArrows } from "./ski-arrows.js";
 import { addStripes, dimRoads, FROM_ZOOM, WIDE_HIT, wideFeatures, wideStyle } from "./ski-wide.js";
 
 /** @typedef {NonNullable<Resort["sled_runs"]>[number]} SledRun */
@@ -319,6 +319,7 @@ function skiLayers(
   const theme = darkMode() ? "dark" : "light";
   if (shapes) {
     map.addSource("ski-wide", { type: "geojson", data: empty });
+    map.addSource("ski-wide-arrows", { type: "geojson", data: empty });
     addStripes(map, ski.style, theme);
     addArrows(map, ski.style, theme);
     dimRoads(map);
@@ -358,7 +359,10 @@ function skiLayers(
     shapesSoon = window.setTimeout(() => {
       shapesSoon = 0;
       shapesOld = false;
-      map.getSource("ski-wide")?.setData({ type: "FeatureCollection", features: wideFeatures(data.runs) });
+      const wide = wideFeatures(data.runs);
+      map.getSource("ski-wide")?.setData({ type: "FeatureCollection", features: wide });
+      const arrows = arrowFeatures(data.runs, wide);
+      map.getSource("ski-wide-arrows")?.setData({ type: "FeatureCollection", features: arrows });
     }, 50);
   };
   map.on("zoom", drawShapes);

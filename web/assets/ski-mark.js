@@ -10,7 +10,7 @@ const LINE = 6.5; // a piste's, while it's drawn as a line
 const EDGE = { lift: 9, piste: 11, shape: 6 };
 // What draws a piste, without its edges in the style: it has the white one instead.
 const OWN =
-  /^(ski-wide-(pale|closed|stripes|closed-edge|open|open-band)|ski-far-(?!open-(line-)?edge).*|ski-runs|ski-runs-dashed|ski-run-areas)$/;
+  /^(ski-wide-(pale|closed|stripes|closed-edge|open|open-band|arrows-.*)|ski-far-(?!open-(line-)?edge).*|ski-runs|ski-runs-dashed|ski-run-areas)$/;
 
 /** @typedef {import("maplibre-gl").FilterSpecification} Filter */
 
