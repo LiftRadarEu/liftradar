@@ -213,6 +213,9 @@ h1 {
   text-transform: uppercase;
   color: var(--muted);
 }
+#map .settings-menu .name-layers + h2 {
+  margin-top: 14px;
+}
 #map .name-layers {
   display: flex;
   flex-wrap: wrap;

@@ -1256,7 +1256,9 @@ the lift runs and red where it doesn't (the page passes the details files of the
 members, `details`, and which of them are closed, `closed`, whose lifts are all red and stand still, as the
 apps do), the pistes in their status from the same files as on the 2D maps (open filled, with chevrons the way they
 go, closed or in preparation striped, the rest pale) and the snow parks in turquoise, a card for a clicked lift or
-piste with its status, and + and − and a compass. Elsewhere, or when the engine can't load or draw the resort, it draws a
+piste with its status, and + and − and a compass. The status can be turned off in the map's settings (`setStatus`, from
+0.12.0: every lift runs and every piste is filled); on a closed resort, or an area with none open, it's off at first.
+The choice is kept in the browser, apart for open and closed ones. Elsewhere, or when the engine can't load or draw the resort, it draws a
 diorama with three.js (cdnjs): it cuts a box around the resort out of [Mapterhorn](https://mapterhorn.com)'s terrain
 (0.5–10 m in the Alps; the elevation tiles go through a MapLibre protocol that flattens everything
 outside the box, and the sky, base and the cut's slopes are in the page's background colour, so

@@ -23,7 +23,7 @@ import {
   skiPoint,
   tileOf,
 } from "./ski.js";
-import { openTotals, STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
+import { areaStatus, openTotals, STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
 import { liftLoader, updatedText } from "./widgets.js";
 // The header's pin ("My region"), on every page.
 import "./home-place.js";
@@ -1088,6 +1088,30 @@ function keepNameLayers(layers) {
   }
 }
 
+/**
+ * Whether the engine shows the lifts and slopes in their status, as last chosen in this browser: apart for resorts that
+ * are open and for those that are closed. Shown at first on an open one; not on a closed one, where every lift and slope is
+ * closed, to look round it as it is in season.
+ */
+const STATUS_SHOWN = "liftradar.status3d";
+/** @returns {{ open: boolean, closed: boolean }} */
+function statusChoices() {
+  const first = { open: true, closed: false };
+  try {
+    return { ...first, ...JSON.parse(localStorage.getItem(STATUS_SHOWN) ?? "{}") };
+  } catch {
+    return first;
+  }
+}
+/** @param {"open" | "closed"} of @param {boolean} shown */
+function keepStatusChoice(of, shown) {
+  try {
+    localStorage.setItem(STATUS_SHOWN, JSON.stringify({ ...statusChoices(), [of]: shown }));
+  } catch {
+    // As keepNameLayers.
+  }
+}
+
 /** A lift's mark before its name over the land: a small gondola, as the app's logo has it (sized here too, not only by the page's CSS). */
 const LIFT_MARK =
   '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 6 L22 3"/><path d="M12 4.5 V8"/><rect x="6.5" y="8" width="11" height="12" rx="2.5"/><path d="M9.3 10.8 H14.7 V14.2 H9.3 Z" fill="currentColor" stroke="none"/></svg>';
@@ -1224,12 +1248,18 @@ async function mountEngine(section, key, index, area) {
       ),
     );
     const { details, closed: closedResorts } = await status;
+    const drawn = new Set(area?.resorts ?? [key]);
+    engineStatus = {
+      known: closedResorts.length > 0 || details.some((text) => text.includes('"status"')),
+      of: areaStatus(index.resorts.filter((r) => drawn.has(resortKey(r)))) === "closed" ? "closed" : "open",
+    };
     return await new Promise((resolve) => {
       const mounted = viewer.mountResort(canvas, {
         resort: key,
         ...(area ? { area } : {}),
         details,
         closed: closedResorts,
+        status: statusChoices()[engineStatus.of],
         // The ski tiles' site (SKI_URL in data.js): tiles.liftradar.eu, or this one locally.
         base: new URL(SKI_URL, location.href).origin,
         onInfo: (info) => {
@@ -1324,6 +1354,12 @@ function pickedCard(picked) {
 let engineTowns = false;
 /** Whether it's the resort's real land and forest, from its terrain pack, for their credit. */
 let engineAlpine = false;
+/**
+ * Whether anything says which lifts and slopes are open there, and which of statusChoices is the resort's (a linked area's:
+ * closed when none of its resorts is open).
+ * @type {{ known: boolean, of: "open" | "closed" }}
+ */
+let engineStatus = { known: false, of: "open" };
 /** The local hours between which the sun is up at the resort today, as the engine says. */
 let engineDaylight = [8, 16];
 /** The sun's hour the engine's view starts at (its look's): half past eleven. */
@@ -1449,7 +1485,7 @@ function engineControls(section, engine) {
   // The map's settings, behind one button by the resort's panel (under the map's buttons on a small
   // screen): which names are written over the land, as pills that turn each on and off (each layer shows
   // by the zoom: the places' from afar, every lift's closer, every slope's closer still; the choice kept
-  // in this browser), and the sun's hour.
+  // in this browser), whether the lifts and slopes are in their status, and the sun's hour.
   const layers = nameLayers();
   /** @param {keyof import("../../types/viewer").LabelLayers} key @param {string} label */
   const layer = (key, label) => {
@@ -1466,6 +1502,19 @@ function engineControls(section, engine) {
   lifts.insertAdjacentHTML("afterbegin", LIFT_MARK);
   const food = layer("food", t("Huts and restaurants"));
   food.insertAdjacentHTML("afterbegin", foodMark("hut"));
+  // The lifts' and slopes' status, shown or not, the camera staying where it is.
+  const { known, of } = engineStatus;
+  let shown = statusChoices()[of];
+  const status = el("button", { type: "button", "aria-pressed": String(shown) }, t("Current status"));
+  status.addEventListener("click", () => {
+    shown = !shown;
+    status.setAttribute("aria-pressed", String(shown));
+    keepStatusChoice(of, shown);
+    engine.setStatus(shown);
+    // An open card says the status as it was: closed.
+    engine.unpick();
+    section.querySelector(".pick")?.setAttribute("hidden", "");
+  });
   const toggle = el(
     "button",
     { type: "button", class: "settings-toggle", "aria-expanded": "false", "aria-label": t("Settings") },
@@ -1488,6 +1537,12 @@ function engineControls(section, engine) {
         layer("pistes", t("Slopes")),
         food,
       ),
+      ...(known
+        ? [
+            el("h2", {}, t("Lifts and slopes")),
+            el("div", { class: "name-layers", role: "group", "aria-label": t("Lifts and slopes") }, status),
+          ]
+        : []),
       sunSlider(engine),
     ),
   );
