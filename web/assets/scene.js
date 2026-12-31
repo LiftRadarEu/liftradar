@@ -13,7 +13,16 @@ import { el } from "./dom.js";
 import { pair } from "./format.js";
 import { countryName, LANG, t } from "./i18n.js";
 import { areaPage, canonicalTo, resortPage } from "./pages.js";
-import { addPistes, geometryBounds, loadSki, SKI_DIFFICULTIES, SKI_LIFT_TYPES, skiPoint, tileOf } from "./ski.js";
+import {
+  addPistes,
+  geometryBounds,
+  loadSki,
+  SKI_DIFFICULTIES,
+  SKI_LIFT_TYPES,
+  SKI_STATES,
+  skiPoint,
+  tileOf,
+} from "./ski.js";
 import { openTotals, STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
 import { liftLoader, updatedText } from "./widgets.js";
 // The header's pin ("My region"), on every page.
@@ -1122,7 +1131,8 @@ function nameOverLand({ kind, name, x, y, major, colour, food }) {
  * What the engine reads each lift's status from (a ball over each station: green, red, or in preparation green
  * pulsing, its chairs edging back and forth), as the apps pass it:
  * the details files of the resort and of its linked area's members, as text (a resort without one left out), and
- * which of them are closed, whose lifts are all closed and stand still. The files failing leave it without either.
+ * which of them are closed, whose lifts are all closed and stand still. The pistes are drawn by it too: open ones filled,
+ * closed and in preparation striped, the rest pale. The files failing leave it without either.
  * @param {string} key
  * @param {Index} index
  * @returns {Promise<{ details: string[], closed: string[] }>}
@@ -1267,7 +1277,8 @@ async function mountEngine(section, key, index, area) {
 
 /**
  * What the engine says was clicked, as a small card at the click: a lift's name, type and number,
- * seats, capacity, length and climb; a piste's name or number, difficulty and length.
+ * seats, capacity, length and climb; a piste's or snow park's name or number, difficulty and length. Both with their
+ * status, where it's known: the engine says only that a slope isn't open, not whether it's closed or in preparation.
  * @param {import("../../types/viewer").Picked} picked
  */
 function pickedCard(picked) {
@@ -1278,6 +1289,7 @@ function pickedCard(picked) {
     const kind = [SKI_LIFT_TYPES[picked.type ?? ""] ?? t("Lift"), picked.ref, picked.tunnel ? t("in a tunnel") : ""]
       .filter(Boolean)
       .join(" · ");
+    const state = picked.open === undefined ? "" : picked.preparation ? "preparation" : picked.open ? "open" : "closed";
     const facts = [
       picked.seats ? t("{n} seats", { n: picked.seats }) : "",
       picked.capacity ? t("{n} people/h", { n: number(picked.capacity) }) : "",
@@ -1286,14 +1298,24 @@ function pickedCard(picked) {
     return [
       el("b", {}, picked.name || kind),
       picked.name ? el("div", {}, kind) : "",
+      state ? el("div", { class: `state ${state}` }, SKI_STATES[state]) : "",
       el("div", { class: "sub" }, facts.join(" · ")),
     ];
   }
-  const title = picked.name || [t("Piste"), picked.ref].filter(Boolean).join(" ");
-  const kind = [picked.name ? picked.ref : "", SKI_DIFFICULTIES[picked.difficulty ?? ""]].filter(Boolean).join(" · ");
+  const park = picked.colour === "park";
+  const title = picked.name || [park ? t("Snowpark") : t("Piste"), picked.ref].filter(Boolean).join(" ");
+  const kind = [
+    picked.name && park ? t("Snowpark") : "",
+    picked.name ? picked.ref : "",
+    SKI_DIFFICULTIES[picked.difficulty ?? ""],
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  const state = picked.open === undefined ? "" : picked.open ? "open" : "closed";
   return [
     el("b", {}, el("span", { class: `dot ${picked.colour}` }), title),
     kind ? el("div", {}, kind) : "",
+    state ? el("div", { class: `state ${state}` }, picked.open ? SKI_STATES.open : t("Closed or in preparation")) : "",
     picked.lengthM ? el("div", { class: "sub" }, length(picked.lengthM)) : "",
   ];
 }
