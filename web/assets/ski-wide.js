@@ -13,7 +13,7 @@ const CORNER_M = 25; // how far from an area's corner it starts to round
 const TAPER_M = 60; // a band gets as narrow as its piste's area over this length
 const CELLS = 200; // per degree
 const STEP_M = 10; // a line is cut where it enters an area in steps of this length
-const MIN_PIECE_M = 40; // what's left of a line outside its area, when shorter, isn't drawn
+const MIN_PIECE_M = 40; // what's left of a line outside its area, when shorter, isn't drawn, unless it leads to another piste
 const M_PER_DEG = 111_320;
 
 const WIDE = ["all", "@downhill", ["!", "@offPiste"], ["!", "@tunnel"]];
@@ -286,6 +286,8 @@ const boxOf = (points) => {
 
 const flat = (a, b, k) => Math.hypot((b[0] - a[0]) * k, b[1] - a[1]) * M_PER_DEG;
 
+const lengthOf = (line, k) => line.slice(1).reduce((sum, p, i) => sum + flat(line[i], p, k), 0);
+
 /** The parts of a line outside the areas. */
 function outside(line, areas, k) {
   if (!areas.length) return [line];
@@ -310,7 +312,8 @@ function outside(line, areas, k) {
     }
   }
   close();
-  return pieces.filter((c) => c.slice(1).reduce((sum, p, i) => sum + flat(c[i], p, k), 0) >= MIN_PIECE_M);
+  const isEnd = (c) => c[0] === line[0] || c[c.length - 1] === line[line.length - 1];
+  return pieces.filter((c) => lengthOf(c, k) >= (isEnd(c) ? 3 : MIN_PIECE_M));
 }
 
 /** How much a line turns at b, in radians. */
@@ -440,7 +443,8 @@ function sides(points, k, widths) {
       const [ox, oy] = scale ? [x * scale, y * scale] : n;
       const share = [along[i], total - along[i]].reduce((least, from, end) => {
         const to = widths[end]?.[hand] ?? HALF_M;
-        return Math.min(least, (to + (HALF_M - to) * Math.min(1, from / TAPER_M)) / HALF_M);
+        const wider = total < MIN_PIECE_M ? 0 : Math.min(1, from / TAPER_M);
+        return Math.min(least, (to + (HALF_M - to) * wider) / HALF_M);
       }, 1);
       const q = [p[0] + (side * ox * half * share) / k, p[1] + side * oy * half * share];
       return turning && within(q, points, i, HALF_M * share * 0.96, k) ? [] : [q];
@@ -498,6 +502,11 @@ function band(points, k, ends) {
       const turn = (side) => (last ? [...side].reverse() : side);
       const cut = [left, right].map((side) => leaving(turn(side), end, k));
       if (cut[0] && cut[1]) [left, right] = cut.map(turn);
+      // One that hardly leaves the other piste: only the part that does.
+      else if (lengthOf(points, k) < MIN_PIECE_M * 2.5) {
+        if (!cut[0] && !cut[1]) return null;
+        [left, right] = cut.map((side, i) => turn(side ?? turn([left, right][i]).slice(-1)));
+      }
       return [];
     }
     if (end !== "round") return [];
@@ -508,6 +517,7 @@ function band(points, k, ends) {
       return [p[0] + (x * cos - y * sin) / k, p[1] + x * sin + y * cos];
     });
   });
+  if (!caps[0] || !caps[1]) return null;
   return [...left, ...caps[1], ...[...right].reverse(), ...caps[0], left[0]];
 }
 
@@ -626,34 +636,43 @@ export function wideFeatures(runs) {
     const { f, k, line, whole, own } = shape;
     const closed = ["closed", "preparation"].includes(f.properties.state);
     let key = ""; // what its ends come out of
-    const ends = [line[0], line[line.length - 1]].map((p) => {
+    const meets = [false, false]; // another piste
+    const goesOn = [false, false]; // in one that looks the same
+    const ends = [line[0], line[line.length - 1]].map((p, end) => {
       if (p !== whole[0] && p !== whole[whole.length - 1]) return own; // cut there, by outside()
       const into = [];
       key += "|";
-      let flatEnd = false;
+      const ending = [];
       for (const other of grid.get(cell(p[0], p[1])) ?? []) {
         const [x0, y0, x1, y1] = other.box;
         if (other === shape || p[0] < x0 || p[0] > x1 || p[1] < y0 || p[1] > y1) continue;
         // A closed one's edge is drawn over the others, so it doesn't run into one that looks the same.
-        const alike = !closed && looks(other.f) === looks(f);
+        const like = looks(other.f) === looks(f);
+        const alike = !closed && like;
         if (other.rings) {
           if (alike || !inside(p, other.rings)) continue;
-          into.push((q) => inside(q, other.rings));
-          key += `${numberOf(other.rings)} `;
+          into.push(other);
           continue;
         }
         const { off, fromEnd } = near(p, other.line, k);
-        if (off >= HALF_M || alike) continue;
-        if (fromEnd > HALF_M) {
-          into.push((q) => near(q, other.line, k).off < HALF_M);
-          key += `${numberOf(other.line)} `;
-        } else {
-          flatEnd = true;
-          key += "- ";
-        }
+        if (off >= HALF_M) continue;
+        meets[end] = true;
+        goesOn[end] ||= like;
+        if (alike) continue;
+        if (fromEnd > HALF_M) into.push(other);
+        else ending.push(other);
       }
-      return into.length ? (q) => into.some((covers) => covers(q)) : flatEnd ? "flat" : "round";
+      // Two that look the same and end here are one that goes on.
+      into.push(...ending.filter((a) => ending.some((b) => a !== b && looks(a.f) === looks(b.f))));
+      key += into.length ? into.map((other) => numberOf(other.rings ?? other.line)).join(" ") : ending.length && "-";
+      if (!into.length) return ending.length ? "flat" : "round";
+      return (q) => into.some((other) => (other.rings ? inside(q, other.rings) : near(q, other.line, k).off < HALF_M));
     });
+    const length = lengthOf(line, k);
+    const cut = line !== whole;
+    if (cut && length < MIN_PIECE_M && !meets[0] && !meets[1]) continue;
+    // Shorter than it is wide: a blot, unless it joins two that look the same.
+    if (!cut && length < BAND_M && !(goesOn[0] && goesOn[1])) continue;
     const ring = made(line, key, () => band(line, k, ends));
     if (!ring) continue;
     out.push({

@@ -1103,7 +1103,8 @@ lines. The 3D page without WebGPU keeps the lines for all (`shapes: false`).
 
 The tiles' lines are simplified to corners, so a band follows a curve through their points, and an area's corners are
 cut round, but not those it shares with another. A band that comes out of another piste starts at that one's edge, or runs
-into it when the two look the same; one that goes on as its piste's own area gets as narrow as that. `wideFeatures` keeps
+into it when the two look the same; one that goes on as its piste's own area gets as narrow as that. A line
+shorter than a band is wide isn't drawn, unless it joins two that look the same. `wideFeatures` keeps
 what it made of each piste, as it is asked again with every tile and every resort's statuses; its cases are in
 `scripts/ski-wide.test.mjs`.
 

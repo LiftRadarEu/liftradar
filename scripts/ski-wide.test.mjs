@@ -75,6 +75,13 @@ test("a piste of another colour comes out of the edge of the one it starts on", 
   assert.ok(lowest > 11 && lowest <= 15, `starts at ${lowest} m of 15`);
 });
 
+test("the one it starts on may be two lines that meet there", () => {
+  const halves = [MAIN[0], [0, 0], MAIN[1]];
+  const mains = [piste("main", "easy", halves.slice(0, 2)), piste("main", "easy", halves.slice(1))];
+  const ring = ringOf(wideFeatures([...mains, piste("branch", "intermediate", BRANCH)]), "branch");
+  assert.ok(Math.min(...ring.map(([, y]) => y)) > 11);
+});
+
 test("one that looks the same runs into it", () => {
   const ring = ringOf(wideFeatures([piste("main", "easy", MAIN), piste("branch", "easy", BRANCH)]), "branch");
   assert.ok(Math.min(...ring.map(([, y]) => y)) < 0);
@@ -117,4 +124,30 @@ test("two areas of one piste have no line between them, two pistes' have", () =>
   const joined = (features) => wideFeatures(features).map(({ properties: p }) => Boolean(p.joined));
   assert.deepEqual(joined([square("a", 0), square("a", 100)]), [true, true]);
   assert.deepEqual(joined([square("a", 0), square("b", 100)]), [false, false]);
+});
+
+test("a short piece between its area and another piste is drawn, one that ends nowhere isn't", () => {
+  const own = area("branch", "intermediate", [
+    [-20, 25],
+    [20, 25],
+    [20, 300],
+    [-20, 300],
+  ]);
+  const bands = (features) => wideFeatures(features).filter(({ properties: p }) => p.item === "branch" && p.band);
+  const branch = piste("branch", "intermediate", BRANCH);
+  assert.equal(bands([piste("main", "easy", MAIN), own, branch]).length, 1);
+  assert.equal(bands([own, branch]).length, 0);
+});
+
+test("a short one that never leaves another piste isn't drawn on it, nor a blot on its own", () => {
+  const along = piste("branch", "intermediate", [
+    [0, 0],
+    [60, 8],
+  ]);
+  assert.equal(wideFeatures([piste("main", "easy", MAIN), along]).length, 1);
+  const blot = piste("blot", "easy", [
+    [0, 0],
+    [0, 20],
+  ]);
+  assert.equal(wideFeatures([blot]).length, 0);
 });
