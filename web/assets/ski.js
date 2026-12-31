@@ -79,6 +79,9 @@ export const SKI_DIFFICULTIES = {
 // A run's use on the map, the first of these it has; runs with none of them aren't drawn.
 const SKI_USES = ["downhill", "nordic", "skitour", "sled"];
 
+// The layers a lift or piste is found in by the pointer.
+export const SKI_HIT = ["ski-runs", "ski-runs-dashed", "ski-run-areas", "ski-lifts", "ski-lifts-dashed", ...WIDE_HIT];
+
 // The length of a line on the map, in metres.
 /** @param {number[][]} c */
 const lineLength = (c) =>
@@ -211,6 +214,7 @@ function skiFeatures(tile, names) {
         shared: run.shared,
         grooming: run.grooming,
         lit: run.lit,
+        way: run.osm,
         kind: run.tunnel ? `${kind}, ${t("in a tunnel")}` : kind,
         resort: run.lr && names.get(run.lr),
       }),
@@ -226,6 +230,7 @@ function skiFeatures(tile, names) {
       tunnel: lift.tunnel,
       lr: lift.lr,
       item: lift.item,
+      way: lift.osm,
       osm_length_m: Math.round(lineLength(lift.c) / 10) * 10,
       duration: lift.duration,
       capacity: lift.capacity,
@@ -257,14 +262,14 @@ function skiFeatures(tile, names) {
 
 function skiLabel({ properties: p }) {
   const box = el("div", {}, el("b", {}, p.name || p.kind));
-  if (p.name) box.append(el("div", {}, p.kind));
+  const state = SKI_STATES[p.state] ?? (statusUnknown(p) ? t("Status not known") : "");
+  const said = [p.name ? p.kind : "", capitalized(state)].filter(Boolean);
+  if (said.length) box.append(el("div", {}, said.join(" · ")));
   if (p.heights) box.append(el("div", {}, p.heights));
-  if (SKI_STATES[p.state]) box.append(el("div", {}, capitalized(SKI_STATES[p.state])));
-  else if (statusUnknown(p)) box.append(el("div", {}, t("Status not known")));
   // Its vertical is in its heights.
   const { values, notes } = skiFacts(p);
   const facts = [...values.filter(([name]) => name !== t("Vertical")).map(([name, v]) => `${name}: ${v}`), ...notes];
-  for (const fact of facts) box.append(el("div", {}, fact));
+  if (facts.length) box.append(el("div", {}, facts.join(" · ")));
   if (p.resort) box.append(el("div", { class: "sub" }, p.resort));
   return box;
 }
@@ -273,7 +278,8 @@ function skiLabel({ properties: p }) {
 // of the tiles in view in them. With highlight (a resort's key, or several, as a ski area's page has), those
 // resorts' are drawn strong and the others faded, and without, those of areas liftradar has no resort for are grey; names maps resort keys
 // to the names shown in the tooltips (otherwise those the tiles give); minZoom, from where they're drawn;
-// tips: false for no tooltips (the map page, where a click on the area shows the resort). The resorts'
+// tips: false for no tooltips (the map page, where a click on the area shows the resort), "hover" for the
+// name alone, and none on a tap (the resort and area pages, where a press opens its popup: resort-map.js). The resorts'
 // outlines go in the source "ski-areas" and their links in "ski-links" (the map page fills them).
 // Resolves once the tiles of the first view are drawn, with the features of every tile loaded (it grows as more load).
 // onStates: called when the statuses of a resort in view have loaded (for a legend). index: the page's, when it has
@@ -287,7 +293,7 @@ function skiLayers(
     highlight = /** @type {string | string[] | null} */ (null),
     names = new Map(),
     minZoom = SKI_MIN_ZOOM,
-    tips = true,
+    tips = /** @type {boolean | "hover"} */ (true),
     onStates = /** @type {(() => void) | null} */ (null),
     index = /** @type {Index | Promise<Index> | null} */ (null),
     within = /** @type {import("maplibre-gl").LngLatBounds | null} */ (null),
@@ -316,12 +322,16 @@ function skiLayers(
     const relief = layer.metadata?.["under-relief"] && map.getLayer("hillshade") ? "hillshade" : null;
     map.addLayer(layer, relief ?? (layer.metadata?.["above-labels"] ? undefined : before));
   }
-  if (tips)
-    hoverTip(
-      map,
-      ["ski-runs", "ski-runs-dashed", "ski-run-areas", "ski-lifts", "ski-lifts-dashed", ...(shapes ? WIDE_HIT : [])],
-      skiLabel,
-    );
+  if (tips) {
+    // The one marked (resort-map.js) has its own.
+    const marked = ({ properties: p }) => {
+      const key = map.getGlobalState().marked;
+      return key && [p.item, p.sled, p.way].includes(key);
+    };
+    const name = ({ properties: p }) => el("b", {}, p.name || p.ref || p.kind);
+    const label = tips === "hover" ? name : skiLabel;
+    hoverTip(map, SKI_HIT, (f) => (marked(f) ? null : label(f)), { taps: tips !== "hover" });
+  }
 
   /** @type {Record<"runs" | "lifts" | "stations", any[]>} */
   const data = { runs: [], lifts: [], stations: [] };

@@ -5,6 +5,7 @@
 
 import * as maplibregl from "maplibre-gl";
 import { LANG, t } from "./i18n.js";
+import { byFinger, nearest } from "./map-hit.js";
 
 const BASE_STYLES = {
   light: "https://tiles.openfreemap.org/styles/positron",
@@ -200,18 +201,31 @@ export async function baseMap(container, options = {}, relief = {}) {
 // A colour of the page (a CSS custom property, e.g. "--accent"), as the map needs it.
 export const cssColor = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
-// A small popup that follows the mouse over the given layers, with text(feature) as its content.
-export function hoverTip(map, layers, text) {
-  const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: false, className: "map-tip", offset: 12 });
-  for (const layer of layers) {
-    map.on("mousemove", layer, (e) => {
-      map.getCanvas().style.cursor = "pointer";
-      tip.setLngLat(e.lngLat).setDOMContent(text(e.features[0])).addTo(map);
-    });
-    map.on("mouseleave", layer, () => {
-      map.getCanvas().style.cursor = "";
-      tip.remove();
-    });
-  }
+// A small popup that follows the mouse over the given layers, with text(feature) as its content (null for none); taps: whether a tap
+// shows it too (not where it does something else).
+/**
+ * @param {import("maplibre-gl").Map} map @param {string[]} layers @param {(feature: any) => HTMLElement | null} text
+ */
+export function hoverTip(map, layers, text, { taps = true } = {}) {
+  const tip = new maplibregl.Popup({
+    closeButton: false,
+    closeOnClick: false,
+    className: "map-tip hover-tip",
+    offset: 12,
+  });
+  const leave = () => {
+    map.getCanvas().style.cursor = "";
+    tip.remove();
+  };
+  map.on("mousemove", (e) => {
+    const feature = byFinger() && !taps ? null : nearest(map, layers, e.point);
+    if (!feature) return leave();
+    map.getCanvas().style.cursor = "pointer";
+    const content = text(feature);
+    if (content) tip.setLngLat(e.lngLat).setDOMContent(content).addTo(map);
+    else tip.remove();
+  });
+  map.on("mouseout", leave);
+  map.on("click", () => tip.remove());
   return tip;
 }

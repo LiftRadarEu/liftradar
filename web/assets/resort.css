@@ -91,7 +91,7 @@ h1 {
   color: inherit;
   text-decoration: none;
 }
-.where:hover {
+a.where:hover {
   color: var(--accent);
   text-decoration: underline;
 }
@@ -901,7 +901,7 @@ li.picked {
   box-shadow: none;
 }
 .map-slot:not(:empty) {
-  height: 220px;
+  height: 280px;
   margin-bottom: 12px;
 }
 .picked .head {
@@ -1514,8 +1514,9 @@ td .moon {
 /* The map's height: on its place, which keeps it while the map is pinned (the resort page), or on the map itself (the
    country and group pages, which have no place around it). */
 .map-place,
-.map-box > #map {
-  height: 360px;
+.map-box > #map,
+.map-box > .map-stand {
+  height: 420px;
 }
 #map {
   height: 100%;
@@ -1591,8 +1592,9 @@ td .moon {
 }
 @media (max-width: 860px) {
   .map-place,
-  .map-box > #map {
-    height: 280px;
+  .map-box > #map,
+  .map-box > .map-stand {
+    height: 340px;
   }
 }
 /* Hidden while it loads (resortMap), then shown whole; meanwhile a placeholder: the gondolas going up
@@ -1651,6 +1653,88 @@ td .moon {
 }
 html:has(#map.pinned) {
   scroll-padding-top: calc(min(240px, 45vh) + 40px);
+}
+/* The map's place while the map is by a name in the list: a button that brings it back. */
+.map-here {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+  border: 2px dashed var(--line);
+  border-radius: var(--radius);
+  background: var(--chip);
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.map-here:hover {
+  border-color: var(--accent);
+}
+/* The map over the whole window (map-size.js), and its buttons there and back. */
+.map-enlarge,
+.map-shrink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--bg);
+  box-shadow: 0 1px 6px rgb(10 30 60 / 0.35);
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.map-enlarge:hover,
+.map-shrink:hover {
+  color: var(--accent);
+}
+.map-big {
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--bg);
+}
+html:has(.map-big[open]) {
+  overflow: hidden;
+}
+.map-shrink {
+  position: absolute;
+  z-index: 1;
+  top: 10px;
+  left: 10px;
+}
+.map-shrink span {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+.map-big #map {
+  position: relative;
+  inset: auto;
+  height: 100%;
+  border-radius: 0;
+  box-shadow: none;
+}
+.map-big .map-enlarge {
+  display: none;
+}
+/* Pinned before it was enlarged: the way back to all of it, not the pinned map's ×. */
+.map-big #map .map-close {
+  display: none;
+}
+.map-big #map .map-reset {
+  display: grid;
 }
 .map-link {
   display: inline-block;

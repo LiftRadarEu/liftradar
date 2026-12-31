@@ -28,17 +28,10 @@ import {
 import { capitalized, dash, fold, kmPair, pair } from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton } from "./home-place.js";
 import { countryName, LANG, t, viennaTime } from "./i18n.js";
+import { nearest } from "./map-hit.js";
 import { rememberBack, resortPage } from "./pages.js";
-import {
-  addPistes,
-  geometryBounds,
-  loadSki,
-  SKI_MIN_ZOOM,
-  SKI_STATES,
-  skiFacts,
-  skiPoint,
-  statusUnknown,
-} from "./ski.js";
+import { addPistes, geometryBounds, loadSki, SKI_MIN_ZOOM, skiPoint } from "./ski.js";
+import { skiPopup } from "./ski-popup.js";
 import { WIDE_HIT } from "./ski-wide.js";
 import { dangerName, STATUS_LABELS, statusKey } from "./status.js";
 import { fnuggCredit, updatedText } from "./widgets.js";
@@ -189,49 +182,6 @@ function popup(r, status, in3d) {
   return content;
 }
 
-// A lift's or piste's popup: its name (or number), what it is, its heights and status, and its resort, whose
-// own popup the resort's button opens (openResort), with its page beside it.
-function skiPopup(p, r, openResort) {
-  const state = { open: "open", closed: "closed", preparation: "closed" }[p.state];
-  const head = el("div", { class: "head" }, el("span", { class: "name" }, p.name || p.ref || p.kind));
-  if (state) {
-    head.append(
-      el("span", { class: "status-pill status-badge", "data-status": state }, capitalized(SKI_STATES[p.state])),
-    );
-  } else if (statusUnknown(p)) {
-    head.append(el("span", { class: "status-pill status-badge", "data-status": "no_report" }, t("Status not known")));
-  }
-  const content = el("div", { class: "popup" }, head);
-  const what = [p.name && p.ref !== p.name ? p.ref : "", p.kind].filter(Boolean).join(" · ");
-  content.append(el("div", { class: "where" }, what));
-  if (p.bottom != null && p.top != null) content.append(el("div", { class: "where" }, `${p.bottom} → ${p.top} m`));
-  const { values, notes, osm } = skiFacts(p);
-  if (notes.length) content.append(el("div", { class: "where" }, notes.join(" · ")));
-  if (values.length) {
-    content.append(
-      el(
-        "div",
-        { class: "values wide" },
-        ...values.map(([label, value]) => el("div", {}, el("div", { class: "label" }, label), el("b", {}, value))),
-      ),
-    );
-  }
-  if (osm) content.append(el("div", { class: "foot" }, t("Details from OpenStreetMap")));
-  if (r) {
-    const resort = el("button", { class: "action", type: "button" }, r.name);
-    resort.addEventListener("click", () => openResort(r));
-    content.append(
-      el(
-        "div",
-        { class: "actions resort" },
-        resort,
-        el("a", { class: "action primary", href: resortPage(r) }, t("Details")),
-      ),
-    );
-  } else if (p.resort) content.append(el("div", { class: "foot" }, p.resort));
-  return content;
-}
-
 // The ski tiles are optional (loadSki() is null without them): the map then shows the markers
 // at the resorts' locations, without areas, pistes or lifts.
 function show(map, [index, ski]) {
@@ -294,14 +244,7 @@ function show(map, [index, ski]) {
   /** @param {import("maplibre-gl").Point} point */
   const skiAt = (point) => {
     if (!ski || map.getZoom() < SKI_MIN_ZOOM) return null;
-    const box = /** @type {[[number, number], [number, number]]} */ ([
-      [point.x - 5, point.y - 5],
-      [point.x + 5, point.y + 5],
-    ]);
-    const found = map.queryRenderedFeatures(box, { layers: SKI_HIT_LAYERS.filter((l) => map.getLayer(l)) });
-    // The layers' order above: lifts before pistes.
-    found.sort((a, b) => SKI_HIT_LAYERS.indexOf(a.layer.id) - SKI_HIT_LAYERS.indexOf(b.layer.id));
-    return found[0] ?? null;
+    return nearest(map, SKI_HIT_LAYERS, point);
   };
   /** @param {import("maplibre-gl").Point} point */
   const areaAt = (point) => (layers.length ? (map.queryRenderedFeatures(point, { layers })[0] ?? null) : null);
@@ -335,13 +278,20 @@ function show(map, [index, ski]) {
       .setDOMContent(popup(r, statusKey(r), Boolean(ski?.resorts.has(resortKey(r)))))
       .addTo(map);
   };
+  // A lift's or piste's resort: its own popup, and its page.
+  const resortActions = (r, at) => {
+    if (!r) return [];
+    const resort = el("button", { class: "action", type: "button" }, r.name);
+    resort.addEventListener("click", () => openPopup(r, at));
+    return [resort, el("a", { class: "action primary", href: resortPage(r) }, t("Details"))];
+  };
   /** @param {import("maplibre-gl").MapGeoJSONFeature} f @param {import("maplibre-gl").LngLat} at */
   const openSkiPopup = (f, at) => {
     opened?.remove();
     if (map.getContainer().clientWidth < 500) map.jumpTo({ center: at, offset: [0, 120] });
     opened = new maplibregl.Popup({ maxWidth: "296px", offset: 8 })
       .setLngLat(at)
-      .setDOMContent(skiPopup(f.properties, byKey.get(f.properties.lr), (r) => openPopup(r, at)))
+      .setDOMContent(skiPopup(f.properties, ...resortActions(byKey.get(f.properties.lr), at)))
       .addTo(map);
   };
   map.on("click", (e) => {
