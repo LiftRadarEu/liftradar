@@ -21,7 +21,18 @@ import {
   withFilters,
   writeFilters,
 } from "./filters.js";
-import { capitalized, dash, fold, kmPair, matchedAlias, pair, present, resortSearchText } from "./format.js";
+import {
+  capitalized,
+  dash,
+  fold,
+  kmPair,
+  matchedAlias,
+  matchesAll,
+  pair,
+  present,
+  resortSearchText,
+  searchWords,
+} from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton, placeName } from "./home-place.js";
 import { countryName, DATE_LOCALE, LANG, t } from "./i18n.js";
 import {
@@ -495,11 +506,11 @@ function areaRow(id, group, members) {
 }
 
 // Those with a resort the filters leave.
-/** @param {string} query folded @param {Set<string>} shown the resorts' keys */
-function showAreas(query, shown) {
-  const found = query
+/** @param {string[]} words @param {Set<string>} shown the resorts' keys */
+function showAreas(words, shown) {
+  const found = words.length
     ? Object.entries(areas).filter(
-        ([, g]) => g.kind === "linked" && fold(g.name).includes(query) && g.members.some((key) => shown.has(key)),
+        ([, g]) => g.kind === "linked" && matchesAll(fold(g.name), words) && g.members.some((key) => shown.has(key)),
       )
     : [];
   areaRows.replaceChildren(
@@ -515,7 +526,8 @@ function showAreas(query, shown) {
 }
 
 function filter() {
-  const query = fold(search.value.trim());
+  const words = searchWords(search.value);
+  const query = words.length > 0;
   const region = regionSelect.value;
   let shown = 0;
   let outsideShown = 0;
@@ -533,7 +545,7 @@ function filter() {
       ? otherPlaces.countries.has(v.country) || otherPlaces.regions.has(`${v.country}:${v.regionName ?? ""}`)
       : (!country || v.country === country) && (!region || v.regionName === region);
     const r = /** @type {IndexResort} */ (resortOf.get(tr));
-    const found = (searchText.get(tr) ?? "").includes(query);
+    const found = matchesAll(searchText.get(tr) ?? "", words);
     const advancedOk = matchesAdvanced(r);
     const others = found && advancedOk;
     const statusOk = !shownStatuses.size || shownStatuses.has(v.status);
@@ -554,13 +566,13 @@ function filter() {
         }
     }
     const line = aliasLines.get(tr);
-    const alias = !tr.hidden && r ? matchedAlias(r, query) : null;
+    const alias = !tr.hidden && r ? matchedAlias(r, words) : null;
     if (line) {
       line.hidden = !alias;
       line.textContent = alias ? t("also known as {alias}", { alias }) : "";
     }
   }
-  showAreas(query, new Set(rows.filter((tr) => !tr.hidden).map((tr) => tr.dataset.key ?? "")));
+  showAreas(words, new Set(rows.filter((tr) => !tr.hidden).map((tr) => tr.dataset.key ?? "")));
   for (const [status, node] of statusCounts) node.textContent = String(totals[status] ?? 0);
   for (const [param, node] of hasCounts) node.textContent = String(hasTotals[param] ?? 0);
   searchClear.hidden = !search.value;

@@ -11,7 +11,7 @@ import { COUNTRY_SLUGS } from "./countries.js";
 import { loadGroups, loadIndex, resortKey } from "./data.js";
 import { closeOnOutside, el, raiseOnFocus } from "./dom.js";
 import { favorites, onFavoritesChange } from "./favorites.js";
-import { fold, matchedAlias, pair, present, resortSearchText } from "./format.js";
+import { fold, matchedAlias, matchesAll, matchRank, pair, present, resortSearchText, searchWords } from "./format.js";
 import { homePlace, homePlaceOff, onHomePlaceChange, PIN_ICON, placeName } from "./home-place.js";
 import { countryName, DATE_LOCALE, dateFormat, LANG, t } from "./i18n.js";
 import { areaPage, comparePage, countryPagePath, rememberBack, resortPage } from "./pages.js";
@@ -61,31 +61,35 @@ const number = (/** @type {number} */ n, digits = 0) =>
 
 let active = -1;
 
-/** @param {string} query folded */
-function matches(query) {
-  if (!query) return [];
+/** @param {string[]} words */
+function matches(words) {
   const score = (/** @type {IndexResort} */ r) => {
-    const name = fold(r.name);
-    // The name's start first, then a word's start in it, then anywhere (aliases, groups); open resorts first.
-    const where = name.startsWith(query) ? 0 : name.includes(` ${query}`) ? 1 : name.includes(query) ? 2 : 3;
+    // The name's start first, then its words' starts, then anywhere in it, then an alias, then the rest (groups, or
+    // words of several of them); open resorts first.
+    const rank = matchRank(r.name, words);
+    const where = rank < 3 || r.aliases?.some((a) => matchRank(a, words) < 3) ? rank : 4;
     return where * 10 + (statusKey(r) === "open" ? 0 : 1);
   };
   return resorts
-    .filter((r) => searchTexts.get(r)?.includes(query))
+    .filter((r) => {
+      // The place narrows a name ("st johann tirol"), but doesn't find its resorts alone: it has its own row.
+      const text = searchTexts.get(r) ?? "";
+      const place = fold(`${r.region ?? ""} ${countryName(r.country)}`);
+      return matchesAll(`${text}\n${place}`, words) && words.some((w) => matchesAll(text, [w]));
+    })
     .map((r) => ({ r, s: score(r) }))
     .sort((a, b) => a.s - b.s || a.r.name.localeCompare(b.r.name, LANG))
     .map(({ r }) => r);
 }
 
-// The linked areas and passes whose name has the query at the start of a word (or anywhere, from 3 letters): the
-// linked areas first, as one goes there to ski, a pass is only bought.
-/** @param {string} query folded */
-function matchedGroups(query) {
+// The linked areas and passes whose name has the search's words at the start of its own (or anywhere, from 3 letters):
+// the linked areas first, as one goes there to ski, a pass is only bought.
+/** @param {string[]} words */
+function matchedGroups(words) {
   return Object.entries(searchGroups)
     .map(([id, g]) => {
-      const name = fold(g.name);
-      const where = name.startsWith(query) ? 0 : name.includes(` ${query}`) ? 1 : 2;
-      return { id, g, found: name.includes(query) && (where < 2 || query.length > 2), where };
+      const where = matchRank(g.name, words);
+      return { id, g, found: where < 2 || (where === 2 && words.join(" ").length > 2), where };
     })
     .filter(({ found }) => found)
     .sort(
@@ -97,14 +101,14 @@ function matchedGroups(query) {
     .slice(0, GROUP_RESULTS);
 }
 
-// The regions within countries (Tirol, Savoie) whose name has the query at the start of a word, those with the most
-// resorts first.
-/** @param {string} query folded @returns {{ country: string, region: string, n: number }[]} */
-function matchedRegions(query) {
+// The regions within countries (Tirol, Savoie) whose name has the search's words at the start of its own, those with
+// the most resorts first.
+/** @param {string[]} words @returns {{ country: string, region: string, n: number }[]} */
+function matchedRegions(words) {
   /** @type {Map<string, { country: string, region: string, n: number }>} */
   const found = new Map();
   for (const { country, region } of resorts) {
-    if (!region || !` ${fold(region).replaceAll("-", " ")}`.includes(` ${query.replaceAll("-", " ")}`)) continue;
+    if (!region || matchRank(region, words) > 1) continue;
     const key = `${country}/${region}`;
     const entry = found.get(key) ?? { country, region, n: 0 };
     entry.n++;
@@ -116,16 +120,17 @@ function matchedRegions(query) {
 function showResults() {
   const raw = search.value.trim();
   const query = fold(raw);
+  const words = searchWords(raw);
   results.replaceChildren();
   active = -1;
-  if (!query) {
+  if (!words.length) {
     results.hidden = true;
     return;
   }
   const countries = Object.keys(COUNTRY_SLUGS).filter((c) => fold(countryName(c)).startsWith(query));
-  const groups = matchedGroups(query);
-  const regions = matchedRegions(query);
-  const found = matches(query);
+  const groups = matchedGroups(words);
+  const regions = matchedRegions(words);
+  const found = matches(words);
   const over = groups.length + regions.length;
   for (const c of countries) {
     results.append(
@@ -180,7 +185,7 @@ function showResults() {
     );
   }
   for (const r of found.slice(0, RESULTS - over)) {
-    const alias = matchedAlias(r, query);
+    const alias = matchedAlias(r, words);
     results.append(
       el(
         "li",

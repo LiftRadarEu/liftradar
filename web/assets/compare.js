@@ -7,7 +7,19 @@ import { addedCounts, addedElevations, addedHistory, areaAsResort } from "./area
 import { historyPath, loadGroups, loadIndex, resortKey, resortPath, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { favoriteButton, favorites } from "./favorites.js";
-import { capitalized, dash, fold, kmPair, matchedAlias, pair, present, resortSearchText } from "./format.js";
+import {
+  capitalized,
+  dash,
+  fold,
+  kmPair,
+  matchedAlias,
+  matchesAll,
+  matchRank,
+  pair,
+  present,
+  resortSearchText,
+  searchWords,
+} from "./format.js";
 import { countryName, DATE_LOCALE, dateFormat, t, viennaTime } from "./i18n.js";
 import { areaKey, areaOf, areaPage, backLink, countryPagePath, resortPage } from "./pages.js";
 import { dangerName, SLOPE_BLACK, STATUS_LABELS, statusKey } from "./status.js";
@@ -793,18 +805,19 @@ function picker(resorts, keys, groups, first) {
     return button;
   };
   input.addEventListener("input", () => {
-    const query = fold(/** @type {HTMLInputElement} */ (input).value.trim());
-    if (query.length < 2) {
+    const query = /** @type {HTMLInputElement} */ (input).value;
+    const words = searchWords(query);
+    if (words.join(" ").length < 2) {
       list.hidden = true;
       return;
     }
-    const areas = areaChoices(resorts, groups).filter((c) => !keys.includes(c.key) && fold(c.name).includes(query));
+    const areas = areaChoices(resorts, groups).filter((c) => !keys.includes(c.key) && matchesAll(fold(c.name), words));
     const matched = resorts
       .filter((r) => !keys.includes(resortKey(r)))
       .filter((r) =>
-        `${resortSearchText(r, groups)}\n${fold(`${r.region ?? ""} ${countryName(r.country)}`)}`.includes(query),
+        matchesAll(`${resortSearchText(r, groups)}\n${fold(`${r.region ?? ""} ${countryName(r.country)}`)}`, words),
       )
-      .sort((a, b) => Number(!fold(a.name).startsWith(query)) - Number(!fold(b.name).startsWith(query)))
+      .sort((a, b) => matchRank(a.name, words) - matchRank(b.name, words))
       .map(resortChoice);
     const found = [...areas.slice(0, 3), ...matched].slice(0, 8);
     list.replaceChildren(
@@ -819,7 +832,7 @@ function picker(resorts, keys, groups, first) {
                 "span",
                 { class: "muted" },
                 c.r
-                  ? [matchedAlias(c.r, query), c.r.region, countryName(c.r.country)].filter(Boolean).join(", ")
+                  ? [matchedAlias(c.r, words), c.r.region, countryName(c.r.country)].filter(Boolean).join(", ")
                   : (c.about ?? ""),
               ),
             );

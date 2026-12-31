@@ -3,7 +3,7 @@
 
 import { loadIndex } from "./data.js";
 import { el } from "./dom.js";
-import { capitalized, fold, resortSearchText } from "./format.js";
+import { capitalized, fold, matchesAll, matchRank, resortSearchText, searchWords } from "./format.js";
 import { countryName, LANG, t } from "./i18n.js";
 import { STATUS_LABELS, statusKey } from "./status.js";
 // The header's pin ("My region"), on every page.
@@ -107,12 +107,12 @@ async function showLost() {
   /** @type {IndexResort[]} */
   let shown = [];
   input.addEventListener("input", () => {
-    const words = fold(input.value).split(/\s+/).filter(Boolean);
+    const words = searchWords(input.value);
     shown = words.length
       ? searchable
-          .filter((item) => words.every((word) => item.text.includes(word)))
+          .filter((item) => matchesAll(item.text, words))
           .map((item) => item.r)
-          .sort((a, b) => Number(fold(b.name).startsWith(words[0])) - Number(fold(a.name).startsWith(words[0])))
+          .sort((a, b) => matchRank(a.name, words) - matchRank(b.name, words))
           .slice(0, 8)
       : [];
     results.replaceChildren(
