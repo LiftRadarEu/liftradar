@@ -16,6 +16,7 @@ import { closeOnOutside, el } from "./dom.js";
 import { capitalized, kmPair, number, pair, present } from "./format.js";
 import { hoursOn } from "./hours.js";
 import { countryName, LANG, t } from "./i18n.js";
+import { enlargeable } from "./map-size.js";
 import {
   areaKey,
   areaPage,
@@ -499,8 +500,8 @@ async function areaMap(members, container, linked) {
     ),
     loading,
   ]);
-  map.once("click", () => map.scrollZoom.enable());
   const picking = linked ? pickFromLists(map, container, t("Show the whole area")) : null;
+  if (!linked) enlargeable(map, container);
   const areas = members.map((r) => ski?.resorts.get(resortKey(r))).filter((area) => area !== undefined);
   if (areas.length) {
     map.addSource("areas", { type: "geojson", data: { type: "FeatureCollection", features: areas } });

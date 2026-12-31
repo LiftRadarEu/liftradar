@@ -1192,8 +1192,8 @@ once those are pressed, as in the apps: a section for each type or difficulty, i
 for Open / All, the types or difficulties and the slopes with lights, and over 15 a search; an area's resorts folded in
 `<details>`; a pin on the rows the map has, an arrow on those it lacks that have more to say; the names tidied by `names.js`, capitals and full stops), `resort-hours.js` (the lifts' hours and the sledge runs, as rows on a day's axis; the
 rows are made in `hours.js`, which needs no page), `resort-map.js` (its `mapButton` makes a lift's, slope's or sledge
-run's name show it on the map: night skiing's by the same name in the details file, a sledge run's by the tiles' `sled`; up to 860 px wide, where the map comes after the lists, it moves under a lift's or slope's name pressed, and for the others it's pinned to the top
-of the window until the name is pressed again or × is, except while the map's own place is in view), `resort-weather.js` and `resort-timeline.js`, and `lifts.js` (the
+run's name show it on the map: night skiing's by the same name in the details file, a sledge run's by the tiles' `sled`; up to 860 px wide, where the map comes after the lists, it moves under a lift's or slope's name pressed, leaving in its place a button that brings it back, and for the others it's pinned to the top
+of the window until the name is pressed again or × is, except while the map's own place is in view), `map-size.js` (the button that enlarges the resort's, an area's or a country's map to the whole window, in a `<dialog>`), `resort-weather.js` and `resort-timeline.js`, and `lifts.js` (the
 lift types' icons and names, which the Today page imports too). A page the build draws (resort, area, country, home,
 sources, Today's days) exports its `prerender()`.
 

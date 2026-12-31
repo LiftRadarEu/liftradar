@@ -12,6 +12,7 @@ import { loadGroups, loadIndex, resortKey, SKI_URL } from "./data.js";
 import { closeOnOutside, el } from "./dom.js";
 import { pair, present } from "./format.js";
 import { countryName, LANG, t } from "./i18n.js";
+import { enlargeable } from "./map-size.js";
 import { areaPage, backLink, rememberBack, resortPage } from "./pages.js";
 import {
   highest,
@@ -415,7 +416,7 @@ async function countryMap(resorts, container) {
       : { bounds, fitBoundsOptions: { padding: 30, maxZoom: 10 }, scrollZoom: false },
     { controls: "top-right" },
   );
-  map.once("click", () => map.scrollZoom.enable());
+  enlargeable(map, container);
   // The open ones drawn last, over the closed.
   const order = { open: 2, closed: 1, no_report: 0 };
   map.addSource("resorts", {
