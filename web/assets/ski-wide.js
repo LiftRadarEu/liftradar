@@ -50,12 +50,29 @@ export function wideStyle(style, theme) {
       const colors = style.colors[theme];
       layers.push(...farLayers(theme, colors, style.minZoom), ...wideLayers(theme, colors));
     }
+    if (layer.id === "ski-lifts-open") {
+      layers.push(liftEdge(layer, theme));
+      continue;
+    }
     // The style's own lines and areas only for what isn't drawn as shapes.
     const others = [...LINES, ...AREAS].includes(layer.id);
     layers.push(others ? { ...layer, filter: ["all", layer.filter, ["!", WIDE]] } : layer);
   }
   return { ...style, layers };
 }
+
+// A lift's edge says its status, as its stations do: green for an open one, and red under a closed one's dashes. In
+// livelier colours than theirs, as it's thin and beside a black line, or in dark mode a white one.
+const LIFT_EDGE = { light: ["#16a34a", "#e02424"], dark: ["#16a34a", "#e5484d"] };
+const liftEdge = (layer, theme) => ({
+  ...layer,
+  filter: "@known",
+  paint: {
+    ...layer.paint,
+    "line-color": ["match", "@look", "open", LIFT_EDGE[theme][0], "closed", LIFT_EDGE[theme][1], "@casing"],
+    "line-width": ["+", "@liftWidth", 4],
+  },
+});
 
 // Further out: the areas as from close up, and the lines about as wide as the bands are at FROM_ZOOM, thinner from
 // further away. The areas of a look over its lines, as most areas have a line in them.
@@ -205,7 +222,7 @@ function wideLayers(theme, colors) {
 }
 
 // "#1f6fd1" as the style's to-string gives a colour, "rgba(31,111,209,1)", each once.
-function keyed(pairs) {
+export function keyed(pairs) {
   const out = [];
   const seen = new Set();
   for (let i = 0; i < pairs.length; i += 2) {

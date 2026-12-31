@@ -20,7 +20,7 @@ const OWN =
  */
 export function markLayers(map) {
   const marks = [];
-  const over = map.getLayer("ski-run-names") ? "ski-run-names" : undefined;
+  const over = ["ski-run-arrows", "ski-run-names"].find((id) => map.getLayer(id));
   const add = (layer, glow) => {
     const filter = layer.filter ? [layer.filter] : [];
     map.addLayer({ ...layer, filter: ["all", ...filter, false] }, over);
@@ -67,7 +67,7 @@ export function markLayers(map) {
   if (map.getSource("ski-lifts")) {
     const accent = cssColor("--accent");
     line("lift", "ski-lifts", {}, accent, GLOW.lift, true);
-    line("lift", "ski-lifts", {}, cssColor("--bg"), EDGE.lift, false);
+    line("lift", "ski-lifts", {}, "#fff", EDGE.lift, false);
     add({
       id: "marked-lift",
       type: "line",
