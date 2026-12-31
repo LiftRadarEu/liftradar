@@ -1,7 +1,10 @@
 // The pistes' shapes (web/assets/ski-shapes.js): what a band does at a bend, and where it comes out of another piste.
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { wideFeatures } from "../web/assets/ski-shapes.js";
+import { featureFilter } from "@maplibre/maplibre-gl-style-spec";
+import { isPiste, wideFeatures } from "../web/assets/ski-shapes.js";
+import { wideStyle } from "../web/assets/ski-wide.js";
 
 // Metres east and north of a place on the equator, where a degree is as long both ways.
 const DEG = 111_320;
@@ -150,4 +153,47 @@ test("a short one that never leaves another piste isn't drawn on it, nor a blot 
     [0, 20],
   ]);
   assert.equal(wideFeatures([blot]).length, 0);
+});
+
+test("a snow park isn't a piste: no shape, nor any change to those of the pistes round it", () => {
+  const main = piste("a", "easy", MAIN);
+  const parks = [
+    piste(undefined, "easy", BRANCH, { use: "snow_park" }),
+    area(undefined, "easy", [...MAIN, [0, 200]], { use: "snow_park" }),
+  ];
+  for (const park of parks) assert.equal(isPiste(park), false);
+  assert.deepEqual(wideFeatures(parks), []);
+  assert.deepEqual(wideFeatures([main, ...parks]), wideFeatures([main]));
+});
+
+// What the maps draw a run with, of the style's layers of the runs' source, by their filters.
+const style = JSON.parse(readFileSync(new URL("../web/assets/ski-style.json", import.meta.url), "utf8"));
+function drawnBy(layers, properties, type) {
+  const names = { ...style.defs, ...style.colors.light };
+  const resolve = (v) =>
+    typeof v === "string" && v.startsWith("@") ? resolve(names[v.slice(1)]) : Array.isArray(v) ? v.map(resolve) : v;
+  const feature = { type: { LineString: 2, Polygon: 3 }[type], properties, geometry: [] };
+  return layers
+    .filter((l) => l.source === "ski-runs")
+    .filter((l) =>
+      featureFilter(resolve(l.filter), "filter").filter({ zoom: 14, globalState: { highlight: "" } }, feature),
+    )
+    .map((l) => l.id);
+}
+
+test("a snow park has its own layers alone, by its state, with the shapes and without", () => {
+  const park = { use: "snow_park", lr: "at/x", difficulty: "easy" };
+  for (const layers of [style.layers, wideStyle(style, "light").layers]) {
+    const drawn = (state, type) => drawnBy(layers, { ...park, ...(state && { state }) }, type);
+    const area = ["ski-park-areas", "ski-park-area-casing", "ski-park-area-edges", "ski-park-area-names"];
+    const line = ["ski-parks-casing", "ski-parks", "ski-park-names"];
+    for (const state of [undefined, "unknown", "open"]) {
+      assert.deepEqual(drawn(state, "Polygon"), area);
+      assert.deepEqual(drawn(state, "LineString"), line);
+    }
+    assert.deepEqual(drawn("closed", "Polygon"), area.with(2, "ski-park-area-edges-closed"));
+    assert.deepEqual(drawn("closed", "LineString"), line.with(1, "ski-parks-dashed"));
+    const other = drawnBy(layers, { use: "downhill", lr: "at/x", difficulty: "easy" }, "LineString");
+    assert.ok(!other.some((id) => id.startsWith("ski-park")));
+  }
 });

@@ -10,7 +10,7 @@ const LINE = 6.5; // a piste's, while it's drawn as a line
 const EDGE = { lift: 9, piste: 11, shape: 6 };
 // What draws a piste, without its edges in the style: it has the white one instead.
 const OWN =
-  /^(ski-wide-(pale|closed|stripes|closed-edge|open|open-band|arrows-.*)|ski-far-(?!open-(line-)?edge).*|ski-runs|ski-runs-dashed|ski-run-areas)$/;
+  /^(ski-wide-(pale|closed|stripes|closed-edge|open|open-band|arrows-.*)|ski-far-(?!open-(line-)?edge).*|ski-runs|ski-runs-dashed|ski-run-areas|ski-parks|ski-parks-dashed|ski-park-areas|ski-park-area-edges(-closed)?)$/;
 
 /** @typedef {import("maplibre-gl").FilterSpecification} Filter */
 
@@ -60,7 +60,7 @@ export function markLayers(map) {
       if (map.getSource("ski-wide")) line("wide", "ski-wide", { minzoom: FROM_ZOOM }, color, width.shape, glows);
     }
     for (const layer of styled.filter(({ id }) => OWN.test(id))) {
-      const wider = /^ski-(far-.*-(line|dashes)|runs(-dashed)?)$/.test(layer.id) && { "line-width": LINE };
+      const wider = /^ski-(far-.*-(line|dashes)|(runs|parks)(-dashed)?)$/.test(layer.id) && { "line-width": LINE };
       add({ ...layer, id: `marked-${layer.id}`, paint: { ...layer.paint, ...wider } });
     }
   }

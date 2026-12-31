@@ -80,10 +80,19 @@ export const SKI_DIFFICULTIES = {
   extreme: t("extreme"),
 };
 // A run's use on the map, the first of these it has; runs with none of them aren't drawn.
-const SKI_USES = ["downhill", "nordic", "skitour", "sled"];
+const SKI_USES = ["downhill", "snow_park", "nordic", "skitour", "sled"];
 
 // The layers a lift or piste is found in by the pointer.
-export const SKI_HIT = ["ski-runs", "ski-runs-dashed", "ski-run-areas", "ski-lifts", "ski-lifts-dashed", ...WIDE_HIT];
+export const PARK_HIT = ["ski-park-areas", "ski-parks", "ski-parks-dashed"];
+export const SKI_HIT = [
+  "ski-runs",
+  "ski-runs-dashed",
+  "ski-run-areas",
+  "ski-lifts",
+  "ski-lifts-dashed",
+  ...PARK_HIT,
+  ...WIDE_HIT,
+];
 
 // The length of a line on the map, in metres.
 /** @param {number[][]} c */
@@ -96,7 +105,8 @@ const lineLength = (c) =>
 // Whether a lift's or piste's status is one the map could say, and it isn't known (a trail's or a touring route's
 // nobody reports, and a lift out of service says so itself).
 export const statusUnknown = (p) =>
-  !SKI_STATES[p.state] && (p.type ? !p.status || p.status === "operating" : ["downhill", "sled"].includes(p.use));
+  !SKI_STATES[p.state] &&
+  (p.type ? !p.status || p.status === "operating" : ["downhill", "sled", "snow_park"].includes(p.use));
 
 // What's known of a lift or piste besides its status: `values`, each a name and its value, and `notes`. Its length as
 // the resort gives it, or with "≈" as measured on the map; the rest from OpenStreetMap (`osm`: whether any is). Its
@@ -199,7 +209,9 @@ function skiFeatures(tile, names) {
           ? t("Cross-country trail")
           : use === "skitour"
             ? t("Ski touring route")
-            : t("Sledding run");
+            : use === "snow_park"
+              ? t("Snowpark")
+              : t("Sledding run");
     runs.push({
       type: "Feature",
       id: run.osm,

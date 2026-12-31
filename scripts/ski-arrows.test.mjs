@@ -78,6 +78,7 @@ test("only a piste's line has them, not a trail, an off-piste run or a tunnel in
     { use: "skitour" },
     { use: "nordic" },
     { use: "sled" },
+    { use: "snow_park" },
     { difficulty: "freeride" },
     { difficulty: "extreme" },
     { tunnel: true },

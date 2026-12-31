@@ -347,8 +347,8 @@
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Każdy ośrodek to jeden punkt, który oznacza teren, a nie stację wyciągu. Jego region to ten, w którym leży ten punkt, więc teren na granicy jest przypisany do jednej strony.",
   "about-map-outlines": {
-    "text": "Na mapie obrys i znacznik ośrodka pochodzą z jego wyciągów i tras w OpenSkiData, przebudowywanych co tydzień: znacznik stoi w punkcie ośrodka, jeśli leży on w jego terenie, a w przeciwnym razie przy najbliższej dolnej stacji. Obrys ma prawie każdy ośrodek, nieliczne pozostałe mają tylko znacznik. Gdy sąsiednie ośrodki dzielą połączony teren, podział między nimi jest przybliżony. Po przybliżeniu mapa pokazuje trasy i wyciągi.",
-    "en": "209e0145"
+    "text": "Na mapie obrys i znacznik ośrodka pochodzą z jego wyciągów i tras w OpenSkiData, przebudowywanych co tydzień: znacznik stoi w punkcie ośrodka, jeśli leży on w jego terenie, a w przeciwnym razie przy najbliższej dolnej stacji. Obrys ma prawie każdy ośrodek, nieliczne pozostałe mają tylko znacznik. Gdy sąsiednie ośrodki dzielą połączony teren, podział między nimi jest przybliżony. Po przybliżeniu mapa pokazuje trasy, wyciągi i snowparki.",
+    "en": "cddc3338"
   },
   "Data has been collected since 24 October 2026, and nothing earlier exists. Resort pages show the key numbers of the last 365 days.": "Dane są zbierane od 24 października 2026 i wcześniejszych nie ma. Strony ośrodków pokazują najważniejsze liczby z ostatnich 365 dni.",
   "Lift by lift, where the source lists its lifts, since 21 November 2026: a lift is open on a day when any of the day's reads had it open.": "Wyciąg po wyciągu, tam gdzie źródło podaje listę wyciągów, od 21 listopada 2026: wyciąg jest otwarty danego dnia, gdy którykolwiek z odczytów tego dnia pokazał go jako otwarty.",
@@ -385,6 +385,7 @@
   "Cross-country trail": "Trasa biegowa",
   "Ski touring route": "Trasa skiturowa",
   "Sledding run": "Tor saneczkowy",
+  "Snowpark": "Snowpark",
   "Map data sources": "Źródła danych mapy",
   "Close": "Zamknij",
   "The map could not load.": "Nie udało się wczytać mapy.",

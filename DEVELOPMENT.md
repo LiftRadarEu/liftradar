@@ -1093,6 +1093,14 @@ further out the two would make a closed piste's dashes look like a solid line. A
 one without a status in a resort with statuses, and an off-piste one is half as strong. Its status is mostly that of the line
 along it (`area_items`, [Ski tiles](#ski-tiles)).
 
+Snow parks (a tile's runs with `snow_park` in `uses`, fun slopes and boardercross tracks among them, as OpenStreetMap
+has them) are magenta (`snow-park`), in layers of their own, `ski-park*`, over the pistes: an area filled with an edge,
+a line on a light casing, and the names in their colour. By `state` as the pistes: a closed one is pale with a dashed
+edge, one without a known status pale with a solid edge. No source of their status is read yet, so all are drawn as
+unknown. A run that's a piste too (`downhill` in its `uses`) stays a piste. They're never pistes for the shapes or
+the arrows (`isPiste`). The apps up to now leave out runs that are only parks, so the layers draw nothing there until
+an app gives them `use` `snow_park`.
+
 ### Pistes as shapes
 
 The site (`assets/ski-wide.js`, not the apps) draws the downhill pistes as shapes instead of lines: a piste's area, or a

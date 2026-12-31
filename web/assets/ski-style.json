@@ -18,6 +18,7 @@
       "piste-other": "#777",
       "off-piste": "#ef8a00",
       "nordic": "#7a5cc7",
+      "snow-park": "#d6168b",
       "ink": "#222",
       "lift-gone": "#888",
       "grey": "#5f6670",
@@ -42,6 +43,7 @@
       "piste-other": "#777",
       "off-piste": "#ef8a00",
       "nordic": "#7a5cc7",
+      "snow-park": "#ff5fb8",
       "ink": "#eee",
       "lift-gone": "#888",
       "grey": "#9aa1ab",
@@ -85,6 +87,7 @@
     "lookWidth": ["match", "@look", "open", 1.4, "closed", 0.7, "unknown", 0.8, 1],
     "lookOpacity": ["match", "@look", "open", 1, "closed", 0.8, "unknown", 0.5, 1],
     "tunnel": ["==", ["get", "tunnel"], true],
+    "park": ["==", ["get", "use"], "snow_park"],
     "isLine": ["==", ["geometry-type"], "LineString"],
 
     "downhill": ["==", ["get", "use"], "downhill"],
@@ -106,6 +109,8 @@
       "case",
       "@unlisted",
       "@grey",
+      "@park",
+      "@snow-park",
       ["!", "@downhill"],
       "@nordic",
       "@offPiste",
@@ -127,6 +132,8 @@
     "runOpacity": ["*", "@runBase", "@lookOpacity"],
     "runWidth": ["*", ["case", "@downhill", 2.5, 1.5], "@lookWidth"],
 
+    "parkLine": ["*", "@fade", ["match", "@look", ["open", "closed"], 1, 0.6]],
+
     "gone": ["all", ["has", "status"], ["!=", ["get", "status"], "operating"]],
     "liftColor": ["case", "@unlisted", "@grey", "@gone", "@lift-gone", "@ink"],
     "liftDashed": ["any", "@gone", "@tunnel", "@closed"],
@@ -139,7 +146,7 @@
   "sources": {
     "ski-areas": "resorts.geojson's outlines of the resorts shown: key (<country>/<id>), status (open, closed, no_report)",
     "ski-links": "each of those outlines' links, a MultiLineString, with the same properties",
-    "ski-runs": "the tiles' runs: use (downhill, nordic, skitour or sled, the first it has), and difficulty, conv, name, ref, lr, item, sled, tunnel, shared as the tile has them; state",
+    "ski-runs": "the tiles' runs: use (downhill, snow_park, nordic, skitour or sled, the first it has), and difficulty, conv, name, ref, lr, item, sled, tunnel, shared as the tile has them; state",
     "ski-lifts": "the tiles' lifts: type, name, ref, status, tunnel, lr, item as the tile has them; state",
     "ski-stations": "a point at each lift's start, and one at its end with top: true; the lift's properties"
   },
@@ -179,7 +186,7 @@
       "type": "fill",
       "source": "ski-runs",
       "minzoom": 11,
-      "filter": ["==", ["geometry-type"], "Polygon"],
+      "filter": ["all", ["==", ["geometry-type"], "Polygon"], ["!", "@park"]],
       "paint": { "fill-color": "@runColor", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 11, ["*", 0.5, "@areaFill"], 13.5, "@areaFill"] }
     },
     {
@@ -187,7 +194,7 @@
       "type": "line",
       "source": "ski-runs",
       "minzoom": 13,
-      "filter": ["==", ["geometry-type"], "Polygon"],
+      "filter": ["all", ["==", ["geometry-type"], "Polygon"], ["!", "@park"]],
       "layout": { "line-join": "round" },
       "paint": {
         "line-color": "@areaEdge",
@@ -233,7 +240,7 @@
       "type": "line",
       "source": "ski-runs",
       "minzoom": 11,
-      "filter": ["all", "@isLine", ["==", "@look", "open"]],
+      "filter": ["all", "@isLine", ["!", "@park"], ["==", "@look", "open"]],
       "layout": { "line-cap": "round", "line-join": "round" },
       "paint": { "line-color": "@runCasing", "line-opacity": "@runBase", "line-width": ["+", "@runWidth", 3] }
     },
@@ -242,7 +249,7 @@
       "type": "line",
       "source": "ski-runs",
       "minzoom": 11,
-      "filter": ["all", "@isLine", ["!", "@runDashed"]],
+      "filter": ["all", "@isLine", ["!", "@park"], ["!", "@runDashed"]],
       "layout": { "line-cap": "round", "line-join": "round" },
       "paint": { "line-color": "@runColor", "line-opacity": "@runOpacity", "line-width": "@runWidth" }
     },
@@ -251,7 +258,7 @@
       "type": "line",
       "source": "ski-runs",
       "minzoom": 11,
-      "filter": ["all", "@isLine", "@runDashed"],
+      "filter": ["all", "@isLine", ["!", "@park"], "@runDashed"],
       "layout": { "line-cap": "round", "line-join": "round" },
       "paint": {
         "line-color": "@runColor",
@@ -259,6 +266,68 @@
         "line-width": "@runWidth",
         "line-dasharray": [2, 2]
       }
+    },
+    {
+      "id": "ski-park-areas",
+      "type": "fill",
+      "source": "ski-runs",
+      "minzoom": 11,
+      "filter": ["all", "@park", ["!", "@isLine"]],
+      "paint": { "fill-color": "@runColor", "fill-opacity": ["*", "@fade", ["match", "@look", "open", 0.6, "closed", 0.18, 0.28]] }
+    },
+    {
+      "id": "ski-park-area-casing",
+      "type": "line",
+      "source": "ski-runs",
+      "minzoom": 11,
+      "filter": ["all", "@park", ["!", "@isLine"]],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": { "line-color": "@casing", "line-opacity": "@fade", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2.5, 13, 5, 16, 5.5] }
+    },
+    {
+      "id": "ski-park-area-edges",
+      "type": "line",
+      "source": "ski-runs",
+      "minzoom": 11,
+      "filter": ["all", "@park", ["!", "@isLine"], ["!", "@closed"]],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": { "line-color": "@runColor", "line-opacity": "@parkLine", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 1, 13, 2.2, 16, 2.5] }
+    },
+    {
+      "id": "ski-park-area-edges-closed",
+      "type": "line",
+      "source": "ski-runs",
+      "minzoom": 11,
+      "filter": ["all", "@park", ["!", "@isLine"], "@closed"],
+      "layout": { "line-join": "round" },
+      "paint": { "line-color": "@runColor", "line-opacity": "@parkLine", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 1, 13, 2.2, 16, 2.5], "line-dasharray": [1.6, 1.2] }
+    },
+    {
+      "id": "ski-parks-casing",
+      "type": "line",
+      "source": "ski-runs",
+      "minzoom": 11,
+      "filter": ["all", "@park", "@isLine"],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": { "line-color": "@casing", "line-opacity": "@fade", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 4, 13, 6.5, 16, 8] }
+    },
+    {
+      "id": "ski-parks",
+      "type": "line",
+      "source": "ski-runs",
+      "minzoom": 11,
+      "filter": ["all", "@park", "@isLine", ["!", "@closed"]],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": { "line-color": "@runColor", "line-opacity": "@parkLine", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2, 13, 3.8, 16, 4.5] }
+    },
+    {
+      "id": "ski-parks-dashed",
+      "type": "line",
+      "source": "ski-runs",
+      "minzoom": 11,
+      "filter": ["all", "@park", "@isLine", "@closed"],
+      "layout": { "line-join": "round" },
+      "paint": { "line-color": "@runColor", "line-opacity": "@parkLine", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2, 13, 3.8, 16, 4.5], "line-dasharray": [1.6, 1.2] }
     },
     {
       "id": "ski-lifts-open",
@@ -325,6 +394,50 @@
       },
       "paint": {
         "text-color": "@ink",
+        "text-halo-color": "@halo",
+        "text-halo-width": 1.6,
+        "text-opacity": "@fade"
+      }
+    },
+    {
+      "id": "ski-park-names",
+      "type": "symbol",
+      "source": "ski-runs",
+      "minzoom": 13,
+      "filter": ["all", "@park", "@isLine", ["!", "@unlisted"]],
+      "metadata": { "above-labels": true },
+      "layout": {
+        "symbol-placement": "line",
+        "symbol-spacing": 250,
+        "text-max-angle": 30,
+        "text-offset": [0, -0.9],
+        "text-field": "@label",
+        "text-font": ["Noto Sans Bold"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 13, 11, 16, 13]
+      },
+      "paint": {
+        "text-color": "@snow-park",
+        "text-halo-color": "@halo",
+        "text-halo-width": 1.6,
+        "text-opacity": "@fade"
+      }
+    },
+    {
+      "id": "ski-park-area-names",
+      "type": "symbol",
+      "source": "ski-runs",
+      "minzoom": 13,
+      "filter": ["all", "@park", ["!", "@isLine"], ["!", "@unlisted"]],
+      "metadata": { "above-labels": true },
+      "layout": {
+        "symbol-placement": "point",
+        "text-max-width": 8,
+        "text-field": "@label",
+        "text-font": ["Noto Sans Bold"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 13, 11, 16, 13]
+      },
+      "paint": {
+        "text-color": "@snow-park",
         "text-halo-color": "@halo",
         "text-halo-width": 1.6,
         "text-opacity": "@fade"

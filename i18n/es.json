@@ -341,8 +341,8 @@
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Cada estación es un punto, que marca el dominio, no una estación de remonte. Su región es aquella en la que está ese punto, así que un dominio que cruza una frontera figura en uno de los lados.",
   "about-map-outlines": {
-    "text": "En el mapa, el contorno y el marcador de una estación salen de sus remontes y pistas en OpenSkiData, que se reconstruye cada semana: el marcador está en el punto de la estación cuando cae dentro de su dominio y, si no, en la estación inferior más cercana. Casi todas las estaciones tienen contorno; las pocas restantes son solo un marcador. Donde estaciones vecinas comparten un dominio conectado, la división entre ellas es aproximada. Al acercarse, el mapa muestra las pistas y los remontes.",
-    "en": "209e0145"
+    "text": "En el mapa, el contorno y el marcador de una estación salen de sus remontes y pistas en OpenSkiData, que se reconstruye cada semana: el marcador está en el punto de la estación cuando cae dentro de su dominio y, si no, en la estación inferior más cercana. Casi todas las estaciones tienen contorno; las pocas restantes son solo un marcador. Donde estaciones vecinas comparten un dominio conectado, la división entre ellas es aproximada. Al acercarse, el mapa muestra las pistas, los remontes y los snowparks.",
+    "en": "cddc3338"
   },
   "Data has been collected since 24 October 2026, and nothing earlier exists. Resort pages show the key numbers of the last 365 days.": "Los datos se recogen desde el 24 de octubre de 2026 y no existe nada anterior. Las páginas de las estaciones muestran las cifras principales de los últimos 365 días.",
   "Lift by lift, where the source lists its lifts, since 21 November 2026: a lift is open on a day when any of the day's reads had it open.": "Remonte por remonte, cuando la fuente enumera sus remontes, desde el 21 de noviembre de 2026: un remonte está abierto un día si alguna de las lecturas de ese día lo tenía abierto.",
@@ -379,6 +379,7 @@
   "Cross-country trail": "Pista de esquí de fondo",
   "Ski touring route": "Itinerario de esquí de travesía",
   "Sledding run": "Pista de trineo",
+  "Snowpark": "Snowpark",
   "Map data sources": "Fuentes de los datos del mapa",
   "Close": "Cerrar",
   "The map could not load.": "No se pudo cargar el mapa.",
