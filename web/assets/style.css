@@ -644,6 +644,10 @@ h1 .beta {
 .map-tip {
   pointer-events: none;
 }
+/* One name at a time: the one marked waits while another is under the mouse. */
+.maplibregl-map:has(.hover-tip) .picked-tip {
+  display: none;
+}
 .map-tip .maplibregl-popup-content {
   padding: 6px 9px;
   border-radius: 8px;

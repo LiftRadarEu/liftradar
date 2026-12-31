@@ -12,6 +12,7 @@ import { loadGroups, loadIndex, resortKey, SKI_URL } from "./data.js";
 import { closeOnOutside, el } from "./dom.js";
 import { pair, present } from "./format.js";
 import { countryName, LANG, t } from "./i18n.js";
+import { nearest } from "./map-hit.js";
 import { enlargeable } from "./map-size.js";
 import { areaPage, backLink, rememberBack, resortPage } from "./pages.js";
 import {
@@ -453,12 +454,18 @@ async function countryMap(resorts, container) {
   });
   const byKey = new Map(resorts.map((r) => [resortKey(r), r]));
   const of = (/** @type {any} */ feature) => byKey.get(feature.properties.key);
-  hoverTip(map, ["resorts"], (feature) => {
-    const r = of(feature);
-    return r ? el("div", {}, el("strong", {}, r.name), memberSummary(r)) : el("div");
-  });
-  map.on("click", "resorts", (e) => {
-    const r = e.features?.[0] && of(e.features[0]);
+  hoverTip(
+    map,
+    ["resorts"],
+    (feature) => {
+      const r = of(feature);
+      return r ? el("div", {}, el("strong", {}, r.name), memberSummary(r)) : el("div");
+    },
+    { taps: false },
+  );
+  map.on("click", (e) => {
+    const found = nearest(map, ["resorts"], e.point);
+    const r = found && of(found);
     if (r) location.href = resortPage(r);
   });
   container.classList.remove("loading");

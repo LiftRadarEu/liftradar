@@ -16,7 +16,6 @@ import { closeOnOutside, el } from "./dom.js";
 import { capitalized, kmPair, number, pair, present } from "./format.js";
 import { hoursOn } from "./hours.js";
 import { countryName, LANG, t } from "./i18n.js";
-import { enlargeable } from "./map-size.js";
 import {
   areaKey,
   areaPage,
@@ -500,8 +499,7 @@ async function areaMap(members, container, linked) {
     ),
     loading,
   ]);
-  const picking = linked ? pickFromLists(map, container, t("Show the whole area")) : null;
-  if (!linked) enlargeable(map, container);
+  const picking = pickFromLists(map, container, t("Show the whole area"));
   const areas = members.map((r) => ski?.resorts.get(resortKey(r))).filter((area) => area !== undefined);
   if (areas.length) {
     map.addSource("areas", { type: "geojson", data: { type: "FeatureCollection", features: areas } });
@@ -516,6 +514,7 @@ async function areaMap(members, container, linked) {
     );
   }
   const pistes = addPistes(map, ski, {
+    tips: "hover",
     // The group's resorts strong, their neighbours faded, as the resort page's map does with its resort.
     highlight: members.map(resortKey),
     names: new Map(members.map((r) => [resortKey(r), r.name])),
@@ -544,7 +543,7 @@ async function areaMap(members, container, linked) {
     marker.setAttribute("aria-label", `${r.name}: ${STATUS_LABELS[status]}`);
   }
   const drawn = pistes.then(() => !map.loaded() && new Promise((resolve) => map.once("idle", resolve)));
-  if (picking) Promise.all([pistes, drawn]).then(([features]) => picking(features));
+  Promise.all([pistes, drawn]).then(([features]) => picking(features));
   await Promise.race([drawn, new Promise((resolve) => setTimeout(resolve, 4000))]);
   container.classList.remove("loading");
   loader.remove();

@@ -28,6 +28,7 @@ import {
 import { capitalized, dash, fold, kmPair, pair } from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton } from "./home-place.js";
 import { countryName, LANG, t, viennaTime } from "./i18n.js";
+import { nearest } from "./map-hit.js";
 import { rememberBack, resortPage } from "./pages.js";
 import {
   addPistes,
@@ -294,14 +295,7 @@ function show(map, [index, ski]) {
   /** @param {import("maplibre-gl").Point} point */
   const skiAt = (point) => {
     if (!ski || map.getZoom() < SKI_MIN_ZOOM) return null;
-    const box = /** @type {[[number, number], [number, number]]} */ ([
-      [point.x - 5, point.y - 5],
-      [point.x + 5, point.y + 5],
-    ]);
-    const found = map.queryRenderedFeatures(box, { layers: SKI_HIT_LAYERS.filter((l) => map.getLayer(l)) });
-    // The layers' order above: lifts before pistes.
-    found.sort((a, b) => SKI_HIT_LAYERS.indexOf(a.layer.id) - SKI_HIT_LAYERS.indexOf(b.layer.id));
-    return found[0] ?? null;
+    return nearest(map, SKI_HIT_LAYERS, point);
   };
   /** @param {import("maplibre-gl").Point} point */
   const areaAt = (point) => (layers.length ? (map.queryRenderedFeatures(point, { layers })[0] ?? null) : null);

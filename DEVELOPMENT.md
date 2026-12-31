@@ -1118,7 +1118,9 @@ images, in a version of their own: `ski-style.json` has no place for either.
 
 A click on a lift or piste (`skiPopup` in `map.js`) says its status, or that it isn't known, and what the tiles have of it
 from OpenStreetMap (`skiFacts` in `ski.js`): its length where the resort gives none, a piste's grooming and lights,
-a lift's ride time, capacity, seats, heating and bubble. The resort pages' tooltips say the same.
+a lift's ride time, capacity, seats, heating and bubble. The resort and area pages' tooltips say the same,
+and a lift or piste pressed there is marked as one picked in the list (`pickOnMap` in `resort-map.js`), one at a time. The pointer finds
+the nearest within 6 px, a finger within 14, a lift before the piste it crosses (`nearest` in `map-hit.js`).
 
 ### The apps and the checks
 
