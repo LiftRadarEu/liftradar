@@ -4,7 +4,7 @@
 // links), a lift's is turned to go up (skiFeatures). On the site's 2D maps only, as the shapes are
 // (ski-wide.js).
 
-import { boxOf, FROM_ZOOM, inside, keyed } from "./ski-wide.js";
+import { boxOf, FROM_ZOOM, inside, isPiste, keyed } from "./ski-wide.js";
 
 const COLOURS = ["grey", "piste-green", "piste-blue", "piste-red", "piste-black", "piste-other"];
 const HEADS = ["ink", "status-open", "status-closed"];
@@ -193,7 +193,7 @@ export function arrowFeatures(runs, shapes) {
   /** @type {Map<any, XY[]>} */
   const placed = new Map();
   for (const f of runs) {
-    if (f.geometry.type !== "LineString") continue;
+    if (f.geometry.type !== "LineString" || !isPiste(f)) continue;
     const all = byResort.get(f.properties.lr ?? "") ?? [];
     const key = same(f);
     const mine = all.filter((s) => s.key === key || (!f.properties.item && !s.shape.properties.band));

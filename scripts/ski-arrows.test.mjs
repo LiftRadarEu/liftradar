@@ -63,3 +63,22 @@ test("none without a shape of the same piste", () => {
   const other = { ...area(40), properties: { lr: "at/a", item: "at/a/2" } };
   assert.deepEqual(arrowFeatures([line(20)], [other]), []);
 });
+
+test("only a piste's line has them, not a trail, an off-piste run or a tunnel in its area", () => {
+  const shapes = [{ ...area(40), properties: { ...area(40).properties, state: "open" } }];
+  const plain = (more) => ({ ...line(20), properties: { use: "downhill", lr: "at/a", difficulty: "easy", ...more } });
+  assert.ok(arrowFeatures([plain({})], shapes).length > 4);
+  for (const more of [
+    { use: "skitour" },
+    { use: "nordic" },
+    { use: "sled" },
+    { difficulty: "freeride" },
+    { difficulty: "extreme" },
+    { tunnel: true },
+  ]) {
+    assert.deepEqual(arrowFeatures([plain(more)], shapes), [], JSON.stringify(more));
+    // Nor does it keep the piste's own away.
+    const own = arrowFeatures([plain({})], shapes);
+    assert.deepEqual(arrowFeatures([plain(more), plain({})], shapes), own, JSON.stringify(more));
+  }
+});

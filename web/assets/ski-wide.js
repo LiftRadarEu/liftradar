@@ -562,15 +562,17 @@ const numberOf = (thing) => {
   return numbers.get(thing);
 };
 
+/** Whether a run is drawn as a shape: a downhill piste, not off-piste and not in a tunnel (WIDE, for the features). */
+export const isPiste = ({ properties: p }) =>
+  p.use === "downhill" && !p.tunnel && !["freeride", "extreme"].includes(p.difficulty);
+
 /**
  * The pistes as shapes. A line isn't drawn inside an area that is the same piste (its `item` and difficulty); one in an
  * area of several pistes, which has no status, is a band on it. One that comes out of another piste starts at its edge.
  * @param {any[]} runs the ski-runs source's features
  */
 export function wideFeatures(runs) {
-  const pistes = runs.filter(
-    ({ properties: p }) => p.use === "downhill" && !p.tunnel && !["freeride", "extreme"].includes(p.difficulty),
-  );
+  const pistes = runs.filter(isPiste);
   const same = ({ properties: p }) => `${p.lr}|${p.item}|${p.difficulty}`;
   const looks = ({ properties: p }) => `${p.state}|${p.difficulty}|${p.conv}|${!p.lr}`;
   const scale = (line) => Math.cos((line[0][1] * Math.PI) / 180);
