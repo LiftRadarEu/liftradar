@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { featureFilter } from "@maplibre/maplibre-gl-style-spec";
-import { isPiste, wideFeatures } from "../web/assets/ski-shapes.js";
+import { isPiste, parkBands, wideFeatures } from "../web/assets/ski-shapes.js";
 import { wideStyle } from "../web/assets/ski-wide.js";
 
 // Metres east and north of a place on the equator, where a degree is as long both ways.
@@ -166,6 +166,26 @@ test("a snow park isn't a piste: no shape, nor any change to those of the pistes
   assert.deepEqual(wideFeatures([main, ...parks]), wideFeatures([main]));
 });
 
+test("a snow park's line is a band, however short, but not in its own park's area; the pistes don't change it", () => {
+  const park = (line, name) => piste(undefined, "easy", line, { use: "snow_park", name });
+  const line = park(MAIN, "Kangaroo");
+  const [band] = parkBands([line]);
+  assert.ok(band.properties.band && band.geometry.type === "Polygon");
+  assert.deepEqual(parkBands([line, piste("a", "intermediate", BRANCH)]), [band]);
+  const short = [MAIN[0], [MAIN[0][0] + 12, MAIN[0][1]]];
+  assert.equal(parkBands([park(short, "Jump")]).length, 1);
+  const [[x0, y0], [x1, y1]] = [MAIN[0], MAIN.at(-1)];
+  const round = [
+    [Math.min(x0, x1) - 100, Math.min(y0, y1) - 100],
+    [Math.max(x0, x1) + 100, Math.min(y0, y1) - 100],
+    [Math.max(x0, x1) + 100, Math.max(y0, y1) + 100],
+    [Math.min(x0, x1) - 100, Math.max(y0, y1) + 100],
+  ];
+  const own = (name) => area(undefined, "easy", round, { use: "snow_park", name });
+  assert.equal(parkBands([line, own("Kangaroo")]).length, 0);
+  assert.equal(parkBands([line, own("Viper")]).length, 1);
+});
+
 // What the maps draw a run with, of the style's layers of the runs' source, by their filters.
 const style = JSON.parse(readFileSync(new URL("../web/assets/ski-style.json", import.meta.url), "utf8"));
 function drawnBy(layers, properties, type) {
@@ -183,6 +203,17 @@ function drawnBy(layers, properties, type) {
 
 test("a snow park has its own layers alone, by its state, with the shapes and without", () => {
   const park = { use: "snow_park", lr: "at/x", difficulty: "easy" };
+  // The shapes' bands have copies of the areas' layers, on their own source.
+  const bands = wideStyle(style, "light").layers.filter((l) => l.source === "ski-wide");
+  const band = { ...park, band: true, state: "closed" };
+  assert.deepEqual(
+    drawnBy(
+      bands.map((l) => ({ ...l, source: "ski-runs" })),
+      band,
+      "Polygon",
+    ),
+    ["ski-park-areas-band", "ski-park-area-casing-band", "ski-park-area-edges-closed-band"],
+  );
   for (const layers of [style.layers, wideStyle(style, "light").layers]) {
     const drawn = (state, type) => drawnBy(layers, { ...park, ...(state && { state }) }, type);
     const area = ["ski-park-areas", "ski-park-area-casing", "ski-park-area-edges", "ski-park-area-names"];

@@ -317,14 +317,27 @@ const numberOf = (thing) => {
 export const isPiste = ({ properties: p }) =>
   p.use === "downhill" && !p.tunnel && !["freeride", "extreme"].includes(p.difficulty);
 
+/** Whether a run is a snow park. */
+export const isPark = ({ properties: p }) => p.use === "snow_park";
+
+/**
+ * The snow parks that are lines on the map as bands, as the pistes' (theirs is the same width), apart from the pistes so
+ * that neither changes the other's shape. Those drawn as areas are the style's own layers.
+ * @param {any[]} runs the ski-runs source's features
+ */
+export const parkBands = (runs) => wideFeatures(runs, isPark).filter((f) => f.properties.band);
+
 /**
  * The pistes as shapes. A line isn't drawn inside an area that is the same piste (its `item` and difficulty); one in an
  * area of several pistes, which has no status, is a band on it. One that comes out of another piste starts at its edge.
  * @param {any[]} runs the ski-runs source's features
+ * @param {(f: any) => boolean} which the runs to make shapes of
  */
-export function wideFeatures(runs) {
-  const pistes = runs.filter(isPiste);
-  const same = ({ properties: p }) => `${p.lr}|${p.item}|${p.difficulty}`;
+export function wideFeatures(runs, which = isPiste) {
+  const pistes = runs.filter(which);
+  // A park has no `item`: by its name, so that a named line in another park's area stays.
+  const same = (/** @type {any} */ f) =>
+    `${f.properties.lr}|${isPark(f) ? f.properties.name : f.properties.item}|${f.properties.difficulty}`;
   const looks = ({ properties: p }) => `${p.state}|${p.difficulty}|${p.conv}|${!p.lr}`;
   const scale = (line) => Math.cos((line[0][1] * Math.PI) / 180);
   // How many areas have each corner, and how many of the same piste.
@@ -447,8 +460,8 @@ export function wideFeatures(runs) {
     const length = lengthOf(line, k);
     const cut = line !== whole;
     if (cut && length < MIN_PIECE_M && !meets[0] && !meets[1]) continue;
-    // Shorter than it is wide: a blot, unless it joins two that look the same.
-    if (!cut && length < BAND_M && !(goesOn[0] && goesOn[1])) continue;
+    // Shorter than it is wide: a blot, unless it joins two that look the same. A park (a single jump) stays, small as it is.
+    if (!cut && !isPark(f) && length < BAND_M && !(goesOn[0] && goesOn[1])) continue;
     const ring = made(line, key, () => band(line, k, ends));
     if (!ring) continue;
     out.push({

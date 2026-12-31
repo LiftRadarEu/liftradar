@@ -10,7 +10,7 @@ import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
 import { addArrows, withArrows } from "./ski-arrows.js";
-import { isPiste } from "./ski-shapes.js";
+import { isPark, isPiste } from "./ski-shapes.js";
 import { shapeThread } from "./ski-thread.js";
 import { addStripes, dimRoads, FROM_ZOOM, WIDE_HIT, wideStyle } from "./ski-wide.js";
 
@@ -401,7 +401,10 @@ function skiLayers(
     shapesSoon = window.setTimeout(() => {
       shapesSoon = 0;
       shapesOld = false;
-      for (; seen < data.runs.length; seen++) if (isPiste(data.runs[seen])) pistes.push(data.runs[seen]);
+      for (; seen < data.runs.length; seen++) {
+        const run = data.runs[seen];
+        if (isPiste(run) || isPark(run)) pistes.push(run);
+      }
       shapesIn = around(map);
       thread.ask(pistes, shapesIn);
     }, 50);

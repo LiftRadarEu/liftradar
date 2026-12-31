@@ -10,7 +10,7 @@ const LINE = 6.5; // a piste's, while it's drawn as a line
 const EDGE = { lift: 9, piste: 11, shape: 6 };
 // What draws a piste, without its edges in the style: it has the white one instead.
 const OWN =
-  /^(ski-wide-(pale|closed|stripes|closed-edge|open|open-band|arrows-.*)|ski-far-(?!open-(line-)?edge).*|ski-runs|ski-runs-dashed|ski-run-areas|ski-parks|ski-parks-dashed|ski-park-areas|ski-park-area-edges(-closed)?)$/;
+  /^(ski-wide-(pale|closed|stripes|closed-edge|open|open-band|arrows-.*)|ski-far-(?!open-(line-)?edge).*|ski-runs|ski-runs-dashed|ski-run-areas|ski-parks|ski-parks-dashed|ski-park-areas(-band)?|ski-park-area-edges(-closed)?(-band)?)$/;
 
 /** @typedef {import("maplibre-gl").FilterSpecification} Filter */
 
@@ -43,14 +43,18 @@ export function markLayers(map) {
     );
 
   if (colour) {
-    // From FROM_ZOOM on the pistes are shapes, the other runs still lines.
-    const other = [
-      "any",
-      ["!=", ["get", "use"], "downhill"],
-      ["has", "tunnel"],
-      ["in", ["get", "difficulty"], ["literal", ["freeride", "extreme"]]],
-    ];
+    // From FROM_ZOOM on the pistes are shapes, as are the snow parks that are lines; the other runs are still lines.
     const isLine = ["==", ["geometry-type"], "LineString"];
+    const other = [
+      "all",
+      ["!", ["all", ["==", ["get", "use"], "snow_park"], isLine]],
+      [
+        "any",
+        ["!=", ["get", "use"], "downhill"],
+        ["has", "tunnel"],
+        ["in", ["get", "difficulty"], ["literal", ["freeride", "extreme"]]],
+      ],
+    ];
     for (const glows of [true, false]) {
       const width = glows ? GLOW : EDGE;
       const color = glows ? colour : "#fff";

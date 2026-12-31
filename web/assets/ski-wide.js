@@ -8,9 +8,13 @@ export const FROM_ZOOM = 13;
 const WIDE = ["all", "@downhill", ["!", "@offPiste"], ["!", "@tunnel"]];
 const LINES = ["ski-runs-black", "ski-runs-shared", "ski-runs-open", "ski-runs", "ski-runs-dashed"];
 const AREAS = ["ski-run-areas", "ski-run-area-edges"];
+// A snow park's line is a band too, from FROM_ZOOM on, drawn as the style draws a park's area: a copy of each of these.
+const PARK_LINES = ["ski-parks-casing", "ski-parks", "ski-parks-dashed"];
+const PARK_AREAS = ["ski-park-areas", "ski-park-area-casing", "ski-park-area-edges", "ski-park-area-edges-closed"];
 // What the pointer finds, besides the style's own layers: the shapes (open first) and the lines among them.
 export const WIDE_HIT = [
   "ski-wide-open-band",
+  "ski-park-areas-band",
   ...["open", "closed", "pale"].flatMap((look) => [`ski-wide-${look}`, `ski-far-${look}`, `ski-far-${look}-line`]),
 ];
 
@@ -41,6 +45,14 @@ export function wideStyle(style, theme) {
     }
     if (layer.id === "ski-lifts-open") {
       layers.push(liftEdge(layer, theme));
+      continue;
+    }
+    if (PARK_LINES.includes(layer.id)) {
+      layers.push({ ...layer, maxzoom: FROM_ZOOM });
+      continue;
+    }
+    if (PARK_AREAS.includes(layer.id)) {
+      layers.push(layer, { ...layer, id: `${layer.id}-band`, source: "ski-wide", minzoom: FROM_ZOOM });
       continue;
     }
     // The style's own lines and areas only for what isn't drawn as shapes.
@@ -111,7 +123,12 @@ function farLayers(theme, colors, minZoom) {
   ];
 }
 
+// Not the parks' bands, which are in the same source.
 function wideLayers(theme, colors) {
+  return shapeLayers(theme, colors).map((layer) => ({ ...layer, filter: ["all", layer.filter, ["!", "@park"]] }));
+}
+
+function shapeLayers(theme, colors) {
   const base = { source: "ski-wide", minzoom: FROM_ZOOM, metadata: { "under-relief": true } };
   const colour = "@runColor";
   // The stripes of each colour; a closed black piste's are light in dark mode, as its edge is.

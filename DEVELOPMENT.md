@@ -1098,7 +1098,9 @@ has them) are magenta (`snow-park`), in layers of their own, `ski-park*`, over t
 a line on a light casing, and the names in their colour. By `state` as the pistes: a closed one is pale with a dashed
 edge, one without a known status pale with a solid edge. No source of their status is read yet, so all are drawn as
 unknown. A run that's a piste too (`downhill` in its `uses`) stays a piste. They're never pistes for the shapes or
-the arrows (`isPiste`). The apps up to now leave out runs that are only parks, so the layers draw nothing there until
+the arrows (`isPiste`). About two in three are only a line in OpenStreetMap: from zoom 13 the site draws those as a band
+as wide as a piste's (`parkBands`), in the look of a park's area (the style's layers copied as `ski-park-*-band`), however
+short; the apps would draw the line. The apps up to now leave out runs that are only parks, so the layers draw nothing there until
 an app gives them `use` `snow_park`.
 
 ### Pistes as shapes

@@ -1,7 +1,7 @@
 // The chevrons across the pistes' shapes (ski-shapes.js), worked out: ski-arrows.js draws them. Like the shapes, in a
 // worker (ski-worker.js).
 
-import { boxOf, inside, isPiste, wideFeatures } from "./ski-shapes.js";
+import { boxOf, inside, isPiste, parkBands, wideFeatures } from "./ski-shapes.js";
 
 const M_PER_DEG = 111_320;
 const EVERY_M = 70; // from FROM_ZOOM every fourth, a zoom on every other
@@ -183,7 +183,7 @@ export function arrowFeatures(runs, shapes) {
  */
 
 /**
- * The shapes and chevrons of a map's pistes, kept from one ask to the next. All are worked out, as each depends on
+ * The shapes and chevrons of a map's pistes, and the bands of its snow parks, kept from one ask to the next. All are worked out, as each depends on
  * those round it, but only those in the box are given: MapLibre copies what it's given on the page's own thread.
  * @returns {(ask: Ask) => { wide: any[], arrows: any[] }}
  */
@@ -201,7 +201,7 @@ export function shapeMaker() {
         const { type, coordinates } = f.geometry;
         return /** @type {[any, number[]]} */ ([f, boxOf(type === "Polygon" ? coordinates[0] : coordinates.flat(2))]);
       };
-      known = { wide: wide.map(boxed), arrows: arrowFeatures(runs, wide).map(boxed) };
+      known = { wide: [...wide, ...parkBands(runs)].map(boxed), arrows: arrowFeatures(runs, wide).map(boxed) };
     }
     const near = (/** @type {[any, number[]][]} */ all) =>
       all.filter(([, b]) => b[0] < box[2] && b[2] > box[0] && b[1] < box[3] && b[3] > box[1]).map(([f]) => f);
