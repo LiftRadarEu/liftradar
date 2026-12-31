@@ -155,6 +155,9 @@ h1 {
 #map .names .dot.orange {
   background: #ef8a00;
 }
+#map .names .dot.park {
+  background: #00a3a8;
+}
 /* The map's settings: a button beside the resort's panel on the right (scene.js sets --beside to the panel's
    width as it opens and closes), that opens a menu under it: the names' layers as pills (on: dark, as the
    app's chips), and the sun's hour. On a small screen, where the map's top holds its buttons and the panel,
@@ -209,6 +212,9 @@ h1 {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);
+}
+#map .settings-menu .name-layers + h2 {
+  margin-top: 14px;
 }
 #map .name-layers {
   display: flex;
@@ -325,6 +331,26 @@ h1 {
 }
 .pick .dot.orange {
   background: #ef8a00;
+}
+.pick .dot.park {
+  background: #00a3a8;
+}
+/* Whether it's open, after a mark in the colour of the balls over the lifts' stations. */
+.pick .state::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin: 0 7px 1px 1px;
+  border-radius: 50%;
+  background: #16a34a;
+}
+.pick .state.closed::before {
+  background: #e02424;
+}
+.pick .state.preparation::before {
+  background: none;
+  box-shadow: inset 0 0 0 2px #16a34a;
 }
 
 /* Options panel over the map; collapsed to its title on small screens. */
