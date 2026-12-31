@@ -136,19 +136,34 @@ const [BACK, OUT] = [0.62, 0.78]; // the arms' direction: back along the piste, 
 
 /** @typedef {[number, number]} XY metres east and north of a corner of the map */
 
-/** @param {XY} from @param {XY} way @param {XY[][]} rings how far to the edge of an area, from inside it */
-function toEdge(from, way, rings) {
-  let least = Infinity;
+/** The edges of an area an arm could reach from a point. @param {XY} p @param {XY[][]} rings @returns {[XY, XY][]} */
+function edgesNear([x, y], rings) {
+  const far = 2 * ARM_M;
+  const near = [];
   for (const ring of rings) {
     for (let i = 1; i < ring.length; i++) {
-      const [ax, ay] = [ring[i - 1][0] - from[0], ring[i - 1][1] - from[1]];
-      const [ex, ey] = [ring[i][0] - ring[i - 1][0], ring[i][1] - ring[i - 1][1]];
-      const cross = way[0] * ey - way[1] * ex;
-      if (!cross) continue;
-      const along = (ax * ey - ay * ex) / cross;
-      const on = (ax * way[1] - ay * way[0]) / cross;
-      if (along >= 0 && on >= 0 && on <= 1 && along < least) least = along;
+      const [a, b] = [ring[i - 1], ring[i]];
+      if (a[0] < x - far && b[0] < x - far) continue;
+      if (a[0] > x + far && b[0] > x + far) continue;
+      if (a[1] < y - far && b[1] < y - far) continue;
+      if (a[1] > y + far && b[1] > y + far) continue;
+      near.push(/** @type {[XY, XY]} */ ([a, b]));
     }
+  }
+  return near;
+}
+
+/** How far to the edge of an area, from inside it. @param {XY} from @param {XY} way @param {[XY, XY][]} edges */
+function toEdge(from, way, edges) {
+  let least = Infinity;
+  for (const [a, b] of edges) {
+    const [ax, ay] = [a[0] - from[0], a[1] - from[1]];
+    const [ex, ey] = [b[0] - a[0], b[1] - a[1]];
+    const cross = way[0] * ey - way[1] * ex;
+    if (!cross) continue;
+    const along = (ax * ey - ay * ex) / cross;
+    const on = (ax * way[1] - ay * way[0]) / cross;
+    if (along >= 0 && on >= 0 && on <= 1 && along < least) least = along;
   }
   return least;
 }
@@ -162,13 +177,17 @@ export function arrowFeatures(runs, shapes) {
   const same = ({ properties: p }) => `${p.lr}|${p.item}|${p.difficulty}`;
   // An area before a band, and the one drawn on top before the others.
   const onTop = ({ properties: p }) => (p.band ? 0 : 10) + (p.state === "open" ? 2 : p.item ? 1 : 0);
-  /** @type {Map<string, { shape: any, box: number[], rings: number[][][] }[]>} */
+  // In metres, as if all were at one latitude: near enough for what one map shows.
+  const k = Math.cos(((shapes[0]?.geometry.coordinates[0][0][1] ?? 0) * Math.PI) / 180);
+  const metres = (/** @type {number[]} */ [lon, lat]) => /** @type {XY} */ ([lon * M_PER_DEG * k, lat * M_PER_DEG]);
+  const degrees = (/** @type {number[]} */ [x, y]) => [x / M_PER_DEG / k, y / M_PER_DEG];
+  /** @type {Map<string, { shape: any, key: string, box: number[], rings: XY[][] }[]>} */
   const byResort = new Map();
   for (const shape of shapes.toSorted((a, b) => onTop(b) - onTop(a))) {
-    const rings = shape.geometry.coordinates;
+    const rings = shape.geometry.coordinates.map((ring) => ring.map(metres));
     const lr = shape.properties.lr ?? "";
     const list = byResort.get(lr) ?? byResort.set(lr, []).get(lr);
-    list?.push({ shape, box: boxOf(rings[0]), rings });
+    list?.push({ shape, key: same(shape), box: boxOf(rings[0]), rings });
   }
   const out = [];
   /** @type {Map<any, XY[]>} */
@@ -176,12 +195,10 @@ export function arrowFeatures(runs, shapes) {
   for (const f of runs) {
     if (f.geometry.type !== "LineString") continue;
     const all = byResort.get(f.properties.lr ?? "") ?? [];
-    const mine = all.filter(({ shape }) => same(shape) === same(f) || (!f.properties.item && !shape.properties.band));
+    const key = same(f);
+    const mine = all.filter((s) => s.key === key || (!f.properties.item && !s.shape.properties.band));
     if (!mine.length) continue;
     const line = f.geometry.coordinates;
-    const k = Math.cos((line[0][1] * Math.PI) / 180);
-    const metres = (/** @type {number[]} */ [lon, lat]) => /** @type {XY} */ ([lon * M_PER_DEG * k, lat * M_PER_DEG]);
-    const degrees = (/** @type {number[]} */ [x, y]) => [x / M_PER_DEG / k, y / M_PER_DEG];
     const points = line.map(metres);
     const ends = [0];
     for (let i = 1; i < points.length; i++)
@@ -205,12 +222,12 @@ export function arrowFeatures(runs, shapes) {
       const step = Math.hypot(b[0] - a[0], b[1] - a[1]);
       if (!step) continue;
       const way = [(b[0] - a[0]) / step, (b[1] - a[1]) / step];
-      const [lon, lat] = degrees(on);
+      const [x, y] = on;
       const under = mine.find(
-        ({ box, rings }) => lon > box[0] && lon < box[2] && lat > box[1] && lat < box[3] && inside([lon, lat], rings),
+        ({ box, rings }) => x > box[0] && x < box[2] && y > box[1] && y < box[3] && inside(on, rings),
       );
       if (!under) continue;
-      const edges = under.rings.map((ring) => ring.map(metres));
+      const edges = edgesNear(on, under.rings);
       // In the middle of the piste, which its line often isn't.
       const [left, right] = [1, -1].map((side) => Math.min(ARM_M, toEdge(on, [-way[1] * side, way[0] * side], edges)));
       const aside = (left - right) / 2;
@@ -227,7 +244,7 @@ export function arrowFeatures(runs, shapes) {
       if (Math.max(...front) > (CROOKED * (left + right)) / 2 / OUT) continue;
       const thick = Math.max(THICK_M[0], Math.min(THICK_M[1], (front[0] + front[1]) * 0.17));
       const notch = /** @type {XY} */ ([tip[0] - way[0] * thick, tip[1] - way[1] * thick]);
-      if (!inside(degrees(notch), under.rings)) continue;
+      if (!inside(notch, under.rings)) continue;
       const back = reach(notch);
       const end = (/** @type {XY} */ from, /** @type {number} */ side, /** @type {number} */ far) => [
         from[0] + arms[side][0] * far,
