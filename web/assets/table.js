@@ -566,7 +566,7 @@ function filter() {
         }
     }
     const line = aliasLines.get(tr);
-    const alias = !tr.hidden && r ? matchedAlias(r, words) : null;
+    const alias = !tr.hidden && r ? matchedAlias(r, words, countryName(r.country)) : null;
     if (line) {
       line.hidden = !alias;
       line.textContent = alias ? t("also known as {alias}", { alias }) : "";

@@ -60,6 +60,9 @@ const number = (/** @type {number} */ n, digits = 0) =>
 // ---- Search: a list under the box, resorts and countries, by the keyboard too. ----
 
 let active = -1;
+// The resort Enter opens though there are other results (directMatch()).
+/** @type {IndexResort | null} */
+let direct = null;
 
 /** @param {string[]} words */
 function matches(words) {
@@ -117,20 +120,42 @@ function matchedRegions(words) {
   return [...found.values()].sort((a, b) => b.n - a.n).slice(0, REGION_RESULTS);
 }
 
+// The one resort a search clearly means: the only one named just so ("Les 2 Alpes"), or, without other rows, the only one
+// with all the words in one of its names, the rest having them only between several (a name and a region).
+/** @param {string[]} words @param {IndexResort[]} found @param {string[]} others the names of the other rows */
+function directMatch(words, found, others) {
+  const same = (/** @type {string} */ name) => searchWords(name).join(" ") === words.join(" ");
+  const exact = found.filter((r) => same(r.name));
+  if (exact.length === 1 && !others.some(same)) return exact[0];
+  if (others.length) return null;
+  const close = found.filter((r) =>
+    searchTexts
+      .get(r)
+      ?.split("\n")
+      .some((name) => matchesAll(name, words)),
+  );
+  return close.length === 1 ? close[0] : null;
+}
+
 function showResults() {
   const raw = search.value.trim();
-  const query = fold(raw);
   const words = searchWords(raw);
   results.replaceChildren();
   active = -1;
+  direct = null;
   if (!words.length) {
     results.hidden = true;
     return;
   }
-  const countries = Object.keys(COUNTRY_SLUGS).filter((c) => fold(countryName(c)).startsWith(query));
+  const countries = Object.keys(COUNTRY_SLUGS).filter((c) => matchRank(countryName(c), words) < 2);
   const groups = matchedGroups(words);
   const regions = matchedRegions(words);
   const found = matches(words);
+  direct = directMatch(words, found, [
+    ...countries.map((c) => countryName(c)),
+    ...regions.map(({ region }) => region),
+    ...groups.map(({ g }) => g.name),
+  ]);
   const over = groups.length + regions.length;
   for (const c of countries) {
     results.append(
@@ -185,7 +210,7 @@ function showResults() {
     );
   }
   for (const r of found.slice(0, RESULTS - over)) {
-    const alias = matchedAlias(r, words);
+    const alias = matchedAlias(r, words, countryName(r.country));
     results.append(
       el(
         "li",
@@ -241,12 +266,13 @@ search.addEventListener("keydown", (event) => {
     event.preventDefault();
     move(event.key === "ArrowDown" ? 1 : -1);
   } else if (event.key === "Enter") {
-    // The row chosen with the arrows; else the one result there is; else the table with the search.
+    // The row chosen with the arrows; else the one result there is, or the one clearly meant; else the table with the search.
     const options = /** @type {HTMLAnchorElement[]} */ ([...results.querySelectorAll("li.opt a")]);
     const found = options.filter((a) => !a.closest(".r-all"));
     const query = search.value.trim();
     if (active >= 0 && options[active]) location.href = options[active].href;
     else if (found.length === 1) location.href = found[0].href;
+    else if (direct) location.href = resortPage(direct);
     else if (query) location.href = everywhere(`resorts.html?${new URLSearchParams({ q: query })}#results`);
   } else if (event.key === "Escape") {
     search.value = "";

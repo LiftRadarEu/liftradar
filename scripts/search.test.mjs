@@ -42,3 +42,14 @@ test("the alias shown is the one with the most of the search's words", () => {
   assert.equal(matchedAlias(r, searchWords("salzburg snow")), null);
   assert.equal(matchedAlias(r, []), null);
 });
+
+test("no alias is shown for words the region or the country has", () => {
+  const r = /** @type {any} */ ({ name: "Chäserrugg", region: "St. Gallen", aliases: ["Alt St. Johann"] });
+  assert.equal(matchedAlias(r, searchWords("st gallen")), null);
+  assert.equal(matchedAlias(r, searchWords("st joha gallen")), "Alt St. Johann");
+  assert.equal(matchedAlias(r, searchWords("johann switzerland"), "Switzerland"), "Alt St. Johann");
+});
+
+test("a country is found without its &", () => {
+  assert.equal(matchRank("Bosnia & Herzegovina", searchWords("bosnia herzegovina")), 0);
+});

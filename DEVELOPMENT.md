@@ -151,7 +151,7 @@ page's draft was, sends to `/` (`_redirects`). Its title row is the other
 pages' (`.title-row` with `h1.page`, the update time on the right, and a `.lede` under it, as on Today and Stats).
 It has a search that stays at
 the top of the window as the page scrolls (the resorts by their names, aliases and groups as the table's, and the
-countries, to their pages; the best matching names first, `matchRank()`; Enter opens the table with the search at its results, or the one result there is), quick
+countries, to their pages; the best matching names first, `matchRank()`; Enter opens the table with the search at its results, or the one result there is or that's clearly meant, `directMatch()`), quick
 searches (the table with its filters set), cards for those without a resort in mind (the finder, the language's holiday
 page while its holidays are near, night skiing and the toboggan runs, each with a number from the data: `scripts/ways.mjs`
 adds all but the finder's at build time), the day's news from the Today page's latest day file

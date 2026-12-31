@@ -53,16 +53,19 @@ export const resortSearchText = (r, groups = {}) =>
   );
 
 // The alias a search found the resort by, when its name doesn't have every word: shown with the result, so "planai"
-// finding Schladming makes sense. The one with the most of the search's words, of which one the name doesn't have.
-/** @param {IndexResort} r @param {string[]} words searchWords() */
-export function matchedAlias(r, words) {
-  const has = (/** @type {string} */ name, /** @type {string[]} */ some) =>
-    some.filter((w) => matchesAll(fold(name), [w])).length;
-  const missing = words.filter((w) => !has(r.name, [w]));
+// finding Schladming makes sense. It has every word that neither the name nor the place (the region, and the country's
+// name where given) has: "st gallen" finds a resort by its region, not by its village St. Johann. Of several, the one
+// with the most of the search's words.
+/** @param {IndexResort} r @param {string[]} words searchWords() @param {string} [country] its name */
+export function matchedAlias(r, words, country = "") {
+  const shown = fold(`${r.name}\n${r.region ?? ""}\n${country}`);
+  const missing = words.filter((w) => !matchesAll(shown, [w]));
+  if (!missing.length) return null;
+  const count = (/** @type {string} */ alias) => words.filter((w) => matchesAll(fold(alias), [w])).length;
   /** @type {string | null} */
   let best = null;
   for (const alias of r.aliases ?? [])
-    if (has(alias, missing) && (best === null || has(alias, words) > has(best, words))) best = alias;
+    if (matchesAll(fold(alias), missing) && (best === null || count(alias) > count(best))) best = alias;
   return best;
 }
 

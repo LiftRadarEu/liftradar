@@ -832,7 +832,9 @@ function picker(resorts, keys, groups, first) {
                 "span",
                 { class: "muted" },
                 c.r
-                  ? [matchedAlias(c.r, words), c.r.region, countryName(c.r.country)].filter(Boolean).join(", ")
+                  ? [matchedAlias(c.r, words, countryName(c.r.country)), c.r.region, countryName(c.r.country)]
+                      .filter(Boolean)
+                      .join(", ")
                   : (c.about ?? ""),
               ),
             );
