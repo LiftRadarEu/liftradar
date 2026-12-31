@@ -1,7 +1,7 @@
 // The chevrons across a piste's shape (web/assets/ski-chevrons.js).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { arrowFeatures as features } from "../web/assets/ski-chevrons.js";
+import { arrowFeatures as features, shapeMaker } from "../web/assets/ski-chevrons.js";
 
 // Each chevron on its own, from the lowest rank up: they come as one feature for each rank.
 const arrowFeatures = (runs, shapes) =>
@@ -78,6 +78,7 @@ test("only a piste's line has them, not a trail, an off-piste run or a tunnel in
     { use: "skitour" },
     { use: "nordic" },
     { use: "sled" },
+    { use: "snow_park" },
     { difficulty: "freeride" },
     { difficulty: "extreme" },
     { tunnel: true },
@@ -87,4 +88,20 @@ test("only a piste's line has them, not a trail, an off-piste run or a tunnel in
     const own = arrowFeatures([plain({})], shapes);
     assert.deepEqual(arrowFeatures([plain(more), plain({})], shapes), own, JSON.stringify(more));
   }
+});
+
+test("a snow park's line has them on its own shape, not on a piste's", () => {
+  const run = (use) => ({
+    type: "Feature",
+    geometry: {
+      type: "LineString",
+      coordinates: [
+        [0, 0],
+        [0.006, 0],
+      ],
+    },
+    properties: { use, lr: "at/x", difficulty: "easy" },
+  });
+  const { arrows } = shapeMaker()({ add: [run("downhill"), run("snow_park")], change: [], box: [-1, -1, 1, 1] });
+  assert.deepEqual([...new Set(arrows.map((f) => f.properties.use))], ["downhill", "snow_park"]);
 });

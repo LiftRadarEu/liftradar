@@ -18,6 +18,7 @@
       "piste-other": "#777",
       "off-piste": "#ef8a00",
       "nordic": "#7a5cc7",
+      "snow-park": "#00c2c7",
       "ink": "#222",
       "lift-gone": "#888",
       "grey": "#5f6670",
@@ -42,6 +43,7 @@
       "piste-other": "#777",
       "off-piste": "#ef8a00",
       "nordic": "#7a5cc7",
+      "snow-park": "#2fd6d6",
       "ink": "#eee",
       "lift-gone": "#888",
       "grey": "#9aa1ab",
@@ -88,7 +90,9 @@
     "isLine": ["==", ["geometry-type"], "LineString"],
 
     "downhill": ["==", ["get", "use"], "downhill"],
-    "offPiste": ["match", ["coalesce", ["get", "difficulty"], ""], ["freeride", "extreme"], true, false],
+    "park": ["==", ["get", "use"], "snow_park"],
+    "slope": ["any", "@downhill", "@park"],
+    "offPiste": ["all", ["!", "@park"], ["match", ["coalesce", ["get", "difficulty"], ""], ["freeride", "extreme"], true, false]],
     "pisteColor": [
       "match",
       ["var", "difficulty"],
@@ -106,6 +110,8 @@
       "case",
       "@unlisted",
       "@grey",
+      "@park",
+      "@snow-park",
       ["!", "@downhill"],
       "@nordic",
       "@offPiste",
@@ -122,10 +128,10 @@
     "areaEdge": ["case", ["all", "@blackPiste", ["!", "@unlisted"]], "@piste-black-area-edge", "@runColor"],
     "areaFill": ["*", "@runBase", ["match", "@look", "open", 0.45, "closed", 0.15, "unknown", 0.2, 0.4], ["case", "@offPiste", 0.5, 1]],
     "areaLine": ["match", "@look", "open", 1, "closed", 0.6, "unknown", 0.5, 0.8],
-    "runDashed": ["any", "@offPiste", ["all", ["!", "@downhill"], ["!=", "@look", "open"]], "@tunnel", "@closed"],
-    "runBase": ["*", "@fade", ["case", "@downhill", 0.9, 0.7], ["case", "@tunnel", 0.55, 1]],
+    "runDashed": ["any", "@offPiste", ["all", ["!", "@slope"], ["!=", "@look", "open"]], "@tunnel", "@closed"],
+    "runBase": ["*", "@fade", ["case", "@slope", 0.9, 0.7], ["case", "@tunnel", 0.55, 1]],
     "runOpacity": ["*", "@runBase", "@lookOpacity"],
-    "runWidth": ["*", ["case", "@downhill", 2.5, 1.5], "@lookWidth"],
+    "runWidth": ["*", ["case", "@slope", 2.5, 1.5], "@lookWidth"],
 
     "gone": ["all", ["has", "status"], ["!=", ["get", "status"], "operating"]],
     "liftColor": ["case", "@unlisted", "@grey", "@gone", "@lift-gone", "@ink"],
@@ -139,7 +145,7 @@
   "sources": {
     "ski-areas": "resorts.geojson's outlines of the resorts shown: key (<country>/<id>), status (open, closed, no_report)",
     "ski-links": "each of those outlines' links, a MultiLineString, with the same properties",
-    "ski-runs": "the tiles' runs: use (downhill, nordic, skitour or sled, the first it has), and difficulty, conv, name, ref, lr, item, sled, tunnel, shared as the tile has them; state",
+    "ski-runs": "the tiles' runs: use (downhill, snow_park, nordic, skitour or sled, the first it has), and difficulty, conv, name, ref, lr, item, sled, tunnel, shared as the tile has them; state",
     "ski-lifts": "the tiles' lifts: type, name, ref, status, tunnel, lr, item as the tile has them; state",
     "ski-stations": "a point at each lift's start, and one at its end with top: true; the lift's properties"
   },
@@ -322,6 +328,50 @@
         "text-size": ["interpolate", ["linear"], ["zoom"], 13, 11, 16, 13],
         "text-max-angle": 30,
         "text-offset": [0, -0.8]
+      },
+      "paint": {
+        "text-color": "@ink",
+        "text-halo-color": "@halo",
+        "text-halo-width": 1.6,
+        "text-opacity": "@fade"
+      }
+    },
+    {
+      "id": "ski-park-names",
+      "type": "symbol",
+      "source": "ski-runs",
+      "minzoom": 13,
+      "filter": ["all", "@isLine", "@park", ["!", "@unlisted"]],
+      "metadata": { "above-labels": true },
+      "layout": {
+        "symbol-placement": "line",
+        "symbol-spacing": 250,
+        "text-field": "@label",
+        "text-font": ["Noto Sans Regular"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 13, 11, 16, 13],
+        "text-max-angle": 30,
+        "text-offset": [0, -0.8]
+      },
+      "paint": {
+        "text-color": "@ink",
+        "text-halo-color": "@halo",
+        "text-halo-width": 1.6,
+        "text-opacity": "@fade"
+      }
+    },
+    {
+      "id": "ski-park-area-names",
+      "type": "symbol",
+      "source": "ski-runs",
+      "minzoom": 13,
+      "filter": ["all", ["!", "@isLine"], "@park", ["!", "@unlisted"]],
+      "metadata": { "above-labels": true },
+      "layout": {
+        "symbol-placement": "point",
+        "text-field": "@label",
+        "text-font": ["Noto Sans Regular"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 13, 11, 16, 13],
+        "text-max-width": 8
       },
       "paint": {
         "text-color": "@ink",

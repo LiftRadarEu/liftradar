@@ -238,6 +238,8 @@ function show(map, [index, ski]) {
         "ski-run-names",
         "ski-runs",
         "ski-runs-dashed",
+        "ski-park-names",
+        "ski-park-area-names",
         ...WIDE_HIT,
       ]
     : [];

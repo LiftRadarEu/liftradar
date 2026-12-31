@@ -5,18 +5,24 @@
 // apps read only that file, so they draw lines at every zoom.
 
 export const FROM_ZOOM = 13;
-const WIDE = ["all", "@downhill", ["!", "@offPiste"], ["!", "@tunnel"]];
+const PISTES = ["all", "@downhill", ["!", "@offPiste"], ["!", "@tunnel"]];
+// The snow parks are drawn as the pistes, in their own colour and over them, as many lie on one; but one without a known
+// status under the pistes that have theirs, so as not to hide it.
+const WIDE = ["any", PISTES, "@park"];
+const PALE = /-pale(-line)?$/;
+export const ofParks = (id) => id.replace(/^ski-/, "ski-park-");
 const LINES = ["ski-runs-black", "ski-runs-shared", "ski-runs-open", "ski-runs", "ski-runs-dashed"];
 const AREAS = ["ski-run-areas", "ski-run-area-edges"];
 // What the pointer finds, besides the style's own layers: the shapes (open first) and the lines among them.
-export const WIDE_HIT = [
+const HIT = [
   "ski-wide-open-band",
   ...["open", "closed", "pale"].flatMap((look) => [`ski-wide-${look}`, `ski-far-${look}`, `ski-far-${look}-line`]),
 ];
+export const WIDE_HIT = HIT.flatMap((id) => [id, ofParks(id)]);
 
 const edge = { "line-join": "round", "line-cap": "round" };
 const is = (look) => ["==", "@look", look];
-const COLOURS = ["grey", "piste-green", "piste-blue", "piste-red", "piste-black", "piste-other"];
+const COLOURS = ["grey", "piste-green", "piste-blue", "piste-red", "piste-black", "piste-other", "snow-park"];
 // The shapes look see-through but aren't, as see-through ones add up to a darker colour where two pistes overlap: they
 // are opaque, in their colour mixed with the land's, and lie under the map's relief (`under-relief`), whose shading and
 // contours show on them. And a closed one's stripes and edge in dark mode, lighter to stand out from the land.
@@ -37,7 +43,11 @@ export function wideStyle(style, theme) {
   for (const layer of style.layers) {
     if (layer.id === "ski-lifts-open") {
       const colors = style.colors[theme];
-      layers.push(...farLayers(theme, colors, style.minZoom), ...wideLayers(theme, colors));
+      const shapes = [...farLayers(theme, colors, style.minZoom), ...wideLayers(theme, colors)];
+      const piste = (l) => ({ ...l, filter: ["all", l.filter, ["!", "@park"]] });
+      const park = (l) => ({ ...l, id: ofParks(l.id), filter: ["all", l.filter, "@park"] });
+      layers.push(...shapes.flatMap((l) => (PALE.test(l.id) ? [piste(l), park(l)] : [piste(l)])));
+      layers.push(...shapes.filter((l) => !PALE.test(l.id)).map(park));
     }
     if (layer.id === "ski-lifts-open") {
       layers.push(liftEdge(layer, theme));
@@ -229,7 +239,15 @@ export function keyed(pairs) {
 export function addStripes(map, style, theme) {
   const ratio = 2;
   const size = 10 * ratio;
-  for (const name of ["grey", "piste-green", "piste-blue", "piste-red", "piste-black-area-edge", "piste-other"]) {
+  for (const name of [
+    "grey",
+    "piste-green",
+    "piste-blue",
+    "piste-red",
+    "piste-black-area-edge",
+    "piste-other",
+    "snow-park",
+  ]) {
     const canvas = document.createElement("canvas");
     canvas.width = canvas.height = size;
     const ctx = /** @type {CanvasRenderingContext2D} */ (canvas.getContext("2d"));

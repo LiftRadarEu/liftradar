@@ -1789,7 +1789,7 @@ async function diorama({
   /** @type {Expression} */
   const ground = ["!", ["in", ["get", "type"], ["literal", AERIAL]]];
   // Every line and dot of the ski style (assets/ski-style.json), the open ones' edges included.
-  const areaLayers = ["ski-run-areas", "ski-run-area-edges"];
+  const areaLayers = ["ski-run-areas", "ski-run-area-edges", "ski-park-area-names"];
   const skiLines = map
     .getStyle()
     .layers.filter(
@@ -1807,7 +1807,7 @@ async function diorama({
     const extra = lift && id !== "ski-lift-names" ? ["all", ground, mine] : mine;
     map.setFilter(id, filter ? ["all", filter, extra] : extra);
   }
-  // Pistes drawn as areas: "within" only takes points and lines, so by resort alone.
+  // Pistes and snow parks drawn as areas: "within" only takes points and lines, so by resort alone.
   for (const id of areaLayers) {
     map.setFilter(id, ["all", /** @type {Expression} */ (map.getFilter(id)), theirs]);
   }
