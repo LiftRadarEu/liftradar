@@ -5,22 +5,21 @@
 // apps read only that file, so they draw lines at every zoom.
 
 export const FROM_ZOOM = 13;
-const WIDE = ["all", "@downhill", ["!", "@offPiste"], ["!", "@tunnel"]];
+const PISTES = ["all", "@downhill", ["!", "@offPiste"], ["!", "@tunnel"]];
+// The snow parks are drawn as the pistes, in their own colour, but over them all, open or closed: many lie on one.
+const WIDE = ["any", PISTES, "@park"];
+export const ofParks = (id) => id.replace(/^ski-/, "ski-park-");
 const LINES = ["ski-runs-black", "ski-runs-shared", "ski-runs-open", "ski-runs", "ski-runs-dashed"];
 const AREAS = ["ski-run-areas", "ski-run-area-edges"];
-// A snow park's line is a band too, from FROM_ZOOM on, drawn as the style draws a park's area: a copy of each of these.
-const PARK_LINES = ["ski-parks-casing", "ski-parks", "ski-parks-dashed"];
-const PARK_AREAS = ["ski-park-areas", "ski-park-area-casing", "ski-park-area-edges", "ski-park-area-edges-closed"];
 // What the pointer finds, besides the style's own layers: the shapes (open first) and the lines among them.
 export const WIDE_HIT = [
   "ski-wide-open-band",
-  "ski-park-areas-band",
   ...["open", "closed", "pale"].flatMap((look) => [`ski-wide-${look}`, `ski-far-${look}`, `ski-far-${look}-line`]),
-];
+].flatMap((id) => [ofParks(id), id]);
 
 const edge = { "line-join": "round", "line-cap": "round" };
 const is = (look) => ["==", "@look", look];
-const COLOURS = ["grey", "piste-green", "piste-blue", "piste-red", "piste-black", "piste-other"];
+const COLOURS = ["grey", "piste-green", "piste-blue", "piste-red", "piste-black", "piste-other", "snow-park"];
 // The shapes look see-through but aren't, as see-through ones add up to a darker colour where two pistes overlap: they
 // are opaque, in their colour mixed with the land's, and lie under the map's relief (`under-relief`), whose shading and
 // contours show on them. And a closed one's stripes and edge in dark mode, lighter to stand out from the land.
@@ -41,18 +40,13 @@ export function wideStyle(style, theme) {
   for (const layer of style.layers) {
     if (layer.id === "ski-lifts-open") {
       const colors = style.colors[theme];
-      layers.push(...farLayers(theme, colors, style.minZoom), ...wideLayers(theme, colors));
+      const shapes = [...farLayers(theme, colors, style.minZoom), ...wideLayers(theme, colors)];
+      const only = (filter, id = (name) => name) =>
+        shapes.map((l) => ({ ...l, id: id(l.id), filter: ["all", l.filter, filter] }));
+      layers.push(...only(["!", "@park"]), ...only("@park", ofParks));
     }
     if (layer.id === "ski-lifts-open") {
       layers.push(liftEdge(layer, theme));
-      continue;
-    }
-    if (PARK_LINES.includes(layer.id)) {
-      layers.push({ ...layer, maxzoom: FROM_ZOOM });
-      continue;
-    }
-    if (PARK_AREAS.includes(layer.id)) {
-      layers.push(layer, { ...layer, id: `${layer.id}-band`, source: "ski-wide", minzoom: FROM_ZOOM });
       continue;
     }
     // The style's own lines and areas only for what isn't drawn as shapes.
@@ -123,12 +117,7 @@ function farLayers(theme, colors, minZoom) {
   ];
 }
 
-// Not the parks' bands, which are in the same source.
 function wideLayers(theme, colors) {
-  return shapeLayers(theme, colors).map((layer) => ({ ...layer, filter: ["all", layer.filter, ["!", "@park"]] }));
-}
-
-function shapeLayers(theme, colors) {
   const base = { source: "ski-wide", minzoom: FROM_ZOOM, metadata: { "under-relief": true } };
   const colour = "@runColor";
   // The stripes of each colour; a closed black piste's are light in dark mode, as its edge is.
@@ -246,7 +235,15 @@ export function keyed(pairs) {
 export function addStripes(map, style, theme) {
   const ratio = 2;
   const size = 10 * ratio;
-  for (const name of ["grey", "piste-green", "piste-blue", "piste-red", "piste-black-area-edge", "piste-other"]) {
+  for (const name of [
+    "grey",
+    "piste-green",
+    "piste-blue",
+    "piste-red",
+    "piste-black-area-edge",
+    "piste-other",
+    "snow-park",
+  ]) {
     const canvas = document.createElement("canvas");
     canvas.width = canvas.height = size;
     const ctx = /** @type {CanvasRenderingContext2D} */ (canvas.getContext("2d"));

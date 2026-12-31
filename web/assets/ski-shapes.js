@@ -321,11 +321,10 @@ export const isPiste = ({ properties: p }) =>
 export const isPark = ({ properties: p }) => p.use === "snow_park";
 
 /**
- * The snow parks that are lines on the map as bands, as the pistes' (theirs is the same width), apart from the pistes so
- * that neither changes the other's shape. Those drawn as areas are the style's own layers.
+ * The snow parks as shapes, as the pistes, apart from them so that neither changes the other's.
  * @param {any[]} runs the ski-runs source's features
  */
-export const parkBands = (runs) => wideFeatures(runs, isPark).filter((f) => f.properties.band);
+export const parkFeatures = (runs) => wideFeatures(runs, isPark);
 
 /**
  * The pistes as shapes. A line isn't drawn inside an area that is the same piste (its `item` and difficulty); one in an

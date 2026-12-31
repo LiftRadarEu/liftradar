@@ -18,7 +18,7 @@
       "piste-other": "#777",
       "off-piste": "#ef8a00",
       "nordic": "#7a5cc7",
-      "snow-park": "#d6168b",
+      "snow-park": "#00c2c7",
       "ink": "#222",
       "lift-gone": "#888",
       "grey": "#5f6670",
@@ -43,7 +43,7 @@
       "piste-other": "#777",
       "off-piste": "#ef8a00",
       "nordic": "#7a5cc7",
-      "snow-park": "#ff5fb8",
+      "snow-park": "#2fd6d6",
       "ink": "#eee",
       "lift-gone": "#888",
       "grey": "#9aa1ab",
@@ -87,11 +87,12 @@
     "lookWidth": ["match", "@look", "open", 1.4, "closed", 0.7, "unknown", 0.8, 1],
     "lookOpacity": ["match", "@look", "open", 1, "closed", 0.8, "unknown", 0.5, 1],
     "tunnel": ["==", ["get", "tunnel"], true],
-    "park": ["==", ["get", "use"], "snow_park"],
     "isLine": ["==", ["geometry-type"], "LineString"],
 
     "downhill": ["==", ["get", "use"], "downhill"],
-    "offPiste": ["match", ["coalesce", ["get", "difficulty"], ""], ["freeride", "extreme"], true, false],
+    "park": ["==", ["get", "use"], "snow_park"],
+    "slope": ["any", "@downhill", "@park"],
+    "offPiste": ["all", ["!", "@park"], ["match", ["coalesce", ["get", "difficulty"], ""], ["freeride", "extreme"], true, false]],
     "pisteColor": [
       "match",
       ["var", "difficulty"],
@@ -127,12 +128,10 @@
     "areaEdge": ["case", ["all", "@blackPiste", ["!", "@unlisted"]], "@piste-black-area-edge", "@runColor"],
     "areaFill": ["*", "@runBase", ["match", "@look", "open", 0.45, "closed", 0.15, "unknown", 0.2, 0.4], ["case", "@offPiste", 0.5, 1]],
     "areaLine": ["match", "@look", "open", 1, "closed", 0.6, "unknown", 0.5, 0.8],
-    "runDashed": ["any", "@offPiste", ["all", ["!", "@downhill"], ["!=", "@look", "open"]], "@tunnel", "@closed"],
-    "runBase": ["*", "@fade", ["case", "@downhill", 0.9, 0.7], ["case", "@tunnel", 0.55, 1]],
+    "runDashed": ["any", "@offPiste", ["all", ["!", "@slope"], ["!=", "@look", "open"]], "@tunnel", "@closed"],
+    "runBase": ["*", "@fade", ["case", "@slope", 0.9, 0.7], ["case", "@tunnel", 0.55, 1]],
     "runOpacity": ["*", "@runBase", "@lookOpacity"],
-    "runWidth": ["*", ["case", "@downhill", 2.5, 1.5], "@lookWidth"],
-
-    "parkLine": ["*", "@fade", ["match", "@look", ["open", "closed"], 1, 0.6]],
+    "runWidth": ["*", ["case", "@slope", 2.5, 1.5], "@lookWidth"],
 
     "gone": ["all", ["has", "status"], ["!=", ["get", "status"], "operating"]],
     "liftColor": ["case", "@unlisted", "@grey", "@gone", "@lift-gone", "@ink"],
@@ -186,7 +185,7 @@
       "type": "fill",
       "source": "ski-runs",
       "minzoom": 11,
-      "filter": ["all", ["==", ["geometry-type"], "Polygon"], ["!", "@park"]],
+      "filter": ["==", ["geometry-type"], "Polygon"],
       "paint": { "fill-color": "@runColor", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 11, ["*", 0.5, "@areaFill"], 13.5, "@areaFill"] }
     },
     {
@@ -194,7 +193,7 @@
       "type": "line",
       "source": "ski-runs",
       "minzoom": 13,
-      "filter": ["all", ["==", ["geometry-type"], "Polygon"], ["!", "@park"]],
+      "filter": ["==", ["geometry-type"], "Polygon"],
       "layout": { "line-join": "round" },
       "paint": {
         "line-color": "@areaEdge",
@@ -240,7 +239,7 @@
       "type": "line",
       "source": "ski-runs",
       "minzoom": 11,
-      "filter": ["all", "@isLine", ["!", "@park"], ["==", "@look", "open"]],
+      "filter": ["all", "@isLine", ["==", "@look", "open"]],
       "layout": { "line-cap": "round", "line-join": "round" },
       "paint": { "line-color": "@runCasing", "line-opacity": "@runBase", "line-width": ["+", "@runWidth", 3] }
     },
@@ -249,7 +248,7 @@
       "type": "line",
       "source": "ski-runs",
       "minzoom": 11,
-      "filter": ["all", "@isLine", ["!", "@park"], ["!", "@runDashed"]],
+      "filter": ["all", "@isLine", ["!", "@runDashed"]],
       "layout": { "line-cap": "round", "line-join": "round" },
       "paint": { "line-color": "@runColor", "line-opacity": "@runOpacity", "line-width": "@runWidth" }
     },
@@ -258,7 +257,7 @@
       "type": "line",
       "source": "ski-runs",
       "minzoom": 11,
-      "filter": ["all", "@isLine", ["!", "@park"], "@runDashed"],
+      "filter": ["all", "@isLine", "@runDashed"],
       "layout": { "line-cap": "round", "line-join": "round" },
       "paint": {
         "line-color": "@runColor",
@@ -266,68 +265,6 @@
         "line-width": "@runWidth",
         "line-dasharray": [2, 2]
       }
-    },
-    {
-      "id": "ski-park-areas",
-      "type": "fill",
-      "source": "ski-runs",
-      "minzoom": 11,
-      "filter": ["all", "@park", ["!", "@isLine"]],
-      "paint": { "fill-color": "@runColor", "fill-opacity": ["*", "@fade", ["match", "@look", "open", 0.6, "closed", 0.18, 0.28]] }
-    },
-    {
-      "id": "ski-park-area-casing",
-      "type": "line",
-      "source": "ski-runs",
-      "minzoom": 11,
-      "filter": ["all", "@park", ["!", "@isLine"]],
-      "layout": { "line-cap": "round", "line-join": "round" },
-      "paint": { "line-color": "@casing", "line-opacity": "@fade", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2.5, 13, 5, 16, 5.5] }
-    },
-    {
-      "id": "ski-park-area-edges",
-      "type": "line",
-      "source": "ski-runs",
-      "minzoom": 11,
-      "filter": ["all", "@park", ["!", "@isLine"], ["!", "@closed"]],
-      "layout": { "line-cap": "round", "line-join": "round" },
-      "paint": { "line-color": "@runColor", "line-opacity": "@parkLine", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 1, 13, 2.2, 16, 2.5] }
-    },
-    {
-      "id": "ski-park-area-edges-closed",
-      "type": "line",
-      "source": "ski-runs",
-      "minzoom": 11,
-      "filter": ["all", "@park", ["!", "@isLine"], "@closed"],
-      "layout": { "line-join": "round" },
-      "paint": { "line-color": "@runColor", "line-opacity": "@parkLine", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 1, 13, 2.2, 16, 2.5], "line-dasharray": [1.6, 1.2] }
-    },
-    {
-      "id": "ski-parks-casing",
-      "type": "line",
-      "source": "ski-runs",
-      "minzoom": 11,
-      "filter": ["all", "@park", "@isLine"],
-      "layout": { "line-cap": "round", "line-join": "round" },
-      "paint": { "line-color": "@casing", "line-opacity": "@fade", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 4, 13, 6.5, 16, 8] }
-    },
-    {
-      "id": "ski-parks",
-      "type": "line",
-      "source": "ski-runs",
-      "minzoom": 11,
-      "filter": ["all", "@park", "@isLine", ["!", "@closed"]],
-      "layout": { "line-cap": "round", "line-join": "round" },
-      "paint": { "line-color": "@runColor", "line-opacity": "@parkLine", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2, 13, 3.8, 16, 4.5] }
-    },
-    {
-      "id": "ski-parks-dashed",
-      "type": "line",
-      "source": "ski-runs",
-      "minzoom": 11,
-      "filter": ["all", "@park", "@isLine", "@closed"],
-      "layout": { "line-join": "round" },
-      "paint": { "line-color": "@runColor", "line-opacity": "@parkLine", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2, 13, 3.8, 16, 4.5], "line-dasharray": [1.6, 1.2] }
     },
     {
       "id": "ski-lifts-open",
@@ -404,19 +341,19 @@
       "type": "symbol",
       "source": "ski-runs",
       "minzoom": 13,
-      "filter": ["all", "@park", "@isLine", ["!", "@unlisted"]],
+      "filter": ["all", "@isLine", "@park", ["!", "@unlisted"]],
       "metadata": { "above-labels": true },
       "layout": {
         "symbol-placement": "line",
         "symbol-spacing": 250,
-        "text-max-angle": 30,
-        "text-offset": [0, -0.9],
         "text-field": "@label",
-        "text-font": ["Noto Sans Bold"],
-        "text-size": ["interpolate", ["linear"], ["zoom"], 13, 11, 16, 13]
+        "text-font": ["Noto Sans Regular"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 13, 11, 16, 13],
+        "text-max-angle": 30,
+        "text-offset": [0, -0.8]
       },
       "paint": {
-        "text-color": "@snow-park",
+        "text-color": "@ink",
         "text-halo-color": "@halo",
         "text-halo-width": 1.6,
         "text-opacity": "@fade"
@@ -427,17 +364,17 @@
       "type": "symbol",
       "source": "ski-runs",
       "minzoom": 13,
-      "filter": ["all", "@park", ["!", "@isLine"], ["!", "@unlisted"]],
+      "filter": ["all", ["!", "@isLine"], "@park", ["!", "@unlisted"]],
       "metadata": { "above-labels": true },
       "layout": {
         "symbol-placement": "point",
-        "text-max-width": 8,
         "text-field": "@label",
-        "text-font": ["Noto Sans Bold"],
-        "text-size": ["interpolate", ["linear"], ["zoom"], 13, 11, 16, 13]
+        "text-font": ["Noto Sans Regular"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 13, 11, 16, 13],
+        "text-max-width": 8
       },
       "paint": {
-        "text-color": "@snow-park",
+        "text-color": "@ink",
         "text-halo-color": "@halo",
         "text-halo-width": 1.6,
         "text-opacity": "@fade"

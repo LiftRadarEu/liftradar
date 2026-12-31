@@ -4,9 +4,9 @@
 // links), a lift's is turned to go up (skiFeatures). On the site's 2D maps only, as the shapes are
 // (ski-wide.js). The chevrons across a piste are worked out in ski-chevrons.js.
 
-import { FROM_ZOOM, keyed } from "./ski-wide.js";
+import { FROM_ZOOM, keyed, ofParks } from "./ski-wide.js";
 
-const COLOURS = ["grey", "piste-green", "piste-blue", "piste-red", "piste-black", "piste-other"];
+const COLOURS = ["grey", "piste-green", "piste-blue", "piste-red", "piste-black", "piste-other", "snow-park"];
 const HEADS = ["ink", "status-open", "status-closed"];
 const FROM = 12;
 const SIZE = 16; // px, at icon-size 1
@@ -42,7 +42,7 @@ export function withArrows(style, theme) {
       "ski-runs",
       60,
       [FROM, 0.5, 14, 0.75, 16, 1.1],
-      ["all", "@isLine", "@downhill", ["!", "@offPiste"], ["!", "@tunnel"], ["!", "@unlisted"]],
+      ["all", "@isLine", "@slope", ["!", "@offPiste"], ["!", "@tunnel"], ["!", "@unlisted"]],
       ["match", ["to-string", ["to-color", "@runColor"]], ...keyed(chevrons), image(theme, "piste-other")],
       "@fade",
     ),
@@ -77,14 +77,22 @@ export function withArrows(style, theme) {
     paint: { "fill-color": colour, "fill-opacity": opacity },
   });
   const lighter = ["interpolate", ["linear"], ["case", "@blackPiste", 0.45, SHADE[theme]], 0, "@runColor", 1, "#fff"];
+  // By the layer each comes after.
+  const over = {
+    "ski-wide-pale": across("pale", ["any", ["==", "@look", "unknown"], ["==", "@look", ""]], lighter, "@fade"),
+    "ski-wide-closed-edge": across("closed", "@closed", "@areaEdge", ["*", "@fade", 0.5]),
+    "ski-wide-open-band": across("open", ["==", "@look", "open"], lighter, "@fade"),
+  };
+  const both = new Map(
+    Object.entries(over).flatMap(([id, l]) => [
+      [id, { ...l, filter: ["all", l.filter, ["!", "@park"]] }],
+      [ofParks(id), { ...l, id: ofParks(l.id), filter: ["all", l.filter, "@park"] }],
+    ]),
+  );
   const layers = style.layers.flatMap((layer) => {
     if (layer.id === "ski-run-names") return [...arrows, layer];
-    if (layer.id === "ski-wide-pale")
-      return [layer, across("pale", ["any", ["==", "@look", "unknown"], ["==", "@look", ""]], lighter, "@fade")];
-    if (layer.id === "ski-wide-closed-edge")
-      return [layer, across("closed", "@closed", "@areaEdge", ["*", "@fade", 0.5])];
-    if (layer.id === "ski-wide-open-band") return [layer, across("open", ["==", "@look", "open"], lighter, "@fade")];
-    return [layer];
+    const chevronsOver = both.get(layer.id);
+    return chevronsOver ? [layer, chevronsOver] : [layer];
   });
   return { ...style, layers };
 }

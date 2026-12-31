@@ -30,7 +30,7 @@ import { addHomePlace, chosePlace, homePlaceButton } from "./home-place.js";
 import { countryName, LANG, t, viennaTime } from "./i18n.js";
 import { nearest } from "./map-hit.js";
 import { rememberBack, resortPage } from "./pages.js";
-import { addPistes, geometryBounds, loadSki, PARK_HIT, SKI_MIN_ZOOM, skiPoint } from "./ski.js";
+import { addPistes, geometryBounds, loadSki, SKI_MIN_ZOOM, skiPoint } from "./ski.js";
 import { skiPopup } from "./ski-popup.js";
 import { WIDE_HIT } from "./ski-wide.js";
 import { dangerName, STATUS_LABELS, statusKey } from "./status.js";
@@ -240,7 +240,6 @@ function show(map, [index, ski]) {
         "ski-runs-dashed",
         "ski-park-names",
         "ski-park-area-names",
-        ...PARK_HIT,
         ...WIDE_HIT,
       ]
     : [];

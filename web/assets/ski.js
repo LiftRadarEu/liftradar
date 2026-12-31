@@ -83,16 +83,7 @@ export const SKI_DIFFICULTIES = {
 const SKI_USES = ["downhill", "snow_park", "nordic", "skitour", "sled"];
 
 // The layers a lift or piste is found in by the pointer.
-export const PARK_HIT = ["ski-park-areas", "ski-parks", "ski-parks-dashed"];
-export const SKI_HIT = [
-  "ski-runs",
-  "ski-runs-dashed",
-  "ski-run-areas",
-  "ski-lifts",
-  "ski-lifts-dashed",
-  ...PARK_HIT,
-  ...WIDE_HIT,
-];
+export const SKI_HIT = ["ski-runs", "ski-runs-dashed", "ski-run-areas", "ski-lifts", "ski-lifts-dashed", ...WIDE_HIT];
 
 // The length of a line on the map, in metres.
 /** @param {number[][]} c */

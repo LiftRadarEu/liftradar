@@ -1094,14 +1094,12 @@ one without a status in a resort with statuses, and an off-piste one is half as 
 along it (`area_items`, [Ski tiles](#ski-tiles)).
 
 Snow parks (a tile's runs with `snow_park` in `uses`, fun slopes and boardercross tracks among them, as OpenStreetMap
-has them) are magenta (`snow-park`), in layers of their own, `ski-park*`, over the pistes: an area filled with an edge,
-a line on a light casing, and the names in their colour. By `state` as the pistes: a closed one is pale with a dashed
-edge, one without a known status pale with a solid edge. No source of their status is read yet, so all are drawn as
-unknown. A run that's a piste too (`downhill` in its `uses`) stays a piste. They're never pistes for the shapes or
-the arrows (`isPiste`). About two in three are only a line in OpenStreetMap: from zoom 13 the site draws those as a band
-as wide as a piste's (`parkBands`), in the look of a park's area (the style's layers copied as `ski-park-*-band`), however
-short; the apps would draw the line. The apps up to now leave out runs that are only parks, so the layers draw nothing there until
-an app gives them `use` `snow_park`.
+has them) are drawn as the pistes are, in turquoise (`snow-park`, chosen to be apart from the pistes' colours for the
+colour-blind too). By `state` as the pistes; no source of their status is read yet, so all are drawn as unknown. A run
+that's a piste too (`downhill` in its `uses`) stays a piste. The site draws them as shapes with arrows, worked out apart
+from the pistes' (`parkFeatures`) and in copies of their layers (`ski-park-wide-*`, `ski-park-far-*`) over them all, as
+many parks lie on a piste. However short, one keeps its band. The apps up to now leave out runs that are only parks, so
+nothing changes there until an app gives them `use` `snow_park`.
 
 ### Pistes as shapes
 

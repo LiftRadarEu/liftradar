@@ -10,7 +10,7 @@ const LINE = 6.5; // a piste's, while it's drawn as a line
 const EDGE = { lift: 9, piste: 11, shape: 6 };
 // What draws a piste, without its edges in the style: it has the white one instead.
 const OWN =
-  /^(ski-wide-(pale|closed|stripes|closed-edge|open|open-band|arrows-.*)|ski-far-(?!open-(line-)?edge).*|ski-runs|ski-runs-dashed|ski-run-areas|ski-parks|ski-parks-dashed|ski-park-areas(-band)?|ski-park-area-edges(-closed)?(-band)?)$/;
+  /^(ski-(park-)?wide-(pale|closed|stripes|closed-edge|open|open-band|arrows-.*)|ski-(park-)?far-(?!open-(line-)?edge).*|ski-runs|ski-runs-dashed|ski-run-areas)$/;
 
 /** @typedef {import("maplibre-gl").FilterSpecification} Filter */
 
@@ -43,11 +43,10 @@ export function markLayers(map) {
     );
 
   if (colour) {
-    // From FROM_ZOOM on the pistes are shapes, as are the snow parks that are lines; the other runs are still lines.
-    const isLine = ["==", ["geometry-type"], "LineString"];
+    // From FROM_ZOOM on the pistes and snow parks are shapes, the other runs still lines.
     const other = [
       "all",
-      ["!", ["all", ["==", ["get", "use"], "snow_park"], isLine]],
+      ["!=", ["get", "use"], "snow_park"],
       [
         "any",
         ["!=", ["get", "use"], "downhill"],
@@ -55,6 +54,7 @@ export function markLayers(map) {
         ["in", ["get", "difficulty"], ["literal", ["freeride", "extreme"]]],
       ],
     ];
+    const isLine = ["==", ["geometry-type"], "LineString"];
     for (const glows of [true, false]) {
       const width = glows ? GLOW : EDGE;
       const color = glows ? colour : "#fff";
@@ -64,7 +64,7 @@ export function markLayers(map) {
       if (map.getSource("ski-wide")) line("wide", "ski-wide", { minzoom: FROM_ZOOM }, color, width.shape, glows);
     }
     for (const layer of styled.filter(({ id }) => OWN.test(id))) {
-      const wider = /^ski-(far-.*-(line|dashes)|(runs|parks)(-dashed)?)$/.test(layer.id) && { "line-width": LINE };
+      const wider = /^ski-((park-)?far-.*-(line|dashes)|runs(-dashed)?)$/.test(layer.id) && { "line-width": LINE };
       add({ ...layer, id: `marked-${layer.id}`, paint: { ...layer.paint, ...wider } });
     }
   }

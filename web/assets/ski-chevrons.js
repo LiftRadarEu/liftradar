@@ -1,7 +1,7 @@
 // The chevrons across the pistes' shapes (ski-shapes.js), worked out: ski-arrows.js draws them. Like the shapes, in a
 // worker (ski-worker.js).
 
-import { boxOf, inside, isPiste, parkBands, wideFeatures } from "./ski-shapes.js";
+import { boxOf, inside, isPark, isPiste, parkFeatures, wideFeatures } from "./ski-shapes.js";
 
 const M_PER_DEG = 111_320;
 const EVERY_M = 70; // from FROM_ZOOM every fourth, a zoom on every other
@@ -61,8 +61,9 @@ function toEdge(from, way, edges) {
  * for all of a shape's with the same `rank`, by which they show from further out or only from closer up. Most
  * lines in an area have no status of their own, and not always its difficulty either: theirs is the area's on top.
  * @param {any[]} runs the tiles' (skiFeatures) @param {any[]} shapes theirs (wideFeatures)
+ * @param {(f: any) => boolean} which the runs to make them for
  */
-export function arrowFeatures(runs, shapes) {
+export function arrowFeatures(runs, shapes, which = isPiste) {
   const same = ({ properties: p }) => `${p.lr}|${p.item}|${p.difficulty}`;
   // An area before a band, and the one drawn on top before the others.
   const onTop = ({ properties: p }) => (p.band ? 0 : 10) + (p.state === "open" ? 2 : p.item ? 1 : 0);
@@ -83,7 +84,7 @@ export function arrowFeatures(runs, shapes) {
   /** @type {Map<any, XY[]>} */
   const placed = new Map();
   for (const f of runs) {
-    if (f.geometry.type !== "LineString" || !isPiste(f)) continue;
+    if (f.geometry.type !== "LineString" || !which(f)) continue;
     const all = byResort.get(f.properties.lr ?? "") ?? [];
     const key = same(f);
     /** @type {XY[]} */
@@ -183,7 +184,7 @@ export function arrowFeatures(runs, shapes) {
  */
 
 /**
- * The shapes and chevrons of a map's pistes, and the bands of its snow parks, kept from one ask to the next. All are worked out, as each depends on
+ * The shapes and chevrons of a map's pistes, and those of its snow parks, kept from one ask to the next. All are worked out, as each depends on
  * those round it, but only those in the box are given: MapLibre copies what it's given on the page's own thread.
  * @returns {(ask: Ask) => { wide: any[], arrows: any[] }}
  */
@@ -201,7 +202,9 @@ export function shapeMaker() {
         const { type, coordinates } = f.geometry;
         return /** @type {[any, number[]]} */ ([f, boxOf(type === "Polygon" ? coordinates[0] : coordinates.flat(2))]);
       };
-      known = { wide: [...wide, ...parkBands(runs)].map(boxed), arrows: arrowFeatures(runs, wide).map(boxed) };
+      const parks = parkFeatures(runs);
+      const arrows = [...arrowFeatures(runs, wide), ...arrowFeatures(runs, parks, isPark)];
+      known = { wide: [...wide, ...parks].map(boxed), arrows: arrows.map(boxed) };
     }
     const near = (/** @type {[any, number[]][]} */ all) =>
       all.filter(([, b]) => b[0] < box[2] && b[2] > box[0] && b[1] < box[3] && b[3] > box[1]).map(([f]) => f);
