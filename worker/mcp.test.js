@@ -283,7 +283,9 @@ test("search_resorts: names without case or accents, and regions", async () => {
   assert.deepEqual(ids(await call("search_resorts", { name: "SOLDEN" })), ["soelden"]);
   assert.deepEqual(ids(await call("search_resorts", { name: "bialczanska" })), ["kotelnica"]);
   assert.deepEqual(ids(await call("search_resorts", { name: "tirol", sort: "name" })), ["hintertux", "soelden"]);
+  assert.deepEqual(ids(await call("search_resorts", { name: "tatrzanska bial" })), ["kotelnica"]);
   assert.equal((await call("search_resorts", { name: "nowhere" })).data.matches, 0);
+  assert.equal((await call("search_resorts", { name: "--" })).data.matches, 0);
 });
 
 test("search_resorts: by another name it goes by (aliases), which it says", async () => {

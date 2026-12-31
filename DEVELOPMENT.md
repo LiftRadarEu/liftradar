@@ -151,7 +151,7 @@ page's draft was, sends to `/` (`_redirects`). Its title row is the other
 pages' (`.title-row` with `h1.page`, the update time on the right, and a `.lede` under it, as on Today and Stats).
 It has a search that stays at
 the top of the window as the page scrolls (the resorts by their names, aliases and groups as the table's, and the
-countries, to their pages; Enter opens the table with the search at its results, or the one result there is), quick
+countries, to their pages; the best matching names first, `matchRank()`; Enter opens the table with the search at its results, or the one result there is or that's clearly meant, `directMatch()`), quick
 searches (the table with its filters set), cards for those without a resort in mind (the finder, the language's holiday
 page while its holidays are near, night skiing and the toboggan runs, each with a number from the data: `scripts/ways.mjs`
 adds all but the finder's at build time), the day's news from the Today page's latest day file
@@ -749,8 +749,8 @@ alone (`assets.run_worker_first`); every other address is served from the files 
 tools read the same files through the assets binding (`env.ASSETS`), so they always match the site:
 
 - `search_resorts`: `json/index.json`, filtered by country, status, name (also its `aliases`, its region's, and its
-  linked ski area's and ski region's from `json/groups.json`, as the site's search: `resortSearchText` in
-  `format.js`), snow, open lifts, night skiing, sledge runs (the index's `has_night_skiing` and `has_sled_runs`, whose
+  linked ski area's and ski region's from `json/groups.json`, as the site's search: `resortSearchText` and
+  `matchesAll` in `format.js`), snow, open lifts, night skiing, sledge runs (the index's `has_night_skiing` and `has_sled_runs`, whose
   false may be unknown: the tool gives true or null) or distance from a point, and sorted. A resort found by an alias alone says which
   (`matched_alias`).
 - `get_resort`: `json/<country>/<id>.json`.
@@ -1177,7 +1177,8 @@ The modules several pages share:
 - `pages.js`: the site's own pages' addresses (`resortPage()`, `areaPage()`, `countryPagePath()`, ...), and the back
   link (`rememberBack()`, `backLink()`).
 - `format.js`: values as shown (`present()`, `dash()`, `pair()`, `capitalized()`) and names as searched (`fold()`,
-  `resortSearchText()`).
+  `searchWords()`, `matchesAll()`, `matchRank()`, `resortSearchText()`): every word typed has to be found, in any order,
+  punctuation left out, as in the apps ("st joha" finds St. Johann), and St., Saint and Sankt find each other.
 - `status.js`: a resort's status, its colour and label, the avalanche danger, a stale report, its lifts and slopes in
   words, a group's members in order, the resorts' totals.
 - `filters.js`: the filters the table and the map share, in the address (see [Filters](#filters)).

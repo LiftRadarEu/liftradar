@@ -8,6 +8,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { CfWorkerJsonSchemaValidator } from "@modelcontextprotocol/sdk/validation/cfworker";
 import { z } from "zod";
+import { fold, matchedAlias, matchesAll, resortSearchText, searchWords } from "../web/assets/format.js";
 import { handleSubscriptions } from "./subscribe.js";
 import { changeEntry, handleDispatch } from "./webhooks.js";
 
@@ -125,7 +126,7 @@ function createServer(env, origin) {
           .min(2)
           .optional()
           .describe(
-            "Part of the resort's name, of another name it goes by (a village, sector or former name: Planai finds Schladming), of its region, or of its linked ski area or ski region (e.g. Dolomiti Superski); any case, accents optional",
+            "Words, or parts of them, all found in the resort's name, another name it goes by (a village, sector or former name: Planai finds Schladming), its region, or its linked ski area or ski region (e.g. Dolomiti Superski); any order and case, accents and punctuation optional",
           ),
         min_snow_cm: z.number().min(0).optional().describe("Minimum snow depth on the mountain, in cm"),
         min_lifts_open: z.number().int().min(0).optional(),
@@ -156,28 +157,21 @@ function createServer(env, origin) {
     },
     async ({ country, status, name, min_snow_cm, min_lifts_open, night_skiing, sled_runs, near, sort, limit }) => {
       const index = /** @type {Index} */ (await read("/json/index.json"));
-      const words = name && fold(name);
+      const words = searchWords(name ?? "");
       // As the site's search (resortSearchText in web/assets/format.js): its aliases and the names of its linked ski
       // area and ski region too, so "planai" finds Schladming and "3 Vallées" its resorts. Without groups.json, only the
       // resort's own names.
-      const file = /** @type {Groups | null} */ (words ? await read("/json/groups.json").catch(() => null) : null);
+      const file = /** @type {Groups | null} */ (
+        words.length ? await read("/json/groups.json").catch(() => null) : null
+      );
       const groups = file?.groups ?? {};
-      /** @param {IndexResort} r */
-      const searched = (r) =>
-        [
-          r.name,
-          ...(r.aliases ?? []),
-          r.region,
-          ...[r.linked_area, r.ski_region].map((id) => id && groups[id]?.name),
-        ].join("\n");
-      // The alias a name search found the resort by, when its name doesn't match.
-      /** @param {IndexResort} r */
-      const matchedAlias = (r) =>
-        words && !fold(r.name).includes(words) ? (r.aliases ?? []).find((a) => fold(a).includes(words)) : undefined;
       let found = index.resorts
         .filter((r) => !country || r.country === country)
         .filter((r) => !status || r.status === status)
-        .filter((r) => !words || fold(searched(r)).includes(words))
+        .filter(
+          (r) =>
+            !name || (words.length && matchesAll(`${resortSearchText(r, groups)}\n${fold(r.region ?? "")}`, words)),
+        )
         .filter((r) => min_snow_cm === undefined || (r.snow.mountain_cm ?? -1) >= min_snow_cm)
         .filter((r) => min_lifts_open === undefined || (r.lifts?.open ?? -1) >= min_lifts_open)
         // The index's false is also "we don't know", so false here leaves nothing out.
@@ -210,7 +204,7 @@ function createServer(env, origin) {
           country: r.country,
           id: r.id,
           name: r.name,
-          ...(matchedAlias(r) && { matched_alias: matchedAlias(r) }),
+          ...(matchedAlias(r, words) && { matched_alias: matchedAlias(r, words) }),
           region: r.region,
           status: r.status,
           ...(km !== null && { distance_km: Math.round(km * 10) / 10 }),
@@ -593,18 +587,6 @@ function notFound(country, id) {
     ],
   };
 }
-
-// Names compared without case and marks, as the site's search does (fold() in web/assets/format.js): "bialka" finds
-// "Białka Tatrzańska". The letters NFD doesn't take apart are mapped by hand.
-/** @type {Record<string, string>} */
-const LETTERS = { ł: "l", ø: "o", đ: "d", ß: "ss", æ: "ae", œ: "oe", ı: "i", ħ: "h", þ: "th" };
-/** @param {string} text */
-const fold = (text) =>
-  text
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[łøđßæœıħþ]/g, (c) => LETTERS[c]);
 
 /**
  * Great-circle distance in km.
