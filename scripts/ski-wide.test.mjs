@@ -1,0 +1,120 @@
+// The pistes' shapes (web/assets/ski-wide.js): what a band does at a bend, and where it comes out of another piste.
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { wideFeatures } from "../web/assets/ski-wide.js";
+
+// Metres east and north of a place on the equator, where a degree is as long both ways.
+const DEG = 111_320;
+const at = (points) => points.map(([x, y]) => [x / DEG, y / DEG]);
+const metres = (ring) => ring.map(([x, y]) => [x * DEG, y * DEG]);
+const piste = (item, difficulty, points, more = {}) => ({
+  type: "Feature",
+  geometry: { type: "LineString", coordinates: at(points) },
+  properties: { use: "downhill", lr: "at/x", item, difficulty, state: "open", ...more },
+});
+const area = (item, difficulty, points, more = {}) => ({
+  ...piste(item, difficulty, [], more),
+  geometry: { type: "Polygon", coordinates: [at([...points, points[0]])] },
+});
+const ringOf = (features, item, band = true) =>
+  metres(features.find(({ properties: p }) => p.item === item && Boolean(p.band) === band).geometry.coordinates[0]);
+function inside([x, y], ring) {
+  let odd = false;
+  for (let i = 1; i < ring.length; i++) {
+    const [a, b] = [ring[i - 1], ring[i]];
+    if (a[1] > y !== b[1] > y && x < a[0] + ((y - a[1]) / (b[1] - a[1])) * (b[0] - a[0])) odd = !odd;
+  }
+  return odd;
+}
+const MAIN = [
+  [-500, 0],
+  [500, 0],
+];
+const BRANCH = [
+  [0, 0],
+  [0, 300],
+];
+
+test("a bend is a curve through the tile's points", () => {
+  const bend = [
+    [0, 0],
+    [200, 0],
+    [200, 200],
+  ];
+  const ring = ringOf(wideFeatures([piste("a", "easy", bend)]), "a");
+  assert.ok(ring.length > 20);
+  for (const p of bend) assert.ok(inside([p[0] + 0.1, p[1] + 0.1], ring), `${p} is in the band`);
+  const turns = ring.slice(1, -1).map((b, i) => {
+    const [a, c] = [ring[i], ring[i + 2]];
+    const turn = Math.atan2(c[1] - b[1], c[0] - b[0]) - Math.atan2(b[1] - a[1], b[0] - a[0]);
+    return Math.abs(((turn + 3 * Math.PI) % (2 * Math.PI)) - Math.PI);
+  });
+  assert.ok(Math.max(...turns) < 0.8, `no corner: ${Math.max(...turns)}`);
+});
+
+test("a hairpin's inner side has no loop", () => {
+  const ring = ringOf(
+    wideFeatures([
+      piste("a", "easy", [
+        [0, 0],
+        [200, 0],
+        [212, 8],
+        [200, 16],
+        [0, 60],
+      ]),
+    ]),
+    "a",
+  );
+  assert.ok(ring.flat().every(Number.isFinite));
+  assert.ok(Math.max(...ring.map(([x]) => x)) < 240);
+});
+
+test("a piste of another colour comes out of the edge of the one it starts on", () => {
+  const ring = ringOf(wideFeatures([piste("main", "easy", MAIN), piste("branch", "intermediate", BRANCH)]), "branch");
+  const lowest = Math.min(...ring.map(([, y]) => y));
+  assert.ok(lowest > 11 && lowest <= 15, `starts at ${lowest} m of 15`);
+});
+
+test("one that looks the same runs into it", () => {
+  const ring = ringOf(wideFeatures([piste("main", "easy", MAIN), piste("branch", "easy", BRANCH)]), "branch");
+  assert.ok(Math.min(...ring.map(([, y]) => y)) < 0);
+});
+
+test("a status that comes in changes how they meet", () => {
+  const main = piste("main", "easy", MAIN);
+  const branch = piste("branch", "easy", BRANCH);
+  const lowest = () => Math.min(...ringOf(wideFeatures([main, branch]), "branch").map(([, y]) => y));
+  assert.ok(lowest() < 0);
+  branch.properties.state = "closed";
+  assert.ok(lowest() > 11);
+});
+
+test("a band gets as narrow as its piste's own area where it enters it", () => {
+  const narrow = area("a", "easy", [
+    [200, -5],
+    [400, -5],
+    [400, 5],
+    [200, 5],
+  ]);
+  const line = piste("a", "easy", [
+    [0, 0],
+    [300, 0],
+  ]);
+  const ring = ringOf(wideFeatures([narrow, line]), "a");
+  const width = (from, to) => Math.max(...ring.filter(([x]) => x >= from && x <= to).map(([, y]) => Math.abs(y)));
+  assert.ok(width(195, 215) < 8, `${width(195, 215)} m at the area`);
+  assert.ok(width(-20, 20) > 14);
+});
+
+test("two areas of one piste have no line between them, two pistes' have", () => {
+  const square = (item, x) =>
+    area(item, "easy", [
+      [x, 0],
+      [x + 100, 0],
+      [x + 100, 100],
+      [x, 100],
+    ]);
+  const joined = (features) => wideFeatures(features).map(({ properties: p }) => Boolean(p.joined));
+  assert.deepEqual(joined([square("a", 0), square("a", 100)]), [true, true]);
+  assert.deepEqual(joined([square("a", 0), square("b", 100)]), [false, false]);
+});
