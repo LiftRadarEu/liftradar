@@ -1116,10 +1116,11 @@ one colour. The base map's paths and small roads go under them, with faint copie
 browser from the tiles' runs, once the map is near zoom 13. The apps would need the same shapes, and the stripes'
 images, in a version of their own: `ski-style.json` has no place for either.
 
-A click on a lift or piste (`skiPopup` in `map.js`) says its status, or that it isn't known, and what the tiles have of it
+A click on a lift or piste (`skiPopup` in `ski-popup.js`), on the map of all resorts and on a resort's or an area's, says its status, or that it isn't known, and what the tiles have of it
 from OpenStreetMap (`skiFacts` in `ski.js`): its length where the resort gives none, a piste's grooming and lights,
-a lift's ride time, capacity, seats, heating and bubble. The resort and area pages' tooltips say the same,
-and a lift or piste pressed there is marked as one picked in the list (`pickOnMap` in `resort-map.js`), one at a time. The pointer finds
+a lift's ride time, capacity, seats, heating and bubble. On the resort and area pages
+it's also marked, as one picked in the list (`pickOnMap` in `resort-map.js`), one at a time: a lift in the accent colour, a piste as it is
+with a white edge and a glow in its colour, over the others (`ski-mark.js`). The pointer finds
 the nearest within 6 px, a finger within 14, a lift before the piste it crosses (`nearest` in `map-hit.js`).
 
 ### The apps and the checks

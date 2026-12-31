@@ -10,7 +10,10 @@ import { el } from "./dom.js";
 import { t } from "./i18n.js";
 import { nearest } from "./map-hit.js";
 import { enlargeable, inPage } from "./map-size.js";
-import { addPistes, geometryBounds, loadSki, SKI_HIT, SKI_MIN_ZOOM, skiLabel } from "./ski.js";
+import { resortPage } from "./pages.js";
+import { addPistes, geometryBounds, loadSki, SKI_HIT, SKI_MIN_ZOOM } from "./ski.js";
+import { markLayers } from "./ski-mark.js";
+import { skiPopup } from "./ski-popup.js";
 import { liftLoader, map3dLink } from "./widgets.js";
 /**
  * In show(), `slot`: where the map goes on a narrow screen while it's shown, rather than pinned; `gone`: called once it's
@@ -54,16 +57,17 @@ function halfway(line) {
   return { at: new maplibregl.LngLat(a.lng + (b.lng - a.lng) * share, a.lat + (b.lat - a.lat) * share), length };
 }
 
-// A lift or piste picked in a list, or pressed on the map: a wide glowing band under its line, which pulses as it's picked, the line itself
-// drawn again over all the others in the accent colour (on a casing), its name by it, and, from a list, the map moved onto it.
+// A lift or piste picked in a list, or pressed on the map, marked: drawn again over all the others, on a white edge and
+// a glow that pulses as it's picked. A lift in the accent colour, a piste as it is (filled, striped, dashed), the glow in
+// its own colour. With its name by it, or pressed on the map its popup, and, from a list, the map moved onto it.
 // From the features of every tile loaded (skiLayers), not those the map has in view: one picked out of view
 // wouldn't be found, and one partly in view only partly.
 /**
  * @param {import("maplibre-gl").Map} map @param {HTMLElement} container @param {() => void} whole back to all of it
+ * @param {string | null} own the page's resort, which its lifts' popups don't lead to
  * @param {{ runs: import("geojson").Feature[], lifts: import("geojson").Feature[] } | null} features
  * @returns {MapItems} its `items` empty when the lists' aren't on the map
  */
-const BAND_WIDTH = 18;
 const PULSE_MS = 1400;
 // How much of the map's own place has to be in view for the map to be there rather than pinned.
 const PLACE_SEEN = 0.6;
@@ -71,60 +75,17 @@ const PLACE_SEEN = 0.6;
 const BUTTONS_WIDTH = 50;
 // The button at its foot, with its margins.
 const ENLARGE_HEIGHT = 56;
-const NONE = keyed("");
-function pickOnMap(map, container, whole, features) {
+function pickOnMap(map, container, whole, own, features) {
   if (!features) return null;
-  const sources = ["ski-runs", "ski-lifts"].filter((id) => map.getSource(id));
   const keys = (/** @type {import("geojson").Feature} */ f) =>
     [f.properties?.item, f.properties?.sled, f.properties?.way].filter((key) => key);
   const all = () => [...features.lifts, ...features.runs];
   /** @type {Set<string>} */
   const items = new Set(all().flatMap(({ properties: p }) => [p?.item, p?.sled].filter((key) => key)));
-  const accent = cssColor("--accent");
-  const layers = [];
-  for (const id of sources) {
-    const filter = NONE;
-    const layout = { "line-cap": "round", "line-join": "round" };
-    map.addLayer(
-      {
-        id: `picked-${id}`,
-        type: "line",
-        source: id,
-        filter,
-        layout,
-        paint: { "line-color": accent, "line-width": BAND_WIDTH, "line-opacity": 0.45, "line-blur": 4 },
-      },
-      // Under the lifts and pistes themselves.
-      map.getLayer("ski-run-areas") ? "ski-run-areas" : undefined,
-    );
-    // Over them, under the names (so its own stays readable).
-    const over = map.getLayer("ski-run-names") ? "ski-run-names" : undefined;
-    map.addLayer(
-      {
-        id: `picked-${id}-casing`,
-        type: "line",
-        source: id,
-        filter,
-        layout,
-        paint: { "line-color": cssColor("--bg"), "line-width": 9 },
-      },
-      over,
-    );
-    map.addLayer(
-      {
-        id: `picked-${id}-line`,
-        type: "line",
-        source: id,
-        filter,
-        layout,
-        paint: { "line-color": accent, "line-width": 5 },
-      },
-      over,
-    );
-    layers.push(`picked-${id}`, `picked-${id}-casing`, `picked-${id}-line`);
-  }
-  const setFilter = (filter) => {
-    for (const id of layers) map.setFilter(id, filter);
+  const marks = markLayers(map);
+  const setMarked = (/** @type {string} */ key) => {
+    map.setGlobalStateProperty("marked", key);
+    for (const { id, filter } of marks) map.setFilter(id, ["all", ...filter, keyed(key)]);
   };
   const tag = new maplibregl.Popup({
     closeButton: false,
@@ -134,14 +95,24 @@ function pickOnMap(map, container, whole, features) {
     // Clear of the map's buttons on the right.
     padding: { top: 0, bottom: 0, left: 0, right: BUTTONS_WIDTH },
   });
-  // One pressed on the map says more: always over the finger, the map moved when that's cut off or under its buttons.
+  // One pressed on the map has its popup, as on the map of all resorts: always over the finger, the map moved when it's
+  // cut off or under the map's buttons.
   const card = new maplibregl.Popup({
-    closeButton: false,
     closeOnClick: false,
-    className: "map-tip picked-tip",
+    focusAfterOpen: false,
+    className: "picked-card",
+    maxWidth: "296px",
     offset: 12,
     anchor: "bottom",
   });
+  // Its × lets go of the one marked, but not when it only makes way for another.
+  let making = false;
+  const hideCard = () => {
+    making = true;
+    card.remove();
+    making = false;
+  };
+  card.on("close", () => making || letGo());
   const fit = () => {
     const tip = card.getElement().getBoundingClientRect();
     const box = container.getBoundingClientRect();
@@ -151,14 +122,14 @@ function pickOnMap(map, container, whole, features) {
     const y = over(tip.top - box.top - 8, tip.bottom - box.bottom + ENLARGE_HEIGHT);
     if (x || y) map.panBy([x, y]);
   };
-  // The band swells and settles twice as it's picked, so the eye finds it.
+  // The glow swells and settles twice as it's picked, so the eye finds it.
   let pulse = 0;
   const swell = () => {
     const start = performance.now();
     const frame = (now) => {
       const t = (now - start) / PULSE_MS;
-      const width = t >= 1 ? BAND_WIDTH : BAND_WIDTH + 14 * Math.sin(t * Math.PI * 2) ** 2;
-      for (const id of layers) if (!/-(casing|line)$/.test(id)) map.setPaintProperty(id, "line-width", width);
+      const more = t >= 1 ? 0 : 14 * Math.sin(t * Math.PI * 2) ** 2;
+      for (const { id, glow } of marks) if (glow) map.setPaintProperty(id, "line-width", glow + more);
       if (t < 1) pulse = requestAnimationFrame(frame);
     };
     cancelAnimationFrame(pulse);
@@ -170,13 +141,15 @@ function pickOnMap(map, container, whole, features) {
   const mark = (key) => {
     turn++;
     tag.remove();
-    card.remove();
-    map.setGlobalStateProperty("marked", key);
-    const lines = all().filter((f) => keys(f).includes(key));
-    // Its areas (`poly`) have the item of the line along them: only the line is drawn over, if it has one.
-    const line = lines.some((f) => f.geometry.type === "LineString");
-    setFilter(line ? ["all", keyed(key), ["==", ["geometry-type"], "LineString"]] : keyed(key));
-    return lines;
+    hideCard();
+    setMarked(key);
+    return all().filter((f) => keys(f).includes(key));
+  };
+  // The way to its resort's page, from another's or an area's.
+  const toResort = (/** @type {Record<string, any>} */ p) => {
+    if (!p.lr || !p.resort || p.lr === own) return [];
+    const [country, id] = p.lr.split("/");
+    return [el("a", { class: "action primary", href: resortPage({ country, id }) }, p.resort)];
   };
   // Pressed on the map: marked where it is, with all that's known of it. What's picked in the list is let go of, unless
   // the map is there with it, or pinned over it: it would move from under the finger. Then a press beside everything
@@ -184,19 +157,23 @@ function pickOnMap(map, container, whole, features) {
   let pressed = false;
   /** @type {(() => void) | null} */
   let listed = null;
+  const letGo = () => {
+    if (!pressed) return;
+    if (!listed) return clear();
+    pressed = false;
+    listed();
+  };
   map.on("click", (e) => {
     const f = nearest(map, SKI_HIT, e.point);
-    if (!f) {
-      if (!pressed) return;
-      if (!listed) return clear();
-      pressed = false;
-      return listed();
-    }
+    if (!f) return letGo();
     if (!moved && !pinned) clear();
     pressed = true;
     mark(keys(f)[0]);
     swell();
-    card.setLngLat(e.lngLat).setDOMContent(skiLabel(f)).addTo(map);
+    card
+      .setLngLat(e.lngLat)
+      .setDOMContent(skiPopup({ ...f.properties, resort: null }, ...toResort(f.properties)))
+      .addTo(map);
     fit();
   });
   /** @type {HTMLElement | null} */
@@ -251,10 +228,9 @@ function pickOnMap(map, container, whole, features) {
     listed = null;
     turn++;
     home();
-    setFilter(NONE);
-    map.setGlobalStateProperty("marked", "");
+    setMarked("");
     tag.remove();
-    card.remove();
+    hideCard();
     pin();
     const told = gone;
     gone = undefined;
@@ -316,8 +292,11 @@ function pickOnMap(map, container, whole, features) {
 
 // The lists' lifts and slopes on a map, the resort's or a linked area's, and its buttons: back to where it opened, and
 // the × while it's pinned. Called with the map as it opened; what it returns, with the lifts and pistes once drawn.
-/** @param {import("maplibre-gl").Map} map @param {HTMLElement} container @param {string} label the way back's */
-export function pickFromLists(map, container, label) {
+/**
+ * @param {import("maplibre-gl").Map} map @param {HTMLElement} container @param {string} label the way back's
+ * @param {string | null} own the page's resort, not on an area's
+ */
+export function pickFromLists(map, container, label, own = null) {
   /** @type {MapItems} */
   let onMap = null;
   // Back to the view the map opened at, once it has moved (zoomed, dragged, or onto a lift picked in a list),
@@ -341,9 +320,9 @@ export function pickFromLists(map, container, label) {
   map.on("moveend", () => {
     resetBox.hidden = !away();
   });
-  /** @param {Parameters<typeof pickOnMap>[3]} features */
+  /** @param {Parameters<typeof pickOnMap>[4]} features */
   return (features) => {
-    onMap = pickOnMap(map, container, () => map.jumpTo(home()), features);
+    onMap = pickOnMap(map, container, () => map.jumpTo(home()), own, features);
     mapItemsReady(onMap?.items.size ? onMap : null);
   };
 }
@@ -380,7 +359,7 @@ export async function resortMap(r, container) {
     ),
     loading,
   ]);
-  const picking = pickFromLists(map, container, t("Show the whole resort"));
+  const picking = pickFromLists(map, container, t("Show the whole resort"), resortKey(r));
   const area = ski?.resorts.get(resortKey(r));
   if (area) {
     map.addSource("area", { type: "geojson", data: area });

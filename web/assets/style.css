@@ -644,8 +644,9 @@ h1 .beta {
 .map-tip {
   pointer-events: none;
 }
-/* One name at a time: the one marked waits while another is under the mouse. */
-.maplibregl-map:has(.hover-tip) .picked-tip {
+/* One name at a time: the one marked waits while another is under the mouse, but not its popup. */
+.maplibregl-map:has(.hover-tip) .picked-tip,
+.maplibregl-map:has(.picked-card) .hover-tip {
   display: none;
 }
 .map-tip .maplibregl-popup-content {

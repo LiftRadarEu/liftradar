@@ -260,7 +260,7 @@ function skiFeatures(tile, names) {
   return { runs, lifts, stations };
 }
 
-export function skiLabel({ properties: p }) {
+function skiLabel({ properties: p }) {
   const box = el("div", {}, el("b", {}, p.name || p.kind));
   const state = SKI_STATES[p.state] ?? (statusUnknown(p) ? t("Status not known") : "");
   const said = [p.name ? p.kind : "", capitalized(state)].filter(Boolean);
@@ -278,8 +278,8 @@ export function skiLabel({ properties: p }) {
 // of the tiles in view in them. With highlight (a resort's key, or several, as a ski area's page has), those
 // resorts' are drawn strong and the others faded, and without, those of areas liftradar has no resort for are grey; names maps resort keys
 // to the names shown in the tooltips (otherwise those the tiles give); minZoom, from where they're drawn;
-// tips: false for no tooltips (the map page, where a click on the area shows the resort), "hover" for none on a tap
-// (the resort and area pages, where it marks the lift or piste: resort-map.js). The resorts'
+// tips: false for no tooltips (the map page, where a click on the area shows the resort), "hover" for the
+// name alone, and none on a tap (the resort and area pages, where a press opens its popup: resort-map.js). The resorts'
 // outlines go in the source "ski-areas" and their links in "ski-links" (the map page fills them).
 // Resolves once the tiles of the first view are drawn, with the features of every tile loaded (it grows as more load).
 // onStates: called when the statuses of a resort in view have loaded (for a legend). index: the page's, when it has
@@ -328,7 +328,9 @@ function skiLayers(
       const key = map.getGlobalState().marked;
       return key && [p.item, p.sled, p.way].includes(key);
     };
-    hoverTip(map, SKI_HIT, (f) => (marked(f) ? null : skiLabel(f)), { taps: tips !== "hover" });
+    const name = ({ properties: p }) => el("b", {}, p.name || p.ref || p.kind);
+    const label = tips === "hover" ? name : skiLabel;
+    hoverTip(map, SKI_HIT, (f) => (marked(f) ? null : label(f)), { taps: tips !== "hover" });
   }
 
   /** @type {Record<"runs" | "lifts" | "stations", any[]>} */
