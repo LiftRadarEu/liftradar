@@ -1,7 +1,7 @@
-// The pistes' shapes (web/assets/ski-wide.js): what a band does at a bend, and where it comes out of another piste.
+// The pistes' shapes (web/assets/ski-shapes.js): what a band does at a bend, and where it comes out of another piste.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { wideFeatures } from "../web/assets/ski-wide.js";
+import { wideFeatures } from "../web/assets/ski-shapes.js";
 
 // Metres east and north of a place on the equator, where a degree is as long both ways.
 const DEG = 111_320;

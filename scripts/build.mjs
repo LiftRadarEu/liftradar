@@ -258,6 +258,17 @@ const entries = [
   ),
 ];
 const imported = new Set(entries.flatMap((entry) => moduleFiles(entry)));
+// The worker no page's <script> names (ski-thread.js starts it): a file of its own, named by what's in it, as _headers
+// keeps it for a year. Before the pages' modules, so that the chunk with its name in it gets a new name with it.
+const WORKER = "ski-worker.js";
+const worker = execFileSync(esbuild, [join(out, "assets", WORKER), "--bundle", "--format=esm", "--minify"]);
+const workerName = `ski-worker-${createHash("sha256").update(worker).digest("hex").slice(0, 8)}.js`;
+writeFileSync(join(out, "assets", workerName), worker);
+rmSync(join(out, "assets", WORKER));
+const starter = join(out, "assets", "ski-thread.js");
+const starts = readFileSync(starter, "utf8");
+if (!starts.includes(`"./${WORKER}"`)) throw new Error(`ski-thread.js doesn't start ./${WORKER}`);
+writeFileSync(starter, starts.replace(`"./${WORKER}"`, `"./${workerName}"`));
 execFileSync(
   esbuild,
   [
@@ -282,7 +293,7 @@ for (const file of imported) if (!entries.includes(file)) rmSync(join(out, "asse
 // kilobytes: the unminified files stay valid.
 optional("Minifying", () => {
   const styles = files(join(out, "assets"), (f) => f.endsWith(".css"));
-  const classic = scripts.filter((path) => !imported.has(path.slice(path.lastIndexOf(sep) + 1)));
+  const classic = scripts.filter((path) => existsSync(path) && !imported.has(path.slice(path.lastIndexOf(sep) + 1)));
   execFileSync(esbuild, [...classic, ...styles, "--minify", `--outdir=${join(out, "assets")}`, "--allow-overwrite"], {
     stdio: "inherit",
   });
