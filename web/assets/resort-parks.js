@@ -36,7 +36,8 @@ export function parksCard(r) {
   // The names of those found on the map show them there.
   mapItems.then((onMap) => {
     if (!onMap) return;
-    for (const [shape, { entries }] of linkParks(parks, onMap.parks(), [r.name, ...(r.aliases ?? [])])) {
+    for (const [shape, { entries, sure }] of linkParks(parks, onMap.parks(), [r.name, ...(r.aliases ?? [])])) {
+      if (!sure) continue;
       for (const park of entries) {
         const name = names.get(park);
         const key = shape.properties.park ?? shape.properties.way;

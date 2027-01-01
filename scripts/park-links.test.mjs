@@ -141,3 +141,17 @@ test("the only one left on both, or any of several with one status", () => {
   // Not a timed course, mapped as a park.
   assert.deepEqual(statuses(["Speedmessstrecke"], [["Snowpark", "park", "open"]]), [null]);
 });
+
+test("any of several isn't one of them for sure: the card's names don't lead there", () => {
+  const list = [
+    { name: "A-Park", kind: "park", status: "closed" },
+    { name: "B-Park", kind: "park", status: "closed" },
+  ];
+  const unnamed = shape(null, 0);
+  assert.equal(linkParks(list, [unnamed]).get(unnamed).sure, false);
+  const curnius = shape("Curnius Park", 900);
+  assert.equal(
+    linkParks([{ name: "Snowpark Curnius", kind: "park", status: "open" }], [curnius]).get(curnius).sure,
+    true,
+  );
+});

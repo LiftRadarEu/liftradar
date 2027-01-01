@@ -492,8 +492,10 @@ function skiLayers(
 
   // The snow parks' statuses by their resort's list, for its popup too (`parks`): the entries that are this one, where
   // that says more than its name, or all of them where it isn't clear which is.
-  const linkLists = () => {
-    for (const [resort, report] of parkLists) {
+  const linkLists = (/** @type {Iterable<string>} */ resorts) => {
+    for (const resort of resorts) {
+      const report = parkLists.get(resort);
+      if (!report) continue;
       const list = report.snow_parks ?? [];
       const shapes = data.runs.filter((f) => isPark(f) && f.properties.lr === resort);
       const links = linkParks(list, shapes, [report.name, ...(report.aliases ?? [])]);
@@ -522,11 +524,15 @@ function skiLayers(
         .then((response) => (response.ok ? /** @type {Promise<Resort>} */ (response.json()) : null))
         .then((report) => {
           for (const sled of report?.sled_runs ?? []) sledRuns.set(`${resort}/${sled.name}`, sled);
-          if (report?.snow_parks?.length) parkLists.set(resort, report);
-          linkLists();
+          const parks = Boolean(report?.snow_parks?.length);
+          if (!report || (!parks && !report.sled_runs?.length)) return;
+          if (parks) {
+            parkLists.set(resort, report);
+            linkLists([resort]);
+          }
           data.runs.forEach(restyle);
           draw("runs");
-          if (report?.snow_parks?.length) onStates?.();
+          if (parks) onStates?.();
         })
         .catch(() => askedReports.delete(resort));
     }
@@ -565,7 +571,7 @@ function skiLayers(
       }
       if (key === "runs") {
         measure();
-        linkLists();
+        linkLists(new Set(list.filter(isPark).map((f) => f.properties.lr)));
       }
       draw(key);
     }

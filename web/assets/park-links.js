@@ -4,7 +4,7 @@
 
 /** @typedef {NonNullable<Resort["snow_parks"]>[number]} SnowPark */
 /** @typedef {"park" | "fun_slope" | "cross" | null} Kind */
-/** @typedef {{ status: "open" | "closed" | "unknown", entries: SnowPark[] }} Link */
+/** @typedef {{ status: "open" | "closed" | "unknown", entries: SnowPark[], sure: boolean }} Link */
 
 // What a name says a park is, the first that fits.
 /** @type {[Kind, RegExp][]} */
@@ -106,7 +106,7 @@ const statusOf = (/** @type {SnowPark[]} */ entries) =>
 
 /**
  * The resort's parks on the map (its ski-runs features with `use` snow_park) by its list: each one's entries there,
- * and its status by them. Left out of the answer where it isn't clear.
+ * and its status by them; not `sure` where it's any of them, which all have that status. Left out of the answer where it isn't clear.
  * @param {SnowPark[]} list @param {any[]} shapes @param {string[]} [place] the resort's names, which tell its parks not apart
  * @returns {Map<any, Link>}
  */
@@ -123,7 +123,7 @@ export function linkParks(list, shapes, place = []) {
   const free = new Set(entries);
   const link = (/** @type {typeof groups[number]} */ group, /** @type {typeof entries} */ found) => {
     const all = found.map((e) => e.entry);
-    for (const f of group.shapes) links.set(f, { status: statusOf(all), entries: all });
+    for (const f of group.shapes) links.set(f, { status: statusOf(all), entries: all, sure: true });
     left.delete(group);
     for (const e of found) free.delete(e);
   };
@@ -192,7 +192,7 @@ export function linkParks(list, shapes, place = []) {
     const theirs = g.name ? [...free].filter((e) => fits(g, e)) : entries;
     const [status, ...others] = new Set(theirs.map((e) => e.entry.status));
     if (theirs.length < 2 || others.length || status === "unknown") continue;
-    for (const f of g.shapes) links.set(f, { status, entries: theirs.map((e) => e.entry) });
+    for (const f of g.shapes) links.set(f, { status, entries: theirs.map((e) => e.entry), sure: false });
   }
   return links;
 }
