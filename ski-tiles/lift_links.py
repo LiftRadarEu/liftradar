@@ -131,11 +131,21 @@ def same_numeral(a: str | None, b: str | None) -> bool:
     return not (a and b) or arabic.get(a, a) == arabic.get(b, b)
 
 
+LETTER_CODE = re.compile(r"^\s*[A-Za-z]{1,2}\d{1,3}[.)]?\s+(?=\S)")  # the code before a name: "B3 12er Express"
+
+
 def bare_name(name: str | None) -> str:
     """A name made only of generic words, as it's written ("12er-Bahn", "12-er Bahn": "12erbahn"), when it has a
-    number: the number tells two such lifts apart. Empty for any other name."""
-    s = re.sub(r"[^a-z0-9]", "", fold(name))
+    number: the number tells two such lifts apart. Its code isn't part of it ("B3 12er Express", Saalbach's). Empty for any
+    other name."""
+    s = re.sub(r"[^a-z0-9]", "", fold(LETTER_CODE.sub("", name or "")))
     return s if not core(name)[0] and re.search(r"\d", s) and re.search(r"[a-z]{4}", s) else ""
+
+
+def altitude_name(name: str | None) -> str | None:
+    """The altitude that is a lift's or slope's whole name but for its type ("TK 3000", "Tapis 3200", "2300")."""
+    m = re.fullmatch(r"(?:(?:tk|ts|tsf|tsd|tc|tp) )?(\d{4})", core(name)[0])
+    return m.group(1) if m else None
 
 
 def names_of(name: str | None) -> list[str | None]:
@@ -182,6 +192,8 @@ def one_name_similarity(a: str | None, b: str | None) -> float:
     (ca, na), (cb, nb) = core(a), core(b)
     if not ca and not cb and bare_name(a) and bare_name(a) == bare_name(b):
         return 1.0  # Serfaus-Fiss-Ladis's "12er-Bahn" and OpenStreetMap's "12-er Bahn" (7.12.2026)
+    if (altitude := altitude_name(a)) and altitude == altitude_name(b):
+        return 1.0  # Val d'Isère's "TK 3000" and OpenStreetMap's "3000" (1.1.2027)
     if not ca or not cb or not same_numeral(na, nb):
         return 0.0
     da, db = set(re.findall(r"\d+[a-z]?", ca)), set(re.findall(r"\d+[a-z]?", cb))

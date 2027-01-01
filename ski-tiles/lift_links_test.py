@@ -5,7 +5,7 @@ python3 ski-tiles/lift_links_test.py
 
 import unittest
 
-from lift_links import score
+from lift_links import name_similarity, score
 
 
 class SameNumber(unittest.TestCase):
@@ -26,6 +26,33 @@ class SameNumber(unittest.TestCase):
     def test_unrelated_names(self):
         item = {"name": "D9 3S-Bahn", "ref": None, "type": "gondola"}
         self.assertIsNone(score(item, {"name": "Fleckalmbahn", "ref": "D9", "type": "gondola"}, "lifts"))
+
+
+class NumberNames(unittest.TestCase):
+    """Names of which only a number tells them apart."""
+
+    def test_same_number(self):
+        for item, line in (
+            ("B3 12er Express", "12er Express"),
+            ("TK 3000", "3000"),
+            ("TAPIS 3200", "3200"),
+            ("2300", "2300"),
+        ):
+            self.assertEqual(name_similarity(item, line), 1.0, item)
+
+    def test_another_number_or_a_place(self):
+        for item, line in (
+            ("B3 12er Express", "8er Express"),
+            ("TK 3000", "2300"),
+            ("Golf 1850", "1850"),
+        ):
+            self.assertLess(name_similarity(item, line), 0.6, item)
+
+    def test_another_type(self):
+        """Val d'Isère's drag lift isn't the chairlift of the same altitude."""
+        item = {"name": "TK 3000", "ref": None, "type": "drag_lift"}
+        self.assertIsNotNone(score(item, {"name": "3000", "type": "platter"}, "lifts"))
+        self.assertIsNone(score(item, {"name": "3000", "type": "chair_lift"}, "lifts"))
 
 
 if __name__ == "__main__":

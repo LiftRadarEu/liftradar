@@ -956,7 +956,9 @@ and Hochfügen) give OpenSkiData several "13"s; where a resort has two slopes wi
 length is nearer the slope's wins. A slope's number counts from its name too where OSM gives another as its `ref`
 ("10-Issental", ref 5), besides the ref, as "2-Länder-Piste" is the Kanzelwand's 12 (since 26.12.2026: 4 more slopes, in 3
 resorts, none lost). A number shared by two unrelated names doesn't count, but the same name on both sides keeps it
-even when only a lift type's digits are left of it ("D9 3S-Bahn" is "3S Bahn", ref D9), unless the section differs. The map
+even when only a lift type's digits are left of it ("D9 3S-Bahn" is "3S Bahn", ref D9), unless the section differs. A name that is only
+an altitude but for its type is compared by it ("TK 3000" is "3000"), and one that is only a number and a type without
+its code ("B3 12er Express" is "12er Express"). The map
 and resort pages load the details of the resorts in view: open lifts and pistes wide on a light edge, closed ones thin and
 dashed, lines without a known status thin and faint, and a green or red dot on each lift station ([Ski map style](#ski-map-style)), and the
 pistes as shapes ([Pistes as shapes](#pistes-as-shapes)); the map's options panel then shows a legend. Run it on built tiles
