@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { featureFilter } from "@maplibre/maplibre-gl-style-spec";
 import { withArrows } from "../web/assets/ski-arrows.js";
-import { lampPoints, withLights } from "../web/assets/ski-lit.js";
+import { lampPoints, withLights, wronglyLit } from "../web/assets/ski-lit.js";
 import { isPiste, parkFeatures, wideFeatures } from "../web/assets/ski-shapes.js";
 import { WIDE_HIT, wideStyle } from "../web/assets/ski-wide.js";
 
@@ -282,4 +282,25 @@ test("an area is lit when most of its piste's lines in it are", () => {
   assert.equal(isLit(piste("a", "easy", MAIN, { lit: true }), piste("a", "easy", short)), true);
   assert.equal(isLit(piste("a", "easy", MAIN), piste("a", "easy", short, { lit: true })), false);
   assert.equal(isLit(piste("b", "easy", MAIN, { lit: true })), false);
+});
+
+test("an area mapped as lit isn't when all its piste's lines are mapped as not", () => {
+  const of = (feature, osmLit) => ({ ...feature, osmLit });
+  const square = [
+    [0, 0],
+    [100, 0],
+    [100, 100],
+  ];
+  const lit = of(area("a", "easy", square), true);
+  const line = (osmLit, item = "a") => of(piste(item, "easy", MAIN), osmLit);
+  assert.deepEqual(wronglyLit([lit, line(false), line(false)]), [lit]);
+  for (const lines of [
+    [],
+    [line(undefined)],
+    [line(false), line(undefined)],
+    [line(false), line(true)],
+    [line(false, "b")],
+  ])
+    assert.deepEqual(wronglyLit([lit, ...lines]), []);
+  assert.deepEqual(wronglyLit([of(area("a", "easy", square), undefined), line(false)]), []);
 });
