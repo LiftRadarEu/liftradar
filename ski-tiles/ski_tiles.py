@@ -249,13 +249,21 @@ KEEP = {"sources", "skiAreas", "status", "difficultyConvention"} | set(LIFT_FIEL
 
 
 def extra_railways(lifts: list) -> list[dict]:
-    """The railways OpenSkiData leaves out (extra_railways.py makes the file), but for one it has by now."""
-    tracks = [f["_geom"] for f in lifts if f["properties"].get("liftType") == "railway"]
-    tree = shapely.STRtree([t.interpolate(0.5, normalized=True) for t in tracks])
+    """The railways OpenSkiData leaves out (extra_railways.py makes the file), but for one it has most of by now."""
+    near = ON_LIFT_M / M_PER_DEG
+    tracks = [
+        f["_geom"]
+        for f in lifts
+        if f["properties"].get("liftType") in ("railway", "funicular") and f["properties"].get("status") == "operating"
+    ]
+    tree = shapely.STRtree(tracks)
     kept = []
     for f in json.loads(EXTRA_RAILWAYS.read_text(encoding="utf-8"))["features"]:
         line = shape(f["geometry"])
-        if len(tree.query(line, predicate="dwithin", distance=ON_LIFT_M / M_PER_DEG)):
+        beside = shapely.union_all(
+            [tracks[i].buffer(near) for i in tree.query(line, predicate="dwithin", distance=near)]
+        )
+        if line.intersection(beside).length > line.length / 2:
             print(f"extra_railways.py: {f['properties']['name']!r} left out, OpenSkiData has its track now")
         else:
             kept.append(f)

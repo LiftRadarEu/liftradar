@@ -4,6 +4,8 @@ python3 ski-tiles/two_way_test.py
 """
 
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from two_way import mark
 
@@ -59,6 +61,12 @@ class TwoWay(unittest.TestCase):
     def test_a_train(self):
         """Always, with pistes down beside it too (the Gornergrat Bahn)."""
         self.assertEqual(self.marked([lift(BOTTOM, TOP, kind="railway")], [piste(TOP, BOTTOM)]), [True])
+
+    def test_overridden(self):
+        """ski_overrides.json's "no" goes before every rule, the trains' too."""
+        train = lift(BOTTOM, TOP, kind="railway", osm="way/1")
+        with mock.patch.object(Path, "read_text", return_value='{"two_way": {"no": {"way/1": "A"}}}'):
+            self.assertEqual(self.marked([train]), [False])
 
     def test_short(self):
         self.assertEqual(self.marked([lift(BOTTOM, [12.0, 47.001, 1250])]), [False])
