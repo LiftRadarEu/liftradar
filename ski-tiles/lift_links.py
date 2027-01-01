@@ -950,6 +950,9 @@ def lengths(
     for resort, types in by_resort({"lifts": lines.get("lifts", {})}, line_type).items():
         if types["lifts"]:
             out.setdefault(resort, {"lifts": {}, "slopes": {}})["lift_types"] = types["lifts"]
+    for resort, seats in by_resort({"lifts": lines.get("lifts", {})}, line_seats).items():
+        if seats["lifts"]:
+            out.setdefault(resort, {"lifts": {}, "slopes": {}})["lift_seats"] = seats["lifts"]
     for resort, lit in by_resort({"slopes": lines.get("slopes", {})}, is_lit).items():
         if lit["slopes"] and resort in out:
             out[resort]["lit"] = sorted(lit["slopes"])
@@ -965,16 +968,29 @@ def is_lit(fs: list[dict]) -> bool | None:
 
 
 def line_type(fs: list[dict]) -> str | None:
-    """OpenSkiData's type of a linked lift's lines (`liftType`: chair_lift, platter, magic_carpet, ...), for the
-    sources that give no type: the one most of its length has, None when its sections differ by halves or have none."""
-    by_type: dict[str, float] = defaultdict(float)
+    """OpenSkiData's type of a linked lift's lines (`liftType`: chair_lift, platter, magic_carpet, ...), as its sources
+    give none or a broader one: the one most of its length has, None when its sections differ by halves or have none."""
+    return of_most(fs, "type")
+
+
+def line_seats(fs: list[dict]) -> int | None:
+    """The people per chair or cabin of a linked lift's lines (`occupancy`), of those of its type (`line_type`); None as
+    its type."""
+    kind = line_type(fs)
+    seats = of_most([f for f in fs if kind and f.get("type") == kind], "occupancy")
+    return int(seats) if isinstance(seats, int | float) and seats >= 1 else None
+
+
+def of_most(fs: list[dict], field: str):
+    """The value of `field` most of the lines' length has, of those with one; None when they differ by halves."""
+    by_value: dict = defaultdict(float)
     for f in fs:
-        if f.get("type"):
-            by_type[f["type"]] += line_metres(f["c"])
-    if not by_type:
+        if f.get(field):
+            by_value[f[field]] += line_metres(f["c"])
+    if not by_value:
         return None
-    best = max(by_type, key=by_type.__getitem__)
-    return best if by_type[best] > sum(by_type.values()) / 2 else None
+    best = max(by_value, key=by_value.__getitem__)
+    return best if by_value[best] > sum(by_value.values()) / 2 else None
 
 
 def item_ends(lines: dict, full: dict[int, list] | None = None) -> dict:
@@ -1269,8 +1285,12 @@ def length_summary(measured: dict) -> str:
     lifts = sum(len(r["lifts"]) for r in measured.values())
     slopes = sum(len(r["slopes"]) for r in measured.values())
     types = sum(len(r.get("lift_types", {})) for r in measured.values())
+    seats = sum(len(r.get("lift_seats", {})) for r in measured.values())
     lit = sum(len(r.get("lit", [])) for r in measured.values())
-    return f"measured {lifts} lifts and {slopes} slopes on the map, the type of {types} lifts; {lit} slopes are lit"
+    return (
+        f"measured {lifts} lifts and {slopes} slopes on the map, the type of {types} lifts and the seats of {seats}; "
+        f"{lit} slopes are lit"
+    )
 
 
 def main() -> None:

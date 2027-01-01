@@ -809,9 +809,16 @@ button.on-map[aria-pressed="true"] {
 .item:disabled {
   cursor: default;
 }
-.item .name {
+.item .what {
+  display: grid;
   flex: 1;
   min-width: 0;
+}
+/* Under a lift's name: its type and seats on the map. */
+.item .as {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 400;
 }
 .item .diff {
   flex: none;

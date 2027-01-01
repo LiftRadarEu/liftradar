@@ -12,17 +12,9 @@ import { loadGroups, loadIndex, resortKey, SKI_URL, TERRAIN_URL } from "./data.j
 import { el } from "./dom.js";
 import { pair } from "./format.js";
 import { countryName, LANG, t } from "./i18n.js";
+import { SKI_LIFT_TYPES } from "./lifts.js";
 import { areaPage, canonicalTo, resortPage } from "./pages.js";
-import {
-  addPistes,
-  geometryBounds,
-  loadSki,
-  SKI_DIFFICULTIES,
-  SKI_LIFT_TYPES,
-  SKI_STATES,
-  skiPoint,
-  tileOf,
-} from "./ski.js";
+import { addPistes, geometryBounds, loadSki, SKI_DIFFICULTIES, SKI_STATES, skiPoint, tileOf } from "./ski.js";
 import { areaStatus, openTotals, STATUS_COLORS, STATUS_LABELS, statusKey } from "./status.js";
 import { liftLoader, updatedText } from "./widgets.js";
 // The header's pin ("My region"), on every page.

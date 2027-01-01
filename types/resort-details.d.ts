@@ -52,6 +52,14 @@ export type MapBottomM = (number | null)
  * Its highest point (m) of its lines on the map: OpenSkiData's elevations (© OpenStreetMap contributors, ODbL), from liftradar's weekly ski tiles, where they're matched to it
  */
 export type MapTopM = (number | null)
+/**
+ * Its type on the map, often finer than `type` (a drag lift's `t-bar`, `platter` or `rope_tow`): OpenSkiData's (© OpenStreetMap contributors, ODbL), from liftradar's weekly ski tiles, where they're matched to it. Null too where it's another kind of lift than `type`, which goes first
+ */
+export type MapType = (("chair_lift" | "gondola" | "cable_car" | "mixed_lift" | "funicular" | "railway" | "t-bar" | "j-bar" | "platter" | "drag_lift" | "rope_tow" | "magic_carpet") | null)
+/**
+ * People per chair or cabin, as `map_type` from the map; only chairlifts, gondolas and cable cars
+ */
+export type MapSeats = (number | null)
 export type Lat = number
 export type Lon = number
 /**
@@ -143,6 +151,8 @@ bottom_m: BottomM
 top_m: TopM
 map_bottom_m: MapBottomM
 map_top_m: MapTopM
+map_type: MapType
+map_seats: MapSeats
 /**
  * Where its stations are, as the source places them (Dolomiti Superski and South Tyrol's LTS, on the Open Data Hub); left out when the source's points don't fit the lift (both one point, one point for several lifts, or not as far apart as its length). The weekly ski tiles match the lift to the map by them
  */
