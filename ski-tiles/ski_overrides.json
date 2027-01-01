@@ -1,5 +1,5 @@
 {
-  "about": "Fixes to how ski_resorts.py gives OpenSkiData's ski areas to liftradar's resorts (DEVELOPMENT.md, 'Ski tiles'). An area is named by an OSM id of its sources, its Wikidata id, or its exact name in OpenSkiData. claims: areas a resort also takes. ignore: areas it doesn't take. points: [lon, lat] used instead of the resort's location when an area shared by several resorts is split between them (the sector's ski area rather than its village). features: OSM ids of single lifts and runs a resort takes, for one OpenSkiData puts in the wrong area. clip: [west, south, east, north] a resort's lifts and runs must lie in, for a resort that is only part of its OpenSkiData area. railways: the two stations ([lon, lat], OpenStreetMap's) of a railway in a resort's list of lifts, by its name there, for the track between them (lift_links.py).",
+  "about": "Fixes to how ski_resorts.py gives OpenSkiData's ski areas to liftradar's resorts (DEVELOPMENT.md, 'Ski tiles'). An area is named by an OSM id of its sources, its Wikidata id, or its exact name in OpenSkiData. claims: areas a resort also takes. ignore: areas it doesn't take. points: [lon, lat] used instead of the resort's location when an area shared by several resorts is split between them (the sector's ski area rather than its village). features: OSM ids of single lifts and runs a resort takes, for one OpenSkiData puts in the wrong area. clip: [west, south, east, north] a resort's lifts and runs must lie in, for a resort that is only part of its OpenSkiData area. railways: the two stations ([lon, lat], OpenStreetMap's) of a railway in a resort's list of lifts, by its name there, for the track between them (lift_links.py). two_way: lifts two_way.py gets wrong, OSM id to name: yes for one people ride both ways, no for one that only goes up.",
   "claims": {
     "ch/goldingen": [
       "Atzmännig"
@@ -249,5 +249,9 @@
     "de/zugspitze": {
       "Zahnradbahn": [[10.99387, 47.45637], [10.98063, 47.41375]]
     }
+  },
+  "two_way": {
+    "yes": {},
+    "no": {}
   }
 }

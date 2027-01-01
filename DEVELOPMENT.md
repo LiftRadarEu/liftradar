@@ -914,8 +914,8 @@ once a day; its own vector tiles may not be used directly.
   third of the files, and the site is limited to 20,000). `areas`: the OpenSkiData areas touching the tile (`name`, `lr`: the liftradar
   resort most of its lifts belong to, `osm`, `wd`, `p`: a point in it, `outline`). `lifts`: all but
   proposed, planned and under construction (disused and abandoned ones stay, for old tracks), with
-  `type`, `name`, `ref`, `status`, `capacity`, `duration`, `occupancy`, `heating`, `bubble`, `tunnel`, `osm`,
-  `lr`, `item` (experimental: the lift in a resort's details file, `<country>/<id>/<item id>`, for its
+  `type`, `name`, `ref`, `status`, `capacity`, `duration`, `occupancy`, `heating`, `bubble`, `tunnel`,
+  `two_way` (people ride it both ways; see below), `osm`, `lr`, `item` (experimental: the lift in a resort's details file, `<country>/<id>/<item id>`, for its
   status; see below), `areas` (indexes in this tile's `areas`) and `c`, the line simplified to 5 m as
   `[lon, lat, elevation]`. `runs`: every piste and trail, with `uses` (downhill, nordic, skitour,
   sled…), `difficulty`, `conv` (the colour convention when not European: `north_america`, `japan`),
@@ -982,6 +982,13 @@ least two thirds of the metres of piste lines in the area and half as long there
 name or number, which can be a neighbouring resort's piste (Kotelnica's closed 2c was drawn open). On
 27.12.2026 that gave 3,411 more areas an item (1,951 of 8,656 had one) and another to 79, 20 of them with another
 status.
+
+A lift people ride both ways has `two_way` (`ski-tiles/two_way.py`, since 1.1.2027): one with no way down the pistes from its
+top station to its bottom one (KitzSki's 3S-Bahn, Saalbach's Reckmoos Nord I, a gondola up from a village without a run
+back), or nearly level (under 5%). Only lifts of 200 m or more, with cabins or on rails, that OpenStreetMap doesn't say
+go one way, and chairlifts it says go both; a funicular's or railway's pieces as one. OpenStreetMap's `oneway=no` alone
+isn't enough: half the gondolas have it. A gap between two pistes on the map can look like no way down: list a lift it
+gets wrong by its OSM id in `two_way` of `ski_overrides.json`, under `yes` or `no`, with its name.
 
 Sledge runs are matched by `ski-tiles/sled_links.py`, to the `sled_runs` of the resorts' own files, which `ski.yml`
 downloads too: by name without the words for a sledge run, number and length, or as the only run of both. A stretch two
@@ -1164,7 +1171,7 @@ browser from the tiles' runs, once the map is near zoom 13. On the same maps a l
 the apps' stays white, and only an open one's), and from zoom 12 small arrows say which way each goes (`assets/ski-arrows.js`): a piste's
 chevrons the way its line is drawn, as OpenStreetMap has it, and where it's drawn as a shape across all of it, in a shade of its colour
 (`arrowFeatures` in `assets/ski-chevrons.js`), a lift's arrowheads up, its line turned by its stations' heights where
-it's drawn down. The apps would need the same shapes, and the stripes'
+it's drawn down, or both ways (`two_way`). The apps would need the same shapes, and the stripes'
 images, in a version of their own: `ski-style.json` has no place for either.
 
 A piste or snow park with lights has a yellow frame with a dark rim under its shape from zoom 13, and from 14 a lamp halfway
