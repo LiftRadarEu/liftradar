@@ -110,11 +110,13 @@ export function skiFacts(p) {
     p.use === "downhill" && GROOMING[p.grooming],
     p.lit && t("Lit|a piste"),
     p.heating && t("Heated seats"),
-    p.bubble && t("Weather bubble"),
+    // Of chairs only, as on the resort pages: on a gondola the map's tag says nothing.
+    p.bubble && CHAIRS.includes(p.type) && t("Weather bubble"),
   ].filter(Boolean);
   const osm = values.length > before || notes.length > 0 || Boolean(!p.length_m && !p.map_length_m && p.osm_length_m);
   return { values, notes, osm };
 }
+const CHAIRS = ["chair_lift", "mixed_lift"];
 const SEATED = ["chair_lift", "gondola", "cable_car", "mixed_lift"];
 const GROOMING = {
   classic: t("Groomed"),
