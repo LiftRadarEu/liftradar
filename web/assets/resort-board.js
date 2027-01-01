@@ -167,16 +167,20 @@ const FROM_MAP_NOTE = () =>
     "The resort doesn't list its lifts. These are from OpenStreetMap: some may be missing, and it doesn't say if they run.",
   );
 
-// A lift's type on the map where it says more than the resort's ("T-bar" of a drag lift), and its seats there.
+// A lift's type on the map where it says more than the resort's ("T-bar" of a drag lift), and its seats there,
+// with a bubble or heated where the map says so (`false` is said, `null` isn't known: neither is shown).
 // `?? null`: a details file from before they were added hasn't them.
 /** @param {DetailsLift | DetailsSlope} item */
 function onMapAs(item) {
   if (!("type" in item)) return [];
   const type = SKI_LIFT_TYPES[item.map_type ?? ""] ?? null;
   const seats = item.map_seats ?? null;
-  return [type === LIFT_TYPE[item.type] ? null : type, seats === null ? null : t("{n} seats", { n: seats })].filter(
-    (fact) => fact !== null,
-  );
+  return [
+    type === LIFT_TYPE[item.type] ? null : type,
+    seats === null ? null : t("{n} seats", { n: seats }),
+    item.map_bubble ? t("Weather bubble") : null,
+    item.map_heating ? t("Heated seats") : null,
+  ].filter((fact) => fact !== null);
 }
 
 // What only a press shows of a lift: how many it carries, and its stations' heights.

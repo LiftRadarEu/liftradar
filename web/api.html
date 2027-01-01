@@ -423,8 +423,9 @@
     on the resort's map), <code>type</code>, <code>status</code>, length, capacity per hour and the elevations of the
     stations; <code>slopes</code> a <code>difficulty</code>, the <code>colour</code> on the map, <code>status</code> and
     length. A <code>status</code> is <code>open</code>, <code>closed</code>, <code>preparation</code> or <code>unknown</code>.
-    The <code>map_…</code> values are from OpenSkiData's map (ODbL), a lift's <code>map_type</code> and
-    <code>map_seats</code> (people per chair or cabin) among them, and <code>bottom</code> and <code>top</code>
+    The <code>map_…</code> values are from OpenSkiData's map (ODbL), a lift's <code>map_type</code>,
+    <code>map_seats</code> (people per chair or cabin), <code>map_bubble</code> (a weather bubble) and
+    <code>map_heating</code> (heated seats) among them, and <code>bottom</code> and <code>top</code>
     are the ski area's lowest and highest points. Most other resorts have the file too, with only <code>bottom</code> and
     <code>top</code>, and <code>lifts</code> and <code>slopes</code> <code>null</code>. The index has each resort's
     <code>details</code> as well: to read the lists of many resorts, ask only for the files it names. With
@@ -438,7 +439,7 @@
     { "id": "L_60513", "ref": null, "name": "2er Gefrorene Wand 3b", "type": "chairlift", "status": "closed",
       "length_m": 840, "map_length_m": 850, "capacity_per_hour": 1110,
       "bottom_m": 2972, "top_m": 3248, "map_bottom_m": 2966, "map_top_m": 3245,
-      "map_type": "chair_lift", "map_seats": 2 }
+      "map_type": "chair_lift", "map_seats": 2, "map_bubble": false, "map_heating": null }
   ],
   "slopes": [
     { "id": "R_60543", "ref": null, "name": "9 Olperer 1", "difficulty": "easy", "colour": null, "status": "open",

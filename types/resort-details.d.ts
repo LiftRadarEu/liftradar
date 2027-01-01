@@ -60,6 +60,14 @@ export type MapType = (("chair_lift" | "gondola" | "cable_car" | "mixed_lift" | 
  * People per chair or cabin, as `map_type` from the map; only chairlifts, gondolas and cable cars
  */
 export type MapSeats = (number | null)
+/**
+ * Whether its chairs have a weather bubble, as `map_type` from the map; only chairlifts. Null when it doesn't say
+ */
+export type MapBubble = (boolean | null)
+/**
+ * Whether its seats are heated, as `map_type` from the map; only chairlifts, gondolas and cable cars. Null when it doesn't say
+ */
+export type MapHeating = (boolean | null)
 export type Lat = number
 export type Lon = number
 /**
@@ -153,6 +161,8 @@ map_bottom_m: MapBottomM
 map_top_m: MapTopM
 map_type: MapType
 map_seats: MapSeats
+map_bubble: MapBubble
+map_heating: MapHeating
 /**
  * Where its stations are, as the source places them (Dolomiti Superski and South Tyrol's LTS, on the Open Data Hub); left out when the source's points don't fit the lift (both one point, one point for several lifts, or not as far apart as its length). The weekly ski tiles match the lift to the map by them
  */

@@ -953,6 +953,11 @@ def lengths(
     for resort, seats in by_resort({"lifts": lines.get("lifts", {})}, line_seats).items():
         if seats["lifts"]:
             out.setdefault(resort, {"lifts": {}, "slopes": {}})["lift_seats"] = seats["lifts"]
+    for field in ("bubble", "heating"):
+        found = by_resort({"lifts": lines.get("lifts", {})}, lambda fs, field=field: of_type(fs, field))
+        for resort, has in found.items():
+            if has["lifts"]:
+                out.setdefault(resort, {"lifts": {}, "slopes": {}})[f"lift_{field}"] = has["lifts"]
     for resort, lit in by_resort({"slopes": lines.get("slopes", {})}, is_lit).items():
         if lit["slopes"] and resort in out:
             out[resort]["lit"] = sorted(lit["slopes"])
@@ -976,16 +981,22 @@ def line_type(fs: list[dict]) -> str | None:
 def line_seats(fs: list[dict]) -> int | None:
     """The people per chair or cabin of a linked lift's lines (`occupancy`), of those of its type (`line_type`); None as
     its type."""
-    kind = line_type(fs)
-    seats = of_most([f for f in fs if kind and f.get("type") == kind], "occupancy")
+    seats = of_type(fs, "occupancy")
     return int(seats) if isinstance(seats, int | float) and seats >= 1 else None
+
+
+def of_type(fs: list[dict], field: str):
+    """`of_most` of a linked lift's lines of its type (`line_type`): a lift's `bubble` and `heating` (true, false, or
+    None when the map doesn't say). None as its type."""
+    kind = line_type(fs)
+    return of_most([f for f in fs if kind and f.get("type") == kind], field)
 
 
 def of_most(fs: list[dict], field: str):
     """The value of `field` most of the lines' length has, of those with one; None when they differ by halves."""
     by_value: dict = defaultdict(float)
     for f in fs:
-        if f.get(field):
+        if f.get(field) not in (None, ""):
             by_value[f[field]] += line_metres(f["c"])
     if not by_value:
         return None
@@ -1286,9 +1297,12 @@ def length_summary(measured: dict) -> str:
     slopes = sum(len(r["slopes"]) for r in measured.values())
     types = sum(len(r.get("lift_types", {})) for r in measured.values())
     seats = sum(len(r.get("lift_seats", {})) for r in measured.values())
+    bubbles = sum(sum(r.get("lift_bubble", {}).values()) for r in measured.values())
+    heated = sum(sum(r.get("lift_heating", {}).values()) for r in measured.values())
     lit = sum(len(r.get("lit", [])) for r in measured.values())
     return (
         f"measured {lifts} lifts and {slopes} slopes on the map, the type of {types} lifts and the seats of {seats}; "
+        f"{bubbles} have a bubble and {heated} heated seats; "
         f"{lit} slopes are lit"
     )
 
