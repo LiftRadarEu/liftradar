@@ -9,12 +9,14 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from lift_links import (
+    along_track,
     join_funiculars,
     line_metres,
     link,
     link_funicular,
     link_items,
     link_plain_funicular,
+    link_railways,
     name_similarity,
     one_track,
     score,
@@ -204,6 +206,49 @@ class Funiculars(unittest.TestCase):
         self.assertEqual({f.get("item") for f in (main, loop, after)}, {"x"})
         self.assertEqual(one_track([loop, after, main]), [main, after])
         self.assertGreater(line_metres(loop["c"]), 100)
+
+
+class Railways(unittest.TestCase):
+    """Rack railways, nameless on the map and in dozens of pieces (Wengen's, 1.1.2027)."""
+
+    def track(self, way, *c, **more):
+        return {"type": "railway", "osm": f"way/{way}", "lr": "ch/a", "c": [list(p) for p in c], **more}
+
+    def setUp(self):
+        """Lauterbrunnen (0), Wengen's passing loop (1, 2), Kleine Scheidegg (3) and on down to Grindelwald (4), with a
+        branch up to the Eigergletscher (5)."""
+        wengen, above, top = (7.920, 46.605), (7.924, 46.605), (7.960, 46.585)
+        self.tracks = [
+            self.track(0, (7.908, 46.598), wengen),
+            self.track(1, wengen, above),
+            self.track(2, wengen, (7.922, 46.60505), above),
+            self.track(3, above, top),
+            self.track(4, (8.033, 46.624), top),
+            self.track(5, top, (7.975, 46.575)),
+        ]
+        self.stations = {"Up": [[7.908, 46.598], [7.9605, 46.5852]], "Down": [[8.033, 46.624], [7.9605, 46.5852]]}
+        self.items = [{"id": "up", "name": "Up", "type": "railway"}, {"id": "down", "name": "Down", "type": "railway"}]
+
+    def test_each_between_its_stations(self):
+        again = dict(self.tracks[3])  # in a second tile
+        done = set()
+        link_railways(self.items, [*self.tracks, again], "ch/a", done, self.stations)
+        self.assertEqual([f.get("item") for f in self.tracks], ["ch/a/up"] * 4 + ["ch/a/down", None])
+        self.assertEqual((again["item"], done), ("ch/a/up", {0, 1}))
+        # The passing loop isn't counted twice.
+        self.assertEqual(len(one_track(self.tracks[:4])), 3)
+
+    def test_a_gap(self):
+        """With a piece missing, or a station away from the track, nothing is a guess."""
+        self.assertEqual(along_track([self.tracks[0], self.tracks[3]], *self.stations["Up"]), [])
+        self.assertEqual(along_track(self.tracks, [7.9, 46.7], [7.96, 46.585]), [])
+
+    def test_not_a_carpet(self):
+        """Sudelfeld's 150 m carpet isn't a piece of the Wendelsteinbahn of that length."""
+        item = {"name": "N Kinderland", "ref": None, "type": "carpet", "length_m": 150}
+        line = self.track(6, (12.01509, 47.70285, 1670), (12.01409, 47.70209, 1708), name="Wendelsteinbahn")
+        line["c"] = [[12.01509, 47.70285, 1670], [12.0142, 47.7017, 1708]]
+        self.assertIsNone(score(item, line, "lifts"))
 
 
 if __name__ == "__main__":

@@ -950,7 +950,12 @@ one has its name (both since 26.12.2026: 69 more lifts, in 18 resorts, none lost
 pieces take its item too, those of the same name that meet it (Val d'Isère's Funival: the track was linked, its tunnel
 not; 14 resorts had one linked in part), and one the list only calls "FUNICULAIRE" or "Standseilbahn" is the resort's
 longest (Les Arcs, Les 2 Alpes, Seefeld). Parsenn's two sections, of one name in OSM, go by
-their `ref` from the bottom up. A passing loop's second track isn't counted in its length. A lift's code is
+their `ref` from the bottom up. A passing loop's second track isn't counted in its length. A railway the map has in dozens of pieces, nameless or of one name
+for several of the list's sections (Wengen's, the Zugspitzbahn), takes the track between its two stations, which
+`ski_overrides.json` has by its name in the list (`railways`); the build says when it finds none. Only a railway,
+metro or funicular in the list is linked to a railway's track. OpenSkiData has only the railways that OpenStreetMap
+counts to a ski area (a `site=piste` relation), so Zermatt's Gornergrat, Villars' and Chamonix' Montenvers aren't on the
+map. A lift's code is
 the same with a hyphen or a name after it: "BX-1" is "BX1", "K1 - Koljevka" is "K1". A resort's
 own lines go to its own list first, and a neighbour's list (SkiWelt's map also shows KitzSki's lifts, without a
 status) gets only those left unlinked, and only its items with a known status. A slope's OSM segments with one name
