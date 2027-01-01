@@ -229,6 +229,7 @@ function skiFeatures(tile, names) {
       ref: lift.ref,
       status: lift.status,
       tunnel: lift.tunnel,
+      two_way: lift.two_way,
       lr: lift.lr,
       item: lift.item,
       way: lift.osm,

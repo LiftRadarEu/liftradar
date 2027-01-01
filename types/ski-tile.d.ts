@@ -70,6 +70,10 @@ bubble?: boolean
  * The lift runs in a tunnel.
  */
 tunnel?: boolean
+/**
+ * True for a lift people ride both ways: one with no piste from its top to its bottom, or nearly level. Worked out (ski-tiles/two_way.py), so it can be wrong; missing for the others.
+ */
+two_way?: true
 osm?: string
 /**
  * liftradar resort, <country>/<id>.
