@@ -56,6 +56,10 @@ class TwoWay(unittest.TestCase):
         ):
             self.assertEqual(self.marked([lift(BOTTOM, TOP, kind=kind)], oneway=oneway), [both], kind)
 
+    def test_a_train(self):
+        """Always, with pistes down beside it too (the Gornergrat Bahn)."""
+        self.assertEqual(self.marked([lift(BOTTOM, TOP, kind="railway")], [piste(TOP, BOTTOM)]), [True])
+
     def test_short(self):
         self.assertEqual(self.marked([lift(BOTTOM, [12.0, 47.001, 1250])]), [False])
 

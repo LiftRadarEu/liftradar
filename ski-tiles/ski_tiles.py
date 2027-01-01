@@ -41,6 +41,7 @@ from shapely.geometry import box, shape
 ZOOM = 10
 VERSION = 1
 SCHEMA = Path(__file__).with_name("ski-tile.schema.json")
+EXTRA_RAILWAYS = Path(__file__).with_name("extra_railways.geojson")
 ATTRIBUTION = "Data from OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors (ODbL), Skimap.org, Who's On First, © Mapterhorn"
 # Lifts and runs that were never built aren't in the tiles; disused and abandoned ones stay, as an
 # old GPX track may have used them.
@@ -247,6 +248,20 @@ RUN_FIELDS |= {"lit": "lit", "oneway": "oneway", "gladed": "gladed", "patrolled"
 KEEP = {"sources", "skiAreas", "status", "difficultyConvention"} | set(LIFT_FIELDS) | set(RUN_FIELDS)
 
 
+def extra_railways(lifts: list) -> list[dict]:
+    """The railways OpenSkiData leaves out (extra_railways.py makes the file), but for one it has by now."""
+    tracks = [f["_geom"] for f in lifts if f["properties"].get("liftType") == "railway"]
+    tree = shapely.STRtree([t.interpolate(0.5, normalized=True) for t in tracks])
+    kept = []
+    for f in json.loads(EXTRA_RAILWAYS.read_text(encoding="utf-8"))["features"]:
+        line = shape(f["geometry"])
+        if len(tree.query(line, predicate="dwithin", distance=ON_LIFT_M / M_PER_DEG)):
+            print(f"extra_railways.py: {f['properties']['name']!r} left out, OpenSkiData has its track now")
+        else:
+            kept.append(f)
+    return kept
+
+
 def build(args) -> dict:
     with open(args.index, encoding="utf-8") as f:
         resorts = json.load(f)["resorts"]
@@ -278,6 +293,9 @@ def build(args) -> dict:
             continue
         f["_coords"] = f["geometry"]["coordinates"]
         lifts.append(prepare(f))
+    for f in extra_railways(lifts):
+        f["_coords"] = f["geometry"]["coordinates"]
+        lifts.append(prepare(f))
     runs = []
     for f in load(args.runs, KEEP):
         if f["properties"].get("status") in SKIPPED_STATUS or f["geometry"]["type"] not in ("LineString", "Polygon"):
@@ -287,6 +305,7 @@ def build(args) -> dict:
     print(f"{cut} runs from route relations cut where they ride a lift")
 
     lift_lr, run_lr = ski_resorts.assign(resorts, areas, lifts, runs)
+    lift_lr |= {i: k for i, f in enumerate(lifts) if (k := f["properties"].get("resort")) in by_key}
     features = ski_resorts.outlines(resorts, lifts, runs, lift_lr, run_lr, areas)
 
     # An OpenSkiData area's liftradar resort: the one most of its lifts belong to.

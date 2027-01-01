@@ -16,6 +16,7 @@ on:
       - ski-tiles/lift_links.py
       - ski-tiles/sled_links.py
       - ski-tiles/two_way.py
+      - ski-tiles/extra_railways.geojson
       - ski-tiles/ski_overrides.json
       - ski-tiles/ski-tile.schema.json
       - ski-tiles/wrangler.jsonc

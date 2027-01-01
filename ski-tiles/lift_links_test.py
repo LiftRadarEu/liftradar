@@ -110,6 +110,38 @@ class Namesakes(unittest.TestCase):
             self.assertEqual([f["item"] for f in runs], [f"fr/queyras/{i}" for i in range(12)])
 
 
+class ExtraRailways(unittest.TestCase):
+    """extra_railways.geojson's lines go to their sections of the resort's list."""
+
+    def test_sections(self):
+        names = {
+            "ch/zermatt": [
+                "N1 • Zermatt - Riffelalp",
+                "N2 • Riffelalp - Riffelberg",
+                "N3 • Riffelberg - Rotenboden",
+                "N4 • Rotenboden - Gornergrat",
+            ],
+            "ch/villars": ["BVB Villars - Col de Soud", "BVB Col de Soud - Bretaye"],
+            "fr/chamonix": ["TRAIN MONTENVERS MER DE GLACE"],
+            "at/serfaus-fiss-ladis": ["U-Bahn Serfaus"],
+        }
+        features = json.loads(Path(__file__).with_name("extra_railways.geojson").read_text(encoding="utf-8"))[
+            "features"
+        ]
+        for key, listed in names.items():
+            kind = "metro" if "U-Bahn" in listed[0] else "railway"
+            items = [{"id": n, "name": n, "ref": None, "type": kind, "status": "open"} for n in listed]
+            lines = [
+                {"type": "railway", "name": f["properties"]["name"], "lr": key, "c": f["geometry"]["coordinates"]}
+                for f in features
+                if f["properties"]["resort"] == key
+            ]
+            link_items(items, lines[::-1], "lifts", key, {key}, False, set())
+            self.assertEqual([f.get("item") for f in lines], [f"{key}/{n}" for n in listed])
+            for f in lines:
+                self.assertLess(f["c"][0][2], f["c"][-1][2], f["name"])
+
+
 class Funiculars(unittest.TestCase):
     """Funiculars OSM has in pieces, one line for the track and another for the tunnel (1.1.2027)."""
 

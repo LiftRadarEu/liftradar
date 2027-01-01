@@ -5,8 +5,8 @@ A lift with no piste from its top to its bottom has to carry people down too: a 
 whose ends are often joined by a roundabout way (the Auenfeldjet between Warth and Lech). OpenStreetMap's `oneway` is
 no help alone: it says "no" of half the gondolas, as they'd take one down, and nothing of the Vanoise Express.
 
-Only lifts with cabins, unless OpenStreetMap says one way; a chairlift only when it says both. ski_overrides.json's
-"two_way" has the ones this gets wrong.
+A train always runs both ways. Otherwise only lifts with cabins, unless OpenStreetMap says one way; a chairlift only
+when it says both. ski_overrides.json's "two_way" has the ones this gets wrong.
 """
 
 from __future__ import annotations
@@ -20,7 +20,7 @@ from pathlib import Path
 from lift_links import line_metres, meet
 
 OVERRIDES = Path(__file__).with_name("ski_overrides.json")
-CABINS = {"gondola", "cable_car", "funicular", "railway", "mixed_lift"}
+CABINS = {"gondola", "cable_car", "funicular", "mixed_lift"}
 RAILS = {"funicular", "railway"}  # OpenStreetMap has them in pieces
 MIN_M = 200  # a shorter one is a village's or a hotel's
 LEVEL = 0.05  # height over length
@@ -125,7 +125,9 @@ def mark(lifts: list[dict], runs: list[dict], oneway: dict[int, bool | None], fu
 
     for group in whole([f for f in lifts if f.get("lr") and f.get("status", "operating") == "operating"]):
         ways = {f.get("osm") for f in group}
-        if ways & overrides.get("yes", {}).keys():
+        if ways & overrides.get("no", {}).keys():
+            continue
+        if group[0].get("type") == "railway" or ways & overrides.get("yes", {}).keys():
             set_both(group)
             continue
         said = {oneway.get(id(f)) for f in group}
@@ -133,7 +135,7 @@ def mark(lifts: list[dict], runs: list[dict], oneway: dict[int, bool | None], fu
         fits = True not in said if kind in CABINS else kind == "chair_lift" and said == {False}
         ends = [c for f in group for c in (f["c"][0], f["c"][-1])]
         length = sum(line_metres(f["c"]) for f in group)
-        if not fits or ways & overrides.get("no", {}).keys() or length < MIN_M or any(len(c) < 3 for c in ends):
+        if not fits or length < MIN_M or any(len(c) < 3 for c in ends):
             continue
         bottom, top = min(ends, key=lambda c: c[2]), max(ends, key=lambda c: c[2])
         if (top[2] - bottom[2]) / length < LEVEL:
