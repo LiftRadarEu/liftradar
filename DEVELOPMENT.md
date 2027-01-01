@@ -953,9 +953,7 @@ longest (Les Arcs, Les 2 Alpes, Seefeld). Parsenn's two sections, of one name in
 their `ref` from the bottom up. A passing loop's second track isn't counted in its length. A railway the map has in dozens of pieces, nameless or of one name
 for several of the list's sections (Wengen's, the Zugspitzbahn), takes the track between its two stations, which
 `ski_overrides.json` has by its name in the list (`railways`); the build says when it finds none. Only a railway,
-metro or funicular in the list is linked to a railway's track. OpenSkiData has only the railways that OpenStreetMap
-counts to a ski area (a `site=piste` relation), so Zermatt's Gornergrat, Villars' and Chamonix' Montenvers aren't on the
-map. A lift's code is
+metro or funicular in the list is linked to a railway's track. A lift's code is
 the same with a hyphen or a name after it: "BX-1" is "BX1", "K1 - Koljevka" is "K1". A resort's
 own lines go to its own list first, and a neighbour's list (SkiWelt's map also shows KitzSki's lifts, without a
 status) gets only those left unlinked, and only its items with a known status. A slope's OSM segments with one name
@@ -983,10 +981,16 @@ name or number, which can be a neighbouring resort's piste (Kotelnica's closed 2
 27.12.2026 that gave 3,411 more areas an item (1,951 of 8,656 had one) and another to 79, 20 of them with another
 status.
 
-A lift people ride both ways has `two_way` (`ski-tiles/two_way.py`, since 1.1.2027): one with no way down the pistes from its
+OpenSkiData leaves out the railways OpenStreetMap doesn't put in a ski area's relation (`site=piste`). Those in a resort's list
+(the Gornergrat Bahn, Villars – Bretaye, the Train du Montenvers, Serfaus' U-Bahn) are added from
+`ski-tiles/extra_railways.geojson`, one line for each section of the list, named as it is there. `ski-tiles/extra_railways.py` makes
+it, by hand when a line changes: tracks from OpenStreetMap's data in OpenFreeMap's tiles, heights from Mapterhorn. The
+build leaves out a line when OpenSkiData has most of its track by then, and says so.
+
+A lift people ride both ways has `two_way` (`ski-tiles/two_way.py`, since 1.1.2027): every train, one with no way down the pistes from its
 top station to its bottom one (KitzSki's 3S-Bahn, Saalbach's Reckmoos Nord I, a gondola up from a village without a run
-back), or nearly level (under 5%). Only lifts of 200 m or more, with cabins or on rails, that OpenStreetMap doesn't say
-go one way, and chairlifts it says go both; a funicular's or railway's pieces as one. OpenStreetMap's `oneway=no` alone
+back), or nearly level (under 5%). Only lifts of 200 m or more, with cabins or a funicular, that OpenStreetMap doesn't say
+go one way, and chairlifts it says go both; a funicular's pieces as one. OpenStreetMap's `oneway=no` alone
 isn't enough: half the gondolas have it. A gap between two pistes on the map can look like no way down: list a lift it
 gets wrong by its OSM id in `two_way` of `ski_overrides.json`, under `yes` or `no`, with its name.
 

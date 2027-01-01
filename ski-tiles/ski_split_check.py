@@ -27,6 +27,7 @@ from pathlib import Path
 import ski_resorts
 from shapely.geometry import LineString, Point
 
+EXTRA_RAILWAYS = Path(__file__).with_name("extra_railways.geojson")
 MORE = 1.6  # listed when the map has this many times the report's lifts (and FEW more),
 LESS = 0.6  # or this share of them (and FEW fewer)
 FEW = 3
@@ -34,13 +35,17 @@ FEW = 3
 
 def load_lifts(ski: Path) -> tuple[dict, list]:
     """OpenSkiData's areas (by OSM id, else name) and lifts, once each, from the tiles."""
+    # ski-assign.yml runs this beside an older version's files too, which can lack this one.
+    extra = json.loads(EXTRA_RAILWAYS.read_text(encoding="utf-8"))["features"] if EXTRA_RAILWAYS.exists() else []
+    fixed = {(f["properties"]["resort"], f["properties"]["name"]) for f in extra}
     areas, lifts, seen = {}, [], set()
     for path in sorted((ski / "v1" / "10").glob("*/*.json")):
         tile = json.loads(path.read_text(encoding="utf-8"))
         for lift in tile["lifts"]:
-            if lift["osm"] in seen:
+            osm = lift.get("osm")  # not every line of extra_railways.geojson has one
+            if (key := osm or json.dumps(lift["c"])) in seen:
                 continue
-            seen.add(lift["osm"])
+            seen.add(key)
             keys = []
             for i in lift.get("areas", []):
                 area = tile["areas"][i]
@@ -57,9 +62,10 @@ def load_lifts(ski: Path) -> tuple[dict, list]:
                     "_areas": keys,
                     "_coords": lift["c"],
                     "_geom": LineString([c[:2] for c in lift["c"]]) if len(lift["c"]) > 1 else Point(lift["c"][0][:2]),
-                    "properties": {"sources": [{"type": "openstreetmap", "id": lift["osm"]}]},
+                    "properties": {"sources": [{"type": "openstreetmap", "id": osm}] if osm else []},
                     "name": lift.get("name"),
                     "lr": lift.get("lr"),
+                    "fixed": (lift.get("lr"), lift.get("name")) in fixed,  # its resort isn't assign()'s to say
                 }
             )
     if not lifts:
@@ -100,7 +106,7 @@ def names(lifts: list, keys: list[str], field: str = "lr") -> None:
 
 def run(areas: dict, lifts: list, resorts: dict) -> dict[int, str]:
     lift_lr, _ = ski_resorts.assign(list(resorts.values()), areas, [dict(f) for f in lifts], [])
-    return lift_lr
+    return lift_lr | {i: f["lr"] for i, f in enumerate(lifts) if f["fixed"]}
 
 
 def assign(areas: dict, lifts: list, resorts: dict, show: list[str], before_file: str | None) -> None:
