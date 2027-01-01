@@ -161,6 +161,35 @@ class Funiculars(unittest.TestCase):
         link_funicular(items, [ronda, *pieces], "fr/val-d-isere", {0})
         self.assertEqual([f.get("item") for f in pieces], ["fr/val-d-isere/b"] * 2)
 
+    def test_sections_by_their_ref(self):
+        """Parsenn's two sections: one name in OSM, and only E1 and E2 tell them apart."""
+        items = [
+            {"id": "97", "name": "Davos – Höhenweg | 1. Sektion Standseilbahn", "ref": None, "type": "funicular"},
+            {
+                "id": "99",
+                "name": "Höhenweg – Weissfluhjoch | 2. Sektion Standseilbahn",
+                "ref": None,
+                "type": "funicular",
+            },
+        ]
+        items = [{**i, "status": "open"} for i in items]
+        # The upper one starts where the lower ends.
+        upper = self.line("Parsennbahn", [[9.82358, 46.81932, 2214], [9.80582, 46.83293, 2662]], ref="E2")
+        lower = [
+            self.line("Parsennbahn", [[9.82661, 46.81536, 1998], [9.82363, 46.81949, 2217]], ref="E1"),
+            self.line("Parsennbahn", [[9.83844, 46.80838, 1560], [9.82661, 46.81536, 1998]], ref="E1"),
+        ]
+        self.assertEqual(self.link(items, [upper, *lower])["lifts"], [2, 2])
+        found = [f.get("item") for f in (upper, *lower)]
+        self.assertEqual(found, ["fr/val-d-isere/99", "fr/val-d-isere/97", "fr/val-d-isere/97"])
+        # A piece doesn't pass its item on to another section.
+        del upper["item"]
+        join_funiculars([upper, *lower])
+        self.assertNotIn("item", upper)
+        # Without the refs neither is clear.
+        lines = [{k: v for k, v in f.items() if k not in ("ref", "item")} for f in (upper, *lower)]
+        self.assertEqual(self.link(items, lines)["lifts"], [0, 2])
+
     def test_passing_loop_measured_once(self):
         main = self.line("Perce-Neige", [[6.9, 45.45], [6.9, 45.48]])
         loop = self.line("Perce-Neige", [[6.9, 45.465], [6.9001, 45.4655], [6.9, 45.466]], item="x")
