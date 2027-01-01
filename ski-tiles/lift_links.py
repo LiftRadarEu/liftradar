@@ -143,6 +143,13 @@ def bare_name(name: str | None) -> str:
     return s if not core(name)[0] and re.search(r"\d", s) and re.search(r"[a-z]{4}", s) else ""
 
 
+def letter_codes(name: str | None, refs: set[str]) -> set[str]:
+    """A lift's codes with a letter: the one before its name ("B3 12er Express") and those among its numbers."""
+    code = LETTER_CODE.match(name or "")
+    found = refs | ({code.group(0).strip(" .)")} if code else set())
+    return {c for c in map(str.lower, found) if re.fullmatch(r"[a-z]{1,2}\d{1,3}", c)}
+
+
 def altitude_name(name: str | None) -> str | None:
     """The altitude that is a lift's or slope's whole name but for its type ("TK 3000", "Tapis 3200", "2300")."""
     m = re.fullmatch(r"(?:(?:tk|ts|tsf|tsd|tc|tp) )?(\d{4})", core(name)[0])
@@ -345,6 +352,11 @@ def score(item: dict, feature: dict, kind: str) -> float | None:
             return None
     if kind == "slopes" and refs and theirs and not ref and any(r[0].isdigit() for r in refs | theirs):
         return None  # both numbered, differently
+    if kind == "lifts" and bare_name(item["name"]):
+        # Names of only a lift type, told apart by their codes ("B2 6er Sesselbahn" isn't OSM's B5).
+        code, their_code = letter_codes(item["name"], refs), letter_codes(feature.get("name"), theirs)
+        if code and their_code and not code & their_code:
+            return None
     names = name_similarity(item["name"], feature.get("name"))
     if kind == "lifts" and "," in (feature.get("name") or ""):
         # A lift's names in two languages, each by itself too ("Eagle 1, Iolaire 1", "Wren, Dreathan-donn": The Lecht's,

@@ -54,25 +54,39 @@ class NumberNames(unittest.TestCase):
         self.assertIsNotNone(score(item, {"name": "3000", "type": "platter"}, "lifts"))
         self.assertIsNone(score(item, {"name": "3000", "type": "chair_lift"}, "lifts"))
 
+    def test_another_code(self):
+        """Lifts named only by their type, with different codes, are different lifts."""
+        for name, line in (
+            ("B3 12er Express", {"name": "12er Express", "ref": "B7"}),
+            ("A1 8er Sesselbahn", {"name": "C4 8er Sesselbahn"}),
+            ("B2 6er Sesselbahn", {"name": "B5 6er Sesselbahn", "ref": "B5"}),
+        ):
+            self.assertIsNone(score({"name": name, "ref": None, "type": "chairlift"}, line, "lifts"), name)
+        item = {"name": "B3 12er Express", "ref": None, "type": "chairlift"}
+        self.assertIsNotNone(score(item, {"name": "12er Express", "ref": "B3"}, "lifts"))
+        self.assertIsNotNone(score(item, {"name": "12er Express"}, "lifts"))
+
 
 class Namesakes(unittest.TestCase):
     """Two slopes of one name in a resort's list, in different sectors."""
 
     def test_each_in_its_sector(self):
-        names = ["Serre", "Chalp", "Chamois", "Rhodos", "Ribettes", "Chamois"]
+        names = ["Serre", "Chalp", "Ourson", "Lauzes", "Combe", "Chamois"]
+        names += ["Rhodos", "Ribettes", "Girardin", "Fontette", "Alpage", "Chamois"]
         items = [
             {"id": str(i), "name": name, "ref": None, "difficulty": "intermediate", "status": "open", "length_m": None}
             for i, name in enumerate(names)
         ]
-        # Two sectors 10 km apart; the longer "Chamois" is the second's.
-        places = [(6.75, 0.01), (6.75, 0.01), (6.75, 0.01), (6.88, 0.01), (6.88, 0.01), (6.88, 0.02)]
+        # Two sectors 10 km apart, the first six slopes in one. The first "Chamois" is the longer: without the sectors
+        # the two change places.
+        places = [(6.75 if i < 6 else 6.88, 0.02 if i == 5 else 0.01) for i in range(12)]
         for order in (1, -1):
             runs = [
                 {"name": name, "lr": "fr/queyras", "difficulty": "intermediate", "c": [[x, 44.7], [x, 44.7 + length]]}
                 for name, (x, length) in zip(names, places, strict=True)
             ]
             link_items(items, runs[::order], "slopes", "fr/queyras", {"fr/queyras"}, False, set())
-            self.assertEqual([f["item"] for f in runs], [f"fr/queyras/{i}" for i in range(6)])
+            self.assertEqual([f["item"] for f in runs], [f"fr/queyras/{i}" for i in range(12)])
 
 
 if __name__ == "__main__":
