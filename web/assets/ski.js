@@ -10,6 +10,7 @@ import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
 import { addArrows, withArrows } from "./ski-arrows.js";
+import { addLamp, LAMPS, lampPoints, withLights } from "./ski-lit.js";
 import { isPark, isPiste } from "./ski-shapes.js";
 import { shapeThread } from "./ski-thread.js";
 import { addStripes, dimRoads, FROM_ZOOM, WIDE_HIT, wideStyle } from "./ski-wide.js";
@@ -342,11 +343,16 @@ function skiLayers(
   if (shapes) {
     map.addSource("ski-wide", { type: "geojson", data: empty });
     map.addSource("ski-wide-arrows", { type: "geojson", data: empty });
+    map.addSource(LAMPS, { type: "geojson", data: empty });
     addStripes(map, ski.style, theme);
     addArrows(map, ski.style, theme);
+    addLamp(map);
     dimRoads(map);
   }
-  for (const layer of skiStyleLayers(shapes ? withArrows(wideStyle(ski.style, theme), theme) : ski.style, minZoom)) {
+  for (const layer of skiStyleLayers(
+    shapes ? withLights(withArrows(wideStyle(ski.style, theme), theme)) : ski.style,
+    minZoom,
+  )) {
     const relief = layer.metadata?.["under-relief"] && map.getLayer("hillshade") ? "hillshade" : null;
     map.addLayer(layer, relief ?? (layer.metadata?.["above-labels"] ? undefined : before));
   }
@@ -396,6 +402,7 @@ function skiLayers(
         const run = data.runs[seen];
         if (isPiste(run) || isPark(run)) pistes.push(run);
       }
+      map.getSource(LAMPS)?.setData({ type: "FeatureCollection", features: lampPoints(pistes) });
       shapesIn = around(map);
       thread.ask(pistes, shapesIn);
     }, 50);
@@ -433,6 +440,8 @@ function skiLayers(
     else if (sled?.map_length_m) p.map_length_m = sled.map_length_m;
     const item = items.get(p.item);
     if (!item) return;
+    // The whole slope's: its area and its lines on the map don't always both say so.
+    if ("difficulty" in item && (item.lit || item.map_lit)) p.lit = true;
     if (item.length_m) p.length_m = item.length_m;
     else if (item.map_length_m) p.map_length_m = item.map_length_m;
     if (p.bottom == null && item.map_bottom_m != null && item.map_top_m != null) {

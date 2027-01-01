@@ -335,8 +335,8 @@
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Jedes Skigebiet ist ein Punkt, der das Gebiet markiert, keine Liftstation. Seine Region ist die, in der dieser Punkt liegt, ein Gebiet über eine Grenze hinweg wird also unter einer Seite geführt.",
   "about-map-outlines": {
-    "text": "Auf der Karte stammen Umriss und Markierung eines Skigebiets aus seinen Liften und Pisten in OpenSkiData, jede Woche neu erstellt: Die Markierung steht am Punkt des Skigebiets, wenn dieser im Gebiet liegt, sonst an der nächstgelegenen Talstation. Fast jedes Skigebiet hat einen Umriss, die wenigen übrigen nur eine Markierung. Wo sich benachbarte Skigebiete ein verbundenes Gebiet teilen, ist die Aufteilung ungefähr. Beim Hineinzoomen zeigt die Karte die Pisten, Lifte und Snowparks.",
-    "en": "cddc3338"
+    "text": "Auf der Karte stammen Umriss und Markierung eines Skigebiets aus seinen Liften und Pisten in OpenSkiData, jede Woche neu erstellt: Die Markierung steht am Punkt des Skigebiets, wenn dieser im Gebiet liegt, sonst an der nächstgelegenen Talstation. Fast jedes Skigebiet hat einen Umriss, die wenigen übrigen nur eine Markierung. Wo sich benachbarte Skigebiete ein verbundenes Gebiet teilen, ist die Aufteilung ungefähr. Beim Hineinzoomen zeigt die Karte die Pisten, Lifte und Snowparks. Beleuchtete haben einen gelben Rahmen; das heißt nicht, dass sie heute Abend geöffnet sind.",
+    "en": "08f818d4"
   },
   "Data has been collected since 24 October 2026, and nothing earlier exists. Resort pages show the key numbers of the last 365 days.": "Daten werden seit dem 24. Oktober 2026 erfasst, frühere gibt es nicht. Skigebietsseiten zeigen die wichtigsten Zahlen der letzten 365 Tage.",
   "Lift by lift, where the source lists its lifts, since 21 November 2026: a lift is open on a day when any of the day's reads had it open.": "Lift für Lift, wo die Quelle ihre Lifte auflistet, seit dem 21. November 2026: Ein Lift ist an einem Tag offen, wenn ihn einer der Abrufe des Tages offen zeigte.",
@@ -374,6 +374,7 @@
   "Ski touring route": "Skitourenroute",
   "Sledding run": "Rodelbahn",
   "Snowpark": "Snowpark",
+  "With lights": "Mit Beleuchtung",
   "Map data sources": "Quellen der Kartendaten",
   "Close": "Schließen",
   "The map could not load.": "Die Karte konnte nicht geladen werden.",

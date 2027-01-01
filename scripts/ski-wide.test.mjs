@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { featureFilter } from "@maplibre/maplibre-gl-style-spec";
 import { withArrows } from "../web/assets/ski-arrows.js";
+import { lampPoints, withLights } from "../web/assets/ski-lit.js";
 import { isPiste, parkFeatures, wideFeatures } from "../web/assets/ski-shapes.js";
 import { WIDE_HIT, wideStyle } from "../web/assets/ski-wide.js";
 
@@ -233,4 +234,52 @@ test("a snow park is drawn as a piste is, over the pistes when its status is kno
   inOrder("ski-wide-arrows-pale", "ski-park-wide-pale", "ski-wide-closed", "ski-wide-open", "ski-park-wide-closed");
   inOrder("ski-far-pale-line", "ski-park-far-pale-line", "ski-far-closed-line", "ski-park-far-closed-line");
   assert.ok(WIDE_HIT.every((id) => ids.includes(id)));
+});
+
+test("a lit piste or snow park has a frame under every shape, one without lights neither", () => {
+  const { layers } = withLights(withArrows(wideStyle(style, "light"), "light"));
+  const ids = layers.map((l) => l.id);
+  const lights = (properties) =>
+    drawnBy(layers, "ski-wide", { lr: "at/x", ...properties }, "Polygon").filter((id) => id.startsWith("ski-lit"));
+  for (const use of ["downhill", "snow_park"]) {
+    assert.deepEqual(lights({ use, lit: true }), ["ski-lit-rim", "ski-lit-frame"]);
+    assert.deepEqual(lights({ use }), []);
+  }
+  const shapes = ids.filter((id) => /^ski-(park-)?(far|wide)-/.test(id));
+  assert.ok(shapes.every((id) => ids.indexOf(id) > ids.indexOf("ski-lit-frame")));
+  assert.ok(ids.indexOf("ski-lit-lamps") < ids.indexOf("ski-run-names"));
+});
+
+test("the lamps: halfway along each lit line, none for the others, nor two side by side", () => {
+  const places = (...runs) => lampPoints(runs).map((f) => metres([f.geometry.coordinates])[0].map(Math.round));
+  const lit = (item, points, more) => piste(item, "easy", points, { lit: true, ...more });
+  assert.deepEqual(places(lit("a", MAIN), piste("b", "easy", BRANCH)), [[0, 0]]);
+  const beside = MAIN.map(([x, y]) => [x, y + 50]);
+  assert.equal(places(lit("a", MAIN), lit("b", beside), lit("c", BRANCH, { use: "snow_park" })).length, 2);
+  const square = [
+    [-50, 100],
+    [150, 100],
+    [150, 200],
+    [-50, 200],
+  ];
+  assert.deepEqual(places(area("a", "easy", square, { lit: true })), [[50, 150]]);
+  assert.equal(places(area("a", "easy", square, { lit: true }), lit("b", BRANCH)).length, 1);
+  assert.equal(places(lit("a", MAIN, { use: "nordic" }), lit("b", MAIN, { lr: undefined })).length, 0);
+});
+
+test("an area is lit when most of its piste's lines in it are", () => {
+  const round = [
+    [-600, -100],
+    [600, -100],
+    [600, 100],
+    [-600, 100],
+  ];
+  const short = [
+    [-100, 50],
+    [100, 50],
+  ];
+  const isLit = (...lines) => Boolean(wideFeatures([area("a", "easy", round), ...lines])[0].properties.lit);
+  assert.equal(isLit(piste("a", "easy", MAIN, { lit: true }), piste("a", "easy", short)), true);
+  assert.equal(isLit(piste("a", "easy", MAIN), piste("a", "easy", short, { lit: true })), false);
+  assert.equal(isLit(piste("b", "easy", MAIN, { lit: true })), false);
 });

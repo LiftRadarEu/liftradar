@@ -361,6 +361,8 @@ export function wideFeatures(runs, which = isPiste) {
   }
   const areas = new Map();
   const out = [];
+  /** @type {{ shape: any, made: any }[]} */
+  const drawnAreas = [];
   // What a line can come out of, by cells of about 500 m: the areas with a status and the other lines.
   const grid = new Map();
   const cell = (x, y) => `${Math.floor(x * CELLS)},${Math.floor(y * CELLS)}`;
@@ -384,11 +386,13 @@ export function wideFeatures(runs, which = isPiste) {
     list.push(shape);
     if (["open", "closed", "preparation"].includes(f.properties.state)) place(shape);
     const joined = own.filter((p) => ownCorners.get(same(f)).get(p) > 1).length > 1;
-    out.push({
+    const drawn = {
       ...f,
       properties: joined ? { ...f.properties, joined } : f.properties,
       geometry: { type: "Polygon", coordinates: rings },
-    });
+    };
+    out.push(drawn);
+    drawnAreas.push({ shape, made: drawn });
   }
   const lines = [];
   for (const f of pistes) {
@@ -404,6 +408,16 @@ export function wideFeatures(runs, which = isPiste) {
       const whole = curve(f.geometry.coordinates, k);
       known = { areas: areasOver, whole, pieces: outside(whole, covering, k) };
       curves.set(f, known);
+    }
+    // For the areas' lights: the length in each, by the line's middle.
+    if (covering.length) {
+      const middle = f.geometry.coordinates[f.geometry.coordinates.length >> 1];
+      const over = (areas.get(same(f)) ?? []).find(({ rings }) => inside(middle, rings));
+      if (over) {
+        const length = lengthOf(f.geometry.coordinates, k);
+        over.length = (over.length ?? 0) + length;
+        if (f.properties.lit) over.lit = (over.lit ?? 0) + length;
+      }
     }
     for (const line of known.pieces) {
       const margin = HALF_M / M_PER_DEG / k;
@@ -421,6 +435,9 @@ export function wideFeatures(runs, which = isPiste) {
       place(shape);
     }
   }
+  // An area is lit as most of its piste's lines in it are: often only they are mapped so.
+  for (const { shape, made: drawn } of drawnAreas)
+    if (!drawn.properties.lit && shape.lit > shape.length / 2) drawn.properties = { ...drawn.properties, lit: true };
   for (const shape of lines) {
     const { f, k, line, whole, own } = shape;
     const closed = ["closed", "preparation"].includes(f.properties.state);

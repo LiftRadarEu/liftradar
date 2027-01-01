@@ -336,8 +336,8 @@
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Chaque station est un point, qui marque le domaine et non une gare de remontée. Sa région est celle où se trouve ce point : un domaine à cheval sur une frontière est donc classé d'un seul côté.",
   "about-map-outlines": {
-    "text": "Sur la carte, le contour et le repère d’une station viennent de ses remontées et pistes dans OpenSkiData, reconstruits chaque semaine : le repère est au point de la station s’il se trouve dans son domaine, sinon à la gare de départ la plus proche. Presque toutes les stations ont un contour ; les rares autres n’ont qu’un repère. Quand des stations voisines partagent un domaine relié, la répartition entre elles est approximative. En zoomant, la carte montre les pistes, les remontées et les snowparks.",
-    "en": "cddc3338"
+    "text": "Sur la carte, le contour et le repère d’une station viennent de ses remontées et pistes dans OpenSkiData, reconstruits chaque semaine : le repère est au point de la station s’il se trouve dans son domaine, sinon à la gare de départ la plus proche. Presque toutes les stations ont un contour ; les rares autres n’ont qu’un repère. Quand des stations voisines partagent un domaine relié, la répartition entre elles est approximative. En zoomant, la carte montre les pistes, les remontées et les snowparks. Celles qui sont éclairées ont un cadre jaune, ce qui ne veut pas dire qu'elles sont ouvertes ce soir.",
+    "en": "08f818d4"
   },
   "Data has been collected since 24 October 2026, and nothing earlier exists. Resort pages show the key numbers of the last 365 days.": "Les données sont collectées depuis le 24 octobre 2026 et rien n'existe avant cette date. Les pages des stations affichent les chiffres clés des 365 derniers jours.",
   "Lift by lift, where the source lists its lifts, since 21 November 2026: a lift is open on a day when any of the day's reads had it open.": "Remontée par remontée, là où la source liste ses remontées, depuis le 21 novembre 2026 : une remontée est ouverte un jour si l'un des relevés du jour la montrait ouverte.",
@@ -375,6 +375,7 @@
   "Ski touring route": "Itinéraire de ski de randonnée",
   "Sledding run": "Piste de luge",
   "Snowpark": "Snowpark",
+  "With lights": "Avec éclairage",
   "Map data sources": "Sources des données cartographiques",
   "Close": "Fermer",
   "The map could not load.": "La carte n’a pas pu être chargée.",

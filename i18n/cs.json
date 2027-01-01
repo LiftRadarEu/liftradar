@@ -352,8 +352,8 @@
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Každé středisko je jeden bod, který označuje oblast, ne stanici vleku. Jeho region je ten, ve kterém tento bod leží, takže oblast na hranici je přiřazena k jedné straně.",
   "about-map-outlines": {
-    "text": "Na mapě obrys a značka střediska pocházejí z jeho vleků a sjezdovek v OpenSkiData, přestavovaných každý týden: značka stojí v bodě střediska, pokud leží v jeho oblasti, jinak u nejbližší dolní stanice. Obrys má téměř každé středisko, těch několik zbývajících má jen značku. Když sousední střediska sdílejí propojenou oblast, je hranice mezi nimi přibližná. Po přiblížení mapa ukazuje sjezdovky, vleky a snowparky.",
-    "en": "cddc3338"
+    "text": "Na mapě obrys a značka střediska pocházejí z jeho vleků a sjezdovek v OpenSkiData, přestavovaných každý týden: značka stojí v bodě střediska, pokud leží v jeho oblasti, jinak u nejbližší dolní stanice. Obrys má téměř každé středisko, těch několik zbývajících má jen značku. Když sousední střediska sdílejí propojenou oblast, je hranice mezi nimi přibližná. Po přiblížení mapa ukazuje sjezdovky, vleky a snowparky. Osvětlené mají žlutý rámeček, což neznamená, že jsou dnes večer otevřené.",
+    "en": "08f818d4"
   },
   "Data has been collected since 24 October 2026, and nothing earlier exists. Resort pages show the key numbers of the last 365 days.": "Data sbíráme od 24. října 2026, starší neexistují. Stránky středisek ukazují hlavní čísla za posledních 365 dní.",
   "Lift by lift, where the source lists its lifts, since 21 November 2026: a lift is open on a day when any of the day's reads had it open.": "Vlek po vleku, tam kde zdroj uvádí seznam vleků, od 21. listopadu 2026: vlek je v daný den otevřený, když ho kterékoli načtení toho dne ukázalo jako otevřený.",
@@ -391,6 +391,7 @@
   "Ski touring route": "Skialpinistická trasa",
   "Sledding run": "Sáňkařská dráha",
   "Snowpark": "Snowpark",
+  "With lights": "S osvětlením",
   "Map data sources": "Zdroje dat mapy",
   "Close": "Zavřít",
   "The map could not load.": "Mapu se nepodařilo načíst.",

@@ -341,8 +341,8 @@
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Elk skigebied is één punt, dat het gebied markeert, geen liftstation. De regio is die waarin dat punt ligt, dus een gebied over een grens wordt onder één kant getoond.",
   "about-map-outlines": {
-    "text": "Op de kaart komen de omtrek en de markering van een skigebied van zijn liften en pistes in OpenSkiData, die elke week opnieuw worden opgebouwd: de markering staat op het punt van het skigebied als dat in het gebied ligt, en anders bij het dalstation dat er het dichtst bij ligt. Bijna elk skigebied heeft een omtrek; de paar andere zijn alleen een markering. Waar naburige skigebieden een verbonden gebied delen, is de verdeling tussen hen bij benadering. Ingezoomd toont de kaart de pistes, liften en snowparken.",
-    "en": "cddc3338"
+    "text": "Op de kaart komen de omtrek en de markering van een skigebied van zijn liften en pistes in OpenSkiData, die elke week opnieuw worden opgebouwd: de markering staat op het punt van het skigebied als dat in het gebied ligt, en anders bij het dalstation dat er het dichtst bij ligt. Bijna elk skigebied heeft een omtrek; de paar andere zijn alleen een markering. Waar naburige skigebieden een verbonden gebied delen, is de verdeling tussen hen bij benadering. Ingezoomd toont de kaart de pistes, liften en snowparken. Verlichte hebben een geel kader; dat betekent niet dat ze vanavond open zijn.",
+    "en": "08f818d4"
   },
   "Data has been collected since 24 October 2026, and nothing earlier exists. Resort pages show the key numbers of the last 365 days.": "De gegevens worden verzameld sinds 24 oktober 2026, en van eerder bestaat niets. Pagina's van skigebieden tonen de belangrijkste cijfers van de laatste 365 dagen.",
   "Lift by lift, where the source lists its lifts, since 21 November 2026: a lift is open on a day when any of the day's reads had it open.": "Lift voor lift, waar de bron de liften vermeldt, sinds 21 november 2026: een lift is op een dag open als een van de lezingen van die dag hem open had.",
@@ -380,6 +380,7 @@
   "Ski touring route": "Toerskiroute",
   "Sledding run": "Rodelbaan",
   "Snowpark": "Snowpark",
+  "With lights": "Met verlichting",
   "Map data sources": "Bronnen van de kaartgegevens",
   "Close": "Sluiten",
   "The map could not load.": "De kaart kon niet laden.",
