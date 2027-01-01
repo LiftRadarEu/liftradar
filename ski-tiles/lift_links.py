@@ -35,9 +35,10 @@ import math
 import re
 import sys
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 from pathlib import Path
+from statistics import median
 
 NEARBY_KM = 4
 
@@ -583,6 +584,37 @@ def best_pairs(
     return pairs
 
 
+LIST_NEARBY = 5  # a list goes sector by sector: the slopes this many places before and after one are near it
+SECTOR_M = 4000  # a line further than this from those is in another sector
+
+
+def sector_fit(items: list[dict], candidates: list, pairs: dict[int, int]):
+    """`size` for a list with several slopes of the very same name and no number, in different sectors (Queyras' two
+    "Chamois", in Arvieux and Molines): between equally good lines, such a slope takes one within SECTOR_M of the lines
+    its neighbours in the list got (`pairs`) rather than one in a sector further away, then goes by `length_fit`. Not
+    a slope with a length, which tells more (Val Gardena's list is alphabetical). None when there is no such slope."""
+    names = [None if refs_of(item) else fold(item["name"]).strip() for item in items]
+    count = Counter(name for name in names if name)
+    places = {}
+    for a, item in enumerate(items):
+        if count[names[a]] > 1 and not item.get("length_m"):
+            around = range(a - LIST_NEARBY, a + LIST_NEARBY + 1)
+            places[id(item)] = [points_of(candidates[pairs[i]][0])[0] for i in around
+                                if i in pairs and count[names[i]] < 2]  # fmt: skip
+    if not places:
+        return None
+
+    def size(item: dict, group: list[dict]) -> tuple[int, float]:
+        near = places.get(id(item))
+        if not near:
+            return 0, length_fit(item, group)
+        points = [p for f in group for p in points_of(f)]
+        away = median(min(metres(p, q) for q in points) for p in near)
+        return -int(away // SECTOR_M), length_fit(item, group)
+
+    return size
+
+
 def link_items(
     items: list[dict],
     features: list[dict],
@@ -608,7 +640,10 @@ def link_items(
     if kind == "lifts":
         pairs = best_pairs([items[a] for a in todo], candidates, kind, key, lambda c: c[0])
     else:
-        pairs = best_pairs([items[a] for a in todo], candidates, kind, key, main_piece, length_fit, fits)
+        mine = [items[a] for a in todo]
+        pairs = best_pairs(mine, candidates, kind, key, main_piece, length_fit, fits)
+        if sector := sector_fit(mine, candidates, pairs):
+            pairs = best_pairs(mine, candidates, kind, key, main_piece, sector, fits)
     for i, b in pairs.items():
         done.add(todo[i])
         for f in candidates[b]:

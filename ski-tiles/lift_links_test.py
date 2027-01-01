@@ -5,7 +5,7 @@ python3 ski-tiles/lift_links_test.py
 
 import unittest
 
-from lift_links import name_similarity, score
+from lift_links import link_items, name_similarity, score
 
 
 class SameNumber(unittest.TestCase):
@@ -53,6 +53,26 @@ class NumberNames(unittest.TestCase):
         item = {"name": "TK 3000", "ref": None, "type": "drag_lift"}
         self.assertIsNotNone(score(item, {"name": "3000", "type": "platter"}, "lifts"))
         self.assertIsNone(score(item, {"name": "3000", "type": "chair_lift"}, "lifts"))
+
+
+class Namesakes(unittest.TestCase):
+    """Two slopes of one name in a resort's list, in different sectors."""
+
+    def test_each_in_its_sector(self):
+        names = ["Serre", "Chalp", "Chamois", "Rhodos", "Ribettes", "Chamois"]
+        items = [
+            {"id": str(i), "name": name, "ref": None, "difficulty": "intermediate", "status": "open", "length_m": None}
+            for i, name in enumerate(names)
+        ]
+        # Two sectors 10 km apart; the longer "Chamois" is the second's.
+        places = [(6.75, 0.01), (6.75, 0.01), (6.75, 0.01), (6.88, 0.01), (6.88, 0.01), (6.88, 0.02)]
+        for order in (1, -1):
+            runs = [
+                {"name": name, "lr": "fr/queyras", "difficulty": "intermediate", "c": [[x, 44.7], [x, 44.7 + length]]}
+                for name, (x, length) in zip(names, places, strict=True)
+            ]
+            link_items(items, runs[::order], "slopes", "fr/queyras", {"fr/queyras"}, False, set())
+            self.assertEqual([f["item"] for f in runs], [f"fr/queyras/{i}" for i in range(6)])
 
 
 if __name__ == "__main__":
