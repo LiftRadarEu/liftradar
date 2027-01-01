@@ -36,6 +36,12 @@ class SameNumber(unittest.TestCase):
         self.assertIsNone(score(item, line, "slopes"))
         self.assertIsNotNone(score(item, {**line, "name": "Hoadl I"}, "slopes"))
 
+    def test_section_after_a_letter(self):
+        """Les 2 Alpes' two sections, "Jandri I" and "II" in OSM."""
+        item = {"name": "TBD JANDRI T1", "ref": None, "type": "cable_car"}
+        self.assertIsNotNone(score(item, {"name": "Jandri I", "type": "gondola"}, "lifts"))
+        self.assertIsNone(score(item, {"name": "Jandri II", "type": "gondola"}, "lifts"))
+
     def test_unrelated_names(self):
         item = {"name": "D9 3S-Bahn", "ref": None, "type": "gondola"}
         self.assertIsNone(score(item, {"name": "Fleckalmbahn", "ref": "D9", "type": "gondola"}, "lifts"))

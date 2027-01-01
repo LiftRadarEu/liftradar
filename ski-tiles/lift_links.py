@@ -738,7 +738,7 @@ def link_funicular_sections(items: list[dict], features: list[dict], key: str, d
     their `ref` tells apart, from the bottom up: Parsenn's, both "Parsennbahn" in OSM, E1 and E2 (1.1.2027)."""
     mine = {}
     for a, item in enumerate(items):
-        section = SECTION.search(item["name"])
+        section = LISTED_SECTION.search(item["name"])
         if item.get("type") == "funicular" and a not in done and section:
             mine[int(section.group(1))] = a
     lines = [f for f in features if f.get("lr") == key and f.get("type") == "funicular" and not f.get("item")]
@@ -816,7 +816,7 @@ def link(details_dir: Path, lifts: list[dict], runs: list[dict]) -> dict:
 # --- lengths -------------------------------------------------------------------------------------------------
 
 PLAIN_FUNICULAR = {"", "funiculaire", "funicolare", "funicular"}  # a name's core when it only says that
-SECTION = re.compile(r"\b(\d)\. ?(?:sektion|section|sezione)\b", re.IGNORECASE)
+LISTED_SECTION = re.compile(r"\b(\d)\. ?(?:sektion|section|sezione)\b", re.IGNORECASE)
 TOUCH_M = 25  # a piste's segments meet within this
 
 
