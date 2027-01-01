@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>LiftRadar</title>
+<meta name="description" content="Które ośrodki narciarskie w Europie są otwarte: wyciągi, trasy, grubość śniegu i pogoda z raportów samych ośrodków, aktualizowane trzy razy dziennie.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="LiftRadar – Stan ośrodków narciarskich">
+<meta property="og:description" content="Które ośrodki narciarskie w Europie są otwarte: wyciągi, trasy, grubość śniegu i pogoda z raportów samych ośrodków, aktualizowane trzy razy dziennie.">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: kabina kolejki linowej nad zaśnieżonymi szczytami">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/resort">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/resort">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/resort">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/resort">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/resort">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/resort">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/resort">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/resort">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/resort">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.css" crossorigin="anonymous" integrity="sha384-Q5Blg3vUVAlUKqIPJYz7wGnz40Vwrx4pVuFVicI73+8c/26Zr5hhckfuIiIUflLE">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/popup.css">
+<link rel="stylesheet" href="/assets/resort.css">
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Stan ośrodków narciarskich</small></span>
+    </a>
+    <nav aria-label="Główna">
+    <a class="pill" href="today.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      <span>Dziś</span>
+    </a>
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Ośrodki</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Mapa</span>
+    </a>
+    <a class="pill" href="stats.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      <span>Statystyki</span>
+    </a>
+    <a class="pill" href="about.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <span>O danych</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Pobierz aplikację</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Pobierz aplikację</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Język">PL</summary>
+      <div>
+        <a href="/resort.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/resort.html" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/de/resort.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="/es/resort.html" hreflang="es" lang="es">Español</a>
+        <a href="/fr/resort.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/resort.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/resort.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/resort.html" hreflang="pl" lang="pl" aria-current="true">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <div id="page"><p class="muted">Wczytywanie…</p></div>
+  <footer class="site-footer">
+    <nav aria-label="Stopka">
+      <a href="sources.html">Źródła danych</a>
+      <a href="about.html">O danych</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Prywatność</a>
+      <span>Kontakt: miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+<!-- The CDN files must be the ones pinned: the browser refuses them otherwise. MapLibre GL JS is an ES module, which
+     the page's scripts import. -->
+<script type="importmap">
+{
+  "imports": {
+    "maplibre-gl": "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.mjs"
+  },
+  "integrity": {
+    "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.mjs": "sha384-ZEPnMfN8RZc+VuGJWD9jEpjkXJqDSwBZ66IXRH7T0Be/2XwFByZDpJIREH3zPqAB",
+    "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl-shared.mjs": "sha384-XWb7kIXVtN5GCUk0iH+L55pX/uMSUVIAbVx9/RfelwfMQzTtw/UQDETr+882qhsN"
+  }
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-contour@0.1.1/dist/index.min.js" crossorigin="anonymous" integrity="sha384-f2gK0HoDkM64k6ZBnbv6ZuvMzDqPOwrfTaIU9iv2BN7CWHyyTQJkPC9AoRNuuV39" defer></script>
+<script>window.STRINGS = {"morning":"rano","afternoon":"po południu","new snow":"nowy śnieg","wind slab":"śnieg przewiany","persistent weak layers":"trwałe słabe warstwy","wet snow":"mokry śnieg","gliding snow":"śnieg ześlizgujący się","favourable situation":"sytuacja korzystna","no distinct avalanche problem":"brak wyraźnego problemu lawinowego","See all resorts":"Zobacz wszystkie ośrodki","Highest lift station":"Najwyższa stacja wyciągu","Lowest lift station":"Najniższa stacja wyciągu","{share}% open":"{share}% otwartych","Last snowfall {date}":"Ostatni opad {date}","Lifts":"Wyciągi","By type":"Według typu","Slopes":"Trasy","By difficulty":"Według trudności","Mountain":"Góra","Valley":"Dolina","Fresh snow":"Świeży śnieg","Avalanche danger":"Zagrożenie lawinowe","{n} lifts|size":{"one":"{n} wyciąg","few":"{n} wyciągi","many":"{n} wyciągów","other":"{n} wyciągów"},"{n} slopes|size":{"one":"{n} trasa","few":"{n} trasy","many":"{n} tras","other":"{n} tras"},"{km} km of slopes":"{km} km tras","Closed now":"Ośrodek jest teraz zamknięty","Opens {date}":"Otwarcie {date}","as the resort announced it":"według zapowiedzi ośrodka","{change} since yesterday":"{change} od wczoraj","{change} lifts|change":{"one":"{change} wyciąg","few":"{change} wyciągi","many":"{change} wyciągów","other":"{change} wyciągów"},"{change} slopes|change":{"one":"{change} trasa","few":"{change} trasy","many":"{change} tras","other":"{change} tras"},"Since yesterday: {changes}":"Od wczoraj: {changes}","No report: the resort's report couldn't be read since {since}; only the area's size (lifts, slopes, km) is kept.":"Brak raportu: raportu ośrodka nie udało się odczytać od {since}; zachowany jest tylko rozmiar terenu (wyciągi, trasy, km).","Status, lifts and slopes as read {since}: the latest report couldn't be read.":"Stan, wyciągi i trasy według odczytu z {since}: najnowszego raportu nie udało się odczytać.","Closed: no snow depths are shown, since closed resorts' reports often still carry last season's.":"Zamknięty: grubość śniegu nie jest pokazywana, bo raporty zamkniętych ośrodków często zawierają jeszcze wartości z poprzedniego sezonu.","No report for 14 days: only the area's size (lifts, slopes, km) is kept; the 0 open lifts means not reported.":"Brak raportu od 14 dni: zachowany jest tylko rozmiar terenu (wyciągi, trasy, km); 0 otwartych wyciągów oznacza brak danych.","Opened {date}":"Otwarcie {date}","Closes {date}":"Zamknięcie {date}","Season":"Sezon","As the resort announced it: it can open later or close earlier.":"Tak, jak ogłosił ośrodek: może otworzyć później lub zamknąć wcześniej.","{open} of {total} lifts":"{open} z {total} wyciągów","{open} of {total} km of slopes":"{open} z {total} km tras","{open} of {total} slopes":"{open} z {total} tras","{cm} cm of snow on the mountain":"{cm} cm śniegu na górze","{cm} cm of fresh snow":"{cm} cm świeżego śniegu","As of {time}, {name} is open: {facts}.":"Stan na {time}: ośrodek {name} jest otwarty ({facts}).","As of {time}, {name} is open.":"Stan na {time}: ośrodek {name} jest otwarty.","As of {time}, {name} is closed.":"Stan na {time}: ośrodek {name} jest zamknięty.","As of {time}, {name} has no current report.":"Stan na {time}: ośrodek {name} nie ma aktualnego raportu.","Checked {time}":"Sprawdzono {time}","resort's last change {time}":"ostatnia zmiana przez ośrodek {time}","The resort hasn't changed its report for {n} days: check its own page.":"Ośrodek nie zmienił raportu od {n} dni: sprawdź jego stronę.","Resort website":"Strona ośrodka","Also known as {names}":"Znany też jako {names}","the treeline":"górna granica lasu","above the treeline":"powyżej górnej granicy lasu","below the treeline":"poniżej górnej granicy lasu","above {m} m":"powyżej {m} m","below {m} m":"poniżej {m} m","all elevations":"wszystkie wysokości","Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain. Only small and medium natural avalanches are possible.":"Śnieg na ogół stabilny. Lawinę wywołuje z reguły tylko duże obciążenie, w pojedynczych miejscach w bardzo stromym, ekstremalnym terenie. Możliwe są tylko małe i średnie samoistne lawiny.","An avalanche can be triggered mainly by a heavy load, such as two or more skiers close together, above all on the steep slopes the bulletin describes. Very large natural avalanches are unlikely.":"Lawinę może wywołać przeważnie duże obciążenie, np. dwóch lub więcej narciarzy blisko siebie, zwłaszcza na stromych stokach opisanych w komunikacie. Bardzo duże samoistne lawiny są mało prawdopodobne.","A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large and, in isolated cases, very large natural avalanches are possible.":"Już jeden narciarz może wywołać lawinę, zwłaszcza na stromych stokach opisanych w komunikacie. Możliwe są duże, a w pojedynczych przypadkach także bardzo duże samoistne lawiny.","A single skier is likely to trigger an avalanche on many steep slopes. In some cases, many large and often very large natural avalanches are to be expected.":"Już jeden narciarz prawdopodobnie wywoła lawinę na wielu stromych stokach. W niektórych przypadkach należy się spodziewać licznych dużych, a często bardzo dużych samoistnych lawin.","Many very large and often extremely large natural avalanches are expected, even on moderately steep terrain.":"Należy się spodziewać licznych bardzo dużych, a często ekstremalnie dużych samoistnych lawin, nawet w umiarkowanie stromym terenie.","Problems: {list}":"Problemy: {list}","Avalanche bulletin":"Komunikat lawinowy","What the levels mean":"Co oznaczają stopnie","Valid {from} – {until}":"Ważny {from} – {until}","JSON URL":"Adres JSON","Copy":"Kopiuj","Copied":"Skopiowano","Press ⌘C":"Naciśnij ⌘C","Data":"Dane","This resort's JSON, e.g. for the ":"Plik JSON tego ośrodka, np. dla ","TRMNL plugin":"wtyczki TRMNL",": paste it as its Resort.":": wklej go w polu Resort.","Open|file":"Otwórz","Current conditions":"Aktualne warunki","Resort information":"Informacje o ośrodku","Sources":"Źródła","Ski region":"Region narciarski","Other resorts in the region":"Inne ośrodki w regionie","Collected since {date}.":"Dane zbierane od {date}.","Snow on the mountain":"Śnieg na górze","Open lifts":"Otwarte wyciągi","Open slopes":"Otwarte trasy","Nearby resorts":"Ośrodki w pobliżu","Lifts and slopes":"Wyciągi i trasy","Forecast: {cm} cm of new snow in 7 days":"Prognoza: {cm} cm nowego śniegu w 7 dni","Forecast: no new snow in 7 days":"Prognoza: bez nowego śniegu w 7 dni","Map of {name}":"Mapa: {name}","Last {n} days":"Ostatnie {n} dni","Map of all resorts →":"Mapa wszystkich ośrodków →","The map could not load.":"Nie udało się wczytać mapy.","No history ({message}).":"Brak historii ({message}).","No resort given.":"Nie podano ośrodka.","There's no such resort.":"Nie ma takiego ośrodka.","Could not load the resort ({message}).":"Nie udało się wczytać ośrodka ({message}).","{n} lifts":{"one":"{n} wyciąg","few":"{n} wyciągi","many":"{n} wyciągów","other":"{n} wyciągów"},"{n} slopes":{"one":"{n} trasa","few":"{n} trasy","many":"{n} tras","other":"{n} tras"},"{cm} cm of snow":"{cm} cm śniegu","Part of the linked ski area":"Część połączonego terenu narciarskiego","The whole area":"Cały teren","All resorts":"Wszystkie ośrodki","open":"otwarty","closed":"zamknięty","no report":"brak raportu","low":"niski","moderate":"umiarkowany","considerable":"znaczny","high":"wysoki","very high":"bardzo wysoki","no snow":"brak śniegu","no rating":"brak oceny","fresh snow|snow type":"świeży śnieg","powder|snow type":"puch","packed snow|snow type":"ubity śnieg","hard snow|snow type":"twardy śnieg","wet snow|snow type":"mokry śnieg","spring snow|snow type":"wiosenny śnieg","artificial snow|snow type":"sztuczny śnieg","variable conditions|snow type":"zmienne warunki","crust|snow type":"szreń","wind-blown snow|snow type":"śnieg nawiany przez wiatr","Updated {time}":"Aktualizacja: {time}","We read the reports three times a day, at about 08:20, 09:40 and 13:40 CET.":"Raporty odczytujemy trzy razy dziennie, około 8:20, 9:40 i 13:40 CET.","All countries":"Wszystkie kraje","Country":"Kraj","Loading…":"Wczytywanie…","credit required":"wymagane podanie źródła","Snow and lift data provided by ":"Dane o śniegu i wyciągach pochodzą z ","Compare":"Porównaj","Every lift and piste on the real terrain":"Każdy wyciąg i każda trasa na prawdziwym terenie","Not enough runs yet.":"Na razie za mało odczytów.","{title}: {value} on {date}, since {start}":"{title}: {value} w dniu {date}, od {start}","Remove from favourites":"Usuń z ulubionych","Add to favourites":"Dodaj do ulubionych","In favourites":"W ulubionych","from {time}":"od {time}","until {time}|hours":"do {time}","in the evening":"wieczorem","in the daytime":"w ciągu dnia","Evening":"Wieczorem","Every day":"Codziennie","Today":"Dziś","from {date}":"od {date}","until {date}":"do {date}","only sometimes":"tylko czasami","Later in the season":"Później w sezonie","Only sometimes: on request, on selected dates or when there's enough snow.":"Tylko czasami: na zapytanie, w wybrane dni albo gdy jest dość śniegu.","Check with the resort ↗":"Sprawdź w ośrodku ↗","Check with the resort.":"Sprawdź w ośrodku.","From the resort's website, for the {season} season.":"Dane ze strony ośrodka na sezon {season}.","Night skiing on the slopes:":"Nocna jazda na trasach:","Night skiing at the lifts:":"Nocna jazda przy wyciągach:","Lift hours":"Godziny wyciągów","closed today":"dziś nieczynne","Other hours:":"Inne godziny:","closed|day":"nieczynne","The resort's plan, not whether the lifts are running now.":"To plan ośrodka, a nie informacja, czy wyciągi teraz działają.","lit|sledge run":"oświetlony","Sledge runs":"Tory saneczkowe","{n} more sledge runs":{"one":"Jeszcze {n} tor saneczkowy","few":"Jeszcze {n} tory saneczkowe","many":"Jeszcze {n} torów saneczkowych","other":"Jeszcze {n} toru saneczkowego"},"The hours are the resort's plan.":"Godziny to plan ośrodka.","Show the map here":"Pokaż mapę tutaj","Close":"Zamknij","See the resort in 3D":"Zobacz ośrodek w 3D","Show the whole resort":"Pokaż cały ośrodek","Zoom in":"Przybliż","Zoom out":"Oddal","Map data sources":"Źródła danych mapy","Enlarge the map":"Powiększ mapę","Chairlift":"Wyciąg krzesełkowy","Gondola":"Kolej gondolowa","Cable car":"Kolej wahadłowa","Chairlift and gondola":"Kolej kombinowana","Funicular":"Kolej linowo-terenowa","Railway":"Kolejka","T-bar":"Orczyk","Drag lift":"Wyciąg orczykowy","Rope tow":"Wyciąg linowy","Magic carpet":"Taśma","in preparation":"w przygotowaniu","novice":"dla początkujących","easy":"łatwa","intermediate":"średnia","advanced":"trudna","expert":"bardzo trudna","freeride":"freeride","extreme":"ekstremalna","Length":"Długość","Vertical":"Przewyższenie","Ride time":"Czas jazdy","Capacity":"Przepustowość","{n} people/h":"{n} osób/h","Seats":"Miejsca","Lit|a piste":"Oświetlona","Heated seats":"Podgrzewane siedzenia","Weather bubble":"Osłona przed pogodą","Groomed":"Ratrakowana","Moguls":"Muldy","Not groomed":"Nieratrakowana","Piste":"Trasa","Cross-country trail":"Trasa biegowa","Ski touring route":"Trasa skiturowa","Snowpark":"Snowpark","Sledding run":"Tor saneczkowy","in a tunnel":"w tunelu","Lift":"Wyciąg","out of service":"nieczynny","Status not known":"Stan nieznany","Details from OpenStreetMap":"Dane z OpenStreetMap","Measuring points":"Punkty pomiarowe","Station":"Stacja","Elevation":"Wysokość","Depth":"Grubość","Fresh":"Świeży","Temp.":"Temp.","Condition":"Warunki","Very easy":"Bardzo łatwe","Lifts by type":"Wyciągi według typu","All lifts":"Wszystkie wyciągi","Slopes by difficulty":"Trasy według trudności","All slopes":"Wszystkie trasy","The list could not load.":"Nie udało się wczytać listy.","Metro":"Metro","Other":"Inne","Gondolas":"Gondole","Cable cars":"Koleje wahadłowe","Chairlifts":"Wyciągi krzesełkowe","Drag lifts":"Wyciągi orczykowe","Carpets":"Taśmy","Funiculars":"Koleje linowo-terenowe","Metros":"Metra","Railways":"Kolejki","Easy":"Łatwe","Intermediate":"Średnie","Difficult":"Trudne","Ski routes":"Trasy nieratrakowane","Green":"Zielona","Blue":"Niebieska","Red":"Czerwona","Black":"Czarna","Yellow":"Żółta","Orange":"Pomarańczowa","open|slope":"otwarta","closed|slope":"zamknięta","unknown":"nieznany","Has lights for night skiing":"Trasa oświetlona","Has lights, by OpenStreetMap":"Oświetlona według OpenStreetMap","≈ length and height difference on the OpenStreetMap map, where the resort gives none":"≈ długość i przewyższenie zmierzone na mapie OpenStreetMap, gdy ośrodek ich nie podaje","The resort doesn't list its lifts. These are from OpenStreetMap: some may be missing, and it doesn't say if they run.":"Ośrodek nie podaje listy wyciągów. Te pochodzą z OpenStreetMap: niektórych może brakować i nie wiadomo, czy działają.","None open|list":"Żadne nie są otwarte","Find a lift":"Znajdź wyciąg","Find a slope":"Znajdź trasę","Status":"Stan","Open|list":"Otwarte","All|list":"Wszystkie","Lit|list":"Oświetlone","Nothing matches.":"Nic nie pasuje.","We don't have it on the map":"Nie mamy tego na mapie","1 lift":"1 wyciąg","{n} lifts|count":{"few":"{n} wyciągi","many":"{n} wyciągów","other":"{n} wyciągów"},"1 slope":"1 trasa","{n} slopes|count":{"few":"{n} trasy","many":"{n} tras","other":"{n} tras"},"1 slope|acted on":"1 trasę","{a} and {b}":"{a} i {b}","{list} open, the most this season":"Czynne: {list} – najwięcej w tym sezonie","{list} open, the most lifts this season":"Czynne: {list} – najwięcej wyciągów w tym sezonie","{list} open, the most slopes this season":"Czynne: {list} – najwięcej tras w tym sezonie","{list} open":"Czynne: {list}","Opened {opened}, closed {closed}":"Otwarto {opened}, zamknięto {closed}","Opened {what}":"Otwarto {what}","Closed {what}":"Zamknięto {what}","The lift list grew from {from} to {to}":"Lista wyciągów wydłużyła się z {from} do {to}","The lift list shrank from {from} to {to}":"Lista wyciągów skróciła się z {from} do {to}","The slope list grew from {from} to {to}":"Lista tras wydłużyła się z {from} do {to}","The slope list shrank from {from} to {to}":"Lista tras skróciła się z {from} do {to}","Already open when we started tracking it":"Był już otwarty, gdy zaczęliśmy go śledzić","Open again":"Znowu otwarty","Opened for the season":"Otwarcie sezonu","Closed for a day":"Zamknięty na jeden dzień","Closed|resort":"Zamknięty","{n} cm of fresh snow":"Spadło {n} cm śniegu","Started":"Uruchomiony","Stopped":"Zatrzymany","Show all ({n})":"Pokaż wszystko ({n})","Change history":"Historia zmian","Each day against the day before, from our reads during the day: of the day's reads, the one with more open.":"Każdy dzień w porównaniu z poprzednim, z naszych odczytów w ciągu dnia: z odczytów dnia ten, w którym czynne jest więcej.","no longer listed":"już nie na liście","open since {date}":"otwarty od {date}","closed since {date}":"zamknięty od {date}","not listed":"nie na liście","Days open: {n}":"Dni otwarcia: {n}","Lifts this season":"Wyciągi w tym sezonie","{open} of {total} lifts open on {date}":"Otwarte wyciągi {date}: {open} z {total}","Lift by lift since {date}, from our reads during the day: a lift is open on a day when any read had it open.":"Wyciąg po wyciągu od {date}, z naszych odczytów w ciągu dnia: wyciąg jest otwarty danego dnia, gdy którykolwiek odczyt pokazał go jako otwarty.","Clear|weather":"Bezchmurnie","Partly cloudy":"Częściowe zachmurzenie","Overcast":"Pochmurno","Fog":"Mgła","Drizzle":"Mżawka","Rain":"Deszcz","Snow":"Śnieg","Thunderstorm":"Burza","Top":"Góra","Middle":"Środek","Bottom":"Dół","Resort":"Ośrodek","Freezing level 9:00–17:00: {range} m":"Granica 0° 9:00–17:00: {range} m","lowest in the night after: {height} m":"najniższa w następującą noc: {height} m","Weather|forecast":"Pogoda","Temperature":"Temperatura","max / min":"maks. / min.","Snow|forecast":"Śnieg","Wind gusts":"Porywy wiatru","Freezing level|row":"Granica 0°","by day":"w dzień","gusts up to {speed}":"wiatr do {speed}","0° at {height}":"0° na {height}","today":"dziś","Most snow:":"Najwięcej śniegu:","No snow in the forecast for the week.":"Prognoza nie przewiduje śniegu w tym tygodniu.","Strong wind at the top (gusts above {speed} km/h):":"Silny wiatr na górze (porywy powyżej {speed} km/h):","Strong wind (gusts above {speed} km/h):":"Silny wiatr (porywy powyżej {speed} km/h):","lifts there may stop":"wyciągi mogą tam stać","lifts at the top may stop":"wyciągi na górze mogą stać","The week after: less certain":"Kolejny tydzień: prognoza mniej pewna","The next {n} days":"Kolejne {n} dni","Now · forecast for {time}":"Teraz · prognoza na {time}","wind {speed} km/h":"wiatr {speed} km/h","freezing level {height} m":"granica 0° {height} m","New snow in 7 days":"Nowy śnieg w 7 dni","Weather forecast":"Prognoza pogody","A model forecast for the resort, not its own report. Updated {time}.":"Prognoza z modelu pogody dla ośrodka, a nie jego własny raport. Aktualizacja: {time}.","Weather data by Open-Meteo.com":"Dane pogodowe: Open-Meteo.com","My region":"Mój region","Set as my region":"Ustaw jako mój region","Forget my region":"Zapomnij mój region","Open the resorts, the map, Today and Stats here":"Otwieraj tu ośrodki, mapę, Dziś i Statystyki","My region: {place}, off for this visit":"Mój region: {place}, wyłączony podczas tej wizyty","My region: {place}":"Mój region: {place}","On this visit you see all of Europe. Your region: {place}.":"Podczas tej wizyty widzisz całą Europę. Twój region: {place}.","Your region: {place}. The resorts, the map, Today and Stats open with it.":"Twój region: {place}. Ośrodki, mapa, Dziś i Statystyki otwierają się z nim.","Use my region again":"Wróć do mojego regionu","See all of Europe on this visit":"Pokaż całą Europę podczas tej wizyty","To change it, choose another country or region there and set it as yours.":"Aby go zmienić, wybierz tam inny kraj lub region i ustaw go jako swój.","Ski area size":"Wielkość ośrodka","Highest point":"Najwyższy punkt","Vertical drop":"Przewyższenie","Night skiing":"Nocna jazda","any":"dowolnie"};</script>
+<script type="module" src="/assets/resort.js"></script>
+</body>
+</html>

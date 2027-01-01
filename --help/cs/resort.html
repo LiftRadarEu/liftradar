@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>LiftRadar</title>
+<meta name="description" content="Která lyžařská střediska v Evropě jsou otevřená: vleky, sjezdovky, výška sněhu a počasí z hlášení samotných středisek, aktualizované třikrát denně.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="LiftRadar – Stav lyžařských středisek">
+<meta property="og:description" content="Která lyžařská střediska v Evropě jsou otevřená: vleky, sjezdovky, výška sněhu a počasí z hlášení samotných středisek, aktualizované třikrát denně.">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: kabina lanovky nad zasněženými vrcholy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/resort">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/resort">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/resort">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/resort">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/resort">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/resort">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/resort">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/resort">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/resort">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.css" crossorigin="anonymous" integrity="sha384-Q5Blg3vUVAlUKqIPJYz7wGnz40Vwrx4pVuFVicI73+8c/26Zr5hhckfuIiIUflLE">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/popup.css">
+<link rel="stylesheet" href="/assets/resort.css">
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Stav lyžařských středisek</small></span>
+    </a>
+    <nav aria-label="Hlavní">
+    <a class="pill" href="today.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      <span>Dnes</span>
+    </a>
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Střediska</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Mapa</span>
+    </a>
+    <a class="pill" href="stats.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      <span>Statistiky</span>
+    </a>
+    <a class="pill" href="about.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <span>O datech</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Stáhnout aplikaci</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Stáhnout aplikaci</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Jazyk">CS</summary>
+      <div>
+        <a href="/resort.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/resort.html" hreflang="cs" lang="cs" aria-current="true">Čeština</a>
+        <a href="/de/resort.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="/es/resort.html" hreflang="es" lang="es">Español</a>
+        <a href="/fr/resort.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/resort.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/resort.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/resort.html" hreflang="pl" lang="pl">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <div id="page"><p class="muted">Načítání…</p></div>
+  <footer class="site-footer">
+    <nav aria-label="Zápatí">
+      <a href="sources.html">Zdroje dat</a>
+      <a href="about.html">O datech</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Soukromí</a>
+      <span>Kontakt: miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+<!-- The CDN files must be the ones pinned: the browser refuses them otherwise. MapLibre GL JS is an ES module, which
+     the page's scripts import. -->
+<script type="importmap">
+{
+  "imports": {
+    "maplibre-gl": "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.mjs"
+  },
+  "integrity": {
+    "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.mjs": "sha384-ZEPnMfN8RZc+VuGJWD9jEpjkXJqDSwBZ66IXRH7T0Be/2XwFByZDpJIREH3zPqAB",
+    "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl-shared.mjs": "sha384-XWb7kIXVtN5GCUk0iH+L55pX/uMSUVIAbVx9/RfelwfMQzTtw/UQDETr+882qhsN"
+  }
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-contour@0.1.1/dist/index.min.js" crossorigin="anonymous" integrity="sha384-f2gK0HoDkM64k6ZBnbv6ZuvMzDqPOwrfTaIU9iv2BN7CWHyyTQJkPC9AoRNuuV39" defer></script>
+<script>window.STRINGS = {"morning":"ráno","afternoon":"odpoledne","new snow":"nový sníh","wind slab":"navátý sníh","persistent weak layers":"perzistentní slabé vrstvy","wet snow":"mokrý sníh","gliding snow":"klouzavý sníh","favourable situation":"příznivá situace","no distinct avalanche problem":"žádný výrazný lavinový problém","See all resorts":"Zobrazit všechna střediska","Highest lift station":"Nejvyšší stanice vleku","Lowest lift station":"Nejnižší stanice vleku","{share}% open":"{share} % otevřeno","Last snowfall {date}":"Poslední sněžení {date}","Lifts":"Vleky","By type":"Podle typu","Slopes":"Sjezdovky","By difficulty":"Podle obtížnosti","Mountain":"Nahoře","Valley":"Dole","Fresh snow":"Nový sníh","Avalanche danger":"Lavinové nebezpečí","{n} lifts|size":{"one":"{n} vlek","few":"{n} vleky","many":"{n} vleku","other":"{n} vleků"},"{n} slopes|size":{"one":"{n} sjezdovka","few":"{n} sjezdovky","many":"{n} sjezdovky","other":"{n} sjezdovek"},"{km} km of slopes":"{km} km sjezdovek","Closed now":"Středisko je teď zavřené","Opens {date}":"Otevírá {date}","as the resort announced it":"podle oznámení střediska","{change} since yesterday":"{change} od včera","{change} lifts|change":{"one":"{change} vlek","few":"{change} vleky","many":"{change} vleku","other":"{change} vleků"},"{change} slopes|change":{"one":"{change} sjezdovka","few":"{change} sjezdovky","many":"{change} sjezdovky","other":"{change} sjezdovek"},"Since yesterday: {changes}":"Od včera: {changes}","No report: the resort's report couldn't be read since {since}; only the area's size (lifts, slopes, km) is kept.":"Bez hlášení: hlášení střediska se nedaří načíst od {since}; zachována je jen velikost oblasti (vleky, sjezdovky, km).","Status, lifts and slopes as read {since}: the latest report couldn't be read.":"Stav, vleky a sjezdovky podle načtení z {since}: nejnovější hlášení se nepodařilo načíst.","Closed: no snow depths are shown, since closed resorts' reports often still carry last season's.":"Zavřeno: výška sněhu se nezobrazuje, protože hlášení zavřených středisek často ještě obsahují hodnoty z minulé sezóny.","No report for 14 days: only the area's size (lifts, slopes, km) is kept; the 0 open lifts means not reported.":"Bez hlášení 14 dní: zachována je jen velikost oblasti (vleky, sjezdovky, km); 0 otevřených vleků znamená, že údaj chybí.","Opened {date}":"Otevřeno od {date}","Closes {date}":"Zavírá {date}","Season":"Sezóna","As the resort announced it: it can open later or close earlier.":"Jak ji středisko ohlásilo: může otevřít později nebo zavřít dříve.","{open} of {total} lifts":"{open} z {total} vleků","{open} of {total} km of slopes":"{open} z {total} km sjezdovek","{open} of {total} slopes":"{open} z {total} sjezdovek","{cm} cm of snow on the mountain":"{cm} cm sněhu nahoře","{cm} cm of fresh snow":"{cm} cm nového sněhu","As of {time}, {name} is open: {facts}.":"Stav {time}: středisko {name} je otevřené ({facts}).","As of {time}, {name} is open.":"Stav {time}: středisko {name} je otevřené.","As of {time}, {name} is closed.":"Stav {time}: středisko {name} je zavřené.","As of {time}, {name} has no current report.":"Stav {time}: středisko {name} nemá aktuální hlášení.","Checked {time}":"Zkontrolováno {time}","resort's last change {time}":"poslední změna od střediska {time}","The resort hasn't changed its report for {n} days: check its own page.":"Středisko nezměnilo hlášení {n} dní: ověřte si to na jeho stránkách.","Resort website":"Web střediska","Also known as {names}":"Známé také jako {names}","the treeline":"horní hranice lesa","above the treeline":"nad horní hranicí lesa","below the treeline":"pod horní hranicí lesa","above {m} m":"nad {m} m","below {m} m":"pod {m} m","all elevations":"všechny výšky","Generally stable snow. As a rule, only a heavy load triggers an avalanche, in isolated spots on very steep, extreme terrain. Only small and medium natural avalanches are possible.":"Sníh je celkově stabilní. Lavinu zpravidla uvolní jen velké zatížení, na ojedinělých místech ve velmi strmém, extrémním terénu. Možné jsou jen malé a střední samovolné laviny.","An avalanche can be triggered mainly by a heavy load, such as two or more skiers close together, above all on the steep slopes the bulletin describes. Very large natural avalanches are unlikely.":"Lavinu může uvolnit především velké zatížení, třeba dva nebo více lyžařů blízko sebe, zejména na strmých svazích popsaných v předpovědi. Velmi velké samovolné laviny jsou nepravděpodobné.","A single skier can trigger an avalanche, above all on the steep slopes the bulletin describes. Some large and, in isolated cases, very large natural avalanches are possible.":"Lavinu může uvolnit i jediný lyžař, především na strmých svazích popsaných v předpovědi. Možné jsou některé velké a ojediněle i velmi velké samovolné laviny.","A single skier is likely to trigger an avalanche on many steep slopes. In some cases, many large and often very large natural avalanches are to be expected.":"Na mnoha strmých svazích lavinu pravděpodobně uvolní i jediný lyžař. V některých případech lze očekávat četné velké a často i velmi velké samovolné laviny.","Many very large and often extremely large natural avalanches are expected, even on moderately steep terrain.":"Lze očekávat četné velmi velké a často i extrémně velké samovolné laviny, a to i v mírně strmém terénu.","Problems: {list}":"Problémy: {list}","Avalanche bulletin":"Lavinová předpověď","What the levels mean":"Co stupně znamenají","Valid {from} – {until}":"Platí {from} – {until}","JSON URL":"Adresa JSON","Copy":"Kopírovat","Copied":"Zkopírováno","Press ⌘C":"Stiskněte ⌘C","Data":"Data","This resort's JSON, e.g. for the ":"Soubor JSON tohoto střediska, např. pro ","TRMNL plugin":"plugin TRMNL",": paste it as its Resort.":": vložte ho do pole Resort.","Open|file":"Otevřít","Current conditions":"Aktuální podmínky","Resort information":"Informace o středisku","Sources":"Zdroje","Ski region":"Lyžařský region","Other resorts in the region":"Další střediska v regionu","Collected since {date}.":"Data sbíráme od {date}.","Snow on the mountain":"Sníh nahoře","Open lifts":"Otevřené vleky","Open slopes":"Otevřené sjezdovky","Nearby resorts":"Střediska v okolí","Lifts and slopes":"Vleky a sjezdovky","Forecast: {cm} cm of new snow in 7 days":"Předpověď: {cm} cm nového sněhu za 7 dní","Forecast: no new snow in 7 days":"Předpověď: žádný nový sníh za 7 dní","Map of {name}":"Mapa: {name}","Last {n} days":{"one":"Poslední {n} den","few":"Poslední {n} dny","many":"Posledních {n} dne","other":"Posledních {n} dní"},"Map of all resorts →":"Mapa všech středisek →","The map could not load.":"Mapu se nepodařilo načíst.","No history ({message}).":"Bez historie ({message}).","No resort given.":"Nebylo zadáno středisko.","There's no such resort.":"Takové středisko neexistuje.","Could not load the resort ({message}).":"Středisko se nepodařilo načíst ({message}).","{n} lifts":{"one":"{n} vlek","few":"{n} vleky","many":"{n} vleku","other":"{n} vleků"},"{n} slopes":{"one":"{n} sjezdovka","few":"{n} sjezdovky","many":"{n} sjezdovky","other":"{n} sjezdovek"},"{cm} cm of snow":"{cm} cm sněhu","Part of the linked ski area":"Součást propojené lyžařské oblasti","The whole area":"Celá oblast","All resorts":"Všechna střediska","open":"otevřeno","closed":"zavřeno","no report":"bez hlášení","low":"nízké","moderate":"mírné","considerable":"značné","high":"vysoké","very high":"velmi vysoké","no snow":"bez sněhu","no rating":"bez hodnocení","fresh snow|snow type":"čerstvý sníh","powder|snow type":"prašan","packed snow|snow type":"upravený sníh","hard snow|snow type":"tvrdý sníh","wet snow|snow type":"mokrý sníh","spring snow|snow type":"jarní sníh","artificial snow|snow type":"technický sníh","variable conditions|snow type":"proměnlivé podmínky","crust|snow type":"krusta","wind-blown snow|snow type":"navátý sníh","Updated {time}":"Aktualizace: {time}","We read the reports three times a day, at about 08:20, 09:40 and 13:40 CET.":"Hlášení načítáme třikrát denně, kolem 8:20, 9:40 a 13:40 SEČ.","All countries":"Všechny země","Country":"Země","Loading…":"Načítání…","credit required":"nutno uvést zdroj","Snow and lift data provided by ":"Data o sněhu a vlecích poskytuje ","Compare":"Porovnat","Every lift and piste on the real terrain":"Každý vlek a každá sjezdovka ve skutečném terénu","Not enough runs yet.":"Zatím málo načtení.","{title}: {value} on {date}, since {start}":"{title}: {value} dne {date}, od {start}","Remove from favourites":"Odebrat z oblíbených","Add to favourites":"Přidat do oblíbených","In favourites":"V oblíbených","from {time}":"od {time}","until {time}|hours":"do {time}","in the evening":"večer","in the daytime":"přes den","Evening":"Večer","Every day":"Každý den","Today":"Dnes","from {date}":"od {date}","until {date}":"do {date}","only sometimes":"jen někdy","Later in the season":"Později v sezóně","Only sometimes: on request, on selected dates or when there's enough snow.":"Jen někdy: na vyžádání, ve vybrané dny nebo při dostatku sněhu.","Check with the resort ↗":"Ověřte ve středisku ↗","Check with the resort.":"Ověřte ve středisku.","From the resort's website, for the {season} season.":"Z webu střediska, pro sezónu {season}.","Night skiing on the slopes:":"Večerní lyžování na sjezdovkách:","Night skiing at the lifts:":"Večerní lyžování u vleků a lanovek:","Lift hours":"Provoz vleků a lanovek","closed today":"dnes zavřeno","Other hours:":"Jiné časy:","closed|day":"zavřeno","The resort's plan, not whether the lifts are running now.":"Plán střediska, ne zda vleky právě jezdí.","lit|sledge run":"osvětlená","Sledge runs":"Sáňkařské dráhy","{n} more sledge runs":{"one":"Ještě {n} sáňkařská dráha","few":"Ještě {n} sáňkařské dráhy","many":"Ještě {n} sáňkařské dráhy","other":"Ještě {n} sáňkařských drah"},"The hours are the resort's plan.":"Časy jsou plánem střediska.","Show the map here":"Zobrazit mapu zde","Close":"Zavřít","See the resort in 3D":"Zobrazit středisko ve 3D","Show the whole resort":"Zobrazit celé středisko","Zoom in":"Přiblížit","Zoom out":"Oddálit","Map data sources":"Zdroje dat mapy","Enlarge the map":"Zvětšit mapu","Chairlift":"Sedačková lanovka","Gondola":"Kabinková lanovka","Cable car":"Kyvadlová lanovka","Chairlift and gondola":"Kombinovaná lanovka","Funicular":"Pozemní lanovka","Railway":"Železnice","T-bar":"Kotvový vlek","Drag lift":"Vlek","Rope tow":"Lanový vlek","Magic carpet":"Pás","in preparation":"v přípravě","novice":"pro začátečníky","easy":"lehká","intermediate":"středně těžká","advanced":"těžká","expert":"velmi těžká","freeride":"freeride","extreme":"extrémní","Length":"Délka","Vertical":"Převýšení","Ride time":"Doba jízdy","Capacity":"Kapacita","{n} people/h":"{n} osob/h","Seats":"Míst","Lit|a piste":"Osvětlená","Heated seats":"Vyhřívané sedačky","Weather bubble":"Ochranná bublina","Groomed":"Upravovaná","Moguls":"Boule","Not groomed":"Neupravovaná","Piste":"Sjezdovka","Cross-country trail":"Běžecká trať","Ski touring route":"Skialpinistická trasa","Snowpark":"Snowpark","Sledding run":"Sáňkařská dráha","in a tunnel":"v tunelu","Lift":"Vlek","out of service":"mimo provoz","Status not known":"Stav neznámý","Details from OpenStreetMap":"Údaje z OpenStreetMap","Measuring points":"Měřicí místa","Station":"Stanice","Elevation":"Nadmořská výška","Depth":"Výška","Fresh":"Nový","Temp.":"Tepl.","Condition":"Podmínky","Very easy":"Velmi lehké","Lifts by type":"Vleky podle typu","All lifts":"Všechny vleky","Slopes by difficulty":"Sjezdovky podle obtížnosti","All slopes":"Všechny sjezdovky","The list could not load.":"Seznam se nepodařilo načíst.","Metro":"Metro","Other":"Ostatní","Gondolas":"Kabinkové lanovky","Cable cars":"Kyvadlové lanovky","Chairlifts":"Sedačkové lanovky","Drag lifts":"Vleky","Carpets":"Pásy","Funiculars":"Pozemní lanovky","Metros":"Metra","Railways":"Železnice","Easy":"Lehké","Intermediate":"Středně těžké","Difficult":"Těžké","Ski routes":"Neupravované trasy","Green":"Zelená","Blue":"Modrá","Red":"Červená","Black":"Černá","Yellow":"Žlutá","Orange":"Oranžová","open|slope":"otevřená","closed|slope":"zavřená","unknown":"neznámý","Has lights for night skiing":"Osvětlená sjezdovka","Has lights, by OpenStreetMap":"Osvětlená podle OpenStreetMap","≈ length and height difference on the OpenStreetMap map, where the resort gives none":"≈ délka a převýšení změřené na mapě OpenStreetMap, když je středisko neuvádí","The resort doesn't list its lifts. These are from OpenStreetMap: some may be missing, and it doesn't say if they run.":"Středisko seznam svých vleků neuvádí. Tyto pocházejí z OpenStreetMap: některé mohou chybět a není tam uvedeno, zda jezdí.","None open|list":"Nic není otevřeno","Find a lift":"Najít vlek nebo lanovku","Find a slope":"Najít sjezdovku","Status":"Stav","Open|list":"Otevřené","All|list":"Všechny","Lit|list":"Osvětlené","Nothing matches.":"Nic neodpovídá.","We don't have it on the map":"Na mapě to nemáme","1 lift":"1 vlek","{n} lifts|count":{"few":"{n} vleky","many":"{n} vleku","other":"{n} vleků"},"1 slope":"1 sjezdovka","{n} slopes|count":{"few":"{n} sjezdovky","many":"{n} sjezdovky","other":"{n} sjezdovek"},"1 slope|acted on":"1 sjezdovku","{a} and {b}":"{a} a {b}","{list} open, the most this season":"V provozu: {list} – nejvíc v této sezóně","{list} open, the most lifts this season":"V provozu: {list} – nejvíc vleků v této sezóně","{list} open, the most slopes this season":"V provozu: {list} – nejvíc sjezdovek v této sezóně","{list} open":"V provozu: {list}","Opened {opened}, closed {closed}":"Otevřeno {opened}, zavřeno {closed}","Opened {what}":"Otevřeno: {what}","Closed {what}":"Zavřeno: {what}","The lift list grew from {from} to {to}":"Seznam vleků se rozšířil z {from} na {to}","The lift list shrank from {from} to {to}":"Seznam vleků se zkrátil z {from} na {to}","The slope list grew from {from} to {to}":"Seznam sjezdovek se rozšířil z {from} na {to}","The slope list shrank from {from} to {to}":"Seznam sjezdovek se zkrátil z {from} na {to}","Already open when we started tracking it":"Bylo už otevřené, když jsme ho začali sledovat","Open again":"Znovu otevřeno","Opened for the season":"Zahájení sezóny","Closed for a day":"Zavřeno na jeden den","Closed|resort":"Zavřeno","{n} cm of fresh snow":"Napadlo {n} cm sněhu","Started":"Spuštěn","Stopped":"Zastaven","Show all ({n})":"Zobrazit vše ({n})","Change history":"Historie změn","Each day against the day before, from our reads during the day: of the day's reads, the one with more open.":"Každý den ve srovnání s předchozím, z našich načtení během dne: z načtení dne to, ve kterém je otevřeno víc.","no longer listed":"už není na seznamu","open since {date}":"otevřeno od {date}","closed since {date}":"zavřeno od {date}","not listed":"není na seznamu","Days open: {n}":"Dny provozu: {n}","Lifts this season":"Vleky v této sezóně","{open} of {total} lifts open on {date}":"Otevřené vleky {date}: {open} z {total}","Lift by lift since {date}, from our reads during the day: a lift is open on a day when any read had it open.":"Vlek po vleku od {date}, z našich načtení během dne: vlek je v daný den otevřený, když ho kterékoli načtení ukázalo jako otevřený.","Clear|weather":"Jasno","Partly cloudy":"Polojasno","Overcast":"Zataženo","Fog":"Mlha","Drizzle":"Mrholení","Rain":"Déšť","Snow":"Sníh","Thunderstorm":"Bouřka","Top":"Nahoře","Middle":"Uprostřed","Bottom":"Dole","Resort":"Středisko","Freezing level 9:00–17:00: {range} m":"Nulová izoterma 9:00–17:00: {range} m","lowest in the night after: {height} m":"nejnižší v následující noci: {height} m","Weather|forecast":"Počasí","Temperature":"Teplota","max / min":"max. / min.","Snow|forecast":"Sníh","Wind gusts":"Nárazy větru","Freezing level|row":"Nulová izoterma","by day":"přes den","gusts up to {speed}":"nárazy až {speed}","0° at {height}":"0° ve {height}","today":"dnes","Most snow:":"Nejvíc sněhu:","No snow in the forecast for the week.":"Předpověď na tento týden sníh nečeká.","Strong wind at the top (gusts above {speed} km/h):":"Silný vítr nahoře (nárazy nad {speed} km/h):","Strong wind (gusts above {speed} km/h):":"Silný vítr (nárazy nad {speed} km/h):","lifts there may stop":"vleky se tam mohou zastavit","lifts at the top may stop":"vleky nahoře se mohou zastavit","The week after: less certain":"Další týden: méně jistá předpověď","The next {n} days":"Dalších {n} dní","Now · forecast for {time}":"Teď · předpověď na {time}","wind {speed} km/h":"vítr {speed} km/h","freezing level {height} m":"nulová izoterma {height} m","New snow in 7 days":"Nový sníh za 7 dní","Weather forecast":"Předpověď počasí","A model forecast for the resort, not its own report. Updated {time}.":"Předpověď meteorologického modelu pro středisko, ne jeho vlastní hlášení. Aktualizace: {time}.","Weather data by Open-Meteo.com":"Data o počasí: Open-Meteo.com","My region":"Můj region","Set as my region":"Nastavit jako můj region","Forget my region":"Zapomenout můj region","Open the resorts, the map, Today and Stats here":"Otevírat zde střediska, mapu, Dnes a Statistiky","My region: {place}, off for this visit":"Můj region: {place}, při této návštěvě vypnutý","My region: {place}":"Můj region: {place}","On this visit you see all of Europe. Your region: {place}.":"Při této návštěvě vidíte celou Evropu. Váš region: {place}.","Your region: {place}. The resorts, the map, Today and Stats open with it.":"Váš region: {place}. Střediska, mapa, Dnes a Statistiky se otevírají s ním.","Use my region again":"Znovu použít můj region","See all of Europe on this visit":"Při této návštěvě ukázat celou Evropu","To change it, choose another country or region there and set it as yours.":"Chcete-li ho změnit, vyberte tam jinou zemi nebo region a nastavte ho jako svůj.","Ski area size":"Velikost střediska","Highest point":"Nejvyšší bod","Vertical drop":"Převýšení","Night skiing":"Večerní lyžování","any":"libovolně"};</script>
+<script type="module" src="/assets/resort.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>3D mapa – LiftRadar</title>
+<meta name="description" content="Lyžařské středisko ve 3D: vleky a sjezdovky v terénu, s dnešním stavem z hlášení střediska.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="3D mapa – LiftRadar">
+<meta property="og:description" content="Lyžařské středisko ve 3D: vleky a sjezdovky v terénu, s dnešním stavem z hlášení střediska.">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: kabina lanovky nad zasněženými vrcholy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/3d">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/3d">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/3d">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/3d">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/3d">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/3d">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/3d">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/3d">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/3d">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.css" crossorigin="anonymous" integrity="sha384-Q5Blg3vUVAlUKqIPJYz7wGnz40Vwrx4pVuFVicI73+8c/26Zr5hhckfuIiIUflLE">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/3d.css">
+</head>
+<body>
+<header class="site-header">
+  <h1><a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Stav lyžařských středisek</small></span>
+  </a></h1>
+  <span class="muted"><span id="updated">Načítání…</span></span>
+  <nav aria-label="Hlavní">
+  <a class="pill" href="resorts.html">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+    <span>Střediska</span>
+  </a>
+  <a class="pill" href="stats.html">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+    <span>Statistiky</span>
+  </a>
+  <a class="pill" href="about.html">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+    <span>O datech</span>
+  </a>
+  <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+    <span>Stáhnout aplikaci</span>
+  </a>
+  <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+    <span>Stáhnout aplikaci</span>
+  </a>
+  <details class="lang-menu">
+    <summary class="pill lang" aria-label="Jazyk">CS</summary>
+    <div>
+      <a href="/3d.html" hreflang="en" lang="en">English</a>
+      <a href="/cs/3d.html" hreflang="cs" lang="cs" aria-current="true">Čeština</a>
+      <a href="/de/3d.html" hreflang="de" lang="de">Deutsch</a>
+      <a href="/es/3d.html" hreflang="es" lang="es">Español</a>
+      <a href="/fr/3d.html" hreflang="fr" lang="fr">Français</a>
+      <a href="/it/3d.html" hreflang="it" lang="it">Italiano</a>
+      <a href="/nl/3d.html" hreflang="nl" lang="nl">Nederlands</a>
+      <a href="/pl/3d.html" hreflang="pl" lang="pl">Polski</a>
+    </div>
+  </details>
+  </nav>
+</header>
+<div class="map-wrap">
+  <section id="map" aria-label="3D mapa střediska"></section>
+  <details class="panel" id="panel" open>
+    <summary id="title">3D mapa</summary>
+    <div class="panel-body" id="info">
+      <p class="hint">Načítání…</p>
+    </div>
+  </details>
+</div>
+<!-- The CDN files must be the ones pinned: the browser refuses them otherwise. MapLibre GL JS is an ES module, which
+     the page's scripts import (and three.js, which assets/scene.js imports, and three.core.js, which it imports in turn). -->
+<script type="importmap">
+{
+  "imports": {
+    "maplibre-gl": "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.mjs"
+  },
+  "integrity": {
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.module.min.js": "sha512-F6gJHU01wmqHJCSeajo30HX2Rt2CHvPCaONRYovudSEky46Sr2xqM9YUm4gcrJn0sOLrs3HUb3Y6GTMXK5lMtQ==",
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.core.js": "sha512-TeU5i/TRAQrBlAeoc8J+RjivF8BFwtV+G5B0Eh/GcMpIIQ/HikCVbutjYnXFDjai3AGaB7cLJ66ELWXciDSnxw==",
+    "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.mjs": "sha384-ZEPnMfN8RZc+VuGJWD9jEpjkXJqDSwBZ66IXRH7T0Be/2XwFByZDpJIREH3zPqAB",
+    "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl-shared.mjs": "sha384-XWb7kIXVtN5GCUk0iH+L55pX/uMSUVIAbVx9/RfelwfMQzTtw/UQDETr+882qhsN"
+  }
+}
+</script>
+<script>window.STRINGS = {"Face north":"Natočit na sever","Zoom in":"Přiblížit","Zoom out":"Oddálit","Lift":"Vlek","in a tunnel":"v tunelu","{n} seats":{"one":"{n} místo","few":"{n} místa","many":"{n} místa","other":"{n} míst"},"{n} people/h":"{n} osob/h","Snowpark":"Snowpark","Piste":"Sjezdovka","Closed or in preparation":"Zavřené nebo v přípravě","Sun":"Slunce","Terrain":"Terén","Pistes and lifts":"Sjezdovky a vleky","contributors":"přispěvatelé","Villages, roads and huts":"Obce, silnice a chaty","Map data sources":"Zdroje dat mapy","Lifts":"Vleky","Huts and restaurants":"Chaty a restaurace","Current status":"Aktuální stav","Settings":"Nastavení","Names on the map":"Názvy na mapě","Places":"Obce","Slopes":"Sjezdovky","Lifts and slopes":"Vleky a sjezdovky","Drag to move it, right-drag (or with Ctrl) to turn and tilt it, scroll to zoom.":"Tažením posouváte, tažením pravým tlačítkem (nebo s Ctrl) otáčíte a nakláníte, kolečkem přibližujete.","One finger moves it, two zoom, turn and tilt it.":"Jeden prst posouvá, dva přibližují, otáčejí a naklánějí.","3D map":"3D mapa","Area page":"Stránka oblasti","This browser can't draw the whole area in 3D. Its resorts one by one:":"Tento prohlížeč neumí zobrazit celou oblast ve 3D. Její střediska jednotlivě:","Back to the start view":"Zpět na úvodní pohled","Drag to turn the model; right-drag or Shift-drag to move it; scroll or pinch to zoom. On a phone: one finger turns it, two move and zoom it.":"Tažením model otáčíte; tažením pravým tlačítkem nebo se Shiftem ho posouváte; kolečkem nebo sevřením prstů přibližujete. Na telefonu: jeden prst otáčí, dva posouvají a přibližují.","Moving lifts":"Pohyblivé vleky","Open a resort from the map, then its 3D map.":"Otevřete středisko na mapě a pak jeho 3D mapu.","Map":"Mapa","Resort page":"Stránka střediska","The map could not load.":"Mapu se nepodařilo načíst.","Close":"Zavřít","All resorts":"Všechna střediska","Chairlift":"Sedačková lanovka","Gondola":"Kabinková lanovka","Cable car":"Kyvadlová lanovka","Chairlift and gondola":"Kombinovaná lanovka","Funicular":"Pozemní lanovka","Railway":"Železnice","T-bar":"Kotvový vlek","Drag lift":"Vlek","Rope tow":"Lanový vlek","Magic carpet":"Pás","open":"otevřeno","closed":"zavřeno","in preparation":"v přípravě","novice":"pro začátečníky","easy":"lehká","intermediate":"středně těžká","advanced":"těžká","expert":"velmi těžká","freeride":"freeride","extreme":"extrémní","Length":"Délka","Vertical":"Převýšení","Ride time":"Doba jízdy","Capacity":"Kapacita","Seats":"Míst","Lit|a piste":"Osvětlená","Heated seats":"Vyhřívané sedačky","Weather bubble":"Ochranná bublina","Groomed":"Upravovaná","Moguls":"Boule","Not groomed":"Neupravovaná","Cross-country trail":"Běžecká trať","Ski touring route":"Skialpinistická trasa","Sledding run":"Sáňkařská dráha","out of service":"mimo provoz","Status not known":"Stav neznámý","no report":"bez hlášení","low":"nízké","moderate":"mírné","considerable":"značné","high":"vysoké","very high":"velmi vysoké","no snow":"bez sněhu","no rating":"bez hodnocení","fresh snow|snow type":"čerstvý sníh","powder|snow type":"prašan","packed snow|snow type":"upravený sníh","hard snow|snow type":"tvrdý sníh","wet snow|snow type":"mokrý sníh","spring snow|snow type":"jarní sníh","artificial snow|snow type":"technický sníh","variable conditions|snow type":"proměnlivé podmínky","crust|snow type":"krusta","wind-blown snow|snow type":"navátý sníh","{n} lifts":{"one":"{n} vlek","few":"{n} vleky","many":"{n} vleku","other":"{n} vleků"},"{km} km of slopes":"{km} km sjezdovek","{n} slopes":{"one":"{n} sjezdovka","few":"{n} sjezdovky","many":"{n} sjezdovky","other":"{n} sjezdovek"},"Updated {time}":"Aktualizace: {time}","We read the reports three times a day, at about 08:20, 09:40 and 13:40 CET.":"Hlášení načítáme třikrát denně, kolem 8:20, 9:40 a 13:40 SEČ.","All countries":"Všechny země","Country":"Země","Loading…":"Načítání…","credit required":"nutno uvést zdroj","Snow and lift data provided by ":"Data o sněhu a vlecích poskytuje ","Compare":"Porovnat","Every lift and piste on the real terrain":"Každý vlek a každá sjezdovka ve skutečném terénu","My region":"Můj region","Set as my region":"Nastavit jako můj region","Forget my region":"Zapomenout můj region","Open the resorts, the map, Today and Stats here":"Otevírat zde střediska, mapu, Dnes a Statistiky","My region: {place}, off for this visit":"Můj region: {place}, při této návštěvě vypnutý","My region: {place}":"Můj region: {place}","On this visit you see all of Europe. Your region: {place}.":"Při této návštěvě vidíte celou Evropu. Váš region: {place}.","Your region: {place}. The resorts, the map, Today and Stats open with it.":"Váš region: {place}. Střediska, mapa, Dnes a Statistiky se otevírají s ním.","Use my region again":"Znovu použít můj region","See all of Europe on this visit":"Při této návštěvě ukázat celou Evropu","To change it, choose another country or region there and set it as yours.":"Chcete-li ho změnit, vyberte tam jinou zemi nebo region a nastavte ho jako svůj.","Ski area size":"Velikost střediska","All lifts":"Všechny vleky","All slopes":"Všechny sjezdovky","Open lifts":"Otevřené vleky","Open slopes":"Otevřené sjezdovky","Snow on the mountain":"Sníh nahoře","Fresh snow":"Nový sníh","Highest point":"Nejvyšší bod","Vertical drop":"Převýšení","Night skiing":"Večerní lyžování","Sledge runs":"Sáňkařské dráhy","any":"libovolně"};</script>
+<script type="module" src="/assets/scene.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>Über die Daten – LiftRadar</title>
+<meta name="description" content="Was die Zahlen von LiftRadar bedeuten: Status, offene Lifte und Pisten, Schneehöhe, Lawinengefahr und Karte, wie sie gelesen werden und ihre Grenzen.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="Über die Daten – LiftRadar">
+<meta property="og:description" content="Was die Zahlen von LiftRadar bedeuten: Status, offene Lifte und Pisten, Schneehöhe, Lawinengefahr und Karte, wie sie gelesen werden und ihre Grenzen.">
+<meta property="og:url" content="https://liftradar.eu/de/about">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: eine Seilbahnkabine über verschneiten Gipfeln">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://liftradar.eu/de/about">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/about">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/about">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/about">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/about">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/about">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/about">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/about">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/about">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/about">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/text.css">
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Status der Skigebiete</small></span>
+    </a>
+    <nav aria-label="Hauptmenü">
+    <a class="pill" href="today.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      <span>Heute</span>
+    </a>
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Skigebiete</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Karte</span>
+    </a>
+    <a class="pill" href="stats.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      <span>Statistik</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>App laden</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>App laden</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Sprache">DE</summary>
+      <div>
+        <a href="/about.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/about.html" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/de/about.html" hreflang="de" lang="de" aria-current="true">Deutsch</a>
+        <a href="/es/about.html" hreflang="es" lang="es">Español</a>
+        <a href="/fr/about.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/about.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/about.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/about.html" hreflang="pl" lang="pl">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <h1>Über die Daten</h1>
+  <p>Was die Zahlen bedeuten und wo sie täuschen können. LiftRadar ist keine offizielle Quelle: Berichte können verspätet oder falsch sein, prüfe daher vor der Fahrt die Website des Skigebiets.</p>
+  <p>Alle Daten sind frei lesbar: als JSON-Dateien und für KI-Assistenten als MCP-Server. Wie man beide nutzt, steht unter <a href="api.html">API</a>.</p>
+  <ul class="toc">
+    <li><a href="#sources">Quellen</a></li>
+    <li><a href="#timing">Zeitpunkte</a></li>
+    <li><a href="#status">Status</a></li>
+    <li><a href="#snow">Schnee</a></li>
+    <li><a href="#lifts-and-slopes">Lifte und Pisten</a></li>
+    <li><a href="#avalanche-danger">Lawinengefahr</a></li>
+    <li><a href="#weather">Wetter</a></li>
+    <li><a href="#locations">Karte</a></li>
+    <li><a href="#archive">Verlauf</a></li>
+    <li><a href="#developers">Für Entwickler</a></li>
+  </ul>
+
+  <h2 id="sources">Quellen</h2>
+  <p>Jede Zahl beginnt mit einem Bericht der Skigebiete, ihres regionalen oder nationalen Meldedienstes oder ihres Pistenplans. LiftRadar liest diese Berichte und bringt sie in ein einheitliches Format. Die vollständige Liste steht unter <a href="sources.html">Datenquellen</a>, und die Seite jedes Skigebiets verlinkt die Berichte, aus denen sie entstanden ist.</p>
+  <p>Nicht jedes Skigebiet hat einen Live-Bericht. Für manche gibt es noch keine Quelle, die wir lesen können, oder eine, deren Bedingungen es nicht erlauben. Wir führen sie mit ihrer Größe und „Kein Bericht“ auf oder lassen sie weg.</p>
+
+  <h2 id="timing">Zeitpunkte</h2>
+  <p>Wir lesen jeden Bericht dreimal täglich, gegen 08:20, 09:40 und 13:40 Uhr MEZ (im Sommer MESZ), das ganze Jahr. Skigebietsseiten zeigen zwei Zeiten:</p>
+  <dl>
+    <dt>Geprüft</dt>
+    <dd>Wann wir den gezeigten Bericht gelesen haben. Viele Skigebiete tragen den Tagesbericht spät ein: Um 08:20 behalten wir den letzten, es sei denn, das Skigebiet ist geöffnet oder hat sich an diesem Morgen als geschlossen gemeldet.</dd>
+    <dt>Letzte Änderung durch das Skigebiet</dt>
+    <dd>Wann das Skigebiet ihn zuletzt aktualisiert hat. Meldesysteme können diese Zeit täglich erneuern, ohne dass sich eine Zahl ändert, und Pistenpläne können sie tagelang behalten, während dieselben Lifte offen sind.</dd>
+  </dl>
+  <p>Sie werden hervorgehoben, wenn der Bericht eines offenen Skigebiets im letzten Durchlauf nicht gelesen werden konnte oder älter als 7 Tage ist. Viele Quellen geben gar keine Berichtszeit an, unter anderem in Frankreich, Finnland, Tschechien und Spanien. Dort können wir einen alten Bericht nicht von einem aktuellen unterscheiden, ein Skigebiet, das nicht mehr aktualisiert, kann also weiter als offen erscheinen.</p>
+
+  <h2 id="status">Status</h2>
+  <dl>
+    <dt>Offen</dt>
+    <dd>Das Skigebiet meldet, dass es offen ist. In den meisten Ländern braucht es dafür mindestens eine offene Piste, denn Lifte fahren außerhalb der Saison auch für Wanderer, und einen laufenden Lift, denn manche Berichte zeigen Pisten offen, bevor ein Lift fährt. Französische Skigebiete zählen, was später am Tag öffnen soll, und einige zeigen über Nacht alles als geschlossen, sie können also morgens geschlossen und mittags offen erscheinen.</dd>
+    <dt>Geschlossen</dt>
+    <dd>Das Skigebiet meldet, dass es geschlossen ist. Wir zeigen 0 offene Lifte, Pisten und km und keine Schneehöhen, weil Berichte geschlossener Skigebiete oft noch die Zahlen der letzten Saison enthalten.</dd>
+    <dt>Kein Bericht</dt>
+    <dd>Das Skigebiet hat seit 14 Tagen nichts gemeldet (zum Beispiel vor der Saison) und sein letzter Bericht meldet noch etwas als offen, wir konnten seinen Bericht seit über 2 Tagen nicht lesen, oder wir lesen für es noch keinen Live-Status. Nur die Größe des Gebiets bleibt erhalten. Eine 0 bedeutet hier „nicht gemeldet“, nicht dass alle Lifte geschlossen sind. Ein Skigebiet, dessen letzter Bericht, auch ein alter, nichts als offen meldet, ist dagegen geschlossen, ebenso eines, das wir nur mit seiner Größe führen, vor dem ersten Tag, den es angekündigt hat; und vor dem ersten Tag, den seine Quelle angibt (Norwegens fnugg), ist keines offen.</dd>
+  </dl>
+  <p>Ist die Website eines Skigebiets nicht erreichbar oder wurde sie geändert, behält es seinen letzten Status, seine Lifte und Pisten bis zu 2 Tage.</p>
+  <p>Die Seite eines Skigebiets zeigt den ersten und letzten Tag seiner Saison, wie das Skigebiet sie angekündigt hat, sofern wir sie kennen. Sie ändern seinen Status nicht.</p>
+
+  <h2 id="snow">Schnee</h2>
+  <p><b>Berg</b> und <b>Tal</b> sind die höchste und niedrigste Schneehöhe, die ein Skigebiet meldet, auf seinen Pisten oder an seinen Messstellen. Sie sind zwischen Ländern nicht immer vergleichbar:</p>
+  <ul>
+    <li><b>Schweiz:</b> Die meisten Skigebiete melden keine Schneehöhen, daher nutzen wir die nächsten SLF-Stationen. Sie messen freies Gelände, nicht Pisten, und können einige Kilometer vom Skigebiet entfernt sein.</li>
+    <li><b>Finnland:</b> Kein Skigebiet meldet seine Schneehöhe auf den Pisten. Die Talhöhe ist Naturschnee an der nächsten Wetterstation, oft im Flachland.</li>
+    <li><b>Keine Schneehöhe:</b> Skigebiete, die nur aus einem Pistenplan gelesen werden, haben keine, ebenso einige andere.</li>
+  </ul>
+  <p>Regionale Berichte behalten alte Werte eines Skigebiets, bis es sie löscht, prüfe daher das Datum des letzten Schneefalls.</p>
+
+  <h2 id="lifts-and-slopes">Lifte und Pisten</h2>
+  <ul>
+    <li><b>Ein Skigebiet ist ein Eintrag.</b> Verbundene Orte, die getrennt gemeldet werden, etwa die der SkiWelt, erscheinen einmal unter dem Namen des Gebiets. Ihre Schneehöhen stammen aus dem Ort, der zuletzt gemeldet hat.</li>
+    <li><b>Gesamte Pistenkilometer</b> sind meist die vom Skigebiet beworbene Größe oder sonst die auf der Karte gemessene Pistenlänge (OpenStreetMap), die meist niedriger ausfällt. Skigebiete zählen das unterschiedlich, manche mit Skirouten. Wo keine Größe veröffentlicht ist, addieren wir die gemeldeten Pistenlängen, was deutlich zu niedrig sein kann.</li>
+    <li><b>Offene km</b> sind die addierten Längen der offenen Pisten. Sie sind nur so vollständig wie die Quelle, können also zu niedrig ausfallen, und einige offene Skigebiete haben sie nicht. Wo ein Skigebiet sie nicht angibt, aber seine offenen Pisten auflistet, schätzen wir sie aus den Längen der Pisten auf der Karte und markieren sie mit ≈ (≈12/40 km).</li>
+    <li><b>Lift- und Pistenzahlen</b> können von den beworbenen abweichen, weil Pistenpläne Übungslifte und Förderbänder enthalten: Der Plan der SkiWelt führt 147 Lifte auf, das Gebiet wirbt mit 81. Einige Skigebiete melden nur Lifte.</li>
+    <li><b>Lifttypen und Pistenschwierigkeiten</b> erscheinen, wo eine Quelle sie aufführt. Pistenfarben folgen dem System des jeweiligen Landes, französische grüne und blaue Pisten sind also beide „leicht“. Die Kilometer je Schwierigkeit ergeben nicht die Gesamtkilometer.</li>
+    <li><b>Längen mit &asymp;</b> in der Liste der Lifte und Pisten eines Skigebiets sind auf der OpenStreetMap-Karte gemessen, wo das Skigebiet keine angibt. Die Pistenlängen der Skigebiete selbst sind oft länger als die der Karte.</li>
+  </ul>
+
+  <h2 id="avalanche-danger">Lawinengefahr</h2>
+  <p>Die Stufe (1&ndash;5) ist die höchste des Tages in der Warnregion des Skigebiets, vom offiziellen Lawinendienst, der unter <a href="sources.html">Datenquellen</a> aufgeführt ist. Sie ist eine Zusammenfassung für einen Punkt je Skigebiet, ein Skigebiet in zwei Regionen zeigt also nur eine. Lies vor Touren abseits der Piste den vollständigen Lawinenbericht.</p>
+  <p>Die Lawinenberichte lesen wir zusammen mit den Berichten und noch einmal gegen 19:10 Uhr MEZ. Bis dahin haben die meisten Dienste den für den nächsten Tag veröffentlicht: Abends sehen Sie also die Stufe für morgen.</p>
+  <p>Die Stufen sind die der <a href="https://www.avalanches.org/wp-content/uploads/2022/09/Europaische_Lawinengefahrenskala-EAWS.pdf">Europäischen Lawinengefahrenskala</a> (EAWS) und beschreiben die Gefahr abseits der präparierten, gesicherten Pisten. Kurz gefasst:</p>
+  <ul class="danger-scale">
+    <li><span class="badge lvl1">1</span> <div><b>gering</b><br><span>Schnee allgemein stabil. In der Regel löst nur eine große Belastung eine Lawine aus, an vereinzelten Stellen in sehr steilem, extremem Gelände. Nur kleine und mittlere spontane Lawinen sind möglich.</span></div></li>
+    <li><span class="badge lvl2">2</span> <div><b>mäßig</b><br><span>Vor allem eine große Belastung, etwa zwei oder mehr Skifahrer dicht beieinander, kann eine Lawine auslösen, besonders an den im Lawinenbericht beschriebenen Steilhängen. Sehr große spontane Lawinen sind unwahrscheinlich.</span></div></li>
+    <li><span class="badge lvl3">3</span> <div><b>erheblich</b><br><span>Schon ein einzelner Skifahrer kann eine Lawine auslösen, vor allem an den im Lawinenbericht beschriebenen Steilhängen. Einige große, vereinzelt auch sehr große spontane Lawinen sind möglich.</span></div></li>
+    <li><span class="badge lvl4">4</span> <div><b>groß</b><br><span>Schon ein einzelner Skifahrer löst an vielen Steilhängen wahrscheinlich eine Lawine aus. Fallweise sind viele große und oft auch sehr große spontane Lawinen zu erwarten.</span></div></li>
+    <li><span class="badge lvl5">5</span> <div><b>sehr groß</b><br><span>Viele sehr große und oft auch extrem große spontane Lawinen sind zu erwarten, auch in mäßig steilem Gelände.</span></div></li>
+  </ul>
+  <p>Sie fehlt außerhalb der Saison, wenn kein Bericht gilt, und dort, wo wir keinen lesen können: in Finnland, im größten Teil Schwedens, in Bulgarien, in Griechenland, in Rumänien, in Serbien, in Bosnien und Herzegowina, in Schottland, auf Sizilien, im Apennin und in niedrigeren Gebirgen anderswo, etwa den deutschen Mittelgebirgen, den Vogesen oder dem slowenischen Pohorje.</p>
+
+  <h2 id="weather">Wetter</h2>
+  <p>Die Seiten der Skigebiete zeigen eine 14-Tage-Prognose von <a href="https://open-meteo.com/">Open-Meteo</a>, dreimal täglich nach den neuen Läufen der Wettermodelle gelesen, getrennt von den Berichten: die Prognose eines Wettermodells für Berg und Tal des Skigebiets, in großen Skigebieten auch für die Mitte, wo der größte Teil des Skifahrens stattfindet (die Hälfte der Pistenkilometer liegt höher, die Hälfte tiefer), oder nur für seinen Ort, wenn diese nicht bekannt sind. Sie ist nicht der Bericht des Skigebiets. Auch die aktuellen Werte stammen vom Modell, für die laufende Stunde, mit der Nullgradgrenze, wo das Modell eine angibt (nicht in Norwegen, Schweden und Finnland); jeder Tag zeigt die höchste Nullgradgrenze zwischen 9:00 und 17:00. Die Tage gelten in der Zeitzone des Skigebiets, und die mehr als eine Woche entfernten sind weniger sicher. Böen über 60 km/h sind hervorgehoben: Lifte am Berg können dann stillstehen.</p>
+
+  <h2 id="locations">Karte</h2>
+  <p>Jedes Skigebiet ist ein Punkt, der das Gebiet markiert, keine Liftstation. Seine Region ist die, in der dieser Punkt liegt, ein Gebiet über eine Grenze hinweg wird also unter einer Seite geführt.</p>
+  <p>Auf der Karte stammen Umriss und Markierung eines Skigebiets aus seinen Liften und Pisten in OpenSkiData, jede Woche neu erstellt: Die Markierung steht am Punkt des Skigebiets, wenn dieser im Gebiet liegt, sonst an der nächstgelegenen Talstation. Fast jedes Skigebiet hat einen Umriss, die wenigen übrigen nur eine Markierung. Wo sich benachbarte Skigebiete ein verbundenes Gebiet teilen, ist die Aufteilung ungefähr. Beim Hineinzoomen zeigt die Karte die Pisten, Lifte und Snowparks. Beleuchtete haben einen gelben Rahmen; das heißt nicht, dass sie heute Abend geöffnet sind.</p>
+
+  <h2 id="archive">Verlauf</h2>
+  <p>Daten werden seit dem 24. Oktober 2026 erfasst, frühere gibt es nicht. Skigebietsseiten zeigen die wichtigsten Zahlen der letzten 365 Tage.</p>
+  <p>Lift für Lift, wo die Quelle ihre Lifte auflistet, seit dem 21. November 2026: Ein Lift ist an einem Tag offen, wenn ihn einer der Abrufe des Tages offen zeigte.</p>
+
+  <h2 id="developers">Für Entwickler</h2>
+  <p>Alle Daten sind frei als JSON lesbar: die Dateien, ihr Format und wie man sie abfragt, stehen unter <a href="api.html">API</a>.</p>
+  <p>Die Daten stehen unter CC BY 4.0, soweit die Rechte daran bei uns liegen: siehe <a href="api.html#licence">Lizenz</a>.</p>
+
+  <footer class="site-footer">
+    <nav aria-label="Fußzeile">
+      <a href="sources.html">Datenquellen</a>
+      <a href="about.html">Über die Daten</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Datenschutz</a>
+      <span>Kontakt: miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+</body>
+</html>

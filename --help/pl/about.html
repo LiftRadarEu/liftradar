@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>O danych – LiftRadar</title>
+<meta name="description" content="Co znaczą liczby LiftRadar: stan ośrodka, otwarte wyciągi i trasy, grubość śniegu, zagrożenie lawinowe i mapa, jak są odczytywane i jakie mają ograniczenia.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="O danych – LiftRadar">
+<meta property="og:description" content="Co znaczą liczby LiftRadar: stan ośrodka, otwarte wyciągi i trasy, grubość śniegu, zagrożenie lawinowe i mapa, jak są odczytywane i jakie mają ograniczenia.">
+<meta property="og:url" content="https://liftradar.eu/pl/about">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: kabina kolejki linowej nad zaśnieżonymi szczytami">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://liftradar.eu/pl/about">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/about">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/about">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/about">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/about">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/about">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/about">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/about">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/about">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/about">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/text.css">
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Stan ośrodków narciarskich</small></span>
+    </a>
+    <nav aria-label="Główna">
+    <a class="pill" href="today.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      <span>Dziś</span>
+    </a>
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Ośrodki</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Mapa</span>
+    </a>
+    <a class="pill" href="stats.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      <span>Statystyki</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Pobierz aplikację</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Pobierz aplikację</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Język">PL</summary>
+      <div>
+        <a href="/about.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/about.html" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/de/about.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="/es/about.html" hreflang="es" lang="es">Español</a>
+        <a href="/fr/about.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/about.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/about.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/about.html" hreflang="pl" lang="pl" aria-current="true">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <h1>O danych</h1>
+  <p>Co oznaczają liczby i kiedy mogą wprowadzać w błąd. LiftRadar nie jest oficjalnym źródłem: raporty mogą być spóźnione lub błędne, więc przed wyjazdem sprawdź stronę ośrodka.</p>
+  <p>Wszystkie dane są dostępne bezpłatnie: jako pliki JSON, a dla asystentów AI jako serwer MCP. Jak z nich korzystać, opisuje strona <a href="api.html">API</a>.</p>
+  <ul class="toc">
+    <li><a href="#sources">Źródła</a></li>
+    <li><a href="#timing">Czas aktualizacji</a></li>
+    <li><a href="#status">Stan</a></li>
+    <li><a href="#snow">Śnieg</a></li>
+    <li><a href="#lifts-and-slopes">Wyciągi i trasy</a></li>
+    <li><a href="#avalanche-danger">Zagrożenie lawinowe</a></li>
+    <li><a href="#weather">Pogoda</a></li>
+    <li><a href="#locations">Mapa</a></li>
+    <li><a href="#archive">Historia</a></li>
+    <li><a href="#developers">Dla programistów</a></li>
+  </ul>
+
+  <h2 id="sources">Źródła</h2>
+  <p>Każda liczba pochodzi z raportu publikowanego przez ośrodki, ich regionalny lub krajowy serwis raportów albo z mapy tras. LiftRadar odczytuje te raporty i sprowadza je do jednego formatu. Pełna lista znajduje się na stronie <a href="sources.html">Źródła danych</a>, a strona każdego ośrodka zawiera linki do raportów, z których powstała.</p>
+  <p>Nie każdy ośrodek ma raport na żywo. Niektóre nie mają źródła, które umiemy już odczytać, albo ich źródło nie pozwala na to w swoim regulaminie. Takie ośrodki pokazujemy z rozmiarem i stanem &bdquo;Brak raportu&rdquo; albo pomijamy.</p>
+
+  <h2 id="timing">Czas aktualizacji</h2>
+  <p>Każdy raport odczytujemy trzy razy dziennie, około 8:20, 9:40 i 13:40 CET (latem CEST), przez cały rok. Strony ośrodków podają dwa czasy:</p>
+  <dl>
+    <dt>Sprawdzono</dt>
+    <dd>Kiedy odczytaliśmy pokazany raport. Wiele ośrodków wpisuje raport dnia późno: o 8:20 zostawiamy poprzedni, chyba że ośrodek jest otwarty albo sam podał tego ranka, że jest zamknięty.</dd>
+    <dt>Ostatnia zmiana przez ośrodek</dt>
+    <dd>Kiedy ośrodek ostatnio go zaktualizował. Systemy raportowania mogą odświeżać ten czas codziennie, choć żadna liczba się nie zmienia, a mapy tras mogą go nie zmieniać przez wiele dni, gdy otwarte są te same wyciągi.</dd>
+  </dl>
+  <p>Czasy są wyróżniane, gdy raportu otwartego ośrodka nie udało się odczytać przy ostatnim pobraniu albo ma on ponad 7 dni. Wiele źródeł w ogóle nie podaje godziny raportu, między innymi we Francji, Finlandii, Czechach i Hiszpanii. Nie możemy tam odróżnić starego raportu od aktualnego, więc ośrodek, który przestał się aktualizować, może nadal wyglądać na otwarty.</p>
+
+  <h2 id="status">Stan</h2>
+  <dl>
+    <dt>Otwarty</dt>
+    <dd>Ośrodek zgłasza, że jest otwarty. W większości krajów wymagana jest co najmniej jedna otwarta trasa, bo poza sezonem wyciągi kursują też dla turystów pieszych, oraz działający wyciąg, bo niektóre raporty pokazują otwarte trasy, zanim ruszy jakikolwiek wyciąg. Ośrodki francuskie liczą to, co ma zostać otwarte później tego dnia, a niektóre pokazują nocą wszystko jako zamknięte, więc rano mogą wyglądać na zamknięte, a w południe na otwarte.</dd>
+    <dt>Zamknięty</dt>
+    <dd>Ośrodek zgłasza, że jest zamknięty. Pokazujemy 0 otwartych wyciągów, tras i kilometrów oraz nie podajemy grubości śniegu, bo raporty zamkniętych ośrodków często zawierają jeszcze liczby z poprzedniego sezonu.</dd>
+    <dt>Brak raportu</dt>
+    <dd>Ośrodek nie przesłał raportu od 14 dni (na przykład przed sezonem), a w jego ostatnim raporcie coś jest jeszcze otwarte, nie mogliśmy odczytać jego raportu przez ponad 2 dni albo jeszcze nie odczytujemy jego stanu na żywo. Zachowany jest tylko rozmiar terenu. 0 oznacza tu &bdquo;brak danych&rdquo;, a nie to, że wszystkie wyciągi są zamknięte. Ośrodek, którego ostatni raport, nawet stary, nie ma nic otwartego, jest natomiast zamknięty, podobnie jak ośrodek, który podajemy tylko z rozmiarem, przed ogłoszonym przez niego pierwszym dniem; a ośrodek nie jest otwarty przed pierwszym dniem podanym przez jego źródło (norweski fnugg).</dd>
+  </dl>
+  <p>Gdy strona ośrodka nie działa lub się zmieniła, ośrodek zachowuje ostatni stan, wyciągi i trasy przez maksymalnie 2 dni.</p>
+  <p>Strona ośrodka pokazuje pierwszy i ostatni dzień sezonu tak, jak ogłosił je ośrodek, jeśli je znamy. Nie zmieniają one jego statusu.</p>
+
+  <h2 id="snow">Śnieg</h2>
+  <p><b>Góra</b> i <b>dolina</b> to największa i najmniejsza grubość śniegu zgłaszana przez ośrodek, na trasach lub w punktach pomiarowych. Wartości z różnych krajów nie zawsze można porównywać:</p>
+  <ul>
+    <li><b>Szwajcaria:</b> większość ośrodków nie podaje grubości śniegu, więc korzystamy z najbliższych stacji SLF. Mierzą one otwarty teren, a nie trasy, i mogą być kilka kilometrów od terenu narciarskiego.</li>
+    <li><b>Finlandia:</b> żaden ośrodek nie podaje grubości śniegu na trasach. Grubość w dolinie to naturalny śnieg na najbliższej stacji pogodowej, często na nizinie.</li>
+    <li><b>Brak grubości:</b> nie mają jej ośrodki odczytywane tylko z mapy tras oraz kilka innych.</li>
+  </ul>
+  <p>Raporty regionalne zachowują stare wartości ośrodka, dopóki ich nie usunie, więc sprawdzaj datę ostatniego opadu.</p>
+
+  <h2 id="lifts-and-slopes">Wyciągi i trasy</h2>
+  <ul>
+    <li><b>Jeden teren narciarski to jeden ośrodek.</b> Połączone miejscowości raportowane osobno, na przykład te ze SkiWelt, pojawiają się raz, pod nazwą terenu. Grubość śniegu pochodzi z miejscowości, która zgłosiła ją jako ostatnia.</li>
+    <li><b>Łączna długość tras</b> to zwykle rozmiar podawany przez ośrodek, a w jego braku długość tras zmierzona na mapie (OpenStreetMap), zwykle mniejsza. Ośrodki liczą to różnie, niektóre razem z trasami nieratrakowanymi. Gdy rozmiar nie jest publikowany, sumujemy zgłoszone długości tras, co może dać wartość znacznie zaniżoną.</li>
+    <li><b>Otwarte km</b> to suma długości otwartych tras. Jest tak kompletna jak źródło, więc może być zaniżona, a niektóre otwarte ośrodki jej nie mają. Gdy ośrodek ich nie podaje, ale wymienia otwarte trasy, szacujemy je z długości tras na mapie i oznaczamy znakiem ≈ (≈12/40 km).</li>
+    <li><b>Liczby wyciągów i tras</b> mogą się różnić od reklamowanych, bo mapy tras obejmują wyciągi szkoleniowe i taśmy: mapa SkiWelt wymienia 147 wyciągów, a teren reklamuje 81. Niektóre ośrodki podają tylko wyciągi.</li>
+    <li><b>Typy wyciągów i trudność tras</b> pojawiają się tam, gdzie podaje je źródło. Kolory tras są zgodne z systemem danego kraju, więc francuskie zielone i niebieskie to &bdquo;łatwe&rdquo;. Kilometry według trudności nie sumują się do łącznej długości.</li>
+    <li><b>Długości z &asymp;</b> na liście wyciągów i tras ośrodka są zmierzone na mapie OpenStreetMap, gdy ośrodek ich nie podaje. Ośrodki często podają dłuższe trasy, niż wychodzi z mapy.</li>
+  </ul>
+
+  <h2 id="avalanche-danger">Zagrożenie lawinowe</h2>
+  <p>Stopień (1&ndash;5) to najwyższy stopień danego dnia w regionie ostrzegawczym ośrodka, według oficjalnej służby lawinowej wymienionej na stronie <a href="sources.html">Źródła danych</a>. To podsumowanie dla jednego punktu na ośrodek, więc ośrodek leżący w dwóch regionach pokazuje tylko jeden. Przed wyjściem poza trasy przeczytaj pełny komunikat.</p>
+  <p>Komunikaty lawinowe odczytujemy razem z raportami i jeszcze raz około 19:10 CET. Większość służb ma już wtedy komunikat na następny dzień, więc wieczorem widać stopień na jutro.</p>
+  <p>Stopnie pochodzą z <a href="https://www.avalanches.org/wp-content/uploads/2022/12/Stopnie_zagrozenia_lawinowego-EAWS.pdf">europejskiej skali zagrożenia lawinowego</a> (EAWS) i opisują zagrożenie poza przygotowanymi, zabezpieczonymi trasami. W skrócie:</p>
+  <ul class="danger-scale">
+    <li><span class="badge lvl1">1</span> <div><b>niski</b><br><span>Śnieg na ogół stabilny. Lawinę wywołuje z reguły tylko duże obciążenie, w pojedynczych miejscach w bardzo stromym, ekstremalnym terenie. Możliwe są tylko małe i średnie samoistne lawiny.</span></div></li>
+    <li><span class="badge lvl2">2</span> <div><b>umiarkowany</b><br><span>Lawinę może wywołać przeważnie duże obciążenie, np. dwóch lub więcej narciarzy blisko siebie, zwłaszcza na stromych stokach opisanych w komunikacie. Bardzo duże samoistne lawiny są mało prawdopodobne.</span></div></li>
+    <li><span class="badge lvl3">3</span> <div><b>znaczny</b><br><span>Już jeden narciarz może wywołać lawinę, zwłaszcza na stromych stokach opisanych w komunikacie. Możliwe są duże, a w pojedynczych przypadkach także bardzo duże samoistne lawiny.</span></div></li>
+    <li><span class="badge lvl4">4</span> <div><b>wysoki</b><br><span>Już jeden narciarz prawdopodobnie wywoła lawinę na wielu stromych stokach. W niektórych przypadkach należy się spodziewać licznych dużych, a często bardzo dużych samoistnych lawin.</span></div></li>
+    <li><span class="badge lvl5">5</span> <div><b>bardzo wysoki</b><br><span>Należy się spodziewać licznych bardzo dużych, a często ekstremalnie dużych samoistnych lawin, nawet w umiarkowanie stromym terenie.</span></div></li>
+  </ul>
+  <p>Nie ma go poza sezonem, gdy nie obowiązuje żaden komunikat, oraz tam, gdzie nie mamy czego odczytać: w Finlandii, w większej części Szwecji, w Bułgarii, w Grecji, w Rumunii, w Serbii, w Bośni i Hercegowinie, w Szkocji, na Sycylii, w Apeninach i w niższych pasmach gdzie indziej, takich jak niemieckie góry średnie, Wogezy czy słoweńskie Pohorje.</p>
+
+  <h2 id="weather">Pogoda</h2>
+  <p>Strony ośrodków pokazują 14-dniową prognozę z <a href="https://open-meteo.com/">Open-Meteo</a>, pobieraną trzy razy dziennie po nowych przebiegach modeli pogody, osobno od raportów: prognozę modelu pogody dla górnej i dolnej części ośrodka, a w dużych ośrodkach też dla środka, gdzie jeździ się najwięcej (połowa kilometrów tras leży wyżej, połowa niżej), albo, gdy ich nie znamy, dla samego jego położenia. To nie jest raport ośrodka. Bieżące warunki też pochodzą z modelu, dla bieżącej godziny, z izotermą zerową tam, gdzie model ją podaje (nie w Norwegii, Szwecji i Finlandii); przy każdym dniu jest najwyższa izoterma zerowa między 9:00 a 17:00. Dni są liczone w strefie czasowej ośrodka, a te dalej niż tydzień naprzód są mniej pewne. Porywy wiatru powyżej 60 km/h są wyróżnione: wyciągi na górze mogą wtedy stać.</p>
+
+  <h2 id="locations">Mapa</h2>
+  <p>Każdy ośrodek to jeden punkt, który oznacza teren, a nie stację wyciągu. Jego region to ten, w którym leży ten punkt, więc teren na granicy jest przypisany do jednej strony.</p>
+  <p>Na mapie obrys i znacznik ośrodka pochodzą z jego wyciągów i tras w OpenSkiData, przebudowywanych co tydzień: znacznik stoi w punkcie ośrodka, jeśli leży on w jego terenie, a w przeciwnym razie przy najbliższej dolnej stacji. Obrys ma prawie każdy ośrodek, nieliczne pozostałe mają tylko znacznik. Gdy sąsiednie ośrodki dzielą połączony teren, podział między nimi jest przybliżony. Po przybliżeniu mapa pokazuje trasy, wyciągi i snowparki. Oświetlone mają żółtą ramkę, co nie znaczy, że są dziś wieczorem otwarte.</p>
+
+  <h2 id="archive">Historia</h2>
+  <p>Dane są zbierane od 24 października 2026 i wcześniejszych nie ma. Strony ośrodków pokazują najważniejsze liczby z ostatnich 365 dni.</p>
+  <p>Wyciąg po wyciągu, tam gdzie źródło podaje listę wyciągów, od 21 listopada 2026: wyciąg jest otwarty danego dnia, gdy którykolwiek z odczytów tego dnia pokazał go jako otwarty.</p>
+
+  <h2 id="developers">Dla programistów</h2>
+  <p>Wszystkie dane są dostępne bezpłatnie w formacie JSON: pliki, ich format i sposób odpytywania opisuje strona <a href="api.html">API</a>.</p>
+  <p>Dane są na licencji CC BY 4.0, w zakresie praw, które do nich mamy: zobacz <a href="api.html#licence">Licencja</a>.</p>
+
+  <footer class="site-footer">
+    <nav aria-label="Stopka">
+      <a href="sources.html">Źródła danych</a>
+      <a href="about.html">O danych</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Prywatność</a>
+      <span>Kontakt: miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+</body>
+</html>

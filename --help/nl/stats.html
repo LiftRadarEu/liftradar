@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>Statistieken – LiftRadar</title>
+<meta name="description" content="Het skiseizoen in cijfers: hoeveel skigebieden, liften en kilometers pistes er in heel Europa open zijn, per land en regio, dag voor dag.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="Statistieken – LiftRadar">
+<meta property="og:description" content="Het skiseizoen in cijfers: hoeveel skigebieden, liften en kilometers pistes er in heel Europa open zijn, per land en regio, dag voor dag.">
+<meta property="og:url" content="https://liftradar.eu/nl/stats">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: een cabine van een kabelbaan boven besneeuwde toppen">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://liftradar.eu/nl/stats">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/stats">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/stats">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/stats">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/stats">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/stats">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/stats">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/stats">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/stats">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/stats">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/stats.css">
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Status van skigebieden</small></span>
+    </a>
+    <nav aria-label="Hoofdmenu">
+    <a class="pill" href="today.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      <span>Vandaag</span>
+    </a>
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Skigebieden</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Kaart</span>
+    </a>
+    <a class="pill" href="about.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <span>Over de gegevens</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Download de app</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Download de app</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Taal">NL</summary>
+      <div>
+        <a href="/stats.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/stats.html" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/de/stats.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="/es/stats.html" hreflang="es" lang="es">Español</a>
+        <a href="/fr/stats.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/stats.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/stats.html" hreflang="nl" lang="nl" aria-current="true">Nederlands</a>
+        <a href="/pl/stats.html" hreflang="pl" lang="pl">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <div class="title-row">
+  <h1 class="page">Statistieken</h1>
+    <details class="updated-menu">
+      <summary class="updated"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="updated">Laden…</span></summary>
+      <div>We lezen de berichten drie keer per dag, rond 08:20, 09:40 en 13:40 CET.</div>
+    </details>
+  </div>
+  <div class="tools">
+    <details class="country-menu" id="country">
+      <summary aria-label="Land"><span>Alle landen</span></summary>
+      <div></div>
+    </details>
+    <select id="region" aria-label="Regio" hidden></select>
+  </div>
+  <div id="charts"></div>
+  <section class="card lower">
+    <h2>Zo lees je dit</h2>
+    <ul class="notes">
+      <li>Elke dag is het laatste bericht van die dag van elk skigebied, dus vandaag kan nog veranderen.</li>
+      <li>Liften, pistes en km tellen alleen open skigebieden.</li>
+      <li>De dekking groeide terwijl de geschiedenis werd verzameld: Gevolgde skigebieden laat dat zien. Een stijging kan komen door een nieuw toegevoegd land in plaats van door skigebieden die opengaan.</li>
+      <li>Sommige open skigebieden melden geen km, dus Open pistes (km) valt te laag uit.</li>
+    </ul>
+  </section>
+  <details class="card">
+    <summary>Dagelijkse cijfers</summary>
+    <div class="daily-wrap">
+      <table id="daily">
+        <thead><tr><th scope="col">Dag</th><th scope="col">Gevolgd</th><th scope="col">Open skigebieden</th><th scope="col">Open liften</th><th scope="col">Open pistes</th><th scope="col">Open km</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </details>
+  <footer class="site-footer">
+    <nav aria-label="Voettekst">
+      <a href="sources.html">Gegevensbronnen</a>
+      <a href="about.html">Over de gegevens</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Privacy</a>
+      <span>Contact: miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+<script>window.STRINGS = {"Open resorts":"Open skigebieden","Open lifts":"Open liften","Open slopes":"Open pistes","Resorts tracked":"Gevolgde skigebieden","{title} per day, {from} to {to}, latest {latest}":"{title} per dag, {from} tot {to}, laatste {latest}","{n} resorts tracked":{"one":"{n} gevolgd skigebied","other":"{n} gevolgde skigebieden"},"{change} since {day}":"{change} sinds {day}","Open lifts by resort, {day}":"Open liften per skigebied, {day}","Open lifts by region, {day}":"Open liften per regio, {day}","No region":"Geen regio","Open lifts by country, {day}":"Open liften per land, {day}","{n} more":"nog {n}","Nothing is open here.":"Hier is niets open.","All regions":"Alle regio's","Could not load the data ({message})":"De gegevens konden niet geladen worden ({message})","My region":"Mijn regio","Set as my region":"Instellen als mijn regio","Forget my region":"Mijn regio vergeten","Open the resorts, the map, Today and Stats here":"Open de skigebieden, de kaart, Vandaag en Statistieken hier","My region: {place}, off for this visit":"Mijn regio: {place}, uit voor dit bezoek","My region: {place}":"Mijn regio: {place}","On this visit you see all of Europe. Your region: {place}.":"Bij dit bezoek zie je heel Europa. Je regio: {place}.","Your region: {place}. The resorts, the map, Today and Stats open with it.":"Je regio: {place}. De skigebieden, de kaart, Vandaag en Statistieken openen ermee.","Use my region again":"Mijn regio weer gebruiken","See all of Europe on this visit":"Heel Europa zien bij dit bezoek","To change it, choose another country or region there and set it as yours.":"Om hem te wijzigen kies je daar een ander land of een andere regio en stel je die in als de jouwe.","Ski area size":"Grootte van het skigebied","All lifts":"Alle liften","All slopes":"Alle pistes","Snow on the mountain":"Sneeuw op de berg","Fresh snow":"Verse sneeuw","Highest point":"Hoogste punt","Vertical drop":"Hoogteverschil","Night skiing":"Avondskiën","Sledge runs":"Rodelbanen","any":"alle","Updated {time}":"Bijgewerkt {time}","We read the reports three times a day, at about 08:20, 09:40 and 13:40 CET.":"We lezen de berichten drie keer per dag, rond 08:20, 09:40 en 13:40 CET.","All countries":"Alle landen","Country":"Land","Loading…":"Laden…","credit required":"bronvermelding verplicht","Snow and lift data provided by ":"Sneeuw- en liftgegevens van ","Compare":"Vergelijken","Every lift and piste on the real terrain":"Elke lift en piste op het echte terrein","All resorts":"Alle skigebieden","open":"open","closed":"dicht","no report":"geen bericht","low":"gering","moderate":"matig","considerable":"aanzienlijk","high":"groot","very high":"zeer groot","no snow":"geen sneeuw","no rating":"geen beoordeling","fresh snow|snow type":"verse sneeuw","powder|snow type":"poedersneeuw","packed snow|snow type":"geprepareerde sneeuw","hard snow|snow type":"harde sneeuw","wet snow|snow type":"natte sneeuw","spring snow|snow type":"voorjaarssneeuw","artificial snow|snow type":"kunstsneeuw","variable conditions|snow type":"wisselende omstandigheden","crust|snow type":"korst","wind-blown snow|snow type":"windsneeuw","{n} lifts":{"one":"{n} lift","other":"{n} liften"},"{km} km of slopes":"{km} km pistes","{n} slopes":{"one":"{n} piste","other":"{n} pistes"}};</script>
+<script type="module" src="/assets/stats.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>À propos des données – LiftRadar</title>
+<meta name="description" content="Ce que signifient les chiffres de LiftRadar : état des stations, remontées et pistes ouvertes, hauteur de neige, risque d’avalanche et carte, leur lecture et leurs limites.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="À propos des données – LiftRadar">
+<meta property="og:description" content="Ce que signifient les chiffres de LiftRadar : état des stations, remontées et pistes ouvertes, hauteur de neige, risque d’avalanche et carte, leur lecture et leurs limites.">
+<meta property="og:url" content="https://liftradar.eu/fr/about">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar : une cabine de téléphérique au-dessus de sommets enneigés">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://liftradar.eu/fr/about">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/about">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/about">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/about">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/about">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/about">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/about">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/about">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/about">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/about">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/text.css">
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>État des stations de ski</small></span>
+    </a>
+    <nav aria-label="Principale">
+    <a class="pill" href="today.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      <span>Aujourd'hui</span>
+    </a>
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Stations</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Carte</span>
+    </a>
+    <a class="pill" href="stats.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      <span>Statistiques</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Télécharger l’app</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Télécharger l’app</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Langue">FR</summary>
+      <div>
+        <a href="/about.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/about.html" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/de/about.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="/es/about.html" hreflang="es" lang="es">Español</a>
+        <a href="/fr/about.html" hreflang="fr" lang="fr" aria-current="true">Français</a>
+        <a href="/it/about.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/about.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/about.html" hreflang="pl" lang="pl">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <h1>À propos des données</h1>
+  <p>Ce que signifient les chiffres et où ils peuvent induire en erreur. LiftRadar n'est pas une source officielle : les bulletins peuvent être en retard ou erronés, vérifiez donc le site de la station avant de partir.</p>
+  <p>Toutes les données sont librement accessibles : en fichiers JSON, et pour les assistants IA via un serveur MCP. Comment utiliser les deux est expliqué sur <a href="api.html">API</a>.</p>
+  <ul class="toc">
+    <li><a href="#sources">Sources</a></li>
+    <li><a href="#timing">Horaires</a></li>
+    <li><a href="#status">État</a></li>
+    <li><a href="#snow">Neige</a></li>
+    <li><a href="#lifts-and-slopes">Remontées et pistes</a></li>
+    <li><a href="#avalanche-danger">Risque d'avalanche</a></li>
+    <li><a href="#weather">Météo</a></li>
+    <li><a href="#locations">Carte</a></li>
+    <li><a href="#archive">Historique</a></li>
+    <li><a href="#developers">Pour les développeurs</a></li>
+  </ul>
+
+  <h2 id="sources">Sources</h2>
+  <p>Chaque chiffre part d'un bulletin publié par les stations, par leur service régional ou national, ou d'après leur plan des pistes. LiftRadar lit ces bulletins et les met dans un format unique. La liste complète se trouve sur <a href="sources.html">Sources des données</a>, et la page de chaque station renvoie aux bulletins dont elle est issue.</p>
+  <p>Toutes les stations n'ont pas de bulletin en direct. Certaines n'ont pas encore de source que nous puissions lire, ou une source dont les conditions ne le permettent pas. Nous les indiquons avec leur taille et « Pas de bulletin », ou nous les omettons.</p>
+
+  <h2 id="timing">Horaires</h2>
+  <p>Nous lisons chaque bulletin trois fois par jour, vers 8 h 20, 9 h 40 et 13 h 40 CET (CEST en été), toute l'année. Les pages des stations affichent deux heures :</p>
+  <dl>
+    <dt>Vérifié</dt>
+    <dd>Quand nous avons lu le bulletin affiché. Beaucoup de stations saisissent le bulletin du jour tard : à 8 h 20, nous gardons le précédent, sauf si la station est ouverte ou s'est annoncée fermée ce matin-là.</dd>
+    <dt>Dernière modification par la station</dt>
+    <dd>La dernière mise à jour par la station. Les systèmes de bulletins peuvent l'actualiser chaque jour sans qu'aucun chiffre ne change, et les plans des pistes peuvent la conserver des jours tant que les mêmes remontées restent ouvertes.</dd>
+  </dl>
+  <p>Elles sont signalées lorsque le bulletin d'une station ouverte n'a pas pu être lu au dernier passage ou date de plus de 7 jours. Beaucoup de sources ne donnent aucune heure de bulletin, notamment en France, en Finlande, en Tchéquie et en Espagne. Nous ne pouvons alors pas distinguer un ancien bulletin d'un bulletin actuel : une station qui cesse de se mettre à jour peut donc rester affichée ouverte.</p>
+
+  <h2 id="status">État</h2>
+  <dl>
+    <dt>Ouverte</dt>
+    <dd>La station signale qu'elle est ouverte. Dans la plupart des pays, il faut au moins une piste ouverte, car les remontées fonctionnent aussi pour les randonneurs hors saison, et une remontée en marche, car certains bulletins affichent des pistes ouvertes avant qu'une remontée ne tourne. Les stations françaises comptent ce qui est prévu pour ouvrir plus tard dans la journée, et certaines affichent tout fermé la nuit : elles peuvent donc apparaître fermées le matin et ouvertes à midi.</dd>
+    <dt>Fermée</dt>
+    <dd>La station signale qu'elle est fermée. Nous affichons 0 remontée, piste et km ouverts et aucune hauteur de neige, car les bulletins des stations fermées contiennent souvent encore les chiffres de la saison passée.</dd>
+    <dt>Pas de bulletin</dt>
+    <dd>La station n'a rien signalé depuis 14 jours (par exemple avant la saison) et son dernier bulletin a encore quelque chose d'ouvert, nous n'avons pas pu lire son bulletin depuis plus de 2 jours, ou nous ne lisons pas encore son état en direct. Seule la taille du domaine est conservée. Un 0 signifie ici « non signalé », et non que toutes les remontées sont fermées. Une station dont le dernier bulletin, même ancien, n'a rien d'ouvert est en revanche fermée, tout comme une station que nous listons avec sa seule taille avant le premier jour qu'elle a annoncé ; et aucune n'est ouverte avant le premier jour donné par sa source (fnugg en Norvège).</dd>
+  </dl>
+  <p>Quand le site d'une station est hors service ou a changé, elle conserve son dernier état, ses remontées et ses pistes pendant 2 jours au maximum.</p>
+  <p>La page d'une station indique le premier et le dernier jour de sa saison tels que la station les a annoncés, quand nous les connaissons. Ils ne changent pas son statut.</p>
+
+  <h2 id="snow">Neige</h2>
+  <p><b>Sommet</b> et <b>vallée</b> sont les hauteurs la plus élevée et la plus basse signalées par une station, sur ses pistes ou à ses points de mesure. Elles ne sont pas toujours comparables d'un pays à l'autre :</p>
+  <ul>
+    <li><b>Suisse :</b> la plupart des stations ne signalent pas de hauteurs, nous utilisons donc les stations SLF les plus proches. Elles mesurent le terrain ouvert, pas les pistes, et peuvent se trouver à quelques kilomètres du domaine.</li>
+    <li><b>Finlande :</b> aucune station ne signale la hauteur sur ses pistes. La hauteur en vallée est la neige naturelle à la station météo la plus proche, souvent en plaine.</li>
+    <li><b>Sans hauteur :</b> les stations lues uniquement sur un plan des pistes n'en ont pas, ni quelques autres.</li>
+  </ul>
+  <p>Les bulletins régionaux conservent les anciennes valeurs d'une station jusqu'à ce qu'elle les efface : vérifiez donc la date de la dernière chute de neige.</p>
+
+  <h2 id="lifts-and-slopes">Remontées et pistes</h2>
+  <ul>
+    <li><b>Un domaine, une station.</b> Les villages reliés signalés séparément, comme ceux de la SkiWelt, apparaissent une seule fois sous le nom du domaine. Leurs hauteurs de neige sont celles du village ayant signalé en dernier.</li>
+    <li><b>Le total des km de pistes</b> est généralement la taille annoncée par la station, sinon la longueur des pistes mesurée sur la carte (OpenStreetMap), en général plus faible. Les stations le comptent différemment, certaines avec les itinéraires. Quand aucune taille n'est publiée, nous additionnons les longueurs de pistes signalées, ce qui peut être très sous-estimé.</li>
+    <li><b>Les km ouverts</b> sont la somme des longueurs des pistes ouvertes. Ils ne sont pas plus complets que la source, peuvent donc être sous-estimés, et certaines stations ouvertes ne les ont pas. Quand une station ne les donne pas mais liste ses pistes ouvertes, nous les estimons d'après les longueurs des pistes sur la carte et les marquons d'un ≈ (≈12/40 km).</li>
+    <li><b>Les nombres de remontées et de pistes</b> peuvent différer de ceux annoncés, car les plans des pistes incluent les téléskis d'apprentissage et les tapis : le plan de la SkiWelt compte 147 remontées, le domaine en annonce 81. Certaines stations ne signalent que les remontées.</li>
+    <li><b>Les types de remontées et les difficultés de pistes</b> apparaissent là où une source les indique. Les couleurs de pistes suivent le système de chaque pays : les vertes et les bleues françaises sont donc toutes deux « faciles ». Les km par difficulté ne s'additionnent pas pour donner le total.</li>
+    <li><b>Les longueurs précédées de &asymp;</b> dans la liste des remontées et des pistes d'une station sont mesurées sur la carte OpenStreetMap, quand la station n'en donne pas. Les longueurs de pistes annoncées par les stations dépassent souvent celles de la carte.</li>
+  </ul>
+
+  <h2 id="avalanche-danger">Risque d'avalanche</h2>
+  <p>Le niveau (1&ndash;5) est le plus élevé de la journée dans la région d'alerte de la station, d'après le service officiel d'avalanches indiqué sur <a href="sources.html">Sources des données</a>. C'est un résumé pour un point par station : une station à cheval sur deux régions n'en affiche donc qu'une. Lisez le bulletin complet avant de partir hors-piste.</p>
+  <p>Nous lisons les bulletins d'avalanche avec ceux des stations, puis de nouveau vers 19 h 10 CET. La plupart des services ont alors publié celui du lendemain : le soir, vous voyez donc le niveau de demain.</p>
+  <p>Les niveaux sont ceux de l'<a href="https://www.avalanches.org/wp-content/uploads/2022/09/Echelle_de_danger_davalanche-EAWS.pdf">échelle européenne de danger d'avalanche</a> (EAWS) et décrivent le danger hors des pistes préparées et sécurisées. En bref :</p>
+  <ul class="danger-scale">
+    <li><span class="badge lvl1">1</span> <div><b>faible</b><br><span>Neige généralement stable. En règle générale, seule une forte surcharge déclenche une avalanche, en de rares endroits de terrains extrêmes très raides. Seules de petites et moyennes avalanches spontanées sont possibles.</span></div></li>
+    <li><span class="badge lvl2">2</span> <div><b>limité</b><br><span>C'est surtout une forte surcharge, comme deux skieurs ou plus proches les uns des autres, qui peut déclencher une avalanche, en particulier sur les pentes raides décrites dans le bulletin. De très grandes avalanches spontanées sont peu probables.</span></div></li>
+    <li><span class="badge lvl3">3</span> <div><b>marqué</b><br><span>Un seul skieur peut déclencher une avalanche, surtout sur les pentes raides décrites dans le bulletin. Quelques grandes et, dans des cas isolés, très grandes avalanches spontanées sont possibles.</span></div></li>
+    <li><span class="badge lvl4">4</span> <div><b>fort</b><br><span>Un seul skieur déclenchera probablement une avalanche sur de nombreuses pentes raides. Dans certains cas, de nombreuses grandes et souvent très grandes avalanches spontanées sont à attendre.</span></div></li>
+    <li><span class="badge lvl5">5</span> <div><b>très fort</b><br><span>De nombreuses très grandes et souvent extrêmement grandes avalanches spontanées sont à attendre, même en terrain modérément raide.</span></div></li>
+  </ul>
+  <p>Il manque hors saison, quand aucun bulletin n'est valide, et là où nous n'en avons aucun à lire : la Finlande, la majeure partie de la Suède, la Bulgarie, la Grèce, la Roumanie, la Serbie, la Bosnie-Herzégovine, l'Écosse, la Sicile, les Apennins et les massifs moins élevés ailleurs, comme les moyennes montagnes allemandes, les Vosges ou le Pohorje slovène.</p>
+
+  <h2 id="weather">Météo</h2>
+  <p>Les pages des stations montrent une prévision sur 14 jours d'<a href="https://open-meteo.com/">Open-Meteo</a>, lue trois fois par jour après les nouveaux calculs des modèles météo, à part des bulletins : la prévision d'un modèle météo pour le haut et le bas de la station, et dans les grandes aussi pour son milieu, là où l'on skie le plus (la moitié des km de pistes est plus haut, l'autre plus bas), ou pour sa seule position quand ils ne sont pas connus. Ce n'est pas le bulletin de la station. Les conditions actuelles viennent aussi du modèle, pour l'heure en cours, avec l'isotherme 0 °C là où le modèle en donne une (pas en Norvège, en Suède ni en Finlande) ; chaque jour montre l'isotherme 0 °C la plus haute entre 9:00 et 17:00. Les jours sont dans le fuseau horaire de la station, et ceux à plus d'une semaine sont moins sûrs. Les rafales au-delà de 60 km/h sont signalées : les remontées en altitude peuvent alors s'arrêter.</p>
+
+  <h2 id="locations">Carte</h2>
+  <p>Chaque station est un point, qui marque le domaine et non une gare de remontée. Sa région est celle où se trouve ce point : un domaine à cheval sur une frontière est donc classé d'un seul côté.</p>
+  <p>Sur la carte, le contour et le repère d’une station viennent de ses remontées et pistes dans OpenSkiData, reconstruits chaque semaine : le repère est au point de la station s’il se trouve dans son domaine, sinon à la gare de départ la plus proche. Presque toutes les stations ont un contour ; les rares autres n’ont qu’un repère. Quand des stations voisines partagent un domaine relié, la répartition entre elles est approximative. En zoomant, la carte montre les pistes, les remontées et les snowparks. Celles qui sont éclairées ont un cadre jaune, ce qui ne veut pas dire qu'elles sont ouvertes ce soir.</p>
+
+  <h2 id="archive">Historique</h2>
+  <p>Les données sont collectées depuis le 24 octobre 2026 et rien n'existe avant cette date. Les pages des stations affichent les chiffres clés des 365 derniers jours.</p>
+  <p>Remontée par remontée, là où la source liste ses remontées, depuis le 21 novembre 2026 : une remontée est ouverte un jour si l'un des relevés du jour la montrait ouverte.</p>
+
+  <h2 id="developers">Pour les développeurs</h2>
+  <p>Toutes les données sont librement accessibles en JSON : les fichiers, leur format et comment les interroger sont sur <a href="api.html">API</a>.</p>
+  <p>Les données sont sous licence CC BY 4.0, dans la mesure des droits que nous y avons : voir <a href="api.html#licence">Licence</a>.</p>
+
+  <footer class="site-footer">
+    <nav aria-label="Pied de page">
+      <a href="sources.html">Sources des données</a>
+      <a href="about.html">À propos des données</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Confidentialité</a>
+      <span>Contact : miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>Buscar una estación – LiftRadar</title>
+<meta name="description" content="Encuentra estaciones de esquí que encajen con tu viaje: cuánto tiempo te quedas, cómo esquías, dónde y lo segura que es la nieve.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="Buscar una estación – LiftRadar">
+<meta property="og:description" content="Encuentra estaciones de esquí que encajen con tu viaje: cuánto tiempo te quedas, cómo esquías, dónde y lo segura que es la nieve.">
+<meta property="og:url" content="https://liftradar.eu/es/finder">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: una cabina de teleférico sobre cumbres nevadas">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://liftradar.eu/es/finder">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/finder">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/finder">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/finder">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/finder">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/finder">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/finder">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/finder">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/finder">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/finder">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/finder.css">
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Estado de las estaciones de esquí</small></span>
+    </a>
+    <nav aria-label="Principal">
+    <a class="pill" href="today.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      <span>Hoy</span>
+    </a>
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Estaciones</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Mapa</span>
+    </a>
+    <a class="pill" href="stats.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      <span>Estadísticas</span>
+    </a>
+    <a class="pill" href="about.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <span>Sobre los datos</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Descarga la app</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Descarga la app</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Idioma">ES</summary>
+      <div>
+        <a href="/finder.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/finder.html" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/de/finder.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="/es/finder.html" hreflang="es" lang="es" aria-current="true">Español</a>
+        <a href="/fr/finder.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/finder.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/finder.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/finder.html" hreflang="pl" lang="pl">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <div class="title-row">
+    <h1 class="page"><span>Buscar una estación</span> <span class="beta">Beta</span></h1>
+  </div>
+  <p class="lede">Cuéntanos tu viaje y ordenamos las estaciones que seguimos según lo bien que encajan.</p>
+  <section class="wizard" id="wizard" aria-label="Tu viaje" hidden></section>
+  <div class="finder-layout" id="finder-layout">
+    <details class="panel" id="panel" open>
+      <summary><span>Tu viaje</span><span class="trip-summary" id="trip-summary"></span></summary>
+      <div class="panel-body">
+        <div class="filter-head">
+          <h3 id="when-title">Cuándo</h3>
+          <button type="button" class="restart" id="restart">Empezar de nuevo</button>
+        </div>
+        <div class="seg" id="when" role="group" aria-labelledby="when-title"></div>
+        <div class="dates" id="date-row" hidden>
+          <label><span>Desde</span> <input type="date" id="from"></label>
+          <label><span>Hasta</span> <input type="date" id="to"></label>
+        </div>
+        <p class="hint" id="when-hint">Para un día o una semana elegimos los mejores días de las próximas dos semanas a partir de mañana, según la previsión; un fin de semana es el próximo que aún no ha empezado.</p>
+        <div id="days-row">
+          <h3 id="days-title">Cuánto tiempo</h3>
+          <div class="seg" id="days" role="group" aria-labelledby="days-title"></div>
+        </div>
+        <h3 id="groups-title">Quién va</h3>
+        <div class="chips" id="groups" role="group" aria-labelledby="groups-title"></div>
+        <h3 id="levels-title">Quién esquía</h3>
+        <div class="chips" id="levels" role="group" aria-labelledby="levels-title"></div>
+        <p class="hint">Elige más de uno para un grupo mixto: la estación tiene que encajar con todos.</p>
+        <h3 id="size-title">Tamaño de la estación</h3>
+        <div class="seg" id="size" role="group" aria-labelledby="size-title"></div>
+        <h3 id="place-title">País y región</h3>
+        <input type="search" id="place-search" class="place-search" placeholder="Buscar un país o una región" aria-label="Buscar un país o una región">
+        <ul class="places" id="places" aria-labelledby="place-title"></ul>
+        <h3>Qué importa</h3>
+        <div class="weights" id="weights"></div>
+        <p class="hint">La nieve nueva y el sol se basan en la previsión, como mucho a dos semanas vista; el viento fuerte baja un poco las estaciones altas. Una estación cerrada en los días del viaje, según la temporada que anunció, queda fuera.</p>
+        <p class="hint">En un viaje de tres días o más, una estación sube un poco si el mismo forfait vale también en otras estaciones cercanas. Entre las diez primeras hay como mucho dos estaciones de un mismo forfait, si otras encajan casi igual de bien.</p>
+        <h3 id="status-title">Estado</h3>
+        <div class="chips" id="status" role="group" aria-labelledby="status-title"></div>
+        <button type="button" class="show-results" id="show-results">Mostrar las estaciones</button>
+      </div>
+    </details>
+    <section class="results-col" aria-label="Estaciones">
+      <div id="page"><p class="muted">Cargando…</p></div>
+    </section>
+  </div>
+  <footer class="site-footer">
+    <nav aria-label="Pie de página">
+      <a href="sources.html">Fuentes de datos</a>
+      <a href="about.html">Sobre los datos</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Privacidad</a>
+      <span>Contacto: miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+<script src="/assets/finder-core.js"></script>
+<script>window.STRINGS = {"{km} km of slopes above {line} m ({share}%)":"{km} km de pistas por encima de {line} m ({share} %)","mostly north-facing":"orientada sobre todo al norte","{cm} cm of snow now":"{cm} cm de nieve ahora","{km} km in {name}":"{km} km en {name}","{km} km of slopes":"{km} km de pistas","{name}: {km} km more nearby":"{name}: {km} km más cerca de allí","resorts: {resorts} and {n} more":"estaciones: {resorts} y {n} más","resorts: {resorts}":"estaciones: {resorts}","{hours} h of sun a day":"{hours} h de sol al día","{share}% facing south":"{share} % orientado al sur","beginners":"principiantes","intermediates":"nivel intermedio","advanced skiers":"esquiadores avanzados","experts":"expertos","{km} km easy":"{km} km fáciles","{km} km intermediate":"{km} km intermedios","{km} km difficult":"{km} km difíciles","least for {who}":"lo menos adecuado para {who}","{share}% of slopes above 2500 m":"{share} % de las pistas por encima de 2500 m","{share}% above 3000 m":"{share} % por encima de 3000 m","{c} °C by day":"{c} °C de día","gusts around {kmh} km/h":"rachas de unos {kmh} km/h","{mm} mm of rain or snow a day":"{mm} mm de lluvia o nieve al día","the season opens on {day}":"la temporada abre el {day}","the season ends on {day}":"la temporada termina el {day}","open until {day}":"abierta hasta el {day}","the season has begun":"la temporada ha empezado","no report from the resort":"sin parte de la estación","closed now":"cerrada ahora","{open} of {total} lifts open":"{open} de {total} remontes abiertos","{open} of {total} km of slopes open":"{open} de {total} km de pistas abiertos","{open} of {total} slopes open":"{open} de {total} pistas abiertas","open now":"abierta ahora","{cm} cm of new snow forecast":"{cm} cm de nieve nueva previstos","no new snow forecast":"no se prevé nieve nueva","{cm} cm fresh now":"{cm} cm de nieve nueva ahora","gusts up to {kmh} km/h at {m} m: the upper lifts may stop":"rachas de hasta {kmh} km/h a {m} m: los remontes de arriba pueden pararse","gusts up to {kmh} km/h":"rachas de hasta {kmh} km/h","With kids":"Con niños","Beginners and intermediates: smaller resorts, not too high, in mild weather":"Principiantes y nivel intermedio: estaciones más pequeñas, no muy altas, con tiempo suave","Mixed group":"Grupo mixto","From beginners to advanced: as many km as the trip wants":"De principiantes a avanzados: tantos km como pida el viaje","Advanced friends":"Amigos avanzados","Advanced and experts: big resorts and fresh snow":"Avanzados y expertos: estaciones grandes y nieve nueva","Slopes for you":"Pistas para ti","Sure snow":"Nieve segura","Size":"Tamaño","Sunshine":"Sol","Fresh snow":"Nieve nueva","Wind":"Viento","Open now":"Abierta ahora","Season":"Temporada","Not too high":"No muy alta","Weather for kids":"Tiempo para niños","Shared ski pass":"Forfait compartido","A day":"Un día","A weekend":"Un fin de semana","A week":"Una semana","Beginners":"Principiantes","Intermediates":"Nivel intermedio","Advanced":"Avanzados","Experts":"Expertos","Cozy":"Acogedora","Up to about 40 km of slopes, 60 km for a week":"Hasta unos 40 km de pistas, 60 km para una semana","Enough":"Suficiente","As much as the trip's length wants":"Tanto como pida la duración del viaje","Big":"Grande","The more km of slopes, the better":"Cuantos más km de pistas, mejor","doesn't matter":"da igual","matters":"importa","a lot":"mucho","very important":"muy importante","Last minute":"Última hora","Dates":"Fechas","Regions of {country}":"Regiones: {country}","Other":"Otros","How well it suits the trip":"Lo bien que encaja con el viaje","no data":"sin datos","Part of {name}: {n} resorts on one pass":{"one":"Parte de {name}: {n} estaciones con un solo forfait","other":"Parte de {name}: {n} estaciones con un solo forfait"},"Some of it isn't on the map: ranked a little lower for it.":"Una parte no está en el mapa: por eso queda un poco más abajo.","{shown} of {n} resorts":"{shown} de {n} estaciones","checking the forecast and the season…":"consultando la previsión y la temporada…","{n} closed on those days left out":{"one":"{n} cerrada esos días, excluida","other":"{n} cerradas esos días, excluidas"},"Compare the top {n}":"Comparar las {n} primeras","No resort matches: try more countries or regions.":"Ninguna estación coincide: prueba con más países o regiones.","Show {n} more":"Mostrar {n} más","When, and for how long":"Cuándo y por cuánto tiempo","Who's skiing":"Quién esquía","A few questions first":"Primero, unas preguntas","Answer them in “Your trip”, and we rank the resorts for it.":"Respóndelas en “Tu viaje” y ordenamos las estaciones para él.","Question {n} of {total}":"Pregunta {n} de {total}","← Back":"← Atrás","When are you going?":"¿Cuándo vas?","For a day":"Un día","The best day of the next two weeks, by the forecast":"El mejor día de las próximas dos semanas, según la previsión","For the weekend":"El fin de semana","For a week":"Una semana","The best days of the next two weeks, by the forecast":"Los mejores días de las próximas dos semanas, según la previsión","I have dates":"Tengo fechas","Up to two weeks":"Hasta dos semanas","From":"Desde","To":"Hasta","Next":"Siguiente","Who's going?":"¿Quién va?","I'll pick the levels":"Elegiré los niveles","Who's skiing, from beginners to experts":"Quién esquía, de principiantes a expertos","Who's skiing?":"¿Quién esquía?","Pick more than one for a mixed group: a resort then has to suit everyone.":"Elige más de uno para un grupo mixto: la estación tiene que encajar con todos.","Only the resorts open now":"Solo las estaciones abiertas ahora","What matters?":"¿Qué importa?","Set by who's going: change what you like.":"Ajustado según quién va: cambia lo que quieras.","Resort size":"Tamaño de la estación","The whole country":"Todo el país","Show the resorts":"Mostrar las estaciones","Show the resorts of all of Europe":"Mostrar las estaciones de toda Europa","Where?":"¿Dónde?","All of Europe, or only the countries you pick, and in them the regions.":"Toda Europa o solo los países que elijas, y en ellos las regiones.","Could not load the data ({message})":"No se pudieron cargar los datos ({message})","All resorts":"Todas las estaciones","My region":"Mi región","Set as my region":"Fijar como mi región","Forget my region":"Olvidar mi región","Open the resorts, the map, Today and Stats here":"Abrir aquí las estaciones, el mapa, Hoy y Estadísticas","My region: {place}, off for this visit":"Mi región: {place}, desactivada en esta visita","My region: {place}":"Mi región: {place}","On this visit you see all of Europe. Your region: {place}.":"En esta visita ves toda Europa. Tu región: {place}.","Your region: {place}. The resorts, the map, Today and Stats open with it.":"Tu región: {place}. Las estaciones, el mapa, Hoy y Estadísticas se abren con ella.","Use my region again":"Volver a usar mi región","See all of Europe on this visit":"Ver toda Europa en esta visita","To change it, choose another country or region there and set it as yours.":"Para cambiarla, elige allí otro país o región y fíjalo como tuyo.","Ski area size":"Tamaño del dominio esquiable","All lifts":"Todos los remontes","All slopes":"Todas las pistas","Open lifts":"Remontes abiertos","Open slopes":"Pistas abiertas","Snow on the mountain":"Nieve en la montaña","Highest point":"Punto más alto","Vertical drop":"Desnivel","Night skiing":"Esquí nocturno","Sledge runs":"Pistas de trineo","any":"cualquiera"};</script>
+<script type="module" src="/assets/finder.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>Mappa – LiftRadar</title>
+<meta name="description" content="Mappa delle stazioni sciistiche in Europa: quali sono aperte oggi, con impianti, piste e altezza della neve dai bollettini delle stazioni, aggiornata tre volte al giorno.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="Mappa – LiftRadar">
+<meta property="og:description" content="Mappa delle stazioni sciistiche in Europa: quali sono aperte oggi, con impianti, piste e altezza della neve dai bollettini delle stazioni, aggiornata tre volte al giorno.">
+<meta property="og:url" content="https://liftradar.eu/it/map">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: una cabina di funivia sopra cime innevate">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://liftradar.eu/it/map">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/map">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/map">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/map">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/map">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/map">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/map">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/map">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/map">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/map">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.css" crossorigin="anonymous" integrity="sha384-Q5Blg3vUVAlUKqIPJYz7wGnz40Vwrx4pVuFVicI73+8c/26Zr5hhckfuIiIUflLE">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/popup.css">
+<link rel="stylesheet" href="/assets/map.css">
+</head>
+<body>
+<header class="site-header">
+  <h1><a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Stato delle stazioni sciistiche</small></span>
+  </a></h1>
+  <details class="updated-menu">
+    <summary class="updated"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="updated">Caricamento…</span></summary>
+    <div>Leggiamo i bollettini tre volte al giorno, verso le 08:20, le 09:40 e le 13:40 CET.</div>
+  </details>
+  <nav aria-label="Principale">
+  <a class="pill" href="today.html">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+    <span>Oggi</span>
+  </a>
+  <a class="pill to-table" href="resorts.html">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+    <span>Località</span>
+  </a>
+  <a class="pill" href="stats.html">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+    <span>Statistiche</span>
+  </a>
+  <a class="pill" href="about.html">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+    <span>Informazioni sui dati</span>
+  </a>
+  <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+    <span>Scarica l’app</span>
+  </a>
+  <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+    <span>Scarica l’app</span>
+  </a>
+  <details class="lang-menu">
+    <summary class="pill lang" aria-label="Lingua">IT</summary>
+    <div>
+      <a href="/map.html" hreflang="en" lang="en">English</a>
+      <a href="/cs/map.html" hreflang="cs" lang="cs">Čeština</a>
+      <a href="/de/map.html" hreflang="de" lang="de">Deutsch</a>
+      <a href="/es/map.html" hreflang="es" lang="es">Español</a>
+      <a href="/fr/map.html" hreflang="fr" lang="fr">Français</a>
+      <a href="/it/map.html" hreflang="it" lang="it" aria-current="true">Italiano</a>
+      <a href="/nl/map.html" hreflang="nl" lang="nl">Nederlands</a>
+      <a href="/pl/map.html" hreflang="pl" lang="pl">Polski</a>
+    </div>
+  </details>
+  </nav>
+</header>
+<div class="map-wrap">
+  <section id="map" aria-label="Mappa delle stazioni sciistiche"></section>
+  <div class="active-filters" id="active-filters" role="group" aria-label="Filtri attivi" hidden></div>
+  <div class="panels">
+  <details class="panel" open>
+    <summary><span>Filtri</span><span class="badge-count" id="shown" aria-live="polite" hidden></span></summary>
+    <div class="panel-body">
+      <div class="filter-head">
+        <h3 id="status-title">Stato</h3>
+        <button type="button" class="clear" id="clear" hidden>Azzera</button>
+      </div>
+      <div class="chips" id="filters" role="group" aria-labelledby="status-title"></div>
+      <div id="has-filters" hidden>
+        <h3 id="has-title">La località offre</h3>
+        <div class="chips" id="has" role="group" aria-labelledby="has-title"></div>
+        <p class="hint">Località che lo offrono, non necessariamente oggi.</p>
+      </div>
+      <h3 id="place-title">Paese e regione</h3>
+      <input type="search" id="place-search" class="place-search" placeholder="Cerca un paese o una regione" aria-label="Cerca un paese o una regione">
+      <ul class="places" id="places" aria-labelledby="place-title"></ul>
+      <h3>Dimensioni del comprensorio</h3>
+      <div id="sizes"></div>
+      <h3>Oggi</h3>
+      <div id="conditions"></div>
+      <p class="hint" id="size-hint"></p>
+      <a class="to-table in-table" id="in-table" href="resorts.html" hidden>Vederle nella tabella →</a>
+    </div>
+  </details>
+  <details class="panel">
+    <summary>Opzioni della mappa</summary>
+    <div class="panel-body">
+      <h2 id="label-title">Numero sui segnaposto</h2>
+      <div class="chips" id="metrics" role="group" aria-labelledby="label-title"></div>
+      <div class="seg" id="mode" role="group" aria-label="Aperti o totale"></div>
+      <p class="hint" id="hint"></p>
+      <div id="ski-legend" hidden>
+        <h2>Impianti e piste</h2>
+        <ul class="legend">
+          <li><svg viewBox="0 0 34 14" aria-hidden="true"><path d="M4 10 L28 4" stroke="var(--lift-open)" stroke-width="7" stroke-linecap="round"/><path d="M4 10 L28 4" stroke="var(--fg)" stroke-width="3.5" stroke-linecap="round"/><circle cx="28" cy="4" r="3.6" fill="var(--open)" stroke="var(--edge)" stroke-width="1.5"/></svg><svg viewBox="0 0 34 14" aria-hidden="true"><path d="M3 9 L31 1.5 V6 L3 13.5 Z" fill="var(--piste)" stroke="var(--edge)" stroke-width="1"/></svg><span>Aperti</span></li>
+          <li><svg viewBox="0 0 34 14" aria-hidden="true"><path d="M4 10 L28 4" stroke="var(--lift-closed)" stroke-width="5.5" stroke-linecap="round"/><path d="M4 10 L28 4" stroke="var(--fg)" stroke-width="1.8" stroke-dasharray="3 3" opacity=".8"/><circle cx="28" cy="4" r="3" fill="var(--closed-bg)" stroke="var(--closed)" stroke-width="1.8"/></svg><svg viewBox="0 0 34 14" aria-hidden="true"><clipPath id="legend-piste"><path d="M3 9 L31 1.5 V6 L3 13.5 Z"/></clipPath><path d="M-6 14 L8 0 M0 14 L14 0 M6 14 L20 0 M12 14 L26 0 M18 14 L32 0 M24 14 L38 0 M30 14 L44 0" stroke="var(--piste)" stroke-width="2" clip-path="url(#legend-piste)"/><path d="M3 9 L31 1.5 V6 L3 13.5 Z" fill="var(--piste)" fill-opacity=".12" stroke="var(--piste)" stroke-width="1"/></svg><span>Chiuso o in preparazione</span></li>
+          <li><svg viewBox="0 0 34 14" aria-hidden="true"><path d="M4 10 L28 4" stroke="var(--fg)" stroke-width="2" stroke-linecap="round" opacity=".5"/></svg><svg viewBox="0 0 34 14" aria-hidden="true"><path d="M3 9 L31 1.5 V6 L3 13.5 Z" fill="var(--piste)" opacity=".35"/></svg><span>Stato sconosciuto</span></li>
+          <li><svg viewBox="0 0 34 14" aria-hidden="true"></svg><svg viewBox="0 0 34 14" aria-hidden="true"><path d="M3 9 L31 1.5 V6 L3 13.5 Z" fill="var(--park)" stroke="var(--edge)" stroke-width="1"/></svg><span>Snowpark</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#fff"/><circle cx="10" cy="10" r="8" fill="#1e2a44"/><circle cx="10" cy="8.6" r="3.7" fill="#ffd84d"/><path d="M8.3 11.4 h3.4 v2 h-3.4z" fill="#ffd84d"/><path d="M8.5 14 h3 v1.3 h-3z" fill="#fff"/></svg><svg viewBox="0 0 34 14" aria-hidden="true"><path d="M4 9.2 L30 2.6 V5.4 L4 12 Z" fill="var(--piste)" stroke="#4a3b00" stroke-width="5" stroke-linejoin="round"/><path d="M4 9.2 L30 2.6 V5.4 L4 12 Z" fill="var(--piste)" stroke="#ffc800" stroke-width="3.6" stroke-linejoin="round"/><path d="M4 9.2 L30 2.6 V5.4 L4 12 Z" fill="var(--piste)"/></svg><span>Con illuminazione</span></li>
+        </ul>
+        <p class="hint">Dagli elenchi dei comprensori stessi, al loro ultimo aggiornamento.</p>
+      </div>
+    </div>
+  </details>
+  </div>
+</div>
+<!-- The CDN files must be the ones pinned: the browser refuses them otherwise. MapLibre GL JS is an ES module, which
+     the page's scripts import. -->
+<script type="importmap">
+{
+  "imports": {
+    "maplibre-gl": "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.mjs"
+  },
+  "integrity": {
+    "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.mjs": "sha384-ZEPnMfN8RZc+VuGJWD9jEpjkXJqDSwBZ66IXRH7T0Be/2XwFByZDpJIREH3zPqAB",
+    "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl-shared.mjs": "sha384-XWb7kIXVtN5GCUk0iH+L55pX/uMSUVIAbVx9/RfelwfMQzTtw/UQDETr+882qhsN"
+  }
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-contour@0.1.1/dist/index.min.js" crossorigin="anonymous" integrity="sha384-f2gK0HoDkM64k6ZBnbv6ZuvMzDqPOwrfTaIU9iv2BN7CWHyyTQJkPC9AoRNuuV39" defer></script>
+<script>window.STRINGS = {"Lifts":"Impianti","Open lifts, shown for open resorts.":"Impianti aperti, mostrati per le stazioni aperte.","All lifts of the area.":"Tutti gli impianti dell'area.","Slopes":"Piste","Open slopes, shown for open resorts.":"Piste aperte, mostrate per le stazioni aperte.","All slopes of the area.":"Tutte le piste dell'area.","Slope length (km)":"Lunghezza piste (km)","Open slope km, shown for open resorts.":"Km di piste aperti, mostrati per le stazioni aperte.","All slope km of the area.":"Tutti i km di piste dell'area.","Snow":"Neve","Snow depth on the mountain, cm.":"Altezza della neve in quota, cm.","Fresh snow":"Neve fresca","Fresh snow, cm.":"Neve fresca, cm.","Avalanche danger":"Pericolo valanghe","Avalanche danger level, 1–5.":"Grado di pericolo valanghe, 1–5.","Open":"Aperti","Total":"Totale","{share}% open":"{share}% aperti","Mountain":"Monte","Valley":"Valle","Fresh":"Fresca","Details":"Dettagli","3D map":"Mappa 3D","Checked {time}":"Controllato {time}","Regions of {country}":"Regioni: {country}","{name}, from":"{name}, da","{name}, up to":"{name}, fino a","{n} resorts without this value hidden":{"one":"{n} comprensorio senza questo dato nascosto","many":"{n} comprensori senza questo dato nascosti","other":"{n} comprensori senza questo dato nascosti"},"{shown} of {total}":"{shown} su {total}","Remove filter: {name}":"Rimuovi il filtro: {name}","Could not load the data ({message})":"Impossibile caricare i dati ({message})","Map":"Mappa","Zoom in":"Ingrandisci","Zoom out":"Riduci","Map data sources":"Fonti dei dati della mappa","Close":"Chiudi","Ski area size":"Dimensioni del comprensorio","All lifts":"Tutti gli impianti","All slopes":"Tutte le piste","Open lifts":"Impianti aperti","Open slopes":"Piste aperte","Snow on the mountain":"Neve in quota","Highest point":"Punto più alto","Vertical drop":"Dislivello","Night skiing":"Sci notturno","Sledge runs":"Piste da slittino","any":"qualsiasi","My region":"La mia regione","Set as my region":"Imposta come mia regione","Forget my region":"Dimentica la mia regione","Open the resorts, the map, Today and Stats here":"Apri qui comprensori, mappa, Oggi e Statistiche","My region: {place}, off for this visit":"La mia regione: {place}, disattivata per questa visita","My region: {place}":"La mia regione: {place}","On this visit you see all of Europe. Your region: {place}.":"In questa visita vedi tutta l'Europa. La tua regione: {place}.","Your region: {place}. The resorts, the map, Today and Stats open with it.":"La tua regione: {place}. Comprensori, mappa, Oggi e Statistiche si aprono con essa.","Use my region again":"Usa di nuovo la mia regione","See all of Europe on this visit":"Mostra tutta l'Europa in questa visita","To change it, choose another country or region there and set it as yours.":"Per cambiarla, scegli lì un altro paese o un'altra regione e impostala come tua.","All resorts":"Tutte le stazioni","Chairlift":"Seggiovia","Gondola":"Cabinovia","Cable car":"Funivia","Chairlift and gondola":"Impianto misto","Funicular":"Funicolare","Railway":"Treno","T-bar":"Skilift a T","Drag lift":"Skilift","Rope tow":"Manovia","Magic carpet":"Tapis roulant","open":"aperta","closed":"chiusa","in preparation":"in preparazione","novice":"principianti","easy":"facile","intermediate":"media","advanced":"difficile","expert":"esperti","freeride":"freeride","extreme":"estrema","Length":"Lunghezza","Vertical":"Dislivello","Ride time":"Durata della corsa","Capacity":"Portata","{n} people/h":"{n} persone/h","Seats":"Posti","Lit|a piste":"Illuminata","Heated seats":"Sedili riscaldati","Weather bubble":"Cupola di protezione","Groomed":"Battuta","Moguls":"Gobbe","Not groomed":"Non battuta","Piste":"Pista","Cross-country trail":"Pista da fondo","Ski touring route":"Itinerario scialpinistico","Snowpark":"Snowpark","Sledding run":"Pista da slittino","in a tunnel":"in galleria","Lift":"Impianto","out of service":"fuori servizio","Status not known":"Stato sconosciuto","Details from OpenStreetMap":"Dati di OpenStreetMap","no report":"nessun bollettino","low":"debole","moderate":"moderato","considerable":"marcato","high":"forte","very high":"molto forte","no snow":"niente neve","no rating":"nessuna valutazione","fresh snow|snow type":"neve fresca","powder|snow type":"farinosa","packed snow|snow type":"neve compatta","hard snow|snow type":"neve dura","wet snow|snow type":"neve bagnata","spring snow|snow type":"neve primaverile","artificial snow|snow type":"neve programmata","variable conditions|snow type":"condizioni variabili","crust|snow type":"crosta","wind-blown snow|snow type":"neve ventata","{n} lifts":{"one":"{n} impianto","other":"{n} impianti"},"{km} km of slopes":"{km} km di piste","{n} slopes":{"one":"{n} pista","other":"{n} piste"},"Updated {time}":"Aggiornato: {time}","We read the reports three times a day, at about 08:20, 09:40 and 13:40 CET.":"Leggiamo i bollettini tre volte al giorno, verso le 08:20, le 09:40 e le 13:40 CET.","All countries":"Tutti i paesi","Country":"Paese","Loading…":"Caricamento…","credit required":"citazione della fonte richiesta","Snow and lift data provided by ":"Dati su neve e impianti forniti da ","Compare":"Confronta","Every lift and piste on the real terrain":"Ogni impianto e ogni pista sul terreno reale"};</script>
+<script type="module" src="/assets/map.js"></script>
+</body>
+</html>

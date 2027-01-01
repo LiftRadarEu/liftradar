@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>API – LiftRadar</title>
+<meta name="description" content="Skigebietsdaten als kostenloses JSON, ohne Schlüssel und ohne Anmeldung: Status, offene Lifte und Pisten, Schnee und Verlauf jedes Skigebiets, dazu ein MCP-Server.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="API – LiftRadar">
+<meta property="og:description" content="Skigebietsdaten als kostenloses JSON, ohne Schlüssel und ohne Anmeldung: Status, offene Lifte und Pisten, Schnee und Verlauf jedes Skigebiets, dazu ein MCP-Server.">
+<meta property="og:url" content="https://liftradar.eu/de/api">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: eine Seilbahnkabine über verschneiten Gipfeln">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://liftradar.eu/de/api">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/api">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/api">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/api">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/api">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/api">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/api">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/api">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/api">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/api">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "@id": "https://liftradar.eu/api#api", "name": "LiftRadar API", "description": "Ski resort data as free JSON, with no key and no sign-up: the status, open lifts and slopes, snow and history of every resort, and an MCP server for AI assistants.", "documentation": "https://liftradar.eu/api", "url": "https://liftradar.eu/json/index.json", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "provider": {"@id": "https://liftradar.eu/#organization", "@type": "Organization", "name": "LiftRadar", "url": "https://liftradar.eu/"}}</script>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/text.css">
+</head>
+<body>
+<main class="with-nav">
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Status der Skigebiete</small></span>
+    </a>
+    <nav aria-label="Hauptmenü">
+    <a class="pill" href="today.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      <span>Heute</span>
+    </a>
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Skigebiete</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Karte</span>
+    </a>
+    <a class="pill" href="stats.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      <span>Statistik</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>App laden</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>App laden</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Sprache">DE</summary>
+      <div>
+        <a href="/api.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/api.html" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/de/api.html" hreflang="de" lang="de" aria-current="true">Deutsch</a>
+        <a href="/es/api.html" hreflang="es" lang="es">Español</a>
+        <a href="/fr/api.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/api.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/api.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/api.html" hreflang="pl" lang="pl">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <h1>API</h1>
+  <div class="api-intro">
+  <p class="lead">Alle Daten sind frei als JSON lesbar, ohne Schlüssel und ohne Anmeldung: einfache Dateien auf <code>https://liftradar.eu</code>, von jeder Website lesbar (CORS erlaubt jeden Ursprung). Das Format ist durch das JSON Schema jeder Datei festgelegt.</p>
+  <ul class="api-ways">
+    <li>
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      <p>Du nutzt die Daten? Schreib uns an miron [at] liftradar.eu, und wir geben dir vor jeder Änderung Bescheid.</p>
+    </li>
+    <li>
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg>
+      <p>KI-Assistenten können dieselben Daten über den <a href="#mcp">MCP-Server</a> lesen, ebenfalls ohne Schlüssel.</p>
+    </li>
+    <li>
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5c-2 0-3 1-3 3v2l-2 2 2 2v2c0 2 1 3 3 3M16 5c2 0 3 1 3 3v2l2 2-2 2v2c0 2-1 3-3 3"/></svg>
+      <p>Für Codegeneratoren und API-Werkzeuge ist jede Datei in <a href="/openapi.json">OpenAPI 3.1</a> beschrieben.</p>
+    </li>
+  </ul>
+  <aside class="api-support">
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+    <p>LiftRadar ist kostenlos und bleibt es. Wenn es dir Arbeit spart, kannst du helfen, es am Laufen zu halten, indem du es <a href="https://github.com/sponsors/mironiasty">auf GitHub sponserst</a>.</p>
+  </aside>
+  </div>
+  <div class="doc">
+  <nav class="side-nav" aria-label="Auf dieser Seite">
+    <ul>
+      <li><a href="#start">Schnellstart</a></li>
+      <li><a href="#files">Dateien</a></li>
+      <li><a href="#stability">Stabil und experimentell</a></li>
+      <li><a href="#reading">Die Werte lesen</a></li>
+      <li class="gap"><a href="#resorts">Alle Skigebiete</a></li>
+      <li><a href="#resort">Ein Skigebiet</a></li>
+      <li><a href="#history">Verlauf</a></li>
+      <li><a href="#stats">Statistik</a></li>
+      <li><a href="#groups">Skigebietsgruppen</a></li>
+      <li class="gap"><a href="#feeds">Feeds</a></li>
+      <li><a href="#mcp">MCP</a></li>
+      <li class="gap"><a href="#experimental">Experimentell</a>
+        <ul>
+          <li><a href="#details">Jeder Lift und jede Piste</a></li>
+          <li><a href="#weather">Wetterprognose</a></li>
+          <li><a href="#lift-history">Lift für Lift</a></li>
+          <li><a href="#changes">Was sich jeden Tag geändert hat</a></li>
+        </ul>
+      </li>
+      <li class="gap"><a href="#polling">Abfragen</a></li>
+      <li><a href="#limits">Fehler und Grenzen</a></li>
+      <li><a href="#licence">Lizenz</a></li>
+      <li><a href="#api-changes">Änderungen der API</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+  </nav>
+  <div class="doc-body">
+
+  <h2 id="start">Schnellstart</h2>
+  <ol>
+    <li>Such das Skigebiet in <a href="#resorts"><code>json/index.json</code></a>: sein <code>country</code> und seine <code>id</code>.</li>
+    <li>Lies seinen Bericht unter <a href="#resort"><code>json/&lt;country&gt;/&lt;id&gt;.json</code></a>.</li>
+    <li>Lies ihn höchstens einmal pro Stunde erneut, mit dem erhaltenen <code>ETag</code> (siehe <a href="#polling">Abfragen</a>).</li>
+  </ol>
+  <pre><code>curl -s https://liftradar.eu/json/at/hintertux.json | jq '{status, snow: .snow.mountain_cm, lifts}'</code></pre>
+  <pre><code>{
+  "status": "open",
+  "snow": 65,
+  "lifts": { "open": 17, "total": 21 }
+}</code></pre>
+
+  <h2 id="files">Dateien</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Adresse</th><th>Inhalt</th><th>Schema</th></tr></thead>
+    <tbody>
+      <tr><td><a href="#resorts"><code>json/index.json</code></a></td><td>Jedes Skigebiet mit seinen wichtigsten Werten</td>
+        <td><a href="/schema/index.schema.json"><code>index</code></a></td></tr>
+      <tr><td><a href="#resort"><code>json/&lt;country&gt;/&lt;id&gt;.json</code></a></td><td>Der vollständige Bericht eines Skigebiets</td>
+        <td><a href="/schema/resort.schema.json"><code>resort</code></a></td></tr>
+      <tr><td><a href="#history"><code>history/&lt;country&gt;/&lt;id&gt;.json</code></a></td><td>Die Kennzahlen eines Skigebiets, Abruf für Abruf, über die letzten 365 Tage</td>
+        <td><a href="/schema/history.schema.json"><code>history</code></a></td></tr>
+      <tr><td><a href="#stats"><code>json/stats.json</code></a></td><td>Tägliche Summen je Region</td>
+        <td><a href="/schema/stats.schema.json"><code>stats</code></a></td></tr>
+      <tr><td><a href="#groups"><code>json/groups.json</code></a></td><td>Verbundene Skigebiete und Skipässe</td>
+        <td><a href="/schema/groups.schema.json"><code>groups</code></a></td></tr>
+      <tr><td><a href="#feeds"><code>changes/&lt;country&gt;.xml</code></a></td><td>Die Änderungen jedes Landes als Atom-Feed</td>
+        <td>Atom</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Die <a href="#experimental">experimentellen Dateien</a> sind gesondert aufgeführt.</p>
+
+  <h2 id="stability">Stabil und experimentell</h2>
+  <p>Die Dateien oben, die Feeds und die Tools des MCP-Servers sind eine stabile API: Ihre Adressen bleiben, und ihre Felder behalten ihre Bedeutung. Neue Felder können hinzukommen, also überspring die, die du nicht kennst. Ein Feld, das wegfällt, wird zuerst in seinem Schema mit <code>"deprecated": true</code> markiert und bleibt noch eine Weile.</p>
+  <p>Die <a href="#experimental">experimentellen Dateien</a> sind ebenfalls öffentlich und frei zum Ausprobieren, aber neu: Ihre Felder und Adressen können sich ändern oder die Dateien verschwinden, ohne Vorankündigung. Alles andere, was die Seiten der Website lesen, ist gar keine API und kann sich jederzeit ändern.</p>
+
+  <h2 id="reading">Die Werte lesen</h2>
+  <h3>Status und fehlende Werte</h3>
+  <ul>
+    <li>Jede Datei beginnt mit einem Schlüssel <code>$schema</code>: der Adresse ihres JSON-Schemas, das Editoren und Validatoren erkennen.</li>
+    <li><code>null</code> bedeutet, dass die Quelle den Wert nicht veröffentlicht. <code>status</code> ist nie <code>null</code>: Es ist <code>open</code>, <code>closed</code> oder <code>no_report</code>.</li>
+    <li>Bei <code>no_report</code> ist <code>lifts.open</code> 0 und <code>slopes.open</code> <code>null</code>. Bei <code>closed</code> sind die Schneehöhen, <code>condition</code> und <code>condition_type</code> <code>null</code>; <code>last_snowfall</code> und Messwerte der Stationen bleiben.</li>
+  </ul>
+  <h3 id="runs">Abrufe und Zeiten</h3>
+  <ul>
+    <li>Ein Abruf liest alle Skigebiete einmal und schreibt alle Dateien auf einmal: geplant gegen 08:20, 09:40 und 13:40 MEZ, ab und zu auch zu einer anderen Zeit. Die Abrufe am Morgen können die Datei eines Skigebiets lassen, wie sie war, <code>fetched_at</code> auch, und dann bekommt es keinen neuen Punkt in seinem <a href="#history">Verlauf</a>.</li>
+    <li>Gegen 19:10 MEZ ändert ein weiterer Durchlauf nur den Lawinenbericht (<code>avalanche</code>) auf den für den nächsten Tag, sofern er schon erschienen ist. <code>fetched_at</code> bleibt, wie es war.</li>
+    <li><code>fetched_at</code> ist der Zeitpunkt, zu dem wir den Bericht gelesen haben, und <code>lifts_updated_at</code> die eigene Berichtszeit des Skigebiets, <code>null</code>, wenn seine Quelle keine hat. <code>status_from</code> ist gesetzt, wenn der letzte Durchlauf den Bericht nicht lesen konnte, und gibt die Zeit des Durchlaufs an, aus dem die Werte stammen.</li>
+    <li>Zeiten sind ISO 8601 mit mitteleuropäischem Versatz (+01:00, im Sommer +02:00), manche mit Sekundenbruchteilen (<code>2026-12-03T19:56:57.180819+01:00</code>). <code>condition</code> ist in der Sprache der Quelle.</li>
+  </ul>
+  <h3>Einheiten</h3>
+  <ul>
+    <li>Die Einheit einer Zahl steht in ihrem Namen: <code>_cm</code> (Schnee), <code>_m</code> (Höhen und Längen), <code>_km</code>, <code>_c</code> (°C), <code>_kmh</code>, <code>_mm</code> und <code>_h</code> (Stunden). Lifte und Pisten werden als <code>{"open": …, "total": …}</code> gezählt.</li>
+  </ul>
+  <h3 id="credit">Quellen und Nennung</h3>
+  <ul>
+    <li>Jeder Bericht nennt seine Quellen in <code>source_details</code>: <code>conditions</code> für die aktuellen Werte, <code>resort_info</code> für das, was gleich bleibt. Wo <code>attribution_required</code> <code>true</code> ist (oder <code>null</code>: noch nicht geprüft), möchte die Quelle genannt werden: verlinke ihre <code>url</code>.</li>
+    <li><code>sources</code> in der Liste ist veraltet: lesen Sie <code>source_details</code>.</li>
+  </ul>
+  <h3>Gruppen und Namen</h3>
+  <ul>
+    <li><code>linked_area</code> ist die id des Skigebiets, das ein Resort mit anderen teilt, durch Lifte und Pisten verbunden (<code>les-3-vallees</code>), und <code>ski_region</code> die des Skipasses oder der Region, die es ohne Verbindung mit ihnen teilt (<code>dolomiti-superski</code>); nachzuschlagen in <a href="#groups"><code>json/groups.json</code></a>. Gehört ein Resort zu keiner solchen Gruppe, fehlen beide Felder.</li>
+    <li><code>aliases</code> listet die anderen Namen, unter denen ein Skigebiet gesucht wird: seine Orte, Sektoren und früheren Namen (<code>Planai</code> für Schladming). Durchsuchen Sie sie wie <code>name</code>, wie diese Seite und <code>search_resorts</code> es tun; ohne weitere Namen ist es <code>[]</code>.</li>
+  </ul>
+  <p>Was die Zahlen bedeuten und wo sie täuschen können, steht unter <a href="about.html">Über die Daten</a>.</p>
+
+  <h2 id="resorts">Alle Skigebiete</h2>
+  <pre><code>GET https://liftradar.eu/json/index.json</code></pre>
+  <p>Alle Skigebiete mit den wichtigsten Werten: Status, Schneehöhen, offene Lifte und Pisten, Lawinenwarnstufe, Lage und die <a href="#groups">Gruppen</a>, zu denen es gehört (<a href="/schema/index.schema.json">Schema</a>). <code>country</code> und <code>id</code> eines Skigebiets ergeben die Adresse seines vollständigen Berichts.</p>
+  <div class="table-wrap">
+  <table class="fields">
+    <thead><tr><th>Feld</th><th>Bedeutung</th></tr></thead>
+    <tbody>
+      <tr><td><code>generated_at</code></td><td>Wann die Datei geschrieben wurde</td></tr>
+      <tr><td><code>resorts[]</code></td><td>Ein Eintrag pro Skigebiet, mit den Feldern unten</td></tr>
+      <tr><td><code>id</code>, <code>country</code></td><td>Sein Schlüssel und die Adresse seines Berichts</td></tr>
+      <tr><td><code>name</code>, <code>aliases</code>, <code>region</code></td><td>Sein Name, die anderen Namen, unter denen es bekannt ist, und sein Bundesland, Kanton oder seine Region</td></tr>
+      <tr><td><code>location</code></td><td><code>{"lat", "lon"}</code>: ein Punkt im Skigebiet oder in seinem Hauptort</td></tr>
+      <tr><td><code>status</code>, <code>checked_at</code></td><td><code>open</code>, <code>closed</code> oder <code>no_report</code>, und wann die Werte gelesen wurden (das <code>status_from</code> des Berichts, sonst sein <code>fetched_at</code>)</td></tr>
+      <tr><td><code>snow</code></td><td><code>mountain_cm</code> und <code>valley_cm</code>, die höchste und niedrigste gemessene Schneehöhe, und <code>fresh_cm</code></td></tr>
+      <tr><td><code>lifts</code>, <code>slopes</code></td><td>Geöffnet und insgesamt; Pisten auch in km, <code>open_km</code> und <code>total_km</code>; <code>open_km_estimated</code> ist true, wo <code>open_km</code> unsere Schätzung aus den Längen der Pisten auf der Karte ist</td></tr>
+      <tr><td><code>avalanche</code></td><td><code>danger_level</code> (1–5) und <code>danger</code>, oder <code>null</code> ohne aktuellen Lagebericht</td></tr>
+      <tr><td><code>linked_area</code>, <code>ski_region</code></td><td>Die Gruppen, zu denen es gehört; fehlt, wenn es keine gibt</td></tr>
+      <tr><td><code>source_details</code></td><td>Die Websites, von denen die Werte stammen</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="resort">Ein Skigebiet</h2>
+  <pre><code>GET https://liftradar.eu/json/&lt;country&gt;/&lt;id&gt;.json</code></pre>
+  <p>Der vollständige Bericht eines Skigebiets (<a href="/schema/resort.schema.json">Schema</a>): alles aus der Liste, dazu Schneemessstationen, Lifte nach Art, Pisten nach Schwierigkeit, der Lawinenlagebericht und die Berichte, aus denen er entstand. Zum Beispiel <a href="/json/at/hintertux.json"><code>json/at/hintertux.json</code></a>. Die <code>id</code> steht in der Adresse der Seite jedes Skigebiets auf dieser Website.</p>
+  <p><code>country</code> ist der ISO-Code in Kleinbuchstaben: <code>ad</code>, <code>at</code>, <code>bg</code>, <code>ch</code>, <code>cz</code>, <code>de</code>, <code>es</code>, <code>fi</code>, <code>fr</code>, <code>it</code>, <code>no</code>, <code>pl</code>, <code>si</code>, <code>sk</code>. Diese Adressen bleiben: Wenn Skigebiete zusammengelegt werden, funktionieren die alten weiter, als Kopien des neuen.</p>
+  <p>Neben den Feldern der Liste enthält er:</p>
+  <div class="table-wrap">
+  <table class="fields">
+    <thead><tr><th>Feld</th><th>Bedeutung</th></tr></thead>
+    <tbody>
+      <tr><td><code>fetched_at</code>, <code>lifts_updated_at</code>, <code>status_from</code></td><td>Wann wir ihn gelesen haben, die Berichtszeit des Skigebiets selbst und der Abruf, aus dem die Werte stammen (siehe <a href="#reading">Die Werte lesen</a>)</td></tr>
+      <tr><td><code>website</code></td><td>Die offizielle Website des Skigebiets</td></tr>
+      <tr><td><code>snow.last_snowfall</code></td><td>Das Datum des letzten Schneefalls</td></tr>
+      <tr><td><code>snow.condition</code></td><td>Die Schneeverhältnisse, in den Worten der Quelle</td></tr>
+      <tr><td><code>snow.condition_type</code></td><td>Die Schneeart, die der Zustand nennt, in jeder Sprache gleich: <code>fresh</code>, <code>powder</code>, <code>packed</code>, <code>hard</code>, <code>wet</code>, <code>spring</code>, <code>artificial</code>, <code>variable</code>, <code>crust</code>, <code>windblown</code>, <code>no_snow</code>; <code>null</code>, wenn er keine nennt</td></tr>
+      <tr><td><code>snow.stations[]</code></td><td>Die Messstationen: <code>name</code>, <code>elevation_m</code>, <code>depth_cm</code>, <code>fresh_cm</code>, <code>temperature_c</code>, <code>condition</code> und <code>condition_type</code></td></tr>
+      <tr><td><code>lifts_by_type</code></td><td>Geöffnet und insgesamt nach Typ: <code>gondola</code>, <code>cable_car</code>, <code>chairlift</code>, <code>drag_lift</code>, <code>carpet</code>, <code>funicular</code>, <code>metro</code>, <code>railway</code>, <code>other</code></td></tr>
+      <tr><td><code>slopes_by_difficulty</code></td><td>Geöffnet und insgesamt nach Schwierigkeit: <code>easy</code>, <code>intermediate</code>, <code>difficult</code>, <code>ski_route</code>, <code>other</code></td></tr>
+      <tr><td><code>avalanche</code></td><td>Der Lagebericht seiner Warnregion: <code>danger_level</code>, die höchste Stufe des Tages (1 gering – 5 sehr groß), <code>ratings</code> nach Höhe (<code>lower_bound</code>, <code>upper_bound</code>, in m) und Tageszeit (<code>period</code>: <code>all_day</code>, <code>earlier</code>, <code>later</code>), jede mit einem <code>level</code>: der Gefahrenstufe, oder <code>no_snow</code> bzw. <code>no_rating</code>; <code>problems</code> sowie <code>valid_from</code> und <code>valid_until</code>; <code>null</code> außerhalb der Saison</td></tr>
+      <tr><td><code>details</code></td><td>Experimentell: die Adresse seiner <a href="#details">Datei mit jedem Lift und jeder Piste</a>; fehlt, wenn seine Quelle sie nicht auflistet</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Ein Beispiel, gekürzt (<a href="/json/at/hintertux.json">die ganze Datei</a>):</p>
+  <pre><code>{
+  "$schema": "https://liftradar.eu/schema/resort.schema.json",
+  "id": "hintertux",
+  "country": "at",
+  "name": "Hintertuxer Gletscher",
+  "aliases": ["Hintertux", "Tux", "Zillertal", "Tuxer Ferner"],
+  "region": "Tirol",
+  "location": { "lat": 47.057, "lon": 11.658 },
+  "website": "https://www.hintertuxergletscher.at",
+  "ski_region": "zillertal",
+  "status": "open",
+  "fetched_at": "2026-12-03T19:56:57.180819+01:00",
+  "status_from": null,
+  "snow": {
+    "mountain_cm": 65,
+    "valley_cm": 30,
+    "fresh_cm": null,
+    "last_snowfall": "2026-11-26",
+    "condition": "grippy/hard powder",
+    "condition_type": "packed",
+    "stations": [
+      {
+        "name": "Gefrorene Wand",
+        "elevation_m": 3250,
+        "depth_cm": 65,
+        "fresh_cm": null,
+        "temperature_c": -1.9,
+        "condition": "grippy/hard powder",
+        "condition_type": "packed"
+      }
+    ]
+  },
+  "lifts": { "open": 17, "total": 21 },
+  "slopes": { "open": 19, "total": 32, "open_km": 58.0, "total_km": 64, "open_km_estimated": false },
+  "lifts_by_type": {
+    "cable_car": { "open": 3, "total": 3 },
+    "chairlift": { "open": 4, "total": 6 },
+    "drag_lift": { "open": 7, "total": 9 },
+    "gondola": { "open": 3, "total": 3 }
+  },
+  "slopes_by_difficulty": {
+    "ski_route": { "open": 0, "total": 5, "open_km": 0.0, "total_km": 16, "open_km_estimated": false },
+    "easy": { "open": 9, "total": 11, "open_km": null, "total_km": null, "open_km_estimated": false },
+    "intermediate": { "open": 10, "total": 12, "open_km": null, "total_km": null, "open_km_estimated": false },
+    "difficult": { "open": 0, "total": 4, "open_km": 0.0, "total_km": null, "open_km_estimated": false }
+  },
+  "lifts_updated_at": "2026-12-03T16:39:17+01:00",
+  "details": "json/at/hintertux.details.json",
+  "lift_history": "history/at/hintertux.lifts.json",
+  "avalanche": {
+    "region_id": "AT-07-23-02",
+    "region": "Zillertal Alps Northwest",
+    "danger_level": 2,
+    "danger": "moderate",
+    "ratings": [
+      { "level": "low", "lower_bound": null, "upper_bound": 2600, "period": "all_day" },
+      { "level": "moderate", "lower_bound": 2600, "upper_bound": null, "period": "all_day" }
+    ],
+    "problems": ["persistent_weak_layers"],
+    "published_at": "2026-12-03T17:50:54+01:00",
+    "valid_from": "2026-12-03T17:00:00+01:00",
+    "valid_until": "2026-12-04T17:00:00+01:00"
+  },
+  "source_details": {
+    "conditions": [{ "url": "https://www.hintertuxergletscher.at/", "attribution_required": null }],
+    "resort_info": []
+  }
+}</code></pre>
+
+  <h2 id="history">Verlauf</h2>
+  <pre><code>GET https://liftradar.eu/history/&lt;country&gt;/&lt;id&gt;.json</code></pre>
+  <p>Die wichtigsten Zahlen jedes Durchlaufs der letzten 365 Tage, eine Liste pro Wert: <code>time</code>, <code>status</code>, offene und alle Lifte und Pisten, offene km und Schneehöhen (<a href="/schema/history.schema.json">Schema</a>). Die Daten werden seit dem 24. Oktober 2026 gesammelt.</p>
+  <p>Jede Liste in <code>runs</code> ist so lang wie <code>time</code>: Die Werte eines Abrufs stehen in jeder an derselben Stelle.</p>
+  <pre><code>{
+  "id": "hintertux", "country": "at", "name": "Hintertuxer Gletscher",
+  "runs": {
+    "time": ["2026-12-03T13:42:56+01:00", "2026-12-03T19:58:59+01:00"],
+    "status": ["open", "open"],
+    "lifts_open": [18, 17], "lifts_total": [21, 21],
+    "slopes_open": [19, 19], "slopes_total": [32, 32], "slopes_open_km": [58.0, 58.0],
+    "mountain_cm": [65, 65], "valley_cm": [30, 30], "fresh_cm": [null, null]
+  }
+}</code></pre>
+
+  <h2 id="stats">Statistik</h2>
+  <pre><code>GET https://liftradar.eu/json/stats.json</code></pre>
+  <p>Tägliche Summen je Region über die letzten 365 Tage: erfasste und geöffnete Skigebiete und ihre geöffneten Lifte, Pisten und km (<a href="/schema/stats.schema.json">Schema</a>).</p>
+  <p><code>days</code> listet die Tage auf. Jeder Eintrag von <code>regions</code> ist eine Region (<code>country</code> und <code>region</code>), mit einer Liste pro Wert und einem Eintrag pro Tag: Für die Summe eines Landes zählst du seine Regionen zusammen. Lifte, Pisten und km zählen nur geöffnete Skigebiete.</p>
+
+  <h2 id="groups">Skigebietsgruppen</h2>
+  <pre><code>GET https://liftradar.eu/json/groups.json</code></pre>
+  <p>Die Gruppen von Skigebieten, die wir einzeln führen, nach id: durch Lifte und Pisten verbundene Skigebiete (<code>linked</code>, z. B. Les 3 Vallées) und Skipässe oder Regionen, deren Gebiete nicht verbunden sind (<code>region</code>, z. B. Dolomiti Superski), jeweils mit Name, Website und Mitgliedern als <code>&lt;country&gt;/&lt;id&gt;</code> (<a href="/schema/groups.schema.json">Schema</a>).</p>
+
+  <h2 id="feeds">Feeds</h2>
+  <pre><code>https://liftradar.eu/changes/at.xml</code></pre>
+  <p>Die Änderungen jedes Landes Tag für Tag als Atom-Feed auf Englisch: ein Eintrag pro Tag, aktualisiert vom Abruf am Nachmittag.</p>
+
+  <h2 id="mcp">MCP</h2>
+  <pre><code>https://liftradar.eu/mcp</code></pre>
+  <p>Für KI-Assistenten gibt es dieselben Daten als <a href="https://modelcontextprotocol.io">MCP</a>-Server, ohne Schlüssel: Fügen Sie die Adresse oben in Claude, Cursor oder einem anderen MCP-Client als Remote-Server (Streamable HTTP) hinzu. Seine Werkzeuge finden Skigebiete nach Namen (auch anderen Namen, unter denen sie bekannt sind), Land, Status, Schnee, offenen Liften, Nachtskilauf, Rodelbahnen oder Entfernung von einem Punkt und lesen den Bericht eines Skigebiets, seine Lifte und Pisten einzeln, seine Wettervorhersage, seinen Verlauf (Lift für Lift, wo die Quelle sie auflistet), die täglichen Statistiken und was sich an einem beliebigen Tag geändert hat (experimentell).</p>
+  <pre><code>claude mcp add --transport http liftradar https://liftradar.eu/mcp</code></pre>
+
+  <h2 id="experimental"><span>Experimentell</span> <span class="may-change">kann sich ändern</span></h2>
+  <p>Diese Dateien sind genauso frei lesbar wie die anderen, aber neu: Ihre Felder und Adressen können sich ändern oder eine Datei verschwinden, ohne Vorankündigung. Ihre Schemas sagen das (<code>"x-experimental": true</code>), und die Dateien der Heute-Seite haben <code>"experimental": true</code>. Probier sie aus, und wenn du dich auf eine verlässt, sag uns Bescheid: So wird sie stabil.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Adresse</th><th>Inhalt</th><th>Schema</th></tr></thead>
+    <tbody>
+      <tr><td><a href="#details"><code>json/&lt;country&gt;/&lt;id&gt;.details.json</code></a></td><td>Jeder Lift und jede Piste mit ihrem Status</td>
+        <td><a href="/schema/resort-details.schema.json"><code>resort-details</code></a></td></tr>
+      <tr><td><a href="#weather"><code>json/&lt;country&gt;/&lt;id&gt;.weather.json</code></a></td><td>Die Wettervorhersage im Tal, in der Mitte und am Berg</td>
+        <td><a href="/schema/resort-weather.schema.json"><code>resort-weather</code></a></td></tr>
+      <tr><td><a href="#lift-history"><code>history/&lt;country&gt;/&lt;id&gt;.lifts.json</code></a></td><td>Wann jeder Lift geöffnet und geschlossen hat</td>
+        <td><a href="/schema/lift-history.schema.json"><code>lift-history</code></a></td></tr>
+      <tr><td><a href="#changes"><code>experimental/changes/&lt;day&gt;.json</code></a></td><td>Was sich an einem Tag in jedem Skigebiet geändert hat</td>
+        <td><a href="/experimental/changes/day.schema.json"><code>day</code></a>,
+          <a href="/experimental/changes/days.schema.json"><code>days</code></a></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3 id="details"><span>Jeder Lift und jede Piste</span> <span class="may-change">kann sich ändern</span></h3>
+  <pre><code>GET https://liftradar.eu/json/&lt;country&gt;/&lt;id&gt;.details.json</code></pre>
+  <p>Jeder Lift und jede Piste so, wie die Quelle des Skigebiets sie auflistet, wo sie das tut (dann gibt <code>details</code> im Bericht die Adresse an): <code>lifts</code> haben <code>name</code>, <code>ref</code> (die Nummer auf dem Pistenplan), <code>type</code>, <code>status</code>, Länge, Förderleistung pro Stunde und die Höhen der Stationen; <code>slopes</code> haben <code>difficulty</code>, die <code>colour</code> auf dem Plan, <code>status</code> und Länge. Ein <code>status</code> ist <code>open</code>, <code>closed</code>, <code>preparation</code> oder <code>unknown</code>. Die Werte <code>map_…</code> sind auf der Karte von OpenSkiData (ODbL) gemessen, und <code>bottom</code> und <code>top</code> sind der tiefste und höchste Punkt des Skigebiets. Die meisten anderen Skigebiete haben die Datei auch, nur mit <code>bottom</code> und <code>top</code>, und <code>lifts</code> und <code>slopes</code> sind <code>null</code>. Auch der Index hat das <code>details</code> jedes Skigebiets: Um die Listen vieler Skigebiete zu lesen, frag nur nach den Dateien, die er nennt. Ist <code>lifts_from_map</code> <code>true</code>, listet das Skigebiet seine Lifte nicht auf: Es sind die mit einem Namen auf OpenStreetMap (ODbL), <code>unknown</code> oder <code>closed</code>, solange das Skigebiet geschlossen ist.</p>
+  <pre><code>{
+  "id": "hintertux", "country": "at",
+  "fetched_at": "2026-12-03T19:56:57.180819+01:00", "updated_at": "2026-12-03T16:39:17+01:00",
+  "source": "https://www.intermaps.com/",
+  "lifts": [
+    { "id": "L_60513", "ref": null, "name": "2er Gefrorene Wand 3b", "type": "chairlift", "status": "closed",
+      "length_m": 840, "map_length_m": 850, "capacity_per_hour": 1110,
+      "bottom_m": 2972, "top_m": 3248, "map_bottom_m": 2966, "map_top_m": 3245 }
+  ],
+  "slopes": [
+    { "id": "R_60543", "ref": null, "name": "9 Olperer 1", "difficulty": "easy", "colour": null, "status": "open",
+      "length_m": 3500, "map_length_m": 2590, "map_bottom_m": 2993, "map_top_m": 3208 }
+  ],
+  "bottom": { "lat": 47.10986, "lon": 11.67494, "elevation_m": 1500 },
+  "top": { "lat": 47.06364, "lon": 11.67953, "elevation_m": 3245 }
+}</code></pre>
+
+  <h3 id="weather"><span>Wetterprognose</span> <span class="may-change">kann sich ändern</span></h3>
+  <pre><code>GET https://liftradar.eu/json/&lt;country&gt;/&lt;id&gt;.weather.json</code></pre>
+  <p>Die Modellvorhersage von Open-Meteo für Tal und Berg des Skigebiets (<code>points</code>: <code>bottom</code> und <code>top</code>, in großen Skigebieten dazwischen <code>middle</code>, oder ein einziger Punkt <code>resort</code>, wo wir keinen der beiden kennen), nicht der Bericht des Skigebiets: <code>hours</code>, die nächsten 72 Stunden (Temperatur, WMO-Wettercode, Wind und Nullgradgrenze), und <code>days</code>, die nächsten 14 Tage (Höchst- und Tiefstwert, Neuschnee, Niederschlag, Böen, Sonnenstunden und die Nullgradgrenze aus den Stunden: die niedrigste und höchste zwischen 9:00 und 17:00 und die niedrigste der folgenden Nacht). Aktualisiert gegen 06:00, 12:00 und 18:00 MEZ; eine Vorhersage, die älter als 24 Stunden ist, wird nicht veröffentlicht. Unter CC BY 4.0: Nenne Open-Meteo, wie <code>attribution</code> es angibt. <code>now</code> ist veraltet: Nimm die gewünschte Stunde aus <code>hours</code>. <code>middle</code> ist ein Ort auf den Pisten auf ihrer mittleren Höhe (Median). Es gibt ihn, wenn der Berg mindestens 700 m über dem Tal liegt und die Mitte von beiden mindestens 150 Höhenmeter entfernt ist: Suche die Punkte nach ihrem <code>name</code>, nicht nach ihrer Stelle in der Liste.</p>
+  <p>Die Datei ist für die Skigebietsseiten dieser Website gemacht. Für eine eigene Vorhersage frag direkt <a href="https://open-meteo.com/en/docs">Open-Meteo</a>: Für nicht-kommerzielle Nutzung ist es kostenlos, ohne Schlüssel, und liefert mehr Werte, mehr Tage und jeden beliebigen Punkt. <code>lat</code>, <code>lon</code> und <code>elevation_m</code> jedes Eintrags von <code>points</code> sind die, nach denen wir es fragen.</p>
+
+  <h3 id="lift-history"><span>Lift für Lift</span> <span class="may-change">kann sich ändern</span></h3>
+  <pre><code>GET https://liftradar.eu/history/&lt;country&gt;/&lt;id&gt;.lifts.json</code></pre>
+  <p>Wann jeder Lift geöffnet und geschlossen hat, für die Skigebiete mit einer <a href="#details">Detaildatei</a> (dann gibt <code>lift_history</code> im Bericht und im Index die Adresse an; ein Skigebiet ohne es hat keine solche Datei), über diese und die letzte Saison, seit dem 21. November 2026: <code>lifts</code> (<code>id</code>, <code>ref</code>, <code>name</code>, <code>type</code>, <code>first_seen</code> und <code>last_seen</code> jedes Lifts, <code>null</code>, solange er aufgeführt wird) und <code>changes</code>, eine Liste pro Wert wie im <a href="#history">Verlauf</a>: <code>time</code>, <code>lift</code> (seine <code>id</code>) und <code>status</code> (<code>open</code>, <code>closed</code> oder <code>preparation</code>): der Status jedes Lifts, als er zum ersten Mal aufgeführt wurde, und danach jede Änderung.</p>
+
+  <h3 id="changes"><span>Was sich jeden Tag geändert hat</span> <span class="may-change">kann sich ändern</span></h3>
+  <pre><code>GET https://liftradar.eu/experimental/changes/days.json
+GET https://liftradar.eu/experimental/changes/&lt;day&gt;.json</code></pre>
+  <p>Die Neuigkeiten der Seite <a href="today.html">Heute</a>: was sich an einem Tag (dem Kalendertag in Wien, <code>2026-12-03</code>) in jedem Skigebiet gegenüber dem Vortag geändert hat, und die Summen des Tages nach Land und Region. <code>days.json</code> listet die vorhandenen Tage und den <code>latest</code> auf. Jeder Eintrag von <code>events</code> nennt sein Skigebiet mit <code>c</code> und <code>id</code> und sagt in <code>what</code>, was passiert ist: <code>new</code> (ab diesem Tag in den Daten), <code>season</code> (Saisonstart), <code>reopen</code>, <code>closed</code>, <code>closed_day</code> (für einen Tag geschlossen), <code>change</code> (mehr oder weniger geöffnet), <code>list</code> (die Quelle listet andere Lifte oder Pisten), <code>snow</code> (10 cm Neuschnee oder mehr) oder <code>lifts</code> (die Lifte, die in Betrieb gingen und stehen blieben). Die Abrufe am Morgen schreiben den Tag und der am Nachmittag noch einmal: Ein Eintrag, den erst der Nachmittag ergab, hat <code>pm</code>.</p>
+  <p>Diese halten sich strenger an ihre Schemas: Felder können hinzukommen, aber vorhandene behalten ihre Bedeutung, und ein neues Format bekäme eine neue Adresse. Überspring einen Eintrag, dessen <code>what</code> du nicht kennst. Das Tool <code>get_changes</code> des MCP-Servers liest dieselben Dateien.</p>
+  <p>In diesen Dateien ist <code>c</code> das <code>country</code> des Skigebiets, und <code>lifts</code> und <code>slopes</code> sind <code>[geöffnet, insgesamt]</code>. Jede Art von Eintrag hat eigene Felder: <code>change</code> (wie viele mehr oder weniger), <code>since</code>, <code>before</code>, <code>list</code>, <code>cm</code>, <code>best</code>, <code>open</code> sowie <code>started</code> und <code>stopped</code>, jeder Lift als <code>[Name, Typ]</code>; das <a href="/experimental/changes/day.schema.json">Schema</a> beschreibt sie alle. Drei Einträge eines Tages:</p>
+  <pre><code>{
+  "experimental": true, "day": "2026-12-03", "prev": "2026-12-02", "next": null,
+  "updated": "2026-12-03T19:58:59+01:00", "runs": 3,
+  "regions": [
+    { "c": "ad", "region": "Canillo", "tracked": 1, "open": 0, "lifts": 0, "slopes": 0, "km": 0,
+      "prev": { "open": 0, "lifts": 0, "slopes": 0, "km": 0 } }
+  ],
+  "events": [
+    { "c": "at", "id": "gerlitzen", "lifts": [6, 21], "slopes": [8, 39], "km": 16.9,
+      "what": "change", "pm": true, "change": { "lifts": 0, "slopes": 1 } },
+    { "c": "at", "id": "nassfeld", "lifts": [0, 29], "slopes": [0, 40], "km": 0,
+      "what": "closed", "before": { "lifts": [1, 29], "slopes": [1, 40] }, "since": "2026-12-02" },
+    { "c": "it", "id": "rosskopf", "lifts": [3, 5], "slopes": [5, 9], "km": null,
+      "what": "snow", "pm": true, "cm": 30 }
+  ]
+}</code></pre>
+
+  <h2 id="polling">Abfragen</h2>
+  <p>Die Daten ändern sich nach jedem <a href="#runs">Abruf</a>, gegen 08:20, 09:40 und 13:40 MEZ, also hat es keinen Sinn, sie öfter als stündlich zu lesen. Die Dateien haben ein <code>ETag</code>: Schick <code>If-None-Match</code>, und eine unveränderte Datei kostet nichts.</p>
+  <pre><code>curl -sI https://liftradar.eu/json/index.json | grep -i etag
+curl -s -o /dev/null -w '%{http_code}\n' -H 'If-None-Match: "&lt;etag&gt;"' https://liftradar.eu/json/index.json   # 304</code></pre>
+
+  <h2 id="limits">Fehler und Grenzen</h2>
+  <ul>
+    <li>Eine Adresse ohne Datei (etwa eine Skigebiets-id, die es nicht gibt) liefert 404 mit der HTML-Seite der Website, nicht JSON: Prüf den Status, bevor du parst.</li>
+    <li>Es gibt keinen Schlüssel und kein Kontingent: Lies jede Datei höchstens einmal pro Stunde, wie oben.</li>
+    <li>Sende von einem Server oder einer App einen <code>User-Agent</code>, der sie nennt und sagt, wie wir dich erreichen (<code>MyApp/1.0 (+https://example.com)</code> oder mit einer E-Mail-Adresse): Dann können wir dir vor Änderungen Bescheid geben oder dir schreiben, wenn deine Abrufe Probleme machen, statt sie zu sperren.</li>
+    <li>Nenne die Quellen, deren <code>attribution_required</code> <code>true</code> oder <code>null</code> ist (<a href="#credit">Quellen und Nennung</a>), Open-Meteo für das Wetter und OpenSkiData (© OpenStreetMap-Mitwirkende, ODbL) für die Werte <code>map_…</code>.</li>
+  </ul>
+
+  <h2 id="licence">Lizenz</h2>
+  <p>Die Daten von LiftRadar stehen unter <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: Nutze sie für alles, mit der Nennung „LiftRadar (liftradar.eu)“. Das umfasst die Rechte, die wir daran haben; die Skigebiete und Datenanbieter, die wir lesen, können Rechte an den Werten haben, die sie veröffentlichen. Nenne sie also, wie <a href="#credit">Quellen und Nennung</a> beschreibt, und prüfe vor einer kommerziellen Nutzung ihre Bedingungen. Das Wetter stammt von Open-Meteo (CC BY 4.0), die <code>map_…</code>-Werte von OpenSkiData (ODbL). Wenn du die Daten nutzt, sag uns Bescheid: Wir geben dir vor jeder Änderung Bescheid, und von einer kommerziellen Nutzung hören wir ohnehin gern: miron [at] liftradar.eu.</p>
+
+  <h2 id="api-changes">Änderungen der API</h2>
+  <p>Neue Felder und Dateien können jederzeit hinzukommen: Ignoriere, was du nicht kennst. Bevor wir etwas auf dieser Seite ändern oder entfernen, schreiben wir allen, die uns gesagt haben, dass sie die API nutzen – sag es uns also: miron [at] liftradar.eu. Jede Änderung steht hier.</p>
+  <ul>
+    <li><strong>22. Dezember 2026</strong>: <code>avalanche</code> ändert sich auch gegen 19:10 MEZ, auf den Lawinenbericht für den nächsten Tag.</li>
+    <li><strong>19. Dezember 2026</strong>: <code>sources</code> und <code>errors</code> sind aus den Berichten entfernt.</li>
+    <li><strong>5. Dezember 2026</strong>: <code>sources</code> und <code>errors</code> werden leer veröffentlicht und am 19. Dezember 2026 entfernt.</li>
+    <li><strong>5. Dezember 2026</strong>: Die Daten stehen unter einer <a href="#licence">Lizenz</a>, CC BY 4.0.</li>
+    <li><strong>4. Dezember 2026</strong>: Die <a href="#experimental">experimentellen Dateien</a> sind aufgeführt, jede als solche markiert; die Ski-Kacheln und <code>json/sources.json</code> gehören nicht mehr zur API.</li>
+    <li><strong>3. Dezember 2026</strong>: Die Daten ändern sich dreimal täglich, gegen 08:20, 09:40 und 13:40 MEZ.</li>
+    <li><strong>2. Dezember 2026</strong>: Die Änderungen jedes Landes als <a href="#feeds">Atom-Feed</a> und das Tool des MCP-Servers für die Änderungen eines Tages (experimentell).</li>
+    <li><strong>1. Dezember 2026</strong>: <code>aliases</code>, die anderen Namen eines Skigebiets, in der Liste und den Berichten.</li>
+    <li><strong>20. November 2026</strong>: <code>linked_area</code> und <code>ski_region</code> in der Liste und den Berichten, die Gruppen in <a href="#groups"><code>json/groups.json</code></a>.</li>
+    <li><strong>11. November 2026</strong>: <code>source_details</code> in jedem Bericht; <code>sources</code> veraltet.</li>
+    <li><strong>8. November 2026</strong>: Die API wird veröffentlicht.</li>
+  </ul>
+
+  <h2 id="contact">Kontakt</h2>
+  <p>Fragen, oder du nutzt die Daten und willst vor Änderungen Bescheid wissen: miron [at] liftradar.eu.</p>
+
+  </div>
+  </div>
+
+  <footer class="site-footer">
+    <nav aria-label="Fußzeile">
+      <a href="sources.html">Datenquellen</a>
+      <a href="about.html">Über die Daten</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Datenschutz</a>
+      <span>Kontakt: miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+<script>window.STRINGS = {};</script>
+<script type="module" src="/assets/api.js"></script>
+</body>
+</html>

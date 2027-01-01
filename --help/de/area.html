@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>LiftRadar</title>
+<meta name="description" content="Welche Skigebiete in Europa geöffnet sind: Lifte, Pisten, Schneehöhen und Wetter aus den Berichten der Skigebiete selbst, dreimal täglich aktualisiert.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="LiftRadar – Status der Skigebiete">
+<meta property="og:description" content="Welche Skigebiete in Europa geöffnet sind: Lifte, Pisten, Schneehöhen und Wetter aus den Berichten der Skigebiete selbst, dreimal täglich aktualisiert.">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: eine Seilbahnkabine über verschneiten Gipfeln">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/area">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/area">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/area">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/area">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/area">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/area">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/area">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/area">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/area">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.css" crossorigin="anonymous" integrity="sha384-Q5Blg3vUVAlUKqIPJYz7wGnz40Vwrx4pVuFVicI73+8c/26Zr5hhckfuIiIUflLE">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/popup.css">
+<link rel="stylesheet" href="/assets/resort.css">
+<link rel="stylesheet" href="/assets/area.css">
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Status der Skigebiete</small></span>
+    </a>
+    <nav aria-label="Hauptmenü">
+    <a class="pill" href="today.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      <span>Heute</span>
+    </a>
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Skigebiete</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Karte</span>
+    </a>
+    <a class="pill" href="stats.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      <span>Statistik</span>
+    </a>
+    <a class="pill" href="about.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <span>Über die Daten</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>App laden</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>App laden</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Sprache">DE</summary>
+      <div>
+        <a href="/area.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/area.html" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/de/area.html" hreflang="de" lang="de" aria-current="true">Deutsch</a>
+        <a href="/es/area.html" hreflang="es" lang="es">Español</a>
+        <a href="/fr/area.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/area.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/area.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/area.html" hreflang="pl" lang="pl">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <div id="page"><p class="muted">Wird geladen…</p></div>
+  <footer class="site-footer">
+    <nav aria-label="Fußzeile">
+      <a href="sources.html">Datenquellen</a>
+      <a href="about.html">Über die Daten</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Datenschutz</a>
+      <span>Kontakt: miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+<!-- The CDN files must be the ones pinned: the browser refuses them otherwise. MapLibre GL JS is an ES module, which
+     the page's scripts import. -->
+<script type="importmap">
+{
+  "imports": {
+    "maplibre-gl": "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.mjs"
+  },
+  "integrity": {
+    "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl.mjs": "sha384-ZEPnMfN8RZc+VuGJWD9jEpjkXJqDSwBZ66IXRH7T0Be/2XwFByZDpJIREH3zPqAB",
+    "https://cdn.jsdelivr.net/npm/maplibre-gl@6.4.1/dist/maplibre-gl-shared.mjs": "sha384-XWb7kIXVtN5GCUk0iH+L55pX/uMSUVIAbVx9/RfelwfMQzTtw/UQDETr+882qhsN"
+  }
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-contour@0.1.1/dist/index.min.js" crossorigin="anonymous" integrity="sha384-f2gK0HoDkM64k6ZBnbv6ZuvMzDqPOwrfTaIU9iv2BN7CWHyyTQJkPC9AoRNuuV39" defer></script>
+<script>window.STRINGS = {"See all resorts":"Alle Skigebiete ansehen","{share}% open":"{share}% offen","Slopes":"Pisten","Lifts":"Lifte","Resorts open":"Offene Skigebiete","By difficulty":"Nach Schwierigkeit","By type":"Nach Typ","Mountain":"Berg","Fresh snow":"Neuschnee","Avalanche danger":"Lawinengefahr","highest in the area":"höchste im Gebiet","Linked ski area":"Verbundenes Skigebiet","Ski region":"Skiregion","{n} resorts":{"one":"{n} Skigebiet","other":"{n} Skigebiete"},"One ski area: its resorts are linked by lifts and runs, and sold as one.":"Ein Skigebiet: Seine Orte sind durch Lifte und Pisten verbunden und werden mit einem Skipass verkauft.","Resorts that share a ski pass or an operator, but aren't linked by lifts.":"Skigebiete mit gemeinsamem Skipass oder Betreiber, aber nicht durch Lifte verbunden.","As of {time}, {name}: {facts}.":"Stand {time}, {name}: {facts}.","{open} of {total} lifts":"{open} von {total} Liften","{open} of {total} km of slopes":"{open} von {total} km Pisten","{open} of {total} slopes":"{open} von {total} Pisten","Valley":"Tal","Fresh":"Neu","Forecast, 7 days":"Prognose, 7 Tage","Lifts today":"Lifte heute","Snow and hours by resort":"Schnee und Betriebszeiten je Skiort","Resort":"Skigebiet","Weather data by Open-Meteo.com":"Wetterdaten von Open-Meteo.com","{n} lifts":{"one":"{n} Lift","other":"{n} Lifte"},"{km} km of slopes":"{km} km Pisten","{n} slopes":{"one":"{n} Piste","other":"{n} Pisten"},"Where to ski today":"Wo heute Skifahren","Compare the first four →":"Die ersten vier vergleichen →","Compare them side by side →":"Nebeneinander vergleichen →","Not enough runs yet.":"Noch nicht genug Durchläufe.","Open lifts":"Offene Lifte","Open slopes (km)":"Offene Pisten (km)","Show the whole area":"Das ganze Gebiet zeigen","Related areas":"Verwandte Gebiete","{n} of these resorts":"{n} dieser Skigebiete","Current conditions":"Aktuelle Bedingungen","Resort information":"Informationen zum Skigebiet","Sources":"Quellen","There's no such ski area.":"Diesen Skigebietsverbund gibt es nicht.","Map of {name}":"Karte von {name}","Every resort's changes today →":"Die Änderungen aller Skigebiete heute →","This season":"Diese Saison","See the whole area in 3D":"Das ganze Gebiet in 3D ansehen","Map of all resorts →":"Karte aller Skigebiete →","Official website":"Offizielle Website","The map could not load.":"Die Karte konnte nicht geladen werden.","No history ({message}).":"Kein Verlauf ({message}).","No ski area given.":"Kein Skigebietsverbund angegeben.","All resorts":"Alle Skigebiete","Could not load the ski area ({message}).":"Skigebietsverbund konnte nicht geladen werden ({message}).","{cm} cm of snow":"{cm} cm Schnee","Part of the linked ski area":"Teil des verbundenen Skigebiets","The whole area":"Das ganze Gebiet","open":"offen","closed":"geschlossen","no report":"kein Bericht","low":"gering","moderate":"mäßig","considerable":"erheblich","high":"groß","very high":"sehr groß","no snow":"kein Schnee","no rating":"keine Einstufung","fresh snow|snow type":"Neuschnee","powder|snow type":"Pulverschnee","packed snow|snow type":"griffiger Schnee","hard snow|snow type":"harter Schnee","wet snow|snow type":"nasser Schnee","spring snow|snow type":"Firn","artificial snow|snow type":"Kunstschnee","variable conditions|snow type":"wechselnde Bedingungen","crust|snow type":"Harsch","wind-blown snow|snow type":"Triebschnee","Updated {time}":"Aktualisiert {time}","We read the reports three times a day, at about 08:20, 09:40 and 13:40 CET.":"Wir lesen die Berichte dreimal täglich, gegen 08:20, 09:40 und 13:40 Uhr MEZ.","All countries":"Alle Länder","Country":"Land","Loading…":"Wird geladen…","credit required":"Quellenangabe erforderlich","Snow and lift data provided by ":"Schnee- und Liftdaten von ","Compare":"Vergleichen","Every lift and piste on the real terrain":"Jeder Lift und jede Piste im echten Gelände","Zoom in":"Vergrößern","Zoom out":"Verkleinern","Map data sources":"Quellen der Kartendaten","Close":"Schließen","{names} and {n} more":"{names} und {n} weitere","Opened for the season":"Saisonstart","Open again":"Wieder geöffnet","Closed|resort":"Geschlossen","Closed for a day":"Einen Tag geschlossen","New in LiftRadar":"Neu bei LiftRadar","{n} cm of fresh snow":"{n} cm Neuschnee","The lift list grew from {from} to {to}":"Die Liftliste wuchs von {from} auf {to}","The lift list shrank from {from} to {to}":"Die Liftliste schrumpfte von {from} auf {to}","The slope list grew from {from} to {to}":"Die Pistenliste wuchs von {from} auf {to}","The slope list shrank from {from} to {to}":"Die Pistenliste schrumpfte von {from} auf {to}","Started":"In Betrieb genommen","Stopped":"Außer Betrieb","Show all ({n})":"Alle zeigen ({n})","Latest changes":"Letzte Änderungen","Atom feed":"Atom-Feed","1 lift":"1 Lift","{n} lifts|count":"{n} Lifte","1 slope":"1 Piste","{n} slopes|count":"{n} Pisten","1 slope|acted on":"1 Piste","{a} and {b}":"{a} und {b}","{list} open, the most this season":"Geöffnet: {list} – so viel wie noch nie in dieser Saison","{list} open, the most lifts this season":"Geöffnet: {list} – so viele Lifte wie noch nie in dieser Saison","{list} open, the most slopes this season":"Geöffnet: {list} – so viele Pisten wie noch nie in dieser Saison","{list} open":"Geöffnet: {list}","Opened {opened}, closed {closed}":"{opened} mehr, {closed} weniger offen","Opened {what}":"{what} mehr offen","Closed {what}":"{what} weniger offen","Already open when we started tracking it":"Schon geöffnet, als unsere Aufzeichnung begann","Change history":"Änderungsverlauf","Each day against the day before, from our reads during the day: of the day's reads, the one with more open.":"Jeder Tag im Vergleich zum Vortag, aus unseren Abrufen am Tag: von den Abrufen des Tages der mit mehr geöffnet.","in preparation":"in Vorbereitung","no longer listed":"nicht mehr gelistet","open since {date}":"offen seit {date}","closed since {date}":"geschlossen seit {date}","not listed":"nicht gelistet","Days open: {n}":"Tage offen: {n}","Lifts this season":"Lifte in dieser Saison","{open} of {total} lifts open on {date}":"{open} von {total} Liften offen am {date}","Lift by lift since {date}, from our reads during the day: a lift is open on a day when any read had it open.":"Lift für Lift seit {date}, aus unseren Abrufen am Tag: Ein Lift ist an einem Tag offen, wenn ihn einer der Abrufe offen zeigte.","Gondola":"Kabinenbahn","Cable car":"Pendelbahn","Chairlift":"Sessellift","Drag lift":"Schlepplift","Magic carpet":"Förderband","Funicular":"Standseilbahn","Metro":"U-Bahn","Railway":"Bahn","Other":"Sonstige","{title}: {value} on {date}, since {start}":"{title}: {value} am {date}, seit {start}","Measuring points":"Messpunkte","Station":"Messstelle","Elevation":"Höhe","Depth":"Schneehöhe","Temp.":"Temp.","Condition":"Zustand","Very easy":"Sehr leicht","Lifts by type":"Lifte nach Typ","All lifts":"Alle Lifte","Slopes by difficulty":"Pisten nach Schwierigkeit","All slopes":"Alle Pisten","The list could not load.":"Die Liste konnte nicht geladen werden.","Gondolas":"Gondelbahnen","Cable cars":"Seilbahnen","Chairlifts":"Sessellifte","Drag lifts":"Schlepplifte","Carpets":"Förderbänder","Funiculars":"Standseilbahnen","Metros":"U-Bahnen","Railways":"Bahnen","Easy":"Leicht","Intermediate":"Mittel","Difficult":"Schwer","Ski routes":"Skirouten","Green":"Grün","Blue":"Blau","Red":"Rot","Black":"Schwarz","Yellow":"Gelb","Orange":"Orange","open|slope":"offen","closed|slope":"geschlossen","unknown":"unbekannt","Has lights for night skiing":"Beleuchtete Piste","Has lights, by OpenStreetMap":"Beleuchtet laut OpenStreetMap","≈ length and height difference on the OpenStreetMap map, where the resort gives none":"≈ Länge und Höhenmeter auf der OpenStreetMap-Karte, wo das Skigebiet keine angibt","The resort doesn't list its lifts. These are from OpenStreetMap: some may be missing, and it doesn't say if they run.":"Das Skigebiet listet seine Lifte nicht auf. Diese stammen aus OpenStreetMap: Einige können fehlen, und ob sie laufen, steht dort nicht.","{n} people/h":"{n} Personen/h","None open|list":"Keine offen","Find a lift":"Lift suchen","Find a slope":"Piste suchen","Status":"Status","Open|list":"Offen","All|list":"Alle","Lit|list":"Beleuchtet","Nothing matches.":"Nichts gefunden.","Length":"Länge","Vertical":"Höhenmeter","We don't have it on the map":"Auf der Karte haben wir das nicht","from {time}":"ab {time}","until {time}|hours":"bis {time}","in the evening":"abends","in the daytime":"tagsüber","Evening":"Abends","Every day":"Täglich","Today":"Heute","from {date}":"ab {date}","until {date}":"bis {date}","only sometimes":"nur zeitweise","Later in the season":"Später in der Saison","Only sometimes: on request, on selected dates or when there's enough snow.":"Nur zeitweise: auf Anfrage, an ausgewählten Tagen oder bei genug Schnee.","Check with the resort ↗":"Beim Skigebiet nachfragen ↗","Check with the resort.":"Beim Skigebiet nachfragen.","From the resort's website, for the {season} season.":"Von der Website des Skigebiets, für die Saison {season}.","Night skiing on the slopes:":"Nachtskilauf auf den Pisten:","Night skiing at the lifts:":"Nachtskilauf an den Liften:","Lift hours":"Liftzeiten","closed today":"heute geschlossen","Other hours:":"Andere Zeiten:","closed|day":"geschlossen","The resort's plan, not whether the lifts are running now.":"Der Plan des Skigebiets, nicht ob die Lifte gerade laufen.","lit|sledge run":"beleuchtet","Sledge runs":"Rodelbahnen","{n} more sledge runs":{"one":"{n} weitere Rodelbahn","other":"{n} weitere Rodelbahnen"},"The hours are the resort's plan.":"Die Zeiten sind der Plan des Skigebiets.","Show the map here":"Karte hier anzeigen","See the resort in 3D":"Skigebiet in 3D ansehen","Show the whole resort":"Ganzes Skigebiet zeigen","Enlarge the map":"Karte vergrößern","Chairlift and gondola":"Kombibahn","T-bar":"Schlepplift","Rope tow":"Seillift","novice":"Übungsgelände","easy":"leicht","intermediate":"mittel","advanced":"schwer","expert":"sehr schwer","freeride":"Freeride","extreme":"extrem","Ride time":"Fahrzeit","Capacity":"Kapazität","Seats":"Plätze","Lit|a piste":"Beleuchtet","Heated seats":"Sitzheizung","Weather bubble":"Wetterschutzhaube","Groomed":"Präpariert","Moguls":"Buckelpiste","Not groomed":"Nicht präpariert","Piste":"Piste","Cross-country trail":"Langlaufloipe","Ski touring route":"Skitourenroute","Snowpark":"Snowpark","Sledding run":"Rodelbahn","in a tunnel":"im Tunnel","Lift":"Lift","out of service":"außer Betrieb","Status not known":"Status unbekannt","Details from OpenStreetMap":"Angaben aus OpenStreetMap","Clear|weather":"Klar","Partly cloudy":"Teilweise bewölkt","Overcast":"Bedeckt","Fog":"Nebel","Drizzle":"Nieselregen","Rain":"Regen","Snow":"Schnee","Thunderstorm":"Gewitter","Top":"Berg","Middle":"Mitte","Bottom":"Tal","Freezing level 9:00–17:00: {range} m":"Nullgradgrenze 9:00–17:00: {range} m","lowest in the night after: {height} m":"am niedrigsten in der Nacht danach: {height} m","Weather|forecast":"Wetter","Temperature":"Temperatur","max / min":"max. / min.","Snow|forecast":"Schnee","Wind gusts":"Windböen","Freezing level|row":"Nullgradgrenze","by day":"tagsüber","gusts up to {speed}":"Böen bis {speed}","0° at {height}":"0° auf {height}","today":"heute","Most snow:":"Am meisten Schnee:","No snow in the forecast for the week.":"Für diese Woche ist kein Schnee vorhergesagt.","Strong wind at the top (gusts above {speed} km/h):":"Starker Wind am Berg (Böen über {speed} km/h):","Strong wind (gusts above {speed} km/h):":"Starker Wind (Böen über {speed} km/h):","lifts there may stop":"Lifte können dort stillstehen","lifts at the top may stop":"Lifte am Berg können stillstehen","The week after: less certain":"Die Woche danach: weniger sicher","The next {n} days":"Die nächsten {n} Tage","Now · forecast for {time}":"Jetzt · Prognose für {time}","wind {speed} km/h":"Wind {speed} km/h","freezing level {height} m":"Nullgradgrenze {height} m","New snow in 7 days":"Neuschnee in 7 Tagen","Weather forecast":"Wetterprognose","A model forecast for the resort, not its own report. Updated {time}.":"Eine Modellprognose für das Skigebiet, nicht sein eigener Bericht. Aktualisiert {time}.","My region":"Meine Region","Set as my region":"Als meine Region festlegen","Forget my region":"Meine Region vergessen","Open the resorts, the map, Today and Stats here":"Skigebiete, Karte, Heute und Statistik hier öffnen","My region: {place}, off for this visit":"Meine Region: {place}, bei diesem Besuch aus","My region: {place}":"Meine Region: {place}","On this visit you see all of Europe. Your region: {place}.":"Bei diesem Besuch siehst du ganz Europa. Deine Region: {place}.","Your region: {place}. The resorts, the map, Today and Stats open with it.":"Deine Region: {place}. Skigebiete, Karte, Heute und Statistik öffnen damit.","Use my region again":"Meine Region wieder verwenden","See all of Europe on this visit":"Bei diesem Besuch ganz Europa zeigen","To change it, choose another country or region there and set it as yours.":"Um sie zu ändern, wähle dort ein anderes Land oder eine andere Region und lege sie als deine fest.","Ski area size":"Größe des Skigebiets","Open slopes":"Offene Pisten","Snow on the mountain":"Schnee am Berg","Highest point":"Höchster Punkt","Vertical drop":"Höhenunterschied","Night skiing":"Nachtskilauf","any":"beliebig"};</script>
+<script type="module" src="/assets/area.js"></script>
+</body>
+</html>

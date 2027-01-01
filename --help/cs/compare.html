@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>Porovnání středisek – LiftRadar</title>
+<meta name="description" content="Porovnejte lyžařská střediska vedle sebe: co je dnes otevřené, vleky a sjezdovky, nadmořské výšky, sklon a dosavadní průběh sezóny.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="Porovnání středisek – LiftRadar">
+<meta property="og:description" content="Porovnejte lyžařská střediska vedle sebe: co je dnes otevřené, vleky a sjezdovky, nadmořské výšky, sklon a dosavadní průběh sezóny.">
+<meta property="og:url" content="https://liftradar.eu/cs/compare">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: kabina lanovky nad zasněženými vrcholy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://liftradar.eu/cs/compare">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/compare">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/compare">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/compare">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/compare">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/compare">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/compare">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/compare">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/compare">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/compare">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/resort.css">
+<link rel="stylesheet" href="/assets/compare.css">
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Stav lyžařských středisek</small></span>
+    </a>
+    <nav aria-label="Hlavní">
+    <a class="pill" href="today.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      <span>Dnes</span>
+    </a>
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Střediska</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Mapa</span>
+    </a>
+    <a class="pill" href="stats.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      <span>Statistiky</span>
+    </a>
+    <a class="pill" href="about.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <span>O datech</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Stáhnout aplikaci</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Stáhnout aplikaci</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Jazyk">CS</summary>
+      <div>
+        <a href="/compare.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/compare.html" hreflang="cs" lang="cs" aria-current="true">Čeština</a>
+        <a href="/de/compare.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="/es/compare.html" hreflang="es" lang="es">Español</a>
+        <a href="/fr/compare.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/compare.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/compare.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/compare.html" hreflang="pl" lang="pl">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <div id="page"><p class="muted">Načítání…</p></div>
+  <footer class="site-footer">
+    <nav aria-label="Zápatí">
+      <a href="sources.html">Zdroje dat</a>
+      <a href="about.html">O datech</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Soukromí</a>
+      <span>Kontakt: miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+<script>window.STRINGS = {"Could not load the data ({message})":"Data se nepodařilo načíst ({message})","See all resorts":"Zobrazit všechna střediska","Gondolas":"Kabinkové lanovky","Cable cars":"Kyvadlové lanovky","Chairlifts":"Sedačkové lanovky","Drag lifts":"Vleky","Carpets":"Pásy","Funiculars":"Pozemní lanovky","Metros":"Metra","Railways":"Železnice","Other":"Ostatní","Easy":"Lehké","Intermediate":"Středně těžké","Difficult":"Těžké","Ski routes":"Neupravované trasy","north":"sever","north-east":"severovýchod","east":"východ","south-east":"jihovýchod","south":"jih","south-west":"jihozápad","west":"západ","north-west":"severozápad","Gentle (under 15%)":"Mírné (pod 15 %)","Moderate (15–25%)":"Střední (15–25 %)","Steep (25–40%)":"Strmé (25–40 %)","Very steep (40% and over)":"Velmi strmé (40 % a víc)","Today":"Dnes","Status":"Stav","Open lifts":"Otevřené vleky","Open slopes":"Otevřené sjezdovky","Open km":"Otevřené km","Snow on the mountain":"Sníh nahoře","Snow in the valley":"Sníh dole","Fresh snow":"Nový sníh","Last snowfall":"Poslední sněžení","Avalanche danger":"Lavinové nebezpečí","Checked":"Zkontrolováno","Size of the area":"Velikost střediska","Lifts":"Vleky","Slopes":"Sjezdovky","Slope length (km)":"Délka sjezdovek (km)","Lifts by type":"Vleky podle typu","Slopes by difficulty":"Sjezdovky podle obtížnosti","Elevation":"Nadmořská výška","From the valley to the top":"Od údolí po vrchol","Lowest lift station":"Nejnižší stanice vleku","Highest lift station":"Nejvyšší stanice vleku","Vertical":"Převýšení","Lowest slope":"Nejnižší bod sjezdovek","Highest slope":"Nejvyšší bod sjezdovek","Slopes' median elevation":"Medián nadmořské výšky sjezdovek","Half of the slopes' kilometres lie above it.":"Polovina kilometrů sjezdovek leží výš.","Slopes' mean elevation":"Průměrná nadmořská výška sjezdovek","Slopes above 2000 m":"Sjezdovky nad 2000 m","Their share of the slopes' kilometres: higher slopes keep their snow longer.":"Jejich podíl na kilometrech sjezdovek: výše položené sjezdovky si sníh udrží déle.","Kilometres of slopes at this elevation":"Kilometry sjezdovek v této výšce","North-facing slopes":"Sjezdovky se severní orientací","Their share of the slopes' kilometres: north-facing slopes get less sun and keep their snow longer.":"Jejich podíl na kilometrech sjezdovek: severní svahy mají méně slunce a sníh si udrží déle.","Slopes face mostly":"Sjezdovky převážně na","Steepness":"Sklon","Median gradient":"Medián sklonu","Over 100 m stretches; half of the slopes' kilometres are steeper.":"Na úsecích 100 m; polovina kilometrů sjezdovek je strmější.","Steepest tenth":"Nejstrmější desetina","A tenth of the slopes' kilometres are steeper than this.":"Desetina kilometrů sjezdovek je strmější.","Steepest 100 m":"Nejstrmějších 100 m","On the map, which can be off on a short stretch.":"Podle mapy, která se na krátkém úseku může mýlit.","Share of the slopes' kilometres":"Podíl na kilometrech sjezdovek","Median gradient of these slopes, by their colour on the map":"Medián sklonu těchto sjezdovek, podle jejich barvy na mapě","This season":"Tato sezóna","First day open":"První den provozu","Days open":"Dny provozu","Most lifts open":"Nejvíc otevřených vleků","Where":"Kde","Country and region":"Země a region","Ski area or pass":"Oblast nebo skipas","Distance from {name}":"Vzdálenost od {name}","In a straight line":"Vzdušnou čarou","Official website":"Oficiální web","Sources":"Zdroje","Where the resort's data comes from; more on the Data sources page":"Odkud pocházejí data střediska; víc na stránce Zdroje dat","Slopes {low}–{high} m, median {median} m":"Sjezdovky {low}–{high} m, medián {median} m","Lifts {low}–{high} m":"Vleky {low}–{high} m","Remove {name}":"Odebrat {name}","Remove":"Odebrat","Linked ski area":"Propojená lyžařská oblast","{n} resorts":{"one":"{n} středisko","few":"{n} střediska","many":"{n} střediska","other":"{n} středisek"},"Add a resort":"Přidat středisko","No resort found":"Středisko nenalezeno","Up to {n} resorts: remove one to add another.":"Nejvýše {n} střediska: jedno odeberte, abyste mohli přidat jiné.","Compare resorts":"Porovnání středisek","vs|versus":"vs","The elevations, aspects and steepness are measured on OpenSkiData's map (© OpenStreetMap contributors) and can differ from the resort's own figures. The best value of a row is in bold where more is plainly better.":"Nadmořské výšky, orientace a sklon jsou změřené na mapě OpenSkiData (© přispěvatelé OpenStreetMap) a mohou se lišit od údajů střediska. Nejlepší hodnota v řádku je tučně tam, kde víc znamená jednoznačně lépe.","Pick two or more resorts to compare them side by side.":"Vyberte dvě nebo více středisek a porovnejte je vedle sebe.","Up to {n} resorts side by side: today's numbers, the size of the area, its elevation and steepness, and the season so far.":"Až {n} střediska vedle sebe: dnešní čísla, velikost oblasti, nadmořská výška a sklon a dosavadní průběh sezóny.","open":"otevřeno","closed":"zavřeno","no report":"bez hlášení","low":"nízké","moderate":"mírné","considerable":"značné","high":"vysoké","very high":"velmi vysoké","no snow":"bez sněhu","no rating":"bez hodnocení","fresh snow|snow type":"čerstvý sníh","powder|snow type":"prašan","packed snow|snow type":"upravený sníh","hard snow|snow type":"tvrdý sníh","wet snow|snow type":"mokrý sníh","spring snow|snow type":"jarní sníh","artificial snow|snow type":"technický sníh","variable conditions|snow type":"proměnlivé podmínky","crust|snow type":"krusta","wind-blown snow|snow type":"navátý sníh","{n} lifts":{"one":"{n} vlek","few":"{n} vleky","many":"{n} vleku","other":"{n} vleků"},"{km} km of slopes":"{km} km sjezdovek","{n} slopes":{"one":"{n} sjezdovka","few":"{n} sjezdovky","many":"{n} sjezdovky","other":"{n} sjezdovek"},"Remove from favourites":"Odebrat z oblíbených","Add to favourites":"Přidat do oblíbených","In favourites":"V oblíbených","All resorts":"Všechna střediska","Updated {time}":"Aktualizace: {time}","We read the reports three times a day, at about 08:20, 09:40 and 13:40 CET.":"Hlášení načítáme třikrát denně, kolem 8:20, 9:40 a 13:40 SEČ.","All countries":"Všechny země","Country":"Země","Loading…":"Načítání…","credit required":"nutno uvést zdroj","Snow and lift data provided by ":"Data o sněhu a vlecích poskytuje ","Compare":"Porovnat","Every lift and piste on the real terrain":"Každý vlek a každá sjezdovka ve skutečném terénu","My region":"Můj region","Set as my region":"Nastavit jako můj region","Forget my region":"Zapomenout můj region","Open the resorts, the map, Today and Stats here":"Otevírat zde střediska, mapu, Dnes a Statistiky","My region: {place}, off for this visit":"Můj region: {place}, při této návštěvě vypnutý","My region: {place}":"Můj region: {place}","On this visit you see all of Europe. Your region: {place}.":"Při této návštěvě vidíte celou Evropu. Váš region: {place}.","Your region: {place}. The resorts, the map, Today and Stats open with it.":"Váš region: {place}. Střediska, mapa, Dnes a Statistiky se otevírají s ním.","Use my region again":"Znovu použít můj region","See all of Europe on this visit":"Při této návštěvě ukázat celou Evropu","To change it, choose another country or region there and set it as yours.":"Chcete-li ho změnit, vyberte tam jinou zemi nebo region a nastavte ho jako svůj.","Ski area size":"Velikost střediska","All lifts":"Všechny vleky","All slopes":"Všechny sjezdovky","Highest point":"Nejvyšší bod","Vertical drop":"Převýšení","Night skiing":"Večerní lyžování","Sledge runs":"Sáňkařské dráhy","any":"libovolně"};</script>
+<script type="module" src="/assets/compare.js"></script>
+</body>
+</html>

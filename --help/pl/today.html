@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/assets/lang.js"></script>
+<title>Dziś – LiftRadar</title>
+<meta name="description" content="Co zmieniło się dziś w ośrodkach narciarskich w Europie: które się otworzyły i zamknęły, gdzie działa więcej wyciągów i gdzie spadł świeży śnieg. Z filtrem kraju i regionu.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftRadar">
+<meta property="og:title" content="Dziś – LiftRadar">
+<meta property="og:description" content="Co zmieniło się dziś w ośrodkach narciarskich w Europie: które się otworzyły i zamknęły, gdzie działa więcej wyciągów i gdzie spadł świeży śnieg. Z filtrem kraju i regionu.">
+<meta property="og:url" content="https://liftradar.eu/pl/today">
+<meta property="og:image" content="https://liftradar.eu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftRadar: kabina kolejki linowej nad zaśnieżonymi szczytami">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://liftradar.eu/pl/today">
+<link rel="alternate" hreflang="en" href="https://liftradar.eu/today">
+<link rel="alternate" hreflang="cs" href="https://liftradar.eu/cs/today">
+<link rel="alternate" hreflang="de" href="https://liftradar.eu/de/today">
+<link rel="alternate" hreflang="es" href="https://liftradar.eu/es/today">
+<link rel="alternate" hreflang="fr" href="https://liftradar.eu/fr/today">
+<link rel="alternate" hreflang="it" href="https://liftradar.eu/it/today">
+<link rel="alternate" hreflang="nl" href="https://liftradar.eu/nl/today">
+<link rel="alternate" hreflang="pl" href="https://liftradar.eu/pl/today">
+<link rel="alternate" hreflang="x-default" href="https://liftradar.eu/today">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/today.css">
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <a class="brand compact" href="./">
+    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
+      <mask id="logo-window"><rect width="32" height="32" fill="#fff"/><rect x="10.5" y="15" width="11" height="5.5" rx="1.3" fill="#000"/></mask>
+      <path d="M2 9 L30 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="16" cy="7" r="1.8" fill="currentColor"/>
+      <path d="M16 7 V12" stroke="currentColor" stroke-width="2"/>
+      <rect x="8" y="12" width="16" height="15.5" rx="3.6" style="fill: var(--accent)" mask="url(#logo-window)"/>
+    </svg>
+    <span class="name"><b>LiftRadar</b><small>Stan ośrodków narciarskich</small></span>
+    </a>
+    <nav aria-label="Główna">
+    <a class="pill" href="resorts.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></svg>
+      <span>Ośrodki</span>
+    </a>
+    <a class="pill" href="stats.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      <span>Statystyki</span>
+    </a>
+    <a class="pill" href="map.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg>
+      <span>Mapa</span>
+    </a>
+    <a class="pill" href="about.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <span>O danych</span>
+    </a>
+    <a class="pill app app-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Pobierz aplikację</span>
+    </a>
+    <a class="pill app app-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>Pobierz aplikację</span>
+    </a>
+    <details class="lang-menu">
+      <summary class="pill lang" aria-label="Język">PL</summary>
+      <div>
+        <a href="/today.html" hreflang="en" lang="en">English</a>
+        <a href="/cs/today.html" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/de/today.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="/es/today.html" hreflang="es" lang="es">Español</a>
+        <a href="/fr/today.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/today.html" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/today.html" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/today.html" hreflang="pl" lang="pl" aria-current="true">Polski</a>
+      </div>
+    </details>
+    </nav>
+  </header>
+  <div class="title-row">
+  <h1 class="page" id="title">Dziś na stokach</h1>
+    <details class="updated-menu">
+      <summary class="updated"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="updated">Wczytywanie…</span></summary>
+      <div>Raporty odczytujemy trzy razy dziennie, około 8:20, 9:40 i 13:40 CET.</div>
+    </details>
+  </div>
+  <p class="lede" id="lede"></p>
+  <div class="tools">
+    <details class="country-menu" id="country">
+      <summary aria-label="Kraj"><span>Wszystkie kraje</span></summary>
+      <div></div>
+    </details>
+    <select id="region" aria-label="Region" hidden></select>
+    <button class="pill" id="favourites" type="button" aria-pressed="false">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg>
+      <span>Tylko ulubione</span>
+    </button>
+    <nav class="days" aria-label="Dzień">
+      <a class="pill" id="prev" href="today.html" hidden>
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>
+        <span></span>
+      </a>
+      <input id="day" type="date" aria-label="Dzień">
+      <a class="pill" id="next" href="today.html" hidden>
+        <span></span>
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+      </a>
+    </nav>
+  </div>
+  <div id="tiles" class="tiles"></div>
+  <div id="news"></div>
+  <section class="card lower">
+    <h2>Jak to czytać</h2>
+    <ul class="notes">
+      <li>Każdy dzień w porównaniu z poprzednim, z naszych odczytów około 08:20, 09:40 i 13:40: z odczytów dnia ten, w którym więcej jest otwarte. Ośrodek otwarty w którymkolwiek z nich liczy się jako otwarty.</li>
+      <li>Popołudniowy odczyt może dodać coś do dnia: to, co dodał, ma oznaczenie 13:40.</li>
+      <li>Ośrodek zamknięty na jeden dzień między dniami otwartymi (pogoda, wiatr) widnieje jako zamknięty, dopóki następnego dnia nie otworzy się znowu.</li>
+      <li>Świeży śnieg od 10 cm, raz: źródła powtarzają ostatni opad przez kilka dni.</li>
+    </ul>
+  </section>
+  <footer class="site-footer">
+    <nav aria-label="Stopka">
+      <a href="sources.html">Źródła danych</a>
+      <a href="about.html">O danych</a>
+      <a href="api.html">API</a>
+      <a href="privacy.html">Prywatność</a>
+      <span>Kontakt: miron [at] liftradar.eu</span>
+    </nav>
+    <div class="footer-end">
+      <div class="stores">
+        <a class="store store-ios" href="https://apps.apple.com/us/app/liftradar-ski-resort-status/id6836206533">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>App Store</span>
+        </a>
+        <a class="store store-android" href="https://play.google.com/store/apps/details?id=eu.liftradar.app">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+          <span>Google Play</span>
+        </a>
+      </div>
+        <div class="made-by">
+        <a class="github" href="https://github.com/LiftRadarEu/liftradar" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="author" href="https://miron.asia"><img src="/assets/author.svg" width="28" height="28" alt="">
+          <span>Miron Pawlik</span></a>
+      </div>
+      </div>
+  </footer>
+</main>
+<script>window.STRINGS = {"{open} of {total} lifts":"{open} z {total} wyciągów","{open} of {total} slopes":"{open} z {total} tras","Open lifts: {n}":"Otwarte wyciągi: {n}","Open slopes: {n}":"Otwarte trasy: {n}","In the afternoon's read (about 13:40)":"W popołudniowym odczycie (około 13:40)","Show all ({n})":"Pokaż wszystko ({n})","closed yesterday":"zamknięty wczoraj","closed since {date}":"zamknięty od {date}","closed for a day: open again the next day":"zamknięty na jeden dzień: następnego dnia znowu otwarty","open yesterday only":"otwarty tylko wczoraj","open since {date}":"otwarty od {date}","Started":"Uruchomiony","Stopped":"Zatrzymany","Open resorts":"Otwarte ośrodki","of {n} tracked":"ze śledzonych: {n}","Open lifts":"Otwarte wyciągi","{slopes} slopes · {km} km":"tras: {slopes} · {km} km","Opened / closed":"Otwarte / zamknięte","Season openings: {n}":"Otwarcia sezonu: {n}","Lifts started / stopped":"Wyciągi uruchomione / zatrzymane","in {n} resorts, lift by lift":"w ośrodkach: {n}, wyciąg po wyciągu","Most fresh snow":"Najwięcej świeżego śniegu","Under 10 cm everywhere":"Wszędzie poniżej 10 cm","Opened for the season":"Otwarcie sezonu","the most this season":"najwięcej w tym sezonie","was {n}":"było {n}","open on its first day":"otwarty pierwszego dnia","Fresh snow":"Świeży śnieg","Open again":"Znowu otwarty","Closed":"Zamknięty","More open":"Więcej otwartych","Less open":"Mniej otwartych","New in LiftRadar":"Nowe w LiftRadar","Lift by lift":"Wyciąg po wyciągu","You have no favourites yet: star resorts in the table or on their pages.":"Nie masz jeszcze ulubionych: oznacz ośrodki gwiazdką w tabeli lub na ich stronach.","Nothing changed here on this day.":"Tego dnia nic się tu nie zmieniło.","All regions":"Wszystkie regiony","Today on the slopes":"Dziś na stokach","Changes on {date}":"Zmiany: {date}","Today – LiftRadar":"Dziś – LiftRadar","{date}: what changed since yesterday, across {n} resorts":"{date}: co się zmieniło od wczoraj, w {n} ośrodkach","What changed since the day before, across {n} resorts":"Co się zmieniło od poprzedniego dnia, w {n} ośrodkach","Updated {time}: the morning's read; the afternoon's comes at about 13:40":"Aktualizacja: {time}, poranny odczyt; popołudniowy około 13:40","Updated {time}":"Aktualizacja: {time}","We have no data for this day.":"Nie mamy danych z tego dnia.","Today":"Dziś","{opened} resorts opened, {closed} closed, {snow} with fresh snow.":"Otwarte: {opened}, zamknięte: {closed}, ze świeżym śniegiem: {snow}.","Could not load the data ({message})":"Nie udało się wczytać danych ({message})","Remove from favourites":"Usuń z ulubionych","Add to favourites":"Dodaj do ulubionych","In favourites":"W ulubionych","My region":"Mój region","Set as my region":"Ustaw jako mój region","Forget my region":"Zapomnij mój region","Open the resorts, the map, Today and Stats here":"Otwieraj tu ośrodki, mapę, Dziś i Statystyki","My region: {place}, off for this visit":"Mój region: {place}, wyłączony podczas tej wizyty","My region: {place}":"Mój region: {place}","On this visit you see all of Europe. Your region: {place}.":"Podczas tej wizyty widzisz całą Europę. Twój region: {place}.","Your region: {place}. The resorts, the map, Today and Stats open with it.":"Twój region: {place}. Ośrodki, mapa, Dziś i Statystyki otwierają się z nim.","Use my region again":"Wróć do mojego regionu","See all of Europe on this visit":"Pokaż całą Europę podczas tej wizyty","To change it, choose another country or region there and set it as yours.":"Aby go zmienić, wybierz tam inny kraj lub region i ustaw go jako swój.","Ski area size":"Wielkość ośrodka","All lifts":"Wszystkie wyciągi","All slopes":"Wszystkie trasy","Open slopes":"Otwarte trasy","Snow on the mountain":"Śnieg na górze","Highest point":"Najwyższy punkt","Vertical drop":"Przewyższenie","Night skiing":"Nocna jazda","Sledge runs":"Tory saneczkowe","any":"dowolnie","Gondola":"Kolej gondolowa","Cable car":"Kolej wahadłowa","Chairlift":"Wyciąg krzesełkowy","Drag lift":"Wyciąg orczykowy","Magic carpet":"Taśma","Funicular":"Kolej linowo-terenowa","Metro":"Metro","Railway":"Kolejka","Other":"Inne","All resorts":"Wszystkie ośrodki","We read the reports three times a day, at about 08:20, 09:40 and 13:40 CET.":"Raporty odczytujemy trzy razy dziennie, około 8:20, 9:40 i 13:40 CET.","All countries":"Wszystkie kraje","Country":"Kraj","Loading…":"Wczytywanie…","credit required":"wymagane podanie źródła","Snow and lift data provided by ":"Dane o śniegu i wyciągach pochodzą z ","Compare":"Porównaj","Every lift and piste on the real terrain":"Każdy wyciąg i każda trasa na prawdziwym terenie","open":"otwarty","closed":"zamknięty","no report":"brak raportu","low":"niski","moderate":"umiarkowany","considerable":"znaczny","high":"wysoki","very high":"bardzo wysoki","no snow":"brak śniegu","no rating":"brak oceny","fresh snow|snow type":"świeży śnieg","powder|snow type":"puch","packed snow|snow type":"ubity śnieg","hard snow|snow type":"twardy śnieg","wet snow|snow type":"mokry śnieg","spring snow|snow type":"wiosenny śnieg","artificial snow|snow type":"sztuczny śnieg","variable conditions|snow type":"zmienne warunki","crust|snow type":"szreń","wind-blown snow|snow type":"śnieg nawiany przez wiatr","{n} lifts":{"one":"{n} wyciąg","few":"{n} wyciągi","many":"{n} wyciągów","other":"{n} wyciągów"},"{km} km of slopes":"{km} km tras","{n} slopes":{"one":"{n} trasa","few":"{n} trasy","many":"{n} tras","other":"{n} tras"}};</script>
+<script type="module" src="/assets/today.js"></script>
+</body>
+</html>
