@@ -13,7 +13,7 @@ export type UpdatedAt = (string | null)
  */
 export type Source = (string | null)
 /**
- * Null when the resort's sources don't list them and the map has none (`lifts_from_map`), or this run couldn't read them
+ * Null when the resort's sources don't list them and the map has none (`lifts_from_map`). When this run couldn't read them, the last ones it could, each `unknown`, or `closed` while the resort is
  */
 export type Lifts = (DetailsLift[] | null)
 /**

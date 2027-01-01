@@ -340,6 +340,10 @@
     "en": "a7f7ae23"
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Elk skigebied is één punt, dat het gebied markeert, geen liftstation. De regio is die waarin dat punt ligt, dus een gebied over een grens wordt onder één kant getoond.",
+  "about-snow-parks": {
+    "text": "<b>Snowparken</b>, funslopes en skicross- of boardercrossbanen tellen bij ons niet als pistes, tenzij het skigebied ze zelf zo opgeeft. Waar de bron hun status geeft, staan ze op de pagina van het gebied, en de kaart toont die bij de parken die we daar op naam vinden.",
+    "en": "530f2fc4"
+  },
   "about-map-outlines": {
     "text": "Op de kaart komen de omtrek en de markering van een skigebied van zijn liften en pistes in OpenSkiData, die elke week opnieuw worden opgebouwd: de markering staat op het punt van het skigebied als dat in het gebied ligt, en anders bij het dalstation dat er het dichtst bij ligt. Bijna elk skigebied heeft een omtrek; de paar andere zijn alleen een markering. Waar naburige skigebieden een verbonden gebied delen, is de verdeling tussen hen bij benadering. Ingezoomd toont de kaart de pistes, liften en snowparken. Verlichte hebben een geel kader; dat betekent niet dat ze vanavond open zijn.",
     "en": "08f818d4"
@@ -380,6 +384,10 @@
   "Ski touring route": "Toerskiroute",
   "Sledding run": "Rodelbaan",
   "Snowpark": "Snowpark",
+  "Snowparks": "Snowparken",
+  "Fun slope": "Funslope",
+  "Ski or boarder cross": "Skicross of boardercross",
+  "On the resort's list": "Op de lijst van het skigebied",
   "With lights": "Met verlichting",
   "Map data sources": "Bronnen van de kaartgegevens",
   "Close": "Sluiten",

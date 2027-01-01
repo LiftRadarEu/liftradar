@@ -1095,12 +1095,21 @@ along it (`area_items`, [Ski tiles](#ski-tiles)).
 
 Snow parks (a tile's runs with `snow_park` in `uses`, fun slopes and boardercross tracks among them, as OpenStreetMap
 has them) are drawn as the pistes are, in turquoise (`snow-park`, chosen to be apart from the pistes' colours for the
-colour-blind too). By `state` as the pistes; no source of their status is read yet, so all are drawn as unknown. A run
+colour-blind too). By `state` as the pistes, from their resort's `snow_parks`
+(below). A run
 that's a piste too (`downhill` in its `uses`) stays a piste. The site draws them as shapes with arrows, worked out apart
 from the pistes' (`parkFeatures`) and in copies of their layers (`ski-park-wide-*`, `ski-park-far-*`) over them, as
 many parks lie on a piste; one without a known status goes under the pistes that have theirs, and a click there finds the
 piste first. However short, one keeps its band. The apps up to now leave out runs that are only parks, so
 nothing changes there until an app gives them `use` `snow_park`.
+
+Which park on the map is which on the resort's list isn't in the tiles: the browser finds it (`linkParks` in
+`assets/park-links.js`, for `ski.js` and the resort page's card, `resort-parks.js`), so a change there needs no new tiles. They
+share only names, without the words every park has and the resort's own: by what's left of them; then one without a name of
+its own with the list's of its kind; then the only ones left on both; and a park of which that says nothing gets the status
+all the list's have, if they have one. The lines of a park ("Ligne Snowpark Bleue") are all its entries, and it's open when one
+is. What isn't clear stays "not known", and its popup lists the resort's. On 1.1.2027, of the 91 resorts with parks on both, 69 had
+one on the map with a known status; 61 more only list them.
 
 ### Pistes as shapes
 

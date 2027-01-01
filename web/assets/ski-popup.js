@@ -5,6 +5,27 @@ import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
 import { SKI_STATES, skiFacts, statusUnknown } from "./ski.js";
 
+const LISTED = 8;
+// A snow park's entries on its resort's list, or all of the list's where it isn't clear which it is.
+/** @param {[string, "open" | "closed" | "unknown"][]} entries */
+const listed = (entries) =>
+  el(
+    "div",
+    { class: "listed" },
+    el("div", { class: "label" }, t("On the resort's list")),
+    ...entries
+      .slice(0, LISTED)
+      .map(([name, status]) =>
+        el(
+          "div",
+          {},
+          el("span", {}, name),
+          el("b", { "data-status": status }, SKI_STATES[status] ?? t("Status not known")),
+        ),
+      ),
+    entries.length > LISTED ? "…" : "",
+  );
+
 // Its name (or number) and status, what it is, its heights and what else is known of it, then the ways on to its resort
 // (actions), or only that resort's name.
 /** @param {Record<string, any>} p its properties (skiFeatures) @param {HTMLElement[]} actions */
@@ -22,6 +43,7 @@ export function skiPopup(p, ...actions) {
   const what = [p.name && p.ref !== p.name ? p.ref : "", p.kind].filter(Boolean).join(" · ");
   content.append(el("div", { class: "where" }, what));
   if (p.bottom != null && p.top != null) content.append(el("div", { class: "where" }, `${p.bottom} → ${p.top} m`));
+  if (p.parks) content.append(listed(JSON.parse(p.parks)));
   const { values, notes, osm } = skiFacts(p);
   if (notes.length) content.append(el("div", { class: "where" }, notes.join(" · ")));
   if (values.length) {

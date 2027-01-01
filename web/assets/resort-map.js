@@ -19,7 +19,7 @@ import { liftLoader, map3dLink } from "./widgets.js";
  * In show(), `slot`: where the map goes on a narrow screen while it's shown, rather than pinned; `gone`: called once it's
  * no longer shown.
  * @typedef {{ items: Set<string>, clear: () => void,
- *   show: (key: string, button: HTMLElement, inList?: { slot: HTMLElement, gone: () => void }) => void } | null} MapItems
+ *   parks: () => any[], show: (key: string, button: HTMLElement, inList?: { slot: HTMLElement, gone: () => void }) => void } | null} MapItems
  */
 /** @type {(value: MapItems) => void} */
 export let mapItemsReady = () => {};
@@ -28,8 +28,14 @@ export const mapItems = new Promise((resolve) => {
   mapItemsReady = resolve;
 });
 
-/** @param {string} key an `item` or `sled`, or the `way` of one without @returns {import("maplibre-gl").ExpressionFilterSpecification} */
-const keyed = (key) => ["any", ["==", ["get", "item"], key], ["==", ["get", "sled"], key], ["==", ["get", "way"], key]];
+/** @param {string} key an `item`, `sled` or `park`, or the `way` of one without @returns {import("maplibre-gl").ExpressionFilterSpecification} */
+const keyed = (key) => [
+  "any",
+  ["==", ["get", "item"], key],
+  ["==", ["get", "sled"], key],
+  ["==", ["get", "park"], key],
+  ["==", ["get", "way"], key],
+];
 
 /**
  * A name as a button that shows it on the map, pressed again to stop.
@@ -78,7 +84,7 @@ const ENLARGE_HEIGHT = 56;
 function pickOnMap(map, container, whole, own, features) {
   if (!features) return null;
   const keys = (/** @type {import("geojson").Feature} */ f) =>
-    [f.properties?.item, f.properties?.sled, f.properties?.way].filter((key) => key);
+    [f.properties?.item, f.properties?.sled, f.properties?.park, f.properties?.way].filter((key) => key);
   const all = () => [...features.lifts, ...features.runs];
   /** @type {Set<string>} */
   const items = new Set(all().flatMap(({ properties: p }) => [p?.item, p?.sled].filter((key) => key)));
@@ -238,6 +244,7 @@ function pickOnMap(map, container, whole, own, features) {
   };
   return {
     items,
+    parks: () => features.runs.filter((f) => f.properties?.use === "snow_park" && f.properties.lr === own),
     clear,
     show(key, button, inList) {
       const off = picked === button;
@@ -323,7 +330,7 @@ export function pickFromLists(map, container, label, own = null) {
   /** @param {Parameters<typeof pickOnMap>[4]} features */
   return (features) => {
     onMap = pickOnMap(map, container, () => map.jumpTo(home()), own, features);
-    mapItemsReady(onMap?.items.size ? onMap : null);
+    mapItemsReady(onMap?.items.size || onMap?.parks().length ? onMap : null);
   };
 }
 

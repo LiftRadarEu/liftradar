@@ -9,6 +9,7 @@ import { loadIndex, resortKey, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
+import { linkParks, sameName } from "./park-links.js";
 import { addArrows, withArrows } from "./ski-arrows.js";
 import { addLamp, LAMPS, lampPoints, withLights } from "./ski-lit.js";
 import { isPark, isPiste } from "./ski-shapes.js";
@@ -217,6 +218,8 @@ function skiFeatures(tile, names) {
         lr: run.lr,
         item: run.item,
         sled: use === "sled" ? run.sled : null,
+        // A park's pieces share it, to be marked together (ski-mark.js).
+        park: use === "snow_park" && run.name ? `${run.lr ?? ""}/${run.name}` : null,
         tunnel: run.tunnel,
         shared: run.shared,
         grooming: run.grooming,
@@ -360,7 +363,7 @@ function skiLayers(
     // The one marked (resort-map.js) has its own.
     const marked = ({ properties: p }) => {
       const key = map.getGlobalState().marked;
-      return key && [p.item, p.sled, p.way].includes(key);
+      return key && [p.item, p.sled, p.park, p.way].includes(key);
     };
     const name = ({ properties: p }) => el("b", {}, p.name || p.ref || p.kind);
     const label = tips === "hover" ? name : skiLabel;
@@ -426,12 +429,17 @@ function skiLayers(
   /** @type {Map<string, SledRun>} */
   const sledRuns = new Map(); // "<country>/<id>/<name>"
   const withStates = new Set(); // the resorts whose details are loaded
+  /** @type {Map<string, Resort>} */
+  const parkLists = new Map(); // the resorts' files that list snow parks
+  /** @type {WeakMap<any, string>} */
+  const parkStates = new WeakMap(); // a park's feature -> its status there
   const asked = new Set();
   const restyle = (f) => {
     const p = f.properties;
     const sled = sledRuns.get(p.sled);
     const state =
       (sled?.status === "unknown" ? null : sled?.status) ??
+      parkStates.get(f) ??
       states.get(p.item) ??
       (withStates.has(p.lr) ? "unknown" : null);
     if (state) p.state = state;
@@ -482,21 +490,45 @@ function skiLayers(
     }
   };
 
-  const askedSled = new Set();
+  // The snow parks' statuses by their resort's list, for its popup too (`parks`): the entries that are this one, where
+  // that says more than its name, or all of them where it isn't clear which is.
+  const linkLists = () => {
+    for (const [resort, report] of parkLists) {
+      const list = report.snow_parks ?? [];
+      const shapes = data.runs.filter((f) => isPark(f) && f.properties.lr === resort);
+      const links = linkParks(list, shapes, [report.name, ...(report.aliases ?? [])]);
+      for (const f of shapes) {
+        const link = links.get(f);
+        parkStates.set(f, link?.status ?? "unknown");
+        const own = link?.entries.length === 1 && sameName(link.entries[0].name, f.properties.name ?? "");
+        const told = own ? [] : (link?.entries ?? list);
+        if (told.length) f.properties.parks = JSON.stringify(told.map(({ name, status }) => [name, status]));
+        else delete f.properties.parks;
+        restyle(f);
+      }
+    }
+  };
+
+  // The resorts' own files, for their sledge runs and snow parks.
+  const askedReports = new Set();
   /** @param {SkiTile} tile */
-  const loadSled = (tile) => {
+  const loadReports = (tile) => {
     for (const run of tile.runs) {
-      const resort = run.sled?.split("/").slice(0, 2).join("/");
-      if (!resort || askedSled.has(resort)) continue;
-      askedSled.add(resort);
+      const park = run.uses?.includes("snow_park") && !run.uses.includes("downhill");
+      const resort = run.sled?.split("/").slice(0, 2).join("/") ?? (park ? run.lr : null);
+      if (!resort || askedReports.has(resort)) continue;
+      askedReports.add(resort);
       fetch(`/json/${resort}.json`, { cache: "no-cache" })
         .then((response) => (response.ok ? /** @type {Promise<Resort>} */ (response.json()) : null))
         .then((report) => {
           for (const sled of report?.sled_runs ?? []) sledRuns.set(`${resort}/${sled.name}`, sled);
+          if (report?.snow_parks?.length) parkLists.set(resort, report);
+          linkLists();
           data.runs.forEach(restyle);
           draw("runs");
+          if (report?.snow_parks?.length) onStates?.();
         })
-        .catch(() => askedSled.delete(resort));
+        .catch(() => askedReports.delete(resort));
     }
   };
 
@@ -519,7 +551,7 @@ function skiLayers(
 
   const add = (tile) => {
     loadStates(tile);
-    loadSled(tile);
+    loadReports(tile);
     for (const [key, list] of Object.entries(skiFeatures(tile, names))) {
       for (const f of list) {
         // A line crossing tiles is in each of them, whole. Its OSM id alone isn't enough:
@@ -531,7 +563,10 @@ function skiLayers(
         restyle(f);
         data[key].push(f);
       }
-      if (key === "runs") measure();
+      if (key === "runs") {
+        measure();
+        linkLists();
+      }
       draw(key);
     }
   };

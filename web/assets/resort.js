@@ -13,6 +13,7 @@ import { areaPage, backLink, countryPagePath, moveTo, resortOnMap, resortPage } 
 import { hoursCard, sledCard } from "./resort-hours.js";
 import { breakdown, label, stations } from "./resort-lists.js";
 import { mapItemsReady, resortMap } from "./resort-map.js";
+import { parksCard } from "./resort-parks.js";
 import { liftsCard, timelineCard } from "./resort-timeline.js";
 import { defaultPoint, weatherCard, weekSnow } from "./resort-weather.js";
 import {
@@ -854,7 +855,7 @@ async function render(r, { details = null, weather = null, built = false } = {})
     tiles(r),
     weatherBox,
     ...(counts ? [counts] : []),
-    ...[hoursCard(r, details), sledCard(r)].filter((card) => card !== null),
+    ...[hoursCard(r, details), parksCard(r), sledCard(r)].filter((card) => card !== null),
     ...[stations(r.snow.stations), avalanche(r.avalanche)].filter(Boolean),
     el(
       "section",

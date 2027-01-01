@@ -351,6 +351,10 @@
     "en": "a7f7ae23"
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Každé středisko je jeden bod, který označuje oblast, ne stanici vleku. Jeho region je ten, ve kterém tento bod leží, takže oblast na hranici je přiřazena k jedné straně.",
+  "about-snow-parks": {
+    "text": "<b>Snowparky</b>, fun slopy a skicrossové či boardercrossové tratě v našich počtech nejsou sjezdovkami, pokud je tak neuvádí samo středisko. Kde jeho zdroj udává jejich stav, jsou na jeho stránce vypsány a mapa ho ukazuje u těch, které na ní najdeme podle názvu.",
+    "en": "530f2fc4"
+  },
   "about-map-outlines": {
     "text": "Na mapě obrys a značka střediska pocházejí z jeho vleků a sjezdovek v OpenSkiData, přestavovaných každý týden: značka stojí v bodě střediska, pokud leží v jeho oblasti, jinak u nejbližší dolní stanice. Obrys má téměř každé středisko, těch několik zbývajících má jen značku. Když sousední střediska sdílejí propojenou oblast, je hranice mezi nimi přibližná. Po přiblížení mapa ukazuje sjezdovky, vleky a snowparky. Osvětlené mají žlutý rámeček, což neznamená, že jsou dnes večer otevřené.",
     "en": "08f818d4"
@@ -391,6 +395,10 @@
   "Ski touring route": "Skialpinistická trasa",
   "Sledding run": "Sáňkařská dráha",
   "Snowpark": "Snowpark",
+  "Snowparks": "Snowparky",
+  "Fun slope": "Fun slope",
+  "Ski or boarder cross": "Skicross nebo boardercross",
+  "On the resort's list": "Na seznamu střediska",
   "With lights": "S osvětlením",
   "Map data sources": "Zdroje dat mapy",
   "Close": "Zavřít",

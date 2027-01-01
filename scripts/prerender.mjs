@@ -175,6 +175,11 @@ export const sampleResort = (id, name, open, country = "at") => ({
         checked: "2026-11-29",
       }
     : null,
+  snow_parks: [
+    { name: "Sample park", kind: "park", status: open ? "open" : "closed" },
+    { name: "Sample slope", kind: "fun_slope", status: "unknown" },
+    { name: "Sample cross", kind: "cross", status: "closed" },
+  ],
   sled_runs: open
     ? [
         {
