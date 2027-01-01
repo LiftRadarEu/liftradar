@@ -304,3 +304,13 @@ test("an area mapped as lit isn't when all its piste's lines are mapped as not",
     assert.deepEqual(wronglyLit([lit, ...lines]), []);
   assert.deepEqual(wronglyLit([of(area("a", "easy", square), undefined), line(false)]), []);
 });
+
+test("a lift people ride both ways has arrowheads both ways", () => {
+  const { layers } = withArrows(wideStyle(style, "light"), "light");
+  const icon = JSON.stringify(layers.find((l) => l.id === "ski-lift-arrows").layout["icon-image"]);
+  for (const name of ["ink", "status-open", "status-closed"])
+    assert.ok(
+      icon.includes(`[["get","two_way"],true],"arrow-light-${name}-two-way","arrow-light-${name}"]`.slice(1)),
+      name,
+    );
+});

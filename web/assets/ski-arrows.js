@@ -1,17 +1,19 @@
 // Which way a piste and a lift go: chevrons along a piste, across its whole width in a shade of its colour or, further
 // out than its shape is drawn (FROM_ZOOM), small white ones, arrowheads along a lift. A piste's line
 // is drawn the way it's skied in OpenStreetMap (of those that drop 8 m or more, about 98% go down, the rest are short
-// links), a lift's is turned to go up (skiFeatures). On the site's 2D maps only, as the shapes are
-// (ski-wide.js). The chevrons across a piste are worked out in ski-chevrons.js.
+// links), a lift's is turned to go up (skiFeatures), and one people ride both ways (`two_way`) has heads both ways.
+// On the site's 2D maps only, as the shapes are (ski-wide.js). The chevrons across a piste are worked out in ski-chevrons.js.
 
 import { FROM_ZOOM, keyed, ofParks } from "./ski-wide.js";
 
 const COLOURS = ["grey", "piste-green", "piste-blue", "piste-red", "piste-black", "piste-other", "snow-park"];
 const HEADS = ["ink", "status-open", "status-closed"];
+const TWO_WAY = "-two-way";
 const FROM = 12;
 const SIZE = 16; // px, at icon-size 1
 const SHADE = { light: 0.5, dark: 0.38 }; // how much lighter than its piste
 const image = (theme, colour) => `arrow-${theme}-${colour}`;
+const ways = (name) => ["case", ["==", ["get", "two_way"], true], name + TWO_WAY, name];
 
 /** The style with their layers in it, under the names (assets/ski-style.json's form, its "@names" still in it). */
 export function withArrows(style, theme) {
@@ -56,10 +58,10 @@ export function withArrows(style, theme) {
         "match",
         "@look",
         "open",
-        image(theme, "status-open"),
+        ways(image(theme, "status-open")),
         "closed",
-        image(theme, "status-closed"),
-        image(theme, "ink"),
+        ways(image(theme, "status-closed")),
+        ways(image(theme, "ink")),
       ],
       "@liftBase",
     ),
@@ -97,13 +99,15 @@ export function withArrows(style, theme) {
   return { ...style, layers };
 }
 
-/** Their images: a piste's chevron white on an edge in its colour, a lift's arrowhead in its status's. */
+/** Their images: a piste's chevron white on an edge in its colour, a lift's arrowhead in its status's, or two. */
 export function addArrows(map, style, theme) {
   const ratio = 3;
   const colors = style.colors[theme];
-  for (const name of [...COLOURS, ...HEADS]) {
+  for (const name of [...COLOURS, ...HEADS, ...HEADS.map((head) => head + TWO_WAY)]) {
     const canvas = document.createElement("canvas");
-    canvas.width = canvas.height = SIZE * ratio;
+    const both = name.endsWith(TWO_WAY);
+    canvas.width = SIZE * ratio * (both ? 2 : 1);
+    canvas.height = SIZE * ratio;
     const ctx = /** @type {CanvasRenderingContext2D} */ (canvas.getContext("2d"));
     ctx.scale(ratio, ratio);
     ctx.lineCap = ctx.lineJoin = "round";
@@ -113,16 +117,25 @@ export function addArrows(map, style, theme) {
       ctx.stroke();
     };
     ctx.beginPath();
-    if (HEADS.includes(name)) {
-      ctx.moveTo(2.5, 3.5);
-      ctx.lineTo(14, 8);
-      ctx.lineTo(2.5, 12.5);
-      ctx.lineTo(5.5, 8);
-      ctx.closePath();
+    const head = name.replace(TWO_WAY, "");
+    if (HEADS.includes(head)) {
+      // [where its tip is, which way it points]
+      for (const [tip, way] of both
+        ? [
+            [30, 1],
+            [2, -1],
+          ]
+        : [[14, 1]]) {
+        ctx.moveTo(tip - 11.5 * way, 3.5);
+        ctx.lineTo(tip, 8);
+        ctx.lineTo(tip - 11.5 * way, 12.5);
+        ctx.lineTo(tip - 8.5 * way, 8);
+        ctx.closePath();
+      }
       stroke(colors.casing, 3.5);
-      ctx.fillStyle = colors[name];
+      ctx.fillStyle = colors[head];
       ctx.fill();
-      stroke(colors[name], 1);
+      stroke(colors[head], 1);
     } else {
       ctx.moveTo(5.5, 3.5);
       ctx.lineTo(10.5, 8);

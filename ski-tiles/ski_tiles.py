@@ -35,6 +35,7 @@ import lift_links
 import shapely
 import ski_resorts
 import sled_links
+import two_way
 from shapely.geometry import box, shape
 
 ZOOM = 10
@@ -299,6 +300,7 @@ def build(args) -> dict:
     tile_lifts, tile_runs = [], []  # each once, for lift_links
     measured = {}  # id() of a tile lift or run -> its length before simplifying, for lift_links.lengths
     full = {}  # id() of a tile lift or run -> its full line, for lift_links.profiles
+    oneway = {}  # id() of a tile lift -> OpenStreetMap's oneway, for two_way
     # Areas: in every tile their outline (or point) touches; and in those of their lifts and runs, below.
     lifted = {a for f in lifts for a in f["_areas"]}
     for a, area in areas.items():
@@ -316,6 +318,7 @@ def build(args) -> dict:
         lift["c"] = [rounded(c) for c in simplify(f["_coords"], SIMPLIFY_M)]
         measured[id(lift)] = lift_links.line_metres(f["_coords"])
         full[id(lift)] = f["_coords"]
+        oneway[id(lift)] = p.get("oneway")
         tile_lifts.append(lift)
         for t in line_tiles(f["_coords"]):
             for a in f["_areas"]:
@@ -346,6 +349,7 @@ def build(args) -> dict:
             tiles[t]["runs"].append((run, f["_areas"]))
 
     shared_edges(tile_runs)
+    print(f"{two_way.mark(tile_lifts, tile_runs, oneway, full)} lifts ridden both ways")
 
     # Experimental: the lifts and slopes of the resorts' details files (next to the index), for their status.
     linked = lift_links.link(Path(args.index).parent, tile_lifts, tile_runs)
