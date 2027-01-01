@@ -439,8 +439,9 @@ function skiLayers(
     const sled = sledRuns.get(p.sled);
     const state =
       (sled?.status === "unknown" ? null : sled?.status) ??
-      parkStates.get(f) ??
+      (parkStates.get(f) === "unknown" ? null : parkStates.get(f)) ??
       states.get(p.item) ??
+      parkStates.get(f) ??
       (withStates.has(p.lr) ? "unknown" : null);
     if (state) p.state = state;
     else delete p.state;
@@ -490,6 +491,31 @@ function skiLayers(
     }
   };
 
+  // The tiles a resort's parks can be in: those of its outline, and a little round it.
+  /** @type {Map<string, string[]>} */
+  const tilesOf = new Map();
+  const resortTiles = (/** @type {string} */ resort) => {
+    const known = tilesOf.get(resort);
+    if (known) return known;
+    const area = ski.resorts.get(resort);
+    const paths = [];
+    if (area) {
+      const box = geometryBounds(area.geometry);
+      const pad = 0.01;
+      const [x0, y0] = tileOf([box.getWest() - pad, box.getNorth() + pad]);
+      const [x1, y1] = tileOf([box.getEast() + pad, box.getSouth() - pad]);
+      for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) paths.push(`${x}/${y}`);
+    }
+    tilesOf.set(resort, paths);
+    return paths;
+  };
+  const arrived = new Set(); // the tiles that have loaded, or aren't there
+  // Whether all its parks are in: until then they're told only by name, as "the only one" may not be.
+  const complete = (/** @type {string} */ resort) => {
+    const paths = resortTiles(resort);
+    return paths.length > 0 && paths.every((path) => arrived.has(path));
+  };
+
   // The snow parks' statuses by their resort's list, for its popup too (`parks`): the entries that are this one, where
   // that says more than its name, or all of them where it isn't clear which is.
   const linkLists = (/** @type {Iterable<string>} */ resorts) => {
@@ -498,7 +524,7 @@ function skiLayers(
       if (!report) continue;
       const list = report.snow_parks ?? [];
       const shapes = data.runs.filter((f) => isPark(f) && f.properties.lr === resort);
-      const links = linkParks(list, shapes, [report.name, ...(report.aliases ?? [])]);
+      const links = linkParks(list, shapes, [report.name, ...(report.aliases ?? [])], complete(resort));
       for (const f of shapes) {
         const link = links.get(f);
         parkStates.set(f, link?.status ?? "unknown");
@@ -529,6 +555,7 @@ function skiLayers(
           if (parks) {
             parkLists.set(resort, report);
             linkLists([resort]);
+            loadRest();
           }
           data.runs.forEach(restyle);
           draw("runs");
@@ -576,6 +603,36 @@ function skiLayers(
       draw(key);
     }
   };
+  /** @param {string} path a tile's @param {boolean} [seen] whether the view has it, rather than only a resort in it */
+  const loadTile = (path, seen = true) => {
+    if (seen) inView.add(path);
+    if (loaded.has(path)) return null;
+    loaded.add(path);
+    // 404: nothing there.
+    return fetch(`${SKI_URL}/10/${path}.json?b=${ski.build}`)
+      .then((response) => (response.ok ? /** @type {Promise<SkiTile>} */ (response.json()) : null))
+      .then((tile) => {
+        arrived.add(path);
+        if (tile) add(tile);
+        const ready = [...parkLists.keys()].filter((resort) => resortTiles(resort).includes(path));
+        if (!ready.length) return;
+        linkLists(ready);
+        draw("runs");
+      })
+      .catch(() => {
+        arrived.delete(path);
+        loaded.delete(path);
+      });
+  };
+  // The other tiles of the resorts with parks in the view's, for their parks: not those of the resorts that come with them.
+  const inView = new Set();
+  const loadRest = () => {
+    if (within) return; // all at once, and only those
+    for (const resort of parkLists.keys()) {
+      const paths = resortTiles(resort);
+      if (paths.length <= 4 && paths.some((path) => inView.has(path))) for (const path of paths) loadTile(path, false);
+    }
+  };
   const update = () => {
     const fetches = [];
     if (!within && map.getZoom() < minZoom) return fetches;
@@ -585,18 +642,11 @@ function skiLayers(
     if (!within && (x1 - x0 + 1) * (y1 - y0 + 1) > 16) return fetches;
     for (let x = x0; x <= x1; x++) {
       for (let y = y0; y <= y1; y++) {
-        const path = `${x}/${y}`;
-        if (loaded.has(path)) continue;
-        loaded.add(path);
-        // 404: nothing there.
-        fetches.push(
-          fetch(`${SKI_URL}/10/${path}.json?b=${ski.build}`)
-            .then((response) => (response.ok ? /** @type {Promise<SkiTile>} */ (response.json()) : null))
-            .then((tile) => tile && add(tile))
-            .catch(() => loaded.delete(path)),
-        );
+        const fetching = loadTile(`${x}/${y}`);
+        if (fetching) fetches.push(fetching);
       }
     }
+    loadRest();
     return fetches;
   };
   map.on("moveend", update);

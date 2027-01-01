@@ -336,8 +336,8 @@
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Chaque station est un point, qui marque le domaine et non une gare de remontée. Sa région est celle où se trouve ce point : un domaine à cheval sur une frontière est donc classé d'un seul côté.",
   "about-snow-parks": {
-    "text": "<b>Les snowparks</b>, les fun slopes et les skicross ou boardercross ne comptent pas comme des pistes, sauf si la station les présente ainsi. Quand sa source donne leur état, sa page les énumère, et la carte l'affiche pour ceux que nous y trouvons par leur nom.",
-    "en": "530f2fc4"
+    "text": "<b>Les snowparks</b>, les fun slopes et les skicross ou boardercross ne comptent pas comme des pistes, sauf si la station les présente ainsi. Quand sa source les énumère, sa page le fait aussi, et la carte affiche l'état de ceux que nous y trouvons par leur nom.",
+    "en": "4bf8285b"
   },
   "about-map-outlines": {
     "text": "Sur la carte, le contour et le repère d’une station viennent de ses remontées et pistes dans OpenSkiData, reconstruits chaque semaine : le repère est au point de la station s’il se trouve dans son domaine, sinon à la gare de départ la plus proche. Presque toutes les stations ont un contour ; les rares autres n’ont qu’un repère. Quand des stations voisines partagent un domaine relié, la répartition entre elles est approximative. En zoomant, la carte montre les pistes, les remontées et les snowparks. Celles qui sont éclairées ont un cadre jaune, ce qui ne veut pas dire qu'elles sont ouvertes ce soir.",

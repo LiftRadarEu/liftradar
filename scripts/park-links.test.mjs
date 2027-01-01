@@ -155,3 +155,59 @@ test("any of several isn't one of them for sure: the card's names don't lead the
     true,
   );
 });
+
+test("the one of the very name alone, and the parts of one of no very name", () => {
+  const list = (easy, exact) => [
+    ["Easy Boardercross Pampeago", "cross", easy],
+    ["Pampeago Boardercross", "cross", exact],
+  ];
+  assert.deepEqual(statuses(["Pampeago Boarder Cross"], list("open", "closed")), ["closed"]);
+  assert.deepEqual(statuses(["Pampeago Boarder Cross"], list("closed", "open")), ["open"]);
+  const parts = [
+    ["Mini Playground Westendorf", null, "closed"],
+    ["Big Playground", null, "open"],
+  ];
+  assert.deepEqual(statuses(["Funpark - boarders playground"], parts, ["Westendorf"]), ["open"]);
+});
+
+test("a Nordic ending isn't a name", () => {
+  assert.deepEqual(statuses(["Barneparken"], [["Parken", "park", "open"]]), [null]);
+  assert.deepEqual(statuses(["Tusseparken", "Snowpark"], [["Geiloparken", "park", "open"]], ["Geilo"]), [null, "open"]);
+  assert.deepEqual(statuses(["Terrengparken"], [["Terreng park", "park", "closed"]]), ["closed"]);
+});
+
+test("a name that says another kind than its list isn't taken, nor an unnamed one for a cross among others", () => {
+  assert.deepEqual(
+    statuses(
+      ["Boardercross"],
+      [
+        ["FUNNY SLOPE", "cross", "closed"],
+        ["QUARTZ PARK", "park", "open"],
+      ],
+    ),
+    [null],
+  );
+  assert.deepEqual(
+    statuses(
+      ["Hafjell Main Park", null],
+      [
+        ["Skicross", "cross", "open"],
+        ["Hafjell Main Park", "park", "closed"],
+      ],
+      ["Hafjell"],
+    ),
+    ["closed", null],
+  );
+  assert.deepEqual(statuses([null], [["Boardercross", "cross", "closed"]]), ["closed"]);
+});
+
+test("without all the resort's parks there, only by name", () => {
+  const list = [{ name: "Piste Fun Slope", kind: "fun_slope", status: "closed" }];
+  const galzig = shape("Funslope Galzig", 0);
+  assert.equal(linkParks(list, [galzig], [], false).size, 0);
+  const named = shape("Snowpark Hohbiel", 0);
+  assert.equal(
+    linkParks([{ name: "Snowpark Hohbiel", kind: "park", status: "open" }], [named], [], false).get(named).status,
+    "open",
+  );
+});

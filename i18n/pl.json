@@ -347,8 +347,8 @@
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Każdy ośrodek to jeden punkt, który oznacza teren, a nie stację wyciągu. Jego region to ten, w którym leży ten punkt, więc teren na granicy jest przypisany do jednej strony.",
   "about-snow-parks": {
-    "text": "<b>Snowparki</b>, funslope'y oraz tory skicrossu i boardercrossu nie liczą się u nas jako trasy, chyba że ośrodek sam je tak podaje. Gdy jego źródło podaje ich stan, są wymienione na jego stronie, a mapa pokazuje go przy tych, które znajdziemy na niej po nazwie.",
-    "en": "530f2fc4"
+    "text": "<b>Snowparki</b>, funslope'y oraz tory skicrossu i boardercrossu nie liczą się u nas jako trasy, chyba że ośrodek sam je tak podaje. Gdy wymienia je jego źródło, są też na jego stronie, a mapa pokazuje stan tych, które znajdziemy na niej po nazwie.",
+    "en": "4bf8285b"
   },
   "about-map-outlines": {
     "text": "Na mapie obrys i znacznik ośrodka pochodzą z jego wyciągów i tras w OpenSkiData, przebudowywanych co tydzień: znacznik stoi w punkcie ośrodka, jeśli leży on w jego terenie, a w przeciwnym razie przy najbliższej dolnej stacji. Obrys ma prawie każdy ośrodek, nieliczne pozostałe mają tylko znacznik. Gdy sąsiednie ośrodki dzielą połączony teren, podział między nimi jest przybliżony. Po przybliżeniu mapa pokazuje trasy, wyciągi i snowparki. Oświetlone mają żółtą ramkę, co nie znaczy, że są dziś wieczorem otwarte.",

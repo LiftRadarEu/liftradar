@@ -229,7 +229,7 @@ function createServer(env, origin) {
       title: "One ski resort's report",
       description:
         "One ski resort's full snow report: status, snow depths and snow stations, ski lifts by type, slopes (pistes) by " +
-        "difficulty, opening hours, night skiing, sledge (toboggan) runs and snow parks (with their status; not counted as slopes) where known, the avalanche bulletin, the resort's website and the reports it was built from.",
+        "difficulty, opening hours, night skiing, sledge (toboggan) runs and snow parks (with their status; those its source lists as slopes are counted among them too) where known, the avalanche bulletin, the resort's website and the reports it was built from.",
       inputSchema: { country, id: resortId },
       annotations: READ_ONLY,
     },

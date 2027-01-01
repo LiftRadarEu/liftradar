@@ -1108,7 +1108,9 @@ Which park on the map is which on the resort's list isn't in the tiles: the brow
 share only names, without the words every park has and the resort's own: by what's left of them; then one without a name of
 its own with the list's of its kind; then the only ones left on both; and a park of which that says nothing gets the status
 all the list's have, if they have one. The lines of a park ("Ligne Snowpark Bleue") are all its entries, and it's open when one
-is. What isn't clear stays "not known", and its popup lists the resort's. On 1.1.2027, of the 91 resorts with parks on both, 69 had
+is. All but the names needs every park
+of the resort, so the map loads the other tiles its outline is in (up to four) first. What isn't clear stays "not known",
+and its popup lists the resort's. On 1.1.2027, of the 91 resorts with parks on both, 69 had
 one on the map with a known status; 61 more only list them.
 
 ### Pistes as shapes

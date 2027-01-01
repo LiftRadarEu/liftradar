@@ -15,19 +15,20 @@ const KINDS = [
 ];
 // Parts of a name that tell no park from another.
 const GENERIC =
-  /snow|fun|parks?\b|park|terrain|freestyle|boarder|border|cross|ski\b|slope|lines?\b|lignes?\b|parcours|zones?\b|areas?\b|run\b|piste|espace\b|strecke/g;
+  /snow|fun|park(?:en|s)?\b|park|terr(?:ain|eng)|freestyle|boarder|border|cross|ski\b|slope|lines?\b|lignes?\b|parcours|zones?\b|areas?\b|run\b|piste|espace\b|strecke/g;
 const SMALL = new Set(
   "a an and the de des du d la le les un der die das am im in und et e di da del della x n".split(" "),
 );
 // A line of a park, by its size, level or colour: "LIGNE XL", "Medium Area", "Spark (ligne verte)".
 const LEVELS = new Set(
   (
-    "xs s m l xl xxl small medium large easy pro beginner advanced expert experts debutant debutants confirme confirmes " +
+    "xs s m l xl xxl mini small medium large big easy pro beginner advanced expert experts debutant debutants confirme confirmes " +
     "vert verte bleu bleue rouge noir noire green blue red black jaune gelb"
   ).split(" "),
 );
-// Mapped as parks, but not what the lists' are: timed and filmed courses, trails through the wood.
-const OTHER = /speed|slalom|stade|zeitmess|vitesse|movie|film|\brtl\b|trail|trap\b|ballet/;
+// Mapped as parks, but not what the lists' are: timed and filmed courses, trails through the wood, and
+// children's areas.
+const OTHER = /speed|slalom|stade|zeitmess|vitesse|movie|film|\brtl\b|trail|trap\b|ballet|barne|kinder|tusse|\blek/;
 const FAR_M = 1000; // pieces of one name further apart are two parks
 const NEAR_M = 150; // pieces without a name this close are one
 
@@ -106,24 +107,33 @@ const statusOf = (/** @type {SnowPark[]} */ entries) =>
 
 /**
  * The resort's parks on the map (its ski-runs features with `use` snow_park) by its list: each one's entries there,
- * and its status by them; not `sure` where it's any of them, which all have that status. Left out of the answer where it isn't clear.
+ * and its status by them; not `sure` where nothing in their names says it, only
+ * that it's the one left, or that all the list's have that status. Left out of the answer where it isn't clear.
  * @param {SnowPark[]} list @param {any[]} shapes @param {string[]} [place] the resort's names, which tell its parks not apart
+ * @param {boolean} [complete] whether these are all its parks on the map: without some, only by name
  * @returns {Map<any, Link>}
  */
-export function linkParks(list, shapes, place = []) {
+export function linkParks(list, shapes, place = [], complete = true) {
   const here = new Set(place.flatMap((name) => fold(name).split(/[^a-z0-9]+/)).map(single));
   const entries = list.map((entry) => {
-    const { all, own, levels, kind } = read(entry.name, here);
-    return { entry, all, own, levels, kind: entry.kind ?? kind };
+    const { text, all, own, levels, kind } = read(entry.name, here);
+    return {
+      entry,
+      all,
+      own,
+      levels,
+      kind: entry.kind ?? kind,
+      says: KINDS.filter(([, words]) => words.test(text)).map(([k]) => k),
+    };
   });
   const groups = grouped(shapes).map((g) => ({ ...g, ...read(g.name, here) }));
   /** @type {Map<any, Link>} */
   const links = new Map();
   const left = new Set(groups);
   const free = new Set(entries);
-  const link = (/** @type {typeof groups[number]} */ group, /** @type {typeof entries} */ found) => {
+  const link = (/** @type {typeof groups[number]} */ group, /** @type {typeof entries} */ found, sure = true) => {
     const all = found.map((e) => e.entry);
-    for (const f of group.shapes) links.set(f, { status: statusOf(all), entries: all, sure: true });
+    for (const f of group.shapes) links.set(f, { status: statusOf(all), entries: all, sure });
     left.delete(group);
     for (const e of found) free.delete(e);
   };
@@ -144,7 +154,15 @@ export function linkParks(list, shapes, place = []) {
     const best = Math.max(...fits.map(({ score }) => score));
     for (const { g, score } of fits) if (score === best) named.set(g, [...(named.get(g) ?? []), e]);
   }
-  for (const [g, found] of named) link(g, found);
+  // The one of the very name alone ("Pampeago Boardercross", not "Easy Boardercross Pampeago" too), else all: its parts.
+  for (const [g, found] of named) {
+    const same = found.filter(
+      (e) => equal(e.own, g.own) && e.levels.size === g.levels.size && [...e.levels].every((w) => g.levels.has(w)),
+    );
+    link(g, same.length ? same : found);
+  }
+  // The rest go by what's left, so only with all the resort's parks there.
+  if (!complete) return links;
   // The same name for another kind, as the lists' kinds are loose ("Fruttlicross", a fun slope).
   for (const g of [...left]) {
     const found = [...free].filter((e) => equal(g.own, e.own));
@@ -175,15 +193,20 @@ export function linkParks(list, shapes, place = []) {
   }
 
   // The only one left on both, unless each has a name of its own. One with a name goes before those without.
+  // Not where the entry's name says another kind than its list does ("FUNNY SLOPE", a cross there); and one without a name
+  // is a park, when there's nothing else left on the list, unless the resort has only the one.
+  const alone = entries.length === 1 && groups.length === 1;
   const fits = (/** @type {typeof groups[number]} */ g, /** @type {typeof entries[number]} */ e) =>
-    g.name ? g.kind === e.kind && g.kind !== null : true;
+    g.name
+      ? g.kind === e.kind && g.kind !== null && (!e.says.length || e.says.includes(g.kind))
+      : alone || alike(e.kind, "park");
   for (const g of [...left].sort((a, b) => Number(!a.name) - Number(!b.name))) {
     const theirs = [...free].filter((e) => fits(g, e));
     const rivals = [...left].filter((other) => other !== g && (other.name || !g.name));
     if (!theirs.length || rivals.some((other) => theirs.some((e) => fits(other, e)))) continue;
-    if (differ(theirs)) continue;
+    if (differ(theirs) || (!g.name && theirs.length < free.size)) continue;
     const parks = new Set(theirs.map((e) => [...e.own].sort().join(" ")));
-    if (parks.size === 1 && (!g.own.size || !theirs[0].own.size)) link(g, theirs);
+    if (parks.size === 1 && (!g.own.size || !theirs[0].own.size)) link(g, theirs, alone);
   }
 
   // Any of several, when all of them are open, or closed; one without a name can be any of the list's.
