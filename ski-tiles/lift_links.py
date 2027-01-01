@@ -29,6 +29,7 @@ measures the full ones: for trying the matching out, not for lengths.json on the
 
 import argparse
 import hashlib
+import heapq
 import itertools
 import json
 import math
@@ -245,6 +246,8 @@ def leading_number(name: str | None) -> str | None:
 
 # --- types ---------------------------------------------------------------------------------------------------
 
+OVERRIDES = Path(__file__).with_name("ski_overrides.json")
+
 # The details' lift types (liftradar-fetcher's LiftType) against OpenSkiData's.
 LIFT_TYPES = {
     "chairlift": {"chair_lift", "mixed_lift"},
@@ -393,6 +396,8 @@ def score(item: dict, feature: dict, kind: str) -> float | None:
                 at_stations = True
                 s += 0.8 - both / 250
         allowed = LIFT_TYPES.get(item.get("type"))
+        if allowed and feature.get("type") == "railway" and "railway" not in allowed:
+            return None  # a piece of track can have any lift's length (Sudelfeld's carpet "N Kinderland")
         if allowed and feature.get("type"):
             s += 0.1 if feature["type"] in allowed else -0.4
         geometry_ok = None
@@ -771,6 +776,65 @@ def join_funiculars(features: list[dict]) -> None:
                 linked.append(g)
 
 
+def along_track(tracks: list[dict], start: list, end: list) -> list[dict]:
+    """The pieces of track of the shortest way between two stations ([lon, lat]), a passing loop's second track too.
+    Empty when a station isn't at the end of a piece or the track between them has a gap."""
+    ends = [(f["c"][0], f["c"][-1]) for f in tracks]
+    at = [p for pair in ends for p in pair]  # piece i's ends are 2i and 2i + 1
+    joined = [
+        [(j, m) for j, q in enumerate(at) if j != i and (m := metres(p, q)) < TOUCH_M] + [(i ^ 1, line_metres(f["c"]))]
+        for i, p in enumerate(at)
+        for f in [tracks[i // 2]]
+    ]
+
+    def ways(station: list) -> list[float]:
+        """How far each end is from a station, along the track."""
+        far = [math.inf] * len(at)
+        todo = [(m, i) for i, p in enumerate(at) if (m := metres(station, p)) < AT_STATION_M]
+        for m, i in todo:
+            far[i] = m
+        heapq.heapify(todo)
+        while todo:
+            m, i = heapq.heappop(todo)
+            if m > far[i]:
+                continue
+            for j, step in joined[i]:
+                if m + step < far[j]:
+                    far[j] = m + step
+                    heapq.heappush(todo, (far[j], j))
+        return far
+
+    there, back = ways(start), ways(end)
+    shortest = min((a + b for a, b in zip(there, back, strict=True)), default=math.inf)
+    if shortest == math.inf:
+        return []
+    found = []
+    for i, f in enumerate(tracks):
+        a, b = 2 * i, 2 * i + 1
+        way = min(there[a] + back[b], there[b] + back[a]) + line_metres(f["c"])
+        if way <= shortest + LOOP_M:
+            found.append(f)
+    return found
+
+
+def link_railways(items: list[dict], features: list[dict], key: str, done: set[int], stations: dict) -> None:
+    """Link the railways whose `stations` ski_overrides.json has ({name in the list: [[lon, lat], [lon, lat]]}) to the
+    track between them: OpenStreetMap has it in dozens of pieces, nameless or of one name for several of the list's
+    sections (the Wengernalpbahn's two, 1.1.2027)."""
+    tracks = [f for f in features if f.get("type") == "railway" and not f.get("item")]
+    once = list({f.get("osm") or id(f): f for f in tracks}.values())  # it can be in several tiles
+    for a, item in enumerate(items):
+        if a in done or item["name"] not in stations:
+            continue
+        found = {f.get("osm") or id(f) for f in along_track(once, *stations[item["name"]])}
+        for f in tracks:
+            if (f.get("osm") or id(f)) in found and not f.get("item"):
+                f["item"] = f"{key}/{item['id']}"
+                done.add(a)
+    for name in stations.keys() - {items[a]["name"] for a in done}:
+        print(f"ski_overrides.json: railways {key} {name!r} isn't in its list, or has no track between its stations")
+
+
 def load_details(details_dir: Path) -> list[dict]:
     """The details files that list lifts and slopes: the others only have the resort's bottom and top."""
     files = (json.loads(p.read_text(encoding="utf-8")) for p in sorted(Path(details_dir).glob("*/*.details.json")))
@@ -785,6 +849,11 @@ def link(details_dir: Path, lifts: list[dict], runs: list[dict]) -> dict:
     files = load_details(details_dir)
     listed = {f"{details['country']}/{details['id']}" for details in files}
     done = {key: (set(), set()) for key in listed}  # the indexes of the linked lifts and slopes
+    railways = json.loads(OVERRIDES.read_text(encoding="utf-8")).get("railways", {})
+    for details in files:
+        key = f"{details['country']}/{details['id']}"
+        if key in railways:
+            link_railways(details["lifts"], lifts, key, done[key][0], railways[key])
     for neighbours in (False, True):
         for details in files:
             key = f"{details['country']}/{details['id']}"
@@ -817,6 +886,8 @@ def link(details_dir: Path, lifts: list[dict], runs: list[dict]) -> dict:
 
 PLAIN_FUNICULAR = {"", "funiculaire", "funicolare", "funicular"}  # a name's core when it only says that
 LISTED_SECTION = re.compile(r"\b(\d)\. ?(?:sektion|section|sezione)\b", re.IGNORECASE)
+AT_STATION_M = 250  # a railway's track ends within this of its station's point, which can be at the building
+LOOP_M = 50  # a passing loop's second track makes the way this much longer at most
 TOUCH_M = 25  # a piste's segments meet within this
 
 
@@ -1085,7 +1156,7 @@ def lengths(
 ) -> dict:
     """After `link`: the length of each linked lift and slope on the map, in metres (rounded to 10), as
     {"<country>/<id>": {"lifts": {item id: m}, "slopes": {...}}}: the sum of its lines (`item_lines`, or `lines`
-    when given), along the slope, a funicular's passing loop once. `measured`: id() of a line -> its length from the full geometry, before
+    when given), along the slope, a funicular's or railway's passing loop once. `measured`: id() of a line -> its length from the full geometry, before
     simplifying."""
     measured = measured or {}
     lines = lines if lines is not None else item_lines(details_dir, lifts, runs)
@@ -1154,10 +1225,10 @@ def of_most(fs: list[dict], field: str):
 
 
 def one_track(fs: list[dict]) -> list[dict]:
-    """A linked lift's lines without a funicular's second track at its passing loop: both its ends are on another."""
+    """A linked lift's lines without a funicular's or railway's second track at its passing loop: both its ends are on another."""
     kept: list[dict] = []
     for f in sorted(fs, key=lambda f: -line_metres(f["c"])):
-        if f.get("type") != "funicular" or not any(
+        if f.get("type") not in ("funicular", "railway") or not any(
             on_line(f["c"][0], g["c"]) and on_line(f["c"][-1], g["c"])
             for g in kept
             if line_metres(f["c"]) > TOUCH_M * 2
