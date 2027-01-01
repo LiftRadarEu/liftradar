@@ -11,22 +11,22 @@
     "format": "biome format --write && uvx ruff@0.17.3 format scripts ski-tiles"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.12",
     "@expo-google-fonts/inter": "0.4.3",
     "@maplibre/maplibre-gl-style-spec": "26.11.0",
     "@resvg/resvg-js": "2.6.2",
-    "@types/three": "0.187.0",
+    "@types/three": "0.188.0",
     "esbuild": "0.28.2",
-    "html-validate": "11.28.0",
+    "html-validate": "11.30.0",
     "json-schema-to-typescript": "16.0.0",
     "linkedom": "0.18.15",
-    "maplibre-gl": "6.22.0",
-    "typescript": "7.0.2",
-    "wrangler": "4.173.1"
+    "maplibre-gl": "6.23.1",
+    "typescript": "7.1.2",
+    "wrangler": "4.177.0"
   },
   "dependencies": {
-    "@cfworker/json-schema": "4.1.8",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@cfworker/json-schema": "4.2.0",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "zod": "4.6.7"
   }
 }
