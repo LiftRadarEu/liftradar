@@ -56,6 +56,22 @@ export function withLights(style) {
 }
 
 /**
+ * The areas mapped as lit whose piste's own lines are all mapped as not: the lines decide, being drawn where it goes, and
+ * the two contradict each other on a few (SkiWelt's Gampenkogelabfahrt II). A line that doesn't say contradicts nothing.
+ * @param {any[]} runs the ski-runs source's features, with `osmLit`: OpenStreetMap's own, true, false or undefined
+ */
+export function wronglyLit(runs) {
+  const key = ({ properties: p }) => p.item ?? (p.lr && p.name ? `${p.lr}|${p.name}` : null);
+  /** @type {Map<string, boolean>} */
+  const dark = new Map(); // by its piste: whether all its lines are
+  for (const f of runs) {
+    const piste = f.geometry.type === "LineString" && isPiste(f) ? key(f) : null;
+    if (piste) dark.set(piste, (dark.get(piste) ?? true) && f.osmLit === false);
+  }
+  return runs.filter((f) => f.geometry.type === "Polygon" && f.osmLit && dark.get(key(f)));
+}
+
+/**
  * Where the lamps are: halfway along each lit line, but not right beside another's, and in each lit area without one. Worked out here, as MapLibre cuts a
  * line at its tiles' edges and leaves some without.
  * @param {any[]} runs the ski-runs source's features

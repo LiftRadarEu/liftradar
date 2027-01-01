@@ -1155,7 +1155,8 @@ images, in a version of their own: `ski-style.json` has no place for either.
 
 A piste or snow park with lights has a yellow frame with a dark rim under its shape from zoom 13, and from 14 a lamp halfway
 along its line, or in its area (`assets/ski-lit.js`); lit ones side by side share one frame. It's lit where OpenStreetMap has its line or area so (an area also where most of its piste's lines in it are), or
-where the details file has the slope so (`lit`, `map_lit`), as often only one of the two is mapped. It doesn't say that
+where the details file has the slope so (`lit`, `map_lit`), as often only one of the two is mapped. An
+area mapped as lit whose piste's lines are all mapped as not isn't (`wronglyLit`; 9 on 1.1.2027). It doesn't say that
 it's open tonight.
 
 A click on a lift or piste (`skiPopup` in `ski-popup.js`), on the map of all resorts and on a resort's or an area's, says its status, or that it isn't known, and what the tiles have of it

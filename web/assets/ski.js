@@ -12,7 +12,7 @@ import { t } from "./i18n.js";
 import { SKI_LIFT_TYPES } from "./lifts.js";
 import { linkParks, sameName } from "./park-links.js";
 import { addArrows, withArrows } from "./ski-arrows.js";
-import { addLamp, LAMPS, lampPoints, withLights } from "./ski-lit.js";
+import { addLamp, LAMPS, lampPoints, withLights, wronglyLit } from "./ski-lit.js";
 import { isPark, isPiste } from "./ski-shapes.js";
 import { shapeThread } from "./ski-thread.js";
 import { addStripes, dimRoads, FROM_ZOOM, WIDE_HIT, wideStyle } from "./ski-wide.js";
@@ -198,6 +198,7 @@ function skiFeatures(tile, names) {
     runs.push({
       type: "Feature",
       id: run.osm,
+      osmLit: run.lit,
       geometry: run.c ? { type: "LineString", coordinates: run.c } : { type: "Polygon", coordinates: run.poly },
       properties: skiProperties({
         use,
@@ -588,6 +589,11 @@ function skiLayers(
       }
       if (key === "runs") {
         measure();
+        // But for what the resort says itself.
+        for (const f of wronglyLit(data.runs)) {
+          const slope = items.get(f.properties.item);
+          if (!(slope && "lit" in slope && slope.lit)) delete f.properties.lit;
+        }
         linkLists(new Set(list.filter(isPark).map((f) => f.properties.lr)));
       }
       draw(key);
