@@ -109,8 +109,9 @@ export function skiFacts(p) {
   const notes = [
     p.use === "downhill" && GROOMING[p.grooming],
     p.lit && t("Lit|a piste"),
-    p.heating && t("Heated seats"),
-    // Of chairs only, as on the resort pages: on a gondola the map's tag says nothing.
+    // As on the resort pages, heating only of lifts with seats and a bubble only of chairs: on a carpet or a gondola the
+    // map's tags say nothing.
+    p.heating && SEATED.includes(p.type) && t("Heated seats"),
     p.bubble && CHAIRS.includes(p.type) && t("Weather bubble"),
   ].filter(Boolean);
   const osm = values.length > before || notes.length > 0 || Boolean(!p.length_m && !p.map_length_m && p.osm_length_m);
