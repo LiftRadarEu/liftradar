@@ -669,13 +669,54 @@ def link_items(
                     f["item"] = item
 
 
+def funicular_lines(features: list[dict], key: str) -> list[list[dict]]:
+    """The resort's funicular lines not linked yet, those of one name that join up together: OSM often has a funicular
+    in pieces (track, tunnel, passing loop)."""
+    left = [f for f in features if f.get("lr") == key and f.get("type") == "funicular" and not f.get("item")]
+    groups = []
+    while left:
+        group = [left.pop()]
+        for f in group:
+            group += [g for g in left if g.get("name") == f.get("name") and meet(f["c"], g["c"])]
+            left = [g for g in left if not any(g is h for h in group)]
+        groups.append(group)
+    return groups
+
+
+def on_line(p: list, c: list) -> bool:
+    return any(to_segment(p, a, b) < TOUCH_M for a, b in itertools.pairwise(c))
+
+
+def meet(a: list, b: list) -> bool:
+    """Whether an end of one line is on the other: a passing loop's second track often joins halfway along."""
+    return any(on_line(p, b) for p in (a[0], a[-1])) or any(on_line(p, a) for p in (b[0], b[-1]))
+
+
+def link_plain_funicular(items: list[dict], features: list[dict], key: str, done: set[int]) -> None:
+    """Link a funicular the list names only as one ("FUNICULAIRE", "Standseilbahn") to the resort's longest, pieces
+    together: the name is no help, and fits a short lift at a village as well (Les Arcs' "Funiculaire 1", 210 m, not
+    the 2.7 km from Bourg-Saint-Maurice, 1.1.2027). Not when another is over half as long."""
+    mine = [a for a, i in enumerate(items) if i.get("type") == "funicular" and core(i["name"])[0] in PLAIN_FUNICULAR]
+    if len(mine) != 1:
+        return
+    groups = {}  # by length, each line once: it can be in several tiles
+    for group in funicular_lines(features, key):
+        once = {f.get("osm") or id(f): line_metres(f["c"]) for f in group}
+        groups[sum(once.values())] = group
+    longest, *others = sorted(groups, reverse=True) or [0]
+    if longest and (not others or others[0] <= longest / 2):
+        done.add(mine[0])
+        for f in groups[longest]:
+            f["item"] = f"{key}/{items[mine[0]]['id']}"
+
+
 def link_funicular(items: list[dict], features: list[dict], key: str, done: set[int]) -> None:
-    """Link a resort's only funicular to its line on the map when that's in pieces (track, tunnel, passing loop), each
-    too short to be it: Cairngorm's, in ten (26.12.2026). Only when all its funicular lines join up, none is linked and
-    one has its name (Leysin's "Le Bag" isn't the "SHMS Skytrain")."""
-    mine = [a for a, item in enumerate(items) if item.get("type") == "funicular"]
-    lines = [f for f in features if f.get("lr") == key and f.get("type") == "funicular"]
-    if len(mine) != 1 or mine[0] in done or not lines or any(f.get("item") for f in lines):
+    """Link a resort's only funicular not linked yet to its line on the map when that's in pieces (track, tunnel,
+    passing loop), each too short to be it: Cairngorm's, in ten (26.12.2026). Only when all its funicular lines left
+    join up and one has its name (Leysin's "Le Bag" isn't the "SHMS Skytrain")."""
+    mine = [a for a, item in enumerate(items) if item.get("type") == "funicular" and a not in done]
+    lines = [f for f in features if f.get("lr") == key and f.get("type") == "funicular" and not f.get("item")]
+    if len(mine) != 1 or not lines:
         return
     if max(name_similarity(items[mine[0]]["name"], f.get("name")) for f in lines) < 0.6:
         return
@@ -690,6 +731,44 @@ def link_funicular(items: list[dict], features: list[dict], key: str, done: set[
         done.add(mine[0])
         for f in lines:
             f["item"] = f"{key}/{items[mine[0]]['id']}"
+
+
+def link_funicular_sections(items: list[dict], features: list[dict], key: str, done: set[int]) -> None:
+    """Link a funicular's sections, numbered in the list ("1. Sektion Standseilbahn"), to lines of one name that only
+    their `ref` tells apart, from the bottom up: Parsenn's, both "Parsennbahn" in OSM, E1 and E2 (1.1.2027)."""
+    mine = {}
+    for a, item in enumerate(items):
+        section = LISTED_SECTION.search(item["name"])
+        if item.get("type") == "funicular" and a not in done and section:
+            mine[int(section.group(1))] = a
+    lines = [f for f in features if f.get("lr") == key and f.get("type") == "funicular" and not f.get("item")]
+    groups = defaultdict(list)
+    for f in lines:
+        groups[f.get("ref")].append(f)
+    if len(mine) < 2 or sorted(mine) != list(range(1, len(groups) + 1)) or None in groups:
+        return
+    if len({f.get("name") for f in lines}) > 1 or any(len(p) < 3 for f in lines for p in f["c"]):
+        return
+    upwards = sorted(groups.values(), key=lambda fs: min(p[2] for f in fs for p in f["c"]))
+    for section, fs in enumerate(upwards, 1):
+        done.add(mine[section])
+        for f in fs:
+            f["item"] = f"{key}/{items[mine[section]]['id']}"
+
+
+def join_funiculars(features: list[dict]) -> None:
+    """Give a linked funicular's `item` to its other pieces on the map: those of its name, and no other `ref`, that
+    meet it, one after another (Val d'Isère's Funival, 500 m of track linked and the 1.6 km tunnel after it not, 1.1.2027)."""
+    lines = [f for f in features if f.get("type") == "funicular" and f.get("name")]
+    linked = [f for f in lines if f.get("item")]
+    left = [f for f in lines if not f.get("item")]
+    for f in linked:  # grows
+        for g in left:
+            if (g["name"], g.get("lr")) != (f["name"], f.get("lr")) or g.get("item"):
+                continue
+            if g.get("ref", f.get("ref")) == f.get("ref", g.get("ref")) and meet(f["c"], g["c"]):
+                g["item"] = f["item"]
+                linked.append(g)
 
 
 def load_details(details_dir: Path) -> list[dict]:
@@ -709,8 +788,12 @@ def link(details_dir: Path, lifts: list[dict], runs: list[dict]) -> dict:
     for neighbours in (False, True):
         for details in files:
             key = f"{details['country']}/{details['id']}"
+            if not neighbours:
+                link_plain_funicular(details["lifts"], lifts, key, done[key][0])
             link_items(details["lifts"], lifts, "lifts", key, listed, neighbours, done[key][0])
             if not neighbours:
+                join_funiculars([f for f in lifts if f.get("lr") == key])
+                link_funicular_sections(details["lifts"], lifts, key, done[key][0])
                 link_funicular(details["lifts"], lifts, key, done[key][0])
         places = lift_places(files, lifts)
         for details in files:
@@ -732,6 +815,8 @@ def link(details_dir: Path, lifts: list[dict], runs: list[dict]) -> dict:
 
 # --- lengths -------------------------------------------------------------------------------------------------
 
+PLAIN_FUNICULAR = {"", "funiculaire", "funicolare", "funicular"}  # a name's core when it only says that
+LISTED_SECTION = re.compile(r"\b(\d)\. ?(?:sektion|section|sezione)\b", re.IGNORECASE)
 TOUCH_M = 25  # a piste's segments meet within this
 
 
@@ -1000,12 +1085,14 @@ def lengths(
 ) -> dict:
     """After `link`: the length of each linked lift and slope on the map, in metres (rounded to 10), as
     {"<country>/<id>": {"lifts": {item id: m}, "slopes": {...}}}: the sum of its lines (`item_lines`, or `lines`
-    when given), along the slope. `measured`: id() of a line -> its length from the full geometry, before
+    when given), along the slope, a funicular's passing loop once. `measured`: id() of a line -> its length from the full geometry, before
     simplifying."""
     measured = measured or {}
     lines = lines if lines is not None else item_lines(details_dir, lifts, runs)
     total = {
-        kind: {item: sum(measured.get(id(f)) or line_metres(f["c"]) for f in fs) for item, fs in found.items()}
+        kind: {
+            item: sum(measured.get(id(f)) or line_metres(f["c"]) for f in one_track(fs)) for item, fs in found.items()
+        }
         for kind, found in lines.items()
     }
     out = by_resort(total, lambda m: int(round(m, -1)) if m >= 10 else None)
@@ -1064,6 +1151,19 @@ def of_most(fs: list[dict], field: str):
         return None
     best = max(by_value, key=by_value.__getitem__)
     return best if by_value[best] > sum(by_value.values()) / 2 else None
+
+
+def one_track(fs: list[dict]) -> list[dict]:
+    """A linked lift's lines without a funicular's second track at its passing loop: both its ends are on another."""
+    kept: list[dict] = []
+    for f in sorted(fs, key=lambda f: -line_metres(f["c"])):
+        if f.get("type") != "funicular" or not any(
+            on_line(f["c"][0], g["c"]) and on_line(f["c"][-1], g["c"])
+            for g in kept
+            if line_metres(f["c"]) > TOUCH_M * 2
+        ):
+            kept.append(f)
+    return kept
 
 
 def item_ends(lines: dict, full: dict[int, list] | None = None) -> dict:
