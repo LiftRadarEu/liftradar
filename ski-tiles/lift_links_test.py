@@ -1,0 +1,32 @@
+"""Tests of lift_links.py's matching, on names from the resorts' lists and OpenStreetMap (`npm run check`):
+
+python3 ski-tiles/lift_links_test.py
+"""
+
+import unittest
+
+from lift_links import score
+
+
+class SameNumber(unittest.TestCase):
+    """A number on both sides, next to the names."""
+
+    def test_name_of_only_a_lift_type(self):
+        item = {"name": "D9 3S-Bahn", "ref": None, "type": "gondola", "length_m": 3642}
+        line = {"name": "3S Bahn", "ref": "D9", "type": "cable_car", "c": [[12.34695, 47.38924], [12.38056, 47.3656]]}
+        self.assertIsNotNone(score(item, line, "lifts"))
+        self.assertIsNone(score(item, {**line, "ref": "D8"}, "lifts"))
+
+    def test_another_section(self):
+        item = {"name": "2 Hoadl I", "ref": None, "difficulty": "intermediate"}
+        line = {"name": "Hoadl II", "ref": "2", "difficulty": "intermediate"}
+        self.assertIsNone(score(item, line, "slopes"))
+        self.assertIsNotNone(score(item, {**line, "name": "Hoadl I"}, "slopes"))
+
+    def test_unrelated_names(self):
+        item = {"name": "D9 3S-Bahn", "ref": None, "type": "gondola"}
+        self.assertIsNone(score(item, {"name": "Fleckalmbahn", "ref": "D9", "type": "gondola"}, "lifts"))
+
+
+if __name__ == "__main__":
+    unittest.main()

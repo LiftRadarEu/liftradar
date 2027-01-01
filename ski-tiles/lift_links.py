@@ -346,10 +346,13 @@ def score(item: dict, feature: dict, kind: str) -> float | None:
         # A number its name starts with, unless OSM gives the line its own: that one is checked above ("6 KSB
         # Holzalm Berg zu Tal", Hochfügen's slopes 2 and 3, start with the chairlift's seats).
         return None
-    mine = core(item["name"])[0]
-    if ref and core(feature.get("name"))[0] and mine and mine not in COLOURS and names < 0.3:
+    (mine, numeral), (other, their_numeral) = core(item["name"]), core(feature.get("name"))
+    same = mine == other and same_numeral(numeral, their_numeral)
+    if ref and mine and other and not same and mine not in COLOURS and names < 0.3:
         # Same number, unrelated names: often a neighbour's slope with the same numbering. A name that is only the
-        # slope's colour ("35 - Rot", Pitztal: "Family Cross" in OSM) names nothing to compare.
+        # slope's colour ("35 - Rot", Pitztal: "Family Cross" in OSM) names nothing to compare. One left with only a
+        # lift type's digits has no similarity even to itself (KitzSki's "D9 3S-Bahn", "3S Bahn" in OSM), so the same
+        # words keep the number, unless their section differs (Axamer Lizum's "2 Hoadl I" isn't "Hoadl II").
         ref = False
     s = names + (0.6 if ref else 0)
 
