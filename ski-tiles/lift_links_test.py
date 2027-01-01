@@ -3,9 +3,22 @@
 python3 ski-tiles/lift_links_test.py
 """
 
+import json
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from lift_links import link_items, name_similarity, score
+from lift_links import (
+    join_funiculars,
+    line_metres,
+    link,
+    link_funicular,
+    link_items,
+    link_plain_funicular,
+    name_similarity,
+    one_track,
+    score,
+)
 
 
 class SameNumber(unittest.TestCase):
@@ -87,6 +100,75 @@ class Namesakes(unittest.TestCase):
             ]
             link_items(items, runs[::order], "slopes", "fr/queyras", {"fr/queyras"}, False, set())
             self.assertEqual([f["item"] for f in runs], [f"fr/queyras/{i}" for i in range(12)])
+
+
+class Funiculars(unittest.TestCase):
+    """Funiculars OSM has in pieces, one line for the track and another for the tunnel (1.1.2027)."""
+
+    def line(self, name, c, lr="fr/val-d-isere", **more):
+        return {"name": name, "type": "funicular", "lr": lr, "osm": f"way/{name}{c[0]}", "c": c, **more}
+
+    def link(self, items, lines):
+        with TemporaryDirectory() as folder:
+            file = Path(folder, "fr", "val-d-isere.details.json")
+            file.parent.mkdir()
+            file.write_text(json.dumps({"country": "fr", "id": "val-d-isere", "lifts": items, "slopes": []}))
+            return link(Path(folder), lines, [])
+
+    def test_the_tunnel_after_the_track(self):
+        """Val d'Isère's Funival: the track below is its own match, the tunnel had no status."""
+        item = {"id": "5411", "name": "FUNIVAL", "ref": None, "type": "funicular", "status": "open"}
+        track = self.line("Funival", [[6.96425, 45.45914, 1799], [6.9609, 45.45535, 1930]], duration=60)
+        tunnel = self.line("Funival", [[6.9609, 45.45535, 1930], [6.95013, 45.4432, 2691]], tunnel=True)
+        lines = [dict(tunnel), tunnel, track]  # the tunnel in two tiles
+        counts = self.link([item], lines)
+        self.assertEqual(counts["lifts"], [1, 1])
+        self.assertEqual({f.get("item") for f in lines}, {"fr/val-d-isere/5411"})
+
+    def test_another_funicular_beside(self):
+        """St. Moritz's two sections meet at Chantarella; a line of the same name elsewhere isn't a piece either."""
+        upper = self.line("Chantarella–Corviglia", [[9.835, 46.501], [9.819, 46.507]], item="upper")
+        lower = self.line("St.Moritz-Chantarella", [[9.838, 46.498], [9.835, 46.501]])
+        away = self.line("Chantarella–Corviglia", [[9.85, 46.501], [9.86, 46.507]])
+        join_funiculars([upper, lower, away])
+        self.assertNotIn("item", lower)
+        self.assertNotIn("item", away)
+
+    def test_only_called_funicular(self):
+        """Les Arcs: the long one from the valley, not a short lift that is "Funiculaire 1" in OSM."""
+        items = [{"id": "3862", "name": "FUNICULAIRE", "ref": None, "type": "funicular", "status": "open"}]
+        short = self.line("Funiculaire 1", [[6.77982, 45.60441], [6.78245, 45.60401]])
+        long = self.line("Funiculaire Les Arcs' Express", [[6.7743, 45.61395], [6.79501, 45.59735]])
+        self.assertEqual(self.link(items, [short, long])["lifts"], [1, 1])
+        self.assertEqual((long.get("item"), short.get("item")), ("fr/val-d-isere/3862", None))
+        # Two about as long: neither.
+        twin = self.line("Funiculaire 2", [[6.8, 45.61395], [6.82, 45.59735]])
+        del long["item"]
+        link_plain_funicular(items, [long, twin], "fr/val-d-isere", set())
+        self.assertNotIn("item", long)
+
+    def test_the_only_one_left(self):
+        """Val Gardena lists two: with the other linked, all the pieces left are Raschötz's."""
+        items = [
+            {"id": "a", "name": "Gherdeina Ronda", "ref": None, "type": "funicular"},
+            {"id": "b", "name": "Raschötz", "ref": None, "type": "funicular"},
+        ]
+        ronda = self.line("Gardena Ronda Express", [[11.7368, 46.5656], [11.7314, 46.5573]], item="fr/val-d-isere/a")
+        pieces = [
+            self.line("Raschötz", [[11.6722, 46.578], [11.6736, 46.5819]]),
+            self.line("Raschötz", [[11.6736, 46.5819], [11.6794, 46.5979]]),
+        ]
+        link_funicular(items, [ronda, *pieces], "fr/val-d-isere", {0})
+        self.assertEqual([f.get("item") for f in pieces], ["fr/val-d-isere/b"] * 2)
+
+    def test_passing_loop_measured_once(self):
+        main = self.line("Perce-Neige", [[6.9, 45.45], [6.9, 45.48]])
+        loop = self.line("Perce-Neige", [[6.9, 45.465], [6.9001, 45.4655], [6.9, 45.466]], item="x")
+        after = self.line("Perce-Neige", [[6.9, 45.48], [6.9, 45.481]])
+        join_funiculars([main, loop, after])
+        self.assertEqual({f.get("item") for f in (main, loop, after)}, {"x"})
+        self.assertEqual(one_track([loop, after, main]), [main, after])
+        self.assertGreater(line_metres(loop["c"]), 100)
 
 
 if __name__ == "__main__":

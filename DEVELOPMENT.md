@@ -946,7 +946,10 @@ lifts linked around Zermatt and Les 2 Alpes, 11 changed, Zermatt's and Les 2 Alp
 415 lifts and 43 of LTS's 48 match so (3.12.2026; by name alone 377 and 37), and the misses are mostly lifts whose
 points the fetcher left out as wrong. A lift with names in several languages ("Eagle 1, Iolaire 1") is compared by each of
 them too, unless the numbers differ, and a resort's only funicular takes all its pieces on the map when they join up and
-one has its name (both since 26.12.2026: 69 more lifts, in 18 resorts, none lost). A lift's code is
+one has its name (both since 26.12.2026: 69 more lifts, in 18 resorts, none lost). Since 1.1.2027 a funicular's other
+pieces take its item too, those of the same name that meet it (Val d'Isère's Funival: the track was linked, its tunnel
+not; 14 resorts had one linked in part), and one the list only calls "FUNICULAIRE" or "Standseilbahn" is the resort's
+longest (Les Arcs, Les 2 Alpes, Seefeld). A passing loop's second track isn't counted in its length. A lift's code is
 the same with a hyphen or a name after it: "BX-1" is "BX1", "K1 - Koljevka" is "K1". A resort's
 own lines go to its own list first, and a neighbour's list (SkiWelt's map also shows KitzSki's lifts, without a
 status) gets only those left unlinked, and only its items with a known status. A slope's OSM segments with one name
