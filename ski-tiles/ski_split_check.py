@@ -35,7 +35,8 @@ FEW = 3
 
 def load_lifts(ski: Path) -> tuple[dict, list]:
     """OpenSkiData's areas (by OSM id, else name) and lifts, once each, from the tiles."""
-    extra = json.loads(EXTRA_RAILWAYS.read_text(encoding="utf-8"))["features"]
+    # ski-assign.yml runs this beside an older version's files too, which can lack this one.
+    extra = json.loads(EXTRA_RAILWAYS.read_text(encoding="utf-8"))["features"] if EXTRA_RAILWAYS.exists() else []
     fixed = {(f["properties"]["resort"], f["properties"]["name"]) for f in extra}
     areas, lifts, seen = {}, [], set()
     for path in sorted((ski / "v1" / "10").glob("*/*.json")):
