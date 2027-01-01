@@ -9,6 +9,7 @@ import { loadIndex, resortKey, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
+import { linkParks, sameName } from "./park-links.js";
 import { addArrows, withArrows } from "./ski-arrows.js";
 import { addLamp, LAMPS, lampPoints, withLights } from "./ski-lit.js";
 import { isPark, isPiste } from "./ski-shapes.js";
@@ -217,6 +218,8 @@ function skiFeatures(tile, names) {
         lr: run.lr,
         item: run.item,
         sled: use === "sled" ? run.sled : null,
+        // A park's pieces share it, to be marked together (ski-mark.js).
+        park: use === "snow_park" && run.name ? `${run.lr ?? ""}/${run.name}` : null,
         tunnel: run.tunnel,
         shared: run.shared,
         grooming: run.grooming,
@@ -360,7 +363,7 @@ function skiLayers(
     // The one marked (resort-map.js) has its own.
     const marked = ({ properties: p }) => {
       const key = map.getGlobalState().marked;
-      return key && [p.item, p.sled, p.way].includes(key);
+      return key && [p.item, p.sled, p.park, p.way].includes(key);
     };
     const name = ({ properties: p }) => el("b", {}, p.name || p.ref || p.kind);
     const label = tips === "hover" ? name : skiLabel;
@@ -426,13 +429,19 @@ function skiLayers(
   /** @type {Map<string, SledRun>} */
   const sledRuns = new Map(); // "<country>/<id>/<name>"
   const withStates = new Set(); // the resorts whose details are loaded
+  /** @type {Map<string, Resort>} */
+  const parkLists = new Map(); // the resorts' files that list snow parks
+  /** @type {WeakMap<any, string>} */
+  const parkStates = new WeakMap(); // a park's feature -> its status there
   const asked = new Set();
   const restyle = (f) => {
     const p = f.properties;
     const sled = sledRuns.get(p.sled);
     const state =
       (sled?.status === "unknown" ? null : sled?.status) ??
+      (parkStates.get(f) === "unknown" ? null : parkStates.get(f)) ??
       states.get(p.item) ??
+      parkStates.get(f) ??
       (withStates.has(p.lr) ? "unknown" : null);
     if (state) p.state = state;
     else delete p.state;
@@ -482,21 +491,77 @@ function skiLayers(
     }
   };
 
-  const askedSled = new Set();
+  // The tiles a resort's parks can be in: those of its outline, and a little round it.
+  /** @type {Map<string, string[]>} */
+  const tilesOf = new Map();
+  const resortTiles = (/** @type {string} */ resort) => {
+    const known = tilesOf.get(resort);
+    if (known) return known;
+    const area = ski.resorts.get(resort);
+    const paths = [];
+    if (area) {
+      const box = geometryBounds(area.geometry);
+      const pad = 0.01;
+      const [x0, y0] = tileOf([box.getWest() - pad, box.getNorth() + pad]);
+      const [x1, y1] = tileOf([box.getEast() + pad, box.getSouth() - pad]);
+      for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) paths.push(`${x}/${y}`);
+    }
+    tilesOf.set(resort, paths);
+    return paths;
+  };
+  const arrived = new Set(); // the tiles that have loaded, or aren't there
+  // Whether all its parks are in: until then they're told only by name, as "the only one" may not be.
+  const complete = (/** @type {string} */ resort) => {
+    const paths = resortTiles(resort);
+    return paths.length > 0 && paths.every((path) => arrived.has(path));
+  };
+
+  // The snow parks' statuses by their resort's list, for its popup too (`parks`): the entries that are this one, where
+  // that says more than its name, or all of them where it isn't clear which is.
+  const linkLists = (/** @type {Iterable<string>} */ resorts) => {
+    for (const resort of resorts) {
+      const report = parkLists.get(resort);
+      if (!report) continue;
+      const list = report.snow_parks ?? [];
+      const shapes = data.runs.filter((f) => isPark(f) && f.properties.lr === resort);
+      const links = linkParks(list, shapes, [report.name, ...(report.aliases ?? [])], complete(resort));
+      for (const f of shapes) {
+        const link = links.get(f);
+        parkStates.set(f, link?.status ?? "unknown");
+        const own = link?.entries.length === 1 && sameName(link.entries[0].name, f.properties.name ?? "");
+        const told = own ? [] : (link?.entries ?? list);
+        if (told.length) f.properties.parks = JSON.stringify(told.map(({ name, status }) => [name, status]));
+        else delete f.properties.parks;
+        restyle(f);
+      }
+    }
+  };
+
+  // The resorts' own files, for their sledge runs and snow parks.
+  const askedReports = new Set();
   /** @param {SkiTile} tile */
-  const loadSled = (tile) => {
+  const loadReports = (tile) => {
     for (const run of tile.runs) {
-      const resort = run.sled?.split("/").slice(0, 2).join("/");
-      if (!resort || askedSled.has(resort)) continue;
-      askedSled.add(resort);
+      const park = run.uses?.includes("snow_park") && !run.uses.includes("downhill");
+      const resort = run.sled?.split("/").slice(0, 2).join("/") ?? (park ? run.lr : null);
+      if (!resort || askedReports.has(resort)) continue;
+      askedReports.add(resort);
       fetch(`/json/${resort}.json`, { cache: "no-cache" })
         .then((response) => (response.ok ? /** @type {Promise<Resort>} */ (response.json()) : null))
         .then((report) => {
           for (const sled of report?.sled_runs ?? []) sledRuns.set(`${resort}/${sled.name}`, sled);
+          const parks = Boolean(report?.snow_parks?.length);
+          if (!report || (!parks && !report.sled_runs?.length)) return;
+          if (parks) {
+            parkLists.set(resort, report);
+            linkLists([resort]);
+            loadRest();
+          }
           data.runs.forEach(restyle);
           draw("runs");
+          if (parks) onStates?.();
         })
-        .catch(() => askedSled.delete(resort));
+        .catch(() => askedReports.delete(resort));
     }
   };
 
@@ -519,7 +584,7 @@ function skiLayers(
 
   const add = (tile) => {
     loadStates(tile);
-    loadSled(tile);
+    loadReports(tile);
     for (const [key, list] of Object.entries(skiFeatures(tile, names))) {
       for (const f of list) {
         // A line crossing tiles is in each of them, whole. Its OSM id alone isn't enough:
@@ -531,8 +596,41 @@ function skiLayers(
         restyle(f);
         data[key].push(f);
       }
-      if (key === "runs") measure();
+      if (key === "runs") {
+        measure();
+        linkLists(new Set(list.filter(isPark).map((f) => f.properties.lr)));
+      }
       draw(key);
+    }
+  };
+  /** @param {string} path a tile's @param {boolean} [seen] whether the view has it, rather than only a resort in it */
+  const loadTile = (path, seen = true) => {
+    if (seen) inView.add(path);
+    if (loaded.has(path)) return null;
+    loaded.add(path);
+    // 404: nothing there.
+    return fetch(`${SKI_URL}/10/${path}.json?b=${ski.build}`)
+      .then((response) => (response.ok ? /** @type {Promise<SkiTile>} */ (response.json()) : null))
+      .then((tile) => {
+        arrived.add(path);
+        if (tile) add(tile);
+        const ready = [...parkLists.keys()].filter((resort) => resortTiles(resort).includes(path));
+        if (!ready.length) return;
+        linkLists(ready);
+        draw("runs");
+      })
+      .catch(() => {
+        arrived.delete(path);
+        loaded.delete(path);
+      });
+  };
+  // The other tiles of the resorts with parks in the view's, for their parks: not those of the resorts that come with them.
+  const inView = new Set();
+  const loadRest = () => {
+    if (within) return; // all at once, and only those
+    for (const resort of parkLists.keys()) {
+      const paths = resortTiles(resort);
+      if (paths.length <= 4 && paths.some((path) => inView.has(path))) for (const path of paths) loadTile(path, false);
     }
   };
   const update = () => {
@@ -544,18 +642,11 @@ function skiLayers(
     if (!within && (x1 - x0 + 1) * (y1 - y0 + 1) > 16) return fetches;
     for (let x = x0; x <= x1; x++) {
       for (let y = y0; y <= y1; y++) {
-        const path = `${x}/${y}`;
-        if (loaded.has(path)) continue;
-        loaded.add(path);
-        // 404: nothing there.
-        fetches.push(
-          fetch(`${SKI_URL}/10/${path}.json?b=${ski.build}`)
-            .then((response) => (response.ok ? /** @type {Promise<SkiTile>} */ (response.json()) : null))
-            .then((tile) => tile && add(tile))
-            .catch(() => loaded.delete(path)),
-        );
+        const fetching = loadTile(`${x}/${y}`);
+        if (fetching) fetches.push(fetching);
       }
     }
+    loadRest();
     return fetches;
   };
   map.on("moveend", update);

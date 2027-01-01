@@ -248,6 +248,7 @@ h2 {
     order: 1;
   }
   .layout #breakdown,
+  .layout #snowparks,
   .layout #sledging,
   .map-box {
     order: 2;
@@ -1141,6 +1142,16 @@ td .moon {
   margin: 0;
   font-size: 1rem;
   font-weight: 600;
+}
+.park-row {
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+.parks > h2 + .park-row {
+  border-top: 0;
+}
+.parks > .park-row:last-child {
+  padding-bottom: 0;
 }
 .run-facts {
   color: var(--muted);

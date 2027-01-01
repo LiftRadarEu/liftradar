@@ -340,6 +340,10 @@
     "en": "a7f7ae23"
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Cada estación es un punto, que marca el dominio, no una estación de remonte. Su región es aquella en la que está ese punto, así que un dominio que cruza una frontera figura en uno de los lados.",
+  "about-snow-parks": {
+    "text": "<b>Los snowparks</b>, las fun slopes y los circuitos de skicross o boardercross no cuentan como pistas, salvo que la estación los incluya como tales. Cuando su fuente los enumera, su página también, y el mapa muestra el estado de los que encontramos allí por el nombre.",
+    "en": "4bf8285b"
+  },
   "about-map-outlines": {
     "text": "En el mapa, el contorno y el marcador de una estación salen de sus remontes y pistas en OpenSkiData, que se reconstruye cada semana: el marcador está en el punto de la estación cuando cae dentro de su dominio y, si no, en la estación inferior más cercana. Casi todas las estaciones tienen contorno; las pocas restantes son solo un marcador. Donde estaciones vecinas comparten un dominio conectado, la división entre ellas es aproximada. Al acercarse, el mapa muestra las pistas, los remontes y los snowparks. Las iluminadas tienen un marco amarillo, lo que no significa que estén abiertas esta noche.",
     "en": "08f818d4"
@@ -380,6 +384,10 @@
   "Ski touring route": "Itinerario de esquí de travesía",
   "Sledding run": "Pista de trineo",
   "Snowpark": "Snowpark",
+  "Snowparks": "Snowparks",
+  "Fun slope": "Fun slope",
+  "Ski or boarder cross": "Skicross o boardercross",
+  "On the resort's list": "En la lista de la estación",
   "With lights": "Con iluminación",
   "Map data sources": "Fuentes de los datos del mapa",
   "Close": "Cerrar",

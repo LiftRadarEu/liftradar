@@ -64,6 +64,27 @@
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
+/* A snow park's entries on its resort's list. */
+.popup .listed {
+  margin-top: 12px;
+  font-size: 0.82rem;
+}
+.popup .listed > div:not(.label) {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.popup .listed b {
+  flex: none;
+  color: var(--muted);
+  font-weight: 600;
+}
+.popup .listed b[data-status="open"] {
+  color: var(--open);
+}
+.popup .listed b[data-status="closed"] {
+  color: var(--closed);
+}
 .popup .sub {
   color: var(--muted);
   font-size: 0.78rem;

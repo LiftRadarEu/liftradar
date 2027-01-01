@@ -335,6 +335,10 @@
     "en": "a7f7ae23"
   },
   "Each resort is one point, which marks the area, not a lift station. Its region is the one that point lies in, so an area spanning a border is listed under one side.": "Ogni stazione è un punto, che indica l'area e non una stazione di impianto. La sua regione è quella in cui si trova il punto, quindi un'area a cavallo di un confine è elencata da una sola parte.",
+  "about-snow-parks": {
+    "text": "<b>Gli snowpark</b>, le fun slope e i percorsi di skicross o boardercross non contano come piste, a meno che il comprensorio non li elenchi come tali. Dove la sua fonte li elenca, lo fa anche la sua pagina, e la mappa mostra lo stato di quelli che vi troviamo in base al nome.",
+    "en": "4bf8285b"
+  },
   "about-map-outlines": {
     "text": "Sulla mappa, il contorno e l’indicatore di una località vengono dai suoi impianti e dalle sue piste in OpenSkiData, ricostruiti ogni settimana: l’indicatore è nel punto della località quando questo è nel comprensorio, altrimenti alla stazione a valle più vicina. Quasi tutte le località hanno un contorno; le poche altre solo un indicatore. Dove località vicine condividono un comprensorio collegato, la divisione tra loro è approssimativa. Ingrandendo, la mappa mostra le piste, gli impianti e gli snowpark. Quelle illuminate hanno una cornice gialla, il che non significa che siano aperte stasera.",
     "en": "08f818d4"
@@ -375,6 +379,10 @@
   "Ski touring route": "Itinerario scialpinistico",
   "Sledding run": "Pista da slittino",
   "Snowpark": "Snowpark",
+  "Snowparks": "Snowpark",
+  "Fun slope": "Fun slope",
+  "Ski or boarder cross": "Skicross o boardercross",
+  "On the resort's list": "Nell'elenco del comprensorio",
   "With lights": "Con illuminazione",
   "Map data sources": "Fonti dei dati della mappa",
   "Close": "Chiudi",

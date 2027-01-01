@@ -195,6 +195,19 @@ export type To2 = (string | null)
  */
 export type Checked2 = (string | null)
 /**
+ * Experimental, may change without notice: the snow parks, fun slopes and ski or boarder crosses the resort's source lists; not counted in `slopes`, but for the few it also lists as slopes. Null when we don't know
+ */
+export type SnowParks = (SnowPark[] | null)
+export type Name3 = string
+/**
+ * cross: a ski or boarder cross; null when the source doesn't say what it is
+ */
+export type Kind2 = (("park" | "fun_slope" | "cross") | null)
+/**
+ * unknown when the source doesn't say
+ */
+export type Status2 = ("open" | "closed" | "unknown")
+/**
  * The slopes it names, as the details file's `slopes` name them where it lists them, else as its site does. There may be more; empty when it names only the lifts
  */
 export type Slopes = string[]
@@ -264,6 +277,7 @@ season: (Season | null)
  */
 hours: (Hours | null)
 sled_runs: SledRuns
+snow_parks: SnowParks
 /**
  * Experimental, may change without notice: where the resort says its night skiing is; null when it doesn't say or we don't know. Other slopes with lights: `lit` and `map_lit` in the details file
  */
@@ -392,6 +406,14 @@ varies: Varies1
 report_day: ReportDay1
 from: From2
 to: To2
+}
+/**
+ * A snow park, a fun slope, or a ski or boarder cross.
+ */
+export interface SnowPark {
+name: Name3
+kind: Kind2
+status: Status2
 }
 /**
  * Where the resort says its night skiing is. When: the evening sessions of `hours`.

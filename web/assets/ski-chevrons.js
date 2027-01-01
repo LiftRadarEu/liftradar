@@ -12,7 +12,7 @@ const THICK_M = [8, 20];
 const [BACK, OUT] = [0.62, 0.78]; // the arms' direction: back along the piste, out to its sides
 
 // What the style and the marked one's layers (ski-mark.js) read of a shape: no more, as there are many chevrons.
-const LOOK = ["use", "difficulty", "conv", "lr", "state", "item", "sled", "way"];
+const LOOK = ["use", "difficulty", "conv", "lr", "state", "item", "sled", "park", "way"];
 
 /** @typedef {[number, number]} XY metres east and north of a corner of the map */
 

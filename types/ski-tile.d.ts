@@ -126,7 +126,7 @@ osm?: string
  */
 lr?: string
 /**
- * Experimental: the lift or slope in a resort's details file (json/<country>/<id>.details.json) that this is, as <country>/<id>/<item id>, for its status. Matched by name and number, so it can be wrong or missing (ski-tiles/lift_links.py).
+ * Experimental: the lift or slope in a resort's details file (json/<country>/<id>.details.json) that this is, as <country>/<id>/<item id>, for its status. Matched by name and number, and a run that is an area also by the line along it, so it can be wrong or missing (ski-tiles/lift_links.py).
  */
 item?: string
 /**
