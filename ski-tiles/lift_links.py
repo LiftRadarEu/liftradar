@@ -817,6 +817,11 @@ def along_track(tracks: list[dict], start: list, end: list) -> list[dict]:
     return found
 
 
+def warn(text: str) -> None:
+    """A warning at the top of the workflow's run on GitHub, not only in its log."""
+    print(f"::warning::{text}")
+
+
 def link_railways(items: list[dict], features: list[dict], key: str, done: set[int], stations: dict) -> None:
     """Link the railways whose `stations` ski_overrides.json has ({name in the list: [[lon, lat], [lon, lat]]}) to the
     track between them: OpenStreetMap has it in dozens of pieces, nameless or of one name for several of the list's
@@ -832,7 +837,34 @@ def link_railways(items: list[dict], features: list[dict], key: str, done: set[i
                 f["item"] = f"{key}/{item['id']}"
                 done.add(a)
     for name in stations.keys() - {items[a]["name"] for a in done}:
-        print(f"ski_overrides.json: railways {key} {name!r} isn't in its list, or has no track between its stations")
+        warn(
+            f"{key}: the railway {name!r} of ski_overrides.json has no status on the map: "
+            f"renamed in the resort's list? Or no track between its stations. {unlinked(items, done)}"
+        )
+
+
+def unlinked(items: list[dict], done: set[int]) -> str:
+    """The list's railways without a track, for a warning: the renamed one is among them."""
+    left = [i["name"] for a, i in enumerate(items) if a not in done and "railway" in LIFT_TYPES.get(i.get("type"), ())]
+    return f"In the list, without a track so far: {', '.join(map(repr, left)) or 'none'}"
+
+
+def check_railways(details_dir: Path, added: list[tuple[str, dict]], stations: dict) -> None:
+    """Warn of a railway we know by its name in the resort's list that got no item: the list has another name now.
+    `added`: (resort, lift) of extra_railways.geojson's. Of `stations` (ski_overrides.json's railways), link_railways
+    warns itself, but for a resort without a list."""
+    lists = {f"{d['country']}/{d['id']}": d["lifts"] for d in load_details(details_dir)}
+    linked = {lift["item"] for _, lift in added if lift.get("item")}
+    for key, lift in added:
+        if not lift.get("item"):
+            items = lists.get(key, [])
+            done = {a for a, i in enumerate(items) if f"{key}/{i['id']}" in linked}
+            warn(
+                f"{key}: the railway {lift['name']!r} of extra_railways.geojson has no status on the map: "
+                f"renamed in the resort's list? {unlinked(items, done)}"
+            )
+    for key in sorted(stations.keys() - lists.keys()):
+        warn(f"{key}: no list of lifts, so the railways ski_overrides.json has of it have no status on the map")
 
 
 def load_details(details_dir: Path) -> list[dict]:

@@ -256,11 +256,16 @@ function skiFeatures(tile, names) {
     const down = from !== undefined && to !== undefined && from > to;
     const line = { type: "LineString", coordinates: down ? lift.c.toReversed() : lift.c };
     lifts.push({ type: "Feature", id: lift.osm, geometry: line, properties });
-    // A station at each end: the style draws the top one only when the lift's status is known.
-    const start = { type: "Point", coordinates: lift.c[0] };
-    stations.push({ type: "Feature", id: lift.osm, geometry: start, properties: { ...properties } });
-    const top = { type: "Point", coordinates: lift.c.at(-1) };
-    stations.push({ type: "Feature", id: lift.osm, geometry: top, properties: { ...properties, top: true } });
+    // A station at each end, but where a railway's next piece goes on: the style draws the top one only when the
+    // lift's status is known.
+    if (!lift.joined?.includes("start")) {
+      const start = { type: "Point", coordinates: lift.c[0] };
+      stations.push({ type: "Feature", id: lift.osm, geometry: start, properties: { ...properties } });
+    }
+    if (!lift.joined?.includes("end")) {
+      const top = { type: "Point", coordinates: lift.c.at(-1) };
+      stations.push({ type: "Feature", id: lift.osm, geometry: top, properties: { ...properties, top: true } });
+    }
   }
   return { runs, lifts, stations };
 }

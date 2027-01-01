@@ -3,13 +3,16 @@
 python3 ski-tiles/lift_links_test.py
 """
 
+import io
 import json
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from lift_links import (
     along_track,
+    check_railways,
     join_funiculars,
     line_metres,
     link,
@@ -269,6 +272,27 @@ class Railways(unittest.TestCase):
         self.assertEqual((again["item"], done), ("ch/a/up", {0, 1}))
         # The passing loop isn't counted twice.
         self.assertEqual(len(one_track(self.tracks[:4])), 3)
+
+    def test_renamed(self):
+        """A railway whose name in the list changed is warned of, with the names it could have now."""
+        self.items[0]["name"] = "Upwards"
+        out = io.StringIO()
+        with redirect_stdout(out):
+            link_railways(self.items, self.tracks, "ch/a", set(), self.stations)
+        self.assertRegex(out.getvalue(), r"^::warning::ch/a: the railway 'Up' .*'Upwards'\n$")
+
+    def test_added_renamed(self):
+        """Also one of extra_railways.geojson's, and a resort whose list is gone; not those that are linked."""
+        out = io.StringIO()
+        with TemporaryDirectory() as folder, redirect_stdout(out):
+            (Path(folder) / "ch").mkdir()
+            details = {"country": "ch", "id": "a", "lifts": self.items, "slopes": []}
+            (Path(folder) / "ch" / "a.details.json").write_text(json.dumps(details), encoding="utf-8")
+            added = [("ch/a", {"name": "Up", "item": "ch/a/up"}), ("ch/a", {"name": "Old"})]
+            check_railways(Path(folder), added, {"ch/a": {}, "ch/b": {}})
+        first, second = out.getvalue().splitlines()
+        self.assertRegex(first, r"^::warning::ch/a: the railway 'Old' .*so far: 'Down'$")
+        self.assertRegex(second, r"^::warning::ch/b: no list")
 
     def test_a_gap(self):
         """With a piece missing, or a station away from the track, nothing is a guess."""
