@@ -35,9 +35,10 @@ import math
 import re
 import sys
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 from pathlib import Path
+from statistics import median
 
 NEARBY_KM = 4
 
@@ -131,11 +132,28 @@ def same_numeral(a: str | None, b: str | None) -> bool:
     return not (a and b) or arabic.get(a, a) == arabic.get(b, b)
 
 
+LETTER_CODE = re.compile(r"^\s*[A-Za-z]{1,2}\d{1,3}[.)]?\s+(?=\S)")  # the code before a name: "B3 12er Express"
+
+
 def bare_name(name: str | None) -> str:
     """A name made only of generic words, as it's written ("12er-Bahn", "12-er Bahn": "12erbahn"), when it has a
-    number: the number tells two such lifts apart. Empty for any other name."""
-    s = re.sub(r"[^a-z0-9]", "", fold(name))
+    number: the number tells two such lifts apart. Its code isn't part of it ("B3 12er Express", Saalbach's). Empty for any
+    other name."""
+    s = re.sub(r"[^a-z0-9]", "", fold(LETTER_CODE.sub("", name or "")))
     return s if not core(name)[0] and re.search(r"\d", s) and re.search(r"[a-z]{4}", s) else ""
+
+
+def letter_codes(name: str | None, refs: set[str]) -> set[str]:
+    """A lift's codes with a letter: the one before its name ("B3 12er Express") and those among its numbers."""
+    code = LETTER_CODE.match(name or "")
+    found = refs | ({code.group(0).strip(" .)")} if code else set())
+    return {c for c in map(str.lower, found) if re.fullmatch(r"[a-z]{1,2}\d{1,3}", c)}
+
+
+def altitude_name(name: str | None) -> str | None:
+    """The altitude that is a lift's or slope's whole name but for its type ("TK 3000", "Tapis 3200", "2300")."""
+    m = re.fullmatch(r"(?:(?:tk|ts|tsf|tsd|tc|tp) )?(\d{4})", core(name)[0])
+    return m.group(1) if m else None
 
 
 def names_of(name: str | None) -> list[str | None]:
@@ -182,6 +200,8 @@ def one_name_similarity(a: str | None, b: str | None) -> float:
     (ca, na), (cb, nb) = core(a), core(b)
     if not ca and not cb and bare_name(a) and bare_name(a) == bare_name(b):
         return 1.0  # Serfaus-Fiss-Ladis's "12er-Bahn" and OpenStreetMap's "12-er Bahn" (7.12.2026)
+    if (altitude := altitude_name(a)) and altitude == altitude_name(b):
+        return 1.0  # Val d'Isère's "TK 3000" and OpenStreetMap's "3000" (1.1.2027)
     if not ca or not cb or not same_numeral(na, nb):
         return 0.0
     da, db = set(re.findall(r"\d+[a-z]?", ca)), set(re.findall(r"\d+[a-z]?", cb))
@@ -332,6 +352,11 @@ def score(item: dict, feature: dict, kind: str) -> float | None:
             return None
     if kind == "slopes" and refs and theirs and not ref and any(r[0].isdigit() for r in refs | theirs):
         return None  # both numbered, differently
+    if kind == "lifts" and bare_name(item["name"]):
+        # Names of only a lift type, told apart by their codes ("B2 6er Sesselbahn" isn't OSM's B5).
+        code, their_code = letter_codes(item["name"], refs), letter_codes(feature.get("name"), theirs)
+        if code and their_code and not code & their_code:
+            return None
     names = name_similarity(item["name"], feature.get("name"))
     if kind == "lifts" and "," in (feature.get("name") or ""):
         # A lift's names in two languages, each by itself too ("Eagle 1, Iolaire 1", "Wren, Dreathan-donn": The Lecht's,
@@ -571,6 +596,37 @@ def best_pairs(
     return pairs
 
 
+LIST_NEARBY = 5  # a list goes sector by sector: the slopes this many places before and after one are near it
+SECTOR_M = 4000  # a line further than this from those is in another sector
+
+
+def sector_fit(items: list[dict], candidates: list, pairs: dict[int, int]):
+    """`size` for a list with several slopes of the very same name and no number, in different sectors (Queyras' two
+    "Chamois", in Arvieux and Molines): between equally good lines, such a slope takes one within SECTOR_M of the lines
+    its neighbours in the list got (`pairs`) rather than one in a sector further away, then goes by `length_fit`. Not
+    a slope with a length, which tells more (Val Gardena's list is alphabetical). None when there is no such slope."""
+    names = [None if refs_of(item) else fold(item["name"]).strip() for item in items]
+    count = Counter(name for name in names if name)
+    places = {}
+    for a, item in enumerate(items):
+        if count[names[a]] > 1 and not item.get("length_m"):
+            around = range(a - LIST_NEARBY, a + LIST_NEARBY + 1)
+            places[id(item)] = [points_of(candidates[pairs[i]][0])[0] for i in around
+                                if i in pairs and count[names[i]] < 2]  # fmt: skip
+    if not places:
+        return None
+
+    def size(item: dict, group: list[dict]) -> tuple[int, float]:
+        near = places.get(id(item))
+        if not near:
+            return 0, length_fit(item, group)
+        points = [p for f in group for p in points_of(f)]
+        away = median(min(metres(p, q) for q in points) for p in near)
+        return -int(away // SECTOR_M), length_fit(item, group)
+
+    return size
+
+
 def link_items(
     items: list[dict],
     features: list[dict],
@@ -596,7 +652,10 @@ def link_items(
     if kind == "lifts":
         pairs = best_pairs([items[a] for a in todo], candidates, kind, key, lambda c: c[0])
     else:
-        pairs = best_pairs([items[a] for a in todo], candidates, kind, key, main_piece, length_fit, fits)
+        mine = [items[a] for a in todo]
+        pairs = best_pairs(mine, candidates, kind, key, main_piece, length_fit, fits)
+        if sector := sector_fit(mine, candidates, pairs):
+            pairs = best_pairs(mine, candidates, kind, key, main_piece, sector, fits)
     for i, b in pairs.items():
         done.add(todo[i])
         for f in candidates[b]:
