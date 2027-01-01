@@ -875,7 +875,10 @@ once a day; its own vector tiles may not be used directly.
   `lift_links.py` matched (below), rounded to 10 m. liftradar-fetcher reads it every run, as the details' `map_length_m`.
   With them, `lift_types`: `{<item id>: OpenSkiData's liftType}` of each matched lift (the type of most of its
   lines' length; none when its sections differ by halves), which liftradar-fetcher gives the lifts whose source has
-  no type (`other`). And `lit`: the ids of the slopes mapped as lit (`piste:lit`) on at least half of their length,
+  no type (`other`) and publishes as `map_type`; and `lift_seats`, `{<item id>: people per chair or cabin}`
+  (`occupancy`) of those of its lines of that type, its `map_seats`;
+  `lift_bubble` and `lift_heating`, `{<item id>: true or false}`, left out where OpenStreetMap doesn't say, its
+  `map_bubble` and `map_heating`. And `lit`: the ids of the slopes mapped as lit (`piste:lit`) on at least half of their length,
   left out without any; liftradar-fetcher reads it as the details' `map_lit`.
 - `ski/v1/elevations.json` (experimental): `data_time`, and `resorts`, `{"<country>/<id>": {"bottom": [lon, lat,
   elevation], "top": […]}}`, the lowest and highest point of the resort's lifts (`lr`, disused and abandoned ones

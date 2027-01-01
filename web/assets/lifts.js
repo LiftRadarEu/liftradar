@@ -62,3 +62,18 @@ export const LIFT_TYPE = {
   railway: t("Railway"),
   other: t("Other"),
 };
+// A lift's type on the map (OpenSkiData's), in the tiles and in the details files' `map_type`.
+export const SKI_LIFT_TYPES = {
+  chair_lift: t("Chairlift"),
+  gondola: t("Gondola"),
+  cable_car: t("Cable car"),
+  mixed_lift: t("Chairlift and gondola"),
+  funicular: t("Funicular"),
+  railway: t("Railway"),
+  "t-bar": t("T-bar"),
+  "j-bar": t("J-bar"),
+  platter: t("Platter lift"),
+  drag_lift: t("Drag lift"),
+  rope_tow: t("Rope tow"),
+  magic_carpet: t("Magic carpet"),
+};

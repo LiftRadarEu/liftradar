@@ -73,6 +73,9 @@ const FILES = {
         type: "gondola",
         status: "open",
         length_m: 4000,
+        map_type: "gondola",
+        map_seats: 24,
+        map_heating: false,
         capacity_per_hour: 3600,
         bottom_m: 1360,
         top_m: 3040,
@@ -392,6 +395,14 @@ test("get_resort_lifts: every lift and slope, by status; an error without a list
     ],
   );
   assert.equal(all.data.lifts[0].id, undefined);
+  // Null for a file without them: one from before they were added.
+  assert.deepEqual(
+    all.data.lifts.map((l) => [l.map_type, l.map_seats, l.map_bubble, l.map_heating]),
+    [
+      ["gondola", 24, null, false],
+      [null, null, null, null],
+    ],
+  );
   const open = await call("get_resort_lifts", { country: "at", id: "soelden", status: "open" });
   assert.deepEqual([open.data.lifts.length, open.data.slopes.length], [1, 1]);
   const noList = await call("get_resort_lifts", { country: "at", id: "hintertux" });

@@ -9,6 +9,7 @@ import { loadIndex, resortKey, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
+import { SKI_LIFT_TYPES } from "./lifts.js";
 import { linkParks, sameName } from "./park-links.js";
 import { addArrows, withArrows } from "./ski-arrows.js";
 import { addLamp, LAMPS, lampPoints, withLights } from "./ski-lit.js";
@@ -56,20 +57,6 @@ export function geometryBounds(geometry) {
   return bounds;
 }
 
-export const SKI_LIFT_TYPES = {
-  chair_lift: t("Chairlift"),
-  gondola: t("Gondola"),
-  cable_car: t("Cable car"),
-  mixed_lift: t("Chairlift and gondola"),
-  funicular: t("Funicular"),
-  railway: t("Railway"),
-  "t-bar": t("T-bar"),
-  "j-bar": t("Drag lift"),
-  platter: t("Drag lift"),
-  drag_lift: t("Drag lift"),
-  rope_tow: t("Rope tow"),
-  magic_carpet: t("Magic carpet"),
-};
 // Experimental: the status of a lift or piste linked to its resort's details file (`item`), in its tooltip.
 export const SKI_STATES = { open: t("open"), closed: t("closed"), preparation: t("in preparation") };
 export const SKI_DIFFICULTIES = {
@@ -122,12 +109,15 @@ export function skiFacts(p) {
   const notes = [
     p.use === "downhill" && GROOMING[p.grooming],
     p.lit && t("Lit|a piste"),
-    p.heating && t("Heated seats"),
-    p.bubble && t("Weather bubble"),
+    // As on the resort pages, heating only of lifts with seats and a bubble only of chairs: on a carpet or a gondola the
+    // map's tags say nothing.
+    p.heating && SEATED.includes(p.type) && t("Heated seats"),
+    p.bubble && CHAIRS.includes(p.type) && t("Weather bubble"),
   ].filter(Boolean);
   const osm = values.length > before || notes.length > 0 || Boolean(!p.length_m && !p.map_length_m && p.osm_length_m);
   return { values, notes, osm };
 }
+const CHAIRS = ["chair_lift", "mixed_lift"];
 const SEATED = ["chair_lift", "gondola", "cable_car", "mixed_lift"];
 const GROOMING = {
   classic: t("Groomed"),

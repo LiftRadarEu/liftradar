@@ -195,7 +195,7 @@ export type To2 = (string | null)
  */
 export type Checked2 = (string | null)
 /**
- * Experimental, may change without notice: the snow parks, fun slopes and ski or boarder crosses the resort's source lists; not counted in `slopes`, but for the few it also lists as slopes. Null when we don't know
+ * Experimental, may change without notice: the snow parks, fun slopes and ski or boarder crosses the resort's source lists; not counted in `slopes`, but for those it also lists as slopes, which are in both. Null when we don't know
  */
 export type SnowParks = (SnowPark[] | null)
 export type Name3 = string

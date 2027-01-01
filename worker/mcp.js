@@ -247,7 +247,7 @@ function createServer(env, origin) {
       description:
         "Every ski lift (gondola, chairlift, drag lift) and slope (piste) of one ski resort, one by one, as its source lists them: name, status, lift type or slope " +
         "difficulty, and length, capacity and altitudes where the source gives them; map_length_m is the length on " +
-        "the OpenStreetMap map where it's matched there (resorts' slopes often run longer than their map's). A slope's lit is true when the resort says it has lights, map_lit when OpenStreetMap does (null: not known; neither means it's open tonight). Only " +
+        "the OpenStreetMap map where it's matched there (resorts' slopes often run longer than their map's), map_type a lift's type there (finer: t-bar, platter) and map_seats its seats per chair or cabin, map_bubble and map_heating whether its chairs have a weather bubble and its seats are heated (null: not known). A slope's lit is true when the resort says it has lights, map_lit when OpenStreetMap does (null: not known; neither means it's open tonight). Only " +
         "for resorts whose source lists them one by one; get_resort has the totals for all. lifts_from_map true: the " +
         "source lists no lifts, and these are those with a name on OpenStreetMap, whose status isn't known.",
       inputSchema: {
@@ -292,6 +292,10 @@ function createServer(env, origin) {
             status: l.status,
             length_m: l.length_m,
             map_length_m: l.map_length_m ?? null,
+            map_type: l.map_type ?? null,
+            map_seats: l.map_seats ?? null,
+            map_bubble: l.map_bubble ?? null,
+            map_heating: l.map_heating ?? null,
             capacity_per_hour: l.capacity_per_hour,
             bottom_m: l.bottom_m,
             top_m: l.top_m,

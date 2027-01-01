@@ -9,7 +9,7 @@
 import { el } from "./dom.js";
 import { fold, number, pair, present } from "./format.js";
 import { t } from "./i18n.js";
-import { LIFT_TYPE, liftIcon } from "./lifts.js";
+import { LIFT_TYPE, liftIcon, SKI_LIFT_TYPES } from "./lifts.js";
 import { tidyName } from "./names.js";
 import { resortPage } from "./pages.js";
 import { MOON } from "./resort-hours.js";
@@ -167,6 +167,22 @@ const FROM_MAP_NOTE = () =>
     "The resort doesn't list its lifts. These are from OpenStreetMap: some may be missing, and it doesn't say if they run.",
   );
 
+// A lift's type on the map where it says more than the resort's ("T-bar" of a drag lift), and its seats there,
+// with a bubble or heated where the map says so (`false` is said, `null` isn't known: neither is shown).
+// `?? null`: a details file from before they were added hasn't them.
+/** @param {DetailsLift | DetailsSlope} item */
+function onMapAs(item) {
+  if (!("type" in item)) return [];
+  const type = SKI_LIFT_TYPES[item.map_type ?? ""] ?? null;
+  const seats = item.map_seats ?? null;
+  return [
+    type === LIFT_TYPE[item.type] ? null : type,
+    seats === null ? null : t("{n} seats", { n: seats }),
+    item.map_bubble ? t("Weather bubble") : null,
+    item.map_heating ? t("Heated seats") : null,
+  ].filter((fact) => fact !== null);
+}
+
 // What only a press shows of a lift: how many it carries, and its stations' heights.
 /** @param {DetailsLift | DetailsSlope} item */
 function more(item) {
@@ -188,6 +204,7 @@ function entry(d, item, what, of) {
   const { length, rise } = measures(item);
   const kind = "type" in item ? (LIFT_TYPE[item.type] ?? label(item.type)) : groupName(what, groupOf(item));
   const status = statusName(item.status, what);
+  const as = onMapAs(item).join(" · ");
   const facts = more(item).join(" · ");
   const data = {
     "data-key": `${d.country}/${d.id}/${item.id}`,
@@ -195,6 +212,7 @@ function entry(d, item, what, of) {
     "data-status": status,
     ...(length ? { "data-length": length } : {}),
     ...(rise ? { "data-rise": rise } : {}),
+    ...(as ? { "data-as": as } : {}),
     ...(facts ? { "data-more": facts } : {}),
   };
   return el(
@@ -206,11 +224,16 @@ function entry(d, item, what, of) {
       ...mark(item),
       el(
         "span",
-        { class: "name" },
-        ...itemRef(item),
-        tidyName(item.name),
-        ...("type" in item ? [] : lights(item)),
-        el("span", { class: "sr-only" }, ` (${status})`),
+        { class: "what" },
+        el(
+          "span",
+          { class: "name" },
+          ...itemRef(item),
+          tidyName(item.name),
+          ...("type" in item ? [] : lights(item)),
+          el("span", { class: "sr-only" }, ` (${status})`),
+        ),
+        as ? el("span", { class: "as" }, as) : "",
       ),
       length ? el("span", { class: "length" }, length) : "",
       el("span", { class: "act", "aria-hidden": "true" }),
@@ -382,7 +405,7 @@ const NARROW = "(max-width: 860px)";
 // the map (`off`: it isn't on it); else under the map beside the lists.
 /** @param {HTMLElement} button @param {boolean} off @param {boolean} hasMap */
 function factsOf(button, off, hasMap) {
-  const { kind, status, length, rise, more } = button.dataset;
+  const { kind, status, length, rise, as, more } = button.dataset;
   const name = /** @type {HTMLElement} */ (button.querySelector(".name")?.cloneNode(true));
   name.querySelector(".sr-only")?.remove();
   const lit = name.querySelector(".moon")?.getAttribute("title");
@@ -399,7 +422,7 @@ function factsOf(button, off, hasMap) {
       el("b", {}, ...name.childNodes),
       el("span", { class: "said" }, status ?? ""),
     ),
-    el("div", { class: "meta" }, [kind, more].filter(Boolean).join(" · ")),
+    el("div", { class: "meta" }, [kind, as, more].filter(Boolean).join(" · ")),
     lit ? el("div", { class: "meta" }, lit) : "",
     length || rise ? el("dl", {}, ...measure(t("Length"), length), ...measure(t("Vertical"), rise)) : "",
     [length, rise].some((m) => m?.startsWith("≈")) ? el("p", { class: "meta note" }, FROM_MAP()) : "",
