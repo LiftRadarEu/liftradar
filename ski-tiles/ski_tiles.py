@@ -31,6 +31,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 import ijson
+import joints
 import lift_links
 import shapely
 import ski_resorts
@@ -381,6 +382,9 @@ def build(args) -> dict:
     # Experimental: the lifts and slopes of the resorts' details files (next to the index), for their status.
     linked = lift_links.link(Path(args.index).parent, tile_lifts, tile_runs)
     print(lift_links.summary(linked))
+    added = [(r, lift) for f, lift in zip(lifts, tile_lifts, strict=True) if (r := f["properties"].get("resort"))]
+    lift_links.check_railways(Path(args.index).parent, added, ski_resorts.load_overrides().get("railways", {}))
+    print(f"{joints.mark(tile_lifts)} ends of railways' and funiculars' pieces aren't stations")
     item_lines = lift_links.item_lines(Path(args.index).parent, tile_lifts, tile_runs)
     map_lengths = lift_links.lengths(Path(args.index).parent, tile_lifts, tile_runs, measured, item_lines)
     print(lift_links.length_summary(map_lengths))

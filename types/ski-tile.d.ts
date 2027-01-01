@@ -74,6 +74,12 @@ tunnel?: boolean
  * True for a lift people ride both ways: a train, or a lift with no piste from its top to its bottom, or nearly level. Worked out (ski-tiles/two_way.py), so it can be wrong; missing for the others.
  */
 two_way?: true
+/**
+ * The ends of c where another piece of the same railway or funicular goes on (ski-tiles/joints.py): no station there, so no dot on the map. Missing when there's none.
+ * 
+ * @minItems 1
+ */
+joined?: [("start" | "end"), ...(("start" | "end"))[]]
 osm?: string
 /**
  * liftradar resort, <country>/<id>.

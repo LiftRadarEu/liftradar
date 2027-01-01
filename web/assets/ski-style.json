@@ -147,7 +147,7 @@
     "ski-links": "each of those outlines' links, a MultiLineString, with the same properties",
     "ski-runs": "the tiles' runs: use (downhill, snow_park, nordic, skitour or sled, the first it has), and difficulty, conv, name, ref, lr, item, sled, tunnel, shared as the tile has them; state",
     "ski-lifts": "the tiles' lifts: type, name, ref, status, tunnel, two_way, lr, item as the tile has them; state",
-    "ski-stations": "a point at each lift's start, and one at its end with top: true; the lift's properties"
+    "ski-stations": "a point at each lift's start, and one at its end with top: true, but not at the ends in the tile's joined; the lift's properties"
   },
   "layers": [
     {
