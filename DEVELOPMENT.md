@@ -1189,7 +1189,7 @@ ride together (`occupancy`, for chairs and gondolas), in its status's colours, 7
 most lifts' names (Sölden at zoom 13.25: 4 of 10 left, against 9). T-bars, platters, J-bars and rope tows have icons of their own,
 a drag lift of no known kind a plain one, and a chair with a bubble an arc over it. On 2.1.2027, in a sample of the tiles, 97% of chairlifts and 94% of gondolas
 had their number; 42% of chairlifts didn't say whether they have a bubble, and get the plain chair, as the legend
-says. Of a railway's pieces only the longest has one; where there's no room, the longer lift's stays. A
+says. Of a railway's pieces, and of an unnamed lift's that go straight on from a shared end (each has an OSM way of its own), only the longest has one; where there's no room, the longer lift's stays. A
 resort's or area's page has only its own lifts'. A press anywhere on one is on its lift (`nearest` in `map-hit.js`).
 The apps need their own.
 

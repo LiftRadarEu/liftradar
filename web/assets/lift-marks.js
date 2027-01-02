@@ -113,24 +113,66 @@ function pointAlong(line, share) {
   return line[0].slice(0, 2);
 }
 
+const STRAIGHT = 150; // degrees between two pieces at the end they share, at least, for one to go on as the other
+/** Which way a line leaves its end, in degrees. @param {number[][]} line @param {boolean} start */
+const leaves = (line, start) => {
+  const [a, b] = start ? line : line.toReversed();
+  return (Math.atan2((b[0] - a[0]) * Math.cos((a[1] * Math.PI) / 180), b[1] - a[1]) * 180) / Math.PI;
+};
+
 /**
- * The badges' points, each with its lift's properties and its image (`mark`). Of a railway's or funicular's pieces (cut at
- * bridges and tunnels) only the longest has one; a lift out of service or in a tunnel has none.
+ * Which lift each line is a piece of. OpenStreetMap cuts some at bridges, tunnels and crossings, each piece a way of its
+ * own: a railway's or funicular's are told by what the resort calls them, a lift's without a name by going straight on
+ * from a shared end. The named sections of a gondola stay apart.
+ * @param {any[]} lifts @returns {(f: any) => any}
+ */
+function pieces(lifts) {
+  /** @type {Map<any, any>} */
+  const parent = new Map();
+  const first = (x) => {
+    while (parent.has(x)) x = parent.get(x);
+    return x;
+  };
+  /** @type {Map<string, { f: any, way: number }[]>} */
+  const ends = new Map();
+  for (const f of lifts) {
+    const { item, name, type, lr, ref } = f.properties;
+    if (item || name) continue;
+    const line = f.geometry.coordinates;
+    for (const start of [true, false]) {
+      const [lon, lat] = start ? line[0] : line[line.length - 1];
+      const end = [type, lr, ref, lon.toFixed(5), lat.toFixed(5)].join("/");
+      const way = leaves(line, start);
+      const met = ends.get(end) ?? [];
+      for (const other of met) {
+        const turn = Math.abs(way - other.way);
+        const [a, b] = [first(f), first(other.f)];
+        if (Math.min(turn, 360 - turn) >= STRAIGHT && a !== b) parent.set(a, b);
+      }
+      ends.set(end, [...met, { f, way }]);
+    }
+  }
+  return (f) => {
+    const { item, name, ref, type, lr } = f.properties;
+    const called = item ?? name ?? ref;
+    return KINDS[type] === "rail" && called ? `${lr ?? ""}/${called}` : first(f);
+  };
+}
+
+/**
+ * The badges' points, each with its lift's properties and its image (`mark`). Of a lift's pieces only the longest has
+ * one; a lift out of service or in a tunnel has none.
  * @param {any[]} lifts the source ski-lifts' features, drawn from the bottom up
  */
 export function markFeatures(lifts) {
+  const running = lifts.filter(({ properties: p }) => kindOf(p) && (!p.status || p.status === "operating"));
+  const liftOf = pieces(running);
   const longest = new Map();
-  const lineOf = (f) => {
-    const p = f.properties;
-    const name = p.item ?? p.name;
-    return KINDS[p.type] === "rail" && name ? `${p.lr ?? ""}/${name}` : f;
-  };
-  for (const f of lifts) {
-    const p = f.properties;
-    if (!kindOf(p) || p.tunnel || (p.status && p.status !== "operating")) continue;
-    const line = lineOf(f);
+  for (const f of running) {
+    if (f.properties.tunnel) continue;
+    const lift = liftOf(f);
     const length = lengthOf(f.geometry.coordinates);
-    if (!longest.has(line) || longest.get(line).length < length) longest.set(line, { f, length });
+    if (!longest.has(lift) || longest.get(lift).length < length) longest.set(lift, { f, length });
   }
   return [...longest.values()].map(({ f }) => {
     const p = f.properties;
