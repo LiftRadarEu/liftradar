@@ -495,7 +495,26 @@ h1 {
   height: 14px;
   flex: none;
 }
+#lift-types {
+  --mark: #15803d;
+  grid-template-columns: repeat(auto-fill, minmax(125px, 1fr));
+}
+.legend .mark {
+  flex: none;
+  padding: 2px;
+  border-radius: 6px;
+  background: var(--mark);
+  color: var(--edge);
+}
+.legend .mark svg {
+  display: block;
+  width: 17px;
+  height: 17px;
+}
 @media (prefers-color-scheme: dark) {
+  #lift-types {
+    --mark: #86efac;
+  }
   .legend {
     --edge: #111;
     --piste: #5b96e0;
