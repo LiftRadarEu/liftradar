@@ -9,6 +9,7 @@ import { loadIndex, resortKey, SKI_URL } from "./data.js";
 import { el } from "./dom.js";
 import { capitalized } from "./format.js";
 import { t } from "./i18n.js";
+import { drawMarks, MARKS, withMarks } from "./lift-marks.js";
 import { SKI_LIFT_TYPES } from "./lifts.js";
 import { linkParks, sameName } from "./park-links.js";
 import { addArrows, withArrows } from "./ski-arrows.js";
@@ -74,7 +75,15 @@ export const SKI_DIFFICULTIES = {
 const SKI_USES = ["downhill", "snow_park", "skitour", "sled"];
 
 // The layers a lift or piste is found in by the pointer.
-export const SKI_HIT = ["ski-runs", "ski-runs-dashed", "ski-run-areas", "ski-lifts", "ski-lifts-dashed", ...WIDE_HIT];
+export const SKI_HIT = [
+  "ski-runs",
+  "ski-runs-dashed",
+  "ski-run-areas",
+  "ski-lifts",
+  "ski-lifts-dashed",
+  MARKS,
+  ...WIDE_HIT,
+];
 
 // The length of a line on the map, in metres.
 /** @param {number[][]} c */
@@ -348,6 +357,7 @@ function skiLayers(
   if (shapes) {
     map.addSource("ski-wide", { type: "geojson", data: empty });
     map.addSource("ski-wide-arrows", { type: "geojson", data: empty });
+    map.addSource(MARKS, { type: "geojson", data: empty });
     map.addSource(LAMPS, { type: "geojson", data: empty });
     addStripes(map, ski.style, theme);
     addArrows(map, ski.style, theme);
@@ -355,7 +365,7 @@ function skiLayers(
     dimRoads(map);
   }
   for (const layer of skiStyleLayers(
-    shapes ? withLights(withArrows(wideStyle(trails, theme), theme)) : trails,
+    shapes ? withMarks(withLights(withArrows(wideStyle(trails, theme), theme))) : trails,
     minZoom,
   )) {
     const relief = layer.metadata?.["under-relief"] && map.getLayer("hillshade") ? "hillshade" : null;
@@ -379,6 +389,7 @@ function skiLayers(
   const drawn = new Set();
   const draw = (key) => {
     map.getSource(sources[key]).setData({ type: "FeatureCollection", features: data[key] });
+    if (shapes && key === "lifts") drawMarks(map, ski.style, theme, data.lifts);
     if (shapes && key === "runs") {
       shapesOld = true;
       drawShapes();

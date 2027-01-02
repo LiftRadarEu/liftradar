@@ -28,6 +28,8 @@ import {
 import { capitalized, dash, fold, kmPair, pair } from "./format.js";
 import { addHomePlace, chosePlace, homePlaceButton } from "./home-place.js";
 import { countryName, LANG, t, viennaTime } from "./i18n.js";
+import { MARKS, markIcon } from "./lift-marks.js";
+import { SKI_LIFT_TYPES } from "./lifts.js";
 import { nearest } from "./map-hit.js";
 import { rememberBack, resortPage } from "./pages.js";
 import { addPistes, geometryBounds, loadSki, SKI_MIN_ZOOM, skiPoint } from "./ski.js";
@@ -182,6 +184,22 @@ function popup(r, status, in3d) {
   return content;
 }
 
+// The legend's badges, by their icon (lift-marks.js).
+const LIFT_MARKS = [
+  ["chair", SKI_LIFT_TYPES.chair_lift],
+  ["bubble", t("Chairlift with a bubble")],
+  ["gondola", SKI_LIFT_TYPES.gondola],
+  ["cable_car", SKI_LIFT_TYPES.cable_car],
+  ["mixed", SKI_LIFT_TYPES.mixed_lift],
+  ["t-bar", SKI_LIFT_TYPES["t-bar"]],
+  ["platter", SKI_LIFT_TYPES.platter],
+  ["j-bar", SKI_LIFT_TYPES["j-bar"]],
+  ["drag", SKI_LIFT_TYPES.drag_lift],
+  ["rope", SKI_LIFT_TYPES.rope_tow],
+  ["carpet", SKI_LIFT_TYPES.magic_carpet],
+  ["rail", `${SKI_LIFT_TYPES.funicular}, ${SKI_LIFT_TYPES.railway}`],
+];
+
 // The ski tiles are optional (loadSki() is null without them): the map then shows the markers
 // at the resorts' locations, without areas, pistes or lifts.
 function show(map, [index, ski]) {
@@ -189,6 +207,13 @@ function show(map, [index, ski]) {
   const byKey = new Map(resorts.map((r) => [resortKey(r), r]));
   // The legend of the lifts' and pistes' statuses: once a resort in view has them, where the pistes show.
   const legend = document.getElementById("ski-legend");
+  document.getElementById("lift-types").append(
+    ...LIFT_MARKS.map(([kind, name]) => {
+      const mark = el("span", { class: "mark" });
+      mark.innerHTML = markIcon(kind);
+      return el("li", {}, mark, name);
+    }),
+  );
   let withStates = false;
   const showLegend = () => (legend.hidden = !(withStates && map.getZoom() >= SKI_MIN_ZOOM));
   addPistes(map, ski, {
@@ -231,6 +256,7 @@ function show(map, [index, ski]) {
   // before its area: hovering names it, and a click shows its own popup, which leads to the resort's.
   const SKI_HIT_LAYERS = ski
     ? [
+        MARKS,
         "ski-lift-names",
         "ski-stations",
         "ski-lifts",

@@ -1,6 +1,8 @@
 // What the pointer is on, on a map: the nearest within reach rather than only what's exactly under it, as a lift is a
 // line 3 px wide. A finger reaches further than a mouse.
 
+import { MARKS } from "./lift-marks.js";
+
 const REACH = { mouse: 6, finger: 14 };
 
 // A tap sends mouse events too, after its own pointer events: those say what it was.
@@ -67,10 +69,16 @@ export function distanceTo(p, geometry, project, reach) {
 }
 
 /**
- * The feature of these layers nearest to the point, or null with none within reach; of two as near, the one on top.
+ * The feature of these layers nearest to the point, or null with none within reach; of two as near, the one on top. A
+ * lift's badge comes first anywhere on it, as it covers what's under it.
  * @param {import("maplibre-gl").Map} map @param {string[]} layers @param {import("maplibre-gl").Point} point
  */
 export function nearest(map, layers, point, reach = finger ? REACH.finger : REACH.mouse) {
+  const shown = layers.filter((id) => map.getLayer(id));
+  if (shown.includes(MARKS)) {
+    const [badge] = map.queryRenderedFeatures(point, { layers: [MARKS] });
+    if (badge) return badge;
+  }
   const box = /** @type {[[number, number], [number, number]]} */ ([
     [point.x - reach, point.y - reach],
     [point.x + reach, point.y + reach],
@@ -79,7 +87,7 @@ export function nearest(map, layers, point, reach = finger ? REACH.finger : REAC
   /** @type {import("maplibre-gl").MapGeoJSONFeature | null} */
   let best = null;
   let least = Infinity;
-  for (const f of map.queryRenderedFeatures(box, { layers: layers.filter((id) => map.getLayer(id)) })) {
+  for (const f of map.queryRenderedFeatures(box, { layers: shown })) {
     const distance = distanceTo(point, f.geometry, project, reach);
     if (distance < least) [best, least] = [f, distance];
   }
