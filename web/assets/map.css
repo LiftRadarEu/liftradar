@@ -483,6 +483,7 @@ h1 {
   --lift-open: #16a34a;
   --lift-closed: #e02424;
   --park: #00c2c7;
+  --sled: #d6249f;
 }
 .legend li {
   display: flex;
@@ -500,6 +501,7 @@ h1 {
     --piste: #5b96e0;
     --lift-closed: #e5484d;
     --park: #2fd6d6;
+    --sled: #f04bb5;
   }
 }
 .pin {

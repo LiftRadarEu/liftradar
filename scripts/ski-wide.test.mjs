@@ -6,6 +6,7 @@ import { featureFilter } from "@maplibre/maplibre-gl-style-spec";
 import { withArrows } from "../web/assets/ski-arrows.js";
 import { lampPoints, withLights, wronglyLit } from "../web/assets/ski-lit.js";
 import { isPiste, parkFeatures, wideFeatures } from "../web/assets/ski-shapes.js";
+import { trailStyle } from "../web/assets/ski-trails.js";
 import { WIDE_HIT, wideStyle } from "../web/assets/ski-wide.js";
 
 // Metres east and north of a place on the equator, where a degree is as long both ways.
@@ -191,8 +192,8 @@ test("a snow park's line is a band, however short, but not in its own park's are
 
 // What the maps draw a run with, of a source's layers of the style, by their filters.
 const style = JSON.parse(readFileSync(new URL("../web/assets/ski-style.json", import.meta.url), "utf8"));
-function drawnBy(layers, source, properties, type, zoom = 14) {
-  const names = { ...style.defs, ...style.colors.light };
+function drawnBy(layers, source, properties, type, zoom = 14, defs = style.defs) {
+  const names = { ...defs, ...style.colors.light };
   const resolve = (v) =>
     typeof v === "string" && v.startsWith("@") ? resolve(names[v.slice(1)]) : Array.isArray(v) ? v.map(resolve) : v;
   const feature = { type: { LineString: 2, Polygon: 3 }[type], properties, geometry: [] };
@@ -234,6 +235,24 @@ test("a snow park is drawn as a piste is, over the pistes when its status is kno
   inOrder("ski-wide-arrows-pale", "ski-park-wide-pale", "ski-wide-closed", "ski-wide-open", "ski-park-wide-closed");
   inOrder("ski-far-pale-line", "ski-park-far-pale-line", "ski-far-closed-line", "ski-park-far-closed-line");
   assert.ok(WIDE_HIT.every((id) => ids.includes(id)));
+});
+
+test("a sledge run is a line with its name: dashed only when closed, with an edge when its status is known", () => {
+  const trails = trailStyle(style);
+  const { layers } = wideStyle(trails, "light");
+  const drawn = (more) =>
+    drawnBy(layers, "ski-runs", { use: "sled", lr: "at/x", ...more }, "LineString", 14, trails.defs);
+  const name = "ski-sled-names";
+  assert.deepEqual(drawn({ state: "open" }), ["ski-runs-open", "ski-runs", name]);
+  assert.deepEqual(drawn({ state: "closed" }), ["ski-runs-open", "ski-runs-dashed", name]);
+  assert.deepEqual(drawn({ state: "unknown" }), ["ski-runs", name]);
+  assert.deepEqual(drawn({}), ["ski-runs", name]);
+  assert.deepEqual(drawn({ lr: undefined }), ["ski-runs"]);
+  // An off-piste run stays dashed, and has no edge when closed.
+  assert.deepEqual(drawn({ use: "downhill", difficulty: "freeride", state: "closed" }), [
+    "ski-runs-dashed",
+    "ski-run-names",
+  ]);
 });
 
 test("a lit piste or snow park has a frame under every shape, one without lights neither", () => {
