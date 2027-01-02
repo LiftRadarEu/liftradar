@@ -1152,8 +1152,8 @@ one on the map with a known status; 61 more only list them.
 The site (`assets/ski-wide.js`, not the apps) draws the downhill pistes as shapes instead of lines: a piste's area, or a
 band 30 m wide along its line where it has none. Open ones are filled, closed ones striped, those without a known
 status pale. A line isn't drawn inside an area that is the same piste (its `item` and difficulty); in an area of
-several pistes, which has no status, each is a band on it. Off-piste runs, tunnels and other trails stay the style's
-lines. The 3D page without WebGPU keeps the lines for all (`shapes: false`).
+several pistes, which has no status, each is a band on it. Off-piste runs, tunnels, sledge runs and ski tours stay
+lines (below). The 3D page without WebGPU keeps the lines for all (`shapes: false`).
 
 The tiles' lines are simplified to corners, so a band follows a curve through their points, and an area's corners are
 cut round, but not those it shares with another. A band that comes out of another piste starts at that one's edge, or runs
@@ -1196,6 +1196,15 @@ a lift's ride time, capacity, seats, heating and bubble. On the resort and area 
 it's also marked, as one picked in the list (`pickOnMap` in `resort-map.js`), one at a time: a lift in the accent colour, a piste as it is
 with a white edge and a glow in its colour, over the others (`ski-mark.js`). The pointer finds
 the nearest within 6 px, a finger within 14, a lift before the piste it crosses (`nearest` in `map-hit.js`).
+
+### Sledge and off-piste runs
+
+Also on the site only (`assets/ski-trails.js`, over the style's own look, `shapes: false` too): a sledge run is a magenta line, a
+colour apart from the pistes' for the colour-blind too, with its name from zoom 13. Open it's solid and closed dashed, both with
+a white edge; without a known status it's solid and paler. Off-piste runs stay orange dashes, wider and stronger than
+in the apps. Cross-country trails aren't drawn, and ski tours and off-piste runs only where the tile has them as a
+resort's (`lr`; `skiFeatures` in `ski.js`). A sledge run linked to a resort (`sled`) counts as that resort's where the tile has no
+`lr`, as many start or end outside its area.
 
 ### The apps and the checks
 

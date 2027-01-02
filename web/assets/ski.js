@@ -15,6 +15,7 @@ import { addArrows, withArrows } from "./ski-arrows.js";
 import { addLamp, LAMPS, lampPoints, withLights, wronglyLit } from "./ski-lit.js";
 import { isPark, isPiste } from "./ski-shapes.js";
 import { shapeThread } from "./ski-thread.js";
+import { trailStyle } from "./ski-trails.js";
 import { addStripes, dimRoads, FROM_ZOOM, WIDE_HIT, wideStyle } from "./ski-wide.js";
 
 /** @typedef {NonNullable<Resort["sled_runs"]>[number]} SledRun */
@@ -68,8 +69,9 @@ export const SKI_DIFFICULTIES = {
   freeride: t("freeride"),
   extreme: t("extreme"),
 };
-// A run's use on the map, the first of these it has; runs with none of them aren't drawn.
-const SKI_USES = ["downhill", "snow_park", "nordic", "skitour", "sled"];
+// A run's use on the map, the first of these it has; runs with none of them aren't drawn (cross-country trails among
+// them: there are more of those than of pistes).
+const SKI_USES = ["downhill", "snow_park", "skitour", "sled"];
 
 // The layers a lift or piste is found in by the pointer.
 export const SKI_HIT = ["ski-runs", "ski-runs-dashed", "ski-run-areas", "ski-lifts", "ski-lifts-dashed", ...WIDE_HIT];
@@ -181,20 +183,22 @@ function skiFeatures(tile, names) {
   const lifts = [];
   const stations = [];
   for (const run of tile.runs) {
-    const first = SKI_USES.find((u) => run.uses?.includes(u));
+    // A resort's sledge run is often outside its area, so that the tile doesn't say whose it is (`lr`).
+    const lr = run.lr ?? run.sled?.split("/").slice(0, 2).join("/");
+    // Ski tours and off-piste runs only where they're a resort's.
+    const first = SKI_USES.find((u) => run.uses?.includes(u) && (lr || u !== "skitour"));
+    if (!lr && first === "downhill" && ["freeride", "extreme"].includes(run.difficulty ?? "")) continue;
     // A trail that's also a resort's sledge run is drawn as that: it has a status.
     const use = run.sled && first !== "downhill" ? "sled" : first;
     if (!use) continue;
     const kind =
       use === "downhill"
         ? [t("Piste"), SKI_DIFFICULTIES[run.difficulty]].filter(Boolean).join(", ")
-        : use === "nordic"
-          ? t("Cross-country trail")
-          : use === "skitour"
-            ? t("Ski touring route")
-            : use === "snow_park"
-              ? t("Snowpark")
-              : t("Sledding run");
+        : use === "skitour"
+          ? t("Ski touring route")
+          : use === "snow_park"
+            ? t("Snowpark")
+            : t("Sledding run");
     runs.push({
       type: "Feature",
       id: run.osm,
@@ -206,18 +210,18 @@ function skiFeatures(tile, names) {
         conv: run.conv,
         name: run.name,
         ref: run.ref,
-        lr: run.lr,
+        lr,
         item: run.item,
         sled: use === "sled" ? run.sled : null,
         // A park's pieces share it, to be marked together (ski-mark.js).
-        park: use === "snow_park" && run.name ? `${run.lr ?? ""}/${run.name}` : null,
+        park: use === "snow_park" && run.name ? `${lr ?? ""}/${run.name}` : null,
         tunnel: run.tunnel,
         shared: run.shared,
         grooming: run.grooming,
         lit: run.lit,
         way: run.osm,
         kind: run.tunnel ? `${kind}, ${t("in a tunnel")}` : kind,
-        resort: run.lr && names.get(run.lr),
+        resort: lr && names.get(lr),
       }),
     });
   }
@@ -340,6 +344,7 @@ function skiLayers(
   const before = firstLabel(map);
   // The pistes are shapes (ski-wide.js), under the map's relief.
   const theme = darkMode() ? "dark" : "light";
+  const trails = trailStyle(ski.style);
   if (shapes) {
     map.addSource("ski-wide", { type: "geojson", data: empty });
     map.addSource("ski-wide-arrows", { type: "geojson", data: empty });
@@ -350,7 +355,7 @@ function skiLayers(
     dimRoads(map);
   }
   for (const layer of skiStyleLayers(
-    shapes ? withLights(withArrows(wideStyle(ski.style, theme), theme)) : ski.style,
+    shapes ? withLights(withArrows(wideStyle(trails, theme), theme)) : trails,
     minZoom,
   )) {
     const relief = layer.metadata?.["under-relief"] && map.getLayer("hillshade") ? "hillshade" : null;

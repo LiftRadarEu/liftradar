@@ -1,7 +1,7 @@
 // The pistes as shapes (DEVELOPMENT.md "Pistes as shapes"): each as its area on the map or, where it has none, as a
 // band about as wide as a piste. Filled when open, striped when closed, pale without a known status. Further out than
 // zoom 13, where such a band is a few pixels or less, a line of about that width in the same colours, dashed across when
-// closed. Off-piste runs, tunnels and the trails that aren't pistes stay the lines of assets/ski-style.json. The phone
+// closed. Off-piste runs, tunnels and the trails that aren't pistes stay lines (ski-trails.js). The phone
 // apps read only that file, so they draw lines at every zoom.
 
 export const FROM_ZOOM = 13;
